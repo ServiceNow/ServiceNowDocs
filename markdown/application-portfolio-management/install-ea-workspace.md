@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install Enterprise Architecture Workspace
@@ -63,7 +65,7 @@ Understand the transition from global admin usage to feature‑specific granular
 -   **[Application plugin installation sequence for Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-plugin-activation-sequence.md)**  
 Activate the required plugins and optional add-ons in the correct order to confirm all Enterprise Architecture Workspace features are available on your instance.
 
-**Parent Topic:**[Configuring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/configure-eaw.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

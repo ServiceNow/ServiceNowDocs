@@ -9,6 +9,8 @@ last_updated: "2026-10-27"
 reading_time_minutes: 8
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, domain separation, Control Tower, multi-tenant, MSP]
 breadcrumb: [Reference, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Domain separation and Super Intelligence Control Tower

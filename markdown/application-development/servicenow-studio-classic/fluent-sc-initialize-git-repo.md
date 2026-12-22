@@ -11,6 +11,8 @@ last_updated: "2026-10-08"
 reading_time_minutes: 2
 keywords: [Fluent source control, ServiceNow Studio, Fluent, Git repository]
 breadcrumb: [Fluent source control in ServiceNow Studio, Source control integration, Use, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Initialize a Git repository

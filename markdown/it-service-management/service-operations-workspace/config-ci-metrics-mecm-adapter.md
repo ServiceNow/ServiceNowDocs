@@ -1,6 +1,6 @@
 ---
 title: Configuring CI metrics for Microsoft Endpoint Configuration Manager for Investigation
-description: Configure the display of the metrics for Microsoft Endpoint Configuration Manager for Investigation.
+description: Display CI metrics from Microsoft Endpoint Configuration Manager for Investigation after you install the adapter and spoke and meet the login requirement.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/config-ci-metrics-mecm-adapter.html
 release: brazil
@@ -8,13 +8,15 @@ product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Setting up Investigation Framework using Microsoft Endpoint Configuration Manager for Investigation, Setting up Investigation Framework in Service Operations Workspace, Setting up integrations in Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring CI metrics for Microsoft Endpoint Configuration Manager for Investigation
 
-Configure the display of the metrics for Microsoft Endpoint Configuration Manager for Investigation.
+Display CI metrics from Microsoft Endpoint Configuration Manager for Investigation after you install the adapter and spoke and meet the login requirement.
 
 **Important:**
 

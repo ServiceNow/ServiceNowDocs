@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/md-serv
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 5
 breadcrumb: [ServiceNow AI dashboard, Dashboards, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # ServiceNow AI Value dashboard
@@ -18,7 +20,7 @@ The ServiceNow AI Value dashboard provides a comprehensive view of AI system per
 
 The ServiceNow AI Value dashboard aggregates data from all AI systems in your organization. You can monitor AI value delivery, track usage trends, and assess return on investment. The dashboard updates continuously and provides configurable time-range filtering for trend analysis.
 
-To view the ServiceNow AI Value dashboard on Control Tower, navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Value**.\[Omitted image "aict-snow-ai-value-dashboard.png"\] Alt text: The ServiceNow AI Value dashboard with different widgets displaying the insights.
+To view the ServiceNow AI Value dashboard on Super Intelligence Control Tower, navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Value**.\[Omitted image "aict-snow-ai-value-dashboard.png"\] Alt text: The ServiceNow AI Value dashboard with different widgets displaying the insights.
 
 ## AI Value delivered
 
@@ -73,6 +75,39 @@ The section displays:
 -   Return trend line: A line chart visualizing net returns across the selected time range.
 
 This metric is essential for assessing whether your AI investment is delivering positive financial outcomes.
+
+## Usage by user and department page
+
+The Usage by user and department section shows a detailed breakdown of AI costs and adoption across users and departments in your organization. To open the page, select the external link icon on the Usage by user and department card on the Value dashboard. The section currently supports ServiceNow and Anthropic AI systems.
+
+The dashboard displays:
+
+-   **Filters and actions**
+
+    Date range: The period for all data on the page. The default is the last 30 days.
+
+    Sync records: Retrieves the latest usage records.
+
+    AI systems: Shows data for all AI systems combined.
+
+-   **Totals for selected AI systems**
+
+    The summary metrics reflect the selected vendor, AI systems, and date range:
+
+    Assists consumed: The total number of assists used.
+
+    Total cost: The total cost attributed to users.
+
+    Total users: The number of users who consumed AI.
+
+    Departments: The number of departments those users belong to.
+
+-   **Breakdown tables**
+
+    The By department tab lists each department with these columns: usage, assists consumed, cost, and total users. The By user tab shows the same breakdown for individual users. In both tabs, you can search, filter, and sort the table.
+
+    The By user tab shows per-user usage and cost with anonymous IDs by default. Your administrator can show real user details instead, or hide the tab, to match your organization's privacy requirements. For more information, see [User identity display in usage reporting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mv-user-identity-display.md).
+
 
 ## AI system usage
 

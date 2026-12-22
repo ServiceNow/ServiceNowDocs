@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Work with journeys in Employee Center, Use, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Journey view for a manager
@@ -34,7 +36,10 @@ Use the Involved journeys tab to stay on track and updated about they journeys t
 
 Use the Task templates tab to create templates of tasks, such as scheduling a meeting or taking a learning course, to assign to employees' journeys. For more information, see [Create a task template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/journey-designer/jny-dsgnr-create-task-template.md).
 
-**Note:** As an admin, you have the option to hide the Task templates widget from the journey widget configuration page.
+**Note:**
+
+-   When a user is both the employee and Journey owner on a journey or lifecycle event case, employee view takes precedence.
+-   As an admin, you have the option to hide the Task templates widget from the journey widget configuration page.
 
 **Parent Topic:**[Managers, mentors, and employees work with journeys in the Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/journey-designer/jny-working-with-journeys.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-06-15"
 reading_time_minutes: 2
 keywords: [Amazon AWS Customer Gateway, AWS Customer Gateway discovery, AWS discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Customer Gateway pattern-based discovery
@@ -43,7 +45,7 @@ Discovery populates the data in the CMDB when running the Amazon AWS - Customer 
 |Name \[name\]|Name or ID if no Name is specified for the customer gateway.|
 |Object ID \[object\_id\]|ID of the customer gateway.|
 
-## CI relationships
+## CI relationships and references
 
 The Amazon AWS - Customer Gateway \(LP\) pattern creates the following relationships and references to support AWS Customer Gateway discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -52,8 +54,8 @@ The Amazon AWS - Customer Gateway \(LP\) pattern creates the following relations
 |Customer Gateway \[cmdb\_ci\_customer\_gateway\]|Hosted on::Hosts|Virtual Machine Instance \[cmdb\_ci\_instance\]|
 |Customer Gateway \[cmdb\_ci\_customer\_gateway\]|Implement End Point To::Implement End Point From|Customer Gateway Endpoint \[cmdb\_ci\_endpoint\_cust\_gateway\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Customer Gateway \[cmdb\_ci\_customer\_gateway\]|
 
 ## AWS Tag discovery

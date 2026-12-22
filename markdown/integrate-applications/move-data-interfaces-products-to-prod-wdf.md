@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Data Products, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Move data interfaces and data products to production

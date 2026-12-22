@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [AI Risk and Compliance, lifecycle tasks, AI governance]
 breadcrumb: [AI governance life cycle, Explore, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # AI Risk and Compliance life cycle tasks
@@ -114,7 +116,7 @@ Collect information on the deployment regions of the AI system
 </td><td>
 
 -   Implement value templates to derive usage and adoption metrics
--   From AICT, the Collect Information on Deployment Regions task moves to In Review. In AIRC, the Share Deployment Details task progresses to complete — completing the task in both systems. Control attestations and risk assessments are completed from AIRC.
+-   From Super Intelligence Control Tower, the Collect Information on Deployment Regions task moves to In Review. In AIRC, the Share Deployment Details task progresses to complete, which completes the task in both systems. Control attestations and risk assessments are completed from AIRC.
 
 </td><td>
 

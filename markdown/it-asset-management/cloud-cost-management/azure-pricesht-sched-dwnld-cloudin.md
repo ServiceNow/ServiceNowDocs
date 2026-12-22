@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure Cloud Cost Management for Microsoft Azure, Configure, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Schedule and manage the Cloud Cost Management jobs that download Microsoft Azure price sheets

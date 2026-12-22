@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/impact-roles.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-04"
+last_updated: "2026-11-20"
 reading_time_minutes: 3
 breadcrumb: [General reference, Impact reference, Impact]
 ---
@@ -50,7 +50,7 @@ sn\_impact\_common.Impact Platform Owner
 -   Premium access management for Instance Observer and Developer Support
 -   Access Platform Owner dashboard
 -   Request Accelerators and advisory sessions
--   Can't assign or configure roles to users or groups \(See Impact App Admin\)
+-   Assign roles and groups to users when also assigned a Platform Health role
 
 </td></tr><tr><td>
 
@@ -286,7 +286,7 @@ sn\_impact\_common.Impact Partner
 </td></tr></tbody>
 </table>## Scan Engine roles and groups
 
-After installation, Scan Engine provides groups that include the Scan Engine roles, so you can assign access by group instead of creating groups manually. The groups don't change the existing Impact role hierarchy.
+After installation, Scan Engine provides groups that include the Scan Engine roles, so you can assign access by group instead of creating groups manually. The groups don't change the existing Impact role hierarchy. Add users to a group to give them the roles that the group includes. These groups are available starting with v12.2.0. See [Assign users to Platform Health groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/assign-users-scan-engine-groups.md).
 
 <table><thead><tr><th>
 

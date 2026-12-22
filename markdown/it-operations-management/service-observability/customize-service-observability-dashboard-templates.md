@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuring Service Observability, Service Observability, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize Service Observability dashboard templates

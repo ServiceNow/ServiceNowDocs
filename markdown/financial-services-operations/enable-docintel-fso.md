@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Document Intelligence, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Integrations, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable Document Intelligence for FSO
@@ -23,8 +25,8 @@ Role required: admin
 Enabling Document Intelligence for FSO requires the following plugins:
 
 -   Financial Services Operations Core \(sn\_bom\): [Financial Services Operations Core](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-operations-core-data-model.md)
--   Financial Services Document Processor \(sn\_doc\_processor\): [Integrating with Document Processor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/integrating-with-document-processor.md)
--   Document Intelligence \(sn\_docintel\): Install Document Intelligence
+-   Financial Services Document Processor \(sn\_doc\_processor\): [Exploring Document Processor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/exploring-document-processor.md)
+-   Document Intelligence \(sn\_docintel\): [Configuring Content Understanding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-content-understanding.md)
 -   Document Intelligence UIB Component \(com.sn\_docintel\_iframe\)
 
 ## Procedure
@@ -35,6 +37,4 @@ Enabling Document Intelligence for FSO requires the following plugins:
 
     **Note:** Applications and plugins may require additional licenses or need to be purchased from the ServiceNow Store.
 
-
-**Parent Topic:**[Integrating with Document Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/integration-with-document-intelligence.md)
 

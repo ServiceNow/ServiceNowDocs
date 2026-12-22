@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Opportunity Management, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View an existing opportunity
@@ -20,15 +22,15 @@ Role required: sales\_agent
 
 ## Procedure
 
-1.  Navigate to the **List** view \[Omitted image "list-outline-24.svg"\] Alt text: and select **Opportunity - All**.
+1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: icon.
 
-    -   All- shows all the opportunities in the instance.
-    -   Opportunity Tasks- shows your opportunity tasks.
-2.  Select the opportunity that you’re working with.
+2.  In the opportunity list, select **All**.
 
-3.  Make updates to the opportunity as needed.
+3.  Select an opportunity record to view it.
 
-4.  Select **Save**.
+4.  Review all tabs in the opportunity record and make updates if needed.
+
+5.  Select **Save**.
 
 
 **Related topics**  

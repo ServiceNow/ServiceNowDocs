@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [Contract analysis, Contract analysis expected response mapping, Expected response for contract analysis fields, Expected response mapping, Clause mapping, Now Assist in contract management pro, ServiceNow Otto for Contract Management Pro, AI for contract management pro]
 breadcrumb: [Configure contract analysis, Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Map a field to an expected response
@@ -126,6 +128,8 @@ The fields of the contract analysis use case are mapped to expected responses. A
 
 **Related topics**  
 
+
+[Activate the Contract Analysis skill]()
 
 [Create use cases for contract analysis]()
 

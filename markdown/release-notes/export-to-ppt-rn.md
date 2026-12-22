@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-10-06"
 reading_time_minutes: 1
 keywords: [Export to PowerPoint, project status report, PowerPoint template, strategic portfolio management, Export to PowerPoint, roadmap export, timeline type, range-based logic]
-breadcrumb: [Strategic Portfolio Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Strategic Portfolio Management release notes, Product release notes]
 ---
 
 # Export to PowerPoint release notes
@@ -22,7 +22,7 @@ The ServiceNow® Export to PowerPoint for Strategic Portfolio Management add-in 
 -   Share status reports with stakeholders and teams to support collaboration and planning.
 -   Use default templates for detailed project reviews or high-level executive summaries.
 
-See [Export to PowerPoint for Strategic Portfolio Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/export-ppt-landing-page.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -43,7 +43,7 @@ Dynamic timeline type selection for exported roadmaps, replacing a hardcoded val
 
 ### What's changed
 
--   **[Dynamic timeline type for roadmap exports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/export-a-portfolio-plan-to-powerpoint-strategic-planning.md)**
+-   **Dynamic timeline type for roadmap exports**
 
     Get more granular roadmap exports with timeline types that now reflect the actual export range. Previously, the timeline type was hardcoded. The timeline type is now derived from the resolved export range length. Ranges of one year or less use months, ranges over one year up to two years use quarters, and ranges over two years use years.
 

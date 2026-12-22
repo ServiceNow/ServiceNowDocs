@@ -8,9 +8,11 @@ product: Threat Intelligence Security Center
 classification: threat-intelligence-security-center
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [External Dynamic List, EDL, Palo Alto Networks, create EDL, EDL entries]
 breadcrumb: [Palo Alto Networks integration, Firewall integration, TISC Security Tools integrations, TISC Integrations, Integrate, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create EDL for Palo Alto Networks

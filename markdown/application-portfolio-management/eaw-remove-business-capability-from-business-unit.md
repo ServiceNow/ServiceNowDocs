@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [business capability, business unit, enterprise architecture, remove capability]
-breadcrumb: [Manage business units, Using business architecture, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Manage business units, Using business architecture, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Remove a business capability from a business unit

@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Working with architecture analyzer
@@ -17,5 +19,5 @@ Use the architectural analyzer in the Enterprise Architecture Workspace to visua
 -   **[Create an exploration in the architecture analyzer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-exploration-in-arch-analyzer.md)**  
 You can create an exploration to begin analyzing relationships between architectural entities using the architecture analyzer in the Enterprise Architecture Workspace.
 
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-managing-ea-workspace.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-workspace.md)
 

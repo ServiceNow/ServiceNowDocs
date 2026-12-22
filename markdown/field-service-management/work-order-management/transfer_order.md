@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Requesting and receiving required parts, Contractor Portal, Completing work orders on the web interface, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Transfer part orders through the Field Service Contractor Portal
@@ -46,15 +48,15 @@ You can process only transfer orders that contain parts sourced from a warehouse
     -   The short description text for the transfer order line task for drop off is "Receive" and the state is Open.
 6.  Drop off or prepare for shipment.
 
-<table id="choicetable_mhs_zj4_rhb"><thead><tr><th align="left" id="d125042e139">
+<table id="choicetable_mhs_zj4_rhb"><thead><tr><th align="left" id="d129526e141">
 
 To
 
-</th><th align="left" id="d125042e142">
+</th><th align="left" id="d129526e144">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d125042e148">
+</th></tr></thead><tbody><tr><td id="d129526e150">
 
 **Prepare for shipment**
 
@@ -96,7 +98,7 @@ This task has the short description text "Deliver" and the state Open.
 
 This task automatically moves to the Closed Complete state.
 
-</td></tr><tr><td id="d125042e230">
+</td></tr><tr><td id="d129526e232">
 
 **Drop off**
 

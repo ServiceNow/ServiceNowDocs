@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assign service accounts to an insights\_owner
@@ -73,7 +75,7 @@ Change template to use to create the change request for this task.The system use
 </td></tr></tbody>
 </table>4.  Specify how to populate the **Owner** field for CIs in service accounts.
 
-<table id="choicetable_ihs_dpm_rkb"><tbody><tr><td id="d371270e199">
+<table id="choicetable_ihs_dpm_rkb"><tbody><tr><td id="d380410e201">
 
 **Assign insights\_owners only to CIs with no owner**
 
@@ -83,7 +85,7 @@ For newly created CIs and for CIs in the service accounts that have no value for
 
  **Note:** A daily scheduled job sets the **Owner** field of each newly discovered CI to the Owner setting for the associated service account.
 
-</td></tr><tr><td id="d371270e220">
+</td></tr><tr><td id="d380410e222">
 
 **Assign insights\_owners to all CIs**
 
@@ -91,7 +93,7 @@ For newly created CIs and for CIs in the service accounts that have no value for
 
 For the **Owner** property of every CI in the specified service accounts, assign the new insights\_owner.**Note:** A daily scheduled job sets the **Owner** field of each newly discovered CI to the Owner setting for the associated service account.
 
-</td></tr><tr><td id="d371270e238">
+</td></tr><tr><td id="d380410e240">
 
 **Do not update any CIs**
 

@@ -10,7 +10,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [associate dispute transactions]
-breadcrumb: [Collaboration workflow, Initiate chargeback, Processing a Visa dispute, Managing disputes integrated with Visa, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Collaboration workflow, Chargeback, Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Associate dispute transaction

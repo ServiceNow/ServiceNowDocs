@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Field Service Contractor for mobile, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Track or add work order task information on a mobile device
@@ -40,15 +42,15 @@ The Activity Stream screen tracks and shows all the information related to a wor
 
 7.  Add a document, image, or comment.
 
-<table id="choicetable_pqc_s44_lvb"><thead><tr><th align="left" id="d111790e122">
+<table id="choicetable_pqc_s44_lvb"><thead><tr><th align="left" id="d115747e124">
 
 Item to be added
 
-</th><th align="left" id="d111790e125">
+</th><th align="left" id="d115747e127">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d111790e131">
+</th></tr></thead><tbody><tr><td id="d115747e133">
 
 **Attach a document**
 
@@ -58,7 +60,7 @@ Actions
 2.  Select a document to add to your work order task.
 
 
-</td></tr><tr><td id="d111790e155">
+</td></tr><tr><td id="d115747e157">
 
 **Add an image**
 
@@ -68,7 +70,7 @@ Actions
 2.  Select an image to upload.
 
 
-</td></tr><tr><td id="d111790e179">
+</td></tr><tr><td id="d115747e181">
 
 **Add a photo**
 
@@ -78,7 +80,7 @@ Actions
 2.  Capture the image to include in your work order task.
 
 
-</td></tr><tr><td id="d111790e203">
+</td></tr><tr><td id="d115747e205">
 
 **Add a comment**
 

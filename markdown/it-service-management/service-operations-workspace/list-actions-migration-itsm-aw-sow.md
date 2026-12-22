@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configure and customize the migration to SOW, Migrate from ITSM Agent Workspace to Service Operations Workspace for ITSM, Migration from ITSM Agent Workspace to Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # List actions migration from ITSM Agent Workspace to Service Operations Workspace for ITSM
@@ -18,7 +20,7 @@ Migration of the list actions from ITSM Agent Workspace to Service Operations Wo
 
 ## List declarative actions
 
-The declarative action framework integrates core UI behaviors such as client actions or server scripts into workspace forms, fields, lists, and lists without editing the code.
+The declarative action framework integrates core UI behaviors such as client actions or server scripts into workspace forms, fields, lists, and related lists without editing the code.
 
 For more information about types of declarative actions and how to create these actions, see [https://www.servicenow.com/community/next-experience-articles/introduction-to-declarative-actions/ta-p/2332003](https://www.servicenow.com/community/next-experience-articles/introduction-to-declarative-actions/ta-p/2332003) and [https://www.servicenow.com/community/developer-blog/declarative-actions-in-servicenow-the-complete-guide/ba-p/2781607](https://www.servicenow.com/community/developer-blog/declarative-actions-in-servicenow-the-complete-guide/ba-p/2781607).
 

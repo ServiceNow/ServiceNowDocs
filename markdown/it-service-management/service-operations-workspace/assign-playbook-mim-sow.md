@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuring Major Incident Management in Service Operations Workspace, Setting up Major Incident Management in Service Operations Workspace, Getting started with Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assign a playbook to Major Incident Management
@@ -43,7 +45,7 @@ Role required: admin
     -   **Available Playbooks**: List of playbooks that are available to be assigned to Major Incident Management.
 4.  On the configuration page, use one of the following options to assign a playbook to Major Incident Management.
 
-<table id="choicetable_ttg_gsk_gbc"><tbody><tr><td id="d233199e192">
+<table id="choicetable_ttg_gsk_gbc"><tbody><tr><td id="d358194e194">
 
 **Recommended playbooks**
 
@@ -57,7 +59,7 @@ You can assign and use any or both playbooks with Major Incident Management base
 
 Select **View details** to view the playbook information and then select **Assign to MIM** to assign the playbook to Major Incident Management.
 
-</td></tr><tr><td id="d233199e266">
+</td></tr><tr><td id="d358194e268">
 
 **Available playbooks**
 
@@ -65,7 +67,7 @@ Select **View details** to view the playbook information and then select **Assig
 
 Select the **Available playbooks** tab, then select **Playbook** and then select **Assign**. The selected playbook is assigned to Major Incident Management and is added to the list of assigned playbooks in the **Assigned playbook** tab.To remove a playbook from the list of playbooks in the **Assigned playbook** tab, select the playbook and then select **Remove**.
 
-</td></tr><tr><td id="d233199e299">
+</td></tr><tr><td id="d358194e301">
 
 **Create new playbook**
 

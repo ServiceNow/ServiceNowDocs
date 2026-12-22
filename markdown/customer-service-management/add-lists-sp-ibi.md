@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Administer Customer Contracts and Entitlements, Administer, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add related lists to sold products and install base items
@@ -28,15 +30,15 @@ To see the contracts, contract line items, and entitlements associated with a so
 
 1.  Add related lists to sold products and install base items.
 
-<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d121767e67">
+<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d125459e69">
 
 Add to
 
-</th><th align="left" id="d121767e70">
+</th><th align="left" id="d125459e72">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d121767e76">
+</th></tr></thead><tbody><tr><td id="d125459e78">
 
 **Sold Product**
 
@@ -46,7 +48,7 @@ Procedure
 2.  Select the sold product.
 
 
-</td></tr><tr><td id="d121767e109">
+</td></tr><tr><td id="d125459e111">
 
 **Install Base Item**
 

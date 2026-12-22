@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/release-notes/it-business-manag
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 3
+breadcrumb: [Product release notes]
 ---
 
 # Strategic Portfolio Management release notes
@@ -16,6 +16,8 @@ Strategic Portfolio Management has new and updated features in the Brazil releas
 
 -   **[Collaborative Work Management \(CWM\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/spm-cwm-rn.md)**  
 The ServiceNow® Collaborative Work Management application centralizes tasks, documentation, and planning in a single workspace so teams can manage work without switching between applications. See the following sections for release notes by version.
+-   **[Enterprise Change Governance release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/enterprise-change-governance-rn.md)**  
+The ServiceNow® Enterprise Change Governance application helps regulated organizations govern material changes by connecting Strategic Portfolio Management projects with Integrated Risk Management assessments. See the following sections for release notes by version.
 -   **[SPM Enterprise-Wide Deployment release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/enterprise-wide-deployment-rn.md)**  
 The ServiceNow® SPM Enterprise-Wide Deployment application provides data partitioning capabilities for Strategic Portfolio Management \(SPM\) tables that enable organizations to separate and control record visibility across functions such as departments and business units. See the following sections for release notes by version.
 -   **[Extended Security for Enterprise-Wide Deployment release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/extended-security-ewd-rn.md)**  
@@ -43,5 +45,5 @@ The ServiceNow® Strategic Planning application helps you accomplish end-to-end 
 -   **[Strategic Spend Tracking for PPM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/strategic-spend-tracking-for-ppm-rn.md)**  
 The ServiceNow® Strategic Spend Tracking for PPM application enables project or demand managers to evaluate the strategic value of organization’s projects and demands. See the following sections for release notes by version.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Create a criteria for a matching rule in Work scheduler, Assigning work, Work scheduler, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Matching criteria for work items in Work scheduler

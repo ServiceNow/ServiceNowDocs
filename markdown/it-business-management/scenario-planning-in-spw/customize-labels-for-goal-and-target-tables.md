@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-30"
 reading_time_minutes: 1
 breadcrumb: [Configuring goals in Strategic Planning, Configure, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize label for Goal and Target tables
@@ -30,15 +32,15 @@ When you rename the label for the Goal \[sn\_gf\_goal\] and Target \[sn\_gf\_goa
 
 2.  Customize the label name for the tables according to your requirement.
 
-<table id="choicetable_qzs_rly_zbc"><thead><tr><th align="left" id="d125752e93">
+<table id="choicetable_qzs_rly_zbc"><thead><tr><th align="left" id="d127875e95">
 
 For this table
 
-</th><th align="left" id="d125752e96">
+</th><th align="left" id="d127875e98">
 
 Perform these steps
 
-</th></tr></thead><tbody><tr><td id="d125752e102">
+</th></tr></thead><tbody><tr><td id="d127875e104">
 
 **Goal**
 
@@ -49,7 +51,7 @@ Perform these steps
 3.  Select **Update**.
 
 
-</td></tr><tr><td id="d125752e132">
+</td></tr><tr><td id="d127875e134">
 
 **Target**
 

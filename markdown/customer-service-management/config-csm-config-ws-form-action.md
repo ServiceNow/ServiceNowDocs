@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up CRM Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up a form action in CRM Workspace
@@ -36,15 +38,15 @@ To use UI actions in CRM Workspace, each UI action must have a corresponding for
 
 3.  Fill in the following fields on the Action Assignment form.
 
-<table id="choicetable_zhx_pfj_q3c"><thead><tr><th align="left" id="d196036e134">
+<table id="choicetable_zhx_pfj_q3c"><thead><tr><th align="left" id="d202146e136">
 
 Field
 
-</th><th align="left" id="d196036e137">
+</th><th align="left" id="d202146e139">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d196036e143">
+</th></tr></thead><tbody><tr><td id="d202146e145">
 
 **Action label**
 
@@ -52,7 +54,7 @@ Description
 
 The name of the action. For example, Create or Save.
 
-</td></tr><tr><td id="d196036e152">
+</td></tr><tr><td id="d202146e154">
 
 **Action name**
 
@@ -60,7 +62,7 @@ The name of the action. For example, Create or Save.
 
 This field populates automatically with the action label in all lowercase and with spaces replaced with underscores.
 
-</td></tr><tr><td id="d196036e161">
+</td></tr><tr><td id="d202146e163">
 
 **Implemented as**
 
@@ -71,7 +73,7 @@ Select one of the following:-   Server Script: Applies the action to the server 
 -   Client Script: Applies the action to the web browser as JavaScript.
 
 
-</td></tr><tr><td id="d196036e181">
+</td></tr><tr><td id="d202146e183">
 
 **Table**
 
@@ -79,7 +81,7 @@ Select one of the following:-   Server Script: Applies the action to the server 
 
 Select a table for the action button to appear on.
 
-</td></tr><tr><td id="d196036e191">
+</td></tr><tr><td id="d202146e193">
 
 **View**
 

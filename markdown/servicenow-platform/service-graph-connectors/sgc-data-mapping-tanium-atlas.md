@@ -8,7 +8,7 @@ product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: reference
 last_updated: "2026-10-06"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Tanium Atlas, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
@@ -40,23 +40,23 @@ SG-Tanium-Atlas Hardware-Software
 
 </td><td>
 
-sg\_tanium\_atlas\_hardware\_software
+SG-Tanium-Atlas Hardware-Software \[sg\_tanium\_atlas\_hardware\_software\]
 
 </td><td>
 
-[Software 1 - Computer \[cmdb\_ci\_spkg\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md) [Virtual Machine Instance 2 - Handheld Computing Device \[cmdb\_ci\_vm\_instance\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Software 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md) [Virtual Machine Instance 2 - Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Computer \[cmdb\_ci\_computer\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Computer \[cmdb\_ci\_computer\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [File System 1 - Computer \[cmdb\_ci\_file\_system\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[File System 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Disk 1 - Computer \[cmdb\_ci\_disk\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Disk 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Network Adapter \[cmdb\_ci\_network\_adapter\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Network Adapter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [IP Address 2 - Handheld Computing Device \[cmdb\_ci\_ip\_address\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[IP Address 2 - Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Handheld Computing Device \[cmdb\_ci\_handheld\_computing\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
 </td></tr><tr><td>
 
@@ -64,11 +64,11 @@ SG-Tanium-Atlas Remove Software
 
 </td><td>
 
-sn\_cmdb\_int\_util\_remove\_record
+Integration Commons Remove Record \[sn\_cmdb\_int\_util\_remove\_record\]
 
 </td><td>
 
-[Software 1 - Computer \[cmdb\_ci\_spkg\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Software 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
 </td></tr><tr><td>
 
@@ -76,23 +76,23 @@ SG-Tanium-Atlas Hardware Delta
 
 </td><td>
 
-sg\_tanium\_atlas\_hardware\_software
+SG-Tanium-Atlas Hardware-Software \[sg\_tanium\_atlas\_hardware\_software\]
 
 </td><td>
 
-[Software 1 - Computer \[cmdb\_ci\_spkg\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md) [Virtual Machine Instance 2 - Handheld Computing Device \[cmdb\_ci\_vm\_instance\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Software 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md) [Virtual Machine Instance 2 - Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Computer \[cmdb\_ci\_computer\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [File System 1 - Computer \[cmdb\_ci\_file\_system\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[File System 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Disk 1 - Computer \[cmdb\_ci\_disk\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Disk 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Network Adapter \[cmdb\_ci\_network\_adapter\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Network Adapter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [IP Address 2 - Handheld Computing Device \[cmdb\_ci\_ip\_address\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[IP Address 2 - Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Handheld Computing Device \[cmdb\_ci\_handheld\_computing\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
 </td></tr><tr><td>
 
@@ -100,23 +100,23 @@ SG-Tanium-Atlas Identity-Network
 
 </td><td>
 
-sg\_tanium\_atlas\_hardware\_software
+SG-Tanium-Atlas Hardware-Software \[sg\_tanium\_atlas\_hardware\_software\]
 
 </td><td>
 
-[Software 1 - Computer \[cmdb\_ci\_spkg\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md) [Virtual Machine Instance 2 - Handheld Computing Device \[cmdb\_ci\_vm\_instance\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Software 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md) [Virtual Machine Instance 2 - Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Computer \[cmdb\_ci\_computer\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [File System 1 - Computer \[cmdb\_ci\_file\_system\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[File System 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Disk 1 - Computer \[cmdb\_ci\_disk\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Disk 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Network Adapter \[cmdb\_ci\_network\_adapter\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Network Adapter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [IP Address 2 - Handheld Computing Device \[cmdb\_ci\_ip\_address\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[IP Address 2 - Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Handheld Computing Device \[cmdb\_ci\_handheld\_computing\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
 </td></tr><tr><td>
 
@@ -124,7 +124,7 @@ SG-Tanium-Atlas Usage
 
 </td><td>
 
-sg\_tanium\_atlas\_usage
+SG-Tanium-Atlas Usage \[sg\_tanium\_atlas\_usage\]**Note:** The SG-Tanium-Atlas Usage import schedule runs only when the SAM \(com.snc.samp\) plugin is active.
 
 </td><td>
 
@@ -136,23 +136,23 @@ SG-Tanium-Atlas Installed Applications
 
 </td><td>
 
-sg\_tanium\_atlas\_hardware\_software
+SG-Tanium-Atlas Hardware-Software \[sg\_tanium\_atlas\_hardware\_software\]
 
 </td><td>
 
-[Software 1 - Computer \[cmdb\_ci\_spkg\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md) [Virtual Machine Instance 2 - Handheld Computing Device \[cmdb\_ci\_vm\_instance\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Software 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md) [Virtual Machine Instance 2 - Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Computer \[cmdb\_ci\_computer\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [File System 1 - Computer \[cmdb\_ci\_file\_system\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[File System 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Disk 1 - Computer \[cmdb\_ci\_disk\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Disk 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Network Adapter \[cmdb\_ci\_network\_adapter\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Network Adapter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [IP Address 2 - Handheld Computing Device \[cmdb\_ci\_ip\_address\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[IP Address 2 - Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Handheld Computing Device \[cmdb\_ci\_handheld\_computing\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
 </td></tr><tr><td>
 
@@ -160,24 +160,37 @@ SG-Tanium-Atlas Additional Sensors
 
 </td><td>
 
-sg\_tanium\_atlas\_hardware\_software
+SG-Tanium-Atlas Hardware-Software \[sg\_tanium\_atlas\_hardware\_software\]
 
 </td><td>
 
-[Software 1 - Computer \[cmdb\_ci\_spkg\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md) [Virtual Machine Instance 2 - Handheld Computing Device \[cmdb\_ci\_vm\_instance\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Software 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md) [Virtual Machine Instance 2 - Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Computer \[cmdb\_ci\_computer\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [File System 1 - Computer \[cmdb\_ci\_file\_system\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[File System 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Disk 1 - Computer \[cmdb\_ci\_disk\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Disk 1 - Computer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Network Adapter \[cmdb\_ci\_network\_adapter\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Network Adapter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [IP Address 2 - Handheld Computing Device \[cmdb\_ci\_ip\_address\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[IP Address 2 - Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
- [Handheld Computing Device \[cmdb\_ci\_handheld\_computing\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
+[Handheld Computing Device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-tanium-atlas-classes.md)
 
 </td></tr></tbody>
 </table>You can use the IntegrationHub ETL app to view the data maps. See [IntegrationHub ETL](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/integration-hub-etl/integrationhub-etl.md) for more information.
+
+## Delta pull import schedules for Service Graph Connector for Tanium Atlas
+
+The initial run of the SG-Tanium-Atlas Hardware-Software scheduled import job performs a full data pull. All endpoints and any sensors that you activated are imported in the full data pull. Subsequently, the delta pull import schedules import an endpoint when a trigger sensor for the import schedule is modified.
+
+The following table lists the delta pull scheduled import jobs and the sensors that trigger each import job when modified.
+
+|Delta pull import schedule|Trigger sensors that initiate a delta pull when modified|
+|--------------------------|--------------------------------------------------------|
+|SG-Tanium-Atlas Hardware Delta|Physical Disk, CPU Details, Is Virtual, RAM, Operating System, Total Memory, Manufacturer, Model, Computer Serial Number, OS Platform, CPU Manufacturer, Custom Tags, Service Pack|
+|SG-Tanium-Atlas Identity-Network|Tanium Client IP Address, Asset Network Adapter, Domain Name, Computer Name|
+|SG-Tanium-Atlas Installed Applications|Asset Installed Applications, Asset SIU Installed Products|
+|SG-Tanium-Atlas Additional Sensors|Physical Disk, Logical Disk, Computer Serial Number, OS Platform, Asset Installed Applications, Asset SIU Installed Products, and all additional sensors that you activated|
 

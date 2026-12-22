@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [TPRM, third-party portal, upload document, manage document, vendor documents]
 breadcrumb: [Manage the third-party portal, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Upload and manage documents in the third-party portal
@@ -43,15 +45,15 @@ Third parties and engagement owners can upload and manage documents directly in 
 
 6.  When managing documents, you have the following actions available.
 
-<table id="choicetable_r3q_vkw_3hc"><thead><tr><th align="left" id="d174665e139">
+<table id="choicetable_r3q_vkw_3hc"><thead><tr><th align="left" id="d176389e141">
 
 Action
 
-</th><th align="left" id="d174665e142">
+</th><th align="left" id="d176389e144">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d174665e148">
+</th></tr></thead><tbody><tr><td id="d176389e150">
 
 **Add or edit details**
 
@@ -59,7 +61,7 @@ Description
 
 Select the **Details** tab to review and update the document details.
 
-</td></tr><tr><td id="d174665e160">
+</td></tr><tr><td id="d176389e162">
 
 **Add version**
 
@@ -67,7 +69,7 @@ Select the **Details** tab to review and update the document details.
 
 Select the **Version history** tab to review existing versions of the document.Select **Add version** upload a new version of the document.
 
-</td></tr><tr><td id="d174665e177">
+</td></tr><tr><td id="d176389e179">
 
 **Add references**
 
@@ -75,7 +77,7 @@ Select the **Version history** tab to review existing versions of the document.S
 
 Select the **References** section to review existing references. You can add or remove tasks, issues, engagements, or assessment references. For example, navigate to **Tasks** and select **Add tasks**.
 
-</td></tr><tr><td id="d174665e195">
+</td></tr><tr><td id="d176389e197">
 
 **Update permissions**
 
@@ -83,7 +85,7 @@ Select the **References** section to review existing references. You can add or 
 
 Select the **Permissions** tab to review existing permissions. The primary contact can update and remove read and write access.
 
-</td></tr><tr><td id="d174665e208">
+</td></tr><tr><td id="d176389e210">
 
 **Download latest attachment**
 
@@ -91,7 +93,7 @@ Select the **Permissions** tab to review existing permissions. The primary conta
 
 Select **Download latest attachment** to download the latest version of the document. This option isn’t available for documents provided as a URL.
 
-</td></tr><tr><td id="d174665e220">
+</td></tr><tr><td id="d176389e222">
 
 **Save**
 

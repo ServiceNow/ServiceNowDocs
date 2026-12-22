@@ -34,3 +34,5 @@ Role required: admin
 
 The new editor group appears beside or below the original. Each group maintains its own tab list and scroll position, and there's no limit on the number of splits.
 
+**Parent Topic:**[Code editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/code-editor.md)
+

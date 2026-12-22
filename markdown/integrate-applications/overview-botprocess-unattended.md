@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Monitor, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Using the Overview tab to view the bot processes in RPA Hub

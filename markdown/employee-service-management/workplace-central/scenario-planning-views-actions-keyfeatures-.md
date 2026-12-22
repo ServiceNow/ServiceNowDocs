@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 25
 breadcrumb: [Reference, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Scenario and Building - Views, states, settings, and key features
@@ -342,4 +344,10 @@ After the scenario is deployed, a workplace case is created for every change. Af
 [Neighborhood User Assignment Rule form]()
 
 [User Workplace Profile form]()
+
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
+[Resolving custom variant issues in Workplace Central]()
 

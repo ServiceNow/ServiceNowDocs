@@ -8,8 +8,10 @@ product: ServiceNow Studio Classic
 classification: servicenow-studio-classic
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 2
 breadcrumb: [Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # ServiceNow Studio
@@ -107,25 +109,9 @@ Use these ServiceNow resources to find helpful information about app development
 
     [The fastest way to learn Build Agent prompting? Ask Build Agent.](https://www.servicenow.com/community/now-assist-for-creator-articles/the-fastest-way-to-learn-build-agent-prompting-ask-build-agent/ta-p/3533544)
 
--   **\[Omitted image "bus-video-play.svg"\] Alt text: Video**
-
-    Watch [App Engine Academy: Platform capabilities and data modeling for custom applications](https://www.youtube.com/watch?v=Y3MClPNjBzI).
-
--   **\[Omitted image "bus-video-play.svg"\] Alt text: Video**
-
-    Watch [App Engine Academy: Using ServiceNow Studio for Multi-Level Table Inheritance](https://www.youtube.com/watch?v=ZOz5a-Dvi5Y).
-
 -   **\[Omitted image "dcx-icon-community.svg"\]ServiceNow Community**
 
     Find [Instance help for your personal developer instance \(PDI\)](https://www.servicenow.com/community/instance-help/ct-p/instance-help)
-
--   **\[Omitted image "bus-video-play.svg"\] Alt text: Video**
-
-    Watch [App Engine Academy \#1: Custom App Development Best Practices](https://www.youtube.com/watch?v=--nkVtilSEY)
-
--   **Customer Admin Support**
-
-    Contact your company's Customer Admin to unlock or add user accounts, perform restores or zBoots, and more.
 
 -   **Known Error Portal**
 

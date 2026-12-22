@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Oracle OCI, Oracle service account]
 breadcrumb: [Set up Oracle Cloud infrastructure \(OCI\) service accounts, Set up a cloud service account, Access to cloud environments for ITOM products, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create OCI service accounts
@@ -23,13 +25,13 @@ Retrieve the Compartment ID from **Identity &amp; Security** &gt; **Compartments
 
 For GovCloud accounts, confirm that Discovery and Service Mapping Patterns is using at least version 1.29.0.
 
-For UK Sovereign Cloud accounts, confirm that Discovery and Service Mapping Patterns is using at least version 1.35.1.
+For UK Sovereign Cloud accounts, confirm that Discovery and Service Mapping Patterns is using at least version 1.35.2.
 
 Role required: discovery\_admin
 
 ## Procedure
 
-1.  In the navigation filter, enter `cmdb_ci_cloud_service_account.list`.
+1.  Select **All** and then enter `cmdb_ci_cloud_service_account.list` in the filter.
 
 2.  Select **New**.
 

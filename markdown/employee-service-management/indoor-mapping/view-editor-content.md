@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Edit with view editor, Manage map objects and data, Indoor Mapping, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View editor content

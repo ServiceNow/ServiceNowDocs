@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Incident Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an incident in Service Operations Workspace
@@ -24,15 +26,15 @@ Role required: itil or admin
 
 1.  Perform one of the following actions to start creating an incident.
 
-<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d430821e56">
+<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d241058e58">
 
 Option
 
-</th><th align="left" id="d430821e59">
+</th><th align="left" id="d241058e61">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d430821e65">
+</th></tr></thead><tbody><tr><td id="d241058e67">
 
 **From the List menu**
 
@@ -43,7 +45,7 @@ Description
 3.  Select **New Incident**.
 
 
-</td></tr><tr><td id="d430821e102">
+</td></tr><tr><td id="d241058e104">
 
 **From an incident list**
 
@@ -61,7 +63,7 @@ Description
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d430821e142">
+</td></tr><tr><td id="d241058e144">
 
 **From an interaction**
 

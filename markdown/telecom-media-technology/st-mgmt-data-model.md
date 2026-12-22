@@ -224,7 +224,7 @@ Test Group Run
 
 </td><td>
 
-One run of a service test group against a product instance. Holds the schedule, the state of the run, and the diagnostic task the run belongs to.
+One run of a service test group against a product instance. Holds the schedule, the state, and result of the run, and the diagnostic task the run belongs to.
 
 </td></tr><tr><td>
 

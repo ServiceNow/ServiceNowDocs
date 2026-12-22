@@ -22,6 +22,8 @@ Role required: auth\_factors\_admin
 
 **Note:**
 
+You set one input type for each factor. Callers can't switch between keypad and voice at run time.
+
 -   For KBA, voice input is configured per question. For more information, see [Create KBA questions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/authentication/create-knowledge-based-questions.md)
 -   For all other numeric factors — Authenticator App \(TOTP\), Email OTP, SMS OTP, and Soft PIN, use the following procedure.
 
@@ -95,9 +97,7 @@ Input Format Description
 
 </td><td>
 
-Set **Input Type** to Text \(keypad\) or Voice for each factor. Callers can't switch input type at run time.
-
- This field appears only when **Input Type** is set to **Voice**. Expected format of the spoken response.
+This field appears only when **Input Type** is set to **Voice**. Expected format of the spoken response.
 
  Preset by the platform for each factor.
 

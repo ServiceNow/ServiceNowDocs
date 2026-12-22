@@ -20,6 +20,8 @@ The property **glide.report.report\_view.read\_acl**, when set to **enforce**, e
 
 Ensure the property **glide.report.report\_view.read\_acl** is set to **enforce**.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_hhv_dvg_1xb"><thead><tr><th>

@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [TISC integration within SIR Workspace, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Working with TISC Context
@@ -18,7 +22,7 @@ TISC context facilitates viewing threat intelligence data such as observables wi
 
 This helps security analysts to detect, investigate, and respond to security incidents more effectively from the workspace.
 
-TISC Context in Security Incident Response workspace allows the security analysts to add security incidents or observables to TISC Case\(s\) directly from the workspace, also view the enrichment results, and view observables related information which are related threat actors, attack patterns, campaigns, and so on.
+TISC Context in Security Incident Response workspace allows the security analysts to add security incidents or observables to TISC Case\(s\) directly from the workspace. They can also view the enrichment results, and view observables related information which are related threat actors, attack patterns, campaigns, and so on.
 
 Using this section, you can do the following:
 

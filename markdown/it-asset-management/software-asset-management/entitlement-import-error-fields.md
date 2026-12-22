@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Software Asset Management references, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Entitlement import error fields
@@ -188,46 +190,12 @@ Contract number for the entitlement.
 
 ## Financial related list
 
-<table id="table_ssn_cjm_43b"><thead><tr><th>
+|Field|Description|
+|-----|-----------|
+|Vendor|Company that the asset was purchased from.|
+|Unit cost|Unit cost of the software.|
+|GL account|General ledger account number associated with the asset.|
+|Cost center|Cost center financially responsible for the asset.|
 
-Field
-
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-Vendor
-
-</td><td>
-
-Company that the asset was purchased from.
-
-</td></tr><tr><td>
-
-Unit cost
-
-</td><td>
-
-Unit cost of the software. **Note:** Required for total cost and savings calculations on the [Software Asset Management dashboard.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/c_SAMDashboard.md)
-
-</td></tr><tr><td>
-
-GL account
-
-</td><td>
-
-General ledger account number associated with the asset.
-
-</td></tr><tr><td>
-
-Cost center
-
-</td><td>
-
-Cost center financially responsible for the asset.
-
-</td></tr></tbody>
-</table>**Parent Topic:**[Software Asset Management references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/references.md)
+**Parent Topic:**[Software Asset Management references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/references.md)
 

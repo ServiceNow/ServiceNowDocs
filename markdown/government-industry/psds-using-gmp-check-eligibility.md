@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-03-18"
 reading_time_minutes: 1
-breadcrumb: [Screen a grant application, Grants Management Proposal Playbook, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Screen a grant application, Grants Management Proposal Playbook, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Check eligibility of an applicant

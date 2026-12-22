@@ -1,6 +1,6 @@
 ---
 title: Service Operations Workspace for ITSM glossary
-description: The glossary defines the terms and concepts used in Service Operations Workspace for ITSM.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.Glossary terms are grouped alphabetically.
+description: The glossary defines the terms and concepts used in Service Operations Workspace for ITSM.SOW glossary terms that start with the letter A.SOW glossary terms that start with the letter C.SOW glossary terms that start with the letter E.SOW glossary terms that start with the letter I.SOW glossary terms that start with the letter K.SOW glossary terms that start with the letter M.SOW glossary terms that start with the letter P.SOW glossary terms that start with the letter R.SOW glossary terms that start with the letter S.SOW glossary terms that start with the letter T.SOW glossary terms that start with the letter U.SOW glossary terms that start with the letter Z.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/glossary-landing-sow-itsm.html
 release: brazil
@@ -8,9 +8,85 @@ product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: concept
 last_updated: "2026-10-21"
-reading_time_minutes: 4
+reading_time_minutes: 5
 keywords: [glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms]
 breadcrumb: [Service Operations Workspace for ITSM reference, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Operations Workspace for ITSM glossary
@@ -32,7 +108,7 @@ The glossary defines the terms and concepts used in Service Operations Workspace
 
 ## A
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter A.
 
 ### Agent
 
@@ -46,7 +122,7 @@ An adapter that collects CI metrics data for the Investigation tab in Service Op
 
 ## C
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter C.
 
 ### CI Action Framework
 
@@ -62,7 +138,7 @@ In Recommended Actions for ITSM in Service Operations Workspace, a setting that 
 
 ## E
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter E.
 
 ### Entity View Action Mapper
 
@@ -72,7 +148,7 @@ A definition in Service Operations Workspace in which you define a data source t
 
 ## I
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter I.
 
 ### Interaction Controls Component
 
@@ -82,7 +158,7 @@ A component in Service Operations Workspace that enables Contact Center as a Ser
 
 ## K
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter K.
 
 ### Knowledge Feedback Task
 
@@ -92,7 +168,7 @@ A record that is created when an agent selects Report Knowledge Gap in Service O
 
 ## M
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter M.
 
 ### Microsoft Endpoint Configuration Manager
 
@@ -108,7 +184,7 @@ A component in Service Operations Workspace that batch processes multiple record
 
 ## P
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter P.
 
 ### post incident report
 
@@ -122,7 +198,7 @@ An individual ticket, either an incident or a catalog task, that is linked to a 
 
 ## R
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter R.
 
 ### recommendation
 
@@ -146,7 +222,7 @@ In Recommended Actions for ITSM in Service Operations Workspace, a set of condit
 
 ## S
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter S.
 
 ### service desk group
 
@@ -168,7 +244,7 @@ The basic format in which records appear in Service Operations Workspace, with c
 
 ## T
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter T.
 
 ### Tier 1 agent
 
@@ -180,7 +256,7 @@ An agent who does not belong to a service desk group and handles complex or esca
 
 ## U
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter U.
 
 ### universal request
 
@@ -188,7 +264,7 @@ A parent record in Service Operations Workspace that consolidates related primar
 
 ## Z
 
-Glossary terms are grouped alphabetically.
+SOW glossary terms that start with the letter Z.
 
 ### Zero Touch Service Desk
 

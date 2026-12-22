@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
+keywords: [target, global target, personal target, KPI details]
 breadcrumb: [Targets and thresholds, KPI Details, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a target in KPI Details

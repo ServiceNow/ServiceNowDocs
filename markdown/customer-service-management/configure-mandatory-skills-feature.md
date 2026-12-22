@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Mandatory skills, Configure Skills Management, Configure case routing and assignment, Route and assign cases, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring mandatory skills

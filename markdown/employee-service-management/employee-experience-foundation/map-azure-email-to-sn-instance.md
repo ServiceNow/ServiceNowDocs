@@ -8,7 +8,7 @@ product: Employee Experience Foundation
 classification: employee-experience-foundation
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Configure Notify connector, Microsoft Teams integration for Agent Experience, Configure, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
 ---
 
@@ -34,7 +34,7 @@ If your email field on the sys\_user table in your ServiceNow® instance does no
 
     3.  Select a user.
 
-    4.  Right-click on the form header and select **Configure** &gt; **Form Layout**.
+    4.  Open the context menu for the form header and select **Configure** &gt; **Form Layout**.
 
     5.  In the Create new field section, fill in the fields.
 
@@ -89,7 +89,7 @@ Select a field length. This field is visible only for certain field types.
 
         You need to configure the newly created field value as the default field for initiating chats with the employee in Microsoft Teams.
 
-    9.  Right-click on the field and select **Show &lt;value of the field name&gt;**.
+    9.  Open the context menu for the field and select **Show &lt;value of the field name&gt;**.
 
         \[Omitted image "show-field-name.png"\] Alt text: Show field name
 
@@ -97,7 +97,7 @@ Select a field length. This field is visible only for certain field types.
 
         \[Omitted image "field-name2.png"\] Alt text: Field name
 
-    10. Right-click on the **Field** and copy the value.
+    10. Open the context menu for the **Field** and copy the value.
 
 2.  Change the email field value.
 

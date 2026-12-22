@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-11-12"
 reading_time_minutes: 3
-breadcrumb: [Scan Engine integrations, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Scan Engine integrations, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Configure other integration options

@@ -97,7 +97,7 @@ Result consistency
 
 </td><td>
 
-Consistent and repeatable — steps execute in the same order every time
+Consistent and repeatable, steps execute in the same order every time
 
 </td><td>
 

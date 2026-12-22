@@ -9,6 +9,9 @@ last_updated: "2026-10-05"
 reading_time_minutes: 3
 keywords: [adhoc case creation, in-store issue, create work item for store, task creation, case management]
 breadcrumb: [Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quick case and task creation for in-store issues

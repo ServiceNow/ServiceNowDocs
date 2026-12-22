@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # SAP S4 HANA IDoc Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-SAP S4 HANA IDoc spoke v1.2.0 is the latest version. For version history of the spoke, see [SAP S4 HANA IDoc spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-s4-hana-idoc.html).
+SAP S4 HANA IDoc spoke v1.2.2 is the latest version. For version history of the spoke, see [SAP S4 HANA IDoc spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-s4-hana-idoc.html).
 
 ## Supported versions
 
@@ -39,7 +41,7 @@ This spoke was built for SAP S4 HANA IDoc 2023.
     -   `sapidoc3.jar` and `sapjco3.jar`.
     -   `libsapjco3.so`: If your MID Server is installed on a Linux machine, obtain this file.
     -   `sapjco3.dll`: If your MID Server is installed on a Windows machine, obtain this file.
-    A JAR file, `sapConnector-1.0.1.jar` is available along with the spoke to provide a custom interface between SAP S4 HANA IDoc account and ServiceNow instance. The JAR file is installed as part of the spoke in your ServiceNow instance.
+    A JAR file, `sapConnectorHANAIDOC1.2.1.jar` is available along with the spoke to provide a custom interface between SAP S4 HANA IDoc account and ServiceNow instance. The JAR file is installed as part of the spoke in your ServiceNow instance.
 
 -   Copy and record the client value of the target host where the SAP S4 HANA IDoc server is installed.
 -   To retrieve information for authorization purposes, use the Execute RFC spoke action in the [SAP S4 HANA RFC Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/sap-s4hanarfc-spoke.md).

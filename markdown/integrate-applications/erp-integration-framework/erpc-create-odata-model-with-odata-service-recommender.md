@@ -7,10 +7,12 @@ release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: task
-last_updated: "2026-11-03"
-reading_time_minutes: 3
+last_updated: "2026-12-04"
+reading_time_minutes: 4
 keywords: [erp, zero, copy, connector, sap, odata, service, endpoint, model, ai, ai agent, otto, recommender]
 breadcrumb: [ERP models, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an OData data model with the OData Service Recommender AI agent
@@ -24,6 +26,8 @@ Role required: sn\_erp\_integration.erp\_admin
 The ServiceNow Otto for Zero Copy Connector and Knowledge Graph plugins are installed. For more information, see [Requirements for using AI in Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prereqs-for-ai.md).
 
 ServiceNow Otto is set up for AI agents. For more information, see [Prepare ServiceNow Otto for agentic workflows and AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prepare-otto-for-erp-agentic-workflows.md).
+
+The OData Service Recommender AI agent is activated. It's inactive by default. For more information, see [Prepare ServiceNow Otto for agentic workflows and AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prepare-otto-for-erp-agentic-workflows.md).
 
 ## About this task
 

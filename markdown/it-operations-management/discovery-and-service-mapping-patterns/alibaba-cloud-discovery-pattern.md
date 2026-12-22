@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Alibaba Cloud, Alibaba Cloud discovery, Alibaba Cloud patterns]
 breadcrumb: [Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Alibaba Cloud discovery using patterns

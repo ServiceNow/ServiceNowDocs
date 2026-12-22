@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Explore, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # ServiceNow Studio quick start
@@ -23,7 +25,7 @@ Complete these tasks to learn the core workflows in ServiceNow Studio. For a ste
 |Task|Description|
 |----|-----------|
 |[ServiceNow Studio for ServiceNow IDE developers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/qs-sn-studio-for-ide-developers.md)|Learn about ServiceNow IDE features and capabilities in ServiceNow Studio.|
-|[Getting started with Build Agent in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/qs-get-started-with-build-agent.md)|Learn how to start building apps using a conversational interaction with Build Agent.|
+|[Getting started with Build Agent in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/qs-get-started-with-build-agent.md)|Learn how to start building apps by chatting with Build Agent.|
 |[Personalizing the ServiceNow Studio homepage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/qs-personalizing-sn-studio-homepage.md)|Update the theme and development style used in ServiceNow Studio.|
 |[Find an app or app file using Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/qs-find-app-app-file-using-search.md)|Search from any page in ServiceNow Studio to find and open metadata records quickly.|
 |[Find an app or app file using the Navigator panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/qs-find-app-app-file-using-navigator-panel.md)|Browse the Navigator panel taxonomy to locate files and metadata records by type.|

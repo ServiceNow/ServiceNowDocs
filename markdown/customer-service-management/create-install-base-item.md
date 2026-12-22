@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/create-install-base-item.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 6
 breadcrumb: [Install base items, Configure install base, Configure product data, Product data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an install base item
@@ -146,7 +148,7 @@ Household
 
 </td><td>
 
-Household that is associated with the install base item.**Note:** This field is available only when the Customer Household Data Model \(com.snc.household\) plugin is installed.
+Household that is associated with the install base item.**Note:** This field is available only when the CRM Household Entities \(com.snc.household\) application is installed. For more information, see [Install CRM Household Entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-customer-service-household.md).
 
 </td></tr><tr><td>
 

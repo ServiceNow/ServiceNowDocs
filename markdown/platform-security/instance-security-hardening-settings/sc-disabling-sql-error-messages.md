@@ -22,22 +22,6 @@ Ensure that the **glide.db.loguser** system property is set to **false**.
 
 ## More information
 
-|Attribute|Description|
-|---------|-----------|
-|Property name|**glide.db.loguser**|
-|Configuration type|System Properties \(/sys\_properties\_list.do\)|
-|Category|[Error handling and logging](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-error-handling-logging.md)|
-|Purpose|To disable SQL error messages from displaying within the browser.|
-|Type|Boolean|
-|Recommended value|false|
-|Default value|false|
-|Fallback value|true|
-|Security risk rating|3.1|
-|Functional impact|This remediation disables rendering of SQL error messages. There is no impact to any functionality.|
-|Security risk|\(Medium\) No sensitive SQL information that could help an attacker should appear as a part of error message on a web page.|
-
-## More information
-
 <table id="table_ajc_b43_3kb"><thead><tr><th>
 
 Attribute
@@ -48,7 +32,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-Configuration name
+Property name
 
 </td><td>
 
@@ -64,7 +48,15 @@ System Properties \(/sys\_properties\_list.do\)
 
 </td></tr><tr><td>
 
-Data type
+Category
+
+</td><td>
+
+[Error handling and logging](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-error-handling-logging.md)
+
+</td></tr><tr><td>
+
+Type
 
 </td><td>
 
@@ -84,7 +76,7 @@ Default value
 
 </td><td>
 
-&lt;none&gt;
+false
 
 </td></tr><tr><td>
 
@@ -96,21 +88,13 @@ true
 
 </td></tr><tr><td>
 
-Category
-
-</td><td>
-
-[Error handling and logging](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-error-handling-logging.md)
-
-</td></tr><tr><td>
-
 Security risk
 
 </td><td>
 
 -   Severity score: 3.1
 -   CVSS rating: Low
--   Security risk details: Messages can include stack traces and database structure details, which attackers can leverage to craft targeted SQL injection attacks if other vulnerabilities exist. Exposing internal error information increases the risk of exploitation.
+-   Security risk details: Messages can include stack traces and database structure details, which attackers can use to craft targeted SQL injection attacks if other vulnerabilities exist. Exposing internal error information increases the risk of exploitation.
 
 </td></tr><tr><td>
 
@@ -118,15 +102,7 @@ Functional impact
 
 </td><td>
 
-None
-
-</td></tr><tr><td>
-
-Dependencies and prerequisites
-
-</td><td>
-
-None
+This remediation disables rendering of SQL error messages. There is no impact to any functionality.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Error handling and logging](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-error-handling-logging.md)

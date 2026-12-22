@@ -9,7 +9,10 @@ classification: software-asset-management
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [SAP publisher optimizations, SAP license optimization, publisher optimizations, software asset analytics, optimization and savings, inactive SAP users, named user optimization, SAP engines, SAP Digital Access, HANA database usage, SAP S/4HANA cloud usage, SAP system users, SAM Workspace]
 breadcrumb: [Software Asset Management references, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Publisher optimizations for SAP
@@ -17,6 +20,8 @@ breadcrumb: [Software Asset Management references, Software Asset Management, IT
 Identify cost-saving opportunities for SAP licenses by reviewing usage data across users, engines, digital access, and cloud consumption.
 
 To view publisher optimizations for SAP, navigate to **SAM Workspace** &gt; **Software asset analytics** &gt; **Optimization and savings** and then select **SAP** from the **Publisher** drop-down list.
+
+**Important:** To view recommended licensing optimizations for SAP, you must activate the Software Asset Management Professional for SAP plugin \(com.sn\_samp\_sap\) on your ServiceNow instance.
 
 <table id="table_a3c_hst_2xb"><thead><tr><th>
 
@@ -36,11 +41,11 @@ Inactive users
 
 </td><td>
 
-SAP System Users\[samp\_sap\_system\_user​\]
+SAP System Users\[samp\_sap\_system\_user\]
 
 </td><td>
 
-SAP system users who last logged in over 90 days ago​.
+SAP system users who last logged in over 90 days ago.
 
 </td></tr><tr><td>
 
@@ -52,7 +57,7 @@ SAP System Users\[samp\_sap\_system\_user\]
 
 </td><td>
 
-SAP system users without a named user assignment​.
+SAP system users without a named user assignment.
 
 </td></tr><tr><td>
 

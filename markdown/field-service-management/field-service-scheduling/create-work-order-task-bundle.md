@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Bundling WOTs, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a work order task bundle
@@ -27,7 +29,7 @@ When bundling tasks, note the following restrictions:
 -   Tasks must be in the Pending Dispatch state to be added to a bundle.
 -   Bundles can't be added to another bundle.
 -   You can't add work order tasks that have dependencies or need a crew.
--   You can’t bundle tasks that have access hours, but you can add access hours to a bundle and its subtasks after you create it.
+-   Task bundles and their subtasks don't support access hours.
 -   Vendor tasks can't be added to a bundle.
 -   You can't create a sibling of a bundle that is in a bundle or create a sibling of a task that is in a bundle.
 -   Tasks can't be schedule locked.

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use for consumers, Service Exchange for Consumers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Reestablish connection after a clone for a consumer
@@ -24,7 +26,7 @@ The clone must be completed. For more information on cloning, see [Instance Clon
 
 ## About this task
 
-After you clone your Service Exchange, the inbound and outbound connections move to an error or down state. You must reestablish the connection between provider and consumer target instances to promote proper functionality.
+After you clone an instance, Service Exchange disables the remote systems and sets the process sync definitions to inactive. The inbound and outbound connections move to an error or down state until you reactivate them. Reestablish the connection between the provider and consumer instances to resume data sync.
 
 ## Procedure
 
@@ -54,5 +56,5 @@ After you clone your Service Exchange, the inbound and outbound connections move
 
 [Reestablish connection after a clone for a provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-cloning-instances.md)
 
-[List of preservers and exclusions tables for cloning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-cloning.md)
+[Cloning instances with Service Exchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-cloning.md)
 

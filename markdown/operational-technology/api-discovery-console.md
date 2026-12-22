@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/operational-technology/api-discovery-console.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Settings page, Use the Console pages, Discovery Console for OT, Operational Technology Native Discovery components, Operational Technology Discovery, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Discovery Console for OT API

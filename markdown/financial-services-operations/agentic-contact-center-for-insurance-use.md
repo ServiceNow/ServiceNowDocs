@@ -8,7 +8,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [use]
-breadcrumb: [Agentic Contact Center for Insurance, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use Agentic Contact Center for Insurance

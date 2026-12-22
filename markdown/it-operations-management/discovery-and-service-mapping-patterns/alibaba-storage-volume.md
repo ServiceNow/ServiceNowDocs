@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Alibaba, Storage Volume]
 breadcrumb: [Alibaba Cloud discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Alibaba Cloud storage volume pattern-based discovery
@@ -90,16 +92,19 @@ Operational status \[operational\_status\]
 Operational status of the disk. Default value is Operational.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-Discovery creates these relationships to support the Alibaba Cloud storage volume discovery.
+Discovery creates these relationships and references to support the Alibaba Cloud storage volume discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Storage Volume \[cmdb\_ci\_storage\_volume\]|Hosted on::Hosts|Alibaba Datacenter \[cmdb\_ci\_alibaba\_datacenter\]|
 |Availability Zone \[cmdb\_ci\_availability\_zone\]|Contains::Contained by|Storage Volume \[cmdb\_ci\_storage\_volume\]|
 |Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Uses::Used by|Storage Volume \[cmdb\_ci\_storage\_volume\]|
-|Key Value \[cmdb\_key\_value\]|References|Storage Volume \[cmdb\_ci\_storage\_volume\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Storage Volume \[cmdb\_ci\_storage\_volume\]|
 
 ## Tag discovery
 

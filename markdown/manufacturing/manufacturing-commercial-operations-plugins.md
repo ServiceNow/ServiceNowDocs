@@ -1,20 +1,22 @@
 ---
 title: Plugins installed with Manufacturing Commercial Operations
-description: With the ServiceNow Manufacturing Commercial Operations main plugin, you can install all the dependent plugins that a customer is entitled to with Manufacturing Commercial Operations.
+description: Install each Manufacturing Commercial Operations application that you're entitled to, in the order listed. Each application installs its own supporting plugins, but not the other MCO applications.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/manufacturing/manufacturing-commercial-operations-plugins.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-01"
+reading_time_minutes: 3
 breadcrumb: [Configure, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Plugins installed with Manufacturing Commercial Operations
 
-With the ServiceNow® Manufacturing Commercial Operations main plugin, you can install all the dependent plugins that a customer is entitled to with Manufacturing Commercial Operations.
+Install each Manufacturing Commercial Operations application that you're entitled to, in the order listed. Each application installs its own supporting plugins, but not the other MCO applications.
 
-Install the Manufacturing Commercial Operations applications in the following order. All required supporting components are included and install automatically with each application.
+Install the Manufacturing Commercial Operations applications in the following order. Each application automatically installs its required supporting components, but it doesn't install the other MCO applications. Install every application that you plan to use, including the applications that ServiceNow Otto skills depend on.
 
 <table id="table_z2l_q52_s2c"><thead><tr><th>
 
@@ -190,11 +192,11 @@ Manufacturing Gen AI
 
 </td><td>
 
-Now Assist for Manufacturing Commercial Operations \(MCO\)\[sn\_mfg\_gen\_ai\]
+ServiceNow Otto for Manufacturing Commercial Operations \(MCO\)\[sn\_mfg\_gen\_ai\]
 
 </td><td>
 
-Now Assist for Manufacturing Commercial Operations \(MCO\) brings ServiceNow's agentic AI capabilities to purpose-built manufacturing workflows.
+Now Assist for Manufacturing Commercial Operations \(MCO\) brings ServiceNow's agentic AI capabilities to purpose-built manufacturing workflows. Skills are available only for the MCO applications that are installed. For the plugin that each skill requires, see [ServiceNow Otto skills for Manufacturing Commercial Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-otto-skills.md).
 
 </td></tr></tbody>
 </table>## Extended setup
@@ -219,9 +221,9 @@ Customer Service Management
 
 </td><td>
 
--   
--   
--   
+-   [Create an internal organization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/create-internal-business-location.md)
+-   [Add staff members to an internal organization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/add-user-internal-bus-location.md)
+-   [Assign responsibilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-assign-responsibilities.md)
 
 </td><td>
 

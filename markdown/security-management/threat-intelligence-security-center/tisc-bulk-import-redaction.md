@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [bulk import, redaction categories, redaction values]
 breadcrumb: [Working on the Redaction Library, Exploring Outbound Intel Sharing, Configuring Threat Intelligence External Sharing, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Bulk Import of Redaction Categories and Values

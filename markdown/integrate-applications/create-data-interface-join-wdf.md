@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Managing data interfaces, Data Products, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a data interface using JOIN
@@ -16,7 +18,7 @@ Create a governed data interface that combines rows from two or more source tabl
 
 ## Before you begin
 
-Role required: data\_product\_admin, delegated\_developer, df\_data\_steward, and delegatedadmin \(scope admin\)
+Role required: data\_interface\_author, delegated\_developer, and delegatedadmin \(scope admin\)
 
 ## Procedure
 

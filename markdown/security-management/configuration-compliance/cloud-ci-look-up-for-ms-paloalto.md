@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Reference, Configuration Compliance, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # CI lookup rules for Microsoft Defender for Cloud Integration for Security Operations and Palo Alto Prisma Cloud

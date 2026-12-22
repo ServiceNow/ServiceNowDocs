@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up, Create a similar records prediction model, Manage, Task Intelligence for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assess the similarity model
@@ -40,15 +42,15 @@ The model has flexible options. Based on the sensitivity and requirements of eac
 
 3.  Choose one of the following options from the **Prediction preference** drop-down list for each field.
 
-<table id="choicetable_lzr_gyr_zyb"><thead><tr><th align="left" id="d414326e112">
+<table id="choicetable_lzr_gyr_zyb"><thead><tr><th align="left" id="d232118e114">
 
 Options
 
-</th><th align="left" id="d414326e115">
+</th><th align="left" id="d232118e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d414326e121">
+</th></tr></thead><tbody><tr><td id="d232118e123">
 
 **Recommendations**
 
@@ -56,7 +58,7 @@ Description
 
 hows the top recommendations based on the similarity patterns. Agents can choose to accept or reject the recommendation. You can configure the number of recommended values using Advanced Recommended actions for ITSM. For more information, see [Recommended Actions for ITSM in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/recommended-actions-for-itsm-in-service-operations-workspace.md).
 
-</td></tr><tr><td id="d414326e146">
+</td></tr><tr><td id="d232118e148">
 
 **Turn off predictions**
 
@@ -64,7 +66,7 @@ hows the top recommendations based on the similarity patterns. Agents can choose
 
 Stops the model from performing any predictions.
 
-</td></tr><tr><td id="d414326e155">
+</td></tr><tr><td id="d232118e157">
 
 **Monitor only**
 

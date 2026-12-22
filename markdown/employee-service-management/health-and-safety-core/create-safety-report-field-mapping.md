@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure, Health and Safety Core, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a safety report field mapping for generating reports
@@ -55,15 +57,15 @@ The report field mapping enables you to do the following:
 
     **Tip:** In the PDF preview, select a fillable field to highlight the corresponding field in the Field Mappings list. Alternatively, select a field in the Field Mappings list and it’s highlighted on the PDF preview.
 
-<table id="choicetable_u34_hz2_2bc"><thead><tr><th align="left" id="d72268e215">
+<table id="choicetable_u34_hz2_2bc"><thead><tr><th align="left" id="d73219e217">
 
 Option
 
-</th><th align="left" id="d72268e218">
+</th><th align="left" id="d73219e220">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d72268e224">
+</th></tr></thead><tbody><tr><td id="d73219e226">
 
 **Using the Health and Safety field list**
 
@@ -73,7 +75,7 @@ In the list available with each field name, select a Health and Safety field to 
 
 However, dot-walk fields are also available to select from the field mapping list to map further reference fields. For information on dot-walking, see [Dot-walking to data in related tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_DotWalking.md).
 
-</td></tr><tr><td id="d72268e250">
+</td></tr><tr><td id="d73219e252">
 
 **Using a custom script**
 

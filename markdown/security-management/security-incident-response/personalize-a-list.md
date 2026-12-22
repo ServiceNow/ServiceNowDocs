@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [List view in SIR Workspace, Explore, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Personalize a list
@@ -32,7 +36,7 @@ Role required: sn\_si.analyst
 
     \[Omitted image "create-new-list.png"\] Alt text: New List view: Creating a new list from My Lists view.
 
-    Security analysts can create either another version of an existing list or an entirely a new customized list.
+    Security analysts can create either another version of an existing list or an entirely new customized list.
 
 5.  **To create from an existing list view:**
 

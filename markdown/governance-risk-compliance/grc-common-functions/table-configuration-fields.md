@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Add the layout, state model, and playbook to a workflow, Issue workflows, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Table configuration fields

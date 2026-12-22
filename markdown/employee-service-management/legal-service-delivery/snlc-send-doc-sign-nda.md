@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Work on NDA legal requests, Non-disclosure agreement requests, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Send a non-disclosure agreement document for signature
@@ -26,15 +28,15 @@ Role required: sn\_cm\_core.contract\_user and sn\_lg\_ops.legal\_user
 
 1.  Open a legal request.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d707677e72">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d723727e74">
 
 Method
 
-</th><th align="left" id="d707677e75">
+</th><th align="left" id="d723727e77">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d707677e81">
+</th></tr></thead><tbody><tr><td id="d723727e83">
 
 **__Employee Center__**
 
@@ -45,7 +47,7 @@ Actions
 3.  Open your submitted non-disclosure agreement request.
 
 
-</td></tr><tr><td id="d707677e115">
+</td></tr><tr><td id="d723727e117">
 
 **__Legal Service Portal__**
 

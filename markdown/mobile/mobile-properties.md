@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Mobile properties
@@ -95,6 +97,8 @@ Configure whether voice to form is turned on or off for your mobile instance.
 Configure the `ottoOnboardingModalEnabled` mobile property to turn the Otto onboarding modal on or off in the ServiceNow mobile app.
 -   **[Enable mobile header color](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/enable-mobile-header-color.md)**  
 Configure the **EnableMobileHeaderColor** property so that the header of native mobile screens displays a background color in the ServiceNow mobile apps.
+-   **[Show email sheet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/show-email-sheet.md)**  
+Set the ShowEmailSheet mobile property to change the default behavior for smart buttons that are configured to send email.
 
 **Parent Topic:**[Considerations before implementation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/imp-considerations.md)
 

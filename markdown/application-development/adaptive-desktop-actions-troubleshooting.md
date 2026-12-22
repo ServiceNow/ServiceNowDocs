@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/adaptiv
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [Example 4: Adaptive desktop action for desktop and web, Execute desktop actions, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
@@ -141,5 +141,4 @@ The system may use alternate approaches to interact with specific files that dif
 -   After the task is complete, close any alternate applications the AI agent may have opened.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Execute adaptive desktop actions for desktop and web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/use_ai_desktop_actions_adaptive.md)
-
+</table>

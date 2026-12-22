@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use, Task Mining, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Categorize workstation activities to simplify analysis
@@ -18,9 +20,16 @@ Organize and add context to your data by grouping similar workstation activities
 
 ## Before you begin
 
+Role required: sn\_tm\_core.power\_user, sn\_tm\_core.admin
+
 Begin categorizing activities after you collect sample workstation activity data. This sample activity data makes categorization easier because you have the exact application and window values used in your organization available.
 
-Role required: sn\_tm\_core.power\_user, sn\_tm\_core.admin
+The categories and application names you assign in a rule come from lists on the categorization rule form. If a value you need is missing, add it before you create rules:
+
+-   To add a category that describes a type of work, such as Social media, select **Categories** and then **Create category** on the Application categorization page.
+-   To add a user-friendly application name, such as Teams for both the native Microsoft Teams application and its browser version, select **Applications** and then **Add application**.
+
+\[Omitted image "tm-cat-3.png"\] Alt text: The Categories and Applications options.
 
 ## About this task
 
@@ -34,35 +43,7 @@ You create categorization rules with a condition builder. Each rule matches acti
 
 2.  Select the Application categorization icon \[Omitted image "task-mining-categorization-icon.png"\].
 
-3.  Add categories to the list available on the categorization rule form to describe the type of work that applications are related to.
-
-    For example, if your organization uses many social media applications, you might want to create a category named Social media.
-
-    1.  Select **Categories**.
-
-    2.  Select **Create category**.
-
-    3.  Enter a category name in the **Name** field.
-
-    4.  Select **Save**.
-
-    \[Omitted image "tm-cat-3.png"\] Alt text: The Categories and Applications options.
-
-4.  Verify whether all of the applications your organization wants to analyze are listed on the categorization rule form and add any that are missing.
-
-    This list determines the application names available for creating categorization rules. You can provide user-friendly application names, such as "Teams" for "Microsoft Teams."
-
-    1.  Select **Applications**.
-
-    2.  Select **Add application**.
-
-    3.  Enter an application name in the **Name** field.
-
-        For example, you could add the user-friendly name "Teams" for activities in both the native Microsoft Teams application and accessing the application in a browser.
-
-    4.  Select **Save**.
-
-5.  Identify which applications to categorize in the **MAX** list.
+3.  Identify which applications to categorize in the **MAX** list.
 
     1.  Select **All other activities** in the Condition column of the **MAX** category to open the **MAX** list of uncategorized activities.
 
@@ -83,7 +64,7 @@ You create categorization rules with a condition builder. Each rule matches acti
 
     The **Create rule** panel opens with condition values populated based on the activity record you selected.
 
-6.  In the **Conditions** section of the **Create rule** panel, define the conditions that match the activities to categorize.
+4.  In the **Conditions** section of the **Create rule** panel, define the conditions that match the activities to categorize.
 
     1.  Verify or modify the **Application Name**, **Window Name**, and **URL** conditions.
 
@@ -91,9 +72,9 @@ You create categorization rules with a condition builder. Each rule matches acti
 
     \[Omitted image "tm-cat-1.png"\] Alt text: The Conditions section of the rule builder.
 
-7.  Change the **Rank** value.
+5.  Change the **Rank** value.
 
-8.  In the **Categories** section, set the rule properties.
+6.  In the **Categories** section, set the rule properties.
 
     1.  Leave **Activity** as Productive for most work.
 
@@ -109,11 +90,11 @@ You create categorization rules with a condition builder. Each rule matches acti
 
     \[Omitted image "tm-cat-2.png"\] Alt text: The Categories section of the rule builder.
 
-9.  Select **Save rule**.
+7.  Select **Save rule**.
 
     Activities in the **MAX** list that match the rule are recategorized and removed from the list. Categorization runs automatically when you save the rule.
 
-10. Continue creating rules until uncategorized activities in the **MAX** list represent no more than about 10% of the total duration.
+8.  Continue creating rules until uncategorized activities in the **MAX** list represent no more than about 10% of the total duration.
 
 
 **Related topics**  

@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [metrics collection frequency, change collection frequency, override interval, metric collection interval]
 breadcrumb: [Collecting DEX metrics, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change metrics collection frequency
@@ -19,7 +21,7 @@ Change how often the DEX metrics are collected for specific criteria.
 
 ## Before you begin
 
-Role required: sn\_dex\_admin
+Role required: sn\_dex.admin
 
 ## Procedure
 

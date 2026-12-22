@@ -1,5 +1,5 @@
 ---
-title: Validate query ACLs on Glide DB functions \[New in Security Center 7.0\]
+title: Validate query ACLs on Glide DB functions
 description: Control whether query ACLs are applied to Glide DB functions using system properties.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/validate-query-acls-on-glide-db-functions.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Validate query ACLs on Glide DB functions \[New in Security Center 7.0\]
+# Validate query ACLs on Glide DB functions
 
 Control whether query ACLs are applied to Glide DB functions using system properties.
 

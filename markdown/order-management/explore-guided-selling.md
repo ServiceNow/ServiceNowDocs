@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [guided selling, opportunity stages, stage exit criteria, playbook, action center]
 breadcrumb: [Opportunity Management, Sales automation, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Guided selling on opportunities

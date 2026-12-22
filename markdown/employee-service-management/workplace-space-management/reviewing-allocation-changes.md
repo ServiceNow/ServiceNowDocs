@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Manage, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Reviewing allocation changes
@@ -149,7 +151,5 @@ Previous parent of the workplace entity.This field is applicable for workplace e
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[]()
+[KPI configuration for Space Planning]()
 

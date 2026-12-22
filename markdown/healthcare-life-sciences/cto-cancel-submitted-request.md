@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create support requests using Care Team Mobile, Care Team Mobile, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Cancel a submitted request in Care Team Mobile

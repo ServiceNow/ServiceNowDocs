@@ -9,7 +9,9 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Connect work, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Connect work, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Connect work from other ServiceNow apps to CWM Boards

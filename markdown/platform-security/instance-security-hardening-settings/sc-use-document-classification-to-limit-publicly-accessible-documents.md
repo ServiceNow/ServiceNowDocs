@@ -1,5 +1,5 @@
 ---
-title: Use Document Classification to limit publicly accessible documents \[New in Security Center 7.0\]
+title: Use Document Classification to limit publicly accessible documents
 description: Control public access to permalinked documents using system properties.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-use-document-classification-to-limit-publicly-accessible-documents.html
@@ -12,7 +12,7 @@ reading_time_minutes: 2
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Use Document Classification to limit publicly accessible documents \[New in Security Center 7.0\]
+# Use Document Classification to limit publicly accessible documents
 
 Control public access to permalinked documents using system properties.
 

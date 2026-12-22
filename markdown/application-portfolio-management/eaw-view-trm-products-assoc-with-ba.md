@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View Technology Reference Model products associated with business applications
@@ -30,7 +32,7 @@ Role required: sn\_apm.apm\_user
 
 5.  Select the business application that you want to view the TRM products for.
 
-6.  Select **TRM Products**.\[Omitted image "trm-product-related-list-for-ba.png"\] Alt text: TRM products tab displayed as a related list for business applications.
+6.  Select .\[Omitted image "trm-product-related-list-for-ba.png"\] Alt text: TRM products tab displayed as a related list for business applications.
 
 
 ## Result

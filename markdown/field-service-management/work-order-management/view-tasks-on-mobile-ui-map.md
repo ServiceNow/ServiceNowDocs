@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing tasks, Execute from the agent map, Execute work order tasks, Updating task status, Completing work orders on the web interface, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View task information on the classic mobile UI map
@@ -32,7 +34,7 @@ Use the filter to change the items visible on the agent map. Show and hide tasks
 
 3.  Change the filter settings as needed.
 
-<table id="choicetable_sfh_2ff_bx"><tbody><tr><td id="d141975e103">
+<table id="choicetable_sfh_2ff_bx"><tbody><tr><td id="d146807e105">
 
 **On**
 
@@ -40,7 +42,7 @@ Use the filter to change the items visible on the agent map. Show and hide tasks
 
 Displays the current date. Click the arrow to display the calendar and select a different date.
 
-</td></tr><tr><td id="d141975e112">
+</td></tr><tr><td id="d146807e114">
 
 **Show Assigned Tasks**
 
@@ -48,7 +50,7 @@ Displays the current date. Click the arrow to display the calendar and select a 
 
 All assigned tasks are displayed by default. Disable the switch to hide assigned tasks.
 
-</td></tr><tr><td id="d141975e121">
+</td></tr><tr><td id="d146807e123">
 
 **Show My Location**
 
@@ -56,7 +58,7 @@ All assigned tasks are displayed by default. Disable the switch to hide assigned
 
 Displays your current position on the map with the agent location icon. Disable the switch to remove this icon from the map.If the system cannot locate you automatically by mobile device, it uses the location of a continuing task or the home office.
 
-</td></tr><tr><td id="d141975e133">
+</td></tr><tr><td id="d146807e135">
 
 **Show Routing Numbers**
 
@@ -64,7 +66,7 @@ Displays your current position on the map with the agent location icon. Disable 
 
 Displays the routing numbers on tasks dispatched for the date selected in the calendar. Disable the switch to hide the routing numbers.
 
-</td></tr><tr><td id="d141975e142">
+</td></tr><tr><td id="d146807e144">
 
 **Show Unassigned Tasks**
 

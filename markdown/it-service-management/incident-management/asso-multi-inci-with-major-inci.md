@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Working on major incident management, Managing major incidents, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Associate multiple incidents with a major incident
@@ -35,6 +37,8 @@ When a major incident occurs, there are usually multiple incidents created for t
 3.  On the Actions menu, select **Link to Major Incident**.
 
     \[Omitted image "link-inci-to-major-inci.png"\] Alt text: Associate multiple incidents with a major incident
+
+    **Note:** An incident that is already accepted as major incident can't be added to another major incident and is excluded from the incident list.
 
 4.  In the Choose a Major Incident dialog box, select the major incident with which you want to associate the incidents.
 

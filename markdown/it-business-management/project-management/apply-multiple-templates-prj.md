@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Applying templates to projects, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Apply template to an existing project
@@ -32,15 +34,15 @@ When applying a template to a project, the project state is set to the default s
 
 1.  Apply project template to an existing project from any of the following locations.
 
-<table id="choicetable_fl1_dqc_mlb"><thead><tr><th align="left" id="d318190e69">
+<table id="choicetable_fl1_dqc_mlb"><thead><tr><th align="left" id="d327370e71">
 
 Location
 
-</th><th align="left" id="d318190e72">
+</th><th align="left" id="d327370e74">
 
 Step
 
-</th></tr></thead><tbody><tr><td id="d318190e78">
+</th></tr></thead><tbody><tr><td id="d327370e80">
 
 **From Project form**
 
@@ -53,7 +55,7 @@ Step
     -   If there are tasks or subprojects, select the **Apply Template** related link.
 
 
-</td></tr><tr><td id="d318190e128">
+</td></tr><tr><td id="d327370e130">
 
 **From Planning Console**
 

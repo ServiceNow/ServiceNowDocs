@@ -7,10 +7,12 @@ release: brazil
 product: Privacy Workspace
 classification: privacy-workspace
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-03"
 reading_time_minutes: 2
 keywords: [PDR data subject type, data subject mapping]
 breadcrumb: [Configure the external-facing PDR form, Configure, Personal Data Rights \(PDR\), Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure the data subject types for a jurisdiction
@@ -19,7 +21,7 @@ Specify which data subject types the external-facing Personal Data Rights \(PDR\
 
 ## Before you begin
 
-Verify that a jurisdiction record is configured to map data subject types to it. For steps, see [Configure jurisdictions for the external-facing Personal Data Rights form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/config-pdr-location.md).
+Verify that a jurisdiction record exists for the location that you want to configure. The jurisdiction stays inactive until you finish mapping data subject types to it.
 
 Role required: sn\_grc\_pdr.pdr\_admin
 
@@ -41,11 +43,23 @@ A data subject type identifies the relationship that the requester has with your
 
     You can add more than one data subject type to a single mapping.
 
-6.  To activate the data subject type mapping, select the **Active** option.
+    **Note:** Leave the **Active** option cleared. You can activate the data subject types only after you map a request type to it.
 
-7.  Select **Submit**.
+6.  Select **Submit**.
 
-    A new data subject type mapping appears in the PDR external facing form data subject maps related list.
+    A new but inactive data subject type mapping appears in the PDR external facing form data subject maps related list.
+
+7.  Map at least one request type to the data subject type.
+
+    For steps, see [Map request types to data subjects for a jurisdiction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/map-request-type-to-ds.md).
+
+8.  Activate the data subject type mapping.
+
+    1.  Return to the data subject mapping from the PDR external facing form data subject maps related list.
+
+    2.  Select the **Active** option.
+
+    3.  Select **Update**.
 
 
 ## Result
@@ -54,8 +68,7 @@ Requesters raising a PDR request from this jurisdiction now see only the data su
 
 ## What to do next
 
--   Activate the location configuration where you added these data subject types. See [Configure jurisdictions for the external-facing Personal Data Rights form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/config-pdr-location.md).
--   Map request types to each active data subject type. See [Map request types to data subjects for a jurisdiction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/map-request-type-to-ds.md).
+Activate the jurisdiction that holds this mapping. For steps, see [Configure jurisdictions for the external-facing Personal Data Rights form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/config-pdr-location.md).
 
 **Parent Topic:**[External-facing Personal Data Rights form configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/configure-pdr-ext-form.md)
 

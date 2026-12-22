@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/platform-security/les-hermes-ce
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Configure, Log Export Service \(LES\), Platform Security]
 ---
 
@@ -35,15 +35,15 @@ For details on assigning KMF roles, see [Roles installed with Key Management Fra
 
 2.  Control access to topics by configuring Access Control Lists \(ACLs\) at the namespace or topic-level.
 
-<table id="choicetable_ebz_1jn_zyb"><thead><tr><th align="left" id="d131689e135">
+<table id="choicetable_ebz_1jn_zyb"><thead><tr><th align="left" id="d137454e135">
 
 Option
 
-</th><th align="left" id="d131689e138">
+</th><th align="left" id="d137454e138">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d131689e144">
+</th></tr></thead><tbody><tr><td id="d137454e144">
 
 **Apply ACLs to namespaces**
 
@@ -56,7 +56,7 @@ Description
 5.  Select **Add**.
 
 
-</td></tr><tr><td id="d131689e186">
+</td></tr><tr><td id="d137454e186">
 
 **Apply ACLs to defined topics**
 
@@ -105,6 +105,8 @@ You can now create a secure connection to the Hermes Messaging Service.
 
 **Related topics**  
 
+
+[Log Export Service guided setup]()
 
 [Kafka consumer]()
 

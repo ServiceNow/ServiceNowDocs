@@ -9,6 +9,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Edit or remove a business contact or related party, Edit contacts for a License and Permit application]
 breadcrumb: [Using License and Permit Administration, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage a business contact or related party from an Application

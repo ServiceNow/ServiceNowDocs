@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [security incident, observables, TISC case, create incident]
 breadcrumb: [Threat Analyst Workbench, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a security incident from a TISC case
@@ -19,7 +21,7 @@ Create security incidents and associate observables to the security incidents fr
 
 ## Before you begin
 
-Role required: sn\_si\_basic
+Role required: sn\_si.basic
 
 ## Procedure
 

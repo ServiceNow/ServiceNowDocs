@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 keywords: [enable virtual agent, desktop assistant chat, turn on chat icon, virtual agent enabled, employee self service chat]
 breadcrumb: [Setting up Desktop Assistant, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable Virtual Agent or chat

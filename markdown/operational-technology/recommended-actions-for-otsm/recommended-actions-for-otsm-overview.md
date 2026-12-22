@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Recommended Actions for OTSM, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Recommended Actions for Operational Technology Service Management \(OTSM\) overview
@@ -18,7 +20,7 @@ Recommended Actions for Operational Technology Service Management \(OTSM\) inclu
 
 ## Contexts in Recommended Actions for OTSM
 
- A context enables you to see recommendations for a specific type of record when certain rules are met. These recommendations can help you by suggesting actions to take based on the record context.  For more information, see [Contexts in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-contexts.md).
+ A context enables you to see recommendations for a specific type of record when certain rules are met. These recommendations can help you by suggesting actions to take based on the record context.  For more information, see .
 
 The OTSM context ships the OT incident context described in the following table.
 
@@ -26,7 +28,7 @@ The OTSM context ships the OT incident context described in the following table.
 |-------|-----------|
 |OT incident context|This shows all valid recommendations on OT incidents based on the active recommendations in the Industrial Workspace.|
 
-**Note:** To create a context, see [Create a context in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-contexts-create.md).
+**Note:** To create a context, see .
 
 ## Search result mappings
 

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/task-dependencies-for-task-plan-templates.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-04"
+last_updated: "2026-11-23"
 reading_time_minutes: 2
 breadcrumb: [Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Task Dependencies for Task Plan Templates
@@ -22,7 +24,7 @@ All dependency records are stored in the **Task Plan Template Dependency** table
 
 The user interface provides list views, form views, and a related list on the template record to support dependency management. UI policies dynamically show or hide fields based on user selections. For example, selecting **Use maximum lag time** displays the **Maximum lag time** field, allowing users to specify the maximum lag duration.
 
-The **Assignment criteria** field contains the drop‑down list with options such as **Same agent** and **Same day, same agent**. Built‑in validations prevent circular, self‑referencing, or duplicate dependencies. Role‑based access controls determine who can view, create, update, or delete dependency records, depending on the user’s role and the template state.
+The **Assignment criteria** field contains the drop‑down list with options such as **Same agent** and **Same day, same agent**. Built‑in validations prevent circular, self‑referencing, or duplicate dependencies, and Start after start dependencies that have no minimum or maximum lag time. Role‑based access controls determine who can view, create, update, or delete dependency records, depending on the user’s role and the template state.
 
 option.
 

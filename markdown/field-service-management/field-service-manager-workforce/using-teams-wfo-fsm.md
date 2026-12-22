@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Workforce Optimization, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Teams in Workforce Optimization

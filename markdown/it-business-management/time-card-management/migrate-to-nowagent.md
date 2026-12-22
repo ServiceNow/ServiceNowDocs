@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Install Mobile Time Sheets, Mobile Time Sheets, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Use Mobile Time Sheets in Now Mobile
@@ -26,15 +28,15 @@ The Mobile Time Sheets app must be installed in your system.
 
 1.  Navigate to **All** &gt; **System Mobile** &gt; **Navigation Bar**.
 
-2.  Click **Now Mobile Nav**.
+2.  Select **Now Mobile Nav**.
 
 3.  From the **Navigation Tabs** related list, delete the time sheet record.
 
 4.  Navigate to **System Mobile &gt; Navigation Bar**.
 
-5.  Click **Now Agent**.
+5.  Select **Now Agent**.
 
-6.  Create a new record for the time sheet in the **Navigation Tabs** related list.
+6.  Create record for the time sheet in the **Navigation Tabs** related list.
 
 7.  Download and enable the Now Mobile app.
 

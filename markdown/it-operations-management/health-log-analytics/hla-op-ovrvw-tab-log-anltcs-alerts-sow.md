@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Overview tab, Log Analytics group, Log Analytics alerts, alert correlations, log correlator, alerts in group, identified issue, impacted services, configuration items, Service Operations Workspace]
 breadcrumb: [Information on the alert Overview tab, Health Log Analytics reference, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Overview tab sections for Log Analytics alert groups

@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-03-17"
 reading_time_minutes: 2
-breadcrumb: [Grants Management Program Setup, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Grants Management Program Setup, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up a Grant Program in Grants Management
@@ -56,7 +58,7 @@ Create program announcement
 
 </td><td>
 
-Build the program announcement. Define the required forms, terms and conditions, required budget categories, and external-facing point of contact. Provides you with an opportunity to review the grant details.
+Enter the details that appear on the program announcement: Announcement details, Points of contact, and Resources and support.
 
 </td></tr><tr><td>
 

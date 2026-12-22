@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/connecthub-view-connections.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Build integrations with connectors, Connect, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # View Connections
@@ -32,8 +34,8 @@ Role required: admin
 
     **Note:**
 
-    To view the inbound connections, click the **Inbound** tab,
+    To view the inbound connections, select the **Inbound** tab.
 
-4.  Click a connection to display the connection settings in a new **Connection** tab.
+4.  Select a connection to display the connection settings in a new **Connection** tab.
 
 

@@ -37,3 +37,14 @@ Role required: admin
     You will see a message after installation is completed. For information about the components installed with a plugin, see [Find components installed with an application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/find-components.md).
 
 
+## Result
+
+The plugin creates these records and components:
+
+-   Transformation maps that map registered users from the activation table to the user and self-registered user tables. The map names include a number, for example `u_reg_xmap_[number]`.
+-   Registration, activation, and user tables. The table names include a number, for example `u_user_reg_req_[number]`.
+-   A record producer and its variables for the registration form.
+-   Widgets for the registration form.
+
+The REST operation that submits the registration form doesn't require authentication, so external users can submit the form without signing in.
+

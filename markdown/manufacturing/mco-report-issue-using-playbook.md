@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [product non-conformance, Quality Issue Management, correction action]
 breadcrumb: [Quality issue management for the dealer, Dealer portal, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Report an issue
@@ -55,10 +57,9 @@ Role required: Quality Issue Management Admin or Product Non-conformance Submitt
 
     -   Yes, this is a duplicate: The report exits the flow and this draft is closed as a duplicate. You're redirected to the existing parent PNCC.
     -   No, continue with the new PNCC: The draft report continues.
-6.  In the **Add correction action** activity, update whether the correction action is already applied to resolve the issue.
+6.  In the **Add correction** activity, select one of the options.
 
-    -   No: It enables you to continue to **Review and Submit**. You can select this option anytime before selecting **Continue**. It deletes the new correction details that you added.
-    -   Yes: **Add correction details** and **Expense line** are enabled.
+    -   Create a correction action: **Add correction details** and **Expense line** are enabled.
 
         |Field|Description|
         |-----|-----------|
@@ -71,6 +72,8 @@ Role required: Quality Issue Management Admin or Product Non-conformance Submitt
         |Asset|Type of asset.|
         |Amount|Cost of the labor or administrative, or cost incurred to procure a new item.|
 
+    -   Create a plan: **Correction plan details** and **Add planned line charges** are enabled.
+    -   No action: It enables you to continue to **Review and Submit**. You can select this option anytime before selecting **Continue**. It deletes the new correction details that you added.
     Add multiple correction actions by selecting **Add**.
 
 7.  Select **Continue** to save your changes.
@@ -143,9 +146,9 @@ Role required: Quality Issue Management Admin or Product Non-conformance Submitt
 
     Select **Submit**.
 
-6.  Select **Add correction action**.
+6.  Select **Add correction**.
 
-    1.  Select **Log or select a correction** to add a correction action.
+    1.  Select **Create a correction action**.
 
         1.  Select **Recommend corrections**.
 
@@ -213,17 +216,17 @@ Identification number of the asset associated with the expense line.
         6.  Select **Save** to save the expense line.
         7.  Select **Back** to return to the previous form.
         8.  Select **Continue**.
-    2.  Select **Create remediation action plan**.
+    2.  Select **Create a plan**.
 
         **Note:** If you have already created a correction action for this case, a notification prompts you to remove it.
 
         1.  Select **Add**.
-        2.  In the **Remediation action plan details** form, fill in the following details.
+        2.  In the **Correction plan details** form, fill in the following details.
 
             |Field|Description|
             |-----|-----------|
-            |Plan name|Name of the remediation action plan.|
-            |Description|Detailed description of the remediation action plan.|
+            |Plan name|Name of the correction plan.|
+            |Description|Detailed description of the correction plan.|
 
         3.  Select **Add planned line charges**.
 
@@ -293,9 +296,9 @@ Planned cost is auto-calculated based on the `quantity * unit cost * unit of mea
 
         4.  Select **Save**.
         5.  Select **Continue**.
-    3.  Select **No action at this time**.
+    3.  Select **No action**.
 
-        **Note:** If you have already created a correction action or a remediation action plan for this case, a notification prompts you to remove it.
+        **Note:** If you have already created a correction action or a correction plan for this case, a notification prompts you to remove it.
 
         Select **Continue**.
 

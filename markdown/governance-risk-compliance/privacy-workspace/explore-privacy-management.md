@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Exploring Privacy Management
@@ -43,7 +45,7 @@ The Privacy Management solution is available as an add-on in the Integrated Risk
 
 -   **[Processing activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/ropa-record.md)**  
 A processing activity is a record that processes personal data. Examples of such records can be a business process or a business application of an organization that has personal information. Processing activities enable the privacy management teams to understand how personal information is being processed or used.
--   **[Privacy classic assessments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/privacy-impact-assessments.md)**  
+-   **[Classic assessments in Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/privacy-impact-assessments.md)**  
 Privacy assessments are used to collect information from business owners. This information helps the privacy teams to understand how personal information \(PI\) is being used or stored in a processing activity.
 -   **[Smart assessments in Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/smart-assessments-in-privacy-management.md)**  
 The new and improved assessment experience in Privacy Management uses the Smart Assessment Engine \(SAE\) application. The assessment engine enables you to perform privacy screening and privacy impact assessments to collect the necessary information for the privacy teams.

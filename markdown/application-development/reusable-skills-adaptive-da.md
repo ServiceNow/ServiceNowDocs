@@ -1,5 +1,5 @@
 ---
-title: Reusable skills in adaptive desktop actions
+title: Reusable skills in adaptive desktop actions for desktop and web
 description: Reusable skills save steps from completed adaptive desktop actions, allowing future requests with similar intent to run those steps with new data. This accelerates repeated tasks and reduces AI token consumption.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/reusable-skills-adaptive-da.html
@@ -11,7 +11,7 @@ keywords: [reusable skills, adaptive desktop actions, recording, matching skill,
 breadcrumb: [Adaptive desktop actions for desktop and web, Explore, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
-# Reusable skills in adaptive desktop actions
+# Reusable skills in adaptive desktop actions for desktop and web
 
 Reusable skills save steps from completed adaptive desktop actions, allowing future requests with similar intent to run those steps with new data. This accelerates repeated tasks and reduces AI token consumption.
 

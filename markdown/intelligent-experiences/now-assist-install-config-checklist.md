@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/now-assist-install-config-checklist.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 8
+last_updated: "2026-12-03"
+reading_time_minutes: 9
 keywords: [installing Now Assist, AI features, AI products, updating Now Assist, solutions, Now Assist, GenAI, generative AI, configure Now Assist]
 breadcrumb: [Enable AI Experiences]
 ---
@@ -37,7 +37,7 @@ I want to view my subscriptions
 
 </td><td>
 
-See [Product subscriptions overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/subscriptions-overview-v2.md).
+See [Managing your subscriptions in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/subscriptions-overview-v2.md).
 
 </td></tr><tr><td>
 
@@ -130,6 +130,7 @@ Features/skills are missing or generally not working
 -   Verify that the user has the correct role for the skill.
 -   Try clearing the cookies and cache in the web browser.
 -   Try repairing Generative AI Controller. For details, see [Repair an application or plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/repair-application-app-mgr.md).
+-   Try repairing AI Skill Kit. For details, see [AI Skill Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skill-kit/now-assist-skill-kit-landing.md).
 
 </td></tr><tr><td>
 
@@ -270,6 +271,22 @@ ServiceNow Otto panel
 
 </td><td>
 
+The panel icon appears but the panel is blank or displays "Unable to load."
+
+</td><td>
+
+1.  Navigate to **All** &gt; **Conversational Interfaces** &gt; **Assistants**.
+2.  Verify that the ServiceNow Otto panel - Platform \(default\) assistant exists and is active.
+3.  If the assistant does not exist, repair the Now Assist Core plugin.
+4.  Verify that all AI and ServiceNow Otto plugins are up to date.
+5.  Clear the browser cache.
+
+</td></tr><tr><td>
+
+ServiceNow Otto panel
+
+</td><td>
+
 Panel is activated but stays in a loading or frozen state
 
 </td><td>
@@ -330,6 +347,36 @@ Options for ServiceNow Otto panel are grayed out in AI Admin Hub
 </td><td>
 
 The sn\_nowassist\_admin.user role provides read-only access only. To make configuration changes, the user must have the sn\_nowassist\_admin.nsa\_admin role.
+
+</td></tr><tr><td>
+
+ServiceNow Otto panel
+
+</td><td>
+
+ServiceNow Otto panel does not load after the instance is cloned.
+
+</td><td>
+
+Repair the now-chat-window plugin by following these steps:1.  Navigate to **System Definition** &gt; **Plugins**.
+2.  In the Search window, enter `now-chat-window`.
+3.  Select the Installed tab.
+4.  Select the now-chat-window tile.
+5.  Under Quick Actions, select **Repair**.
+6.  Select **CTRL** + **SHIFT** + **R** to perform a hard refresh.
+7.  Reopen the ServiceNow Otto panel.
+
+</td></tr><tr><td>
+
+ServiceNow Otto panel
+
+</td><td>
+
+ServiceNow Otto panel standard chat displays even though the system is configured to display enhanced chat.
+
+</td><td>
+
+In the sys\_now\_assist\_deployment\_channel record, set the Experience field to `Self Service Dialogue`.
 
 </td></tr><tr><td>
 

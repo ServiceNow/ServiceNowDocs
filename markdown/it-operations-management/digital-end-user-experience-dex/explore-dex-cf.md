@@ -12,6 +12,9 @@ reading_time_minutes: 6
 keywords: [explore, digital end-user experience, dex, application device health, dex content playbook, dex desktop assistant, dex score, proactive engagement, end-user experience visibility, device health monitoring, it administrator roles, dex benefits, agentic workflow]
 audience: administrator
 breadcrumb: [Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+category: Digital End-User Experience
 ---
 
 # Exploring Digital End-User Experience
@@ -159,7 +162,7 @@ Having a positive digital experience can lead to the following benefits:
 
 ## Better together
 
--   **DEX for Service Desk Agents**
+-   **[DEX for Service Desk Agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/features-of-investigation-tab.md)**
 
     As a Service Desk agent, navigate to the DEX device health page from the ServiceNow Core UI incident experience or from the Investigate tab within the incident experience in Service Operations Workspace \(SOW\). Configure a computer configuration item \(CI\) and install the DEX plugin for the ability to analyze device metrics from within the platform, getting valuable insights for effective issue investigation.
 

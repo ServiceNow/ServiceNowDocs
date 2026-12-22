@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Applications, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Associate tool objects to applications - Workspace
@@ -28,15 +30,15 @@ Role required: sn\_devops.admin or sn\_devops.app\_owner
 
 3.  From the application record page, select the tab for the object type that you want to associate.
 
-<table id="choicetable_ewm_tlh_wwb"><thead><tr><th align="left" id="d231860e79">
+<table id="choicetable_ewm_tlh_wwb"><thead><tr><th align="left" id="d357486e81">
 
 Object type
 
-</th><th align="left" id="d231860e82">
+</th><th align="left" id="d357486e84">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d231860e88">
+</th></tr></thead><tbody><tr><td id="d357486e90">
 
 **Pipelines**
 
@@ -67,7 +69,7 @@ You can import up to 90 days of data.
 
  **Note:** When the property **Enable automatic association of repos to apps on pipeline execution** is enabled, if a repository is already associated to an application, then the corresponding unassigned pipelines are automatically assigned to the same app.
 
-</td></tr><tr><td id="d231860e207">
+</td></tr><tr><td id="d357486e209">
 
 **Plans**
 
@@ -85,7 +87,7 @@ You can import up to 90 days of data.
 
 **Note:** Historical import of plans data is not supported for GitHub Issues.
 
-</td></tr><tr><td id="d231860e266">
+</td></tr><tr><td id="d357486e268">
 
 **Repositories**
 

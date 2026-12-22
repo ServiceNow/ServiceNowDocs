@@ -11,6 +11,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 2
 keywords: [quick task filter, task panel, calendar filter]
 breadcrumb: [Using Dispatcher Workspace, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quick task and calendar filters

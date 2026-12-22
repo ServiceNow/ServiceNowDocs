@@ -16,7 +16,7 @@ breadcrumb: [Access control, Hardening settings, Platform Security]
 
 The **glide.security.csrf\_previous.time\_limit** property specifies the time in seconds for a secure token to expire.
 
-The **glide.security.csrf\_previous.time\_limit** system property determines the time in seconds for a secure token to expire. When the user session expires, the secure token expires with it, unless the **allowing reuse of expired tokens** property is enabled, and its within the time frame described by this property. This token is used to prevent cross site request forgery attacks.
+When the user session expires, the secure token expires with it, unless the **allowing reuse of expired tokens** property is enabled and the token is within the time frame specified by this property. This token prevents cross-site request forgery attacks.
 
 Ensure that the **glide.security.csrf\_previous.time\_limit** property is set to `86400` seconds \(1 day\).
 

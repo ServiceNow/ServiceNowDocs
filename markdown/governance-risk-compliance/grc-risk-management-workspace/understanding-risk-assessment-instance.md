@@ -8,8 +8,10 @@ product: GRC: Risk Management Workspace
 classification: grc-risk-management-workspace
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Advanced Risk Assessment, Explore, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Understanding the risk assessment instance
@@ -22,7 +24,7 @@ After the risk assessment methodology \(RAM\) is created and the risk assessment
 
 The questions that a risk assessor answers are configured in the RAM. An assessment can contain manual factors and automated factors. Manual factors need human input as responses. For automated factors, the responses are automatically calculated. Automated factors are automatically executed based on the schedule that is defined in their configuration.
 
-After an assessment is completed, then based on the defined reassessment frequency, a reassessment is automatically triggered. A reassessment is triggered only if the existing risk assessment instance is in the Monitor state. If an assessment is in the Monitor state, then whenever automated factors run according to their schedule, the assessment scores will change and the factors will contribute new scores to the rollup.
+After an assessment is completed, a reassessment is automatically triggered based on the defined reassessment frequency. A reassessment is triggered only if the existing risk assessment instance is in the Monitor state. When an assessment is in the Monitor state, automated factors run according to their schedule. As they run, the assessment scores change and the factors contribute new scores to the rollup.
 
 If the risk assessor determines that an assessment must be reassigned to another relevant assessor, then the assessor can reassign the assessment. The assessor can also modify the responses after responding to the factors.
 
@@ -46,9 +48,9 @@ Based on the configurations in the RAM, the risk assessment instance form also d
 
 An assessor has the option to not assess the mitigating controls. The option to opt out of controls is useful in cases where there is a risk but there are no controls to mitigate it. For example, consider a scenario where a pandemic is a risk but there are no vaccines to control it. In such a case, the risk is assessed but the controls can be left out of the assessment. When an assessor decides to opt out of assessing mitigating controls and residual risks, the score is set to **Not applicable**.
 
-If the control assessment is configured to assess individual controls, and the controls are associated with the risk being assessed, then the option to opt out of controls does not appear. This happens because the controls are defaulted.
+If the control assessment is configured to assess individual controls and the controls are associated with the risk being assessed, the opt-out option does not appear. The controls are defaulted.
 
-If the residual assessment is for inherent risks and controls, and if the risk assessor opts out of control assessment, then the residual risks are not applicable. This condition is created because if there are no controls, that automatically means there are only inherent risks and no residual risks.
+If the residual assessment is for inherent risks and controls, and if the risk assessor opts out of control assessment, then the residual risks aren't applicable. This condition is created because if there are no controls, that automatically means there are only inherent risks and no residual risks.
 
 ## Stages of risk assessment
 
@@ -62,6 +64,10 @@ The risk assessment life cycle goes through the following states:
 6.  Respond: You respond to the risks.
 7.  Awaiting approval: The risk assessment is awaiting approval from the approvers if they have been identified.
 8.  Monitor: The risk assessment is complete and is being monitored.
+9.  Closed: The risk assessment is closed.
+10. Cancelled: The risk assessment was cancelled using Cancel Assessments.
+
+Cancel Assessments: Select one or more risk assessments in the related list and select Cancel Assessments. In-progress assessments are cancelled. Assessments in the Monitor and Closed stages aren't affected. A cancelled assessment moves to the Cancelled stage.
 
 **Parent Topic:**[Advanced Risk Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/advanced-risk-assessment.md)
 

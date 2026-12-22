@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage regulatory tasks, Regulatory Change Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Manage regulatory change tasks
@@ -36,15 +38,15 @@ The coordinator of the regulatory event alert identifies the steps to comply wit
 
 4.  Review the impact assessment and mark the alert using one of the following options.
 
-<table id="choicetable_utb_d4n_brb"><thead><tr><th align="left" id="d235418e112">
+<table id="choicetable_utb_d4n_brb"><thead><tr><th align="left" id="d238015e114">
 
 Field
 
-</th><th align="left" id="d235418e115">
+</th><th align="left" id="d238015e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d235418e121">
+</th></tr></thead><tbody><tr><td id="d238015e123">
 
 **Applicable**
 
@@ -52,7 +54,7 @@ Description
 
 Mark the alert as applicable. After marking the regulatory event alert as **Applicable**, a new regulatory change task is automatically created in the Regulatory Tasks related list in the regulatory alert UI page.
 
-</td></tr><tr><td id="d235418e133">
+</td></tr><tr><td id="d238015e135">
 
 **Not applicable**
 
@@ -67,7 +69,7 @@ Mark the alert as not applicable.
 -   Other
 As a result of this action, the stepper component displays the alert stage as **Completed**.
 
-</td></tr><tr><td id="d235418e169">
+</td></tr><tr><td id="d238015e171">
 
 **Cancel regulatory alert**
 
@@ -75,7 +77,7 @@ As a result of this action, the stepper component displays the alert stage as **
 
 Cancel the regulatory alert.
 
-</td></tr><tr><td id="d235418e178">
+</td></tr><tr><td id="d238015e180">
 
 **Defer**
 

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/scan-engine-diagnostic-dashboards.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-03"
 reading_time_minutes: 2
 breadcrumb: [Platform Health, Using Impact, Impact]
 ---
@@ -80,4 +80,18 @@ Performance Analytics \(PA\) jobs run automatically at the correct time and freq
 Donut chart segments are interactive. Select any segment to open a filtered backend list view showing only the findings that correspond to that segment. For example, findings by a specific level, category, or status.
 
 The heatmap uses an accessible color scheme designed for readability across a range of color vision differences.
+
+## Analyzing score trends over time
+
+The Trending Agent is a child agent that answers questions about Platform Health score trends, score changes, and comparisons across multiple scans. Use it to see whether your score is improving or degrading over time and what drove the change.
+
+The agent reviews your historical scan results, compares scores across scans, and calculates the percentage change between them. It labels each trend as improving, degrading, or stable, and explains the factors behind the change.
+
+Ask the agent questions such as:
+
+-   How is my score trending?
+-   Why did my score drop?
+-   Compare my last 3 scans.
+-   Show me improvement over time.
+-   What changed between scans?
 

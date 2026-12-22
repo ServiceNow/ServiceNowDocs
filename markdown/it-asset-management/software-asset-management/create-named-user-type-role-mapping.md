@@ -1,6 +1,6 @@
 ---
 title: Map a role to a named user type
-description: You can optimize your SAP licenses by mapping roles to a named user type. During reconciliation, discovered user roles and their assigned named user types are compared against these roles to identify user that can be given a lower named user type.
+description: Optimize your SAP licenses by mapping roles to a named user type. During reconciliation, discovered user roles and their assigned named user types are compared against these roles to identify users that can be given a lower named user type.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-asset-management/software-asset-management/create-named-user-type-role-mapping.html
 release: brazil
@@ -9,12 +9,15 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [map role to named user type, SAP named user type, SAP roles, role mapping, samp\_named\_user\_type, SAP license optimization]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Map a role to a named user type
 
-You can optimize your SAP licenses by mapping roles to a named user type. During reconciliation, discovered user roles and their assigned named user types are compared against these roles to identify user that can be given a lower named user type.
+Optimize your SAP licenses by mapping roles to a named user type. During reconciliation, discovered user roles and their assigned named user types are compared against these roles to identify users that can be given a lower named user type.
 
 ## Before you begin
 
@@ -24,7 +27,7 @@ Role required: sam\_admin
 
 ## Procedure
 
-1.  On the page header of your ServiceNow® instance, select **All**.
+1.  On the page header of your ServiceNow instance, select **All**.
 
 2.  In the menu navigation filter, enter `samp_named_user_type_list.do`.
 
@@ -32,7 +35,7 @@ Role required: sam\_admin
 
 3.  Select the named user type that you want to map a role to.
 
-4.  In the **SAP Roles** related list, select **Edit...**.
+4.  In the SAP Roles related list, select **Edit**.
 
 5.  In the Collection list on the Edit Members form, search for and select the role that you want to map to the named user type.
 
@@ -52,7 +55,9 @@ Role required: sam\_admin
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[Transform maps for the SAP publisher pack]()
+
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -75,8 +80,6 @@ Role required: sam\_admin
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

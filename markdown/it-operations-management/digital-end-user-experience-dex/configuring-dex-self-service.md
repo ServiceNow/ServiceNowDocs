@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [dex self service, configure dex self service, set up self service, self service plugin, device health check]
 breadcrumb: [Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring Digital End-user Experience Self-service

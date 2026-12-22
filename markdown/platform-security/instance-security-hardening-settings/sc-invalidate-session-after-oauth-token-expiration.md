@@ -1,5 +1,5 @@
 ---
-title: Invalidate Session After OAuth Token Expiration \[New in Security Center 2.0\]
+title: Invalidate Session After OAuth Token Expiration
 description: Use a system property to the secure value to prevent users from continuing to use a session via cookies after the OAuth token used to create the session expires.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-invalidate-session-after-oauth-token-expiration.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Session management, Hardening settings, Platform Security]
 ---
 
-# Invalidate Session After OAuth Token Expiration \[New in Security Center 2.0\]
+# Invalidate Session After OAuth Token Expiration
 
 Use a system property to the secure value to prevent users from continuing to use a session via cookies after the OAuth token used to create the session expires.
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-28"
 reading_time_minutes: 1
 breadcrumb: [Set up an AI spend limit, Configure, AI Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure a cost center or department spend limit
@@ -88,5 +90,5 @@ Select **Email** to have an email sent to the configured owner when the threshol
 
 The entity now has an associated spend limit.
 
-To configure a spend limit for the same entity, but for a different AI account, repeat the procedure and select a different account when configuring the spend limit. You can see the spend for the separate accounts when you drill-down into the entity's spend. See [View your AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/view-ai-usage-spend.md) for more information.
+To configure a spend limit for the same entity, but for a different AI account, repeat the procedure and select a different account when configuring the spend limit. You can see the spend for the separate accounts when you drill-down into the entity's spend. See [View AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/view-ai-usage-spend.md) for more information.
 

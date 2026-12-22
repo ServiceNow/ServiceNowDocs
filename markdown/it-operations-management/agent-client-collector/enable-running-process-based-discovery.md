@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [enable running process-based discovery, file-based discovery, FBD, process scan, system property]
 breadcrumb: [Running process-based discovery, ACC File-Based Discovery, ACC deployment - endpoints, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable running process-based discovery

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Enterprise portfolios, Work with portfolios, Digital Portfolio Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create enterprise service portfolios using a template
@@ -34,15 +36,15 @@ Role required: admin
 
 5.  In the dialog box, choose to build your portfolio from scratch or use a template.
 
-<table id="choicetable_k4w_m1j_q2c"><thead><tr><th align="left" id="d78940e104">
+<table id="choicetable_k4w_m1j_q2c"><thead><tr><th align="left" id="d61762e106">
 
 Option
 
-</th><th align="left" id="d78940e107">
+</th><th align="left" id="d61762e109">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d78940e113">
+</th></tr></thead><tbody><tr><td id="d61762e115">
 
 **Build your own portfolio**
 
@@ -52,7 +54,7 @@ Steps
 2.  In the form, fill in the fields.
 
 
-</td></tr><tr><td id="d78940e134">
+</td></tr><tr><td id="d61762e136">
 
 **Use a template for creating a service portfolio**
 

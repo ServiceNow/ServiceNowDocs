@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [contract metadata and obligation extraction in SAM workspace, Initiate contract extraction, initiate contract metadata extraction in SAM workspace, initiate obligation extraction in SAM workspace]
 breadcrumb: [Use manage contract repository agentic workflow, Using Software Asset Workspace, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Initiate metadata and obligation extraction from a signed contract in the Software Asset Workspace

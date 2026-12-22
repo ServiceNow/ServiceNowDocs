@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [reference]
 breadcrumb: [Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Advanced Approval Management reference
@@ -16,7 +18,7 @@ breadcrumb: [Configure, price, quote, Reference, Sales Customer Relationship Man
 Reference topics provide additional information about Advanced Approval Management.
 
 -   **[Components installed with Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/components-installed-advanced-approval-management-for-sales.md)**  
-Several types of components are installed with activation of the Advanced Approval Management plugin, including tables, scheduled jobs, and user roles.
+Several types of components are installed with activation of the Advanced Approval Management plugin \(com.sn\_adv\_appr\_mgmt\), including tables, scheduled jobs, and user roles.
 -   **[Approval Configuration form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/approval-configuration-form.md)**  
 Field descriptions for the Approval Configuration form in Advanced Approval Management.
 -   **[Create Approval Rule form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-approval-rule-form.md)**  

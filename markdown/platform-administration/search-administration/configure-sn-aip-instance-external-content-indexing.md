@@ -11,6 +11,8 @@ last_updated: "2026-11-12"
 reading_time_minutes: 7
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [ServiceNow instance external content connector, Configure, External Content Connectors, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure your ServiceNow AI Platform source instance for external content indexing

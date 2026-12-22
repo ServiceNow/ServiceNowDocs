@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/downloa
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Defined desktop actions, Configure, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
@@ -35,8 +35,8 @@ Role required: Windows administrator
 
 2.  In the AI Desktop Actions Downloads page, do any of the following actions to download the required application for Windows:
 
-    -   Select the download icon \(\[Omitted image "image.rpa-hub-download-icon"\] Alt text:\).
-    -   Select the copy link \(\[Omitted image "image.rpa-hub-copyurl-icon"\] Alt text:\). In a browser, right-click and select the **paste and go** option.
+    -   Select the download icon \(\[Omitted image "rpa-hub-download-icon.png"\] Alt text:\).
+    -   Select the copy link \(\[Omitted image "rpa-hub-copyurl-icon.png"\] Alt text:\). In a browser, right-click and select the **paste and go** option.
     \[Omitted image "agentic-desktop-download-msi.png"\] Alt text: Downloads page for downloading AI Desktop Actions installer.
 
     The system might prompt you to save or open the file.
@@ -68,5 +68,9 @@ If AI Desktop Actions is not installed using Windows administrator privileges, y
 
 ## What to do next
 
+Activate the ServiceNow AI Lens and AI Desktop Actions skills from All &gt; AI Admin Hub &gt; Skills &gt; Platform &gt; Others to enable your users to record desktop actions using AI. The skills are turned off by default. For more information, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md).
+
 Use AI Desktop Actions to design defined desktop actions. For more information, see [Defined desktop actions in AI Desktop Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/desktop-actions-designer-workspace-ad.md).
+
+**Parent Topic:**[Configuring AI Desktop Actions for defined path desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-defined-path-da.md)
 

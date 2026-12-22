@@ -8,6 +8,9 @@ topic_type: task
 last_updated: "2026-05-27"
 reading_time_minutes: 1
 breadcrumb: [Fulfill In-store operations cases and tasks in Retail Mobile, Create and manage store plans, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Complete a questionnaire for a store task on Retail mobile app

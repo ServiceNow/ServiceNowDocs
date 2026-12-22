@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create connections and authenticate credentials, Setup for Everbridge notifications, Configure, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create Connection and Credential form

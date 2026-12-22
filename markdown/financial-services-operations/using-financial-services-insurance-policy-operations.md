@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Personal Lines Servicing, Property and Casualty Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Insurance servicing, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Personal Lines Servicing
@@ -99,5 +101,5 @@ Help your customers by submitting a policy service request for them.
 -   **[Work on a policy service case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/work-ins-policy-case.md)**  
 Review a policy case for a policy service request and update its details to trigger its workflow.
 
-**Parent Topic:**[Personal Lines Servicing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-ins-personal-policy-ops-landing-page.md)
+**Parent Topic:**[Using insurance applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-insurance-apps.md)
 

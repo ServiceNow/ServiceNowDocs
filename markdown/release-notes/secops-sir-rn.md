@@ -1,14 +1,14 @@
 ---
 title: Security Incident Response release notes
-description: The ServiceNow Security Incident Response \(SIR\) application helps your organization connect security and IT teams, respond faster and more efficiently to threats, and gain insight into your organization's security posture. See the following sections for release notes by release.This release adds MITRE ATLAS threat detection to help you investigate and respond to security incidents faster. ServiceNow Otto for Security Incident Response \(SIR\) introduces conversational data analysis, value realization dashboard, and quality assessment reporting enhancements.
+description: The ServiceNow Security Incident Response \(SIR\) application helps your organization connect security and IT teams, respond faster and more efficiently to threats, and gain insight into your organization's security posture. See the following sections for release notes by release.The ServiceNow Otto for Security Incident Response \(SIR\) generative AI skills, AI agents, and agentic workflows now ship turned off by default.This release adds MITRE ATLAS threat detection to help you investigate and respond to security incidents faster. ServiceNow Otto for Security Incident Response \(SIR\) introduces conversational data analysis, value realization dashboard, and quality assessment reporting enhancements.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/secops-sir-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-keywords: [Security Incident Response, SIR Workspace 2.0, MITRE ATLAS, MITRE ATT&amp;CK, Process Mining, com.sn\_sir\_process\_mining\_cp]
-breadcrumb: [Security Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 4
+keywords: [Security Incident Response, Now Assist for Security Incident Response, AI agents, agentic workflows, generative AI skills, Security Incident Response, SIR Workspace 2.0, MITRE ATLAS, MITRE ATT&amp;CK, Process Mining, com.sn\_sir\_process\_mining\_cp]
+breadcrumb: [Security Operations release notes, Product release notes]
 ---
 
 # Security Incident Response release notes
@@ -39,6 +39,22 @@ See [Security Incident Response](https://raw.githubusercontent.com/ServiceNow/Se
 
 
 **Parent Topic:**[Security Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/security-operations-rn-landing.md)
+
+## December 2026
+
+The ServiceNow Otto for Security Incident Response \(SIR\) generative AI skills, AI agents, and agentic workflows now ship turned off by default.
+
+### What's changed
+
+-   **AI assets turned off by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the AI Admin Hub. To turn on AI agents, agentic workflows, or AI specialists, use .
+
+    In ServiceNow Otto for Security Incident Response \(SIR\), this applies to the following AI assets:
+
+    -   Generative AI skills: Security incident summarization, Security incident recommended actions, Post incident analysis, Security incident quality assessment, Security incident resolution plan, Resolution notes generation, Correlation insights generation, Security operations metrics analysis, and Generate content for shift handover.
+    -   Agentic workflows: Wrap up security incident, Resolve security incident, Analyze security operations metrics, Generate SIR Shift Handover Report, and Security Incident 360.
+    -   AI agents: Security incident retrieval, Security incident activities handling, Security incident resolution, Security incident wrap-up generator, Security incident shift handover, Security metrics analysis, Observable analysis, Exchange Online integration handling, and Endpoint detection and response \(EDR\).
 
 ## Brazil Early Availability
 

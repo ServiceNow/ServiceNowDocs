@@ -8,7 +8,7 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [stored credentials, web agent, login, desktop action parameters]
-breadcrumb: [Adaptive desktop actions, Configure, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
+breadcrumb: [Adaptive desktop actions for web, Configure, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
 # Credential and dynamic parameter management
@@ -49,7 +49,7 @@ If your goal references stored credentials, the agent logs in automatically with
     -   Open https://www.example.org/ and log in with stored 'user\_name' and stored 'password', then select Transactions.
     -   Open https://www.example.net/ and log in using username from reference 'user\_name' and password from reference 'password'. Then navigate to 'Task List', remove any filters, choose Pending status, and select Save.
 
-**Parent Topic:**[Configuration for adaptive path desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-adaptive-path-da.md)
+**Parent Topic:**[Configuration for adaptive path desktop actions for web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-adaptive-path-da.md)
 
 **Related topics**  
 

@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [test check definition, check definition, acc plugin test, powershell remedial action, verify remedial action]
 breadcrumb: [Creating a PowerShell remedial action, Creating DEX remedial actions, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Test a check definition
@@ -21,11 +23,11 @@ Test a check definition on an endpoint device to verify that the Agent Client Co
 
 A check definition must be created and linked to the ACC plugin package. For more information, see [Create a check definition for a custom remedial action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/create-check-def-remedial-actions.md).
 
-Role required: admin
+Role required: agent\_client\_collector\_admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Agent Client Collector** &gt; **Configurations** &gt; **Check Definitions**.
+1.  Navigate to **All** &gt; **Agent Client Collector** &gt; **Configuration** &gt; **Check Definitions**.
 
 2.  Search for the check definition by the name you provided and select it.
 

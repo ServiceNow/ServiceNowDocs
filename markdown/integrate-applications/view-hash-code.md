@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Package and package version, Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Verify the HashCode of a package version in RPA Hub

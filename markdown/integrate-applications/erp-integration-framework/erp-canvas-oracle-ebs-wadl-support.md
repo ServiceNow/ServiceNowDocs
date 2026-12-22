@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 2
 keywords: [oracle, ebs, wadl, isg, xsd, zero copy connector for erp, oracle e-business suite, oracle ebs wadl, wadl service, wadl service discovery, integrated soa gateway, isg alias, pl/sql integration service]
 breadcrumb: [Connecting to Oracle EBS, Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # WADL service support for Oracle E-Business Suite in Zero Copy Connector for ERP

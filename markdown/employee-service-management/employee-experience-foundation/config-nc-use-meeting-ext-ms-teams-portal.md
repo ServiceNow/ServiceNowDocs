@@ -9,7 +9,7 @@ classification: employee-experience-foundation
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Integrate Meeting Extensions self-configured app with Microsoft Teams, Integration for Agent Experience, Setup for integrating self-configured apps, Setup the Servicenow instance, Integrating ServiceNow with Microsoft Teams and Microsoft 365, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
+breadcrumb: [Integrate Meeting Extensions self-configured app with Microsoft Teams, Meeting Extensions for Microsoft Teams, Employee Center \(Pro\), Employee Service Management]
 ---
 
 # Create and configure an app for Meeting Extensions in the Microsoft Teams Developer Portal
@@ -196,6 +196,4 @@ Option to allow users to reconfigure the Meeting Extensions app.
 ## What to do next
 
 [Upload the app manifest in Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/upload-app-manifest-ms-teams.md).
-
-**Parent Topic:**[Integrate Meeting Extensions self-configured app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/setup-meeting-extensibility-single-tenant.md)
 

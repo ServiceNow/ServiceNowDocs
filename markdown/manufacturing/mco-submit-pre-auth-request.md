@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [pre-authorization request, warranty claim, repair claim, goodwill repair, claim jobs, dealer portal]
 breadcrumb: [Dealer portal, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a pre-authorization request
@@ -20,6 +22,8 @@ Confirm whether certain parts, fees, or repairs are covered under a warranty or 
 Role required: sn\_dealer\_mgmt.dealer\_service\_advisor
 
 You can only submit a repair claim while the pre-authorization is valid. If the pre-authorization has expired, the system blocks the submission and displays an error message.
+
+Your dealership must be operational. Dealer service advisors of a non-operational dealership can't access the pre-authorization service.
 
 ## Procedure
 
@@ -52,5 +56,5 @@ You can only submit a repair claim while the pre-authorization is valid. If the 
 
 You have successfully submitted your claim for review.
 
-**Note:** The claim is available in the Agents portal for review and approval. After the warranty advisor approves the claim, the **Create claim** option is enabled. For more information about create claim, see [Repair claim for the dealer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/repair-claim-dealer.md).
+**Note:** The claim is available in the Agents portal for review and approval. After the warranty advisor approves the claim, the **Create claim** option is enabled if your dealership is operational. For more information about create claim, see [Repair claim for the dealer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/repair-claim-dealer.md).
 

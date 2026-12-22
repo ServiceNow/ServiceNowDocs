@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [program budget, award allocation, budget categories, grants management]
-breadcrumb: [Configure the Grant program budget and award allocation, Set up a grant program, Grants Management Program Setup, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Configure the Grant program budget and award allocation, Set up a grant program, Grants Management Program Setup, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Establish the Grant Program Budget in Grants Management
@@ -126,9 +128,4 @@ The total program budget is now allocated across budget categories and the award
 ## What to do next
 
 Add milestones for your Grant Program.
-
-**Related topics**  
-
-
-[psds-config-gmp-pgr-milestones]
 

@@ -1,6 +1,6 @@
 ---
 title: Edit a client access policy
-description: Change the name, description, or tools of a client access policy.
+description: In Super Intelligence Control Tower, change the name, description, or tools of a client access policy.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-edit-client-access-policy.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-26"
 reading_time_minutes: 1
 keywords: [client access policy, edit policy, access management]
 breadcrumb: [Control client access, Configure, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Edit a client access policy
 
-Change the name, description, or tools of a client access policy.
+In Super Intelligence Control Tower, change the name, description, or tools of a client access policy.
 
 ## Before you begin
 

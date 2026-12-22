@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 5
 breadcrumb: [ServiceNow CPQ with other apps, Integrate, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Quote Experience Integration - GET
@@ -34,7 +36,7 @@ The rest of this article lists the steps in ServiceNow CPQ to create the integra
 
 ## Administration setup: Prerequisites
 
-This guide assumes a ServiceNow CPQ environment with ServiceNow Quote Experience features enabled, as well as installation of the CPQ ServiceNow Quote Experience Integration Extension on a corresponding Salesforce environment. To view the installation instructions, see [Installing the Salesforce Transaction Manager Integration Package extension](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/installing-the-salesforce-transaction-manager-integration-package-extension.md).
+This guide assumes a ServiceNow CPQ environment with ServiceNow Quote Experience features enabled, as well as installation of the CPQ ServiceNow Quote Experience Integration Extension on a corresponding Salesforce environment. To view the installation instructions, see [Install the Salesforce Transaction Manager Integration Package extension](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/installing-the-salesforce-transaction-manager-integration-package-extension.md).
 
 ## ServiceNow CPQ: Add a connection
 

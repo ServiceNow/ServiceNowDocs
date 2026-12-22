@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 10
 breadcrumb: [Configuration Compliance dashboard, Analytics and reporting, Configuration Compliance, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Viewing the Performance Analytics for Configuration Compliance dashboard

@@ -1,6 +1,6 @@
 ---
 title: Configuration model
-description: Lux makes a component's behavior configurable at three levels: code, admin policy, and individual preference without three separate systems to learn. You add one decorator, @config, to a class field to opt a property into all of it.
+description: Lux makes a component's behavior configurable at 3 levels: code, admin policy, and individual preference without 3 separate systems to learn. You add one decorator, @config, to a class field to opt a property into all of it.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/configuration-model.html
 release: brazil
@@ -13,13 +13,13 @@ breadcrumb: [Configure experiences, Lux Development, Building pro-code applicati
 
 # Configuration model
 
-Lux makes a component's behavior configurable at three levels: code, admin policy, and individual preference without three separate systems to learn. You add one decorator, `@config`, to a class field to opt a property into all of it.
+Lux makes a component's behavior configurable at 3 levels: code, admin policy, and individual preference without 3 separate systems to learn. You add one decorator, `@config`, to a class field to opt a property into all of it.
 
 Configuration is stored as metadata override layers rather than as a code fork, so an admin's changes reapply cleanly across upgrades.
 
 ## Three players
 
-Every configurable value passes through the same three parties:
+Every configurable value passes through the same 3 parties:
 
 -   **Declare: developer**
 
@@ -36,7 +36,7 @@ Every configurable value passes through the same three parties:
 
 As the developer you only need to read `this.propertyName` in your component. The framework resolves the value that getter returns.
 
-Configuration is not a replacement for UI Builder, a tool for building widgets or pages, or a standalone no-code builder. This is a pro-code workflow: a developer writes the declaration, and an admin configures what the developer declared.
+Configuration is not a replacement for UI Builder, a tool for building widgets or pages, or a standalone no-code builder. This is a pro-code workflow: a developer writes the declaration, and an admin configures what the developer declares.
 
 ## Default value
 
@@ -45,6 +45,8 @@ A `@config` property resolves to its developer default, the value assigned in yo
 ## Promotion and upgrade safety
 
 `sys_aix_configuration` extends `sys_metadata`, so admin configuration participates in update sets exactly like a business rule or a UI policy; no special export or import path.
+
+**Parent Topic:**[Configure experiences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configure-experiences.md)
 
 **Related topics**  
 

@@ -11,6 +11,8 @@ last_updated: "2026-11-03"
 reading_time_minutes: 1
 keywords: [erp, zero, copy, connector, ai, otto, skill, agentic, troubleshoot, generative ai log, flow debug, workflow studio]
 breadcrumb: [Troubleshooting, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Troubleshoot ServiceNow Otto agentic workflows
@@ -59,7 +61,7 @@ The log records and flow executions show where the agentic workflow stopped or r
 **Related topics**  
 
 
-[View and deactivate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md)
+[Activate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md)
 
 [Prepare ServiceNow Otto for agentic workflows and AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prepare-otto-for-erp-agentic-workflows.md)
 

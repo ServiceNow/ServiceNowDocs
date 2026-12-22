@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-11"
 reading_time_minutes: 1
 breadcrumb: [Configure, Health and Safety Incident Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure property to set employee hours worked
@@ -21,6 +23,9 @@ Configure the property that sets the total number of employee hours worked for y
 Role required: sn\_ohs\_im.admin
 
 ## About this task
+
+-   Frequency rate metrics on the Health and Safety Workspace landing page, such as TCIR and DART, use this property value when an establishment has no total hours worked for the previous calendar year. To calculate the metrics from actual hours, update this property or add the total hours worked for each establishment. For more information, see [Add total hours worked for an establishment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/add-hs-total-hours-worked-establishment.md).
+-   This property value also auto-fills the total hours worked in exported injury and illness reports, such as the OSHA 300A form, when the establishment has no annual information.
 
 ## Procedure
 

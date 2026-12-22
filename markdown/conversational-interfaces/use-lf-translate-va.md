@@ -8,6 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Localizing NLU conversations, Localization options for NLU conversations, Build and deploy NLU conversations, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Localize Virtual Agent topics that use keyword topic discovery

@@ -1,6 +1,6 @@
 ---
 title: Sales CRM for Telecommunications release notes
-description: The ServiceNow Sales Customer Relationship Management application manages the sales and order lifecycle, from product catalog definition through order capture, fulfillment orchestration, and AI-assisted task templating. See the following sections for release notes by version.Extend task plan template orchestration to Sales CRM for Telecommunications customers, and generate templates automatically with an enhanced AI Agent.
+description: The ServiceNow Sales Customer Relationship Management application manages the sales and order lifecycle, from product catalog definition through order capture, fulfillment orchestration, and AI-assisted task templating. See the following sections for release notes by version.Extend task plan template orchestration to Sales CRM for Telecommunications customers, and generate templates automatically with an enhanced AI Agent.The December 2026 store release includes updates to sales order management. Use a single change order to change a customer's product offering within the same product family.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/sales-customer-relationship-management-rn.html
 release: brazil
@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-28"
 reading_time_minutes: 2
 keywords: [Task Plan Template, AI Agent, Order Orchestration, Sales and Order Management, Task Plan Template, AI Agent, Order Orchestration, Legal Name, Order Integrator]
-breadcrumb: [Telecommunications, Media, and Technology release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Telecommunications, Media, and Technology release notes, Product release notes]
 ---
 
 # Sales CRM for Telecommunications release notes
@@ -67,5 +67,16 @@ Extend task plan template orchestration to Sales CRM for Telecommunications cust
 -   **[Order integrator role no longer blocks other roles from creating consumers and locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/components-installed-with-order-management.md)**
 
     Fixed an access control issue where the order integrator role's create permissions on Consumer and Location records inadvertently blocked other roles, such as CSM Agent, from creating those records.
+
+
+## December 2026 store release
+
+The December 2026 store release includes updates to sales order management. Use a single change order to change a customer's product offering within the same product family.
+
+### What's new
+
+-   **[Changing a product offering within the same product family](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/change-offer-same-product-family-somt.md)**
+
+    Upgrade or downgrade a customer's product offering within the same product family using a single change order. The existing product inventory is updated instead of being ceased and re-created.
 
 

@@ -7,9 +7,9 @@ release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
-breadcrumb: [Reference, Telecommunications Service Operations Management]
+breadcrumb: [Arista VeloCloud, Reference, Telecommunications Service Operations Management]
 ---
 
 # Arista VeloCloud Service Graph Connector API endpoints

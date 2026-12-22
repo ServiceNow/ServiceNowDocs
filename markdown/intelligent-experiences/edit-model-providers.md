@@ -9,6 +9,8 @@ last_updated: "2026-09-16"
 reading_time_minutes: 3
 keywords: [Edit LLM provider, web search]
 breadcrumb: [Manage AI models, AI Admin Hub Settings, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Manage model providers

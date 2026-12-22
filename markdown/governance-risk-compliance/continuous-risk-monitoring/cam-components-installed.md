@@ -10,6 +10,10 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Continuous Authorization and Monitoring, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Components installed with Continuous Authorization and Monitoring

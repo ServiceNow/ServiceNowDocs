@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuration file tracking, Advanced Discovery configuration, Configuring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Compare versions of CI configuration files
@@ -35,15 +37,15 @@ Changes to configuration files are associated with CIs to which these files belo
 
 1.  Compare two versions of the CI configuration file from Service Mapping or Discovery.
 
-<table id="choicetable_c2k_pxd_bhc"><thead><tr><th align="left" id="d316840e147">
+<table id="choicetable_c2k_pxd_bhc"><thead><tr><th align="left" id="d325911e149">
 
 Product
 
-</th><th align="left" id="d316840e150">
+</th><th align="left" id="d325911e152">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d316840e156">
+</th></tr></thead><tbody><tr><td id="d325911e158">
 
 **Service Mapping**
 
@@ -61,7 +63,7 @@ Steps
 
 The Tracked Configuration File Comparison tab opens, displaying the most recent and the previous versions of the configuration file.
 
-</td></tr><tr><td id="d316840e220">
+</td></tr><tr><td id="d325911e222">
 
 **Discovery**
 

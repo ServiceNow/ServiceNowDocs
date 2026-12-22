@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # App Engine Management Center release notes
@@ -22,7 +22,7 @@ The ServiceNow® App Engine Management Center application provides an innovative
 -   View insights into custom app production and usage across your organization.
 -   Analyze individual developer trends and contributions.
 
-See [App Engine Management Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/app-engine-management-center.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -39,7 +39,7 @@ App Engine Management Center \(AEMC\) was enhanced and updated in the October 20
 
 ### What's new
 
--   **[Assign Developer Sandboxes packs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/assign-dsb-packs-aemc.md)**
+-   ****
 
     Assign Developer Sandboxes packs inside AEMC. You can see how many free, purchased, and unassigned sandbox packs you have entitlements for. You can also see which instances already have sandbox packs assigned to them and whether the packs include free sandboxes.
 

@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Create a privacy case in the Privacy Workspace, Report a privacy case, Use, Privacy Case Management, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Privacy new case form

@@ -28,6 +28,18 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 AWS Elastic Beanstalk spoke v1.0.3 is the latest version. For version history of the spoke, see [AWS Elastic Beanstalk spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-aws-elastic-beanstalk.html).
 
+## Spoke dependencies
+
+If you’re having trouble installing the app, ensure that these dependent plugins are installed:
+
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+
+**Note:** Some of these plugins are licensable features and require an appropriate license if used outside the spoke implementation. For information on licenses, contact your account manager.
+
 ## Supported versions
 
 AWS Elastic Beanstalk API version 2010-12-01.

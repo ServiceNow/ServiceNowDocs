@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-01"
 reading_time_minutes: 4
 breadcrumb: [Setup AWS service accounts, Set up a cloud service account, Access to cloud environments for ITOM products, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Control AWS access and permissions using policies

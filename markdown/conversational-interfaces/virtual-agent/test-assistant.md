@@ -1,20 +1,23 @@
 ---
 title: Test a chat assistant
-description: Test your chat assistant.
+description: Simulate an end-to-end conversation with your chat assistant before you move it to production.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/conversational-interfaces/virtual-agent/test-assistant.html
 release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-14"
 reading_time_minutes: 1
 breadcrumb: [Create a chat assistant, View assistants, Configure assistants overview, Create assistants, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Test a chat assistant
 
-Test your chat assistant.
+Simulate an end-to-end conversation with your chat assistant before you move it to production.
 
 ## Before you begin
 
@@ -24,19 +27,21 @@ Role required: virtual\_agent\_admin or admin
 
 ## About this task
 
-It's important to test your assistant to simulate an end-to-end conversation before moving your experience into a production environment. Validate the user interface experience, agentic workflow results, and fallback options.
+Testing validates the user interface experience, agentic workflow results, and fallback options.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Assistant Designer** &gt; **Assistants** tab and select **Test** for the assistant you wish to test.
+1.  Navigate to **All** &gt; **Assistant Designer** &gt; **Assistants** tab and select **Test** for the assistant you need to test.
 
-    If selected portals only have the standard chat experience or only the enhanced chat experience enabled, the drop-down list doesn't appear. If both experience types are enabled, the drop-down list shows both of them.
+    The drop-down list appears when selected portals have more than one chat experience enabled.
+
+    When you select **Premium chat**, the test panel opens in the Lux UI. Testing works the same for active and inactive assistants.
+
+    \[Omitted image "sno-test-chat-lux.png"\] Alt text: Premium chat test panel in Lux UI.
 
     \[Omitted image "NAinVA-test-052026.png"\] Alt text: Option to select a chat experience when testing an assistant.
 
-    The **Test** options reflect the assistant’s configured display experiences. When multiple chat experience types are configured, a drop‑down list appears with all available testing options. If only one chat experience type is configured, the drop‑down list is not shown.
-
-    Testing a chat assistant can also be accessed when editing an assistant.
+    You can also test a chat assistant when you edit it.
 
     \[Omitted image "NAinVA-test-edit-052026.png"\] Alt text: Option to select a chat experience when testing an assistant.
 

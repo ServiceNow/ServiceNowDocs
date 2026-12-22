@@ -21,7 +21,7 @@ These roles apply to test runs, test measures, threshold rule violations, and ap
 
 |Role|Access|Contains|
 |----|------|--------|
-|sn\_st\_mgmt.test\_viewer|Read test runs, test measures, threshold rule violations, and applied consequences.|None|
+|sn\_st\_mgmt.test\_viewer|Read test runs, test measures, threshold rule violations, and applied consequences.|role\_viewer|
 |sn\_st\_mgmt.test\_writer|Write the same tables.|sn\_st\_mgmt.test\_viewer|
 |sn\_st\_mgmt.test\_creator|Create records in the same tables.|sn\_st\_mgmt.test\_viewer, sn\_st\_mgmt.test\_def\_viewer|
 |sn\_st\_mgmt.test\_delete|Delete records in the same tables.|None|
@@ -33,10 +33,15 @@ These roles apply to test definitions, threshold rules, and measure consequences
 
 |Role|Access|Contains|
 |----|------|--------|
-|sn\_st\_mgmt.test\_def\_viewer|Read test definitions, threshold rules, and measure consequences.|None|
+|sn\_st\_mgmt.test\_def\_viewer|Read test definitions, threshold rules, and measure consequences.|role\_viewer|
 |sn\_st\_mgmt.test\_def\_writer|Write the same tables.|sn\_st\_mgmt.test\_def\_viewer|
 |sn\_st\_mgmt.test\_def\_creator|Create records in the same tables. Creates test definitions and test groups.|sn\_st\_mgmt.test\_def\_viewer|
 |sn\_st\_mgmt.test\_def\_manager|Create and write test definitions. Publish, retire, archive, and copy test definitions. Publish and retire test groups.|sn\_st\_mgmt.test\_def\_creator, sn\_st\_mgmt.test\_def\_writer|
+
+**Note:**
+
+-   The sn\_st\_mgmt.test\_def\_viewer role contains role\_viewer only on an instance where the com.glide.identity.core plugin is present. On an instance without that plugin, the containment ends at sn\_st\_mgmt.test\_def\_viewer and every role that contains it works as described.
+-   These roles grant access only while a test group is in the Draft state. You can't write to or delete the test group, its test definition mappings, or its characteristic mappings after a test group is published or retired. Inserts into these tables are also rejected unless the test group is in the Draft state.
 
 **Related topics**  
 

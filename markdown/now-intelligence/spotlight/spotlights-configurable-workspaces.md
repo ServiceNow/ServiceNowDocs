@@ -9,7 +9,10 @@ classification: spotlight
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [list components, configurable workspaces, group filtering]
 breadcrumb: [Ranking records with Spotlight, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Spotlights on Platform Analytics dashboards

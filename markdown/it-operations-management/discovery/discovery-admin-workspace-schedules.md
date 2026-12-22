@@ -8,9 +8,11 @@ product: Discovery
 classification: discovery
 topic_type: concept
 last_updated: "2026-11-16"
-reading_time_minutes: 8
+reading_time_minutes: 9
 keywords: [Discovery, Admin, Workspace]
 breadcrumb: [Discovery Admin Workspace, Exploring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery Admin Workspace Schedules
@@ -27,7 +29,11 @@ Starting with v1.23.0, users with the discovery\_operator role can view schedule
 
 -   **Quick Discovery option**
 
-    Enables you to perform an IP-based discovery in just a few steps. You can select an IP range, choose the MID selection method, pick the MID Server, and run the discovery all within one interface. The **Quick Discovery** option is available from any tab on the **Schedules** page.
+    Enables you to perform an IP-based discovery in just a few steps. Enter IP addresses, choose the MID selection method, pick the MID Server, and run the discovery.
+
+    You can enter a single IP address, multiple IP addresses, an IP address range, or an IP network.Starting with v1.24.0, you can separate multiple IP addresses with commas, spaces, or new lines, or paste a list of IP addresses copied from an export.
+
+    The **Quick Discovery** option is available from any tab on the **Schedules** page.
 
 -   **New Discovery option**
 

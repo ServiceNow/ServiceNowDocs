@@ -8,7 +8,7 @@ product: Employee Experience Foundation
 classification: employee-experience-foundation
 topic_type: task
 last_updated: "2025-01-27"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [Topic Page widget, widget instance, employee slate, widget properties, featured applications, topic subtopics, topic assistance]
 breadcrumb: [Browse and topic experience, Working with EmployeeWorks capabilities, Configure, ServiceNow EmployeeWorks Web App, EmployeeWorks, Employee Service Management]
 ---
@@ -24,6 +24,8 @@ Role required: admin
 ## About this task
 
 The topic page widget displays topic-related content and applications to employees. Configure widget instance properties to control featured applications, topic subtopics display, and topic assistance prompts.
+
+**Note:** The recommended path to customize widget display is through the Admin editor functionality. For more information, see [Edit widgets inline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/eslate-configure-browse-pages-inline-config.md).
 
 ## Procedure
 

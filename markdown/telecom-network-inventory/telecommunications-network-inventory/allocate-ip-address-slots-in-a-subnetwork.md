@@ -7,7 +7,7 @@ release: brazil
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Manage IP addresses, Inventory number allocation, Define inventory records, Use, Telecommunications Network Inventory]
 ---
@@ -26,7 +26,7 @@ The subnetwork must not already have allocated IP records. To re-allocate, delet
 
 The subnetwork's CIDR must contain at most 64 addresses. This means the prefix length must be /26 or longer for IPv4, or /122 or longer for IPv6. For more information, see [Bulk allocation limits for allocated IP addresses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/bulk-allocation-limits-for-allocated-ip-addresses.md).
 
-Role required: `core.dc_ops_agent, sn_ni_core.inventory_agent`
+Role required: `sn_ni_core.dc_ops_agent, sn_ni_core.inventory_agent`
 
 ## About this task
 
@@ -83,4 +83,6 @@ Create IP Address records from one or more of the allocated IP slots. See [Creat
 [Allocated IP Address form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/allocated-ip-address-form.md)
 
 [Create an IP Subnetwork record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/create-an-ip-subnetwork-record.md)
+
+[Create Allocated IPs for a subnet by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/convert-a-subnetwork-cidr-to-allocated-ips-by-using-a-change-request.md)
 

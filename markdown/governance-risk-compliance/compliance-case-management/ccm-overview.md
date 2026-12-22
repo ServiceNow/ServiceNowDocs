@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Exploring Compliance Case Management
@@ -32,11 +34,11 @@ The Compliance Case Management application offers the following benefits for you
 -   **[Compliance case workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/compliance-case-management-workflow.md)**  
 The workflow in the Compliance Case Management application is a process that enables you to report and manage cases that need the compliance team's attention.
 -   **[Compliance request workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/compliance-request-workflow.md)**  
-Use the request workflow in the Compliance Case Management application to raise and manage compliance requests within an organization. By using this workflow, your compliance requests are addressed effectively and efficiently by your compliance team.
+Use the request workflow in Compliance Case Management to raise and manage compliance requests within an organization. Understand the stages that a compliance request goes through, from when it's raised until it's closed.
 -   **[Compliance Case Management landing page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/ccm-workspace.md)**  
 See an overview of all your compliance case-related information on your GRC: Compliance Case Management landing page. You can also create the cases, requests, and issues from this GRC: Compliance Case Management landing page.
--   **[Using the compliance case overview related list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/compliance-case-overview.md)**  
-The compliance case overview related list shows the details about a case. For example, you can see the description, state, schedule and milestones, case tasks, and issues that are related to a case in the GRC: Compliance Case Management application.
+-   **[Overview tab for compliance cases and requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/compliance-case-overview.md)**  
+The Overview tab shows the details about a compliance case or a compliance request. For example, you can see the description and state of a case or request. For a case, you can also see the schedule and milestones, case tasks, and issues in the GRC: Compliance Case Management application.
 -   **[Smart assessments in Compliance Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/smart-assessment-in-ccm.md)**  
 Use the Smart Assessment Engine to perform smart assessments on compliance case action tasks.
 -   **[360° Relationship Visualization of a compliance case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/case-task-visualization.md)**  

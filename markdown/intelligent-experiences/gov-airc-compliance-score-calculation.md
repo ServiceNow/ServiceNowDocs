@@ -9,6 +9,8 @@ last_updated: "2026-10-05"
 reading_time_minutes: 3
 keywords: [compliance score, AI system compliance, entity compliance score, AI Risk and Compliance]
 breadcrumb: [Reviewing regulatory classification and compliance status, Reviewing AI governance posture and compliance status, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Compliance score calculation

@@ -20,7 +20,7 @@ If the **glide.soap.require\_content\_type\_xml** system property is not set to 
 
 Ensure that the property **glide.soap.require\_content\_type\_xml** is set to **true**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

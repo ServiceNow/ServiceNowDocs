@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/components-installed-catalog-mgmt.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-11-23"
+reading_time_minutes: 5
 breadcrumb: [Product Catalog Management reference, Lead-to-cash foundation, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Product Catalog Management
@@ -130,7 +132,6 @@ Views products, resources, services, product, service, and resource categories, 
 -   canvas\_user
 -   decision\_table\_reader
 -   sn\_prd\_pm.product\_model\_characteristic\_viewer
--   sn\_gd\_core.decision\_tree\_user
 -   sn\_prd\_pm.characteristics\_viewer
 
 </td></tr><tr><td>
@@ -162,7 +163,116 @@ Granular role for viewing records in the Product Model Characteristics table.
 None
 
 </td></tr></tbody>
-</table>## Scheduled jobs installed
+</table>## Catalog access by persona
+
+Persona roles get catalog access through roles that other applications grant, not through roles that Product Catalog Management installs. The following table lists the catalog role that each persona role contains.
+
+<table id="table_persona_access_pcm"><thead><tr><th>
+
+Persona \[role\]
+
+</th><th>
+
+Catalog role
+
+</th></tr></thead><tbody><tr><td>
+
+Customer contact
+
+ \[sn\_customerservice.customer\]
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+Consumer
+
+ \[sn\_customerservice.consumer\]
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+Partner
+
+ \[sn\_customerservice.partner\]
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+Customer service agent
+
+ \[sn\_customerservice\_agent\]
+
+</td><td>
+
+sn\_prd\_pm.product\_catalog\_viewer
+
+</td></tr><tr><td>
+
+Consumer agent
+
+ \[sn\_customerservice.consumer\_agent\]
+
+</td><td>
+
+sn\_prd\_pm.product\_catalog\_viewer
+
+</td></tr><tr><td>
+
+Sales agent
+
+ \[sn\_sales\_common.sales\_agent\]
+
+</td><td>
+
+sn\_prd\_pm.product\_catalog\_viewer
+
+ Inherited through the sn\_opty\_mgmt\_core.opportunity\_writer and sales\_agreement\_writer roles.
+
+</td></tr><tr><td>
+
+Sales restricted agent
+
+ \[sn\_sales\_common.sales\_restricted\_agent\]
+
+</td><td>
+
+sn\_prd\_pm.product\_catalog\_viewer
+
+</td></tr><tr><td>
+
+Partner B2B deal registration initiator
+
+ \[sn\_prm\_dr.partner\_b2b\_deal\_reg\_initiator\]
+
+</td><td>
+
+sn\_prd\_pm.product\_catalog\_viewer
+
+</td></tr><tr><td>
+
+Partner B2C deal registration initiator
+
+ \[sn\_prm\_dr.partner\_b2c\_deal\_reg\_initiator\]
+
+</td><td>
+
+sn\_prd\_pm.product\_catalog\_viewer
+
+</td></tr></tbody>
+</table>No persona role contains the External product viewer \[sn\_prd\_pm.external\_product\_viewer\] role. The Product model characteristic granular viewer \[sn\_prd\_pm.product\_model\_characteristic\_granular\_viewer\] role is contained by the sn\_install\_base.customer\_install\_base\_viewer role.
+
+## Scheduled jobs installed
+
+The following table lists the jobs that can be scheduled or run on demand.
 
 <table id="table_scheduled_jobs_pcm"><thead><tr><th>
 
@@ -174,11 +284,91 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
+Scheduled job to publish stopwords dictionary, search profiles and index tables
+
+</td><td>
+
+Publishes the stopwords dictionary, search profiles, and index tables that catalog search uses.
+
+</td></tr><tr><td>
+
+Migrate prod chars values to char options
+
+</td><td>
+
+Migrates product characteristic values to characteristic options.
+
+</td></tr><tr><td>
+
 Channel availability sweep for product offerings
 
 </td><td>
 
 Recomputes which sales channels a published product offering is available on, based on its channel-specific release dates. Runs nightly and can also be run on demand.
+
+</td></tr><tr><td>
+
+Scheduled job with an upgrade script to set 'allow\_multiple\_configurations' to true on an Offering
+
+</td><td>
+
+Upgrade script that sets the allow\_multiple\_configurations field to true on product offerings.
+
+</td></tr><tr><td>
+
+Set Customer Visible on Service Models
+
+</td><td>
+
+Sets the Customer Visible field on service models.
+
+</td></tr><tr><td>
+
+Schedule job to populate code field on master entities
+
+</td><td>
+
+Populates the Code field on catalog master entity records.
+
+</td></tr><tr><td>
+
+Schedule job to modify code field on characteristic records that contain special characters
+
+</td><td>
+
+Modifies the Code field on characteristic records whose code contains special characters.
+
+</td></tr><tr><td>
+
+Scheduled job to populate product\_offering\_categories glide list for product offerings
+
+</td><td>
+
+Populates the product\_offering\_categories list field on product offerings.
+
+</td></tr><tr><td>
+
+Schedule Job with upgrade script to populate code
+
+</td><td>
+
+Upgrade script that populates the Code field on catalog records.
+
+</td></tr><tr><td>
+
+Schedule job to populate name field on product offering characteristics
+
+</td><td>
+
+Populates the Name field on product offering characteristic records.
+
+</td></tr><tr><td>
+
+Populate offer\_type\_variant and default\_uom for product offerings
+
+</td><td>
+
+Populates the offer\_type\_variant and default\_uom fields on product offerings.
 
 </td></tr></tbody>
 </table>## Tables installed
@@ -193,7 +383,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-Catalog Category
+Catalog To Category Relationship
 
  \[sn\_prd\_pm\_catalog\_category\_relationship\]
 
@@ -219,7 +409,7 @@ Characteristic
 
 </td><td>
 
-Stores characteristic records.
+Stores characteristics, including the input type, minimum and maximum cardinality, and default value.
 
 </td></tr><tr><td>
 
@@ -259,7 +449,7 @@ Characteristic Group
 
 </td><td>
 
-Stores characteristic group records.
+Stores characteristic groups, which are ordered lists of characteristics.
 
 </td></tr><tr><td>
 
@@ -299,7 +489,7 @@ Product Price
 
 </td><td>
 
-Stores pricing records for products.
+Stores monthly recurring charges \(MRC\) and non-recurring charges \(NRC\) for product offerings and product models.
 
 </td></tr><tr><td>
 
@@ -329,7 +519,7 @@ Product Offering
 
 </td><td>
 
-Stores product offering records.
+Stores product offerings, including the offering type, pricing method, life cycle status, linked product specification, and version history.
 
 </td></tr><tr><td>
 
@@ -339,7 +529,7 @@ Product Offering Catalog
 
 </td><td>
 
-Stores catalog records for product offerings.
+Stores product offering catalogs and the cached category hierarchy of each catalog.
 
 </td></tr><tr><td>
 
@@ -349,7 +539,7 @@ Product Offering Category
 
 </td><td>
 
-Stores category records for product offerings.
+Stores product offering categories. Leaf categories contain product offerings directly.
 
 </td></tr><tr><td>
 
@@ -379,7 +569,7 @@ Product Offering Characteristic
 
 </td><td>
 
-Stores characteristics associated with a product offering.
+Stores the characteristics associated with a product offering, including whether customer input is required.
 
 </td></tr><tr><td>
 
@@ -389,7 +579,7 @@ Product Offering Family
 
 </td><td>
 
-Stores product offering family records.
+Stores product offering families.
 
 </td></tr><tr><td>
 
@@ -409,7 +599,7 @@ Product Offering Relationship
 
 </td><td>
 
-Stores relationships between product offerings.
+Stores relationships between product offerings, including the minimum, maximum, and default quantities.
 
 </td></tr><tr><td>
 
@@ -419,7 +609,7 @@ Product Offering Relationship Characteristic
 
 </td><td>
 
-Stores characteristics for product offering relationships.
+Stores the characteristic values set on a child product offering in a bundle.
 
 </td></tr><tr><td>
 
@@ -429,17 +619,17 @@ Product Offering Relationship Group
 
 </td><td>
 
-Stores group records for product offering relationships.
+Stores groups of product offering relationships, including the minimum and maximum number of options a user can select from each group.
 
 </td></tr><tr><td>
 
-Unit of Measure
+Product Offering Unit of Measure
 
  \[sn\_prd\_pm\_product\_offering\_uom\]
 
 </td><td>
 
-Stores unit of measure records for product offerings.
+Stores the units of measure available for a product offering, including the default unit of measure.
 
 </td></tr><tr><td>
 
@@ -451,6 +641,8 @@ Product Specification
 
 Stores product specification records.
 
+ The Product Specification \[sn\_prd\_pm\_product\_specification\] table extends the Specification \[sn\_prd\_pm\_specification\] table.
+
 </td></tr><tr><td>
 
 Resource Specification
@@ -460,6 +652,8 @@ Resource Specification
 </td><td>
 
 Stores resource specification records.
+
+ The Resource Specification \[sn\_prd\_pm\_resource\_specification\] table extends the Specification \[sn\_prd\_pm\_specification\] table.
 
 </td></tr><tr><td>
 
@@ -471,6 +665,8 @@ Service Specification
 
 Stores service specification records.
 
+ The Service Specification \[sn\_prd\_pm\_service\_specification\] table extends the Specification \[sn\_prd\_pm\_specification\] table.
+
 </td></tr><tr><td>
 
 Specification
@@ -479,7 +675,7 @@ Specification
 
 </td><td>
 
-Stores specification records.
+Base table for specifications. Stores the specification code, life cycle status \(Draft, Published, Archived, or Retired\), version history, and characteristic group.
 
 </td></tr><tr><td>
 
@@ -489,7 +685,7 @@ Specification Category
 
 </td><td>
 
-Stores category records for specifications.
+Stores specification categories and links each one to a CMDB model category.
 
 </td></tr><tr><td>
 
@@ -509,7 +705,7 @@ Specification Characteristic
 
 </td><td>
 
-Stores characteristic records for specifications.
+Stores the characteristics associated with a specification, including whether each one is mandatory and its default value.
 
 </td></tr><tr><td>
 
@@ -519,7 +715,7 @@ Specification Relationship
 
 </td><td>
 
-Stores relationship records between specifications.
+Stores relationships between specifications, such as composed of or bundles, including quantities and an associated configuration rule.
 
 </td></tr><tr><td>
 
@@ -559,7 +755,7 @@ Unit of Measure
 
 </td><td>
 
-Stores unit of measure records.
+Stores units of measure. Each unit of measure belongs to a unit of measure class.
 
 </td></tr><tr><td>
 
@@ -579,7 +775,7 @@ Product Visuals
 
 </td><td>
 
-Stores visual asset records for products.
+Stores images and thumbnails for product offerings, including the primary visual.
 
 </td></tr><tr><td>
 

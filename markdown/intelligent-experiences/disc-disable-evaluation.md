@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, use]
 breadcrumb: [Evaluating AI systems, Managing your AI asset inventory, Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Disable evaluation for an AI system
@@ -17,48 +19,49 @@ Stop generating evaluation scores for one or more AI systems by disabling evalua
 
 ## Before you begin
 
-Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_steward
+**Note:** Users with the sn\_ai\_asset\_mgmt.ai\_asset\_owner role can disable evaluations only for assets that they own.
 
-**Note:** Users with the AI asset owner \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\] role can only disable evaluations for assets that they own.
+Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_steward
 
 ## About this task
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
 
-2.  On the Overview tab, disable evaluation for one or more AI systems.
+2.  Disable evaluation for one or more AI systems.
 
-<table><thead><tr><th align="left" id="d171920e106">
+<table><thead><tr><th align="left" id="d180072e109">
 
 Option
 
-</th><th align="left" id="d171920e109">
+</th><th align="left" id="d180072e112">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d171920e115">
+</th></tr></thead><tbody><tr><td id="d180072e118">
 
 **Disable evaluation for a single AI system**
 
 </td><td>
 
 1.  Select the AI system's display name to open its asset record.
-2.  From the **Actions** list, select **Turn off evaluation**.
+2.  Select the Action icon \(\[Omitted image "aict-action.png"\] Alt text:\), and select **Turn off evaluation**.
 3.  In the confirmation dialog box, review the AI system that you selected.
 4.  Select **Turn off evaluation** to confirm.
 
 
-</td></tr><tr><td id="d171920e148">
+</td></tr><tr><td id="d180072e153">
 
 **Disable evaluation for multiple AI systems**
 
 </td><td>
 
 1.  Select the check box for each AI system that you want to disable evaluation for.
-2.  From the **Action** list, select **Disable evaluation**.
+2.  Select the Action icon \(\[Omitted image "aict-action.png"\] Alt text:\), and select **Disable evaluation**.
 3.  In the confirmation dialog box, review each AI system that you selected and its current state, and optionally remove any AI system that you don't want to update.
-4.  Select **Turn off evaluation** to confirm.
+4.  Remove any AI system that you don't want to update by selecting X.
+5.  Select **Turn off evaluation** to confirm.
 
 
 </td></tr></tbody>

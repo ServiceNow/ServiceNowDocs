@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [PostgreSQL connector, zero-copy connector, JDBC connector, relational database, data fabric]
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # PostgreSQL
@@ -22,6 +24,8 @@ Connection admins set up connections to PostgreSQL in the Zero Copy Connector Hu
 This connector is available starting with Australia patch 6.
 
 For specific functionality limitations, see [Workflow Data Fabric - Primary Connectors Limitations \[KBB0010487\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KBB0010487).
+
+The connector supports primary key and composite \(unique\) key detection on PostgreSQL tables.
 
 The connector supports pushdown for the following Glide queries and list view operations, allowing most queries to execute at the data source:
 
@@ -43,26 +47,21 @@ The connector also supports the following statistical aggregate pushdowns: `STDD
 
 **Note:** The following PostgreSQL data types aren't supported: `BYTEA`, `UUID`, `JSON`, `JSONB`, `VECTOR`, `HSTORE`, `ARRAY`, `GEOMETRY`, `GEOMETRY(GEOMETRY TYPE, SRID)`, and `POINT`.
 
-|PostgreSQL|Data fabric table|
-|----------|-----------------|
-|bit|True/False|
-|boolean|True/False|
-|smallint|Integer|
-|integer|Integer|
+|Source data type|Data fabric table|
+|----------------|-----------------|
 |bigint|Long|
-|real|Floating Point Number|
-|double|Floating Point Number|
-|numeric\(p, s\)|Decimal|
-|decimal\(p', s'\)|Decimal|
-|numeric \(unconstrained\)|Decimal|
-|char\(n\)|Char \(fixed-length character field\)|
-|varchar\(n\)|String \(variable-length character field\)|
-|enum|String|
+|boolean|True/False|
+|char|Char|
 |date|Date|
-|time\(n\)|Basic Time|
-|timestamp\(n\)|Basic Date/Time|
-|timestampz\(n\)|Date/Time|
-|money|String|
+|decimal|Decimal|
+|double|Floating Point Number|
+|integer|Integer|
+|real|Floating Point Number|
+|smallint|Integer|
+|time|Basic Time|
+|timestamp|Basic Date/Time|
+|timestamp with time zone|Date/Time|
+|varchar|String|
 
 **Related topics**  
 

@@ -9,7 +9,9 @@ classification: financial-services-card-operations
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Card Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage credit card service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Blocking a credit card
@@ -26,7 +28,7 @@ When a customer requests to block a credit card, a credit card service case is c
 
     If the request is for only temporarily blocking the credit card, the case remains in the Work in Progress state and in the Update Account stage until the end date that is specified in the case. The system automatically creates a new credit card service case on the specified end date to unblock the card.
 
-    The **sn\_bom\_credit\_card.reserverd\_hours\_to\_unblock\_credit\_card** [card property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-card-operations/properties-installed-card-ops.md) defines the number of hours before the end date when the system creates a case to unblock the credit card.
+    The **sn\_bom\_credit\_card.reserverd\_hours\_to\_unblock\_credit\_card** [card property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/properties-installed-card-ops.md) defines the number of hours before the end date when the system creates a case to unblock the credit card.
 
 
 For more information on the flows that are installed with the Financial Services Card Operations application, see [Designer flows for Financial Services Operations applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/flow-designer-flows-fso-apps.md).

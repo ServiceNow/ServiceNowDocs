@@ -10,6 +10,22 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Install and configure Security Incident Response, Security Incident Response setup, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Other additional Security Incident Response setup tasks
@@ -112,7 +128,7 @@ You can configure notifications to be sent to specific recipients when selected 
 
 
 </td></tr></tbody>
-</table>3.  Click the **Assignment** tab and fill in the fields.
+</table>3.  Select the **Assignment** tab and fill in the fields.
 
 <table id="table_gjj_3vk_ls"><thead><tr><th>
 
@@ -212,7 +228,7 @@ Auto-selection attempt to assign the same agent to all tasks in a request
 Enable this option to auto-assign all response tasks for a security incident to the same agent.
 
 </td></tr></tbody>
-</table>4.  Click the **Add-ons** tab and fill in the fields.
+</table>4.  Select the **Add-ons** tab and fill in the fields.
 
     |Field|Description|
     |-----|-----------|
@@ -221,7 +237,7 @@ Enable this option to auto-assign all response tasks for a security incident to 
     |Enable managed documents|Enable this option to add a related list to managed documents.|
     |Enable task activities|Enable this option to log task interactions and communications, such as phone calls and email messages.|
 
-5.  Click **Save**.
+5.  Select **Save**.
 
 
 ## Lock down security administration
@@ -248,9 +264,9 @@ Role required: sn\_si.admin
 
     \[Omitted image "system-applications.png"\] Alt text: System applications.
 
-5.  Click **Security Incident Response**.
+5.  Select **Security Incident Response**.
 
-6.  Scroll down to the **Related Links** and click **Remove from the role contained by admin**.
+6.  Scroll down to the **Related Links** and select **Remove from the role contained by admin**.
 
 7.  Log out and log back in.
 

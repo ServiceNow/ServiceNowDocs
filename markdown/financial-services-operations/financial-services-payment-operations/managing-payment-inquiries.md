@@ -11,7 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [payment inquiries, Beneficiary Claim Non-Receipt, BCNR, Payment in Error, PiE, internal inquiries, external inquiries, inquiry cases, payment claims, Customer Service Portal, Consumer Service Portal, third-party banks, assignment rules, inquiry agents]
 audience: [other, other, other]
-breadcrumb: [Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+category: Financial Services
 ---
 
 # Managing payment inquiries

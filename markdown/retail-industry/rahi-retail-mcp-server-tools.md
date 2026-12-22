@@ -9,6 +9,9 @@ last_updated: "2026-09-23"
 reading_time_minutes: 4
 keywords: [Retail MCP Server, MCP tools, get\_my\_store, get\_store\_devices, store services case]
 breadcrumb: [Retail MCP Server, ServiceNow Otto for Retail Service Management \(RSM\), Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Retail MCP Server tools

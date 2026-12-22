@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure Appointment Booking, Configuring Appointment Booking, Additional scheduling configuration options, Setting up a Field Service scheduling method, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create service configuration rules for a service configuration
@@ -19,6 +21,8 @@ Configure appointment booking rules for a service configuration, for example, Po
 ## Before you begin
 
 Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
+
+Create a service configuration for which this rule applies. For more information, see [Create or modify service configuration for Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/appt-booking-create-service-config.md).
 
 ## About this task
 

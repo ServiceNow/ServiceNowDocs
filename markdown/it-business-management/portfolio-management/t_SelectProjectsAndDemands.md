@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Legacy- Plan the portfolio, Legacy portfolio workbench, Portfolio Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Legacy- Select demands and projects for portfolio planning
@@ -30,7 +32,7 @@ In this stage, you can perform a what-if analysis by including or excluding dema
 
 2.  In the [planning view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/portfolio-management/demands-projects-view-port-workbench.md) of portfolio workbench.
 
-<table id="choicetable_gqr_bgj_nx"><tbody><tr><td id="d209564e92">
+<table id="choicetable_gqr_bgj_nx"><tbody><tr><td id="d214566e94">
 
 **In Bubble Chart**
 
@@ -41,7 +43,7 @@ Right-click and select:-   **View demand** to open and view the [demand form](ht
 -   **Remove** to exclude a demand from portfolio planning.
 
 
-</td></tr><tr><td id="d209564e126">
+</td></tr><tr><td id="d214566e128">
 
 **In Timeline View**
 

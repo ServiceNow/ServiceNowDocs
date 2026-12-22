@@ -9,17 +9,15 @@ classification: dispute-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Resolving disputes without network integration, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Card disputes without network integration, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Investigating a dispute
 
 Complete tasks such as determining a recovery option, writing off a disputed transaction amount, and provide immediate final credit, notify the merchant, initiate provisional credit, determine reversal of provisional credit, and investigate the transaction.
 
--   **[Detect friendly fraud](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/resolve-friendly-fraud.md)**  
-Detect friendly fraud and determine the course of action required depending on the amount being disputed, the customer relationship, and the outcome of the detection logic. When the Friendly fraud AI agent is enabled as part of the Help resolve friendly fraud disputes agentic workflow, the agent recommends an action and helps draft the customer response.
--   **[Manage customer communication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/resolve-fraud-customer-communication.md)**  
-Provide a response and feedback to the customer for a decision made on a dispute, such as friendly fraud.
 -   **[Issue provisional credit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/provide-provisional-credit-to-customer.md)**  
 Initiate temporary provisional credit to the card holder.
 -   **[Determine recovery option for providing final credit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/recovery-option-for-final-credit.md)**  
@@ -31,5 +29,5 @@ Issue immediate final credit to the card holder.
 -   **[Review participating merchant alerts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/alert-merchant-regarding-dispute.md)**  
 Alert the merchant about a card transaction dispute.
 
-**Parent Topic:**[Managing disputes without network integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-dispute-case.md)
+**Parent Topic:**[Card disputes without network integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-dispute-case.md)
 

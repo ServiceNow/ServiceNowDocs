@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/quote-tm-ui-ef
 release: brazil
 topic_type: reference
 last_updated: "2026-05-07"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Layouts, ServiceNow Quote Experience, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Quote Experience layout UI effects
@@ -158,6 +160,8 @@ uieffect:
   target: tab
   location: "https://google.com/search?q={txn.custom.search}"
 ```
+
+**Note:** The transaction field must be placed on the layout for the event button to access its value. The field can be hidden, which is usually the preferred approach.
 
 Add to favorites \(YAML\):
 

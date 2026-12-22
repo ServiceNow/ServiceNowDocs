@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [insurance csr customer insights ai agent, generate insurance customer insights, insurance customer 360 now assist, insurance ai agent customer 360, insurance policy insights, insurance claims insights, insurance coverage insights, agentic contact center insurance ai insights]
-breadcrumb: [Using Agentic Contact Center for Insurance, Agentic Contact Center for Insurance, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Using Agentic Contact Center for Insurance, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Generate customer insights in the Customer 360 page for Agentic Contact Center for Insurance

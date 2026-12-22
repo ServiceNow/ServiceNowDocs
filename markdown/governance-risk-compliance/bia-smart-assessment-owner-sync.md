@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/bia-smart-assessment-owner-sync.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 4
 keywords: [BIA, business impact analysis, owner sync, field reference]
 breadcrumb: [Group owner fields and role requirements, Reference, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # BIA owner field reference and validation rules

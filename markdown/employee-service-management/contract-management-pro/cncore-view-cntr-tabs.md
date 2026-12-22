@@ -11,6 +11,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 1
 keywords: [contract repository, CNTR, contract record tabs]
 breadcrumb: [Manage contract records, Manage, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # View contract repository record

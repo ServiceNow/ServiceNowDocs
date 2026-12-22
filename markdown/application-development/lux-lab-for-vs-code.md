@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/lux-lab-for-vs-code.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-29"
-reading_time_minutes: 4
+last_updated: "2026-12-04"
+reading_time_minutes: 5
 keywords: [Lux Lab for VS Code, Requirements, Instance connections, What it provides, Commands, Workflow]
 breadcrumb: [Development tooling, Exploring Lux, Lux Development, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
@@ -92,7 +92,7 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade
 
 </td></tr></tbody>
 </table>The **Lux: Show Environment Check** command displays the required and detected versions for Node.js, pnpm, and ServiceNow SDK. After fixing a failure, run **Lux: Re-check Environment**.
@@ -106,6 +106,8 @@ You connect to an instance from **Instance Explorer** in the [Lux Lab](https://r
 -   **Basic**
 
     You enter your username, password, and a unique profile alias. The extension validates the credentials against the instance, then stores the profile in VS Code SecretStorage. The extension masks passwords and doesn't write them to the project.
+
+    If your account has multifactor authentication \(MFA\) enabled, the extension also prompts for a 6-digit code from your authenticator app. The extension supports only authenticator app \(TOTP\) codes. After you enter a code, the extension keeps you logged in, so it doesn't ask for a code for each feature, and it doesn't ask for a new code for up to 12 hours after you reload VS Code.
 
 -   **OAuth**
 
@@ -143,6 +145,8 @@ Open the **Command Palette** \(`Cmd+Shift+P` on macOS, `Ctrl+Shift+P` on Windows
 -   `Lux: Refresh Instance Explorer`
 -   `Lux: Create LUX Project`
 -   `Lux: Create Page`
+-   `Lux: Create Page Variant`
+-   `Lux: Clone from existing`
 -   `Lux: Run Script...`
 -   `Lux: Build`
 -   `Lux: Deploy`
@@ -156,6 +160,8 @@ Selecting and holding \(or right-clicking\) a project, page, widget, or preview-
 The `Lux: Create Lux Project` command scaffolds a standalone application. You select the instance, the parent folder, the application name, the project folder name, the **Standalone App** template, and the scope suffix. When the extension retrieves the vendor prefix from the instance, the prefix is fixed and only the suffix is editable. The extension then scaffolds, installs dependencies, and opens the project. The `Lux: Create Page` command adds a route and creates `pages/<page-slug>/page.js`.
 
 For extension applications rather than standalone ones, see [Create an extension application with Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-an-extension-application-with-lux-lab.md).
+
+**Parent Topic:**[Development tooling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/development-tooling.md)
 
 **Related topics**  
 

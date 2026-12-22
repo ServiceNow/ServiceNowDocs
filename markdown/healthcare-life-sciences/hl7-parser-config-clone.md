@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [parser configuration, clone parser config, customize parser]
 breadcrumb: [Connect your integration engine to ServiceNow, HL7 v2.x Integration, Healthcare Integrations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Clone and customize a parser configuration

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/install-workflow-data-fabric.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Configure, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Install Workflow Data Fabric Home store applications
@@ -29,7 +31,7 @@ Roles are installed with the Workflow Data Fabric Home store applications. For m
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **All Available Applications** &gt; **All**.
 
-2.  Find the Connect Hub \(sn\_wdf\_connect\_hub\) Home store applications using the filter criteria and search bar.
+2.  Find the Connect Hub \(sn\_wdf\_connect\_hub\) store application using the filter criteria and search bar.
 
     You can search for the application by its name or ID. If you cannot find the application, you might have to request it from the ServiceNow Store.
 
@@ -38,7 +40,7 @@ Roles are installed with the Workflow Data Fabric Home store applications. For m
     |WDF Unified Hub|sn\_wdf\_unified\_hub|
     |ServiceNow Otto for Workflow Data Fabric \(WDF\)|sn\_nowassist\_wdf|
 
-    A list of the versions available to you are displayed.
+    A list of the versions available are displayed.
 
 3.  Select a version from the list and select **Install**.
 

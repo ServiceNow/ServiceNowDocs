@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Managing appointments
@@ -31,7 +33,7 @@ Agents and dispatchers can also book appointments on behalf of customers. Bookin
 
 When Dynamic Scheduling is enabled and availability method is set to Scripted, Appointment Booking checks whether suitable technicians are available during the requested appointment slot. The system displays appointment availability only if suitable technicians can work during that time period.
 
-When Capacity and Reservations Management is installed, the system factors in capacity and reservation rules from the Capacity Management module as it presents available slots for booking new appointments or rescheduling existing ones. For more information, see [Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-management.md).
+When Capacity and Reservations Management is installed, the system factors in capacity and reservation rules from the Capacity Management module as it presents available slots for booking new appointments or rescheduling existing ones. For more information, see [Capacity and reservations management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-management.md).
 
 ## Using overview
 

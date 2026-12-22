@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Data model, Reference, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Service Exchange for Consumers data model
@@ -491,4 +493,5 @@ admin
  sn\_sb.admin
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Service Exchange data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-data-model.md)
+

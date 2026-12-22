@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Platform Analytics release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Platform Analytics release notes, Product release notes]
 ---
 
 # Predictive Intelligence release notes
@@ -23,13 +23,13 @@ With Predictive Intelligence you can harness the power of machine learning for u
 -   Recommend resolutions to cases that are similar to previous ones.
 -   Identify major outages based on incoming incidents.
 
-See [Predictive Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/predictive-intelligence-landing.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
 -   **Activation information**
 
-    Predictive Intelligence is a ServiceNow AI Platform feature that is active by default. For details see [Install Predictive Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-predictive-intelligence.md).
+    Predictive Intelligence is a ServiceNow AI Platform feature that is active by default. For details see .
 
 
 **Parent Topic:**[Platform Analytics release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/analytics-intel-report-rn-landing.md)
@@ -40,7 +40,7 @@ The September 2026 release offers an optional parameter for Classification solut
 
 ### What's new
 
--   **[Test time explainability](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/predictive-intel-test-time-explain.md)**
+-   ****
 
     Understand the reasons your machine learning solution made a specific prediction with Test time explainability, which returns a list of input features that influenced the prediction. Applies to Classification solutions only. Example script provided.
 

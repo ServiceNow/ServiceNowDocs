@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Components, Record pages and page templates, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Record List component bundle
@@ -21,7 +23,7 @@ Starting with the Zurich release, CRM Workspace record pages use the Record List
 For more information, see the following topics:
 
 -   [Record list](https://horizon.servicenow.com/workspace/components/record-list?release=brazil)
--   Record list bundle
+-   [Record list bundle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/record-list-bundle-component-setup.md)
 
 ## Upgrade information
 

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/platform-security/exploring-hig
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 11
+reading_time_minutes: 10
 breadcrumb: [High Security Settings]
 ---
 
@@ -106,7 +106,7 @@ Yes in new instances
 
 </td><td>
 
-[Escape jelly script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-escape-jelly.md)
+[Escape Jelly script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-escape-jelly.md)
 
 </td></tr><tr><td>
 
@@ -222,7 +222,7 @@ Yes
 
 </td><td>
 
-[Escape HTML in list views \[Updated in Security Center 1.3 and 1.5\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-escape-html.md)
+[Escape HTML in list views](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-escape-html.md)
 
 </td></tr><tr><td>
 
@@ -238,7 +238,7 @@ Yes
 
 </td><td>
 
-[Escape JavaScript \[Updated in Security Center 1.3\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-escape-javascript.md)
+[Escape JavaScript](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-escape-javascript.md)
 
 </td></tr><tr><td>
 
@@ -683,7 +683,7 @@ false
 
 </td><td>
 
-[Prevent Users From Accepting Warning To Bypass CSRF Validation \[Updated in Security Center 1.3 and 1.5\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-csrf-strict-validation.md)
+
 
 </td></tr><tr><td>
 

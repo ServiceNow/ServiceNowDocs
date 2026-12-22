@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Initiating a chargeback, Resolving disputes without network integration, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Initiating a chargeback, Card disputes without network integration, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Return funds to merchant
@@ -57,7 +59,7 @@ If a decision to refund the merchant was selected during the Review representmen
 
 ## Result
 
-The task updates to the Close complete state. If the transaction was the only or final transaction to be resolved for the case, the case moves to the Closure stage. See [Close a card dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/closure-dispute-case.md) for more information.
+The task updates to the Close complete state. If the transaction was the only or final transaction to be resolved for the case, the case moves to the Closure stage. See [Close a dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/closure-dispute-case.md) for more information.
 
 **Parent Topic:**[Initiating a chargeback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/initiate-a-chargeback.md)
 

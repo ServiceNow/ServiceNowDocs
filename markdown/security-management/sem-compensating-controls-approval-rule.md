@@ -5,9 +5,13 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/sem-compensating-controls-approval-rule.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Questionnaire support in Exception Management via Smart Assessment, Exception Management Overview, Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Questionnaire Configuration form fields

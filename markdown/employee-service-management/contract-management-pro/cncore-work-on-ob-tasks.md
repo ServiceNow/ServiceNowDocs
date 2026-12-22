@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Obligation Management, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create obligations manually
@@ -24,15 +26,15 @@ Role required: sn\_cm\_obligation.obligation\_user
 
 1.  Open the obligation task from the email notification or Employee Center.
 
-<table id="choicetable_ix4_gbl_trb"><thead><tr><th align="left" id="d413981e60">
+<table id="choicetable_ix4_gbl_trb"><thead><tr><th align="left" id="d421911e62">
 
 Options
 
-</th><th align="left" id="d413981e63">
+</th><th align="left" id="d421911e65">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d413981e69">
+</th></tr></thead><tbody><tr><td id="d421911e71">
 
 **From the email notification**
 
@@ -40,7 +42,7 @@ Steps
 
 Select the link in the notification email sent when an obligation task is assigned to you to access the task.
 
-</td></tr><tr><td id="d413981e78">
+</td></tr><tr><td id="d421911e80">
 
 **From Employee Center**
 

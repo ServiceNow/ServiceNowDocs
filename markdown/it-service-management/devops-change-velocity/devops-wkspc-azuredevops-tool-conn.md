@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 20
 breadcrumb: [Azure DevOps, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard Azure DevOps to DevOps Change Velocity — Workspace
@@ -41,15 +47,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard Azure DevOps.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d43860e224">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d41534e228">
 
 Option
 
-</th><th align="left" id="d43860e227">
+</th><th align="left" id="d41534e231">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d43860e233">
+</th></tr></thead><tbody><tr><td id="d41534e237">
 
 **Homepage**
 
@@ -59,7 +65,7 @@ Steps
 2.  On the  Connect to a tool  modal, select Azure DevOps from the appropriate category \(Orchestration, Plan, Code, Artifact, or Software quality\).
 
 
-</td></tr><tr><td id="d43860e257">
+</td></tr><tr><td id="d41534e261">
 
 **Applications module**
 
@@ -71,7 +77,7 @@ Steps
 4.  On the  Connect to a tool  modal, select Azure DevOps from the appropriate category \(Orchestration, Plan, Code, Artifact, or Software quality\).
 
 
-</td></tr><tr><td id="d43860e306">
+</td></tr><tr><td id="d41534e310">
 
 **Tools module**
 
@@ -99,7 +105,7 @@ Steps
 
 3.  In the Enter Azure DevOps instance details section, select one of the following values in the **Credential type** field.
 
-<table id="choicetable_j33_jgk_lcc"><tbody><tr><td id="d43860e413">
+<table id="choicetable_j33_jgk_lcc"><tbody><tr><td id="d41534e417">
 
 **Personal Access Token**
 
@@ -107,7 +113,7 @@ Steps
 
 Enter the password or access token to access this instance.For information on creating a PAT, see [Personal access token \(PAT\)](https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page). \[Omitted image "ado-pat-01.png"\] Alt text: Connect to a tool - ADO PAT
 
-</td></tr><tr><td id="d43860e433">
+</td></tr><tr><td id="d41534e437">
 
 **OAuth 2.0**
 
@@ -241,15 +247,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard Azure DevOps.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d43860e1069">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d41534e1075">
 
 Option
 
-</th><th align="left" id="d43860e1072">
+</th><th align="left" id="d41534e1078">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d43860e1078">
+</th></tr></thead><tbody><tr><td id="d41534e1084">
 
 **Homepage**
 
@@ -259,7 +265,7 @@ Steps
 2.  On the  Connect to a tool  modal, select Azure DevOps from the appropriate category \(Orchestration, Plan, Code, Artifact, or Software quality\).
 
 
-</td></tr><tr><td id="d43860e1102">
+</td></tr><tr><td id="d41534e1108">
 
 **Applications module**
 
@@ -271,7 +277,7 @@ Steps
 4.  On the  Connect to a tool  modal, select Azure DevOps from the appropriate category \(Orchestration, Plan, Code, Artifact, or Software quality\).
 
 
-</td></tr><tr><td id="d43860e1151">
+</td></tr><tr><td id="d41534e1157">
 
 **Tools module**
 

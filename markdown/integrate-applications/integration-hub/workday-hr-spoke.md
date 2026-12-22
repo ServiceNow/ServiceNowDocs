@@ -8,8 +8,10 @@ product: Integration Hub
 classification: integration-hub
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 34
+reading_time_minutes: 35
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Workday HR Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Workday HR spoke v3.1.1 is the latest version. For version history of the spoke, see [Workday HR spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-workday-hr.html).
+Workday HR spoke v3.3.0 is the latest version. For version history of the spoke, see [Workday HR spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-workday-hr.html).
 
 ## Supported versions
 
@@ -1071,7 +1073,7 @@ Look up Skills
 
 Retrieves the details of the skills from Workday.
 
-</td></tr><tr><td rowspan="8">
+</td></tr><tr><td rowspan="10">
 
 Absence Management
 
@@ -1138,6 +1140,22 @@ Request Time Off \(Deprecated\)
 </td><td>
 
 Creates a short-term leave request.**Note:** This action uses WS-Security policy.
+
+</td></tr><tr><td>
+
+Look up Time Off Details Stream
+
+</td><td>
+
+Retrieves time off details for an employee from Workday.
+
+</td></tr><tr><td>
+
+Look up Leave of Absence Details Stream
+
+</td><td>
+
+Retrieves leave of absence details for an employee from Workday.
 
 </td></tr><tr><td rowspan="4">
 

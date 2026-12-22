@@ -1,6 +1,6 @@
 ---
-title: Manually update an application service with changes from the CMDB
-description: Ensure that an service instance is up-to-date and reflects all the latest changes to its configuration items \(CIs\). Regularly update application services to reflect any changes to CIs and their relationships in the CMDB.
+title: Manually update a service instance with changes from the CMDB
+description: Ensure that an service instance is up-to-date and reflects all the latest changes to its configuration items \(CIs\). Regularly update service instances to reflect any changes to CIs and their relationships in the CMDB.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/update-services-from-cmdb.html
 release: brazil
@@ -12,9 +12,9 @@ reading_time_minutes: 2
 breadcrumb: [Service instances \(Application services\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Manually update an application service with changes from the CMDB
+# Manually update a service instance with changes from the CMDB
 
-Ensure that an service instance is up-to-date and reflects all the latest changes to its configuration items \(CIs\). Regularly update application services to reflect any changes to CIs and their relationships in the CMDB.
+Ensure that an service instance is up-to-date and reflects all the latest changes to its configuration items \(CIs\). Regularly update service instances to reflect any changes to CIs and their relationships in the CMDB.
 
 ## Before you begin
 
@@ -22,11 +22,11 @@ Role required: app\_service\_admin
 
 ## About this task
 
-There is no mechanism or an API that automatically updates application services that were created manually. Also, you may need to manually update application services discovered by Service Mapping, if they contain manually added CIs. You can only update application services which contain manually created entry points and which are not discovered by Service Mapping.
+There is no mechanism or an API that automatically updates service instances that were created manually. Also, you may need to manually update service instances discovered by Service Mapping, if they contain manually added CIs. You can only update service instances which contain manually created entry points and which are not discovered by Service Mapping.
 
-An example of a change is deleting CIs from the CMDB or connecting two CIs one of which is part of an application service. In the first case, your application service may show a CI that no longer exists. In the second case, on the contrary, the application service omits a CI.
+An example of a change is deleting CIs from the CMDB or connecting two CIs one of which is part of a service instance. In the first case, your service instance may show a CI that no longer exists. In the second case, on the contrary, the service instance omits a CI.
 
-An update might involve adding CIs of the following CI types, which cannot be added to an application service:
+An update might involve adding CIs of the following CI types, which cannot be added to a service instance:
 
 -   NAT \[cmdb\_ci\_translation\_rule\]
 -   Endpoint \[cmdb\_ci\_endpoint\]
@@ -43,7 +43,7 @@ The maximum number of CI connections added to application services during this o
 
 In environments with domain separation, only CIs belonging to the same domain as the service instance are added into the service instance. If there is a domain hierarchy, CIs must belong to the same child domain.
 
-You can also update application services by using [APIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/use-app-services-api.md).
+You can also update service instances by using [APIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/use-app-services-api.md).
 
 ## Procedure
 

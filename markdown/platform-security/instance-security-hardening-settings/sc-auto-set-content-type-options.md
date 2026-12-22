@@ -1,5 +1,5 @@
 ---
-title: Auto set content type options \[Removed in Security Center 1.3.3\]
+title: Auto set content type options
 description: Configure the Auto set content type options property on your instance to prevent MIME confusion attacks.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-auto-set-content-type-options.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Configuration, Hardening settings, Platform Security]
 ---
 
-# Auto set content type options \[Removed in Security Center 1.3.3\]
+# Auto set content type options
 
 Configure the Auto set content type options property on your instance to prevent MIME confusion attacks.
 

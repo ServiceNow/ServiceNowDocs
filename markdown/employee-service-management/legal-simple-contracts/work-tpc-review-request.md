@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Third-party contract review requests, Requests, Legal Simple Contracts, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on a TPC review request
@@ -34,15 +36,15 @@ As a collaborator added to a request, you can access and work on the request jus
 
 3.  In the **Lists** tab, open a legal request by selecting an option under **Legal Requests**.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d299976e123">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d305752e125">
 
 Option
 
-</th><th align="left" id="d299976e126">
+</th><th align="left" id="d305752e128">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d299976e132">
+</th></tr></thead><tbody><tr><td id="d305752e134">
 
 **As an assignee**
 
@@ -54,7 +56,7 @@ Steps
 
 The state of the legal request is Work in progress and the document is Legal review.
 
-</td></tr><tr><td id="d299976e161">
+</td></tr><tr><td id="d305752e163">
 
 **As a collaborator**
 
@@ -73,15 +75,15 @@ The state of the legal request is Work in progress and the document is Legal rev
 
 5.  In the **Document Revisions** tab, manage all revisions of the contract document.
 
-<table id="choicetable_v1f_bjj_bwb"><thead><tr><th align="left" id="d299976e215">
+<table id="choicetable_v1f_bjj_bwb"><thead><tr><th align="left" id="d305752e217">
 
 Option
 
-</th><th align="left" id="d299976e218">
+</th><th align="left" id="d305752e220">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d299976e224">
+</th></tr></thead><tbody><tr><td id="d305752e226">
 
 **To review an existing document revision**
 
@@ -93,7 +95,7 @@ Steps
 -   To mark the document revision as ready, select **Ready**.
 
 
-</td></tr><tr><td id="d299976e260">
+</td></tr><tr><td id="d305752e262">
 
 **To create another document revision**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Perform Advanced Risk Assessment, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure a risk assessment methodology
@@ -30,7 +32,7 @@ After you move a RAM to the **Retired** state, you can also move it back to the 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Advanced Risk Assessment** &gt; **Risk Identification** &gt; **Risk Assessment Methodologies**.
+1.  Navigate to **All** &gt; **Advanced Risk Assessment** &gt; **Administration** &gt; **Risk Assessment Methodologies**.
 
 2.  Select **New**.
 

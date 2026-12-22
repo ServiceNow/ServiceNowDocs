@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure, Coaching, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define trigger conditions for a coaching opportunity
@@ -28,15 +30,15 @@ When the triggered conditions defined in a coaching opportunity are met, an asse
 
 1.  Create a coaching opportunity using the guided setup or by using the application navigator.
 
-<table id="choicetable_wfs_345_4lb"><thead><tr><th align="left" id="d329742e70">
+<table id="choicetable_wfs_345_4lb"><thead><tr><th align="left" id="d409705e72">
 
 To create using
 
-</th><th align="left" id="d329742e73">
+</th><th align="left" id="d409705e75">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d329742e79">
+</th></tr></thead><tbody><tr><td id="d409705e81">
 
 **Guided setup**
 
@@ -46,7 +48,7 @@ Do this
 2.  Go to the **Add a Coaching Opportunity** section and select **Configure**.
 
 
-</td></tr><tr><td id="d329742e115">
+</td></tr><tr><td id="d409705e117">
 
 **The Application navigator**
 

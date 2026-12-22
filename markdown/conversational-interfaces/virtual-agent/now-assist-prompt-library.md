@@ -8,8 +8,11 @@ product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Premium chat, Using ServiceNow Otto for Virtual Agent, Use, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Prompt library
@@ -27,7 +30,7 @@ An administrator must enable the prompt library before you can use it, see [Edit
 
 Access the prompt library by selecting **View prompt library** from the greeting screen or from the + icon on the omnibar.
 
-\[Omitted image "na-prompt-library-1.png"\] Alt text:
+\[Omitted image "na-prompt-library-1.png"\] Alt text: Prompt library entry points: the plus menu with View prompt library highlighted, and the View prompt library link after the topic buttons on the greeting screen.
 
 The prompt library organizes templates across these tabs:
 
@@ -38,7 +41,7 @@ The prompt library organizes templates across these tabs:
 -   Prompts - All public prompts. Use the drop-down lists to filter the prompts.
 -   Topics - All promoted topics for your assistant.
 
-\[Omitted image "na-prompt-library-2.png"\] Alt text:
+\[Omitted image "na-prompt-library-2.png"\] Alt text: Prompt Library page with tabs Recommended, Favorites, Recently Used, Custom Prompts, Prompts, and Topics, and a grid of topic cards that can be marked as favorites.
 
 ## Using prompts and topics
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [knowledge base, article sync, knowledge management, instance synchronization]
 breadcrumb: [Foundation data sync, Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Knowledge article sync via FDS
@@ -32,7 +34,7 @@ The following configurations are applied automatically:
 -   A filter of **Workflow State** = `Published` is prepended to the conditions on the Offering Item. This filter cannot be removed. Drafts, articles under review, and retired articles on the source are never included in the sync.
 -   The Coalesce Fields value is automatically set to Article ID.
 -   The **Maintain Sys ID** option is hidden for Knowledge \[kb\_knowledge\]. The system handles sys\_id preservation for knowledge articles automatically.
--   A warning banner displays on the Offering Item form to confirm that sys\_id management is handled by the system.
+-   A warning banner displays on the Offering Item form to confirm that sys\_id management is handled by the system. If Send attachments is selected on the Offering Item, only attachments added to an article since the previous sync are sent.
 
 When FDS syncs a knowledge article to a receiving instance, that article is owned by the Service Exchange connection that delivered it. The source instance is the authority for that article. To enforce this, three standard article actions \(**Checkout**, **Retire**, and **Delete**\) behave differently for FDS-synced articles compared to articles created locally. Only articles created by the FDS sync process are affected. Articles created manually on the same instance behave normally.
 

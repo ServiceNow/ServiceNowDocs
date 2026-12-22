@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Collaboration workflow, Initiate chargeback, Processing a Visa dispute, Managing disputes integrated with Visa, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Collaboration workflow, Chargeback, Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review the pre-arbitration response and create a case filing
@@ -52,15 +54,15 @@ After you receive the merchant’s response for pre-arbitration, the response is
 
 8.  In the **Pre arbitration outcome** field, select **Resolved** or **Unresolved**.
 
-<table id="choicetable_inv_t2g_2fc"><thead><tr><th align="left" id="d129522e220">
+<table id="choicetable_inv_t2g_2fc"><thead><tr><th align="left" id="d132777e222">
 
 Selection
 
-</th><th align="left" id="d129522e223">
+</th><th align="left" id="d132777e225">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d129522e229">
+</th></tr></thead><tbody><tr><td id="d132777e231">
 
 **Unresolved**
 
@@ -73,7 +75,7 @@ the field **Do you want to create case filing?** is displayed.1.  Create a case 
 5.  Select **Submit dispute filing**.
 
 
-</td></tr><tr><td id="d129522e275">
+</td></tr><tr><td id="d132777e277">
 
 **Resolved**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Customize dashboard templates, Configuring Service Observability, Service Observability, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit data charts on Service Observability dashboard templates
@@ -52,7 +54,7 @@ Role required: sn\_sow\_svcobs.admin
 
     The new dashboard is titled with the words `- Copy` appended. Use the pencil icon to change the dashboard name.
 
-3.  To do basic editing, such as rearranging, resizing, or deleting charts, follow the instructions for .
+3.  To do basic editing, such as rearranging, resizing, or deleting charts, follow the instructions for [Edit in-line Platform Analytics dashboard elements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/edit-db-elements-in-ac.md).
 
 4.  To add a vendor query for a new chart, follow these steps:
 

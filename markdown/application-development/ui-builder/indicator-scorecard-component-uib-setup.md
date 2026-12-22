@@ -1,6 +1,6 @@
 ---
 title: Indicator scorecard component setup
-description: The Indicator scorecard component allows users to visualize and compare data between multiple Performance Analytics indicators. It highlights the information regarding the last score collected, the change from the previous data point, the trend over time, and the value of the target to achieve.​Configure the filtering and sorting capabilities of your Indicator scorecard with these properties.Select event handlers to configure the actions \(events\) provided with the Indicator scorecard component.
+description: The component allows users to visualize and compare data between multiple Performance Analytics indicators. It highlights the information regarding the last score collected, the change from the previous data point, the trend over time, and the value of the target to achieve.​Configure the filtering and sorting capabilities of your with these properties.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/indicator-scorecard-component-uib-setup.html
 release: brazil
@@ -8,34 +8,36 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 10
+reading_time_minutes: 8
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Indicator scorecard component setup
 
-The Indicator scorecard component allows users to visualize and compare data between multiple Performance Analytics indicators. It highlights the information regarding the last score collected, the change from the previous data point, the trend over time, and the value of the target to achieve.​
+The  component allows users to visualize and compare data between multiple Performance Analytics indicators. It highlights the information regarding the last score collected, the change from the previous data point, the trend over time, and the value of the target to achieve.​
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Indicator scorecard that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md). For instructions on using the content tree, see [Customize UI pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see . For instructions on using the content tree, see .
 
-    \[Omitted image "indicator-scorecard-component-tree.png"\] Alt text: Component tree showing indicator scorecard named MyWorkspace indicator scorecard
+    \[Omitted image "image.indicator-scorecard-component-tree"\] Alt text: Component tree showing indicator scorecard named MyWorkspace indicator scorecard
 
-2.  Select the Indicator scorecard component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Indicator scorecard label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,12 +45,7 @@ Role required: admin or ui\_builder\_admin
 
 ## Indicator scorecard component properties
 
-Configure the filtering and sorting capabilities of your Indicator scorecard with these properties.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the filtering and sorting capabilities of your  with these properties.
 
 <table id="table_j2v_zll_4nb"><thead><tr><th>
 
@@ -517,46 +514,20 @@ showColumnDividers
 Displays border column lines to show separate columns.
 
 </td></tr></tbody>
-</table><table id="table_xcz_lr2_b1c"><thead><tr><th>
+</table>|Field \[property\]|Description|
+|------------------|-----------|
+| | |
+| | |
 
-Field \[property\]
+## Indicator scorecard component events
 
-</th><th>
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-Allow chart interaction \[chartInteractionEnabled\]
-
-</td><td id="entry-allow-chart-interaction">
-
-Enable an event to occur when a user selects a visualization or one of its segments.
-
-</td></tr><tr><td>
-
-Action \[chartInteractionAction\]
-
-</td><td>
-
-Choose the event that occurs when a user clicks in a visualization or one of its segments. Choices depend on the visualization type and data source. Applies only when **Allow chart interaction** \[chartInteractionEnabled\] is true.-   **Go to data view** opens the records view or KPI Details relevant to the associated segment or visualization.
-
-Usage Insights data sources redirect to the appropriate user, sessions, page, event pages that are based on corresponding usage data.
-
--   **Go to URL** opens the specified URL, which can be on the instance or external. You have the option of specifying a page name to appear in the tooltip, for those visualizations with tooltips.
-
-</td></tr></tbody>
-</table>## Indicator scorecard component events
-
-Select event handlers to configure the actions \(events\) provided with the Indicator scorecard component.
-
-The Events tab shows the events used by the Indicator scorecard component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Indicator scorecard actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 
@@ -583,7 +554,7 @@ The user selects and indicator. Redirects based on the Indicator sys\_id and Dom
 </td></tr></tbody>
 </table>### Linking Indicator Clicked event to KPI Details component
 
-To link the Report Visualization Clicked event in an Indicator scorecard component to a KPI Details component, follow these steps:
+To link the Report Visualization Clicked event in an  component to a KPI Details component, follow these steps:
 
 1.  Create a page using the legacy KPI Details template. Only copy the contents.
 2.  Add the required and optional parameters to that page.
@@ -600,5 +571,5 @@ To link the Report Visualization Clicked event in an Indicator scorecard compone
 
 In the following image, the Link to Destination event handler for an Indicator Clicked event is configured to link to a page with the route ac\_kpi\_details, which contains a KPI Details component.
 
-\[Omitted image "indicator-scorecard-event-handler-config.png"\] Alt text: Configuration of Link to destination event handler for an Indicator Overview component.
+\[Omitted image "image.indicator-scorecard-event-handler-config"\] Alt text: Configuration of Link to destination event handler for an Indicator Overview component.
 

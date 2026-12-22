@@ -8,6 +8,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Virtual Agent API, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Supported versions and licensing requirements in Virtual Agent API

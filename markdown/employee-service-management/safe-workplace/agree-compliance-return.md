@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Employee Health Screening, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Verify your health status and compliance
@@ -39,7 +41,7 @@ Typically, you receive an email or a mobile notification from your organization 
 
 3.  Take one of the following actions.
 
-<table id="choicetable_bvw_y2r_zlb"><tbody><tr><td id="d798937e151">
+<table id="choicetable_bvw_y2r_zlb"><tbody><tr><td id="d817326e153">
 
 **If you agree to all statements**
 
@@ -47,7 +49,7 @@ Typically, you receive an email or a mobile notification from your organization 
 
 Select the **I acknowledge that I meet all the above criteria** check box.
 
-</td></tr><tr><td id="d798937e163">
+</td></tr><tr><td id="d817326e165">
 
 **If you can't agree to one or more of the statements**
 

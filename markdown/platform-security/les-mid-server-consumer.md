@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/les-mid-server-consumer.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 1
 breadcrumb: [Configure, Log Export Service \(LES\), Platform Security]
 ---
@@ -13,6 +13,8 @@ breadcrumb: [Configure, Log Export Service \(LES\), Platform Security]
 # MID server consumer
 
 Use guided setup to step through the initial configuration of LES for MID server consumer.
+
+**Note:** This page describes the legacy guided setup for MID Server consumers. To set up Log Export Service with the new guided setup, see [Log Export Service guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/les-guided-setup.md).
 
 ## Guided setup categories page
 
@@ -31,6 +33,8 @@ You can now precisely manage log consumption with a new multi-consumer system, e
 
 **Related topics**  
 
+
+[Log Export Service guided setup]()
 
 [Kafka consumer]()
 

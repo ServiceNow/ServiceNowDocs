@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [Performance Analytics widgets, add Performance Analytics widgets, reports, add reports to dashboard, add a report to dashboard, add CMDB widgets to dashboards, CMDB widgets, risk assessment heatmaps, add risk assessment heatmaps to dashboards, Top Searches widgets, text search widgets, add Top Searches, delete a widget personal dashboard, edit a dashboard, add an interactive filter to a dashboard, remove a widget from a dashboard]
 breadcrumb: [Create and use Core UI dashboards, Responsive dashboards in the Core UI, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Edit a responsive dashboard
@@ -29,7 +31,7 @@ Core UI dashboard backgrounds are not themeable with custom colors.
 
 Role required: Any user with an internal role can create dashboards with the inline editor. The system property **com.snc.par.coreui.dashboard\_create.enabled** must be set to true.
 
-**Note:** Responsive dashboards do not support the Sticky Notes widget.
+**Note:** Responsive dashboards don't support the Sticky Notes widget.
 
 ## About this task
 
@@ -43,15 +45,15 @@ Role required: Any user with an internal role can create dashboards with the inl
 
 3.  Perform any of the following actions.
 
-<table id="choicetable_gv3_q3r_g5"><thead><tr><th align="left" id="d215707e223">
+<table id="choicetable_gv3_q3r_g5"><thead><tr><th align="left" id="d220500e225">
 
 Action
 
-</th><th align="left" id="d215707e226">
+</th><th align="left" id="d220500e228">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d215707e232">
+</th></tr></thead><tbody><tr><td id="d220500e234">
 
 **Add a widget**
 
@@ -64,7 +66,7 @@ Steps
 5.  Drag to move the widget or resize it.
  **Note:** Data visualization titles are not automatically translated on localized ServiceNow instances.
 
-</td></tr><tr><td id="d215707e274">
+</td></tr><tr><td id="d220500e276">
 
 **Delete a widget from the dashboard**
 
@@ -74,7 +76,7 @@ Steps
 2.  Point to the top of the widget, then click the X icon \(\[Omitted image "RemoveWidgetButton.png"\] Alt text: X icon\) that appears.
  **Note:** There is no confirmation message. The widget disappears from the dashboard.
 
-</td></tr><tr><td id="d215707e308">
+</td></tr><tr><td id="d220500e310">
 
 **Configure widget layouts**
 
@@ -82,7 +84,7 @@ Steps
 
 To change widget appearance and layouts, and show and hide widget headers, see [Configure the layout of a responsive dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/performance-analytics/configure-widget-layouts.md).
 
-</td></tr><tr><td id="d215707e324">
+</td></tr><tr><td id="d220500e326">
 
 **Edit a widget**
 
@@ -95,7 +97,7 @@ To change widget appearance and layouts, and show and hide widget headers, see [
 
  The widget opens in the tool where it was created. For example, when you edit a report widget, the source report opens in the Report Designer.
 
-</td></tr><tr><td id="d215707e364">
+</td></tr><tr><td id="d220500e366">
 
 **Apply a quick layout to a dashboard**
 
@@ -103,7 +105,7 @@ To change widget appearance and layouts, and show and hide widget headers, see [
 
 Click the configuration icon \(\[Omitted image "ConfigurationPaneButton.png"\] Alt text: Configuration icon\) to open the Configuration pane, then click a layout to snap the widgets against. Modify the layout as desired.
 
-</td></tr><tr><td id="d215707e379">
+</td></tr><tr><td id="d220500e381">
 
 **Add a tab to a dashboard**
 
@@ -111,7 +113,7 @@ Click the configuration icon \(\[Omitted image "ConfigurationPaneButton.png"\] A
 
 Click the configuration icon \(\[Omitted image "ConfigurationPaneButton.png"\] Alt text: Configuration icon\) to open the Configuration pane, then click **Create Tab**. The panel created with the dashboard becomes the dashboard's first tab. The default names of the tabs are the name of the dashboard followed by New Tab and New Tab 2. To change the default names, see Rename a tab in this table.**Note:** You cannot link an existing tab into a dashboard.
 
-</td></tr><tr><td id="d215707e400">
+</td></tr><tr><td id="d220500e402">
 
 **Reorder a dashboard tab**
 
@@ -125,7 +127,7 @@ Click the configuration icon \(\[Omitted image "ConfigurationPaneButton.png"\] A
 2.  On the **Dashboard Tabs** related list, enter numbers in the **Order** column to specify the tab order. Tabs display from left to right with lower numbers appearing first.
 
 
-</td></tr><tr><td id="d215707e451">
+</td></tr><tr><td id="d220500e453">
 
 **Delete a dashboard tab**
 
@@ -133,7 +135,7 @@ Click the configuration icon \(\[Omitted image "ConfigurationPaneButton.png"\] A
 
 Click the tab to make it active. Point to the tab name and click the trash icon that appears.**Note:** The dashboard tab no longer appears on any dashboards where it appeared. Dashboards may have tabs that appear in multiple dashboards.
 
-</td></tr><tr><td id="d215707e463">
+</td></tr><tr><td id="d220500e465">
 
 **Rename a tab**
 
@@ -149,7 +151,7 @@ Click the tab to make it active. Point to the tab name and click the trash icon 
 3.  On the translated dashboard, rename the tab with the translation of its new name.
 
 
-</td></tr><tr><td id="d215707e510">
+</td></tr><tr><td id="d220500e512">
 
 **Enable filtering of data for report widgets**
 
@@ -161,7 +163,7 @@ Interactive filters let users filter data for all report widgets on a dashboard 
 4.  Click **Add**.
 For more information, see [Interactive Filters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/core-ui-interactive-filters/c_HomepagePublishers.md).
 
-</td></tr><tr><td id="d215707e555">
+</td></tr><tr><td id="d220500e557">
 
 **Configure a report widget to follow interactive filters**
 
@@ -172,7 +174,7 @@ For more information, see [Interactive Filters](https://raw.githubusercontent.co
 3.  To show a filter icon \(\[Omitted image "InteractiveFilterFilteringIcon.png"\] Alt text: Filter icon\) on the report when it is following an interactive filter, select the **Show when following** check box.
  **Note:** Performance Analytics widgets cannot follow interactive filters.
 
-</td></tr><tr><td id="d215707e597">
+</td></tr><tr><td id="d220500e599">
 
 **Enable filtering of data for Performance Analytics widgets**
 
@@ -182,7 +184,7 @@ For more information, see [Interactive Filters](https://raw.githubusercontent.co
 2.  Add a breakdown to a dashboard so that users can filter data for all Performance Analytics widgets on that dashboard. Only users with the pa\_admin or pa\_power user roles can work with breakdowns.
  See [Add breakdown sources to a responsive dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/performance-analytics/t_ExistingBreakdownDashboard.md).
 
-</td></tr><tr><td id="d215707e634">
+</td></tr><tr><td id="d220500e636">
 
 **View the description of a widget**
 

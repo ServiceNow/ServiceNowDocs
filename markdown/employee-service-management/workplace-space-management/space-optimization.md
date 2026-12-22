@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Explore, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Space Optimization
@@ -66,7 +70,7 @@ Ensure that you have installed the Workplace Connectors application. For more in
 **Related topics**  
 
 
-[]()
+[Workplace Space Management]()
 
 [Scenario planning]()
 
@@ -87,4 +91,6 @@ Ensure that you have installed the Workplace Connectors application. For more in
 [Case management]()
 
 [Kiosk Indoor Mapping]()
+
+[Workplace entities in Workplace Central]()
 

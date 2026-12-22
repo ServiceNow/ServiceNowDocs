@@ -1,19 +1,21 @@
 ---
-title: Components installed with Advanced Approval Management AI
-description: MCP tools are installed with activation of the Advanced Approval Management AI plugin.
+title: Components installed with ServiceNow Otto for Advanced Approval Management
+description: MCP tools are installed with activation of the ServiceNow Otto for Advanced Approval Management plugin.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/components-installed-with-advanced-approval-mgmt-AI.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-13"
 reading_time_minutes: 1
 keywords: [MCP tools, Advanced Approval Management AI, ServiceNow Otto for Advanced Approval Management, approval roles]
 breadcrumb: [Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Components installed with Advanced Approval Management AI
+# Components installed with ServiceNow Otto for Advanced Approval Management
 
-MCP tools are installed with activation of the Advanced Approval Management AI plugin.
+MCP tools are installed with activation of the ServiceNow Otto for Advanced Approval Management plugin.
 
 ## Tools installed
 
@@ -31,7 +33,9 @@ Role required
 
 </th></tr></thead><tbody><tr><td>
 
-Approver Actions \(sn\_adv\_apr\_mgt\_ai.approver\_actions\)
+Approver Actions
+
+ \(sn\_adv\_apr\_mgt\_ai.approver\_actions\)
 
 </td><td>
 
@@ -44,7 +48,9 @@ sn\_adv\_appr\_mgmt.approval\_request\_approver
 
 </td></tr><tr><td>
 
-Get Approval Details \(sn\_adv\_apr\_mgt\_ai.get\_approval\_details\)
+Get Approval Details
+
+ \(sn\_adv\_apr\_mgt\_ai.get\_approval\_details\)
 
 </td><td>
 
@@ -59,7 +65,9 @@ sn\_adv\_appr\_mgmt.approval\_request\_viewer
 
 </td></tr><tr><td>
 
-Get Pending Approvals List \(sn\_adv\_apr\_mgt\_ai.get\_pending\_approvals\_list\)
+Get Pending Approvals List
+
+ \(sn\_adv\_apr\_mgt\_ai.get\_pending\_approvals\_list\)
 
 </td><td>
 
@@ -71,19 +79,9 @@ sn\_adv\_appr\_mgmt.approval\_request\_viewer
 
 </td></tr><tr><td>
 
-Get Quote Details \(sn\_qut\_sum\_skill.get\_quote\_details\)
+Requestor Actions
 
-</td><td>
-
-Retrieves quote header and line item details for active quotes.
-
-</td><td>
-
-sn\_quote\_mgmt\_core.quote\_viewer
-
-</td></tr><tr><td>
-
-Requestor Actions \(sn\_adv\_apr\_mgt\_ai.requestor\_actions\)
+ \(sn\_adv\_apr\_mgt\_ai.requestor\_actions\)
 
 </td><td>
 

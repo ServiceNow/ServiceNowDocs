@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Transfer, chat, conversation, Live Agent, AWA, Advanced Work Assignment, Facebook, Messenger, Conversational Integration]
 breadcrumb: [Use, Facebook Messenger, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Transfer Facebook Messenger chat conversations to live agents

@@ -16,9 +16,11 @@ breadcrumb: [Stored cryptography, Hardening settings, Platform Security]
 
 Disable the use of 3DES static keys on your instance with a system property.
 
-Use the **glide.security.3des.static\_keys\_usable** system property to disable the usage of 3DES static keys on your instance. This property should be set automatically by a scheduled job, the status of which can be checked via the property **glide.security.3des.removal\_job\_status**. In cases where this property isn’t configured to **false**, after the scheduled job runs and the status is `KEYS_DEACTIVATED`, the scheduled job waits until this property is configured to **false** before proceeding with deletion of the 3DES static keys.
+Use the **glide.security.3des.static\_keys\_usable** system property to disable the usage of 3DES static keys on your instance. This property is set automatically by the platform's TDES Key Removal Job \(`TDESKeyRemovalJob`\), a scheduled job in the System Scheduler \[sys\_trigger\] table. After your instance has finished migrating off 3DES, the job runs automatically; you don't run or configure it. The job waits an initial period, sets this property to **false**, and then deletes the 3DES static keys after a retention period.
 
-Ensure the **glide.security.3des.static\_keys\_usable** exists on the System Properties \[sys\_properties\] table and is set to **false**. Review [KB1704481](https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=78789f8347019a50f64de825126d43ad) \(link requires ServiceNow Support account\) for further information on 3DES deprecation.
+The job tracks its progress in the **glide.security.3des.removal\_job\_status** property, which moves through the values `NEW`, `READY`, `KEYS_DEACTIVATED`, and `KEYS_REMOVED`. If this property isn't set to **false** when the status is `KEYS_DEACTIVATED`, the job waits until it is before deleting the 3DES static keys.
+
+Ensure the **glide.security.3des.static\_keys\_usable** exists on the System Properties \[sys\_properties\] table and is set to **false**. Review [KB1704481](https://support.servicenow.com/kb_view.do?sysparm_article=KB1704481) \(link requires ServiceNow Support account\) for further information on 3DES deprecation.
 
 **Note:** This property has been deprecated and will be removed in a future baseline.
 

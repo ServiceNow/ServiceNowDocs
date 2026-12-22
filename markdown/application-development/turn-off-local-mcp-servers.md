@@ -1,6 +1,6 @@
 ---
 title: Turn off local MCP servers
-description: Turn off local MCP servers for users or user groups so that Arc can't run MCP server actions directly on user devices.
+description: Turn off local Model Context Protocol \(MCP\) servers for users or user groups so that Arc can't run MCP server actions directly on user devices.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/turn-off-local-mcp-servers.html
 release: brazil
@@ -13,7 +13,7 @@ breadcrumb: [Reference, ServiceNow Arc, Extend, AI Workflow Factory Prime, Agent
 
 # Turn off local MCP servers
 
-Turn off local MCP servers for users or user groups so that Arc can't run MCP server actions directly on user devices.
+Turn off local Model Context Protocol \(MCP\) servers for users or user groups so that Arc can't run MCP server actions directly on user devices.
 
 ## Before you begin
 
@@ -27,7 +27,7 @@ Administrators control whether users can connect local MCP servers.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **ServiceNow Arc** &gt; **Policies** &gt; **Arc Agent Policy**.
+1.  Navigate to **All** &gt; **ServiceNow Arc** &gt; **Policies** &gt; **Arc Agent Policies**.
 
 2.  Open the policy assigned to the users or user groups you want to restrict.
 

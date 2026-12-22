@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Set up access to Google Cloud billing and usage data, Configure Cloud Cost Management for Google Cloud, Configure, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Schedule and manage the jobs that download Google Cloud billing data
@@ -25,7 +27,7 @@ Billing Download jobs download, organize, and store billing data for your payer 
 Roles required:
 
 -   On the Google Cloud Console: Google Cloud administrator.
--   Cloud Cost Management: insights\_admin \[sn\_clin\_core.insights\_admin\] or admin.
+-   Cloud Cost Management: Insights admin \(sn\_clin\_core.insights\_admin\) or admin.
 
 ## About this task
 

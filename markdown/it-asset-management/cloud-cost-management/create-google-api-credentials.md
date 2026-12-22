@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up access to Google Cloud billing and usage data, Configure Cloud Cost Management for Google Cloud, Configure, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create Google API credentials
@@ -18,7 +20,7 @@ To access data securely on your provider account, the Discovery process must be 
 
 ## Before you begin
 
-Role required: Insights admin \(sn\_clin\_core.insights\_admin\) or admin
+Role required: discovery\_admin
 
 ## Procedure
 
@@ -33,7 +35,7 @@ Role required: Insights admin \(sn\_clin\_core.insights\_admin\) or admin
     |Field|Description|
     |-----|-----------|
     |Name|Unique and descriptive name for the Google Cloud credentials.|
-    |Active|Option to use the credential.|
+    |Active|Option to enable the credentials for use.|
     |Type|Provider name, GCP.|
     |Applies to|Indicates the MID Servers. If all, type All MID Servers.|
     |EMail|Billing service account email.|

@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-29"
 reading_time_minutes: 1
-breadcrumb: [AI Search for product catalog, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [AI Search for product catalog, Maintaining and scaling the product catalog, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Reindex the product offering search index
@@ -36,6 +38,8 @@ Product offerings with a display name that closely matches a search term can ran
 ## Result
 
 When indexing is complete, the **Keyword Ingestion State** and **Semantic Ingestion State** columns show indexed in the Indexing History related list.
+
+**Parent Topic:**[Configuring AI Search for the product catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-ai-search-prod-catalog.md)
 
 **Related topics**  
 

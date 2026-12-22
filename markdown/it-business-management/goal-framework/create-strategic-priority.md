@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage goals, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a strategic priority for a strategic plan
@@ -28,15 +30,15 @@ The strategic priorities are also known as focus areas or long-term strategies.
 
 1.  Create a strategic priority for a strategic plan using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d93524e66">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d95092e68">
 
 Option
 
-</th><th align="left" id="d93524e69">
+</th><th align="left" id="d95092e71">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d93524e75">
+</th></tr></thead><tbody><tr><td id="d95092e77">
 
 **From the Strategic Priorities related list**
 
@@ -47,7 +49,7 @@ Steps
 3.  In the Strategic Priorities related list, click **New**.
 
 
-</td></tr><tr><td id="d93524e108">
+</td></tr><tr><td id="d95092e110">
 
 **From the Strategic Priorities module**
 

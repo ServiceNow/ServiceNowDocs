@@ -7,7 +7,7 @@ release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Configure service graph connectors, Configure Telecom Visibility, Configure, Telecommunications Service Operations Management]
 ---
@@ -49,7 +49,7 @@ The following sections are available under the Cisco Meraki navigation pane. Use
 |Connections|Define Cisco Meraki instance details, such as URL, selected MID Server, credential reference, and connection alias reference.|
 |Credentials|Create Cisco Meraki credentials using Basic Auth.|
 |Filters|Configure filtering parameters used in filtered discovery \(for example, by device IP or name\).|
-|Properties|Modify system behavior using connector-specific properties. For more information, see.|
+|Properties|Modify system behavior using connector-specific properties. For the list of properties, see .|
 
 ## Access the guided setup
 

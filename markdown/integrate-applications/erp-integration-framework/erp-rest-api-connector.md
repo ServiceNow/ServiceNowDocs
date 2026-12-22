@@ -11,6 +11,8 @@ last_updated: "2026-10-20"
 reading_time_minutes: 2
 keywords: [zero, copy, connector, erp, canvas, data hub, integration, rest, api, openapi, swagger, postman]
 breadcrumb: [Connecting to ERP with REST, Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # REST API connector for Zero Copy Connector for ERP

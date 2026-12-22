@@ -1,6 +1,6 @@
 ---
-title: Business portfolio tab in Control Tower
-description: The Business portfolio tab on the Home page displays AI adoption trends across your business application portfolio.
+title: Business portfolio tab
+description: The Business portfolio tab displays AI adoption trends across your business application portfolio in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/business-portfolio-tab.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-09-17"
 reading_time_minutes: 1
 keywords: [Business portfolio, business applications, AI system association]
-breadcrumb: [Product Owner portal, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Product Owner portal, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
-# Business portfolio tab in Control Tower
+# Business portfolio tab
 
-The **Business portfolio** tab on the Home page displays AI adoption trends across your business application portfolio.
+The **Business portfolio** tab displays AI adoption trends across your business application portfolio in Super Intelligence Control Tower.
 
 The **Business portfolio** tab is accessible from the Home page.
 
@@ -37,9 +37,9 @@ Select a business application's **Number** in that list to open its record direc
 **Related topics**  
 
 
-[My overview tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/my-overview-tab.md)
+[My overview tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/my-overview-tab.md)
 
-[AI portfolio tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/ai-portfolio-tab.md)
+[AI portfolio tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/ai-portfolio-tab.md)
 
-[AI Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
+[Super Intelligence Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
 

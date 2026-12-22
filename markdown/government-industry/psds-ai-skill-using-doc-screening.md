@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Use generative AI skills, ServiceNow Otto for PSDS, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Screen an uploaded document type using the Document Screening Al skill
@@ -20,7 +22,7 @@ Role required: sn\_gsm.business\_agent, sn\_gsm.agency\_agent, sn\_gsm.constitue
 
 ## About this task
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 The Document screening generative AI skill automatically analyzes documents uploaded by applicants, identifies the type or category of each document \(for example, driver's license, passport, budget, or narrative\), and validates whether the uploaded document matches what was requested in an application checklist. If there is a mismatch, the agent flags it and helps government employees generate Al-assisted messages requesting corrected documentation.
 

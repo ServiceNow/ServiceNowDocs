@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [ITOM Health, admin configuration, AIOps setup, Event Management, Service Operations Workspace]
 breadcrumb: [Explore, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Admin configuration use case for AIOps

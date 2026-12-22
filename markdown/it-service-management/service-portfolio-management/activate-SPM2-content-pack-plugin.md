@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Service Portfolio Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install the Service Portfolio Management Sample Content Pack

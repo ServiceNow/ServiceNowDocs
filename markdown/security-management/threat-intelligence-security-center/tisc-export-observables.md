@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [export,intelligence data,tisc,observables,marking definition,tlp2.0]
 breadcrumb: [Threat Intel Library, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Export intelligence data

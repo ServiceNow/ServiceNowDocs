@@ -11,6 +11,11 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [security incident, link incident to case, Security Incident Response Workspace, Threat Intelligence Security Center, case management, security artifacts, incident investigation, TISC workspace, link TISC case]
 breadcrumb: [Send data from SIR Workspace to TISC, TISC integration within SIR Workspace, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+category: Security Operations
 ---
 
 # Add security incident to TISC case

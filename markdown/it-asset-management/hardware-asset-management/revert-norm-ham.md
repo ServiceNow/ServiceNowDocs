@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure Hardware Model Normalization, Integrations and advanced configuration, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Revert normalization of hardware and consumable models
@@ -30,15 +32,15 @@ You can revert normalization of hardware and consumable models with the status *
 
 1.  Navigate to a normalized hardware or consumable record.
 
-<table id="choicetable_dsq_fhg_ywb"><thead><tr><th align="left" id="d304402e122">
+<table id="choicetable_dsq_fhg_ywb"><thead><tr><th align="left" id="d311467e124">
 
 Interface
 
-</th><th align="left" id="d304402e125">
+</th><th align="left" id="d311467e127">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d304402e133">
+</th></tr></thead><tbody><tr><td id="d311467e135">
 
 **Hardware Asset Workspace**
 
@@ -48,7 +50,7 @@ Action
 -   For consumable models, navigate to **Workspaces** &gt; **Hardware Asset Workspace** &gt; **Model management** &gt; **Consumable models**.
 
 
-</td></tr><tr><td id="d304402e188">
+</td></tr><tr><td id="d311467e190">
 
 **Core UI**
 

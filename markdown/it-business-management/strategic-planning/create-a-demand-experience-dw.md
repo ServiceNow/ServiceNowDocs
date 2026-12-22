@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-25"
 reading_time_minutes: 3
 breadcrumb: [Configuring demand experiences, Demand experiences, Manage demands, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a demand experience
@@ -102,7 +104,7 @@ Form view
 
 </td><td>
 
-Form view that displays demand records that use this experience. If you don't select a form view, the APW Default view applies.
+Form view that displays demand records that use this experience. If you don't select a form view, the APW Default view applies. The list includes custom views that you create in Form Layout.
 
 </td></tr></tbody>
 </table>4.  Under **Show modules**, clear the check box for any module that you don't want to show for demands that use this experience.

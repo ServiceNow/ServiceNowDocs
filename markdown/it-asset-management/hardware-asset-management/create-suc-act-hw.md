@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure HAM success goals, Integrations and advanced configuration, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create success activities for HAM success goals
@@ -31,6 +33,8 @@ Role required: ham\_admin, asset \(owner of the goal\)
 3.  On the form, fill in the fields.
 
     For a description of the field values, see [HAM Success Activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/success-act-fields.md).
+
+    **Note:** **Success Goal** and **Short description** fields are required. **Assigned to** field is required when State is Work in Progress.
 
 4.  Select **Save**.
 

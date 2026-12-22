@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [VIrtual Agent, show me everything, button, change, text, system properties, sys\_properties]
 breadcrumb: [Working with setup topics, Customizing a chat experience, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Change text in the Show me everything button
@@ -35,15 +38,15 @@ The Greetings setup topic contains the Send Topic Picker script action, which co
 
 1.  Navigate to **All** and use one of the following methods.
 
-<table id="choicetable_llf_w4t_d1c"><thead><tr><th align="left" id="d61424e131">
+<table id="choicetable_llf_w4t_d1c"><thead><tr><th align="left" id="d61751e133">
 
 Method
 
-</th><th align="left" id="d61424e134">
+</th><th align="left" id="d61751e136">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d61424e140">
+</th></tr></thead><tbody><tr><td id="d61751e142">
 
 **System properties**
 
@@ -54,7 +57,7 @@ Description
 3.  Select the Save icon \[Omitted image "icon\_save.png"\] Alt text:.
 
 
-</td></tr><tr><td id="d61424e174">
+</td></tr><tr><td id="d61751e176">
 
 **Assistant Designer Asset library**
 

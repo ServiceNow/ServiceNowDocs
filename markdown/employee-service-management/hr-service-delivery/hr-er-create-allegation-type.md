@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Employee relations allegation types and subtypes, Configure, Employee Relations, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure an employee relations allegation type

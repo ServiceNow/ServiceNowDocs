@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Virtual Agent, branded, bot, avatar, Live Profile, live\_profile]
 breadcrumb: [Branding your NLU chat client, General chat settings, Conversational Interfaces Home for NLU, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Create a new user for an NLU branded bot

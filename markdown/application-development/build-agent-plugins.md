@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/build-agent-plugins.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Build Agent plugins

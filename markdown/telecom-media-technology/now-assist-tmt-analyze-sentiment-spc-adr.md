@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Investigate customer disputes, Use Customer DIspute Management, Use, Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Investigate disputes, Use, Customer Dispute Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
 # Analyze the sentiment of a service problem case using ServiceNow Otto for TMT
@@ -38,15 +38,15 @@ Role required: sn\_telco\_adr\_mgmt.manager
 
 6.  After you're finished analyzing the sentiment, manage the results.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d34765e133">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d35014e133">
 
 Option
 
-</th><th align="left" id="d34765e136">
+</th><th align="left" id="d35014e136">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d34765e142">
+</th></tr></thead><tbody><tr><td id="d35014e142">
 
 **Provide feedback for the summary**
 
@@ -62,5 +62,5 @@ Procedure
 
 Complete the remaining steps to execute the ADR case record. To learn more, see [Create a Customer Dispute Management case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/create-adr-case-record.md).
 
-**Parent Topic:**[Investigate customer disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/investigate-customer-dispute.md)
+**Parent Topic:**[Investigate disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/investigate-customer-dispute.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-10-15"
 reading_time_minutes: 3
 keywords: [erp, canvas, erp canvas, integration, zero, copy, connector, oracle, ebs, wadl, service, entity]
 breadcrumb: [Connecting to Oracle EBS, Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Add a WADL service manually in Zero Copy Connector for ERP

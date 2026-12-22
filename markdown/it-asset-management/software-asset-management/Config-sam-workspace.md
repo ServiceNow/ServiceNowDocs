@@ -8,8 +8,10 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring Software Asset Management
@@ -82,6 +84,8 @@ When migrating from the Software Asset Management plugin \(ITSM Software Asset M
 Set up Microsoft SCCM for Software Asset Management to populate the Software Installation \[cmdb\_sam\_sw\_install\] table with client software found in your environment. You can also set up SCCM for Client Software Distribution to reclaim unused and underused software.
 -   **[License exclusions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/software-asset-management-license-exclusions.md)**  
 Exclude software installed on specific configuration items \(CIs\) or subscriptions from license calculations in Software Asset Management, so only the items you choose count toward compliance.
+-   **[Include excluded software assets on CIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/include-excluded-software-assets-cis.md)**  
+Include configuration items \(CIs\) that you excluded from Software Asset Management so that the system manages the software installed on them again.
 
 **Parent Topic:**[Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/c_SoftwareAssetMgmt.md)
 

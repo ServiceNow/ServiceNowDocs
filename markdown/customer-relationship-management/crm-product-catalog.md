@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Data foundations, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Product catalog

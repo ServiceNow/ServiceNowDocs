@@ -1,6 +1,6 @@
 ---
-title: AI asset inventory tab in Control Tower
-description: The AI asset inventory includes all the AI-related assets used by an organization, including AI models, prompts, systems, and databases.
+title: AI asset inventory tab
+description: The AI asset inventory in Super Intelligence Control Tower includes all the AI-related assets used by an organization, including AI models, prompts, systems, and databases.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-asset-inventory.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Control Tower Home, Control Tower dashboard, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Home, Dashboard, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
-# AI asset inventory tab in Control Tower
+# AI asset inventory tab
 
-The AI asset inventory includes all the AI-related assets used by an organization, including AI models, prompts, systems, and databases.
+The AI asset inventory in Super Intelligence Control Tower includes all the AI-related assets used by an organization, including AI models, prompts, systems, and databases.
 
 ## Explore AI asset inventory
 

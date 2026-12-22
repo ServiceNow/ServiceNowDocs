@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 8
 keywords: [unattended bot process intervals rpa hub]
 breadcrumb: [Robot calendar, Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # View current robot events in RPA Hub
@@ -41,15 +43,15 @@ To view more robot events, add the appropriate **Life Cycle Stage Status** filte
 
 3.  View a robot calendar either from a robot or from a bot process.
 
-<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d515676e159">
+<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d512931e161">
 
 Option
 
-</th><th align="left" id="d515676e162">
+</th><th align="left" id="d512931e164">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d515676e168">
+</th></tr></thead><tbody><tr><td id="d512931e170">
 
 **View a robot calendar from a robot**
 
@@ -60,7 +62,7 @@ Action
 3.  In the form header, select **Robot Calendar**.
 
 
-</td></tr><tr><td id="d515676e201">
+</td></tr><tr><td id="d512931e203">
 
 **View a robot calendar from a bot process**
 
@@ -76,15 +78,15 @@ Action
 </td></tr></tbody>
 </table>4.  On the **Robot Calendar** tab, perform any of the following actions.
 
-<table id="choicetable_jxq_nft_v5b"><thead><tr><th align="left" id="d515676e258">
+<table id="choicetable_jxq_nft_v5b"><thead><tr><th align="left" id="d512931e260">
 
 Option
 
-</th><th align="left" id="d515676e261">
+</th><th align="left" id="d512931e263">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d515676e267">
+</th></tr></thead><tbody><tr><td id="d512931e269">
 
 **Today**
 
@@ -92,7 +94,7 @@ Action
 
 Highlights the current date.
 
-</td></tr><tr><td id="d515676e276">
+</td></tr><tr><td id="d512931e278">
 
 **Date range \(&lt;, &gt;\)**
 
@@ -100,7 +102,7 @@ Highlights the current date.
 
 Select the arrow buttons \(**&lt;**, **&gt;**\) to view the next calendar view that is based on the defined date range.
 
-</td></tr><tr><td id="d515676e291">
+</td></tr><tr><td id="d512931e293">
 
 **Schedule Timezones**
 
@@ -128,7 +130,7 @@ View the time zones that are defined for the robot, such as, the robot time zone
 
  If the robot is associated with a bot process whose schedule has to be triggered based on workstation time zone, then those workstation time zones are displayed in the time zone list.
 
-</td></tr><tr><td id="d515676e343">
+</td></tr><tr><td id="d512931e345">
 
 **Day**
 
@@ -136,7 +138,7 @@ View the time zones that are defined for the robot, such as, the robot time zone
 
 View events in the calendar for a particular day. See the following example for a snapshot of the Robot calendar view.\[Omitted image "day-rc-rpa.png"\] Alt text: Example: Snapshot of the Robot Calendar view for a day, October 20, 2022.
 
-</td></tr><tr><td id="d515676e365">
+</td></tr><tr><td id="d512931e367">
 
 **Week**
 
@@ -152,7 +154,7 @@ View events in the calendar for a particular week. The week view starts from Sun
 
  \[Omitted image "week-rc-rpa.png"\] Alt text: Example: Snapshot of the Robot Calendar view for a week, November 13 to 19, 2022.
 
-</td></tr><tr><td id="d515676e411">
+</td></tr><tr><td id="d512931e413">
 
 **Month**
 
@@ -160,7 +162,7 @@ View events in the calendar for a particular week. The week view starts from Sun
 
 View events in the calendar for a particular month. See the following example for a snapshot of the Robot calendar view.\[Omitted image "month-rc-rpa.png"\] Alt text: Example: Snapshot of the Robot Calendar view for a month, November 2022.
 
-</td></tr><tr><td id="d515676e432">
+</td></tr><tr><td id="d512931e434">
 
 **New Schedule**
 
@@ -168,7 +170,7 @@ View events in the calendar for a particular month. See the following example fo
 
 Create a schedule on the **Robot Calendar** tab by selecting the **New Schedule** button, to execute unattended robots.You can also create a schedule by right-clicking or double-clicking an empty slot of the robot calendar. For more information about creating a schedule, see [Create a schedule on the robot calendar in RPA Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/create-robot-schedule.md).
 
-</td></tr><tr><td id="d515676e465">
+</td></tr><tr><td id="d512931e467">
 
 **Refresh**
 
@@ -176,7 +178,7 @@ Create a schedule on the **Robot Calendar** tab by selecting the **New Schedule*
 
 View new or updated schedules on the robot calendar by selecting the refresh icon \(\[Omitted image "refresh-rc-icon.png"\] Alt text: Refresh icon.\).
 
-</td></tr><tr><td id="d515676e480">
+</td></tr><tr><td id="d512931e482">
 
 **Show or hide agenda view**
 
@@ -184,7 +186,7 @@ View new or updated schedules on the robot calendar by selecting the refresh ico
 
 Show or hide events for the particular day, week, or month by selecting the agenda icon \(\[Omitted image "agenda-rc-rpa-icon.png"\] Alt text: Agenda icon.\). See the following example for a snapshot of the show or hide agenda filter view.\[Omitted image "agenda-view-rc-rpa.gif"\] Alt text: Show or hide the agenda view filter.
 
-</td></tr><tr><td id="d515676e507">
+</td></tr><tr><td id="d512931e509">
 
 **Show Filter**
 
@@ -200,7 +202,7 @@ Select the filter icon \(\[Omitted image "filter-rc-rpa.png"\] Alt text: Filter 
 -   To remove items from the selection, double-click the item on the right, or select the item and select the remove icon \(**&lt;**\). Then, select **Apply**.
 
 
-</td></tr><tr><td id="d515676e562">
+</td></tr><tr><td id="d512931e564">
 
 **Event cards**
 
@@ -210,7 +212,7 @@ View the event cards in the Scheduled events section.Limited information about t
 
  \[Omitted image "event-card-rc-rpa.png"\] Alt text: Example: Snapshot of the event cards on the robot landing page.
 
-</td></tr><tr><td id="d515676e586">
+</td></tr><tr><td id="d512931e588">
 
 **Event details**
 
@@ -222,7 +224,7 @@ To view more event details of the bot process and its schedule, double-click an 
 
  \[Omitted image "event-card-weekly.png"\] Alt text: Event details snapshot of the associated bot process whose interval type is Weekly.
 
-</td></tr><tr><td id="d515676e631">
+</td></tr><tr><td id="d512931e633">
 
 **Event pop-up windows**
 

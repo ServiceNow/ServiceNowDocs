@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Reserve workplace items, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a group reservation
@@ -32,15 +34,15 @@ For example, if you are reserving four workplaces for four different employees. 
 
 1.  Navigate to the Make a Reservation page from any of the following starting points.
 
-<table id="choicetable_ewc_11d_vrb"><thead><tr><th align="left" id="d556555e75">
+<table id="choicetable_ewc_11d_vrb"><thead><tr><th align="left" id="d567702e77">
 
 Location
 
-</th><th align="left" id="d556555e78">
+</th><th align="left" id="d567702e80">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d556555e84">
+</th></tr></thead><tbody><tr><td id="d567702e86">
 
 **From application navigator search context menu**
 
@@ -48,7 +50,7 @@ Steps
 
 Navigate to **All** &gt; **Workplace Reservation Management** &gt; **Portal** &gt; **New Reservation**.
 
-</td></tr><tr><td id="d556555e108">
+</td></tr><tr><td id="d567702e110">
 
 **Employee Center**
 

@@ -20,6 +20,8 @@ The scratchpad is an easy way to set information on the server that can be acces
 
 Ensure the property **glide.ui.escape\_scratchpad** is set to **true**.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_hhv_dvg_1xb"><thead><tr><th>

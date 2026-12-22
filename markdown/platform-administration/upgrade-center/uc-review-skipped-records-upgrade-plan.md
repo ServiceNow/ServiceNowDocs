@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Apply Upgrade Plan on your upgrade, Preparing your upgrade plan, Using Upgrade Center, Upgrade Center, Upgrade, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Review skipped records with upgrade plan

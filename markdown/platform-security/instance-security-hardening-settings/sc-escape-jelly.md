@@ -1,5 +1,5 @@
 ---
-title: Escape jelly script
+title: Escape Jelly script
 description: Use the glide.ui.escape\_all\_script property to force escape of all scripts injected into Jelly.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-escape-jelly.html
@@ -7,16 +7,26 @@ release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 2
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
-# Escape jelly script
+# Escape Jelly script
 
 Use the **glide.ui.escape\_all\_script** property to force escape of all scripts injected into Jelly.
 
-This property escapes all the JS and HTML strings included in &lt;j:jelly&gt; ... &lt;/j:jelly&gt; before they are written to the output stream, preventing several XSS issues from occurring. If **glide.ui.escape\_all\_script** is not set to the recommended value of true, then escaping of scripts injected into Jelly is disabled. Without this mitigation, the platform becomes widely open to a variety of script injection attacks. An attacker could execute arbitrary Rhino scripts on the instance.
+This property escapes all the JS and HTML strings included in &lt;j:jelly&gt; ... &lt;/j:jelly&gt; before they are written to the output stream. This prevents several XSS issues.
+
+If **glide.ui.escape\_all\_script** isn't set to the recommended value of `true`, then escaping of scripts injected into Jelly is disabled.
+
+To configure this property:
+
+1.  Ensure the current user has the `security_admin` role or has elevated to that role.
+2.  Navigate to `/sys_properties_list.do` on the instance.
+3.  Ensure the **glide.ui.escape\_all\_script** property is set to `true`.
+
+**Note:** This property's value can't be altered after it's changed. It is non-revertible.
 
 **Warning:** Be careful when using these tags. If user input is displayed here it can open a security vulnerability.
 
@@ -32,7 +42,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-Property name
+Configuration name
 
 </td><td>
 
@@ -56,30 +66,6 @@ Boolean
 
 </td></tr><tr><td>
 
-Category
-
-</td><td>
-
-[Validation, sanitization, and encoding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/validation-sanitization-encoding.md)
-
-</td></tr><tr><td>
-
-Purpose
-
-</td><td>
-
-If the property is not set to **true**, developers have to perform several steps on each custom Jelly script to prevent XSS issues. These steps include locating the Jelly variables being sent to output stream to render on web pages, and performing escaping on each of the following tags:
-
- `$â {JS:expression}`
-
- `$â {HTML:expression}`
-
- OR
-
- `$â {JS,HTML:expression}`
-
-</td></tr><tr><td>
-
 Recommended value
 
 </td><td>
@@ -96,11 +82,29 @@ true
 
 </td></tr><tr><td>
 
-Security risk rating
+Fallback value
 
 </td><td>
 
-7.3
+true
+
+</td></tr><tr><td>
+
+Category
+
+</td><td>
+
+[Validation, sanitization, and encoding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/validation-sanitization-encoding.md)
+
+</td></tr><tr><td>
+
+Security risk
+
+</td><td>
+
+-   Severity score: 7.3
+-   CVSS rating: High
+-   Security risk details: Without this mitigation, the platform becomes widely open to a variety of script injection attacks. An attacker could execute arbitrary Rhino scripts on the instance.
 
 </td></tr><tr><td>
 
@@ -112,11 +116,27 @@ This remediation enforces Jelly escaping at the parser level. It can have a func
 
 </td></tr><tr><td>
 
-Security risk
+Dependencies and prerequisites
 
 </td><td>
 
-\(High\) Input validation has to occur on all the user input being entered on the application. By doing so, injection attacks against the platform can be defended and protected.
+None
+
+</td></tr><tr><td>
+
+Purpose
+
+</td><td>
+
+If the property is not set to **true**, developers have to perform several steps on each custom Jelly script to prevent XSS issues. These steps include locating the Jelly variables being sent to output stream to render on web pages, and performing escaping on each of the following tags:
+
+ `${JS:expression}`
+
+ `${HTML:expression}`
+
+ OR
+
+ `${JS,HTML:expression}`
 
 </td></tr><tr><td>
 

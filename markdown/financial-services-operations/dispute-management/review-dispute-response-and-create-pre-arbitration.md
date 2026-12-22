@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Collaboration workflow, Initiate chargeback, Processing a Visa dispute, Managing disputes integrated with Visa, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Collaboration workflow, Chargeback, Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review a dispute response and initiate pre-arbitration
@@ -50,15 +52,15 @@ Role required: sn\_bom\_credit\_card.dispute\_agent or sn\_bom\_credit\_card.dis
 
 9.  Select one of the following options.
 
-<table id="choicetable_sh5_nr3_f5b"><thead><tr><th align="left" id="d59912e226">
+<table id="choicetable_sh5_nr3_f5b"><thead><tr><th align="left" id="d61434e228">
 
 Selection
 
-</th><th align="left" id="d59912e229">
+</th><th align="left" id="d61434e231">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d59912e237">
+</th></tr></thead><tbody><tr><td id="d61434e239">
 
 **Unresolved**
 
@@ -74,7 +76,7 @@ Result
 8.  Select **Submit**.
 
 
-</td></tr><tr><td id="d59912e301">
+</td></tr><tr><td id="d61434e303">
 
 **Resolved**
 

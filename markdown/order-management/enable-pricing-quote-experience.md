@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-01"
 reading_time_minutes: 2
 breadcrumb: [Pricing in the ServiceNow Quote Experience, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable pricing in the ServiceNow Quote Experience

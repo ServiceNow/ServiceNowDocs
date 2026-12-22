@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Manage, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Update the measurement details of a workplace location
@@ -108,9 +110,7 @@ The size of the workplace location is updated.
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

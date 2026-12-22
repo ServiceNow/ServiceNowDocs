@@ -12,6 +12,7 @@ reading_time_minutes: 2
 keywords: [Knowledge Graph, AI agents, prebuilt integration, user context, user profile schema, personalized responses, AI agent tool, agentic AI]
 audience: administrator
 breadcrumb: [Exploring Knowledge Graph, Knowledge Graph, Managing data for AI, Enable AI Experiences]
+category: AI agents
 ---
 
 # Knowledge Graph integration with AI agents

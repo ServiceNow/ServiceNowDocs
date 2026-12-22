@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Billing accounts
@@ -36,7 +38,7 @@ If a parent company pays the customer's charges, set the paying party to Parent 
 
 -   Billing schedule: Define billing frequency \(monthly, quarterly, annual\) and billing cycles.
 -   Bill-to address and currency: Specify invoice delivery address and billing currency.
--   Customer associations: Link billing accounts to customers, contacts, and households.
+-   Customer associations: Link billing accounts to accounts, contacts, and consumers.
 -   Hierarchy support: Create parent-child structures for consolidated billing, sub-accounts, or delegated payment responsibilities. The billing account hierarchy visualization shows these relationships as a tree on the billing account form so that you can review the structure and move between related billing accounts without leaving the record.
 
     You can view and navigate these relationships from the billing account form. The hierarchy appears following the Description field on the Default and Case views. It shows the parent billing account, the child billing accounts, and identifies the billing account you're currently viewing. From the hierarchy, you can:

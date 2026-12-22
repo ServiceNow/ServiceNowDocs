@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Dynamic Translation, Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Exploring Dynamic Translation
@@ -22,7 +24,7 @@ Activating the Dynamic Translation plugin \(com.glide.dynamic\_translation\) ena
 
 To localize your instance, including static UI elements, currency, and time displays, see [System Localization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/system-localization/system-localization-landing.md).
 
-To manage and deliver multilingual content at scale, see [Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/localization-workspace.md).
+To manage and deliver multilingual content at scale, see [Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/localization-workspace.md).
 
 ## Dynamic Translation workflow
 

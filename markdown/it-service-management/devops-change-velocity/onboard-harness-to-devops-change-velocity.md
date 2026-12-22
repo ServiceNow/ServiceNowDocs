@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Harness, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard Harness to DevOps Change Velocity - Workspace
@@ -26,15 +28,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard Harness.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d350942e88">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d201140e90">
 
 Option
 
-</th><th align="left" id="d350942e91">
+</th><th align="left" id="d201140e93">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d350942e97">
+</th></tr></thead><tbody><tr><td id="d201140e99">
 
 **Homepage**
 
@@ -44,7 +46,7 @@ Steps
 2.  From the Connect to a tool modal, select the tool from the appropriate category. For example, if you want to connect to Harness as orchestration tool, you'd select Harness under the **Orchestration** category.
 
 
-</td></tr><tr><td id="d350942e121">
+</td></tr><tr><td id="d201140e123">
 
 **Applications module**
 
@@ -56,7 +58,7 @@ Steps
 4.  From the Connect to a tool modal, select the tool from the appropriate category. For example, if you want to connect to Harness as orchestration tool, you'd select Harness under the **Orchestration** category.
 
 
-</td></tr><tr><td id="d350942e170">
+</td></tr><tr><td id="d201140e172">
 
 **Tools module**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-26"
 reading_time_minutes: 3
 breadcrumb: [Managing incidents, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a knowledge article from an incident with a template

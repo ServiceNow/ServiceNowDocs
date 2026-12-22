@@ -10,6 +10,34 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 33
 breadcrumb: [Configure a lifecycle event, Building a lifecycle event, Use, Lifecycle Events, Employee Journey Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure a lifecycle event activity

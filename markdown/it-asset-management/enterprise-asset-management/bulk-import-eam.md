@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Bulk import of your enterprise models and assets, Managing enterprise models and assets, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manually import enterprise models and assets in the Enterprise Asset Workspace
@@ -60,7 +62,7 @@ The Flow Designer application is used to initiate the EAM Bulk Import subflow to
 
 9.  Select **Import** to perform a validation check on the spreadsheet.
 
-    After you select Import, the Status field changes from **Draft** and moves to **Pending**, **Uploading**, **Transforming**. After the import process is completed, the status changes to either **Completed**, **Completed with errors**, or **Failed**. You can view details regarding the result of the import process for models and assets in the **Model import result** and **Asset import result** sections.
+    After you select Import, the Status field changes from **Draft** and moves to **Pending**, **Uploading**, **Transforming**. After the import process is completed, the status changes to either **Completed** or **Failed**. You can view details regarding the result of the import process for models and assets in the **Model import result** and **Asset import result** sections.
 
 10. Select **Model Import staging**, **Model component Import staging**, or **Asset Import Staging** related lists to view the details of the spreadsheet that you uploaded and also view any errors you received.
 

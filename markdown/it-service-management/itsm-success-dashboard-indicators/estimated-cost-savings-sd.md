@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Maximizing the benefits, ITSM Success Dashboard indicators, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Estimated Cost Savings for Success Dashboard indicators
@@ -32,6 +34,14 @@ This dashboard provides the following features:
 -   Contextual help explaining a selected KPI and its formula
 -   Ability to configure persona groups, the hourly salary for each persona group, and the time saving for each persona group per indicator
 -   Ability to view the cost saved for individual components on the dashboard
+
+## Calculation of estimated cost savings
+
+The dashboard calculates the estimated cost saved for each indicator from the following inputs:
+
+-   The number of times the indicator occurred in the report range, for example the number of self-solved conversations.
+-   The time saved for each occurrence, which you configure for each persona group.
+-   The salary of the persona group that saved the time.
 
 ## Viewing the dashboard
 

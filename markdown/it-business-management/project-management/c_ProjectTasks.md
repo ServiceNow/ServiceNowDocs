@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-13"
 reading_time_minutes: 11
 breadcrumb: [Exploring Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Basics of Project Management
@@ -119,7 +121,7 @@ Date changes, stage changes, and value calculations roll up from child tasks to 
 -   **[Project tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-management/t_CreateAProjectTask.md)**  
 Create project tasks in several ways, even from other applications in the instance.
 -   **[Schedule conflicts between project tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-management/scheduling-conflicts.md)**  
-Scheduling conflict helps you to identify project tasks that are not honoring dependencies. A scheduling conflict occurs when one project task prevents other task from starting on the specified date because of dependencies or constraint types.
+Scheduling conflict helps you to identify project tasks that aren't honoring dependencies. A scheduling conflict occurs when one project task prevents other task from starting on the specified date because of dependencies or constraint types.
 -   **[Change requests and project tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-management/c_ChangeRequestsAndProjectTasks.md)**  
 Large-scale changes approved by your change approval board \(CAB\) require new or existing projects to be implemented.
 -   **[Project task checklists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-management/c_project-task-checklists.md)**  

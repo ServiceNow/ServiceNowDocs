@@ -11,6 +11,8 @@ last_updated: "2026-10-04"
 reading_time_minutes: 3
 keywords: [standalone amendment request, record producer, contract amendment]
 breadcrumb: [Standalone contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit a standalone amendment request
@@ -25,15 +27,15 @@ Role required: sn\_cm\_core.contract\_user or sn\_cm\_core.contract\_fulfiller
 
 1.  Navigate to the amendment request form.
 
-<table><thead><tr><th align="left" id="d288191e73">
+<table><thead><tr><th align="left" id="d293777e75">
 
 Entry point
 
-</th><th align="left" id="d288191e76">
+</th><th align="left" id="d293777e78">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d288191e82">
+</th></tr></thead><tbody><tr><td id="d293777e84">
 
 **Employee Center \(sn\_cm\_core.contract\_user\)**
 
@@ -44,7 +46,7 @@ Navigation
 3.  Select **Contract Amendment and Renewal**.
 
 
-</td></tr><tr><td id="d288191e121">
+</td></tr><tr><td id="d293777e123">
 
 **Contract Workspace \(sn\_cm\_core.contract\_fulfiller\)**
 
@@ -59,15 +61,15 @@ Navigation
 
 3.  Enter the contract details.
 
-<table><thead><tr><th align="left" id="d288191e163">
+<table><thead><tr><th align="left" id="d293777e165">
 
 Option
 
-</th><th align="left" id="d288191e166">
+</th><th align="left" id="d293777e168">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d288191e172">
+</th></tr></thead><tbody><tr><td id="d293777e174">
 
 **Select an existing contract**
 
@@ -84,7 +86,7 @@ Steps
 3.  Select **Select** to choose the contract.
 
 
-</td></tr><tr><td id="d288191e213">
+</td></tr><tr><td id="d293777e215">
 
 **Enter contract details manually**
 
@@ -106,15 +108,15 @@ Steps
 
     -   For own paper amendments: Adding documents is optional. Attached documents are classified as supporting documents.
     -   For third-party paper amendments: Attaching at least one contract document is required. You must classify the attached document.
-<table id="choicetable_eks_mwq_qkc"><thead><tr><th align="left" id="d288191e293">
+<table id="choicetable_eks_mwq_qkc"><thead><tr><th align="left" id="d293777e295">
 
 Method
 
-</th><th align="left" id="d288191e296">
+</th><th align="left" id="d293777e298">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d288191e302">
+</th></tr></thead><tbody><tr><td id="d293777e304">
 
 **Choose a file**
 
@@ -124,7 +126,7 @@ Actions
 2.  Select the files to attach and select **Open**.
 
 
-</td></tr><tr><td id="d288191e326">
+</td></tr><tr><td id="d293777e328">
 
 **Drag and drop**
 

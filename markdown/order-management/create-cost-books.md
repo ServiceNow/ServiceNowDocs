@@ -1,22 +1,24 @@
 ---
-title: Create and publish a cost book
+title: Create and publish cost books
 description: Create a cost book that defines the unit costs for products and services in Sales Customer Relationship Management.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/create-cost-books.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-24"
 reading_time_minutes: 2
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Create and publish a cost book
+# Create and publish cost books
 
 Create a cost book that defines the unit costs for products and services in Sales Customer Relationship Management.
 
 ## Before you begin
 
-Role required: sn\_csm\_pricing\_pricelist\_administrator, sn\_csm\_pricing\_pricelist\_manager
+Role required: sn\_csm\_pricing.pricelist\_administrator, sn\_csm\_pricing.pricelist\_manager
 
 ## About this task
 
@@ -26,13 +28,15 @@ You can create multiple cost books for a given currency, but the first cost book
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Prices** &gt; **Cost Books**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  In the Prices - Cost Books list, select **New**.
+3.  Navigate to **Pricing** &gt; **Cost Books**.
 
-4.  In the Details tab, fill in the fields.
+4.  In the Prices - Cost Books list, select **New**.
+
+5.  In the Details tab, fill in the fields.
 
 <table id="table_xvx_p4x_w1c"><thead><tr><th>
 
@@ -72,7 +76,7 @@ Currency
 
 </td><td>
 
-Currency of the cost book, for example USD for US dollars.
+Currency of the cost book, for example USD for US dollars. Defaults to your session currency, or to the system reference currency if you don't have a session currency.
 
 </td></tr><tr><td>
 
@@ -119,18 +123,18 @@ End date
 Ending date and time of the cost book. After the ending time, the cost book is no longer active. Select the Calendar \[Omitted image "field-calendar.png"\] Alt text: icon to choose the end date and time, then select **OK**.**Note:** If this date is for a default cost book, the end date is ignored.
 
 </td></tr></tbody>
-</table>5.  Select **Save**.
+</table>6.  Select **Save**.
 
     The cost book is in the Draft state.
 
     **Note:** You can continue by defining cost book lines when the cost book is in Draft state. However, you must publish the cost book to apply the cost book and its cost book lines.
 
-6.  Select **Publish**.
+7.  Select **Publish**.
 
     The state changes to Published. The Cost Book Lines tab opens for creating a cost book list line.
 
 
 ## What to do next
 
-[Create a cost book line](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-cost-book-lines.md).
+[Create cost book lines](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-cost-book-lines.md).
 

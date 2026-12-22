@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [TISC overview, explore TISC, threat intelligence security center]
 breadcrumb: [Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Explore

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Viewing or editing a scenario, Working with Space Optimization, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Edit user assignments of a neighborhood
@@ -77,15 +79,15 @@ You can add or remove user assignments of a neighborhood in a building or a scen
 
     4.  Add or remove users from the neighborhood.
 
-<table id="choicetable_ebx_gdx_rfc"><thead><tr><th align="left" id="d203511e264">
+<table id="choicetable_ebx_gdx_rfc"><thead><tr><th align="left" id="d207183e266">
 
 Choice
 
-</th><th align="left" id="d203511e267">
+</th><th align="left" id="d207183e269">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d203511e273">
+</th></tr></thead><tbody><tr><td id="d207183e275">
 
 **Add users to the neighborhood**
 
@@ -99,7 +101,7 @@ Use the filter option to filter the users list. You can add up to 1000 users to 
 3.  Select **Add**.
  The users are added to the neighborhood. A new Workplace Profile Location Assignment is added to the user's workplace profile with the neighborhood assignment. The **Source** field of the user assignment is set as manual.
 
-</td></tr><tr><td id="d203511e311">
+</td></tr><tr><td id="d207183e313">
 
 **Remove users from the neighborhood**
 

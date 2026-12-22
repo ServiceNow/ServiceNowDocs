@@ -7,10 +7,12 @@ release: brazil
 product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: concept
-last_updated: "2026-10-14"
-reading_time_minutes: 3
+last_updated: "2026-12-14"
+reading_time_minutes: 4
 keywords: [substates, story states, Team Settings, Planning board]
 breadcrumb: [Explore, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Substates in EAP
@@ -37,6 +39,8 @@ Substates give a team a closer view of its work while the standard states stay t
 Each substate has a state that it belongs to, a name that users see, and an order. Substates with lower order numbers appear first within the state. A substate can also be the default for its state.
 
 For the fields that you complete when you create a substate, see [Create substates for a team in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/enterprise-agile-planning/create-substates-for-a-team-in-eap.md).
+
+You can't delete a substate that stories still use. Move those stories to a different state or substate, and then delete the substate.
 
 ## Default substates
 

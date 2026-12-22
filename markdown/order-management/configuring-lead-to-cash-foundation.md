@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring the lead-to-cash foundation applications
@@ -16,15 +18,11 @@ Learn how to configure lead-to-cash foundation applications to establish a unifi
 
 Installing and configuring the following applications involve installing the applications from the ServiceNow Store store, assigning appropriate roles to users and groups, and then configuring foundational features such as product catalogs, pricing, and customer data models.
 
-1.  [Configuring product offerings and catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-managing-product-catalogs.md)
-
-    Create product offerings and the associated product catalogs that can be used by Sales Customer Relationship Management agents for pre-sales activities, order capture, and post-sales engagement.
-
-2.  [Install and configure CRM Core](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/install-and-configure-lead-to-cash.md)
+1.  [Install and configure CRM Core](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/install-and-configure-lead-to-cash.md)
 
     Install the CRM Core application which enables you to compose and build workflows that your organization maintains for the life cycle of a sold product.
 
-3.  \(Optional\) [CRM API Core](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/sales-and-services-api-core.md)
+2.  \(Optional\) [CRM API Core](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/sales-and-services-api-core.md)
 
     Configure the CRM API Core plugin to enable tracking and management of Sales Customer Relationship Management workflows through structured request handling, flow processing, and external system integration.
 

@@ -8,6 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure to support chat history, Use, Virtual Agent API, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Setting logo for the primary bot in Virtual Agent API

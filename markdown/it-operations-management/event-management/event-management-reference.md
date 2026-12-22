@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Event Management reference
@@ -36,8 +38,8 @@ Fields in the form for creating or modifying a MID Web Server extension.
 The form for creating or modifying a tag based alert clustering tag displays detailed information about the tag.
 -   **[List of predefined alert grouping tags](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/alert-clustering-predefined-tag-list.md)**  
 A list of the predefined alert clustering tags provided with the Tag Based Alert Clustering Engine  application.
--   **[Event Management tag based alert grouping definition form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/tag-based-alert-clustering-definition-form.md)**  
-The form for creating or modifying a tag based alert clustering definition displays detailed information about the definition.
+-   **[Event Management tag-based alert grouping definition form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/tag-based-alert-clustering-definition-form.md)**  
+The form for creating or modifying a tag-based alert clustering definition displays detailed information about the definition.
 -   **[List of predefined tag-based alert grouping definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/alert-clustering-predefined-definition-list.md)**  
 A list of the predefined alert clustering definitions provided with the Tag Based Alert Clustering Engine  application.
 -   **[Domain properties installed with Event Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/installed-domain-properties.md)**  

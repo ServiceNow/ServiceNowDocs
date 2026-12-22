@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Azure, Discovery, ITOM, Pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Azure Dev Center pattern-based discovery
@@ -73,15 +75,18 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 
-## CI relationships
+## CI relationships and references
 
-The Azure - Dev Center - Extended Inventory\(LP\) pattern creates these relationships to support Azure Dev Center discovery.
+The Azure - Dev Center - Extended Inventory\(LP\) pattern creates these relationships and references to support Azure Dev Center discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Cloud App Server \[cmdb\_ci\_cloud\_appserver\]|
 |Cloud App Server \[cmdb\_ci\_cloud\_appserver\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
-|Azure Dev Center \[cmdb\_azure\_dev\_centers\_dev\_center\]|References|Cloud App Server \[cmdb\_ci\_cloud\_appserver\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Azure Dev Center \[cmdb\_azure\_dev\_centers\_dev\_center\]|Configuration Item \[configuration\_item\]|Cloud App Server \[cmdb\_ci\_cloud\_appserver\]|
 
 ## Azure tag discovery
 

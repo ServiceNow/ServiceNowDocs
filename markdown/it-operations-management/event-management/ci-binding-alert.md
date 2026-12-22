@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-11-05"
 reading_time_minutes: 3
 breadcrumb: [Event rules, Processing Events, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Binding alerts to CIs

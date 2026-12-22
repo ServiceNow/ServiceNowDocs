@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/r\_PropInstallWcustServ.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 7
+last_updated: "2026-12-04"
+reading_time_minutes: 9
 breadcrumb: [Components installed with Customer Service Management, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Properties installed with Customer Service Management
@@ -411,8 +413,26 @@ sn\_query\_rules.number\_of\_nq\_ops\_zing\_search\_supports
 
 </td><td>
 
-Defines the number of query rules that must be applied to filter the data.-   **Type**: string
+Rule limit for keyword searches. When a user matches more than this value plus 1 query rules \(each ^NQ branch counts as one\), the query rules aren't added to the keyword search. The property isn't created by default; create it only to change the default. For more information, see [CSM Query Rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-query-rules.md).-   **Type**: integer
 -   **Default value**: 10
+
+</td></tr><tr><td>
+
+sn\_query\_rules.terms\_to\_skip\_queryrules\_for
+
+</td><td>
+
+Terms that make a query skip the query rules. If a query contains one of these terms, the query rules aren't added to it. Values that you add are in addition to the default. The property isn't created by default; create it only to add terms.-   **Type**: string
+-   **Default value**: ^NQ
+
+</td></tr><tr><td>
+
+sn\_query\_rules.terms\_to\_skip\_queryrules\_when\_multiple\_rules\_match
+
+</td><td>
+
+Terms that make a keyword search skip the query rules when the user matches more query rules than the rule limit plus 1. The rule limit is set by sn\_query\_rules.number\_of\_nq\_ops\_zing\_search\_supports. Values that you add are in addition to the default. The property isn't created by default; create it only to add terms.-   **Type**: string
+-   **Default value**: 123TEXTQUERY321, 123TEXTINDEXGROUP321, IR\_AND\_QUERY, IR\_OR\_QUERY, IR\_AND\_OR\_QUERY
 
 </td></tr><tr><td>
 
@@ -456,7 +476,7 @@ sn\_cs\_queryrules.use\_query\_rules
 
 </td><td>
 
-Rules or filters from the sn\_query\_rule table to determine read access to customer service management-related tables for the logged-in users through query business rules and READ ACLs when the system property is set to **True**. When set to **False**, rules or filters from the `CSMQueryBRUtilOOBConstants` and its extensions are used.
+Rules or filters from the sn\_query\_rule table to determine read access to customer service management-related tables for the logged-in users through query business rules and READ ACLs when the system property is set to **True**. When set to **False**, rules or filters from the `CSQueryBRUtilOOBConstants` script include and its extensions are used.
 
  -   **Type**: true \| false
 -   **Default value**: true

@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Integrations, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Integrating with Service Exchange
@@ -59,5 +61,5 @@ Connect the insurance carrier claims management ServiceNow FSO platform with the
 </td></tr></tbody>
 </table>For more information, see [Service Exchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/tmt-service-bridge-both-landing-page.md).
 
-**Parent Topic:**[Integrate applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integrate-other-applications.md)
+**Parent Topic:**[Exploring FSO integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integrate-other-applications.md)
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Playbook for Failed Login Manual, Process-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using the Failed Login Manual playbook
@@ -44,7 +48,7 @@ Role required: sn\_si.admin or sn\_si.manager or sn\_si.analyst
 
     You have the option to change them according to your requirements. If there’s any remaining activity or user action that you need to perform, it is displayed in the respective phase.
 
-7.  If there’s any remaining activity or user action required in any of the phases, click the respective phase and perform the action to complete the activity.
+7.  If there’s any remaining activity or user action required in any of the phases, select the respective phase and perform the action to complete the activity.
 
 
 **Parent Topic:**[Playbook for Failed Login Manual](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/playbook-failed-login.md)

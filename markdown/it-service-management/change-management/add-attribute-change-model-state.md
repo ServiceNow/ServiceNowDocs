@@ -11,6 +11,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 1
 keywords: [change model attributes, model states, change model]
 breadcrumb: [Change model attributes, Create a Change model, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add an attribute to a change model state

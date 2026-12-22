@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-01"
 reading_time_minutes: 1
 breadcrumb: [Pricing in the ServiceNow Quote Experience, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Formatting manual price adjustment values

@@ -1,13 +1,13 @@
 ---
 title: ServiceNow Otto for Software Asset Management \(SAM\) release notes
-description: The ServiceNow Otto for Software Asset Management \(SAM\) application brings agentic AI to Software Asset Management. See the following sections for release notes by version.This release adds five AI-powered skills that automatically resolve unmatched publisher and product values in entitlement imports.This version includes support for Gemma, a third-party LLM model and enhancements to the Software removal candidate evaluation AI agent.This release adds AI-powered analysis of software spend transactions and software spend detection.
+description: The ServiceNow Otto for Software Asset Management \(SAM\) application brings agentic AI to Software Asset Management. See the following sections for release notes by version.Starting this release, AI agents, AI skills, and agentic workflows are inactive by default and must be activated by an administrator before use.This release adds five AI-powered skills that automatically resolve unmatched publisher and product values in entitlement imports.This version includes support for Gemma, a third-party LLM model and enhancements to the Software removal candidate evaluation AI agent.This release adds AI-powered analysis of software spend transactions and software spend detection.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/servicenow-otto-sam-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-10-22"
-reading_time_minutes: 2
-breadcrumb: [Asset Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 3
+breadcrumb: [Asset Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Software Asset Management \(SAM\) release notes
@@ -22,7 +22,7 @@ The ServiceNow Otto for Software Asset Management \(SAM\) application brings age
 
 See [ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/now-assist-sam.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 ## Activation and other requirements
 
@@ -32,6 +32,19 @@ See [ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubus
 
 
 **Parent Topic:**[Asset Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-asset-management-rn-landing.md)
+
+## Version 14.0.0
+
+Starting this release, AI agents, AI skills, and agentic workflows are inactive by default and must be activated by an administrator before use.
+
+### What's changed
+
+-   **Default activation state of AI skills, AI agents, and AI workflows**
+
+    For new installations of ServiceNow Otto for SAM version 14.0.0 \(Australia Patch 10, Brazil Patch 4\), all AI skills, AI agents, and agentic workflows are now deactivated by default. This lets you activate only the capabilities you need. An administrator must activate them before use. To activate them, see Activate an AI skill, Activate an AI agent, and Activate an AI workflow.
+
+    **Note:** Existing users upgrading from an earlier version retain their existing activation settings.
+
 
 ## Version 13.0.0
 

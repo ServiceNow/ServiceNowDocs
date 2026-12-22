@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2023-08-03"
 reading_time_minutes: 2
 breadcrumb: [Chat Zoom Connector, Configure chat, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure application-specific field values for Zoom interactions

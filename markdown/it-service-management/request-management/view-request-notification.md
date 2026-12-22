@@ -1,6 +1,6 @@
 ---
 title: View request notifications
-description: View request notifications that are sent during specific events in a catalog request life cycle. These notifications are sent to various recipients including the Employee Center and ITIL users.
+description: View the request notifications sent during catalog request life-cycle events to recipients, including Employee Center and ITIL users.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/view-request-notification.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View request notifications
 
-View request notifications that are sent during specific events in a catalog request life cycle. These notifications are sent to various recipients including the Employee Center and ITIL users.
+View the request notifications sent during catalog request life-cycle events to recipients, including Employee Center and ITIL users.
 
 ## Before you begin
 
@@ -22,15 +24,15 @@ Role required: admin
 
 ## About this task
 
-Use the email notification layout and template that is shipped with the Employee Experience Foundation \(com.snc.sn\_ex\_emp\_fd\) plugin to deliver notifications that are consistent and built with industries best practices layout. Applying the layout to email notifications elevates the look and feel, and also helps to deliver branded notifications. For more information, see [Use email notification layout](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/activate-notification-template.md).
+Use the email notification layout and template that is shipped with the Employee Experience Foundation \(com.snc.sn\_ex\_emp\_fd\) plugin to deliver notifications that are consistent and built with industry-standard layout. Applying the layout to email notifications gives them a consistent look and feel and helps deliver branded notifications. For more information, see [Use email notification layout](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/activate-notification-template.md).
 
 ## Procedure
 
-1.  Navigate to **All &gt; System Notification &gt; Email &gt; Notifications**.
+1.  Navigate to **All** &gt; **System Notification** &gt; **Email** &gt; **Notifications**.
 
-2.  View the notifications related to request by filtering the **Table** field by **sc\_request**and **sc\_req\_item**.
+2.  View the notifications related to request by filtering the **Table** field by **sc\_request** and **sc\_req\_item**.
 
-3.  Click the notification name to view the details.
+3.  Select the notification name to view the details.
 
     **Note:** To receive these notifications, the end user must enable notifications. For more information, see [Subscription-based notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_SubscriptionBasedNotifications.md).
 

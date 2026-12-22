@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Manage issues, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Issues, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Issues in the Workspace

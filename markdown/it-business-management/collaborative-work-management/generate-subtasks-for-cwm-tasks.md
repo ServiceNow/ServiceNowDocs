@@ -1,6 +1,6 @@
 ---
 title: Generate child tasks for CWM tasks
-description: Use AI to create child tasks for a large and complex CWM task in the List view. Child tasks are generated from the task's short description and description, reducing manual work breakdown effort.
+description: Use AI to create child tasks for a large and complex CWM task in the List view. Child tasks are generated from the task's details, reducing manual work breakdown effort.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-business-management/collaborative-work-management/generate-subtasks-for-cwm-tasks.html
 release: brazil
@@ -8,27 +8,38 @@ product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [subtasks, child tasks, ServiceNow Otto, AI generation, CWM, task, hierarchy, generate]
-breadcrumb: [Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate child tasks for CWM tasks
 
-Use AI to create child tasks for a large and complex CWM task in the List view. Child tasks are generated from the task's short description and description, reducing manual work breakdown effort.
+Use AI to create child tasks for a large and complex CWM task in the List view. Child tasks are generated from the task's details, reducing manual work breakdown effort.
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
-
 -   Verify that ServiceNow Otto for Collaborative Work Management \(CWM\), including its prerequisites, is configured on your instance. See [Configure ServiceNow Otto for Collaborative Work Management \(CWM\) \(CWM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/collaborative-work-management/configure-now-assist-for-collaborative-work-management.md).
 -   A task must exist in the CWM board.
+-   You must have write access to the space that contains the Board.
 
 Role required: sn\_cwm\_ai.cwm\_ai\_user
 
 ## About this task
 
-AI generates child tasks from any CWM task type by analyzing the task's short description and description. If the task description doesn't provide enough context, child tasks can't be generated. Generated child tasks appear as a hierarchy under the parent task in the List view.
+AI generates child tasks from any CWM task type by analyzing these task details:
+
+-   Short description and description
+-   Priority, start date, and end date
+-   Values in the Board's custom columns. Empty columns and formula columns aren't included.
+
+Generated child tasks can also get values in those custom columns when AI can infer them from the task details. People and reference columns aren't set. For choice columns, only the column's existing choices are used.
+
+Each generated child task gets a priority based on the parent task's priority. Start and end dates are optional. They're set only when AI can infer them from the task details, and they fall within the parent task's start and end dates. If the parent task has no dates, the child tasks don't get dates either.
+
+If the task description doesn't provide enough context, child tasks can't be generated. Generated child tasks appear as a hierarchy under the parent task in the List view.
 
 If a task has child tasks, the existing child tasks are analyzed and aren't duplicated when the skill runs.
 
@@ -56,6 +67,8 @@ If a task has child tasks, the existing child tasks are analyzed and aren't dupl
 ## Result
 
 The generated child tasks are inserted as a hierarchy under the parent task in the List view.
+
+A message shows how many child tasks were created. If no valid child tasks are generated, a message asks you to try again.
 
 **Parent Topic:**[Managing work using Boards in CWM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/collaborative-work-management/cwm-boards.md)
 

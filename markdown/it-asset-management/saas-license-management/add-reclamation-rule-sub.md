@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Review a software reclamation rule
@@ -110,8 +112,6 @@ View the reclamation candidates that are identified by your reclamation rule and
 [Request SaaS License Management]()
 
 [SaaS License Management setup for large companies]()
-
-[]()
 
 [Integrate with SaaS applications]()
 

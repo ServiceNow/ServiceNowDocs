@@ -1,5 +1,5 @@
 ---
-title: Restrict downloadable files types in static content \[Updated in Security Center 1.3\]
+title: Restrict downloadable files types in static content
 description: Use the glide.ui.strict\_customer\_uploaded\_static\_content property to enable restrictions on the file types that can be downloaded when they have been uploaded using the Upload File functionality.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-files-types-download-restrictions-from-static-content.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [File and resources, Hardening settings, Platform Security]
 ---
 
-# Restrict downloadable files types in static content \[Updated in Security Center 1.3\]
+# Restrict downloadable files types in static content
 
 Use the **glide.ui.strict\_customer\_uploaded\_static\_content** property to enable restrictions on the file types that can be downloaded when they have been uploaded using the Upload File functionality.
 

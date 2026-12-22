@@ -9,7 +9,9 @@ classification: collaborative-work-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 9
-breadcrumb: [Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring Collaborative Work Management

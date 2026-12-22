@@ -1,6 +1,6 @@
 ---
-title: Convert business services to application services
-description: Unify the way you manage services in the organization by converting manually created records in the Service \[cmdb\_ci\_service\] table into application services. Conversion lets you streamline the different types of services in your organization, leverage ITOM Visibility capabilities, and align with the Common Service Data Model \(CSDM\). The conversion is irreversible: You can't transform application services back into business services.Convert a subset of business services to application services, in bulk and automatically rather than one at a time. Individually select the business services for the conversion, and then convert them into application services.Manually convert a specific business service to an application service.
+title: Convert business services to service instances
+description: Unify the way you manage services in the organization by converting manually created records in the Service \[cmdb\_ci\_service\] table into service instances. Conversion lets you streamline the different types of services in your organization, leverage ITOM Visibility capabilities, and align with the Common Service Data Model \(CSDM\). The conversion is irreversible: You can't transform application services back into business services.Convert a subset of business services to service instances, in bulk and automatically rather than one at a time. Individually select the business services for the conversion, and then convert them into service instances.Manually convert a specific business service to a service instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/convert-bus-to-app-svc-intro.html
 release: brazil
@@ -12,27 +12,27 @@ reading_time_minutes: 8
 breadcrumb: [Service instances \(Application services\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Convert business services to application services
+# Convert business services to service instances
 
-Unify the way you manage services in the organization by converting manually created records in the Service \[cmdb\_ci\_service\] table into application services. Conversion lets you streamline the different types of services in your organization, leverage ITOM Visibility capabilities, and align with the Common Service Data Model \(CSDM\). The conversion is irreversible: You can't transform application services back into business services.
+Unify the way you manage services in the organization by converting manually created records in the Service \[cmdb\_ci\_service\] table into service instances. Conversion lets you streamline the different types of services in your organization, leverage ITOM Visibility capabilities, and align with the Common Service Data Model \(CSDM\). The conversion is irreversible: You can't transform application services back into business services.
 
-Using application services has benefits such as:
+Using service instances has benefits such as:
 
 -   Viewing service maps and change history of services.
--   Easily seeing the service context by providing a flat list of all CIs in the application service.
--   Monitoring service health. If Event Management is deployed, you can monitor service performance and identify health issues for application services.
--   In Change Management, the list of impacted services on a change request form is more accurate because the list includes only application services.
+-   Easily seeing the service context by providing a flat list of all CIs in the service instance.
+-   Monitoring service health. If Event Management is deployed, you can monitor service performance and identify health issues for service instances.
+-   In Change Management, the list of impacted services on a change request form is more accurate because the list includes only service instances.
 -   Applying Customer Service Management tools to open and manage cases at the service level.
 
-Discovery doesn't run on converted application services, because converted services are manual. However, if after the conversion you add **Discoverable by Service Mapping** entry points to the application service, then Service Mapping starts discovering such this application service.
+Discovery doesn't run on converted service instances, because converted services are manual. However, if after the conversion you add **Discoverable by Service Mapping** entry points to the service instance, then Service Mapping starts discovering such this service instance.
 
-## Choosing between application services of the manually created and dynamic type
+## Choosing between service instances of the manually created and dynamic type
 
-You can convert business services into application services of the manually created type or of the dynamic type. You can edit manually created application services by adding or removing CIs at any time. The system does not update manually created services automatically. If there are changes to CIs making up a manually created application service, the service does not automatically reflect it.
+You can convert business services into service instances of the manually created type or of the dynamic type. You can edit manually created service instances by adding or removing CIs at any time. The system does not update manually created services automatically. If there are changes to CIs making up a manually created service instance, the service does not automatically reflect it.
 
 Dynamic services are updated automatically to reflect any change to CI relationships stored in the CMDB CI Relationship \[cmdb\_rel\_ci\] table. When you add a relationship to a CI in a dynamic service, that service automatically updates to include the new relationship and associated CI. In a similar manner, a dynamic service automatically updates upon the removal of a relationship and its associated CI from a CI within the service.
 
-To learn more about different types of application services, see [application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/application-services.md).
+To learn more about different types of service instances, see [application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/application-services.md).
 
 ## Conversion process
 
@@ -43,7 +43,7 @@ During conversion, the following changes and processes occur:
 -   The system adds related items from the business service to the converted service instance, up to the specified level.
 -   The system queries the CMDB for the latest CI changes.
 -   Event Management, if activated, applies CI impact rules to CIs that are associated with alerts and that are part of the service instance. Event Management deploys CI impact rules for alert monitoring.
--   You can edit a converted application service of the manually created type by navigating to **CSDM** &gt; **Manage Technology Management Services** &gt; **Application Service**. Then select a converted application service. The service population method for a converted application service, is set to **Converted Business Service**. For more information about editing application services, see [Create a Service instance \(application service\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/create-it-services.md).
+-   You can edit a converted service instance of the manually created type by navigating to **CSDM** &gt; **Manage Technology Management Services** &gt; **Application Service**. Then select a converted service instance. The service population method for a converted service instance, is set to **Converted Business Service**. For more information about editing service instances, see [Create a service instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/create-it-services.md).
 
     **Note:** You can't edit a dynamic application service by adding or removing CIs from it. The system automatically modifies an application service of the dynamic type when you modify relevant relationships for CIs that are part of that application service.
 
@@ -65,9 +65,9 @@ If the original business service contains related items belonging to these CI ty
 
 In environments with domain separation, only CIs belonging to the same domain as the service instance are added to the service instance. If there is a domain hierarchy, CIs must belong to the same child domain as the service instance.
 
-## Convert business services to application services in bulk
+## Convert business services to service instances in bulk
 
-Convert a subset of business services to application services, in bulk and automatically rather than one at a time. Individually select the business services for the conversion, and then convert them into application services.
+Convert a subset of business services to service instances, in bulk and automatically rather than one at a time. Individually select the business services for the conversion, and then convert them into service instances.
 
 ### Before you begin
 
@@ -75,7 +75,7 @@ Role required: app\_service\_admin, ecmdb\_admin, sn\_cmdb\_admin, or itil\_admi
 
 ### About this task
 
-Use bulk conversion to convert legacy business services to application services. For the bulk conversion, individually select the business services from the Services list view, typically up to 100 business services in a single conversion. You can create multiple bulk conversion records, each with a different set of business services. However, do not include a business service in more than one bulk conversion.
+Use bulk conversion to convert legacy business services to service instances. For the bulk conversion, individually select the business services from the Services list view, typically up to 100 business services in a single conversion. You can create multiple bulk conversion records, each with a different set of business services. However, do not include a business service in more than one bulk conversion.
 
 **Note:** You can't undo this conversion operation.
 
@@ -121,7 +121,7 @@ Levels
 
 </td><td>
 
-The number of levels of related CIs to include in the converted application service.
+The number of levels of related CIs to include in the converted service instance.
 
 </td></tr><tr><td>
 
@@ -129,7 +129,7 @@ Update service when CMDB updates
 
 </td><td>
 
-Select this check box to convert the business service into an application service of the dynamic type.
+Select this check box to convert the business service into a service instance of the dynamic type.
 
 </td></tr></tbody>
 </table>5.  Select **Start Conversion**.
@@ -150,15 +150,15 @@ Select this check box to convert the business service into an application servic
     For more information about affected CIs on a change request, see [Associated CIs on a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/c_AffectedCIsAndImpactedServices.md).
 
 
-## Convert an individual business service to an application service
+## Convert an individual business service to a service instance
 
-Manually convert a specific business service to an application service.
+Manually convert a specific business service to a service instance.
 
 ### Before you begin
 
 Review the original business service to evaluate it.
 
--   Make sure that all CIs and CI relations are relevant for the future application service. If necessary, change the CI relations in the CMDB.
+-   Make sure that all CIs and CI relations are relevant for the future service instance. If necessary, change the CI relations in the CMDB.
 -   Make sure that the original business service doesn't contain more than 5000 CI relations. Application services that contain more than 5000 CI relations cause mapping and monitoring performance issues.
 -   Decide how many levels of CI relations you are going to use during conversion.
 
@@ -180,7 +180,7 @@ Role required: app\_service\_admin
 
     The maximum number of levels is eight.
 
-5.  Select **Update service when CMDB updates** to convert the business service into an application service of the dynamic type.
+5.  Select **Update service when CMDB updates** to convert the business service into a service instance of the dynamic type.
 
 6.  Click **OK**.
 

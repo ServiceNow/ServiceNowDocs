@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 10
-keywords: [Create single score report, Create single score visualization]
+keywords: [single score report creation, single score visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a single score data visualization

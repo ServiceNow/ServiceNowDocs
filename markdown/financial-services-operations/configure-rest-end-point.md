@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Configure, Verifi, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Configure Financial Services Operations Integration with Verifi, Pre-dispute resolution configuration, Dispute Management, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the REST End Point
@@ -84,6 +86,4 @@ Role required: admin
 
     **Note:** The Authorization header containing the encoded JWT is set dynamically at runtime per call, not at the HTTP Method level.
 
-
-**Parent Topic:**[Configuring Financial Services Operations Integration with Verifi](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-financial-services-integration-with-verifi-cdrn.md)
 

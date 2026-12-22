@@ -9,7 +9,10 @@ classification: spotlight
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [element replication, multi-element setup, identical groups]
 breadcrumb: [Ranking records with Spotlight, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Copy a Spotlight group to breakdown elements
@@ -34,15 +37,15 @@ When you first create a Spotlight group, you can associate it with at most one e
 
 3.  In the Copy Spotlight Group dialog, select a value for **Name Preference**.
 
-<table id="choicetable_vdg_jsl_dhb"><thead><tr><th align="left" id="d34107e86">
+<table id="choicetable_vdg_jsl_dhb"><thead><tr><th align="left" id="d34497e94">
 
 Value
 
-</th><th align="left" id="d34107e89">
+</th><th align="left" id="d34497e97">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d34107e95">
+</th></tr></thead><tbody><tr><td id="d34497e103">
 
 **Do not change the name**
 
@@ -50,7 +53,7 @@ Description
 
 All copies will have the same name as the original Spotlight group.
 
-</td></tr><tr><td id="d34107e104">
+</td></tr><tr><td id="d34497e112">
 
 **Change the name**
 
@@ -58,7 +61,7 @@ All copies will have the same name as the original Spotlight group.
 
 Manually write a new name that will be given to all copies of the Spotlight group.
 
-</td></tr><tr><td id="d34107e113">
+</td></tr><tr><td id="d34497e121">
 
 **Add element name to new name as prefix**
 
@@ -66,7 +69,7 @@ Manually write a new name that will be given to all copies of the Spotlight grou
 
 For each copy of the Spotlight group, the [breakdown element](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/performance-analytics/performance-analytics-glossary.md) name is added to the beginning of the Spotlight group name. You can keep the base name from the original Spotlight group or specify a new one.The **New Name** field does not show these prefixes.
 
-</td></tr><tr><td id="d34107e132">
+</td></tr><tr><td id="d34497e140">
 
 **Add element name to new name as suffix**
 

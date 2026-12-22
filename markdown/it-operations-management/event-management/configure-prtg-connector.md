@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure a pull connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure PRTG connector
@@ -56,9 +58,9 @@ Supported version: 21.3.71.
 
     2.  **date\_format**.
 
-        The format date and time. Default format mm/dd/yyyy h:mm:ss a. If you receive an event whose date is in a different format, modify this value to match the format of the incoming event. If you don't, the event will not be processed correctly.
+        The format date and time. Default format mm/dd/yyyy hh:mm:ss a. If you receive an event whose date is in a different format, modify this value to match the format of the incoming event. If you don't, the event will not be processed correctly.
 
-        For example, an event might arrive on June 27, 2019 at 11:25 AM with a listed date of **2019/06/27 11:25:00 a**. Modify the **date\_format** value to **yyyy/mm/dd h:mm:ss a** to match the format of the received event.
+        For example, an event might arrive on June 27, 2019 at 11:25 AM with a listed date of **2019/06/27 11:25:00 a**. Modify the **date\_format** value to **yyyy/mm/dd hh:mm:ss a** to match the format of the received event.
 
         In the **date\_format**, `a` represents AM, and `p` represents PM.
 
@@ -72,11 +74,11 @@ Supported version: 21.3.71.
 
     5.  **port**.
 
-        Specify the port number of the PRTG server. If your PRTG server uses HTTPS, set the port to 443. Default value is `80`.
+        Specify the port number of the PRTG server. If you use HTTPS, set the port that your PRTG server uses to HTTPS, usually 443. Default value is `80`.
 
     6.  **protocol**.
 
-        Specify the protocol used to connect to the PRTG server. The default protocol type is HTTP. The default protocol type is `HTTP`.
+        Specify the protocol used to connect to the PRTG server. The default protocol type is `HTTP`.
 
     7.  **prtg\_api\_fetched\_events\_num**.
 

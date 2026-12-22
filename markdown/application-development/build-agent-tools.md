@@ -5,15 +5,19 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/build-agent-tools.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 4
+last_updated: "2026-12-02"
+reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Explore, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Build Agent tools
 
 Build Agent tools support application development tasks such as semantic search, schema inspection, code search, planning, UI validation, database querying, app navigation, and script execution. Each tool extends what Build Agent can do during a build session.
+
+When Build Agent or Autonomous Engineer runs several tool calls in a single turn, you approve or deny each tool call individually. The agent continues after you respond to every tool call.
 
 ## Code search tool
 
@@ -61,6 +65,10 @@ Build Agent uses semantic search in two ways:
 ## Table schema inspector tool
 
 The table schema inspector tool returns every field on a table, including field names, types, mandatory flags, and reference targets. Use the table schema inspector tool to understand a table's structure before adding fields or writing logic against it, and to verify the schema of base system tables.
+
+## UI diagnosis tool
+
+Build Agent and Autonomous Engineer use the UI diagnosis tool to inspect HTML DOM components in a UI. Use the tool to find out why a component does not display or behave as you expect.
 
 ## UI validation tool
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [generative AI, chat skills]
 breadcrumb: [ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Dashboards and data visualizations in the ServiceNow Otto panel

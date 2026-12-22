@@ -9,7 +9,9 @@ classification: financial-services-treasury-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Treasury Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage treasury operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a treasury task for due diligence or fulfillment
@@ -44,15 +46,15 @@ If assignment rules are configured, the task is automatically assigned to a trea
 
 3.  Open the task from the case playbook or the treasury task list.
 
-<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d44527e152">
+<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d45958e154">
 
 Option
 
-</th><th align="left" id="d44527e155">
+</th><th align="left" id="d45958e157">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d44527e161">
+</th></tr></thead><tbody><tr><td id="d45958e163">
 
 **From the case playbook**
 
@@ -65,7 +67,7 @@ Steps
 
 **Note:** The Due diligence activity is available only for an RDC treasury case.
 
-</td></tr><tr><td id="d44527e202">
+</td></tr><tr><td id="d45958e204">
 
 **From the Treasury task list**
 

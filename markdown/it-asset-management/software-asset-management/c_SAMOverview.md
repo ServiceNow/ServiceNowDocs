@@ -8,8 +8,10 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 2
 breadcrumb: [Exploring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software Asset Management overview
@@ -27,24 +29,6 @@ Feature area
 Description
 
 </th></tr></thead><tbody><tr><td>
-
-Dashboards
-
-</td><td>
-
-These dashboards show software installation results for your environment in the form of statistics and charts. -   Software Asset Analytics: Overview, License Summary, Compliance Summary, and Removal Summary
--   Normalization and Content Service: Normalization trend charts
--   Software Publisher Analytics: Citrix, IBM, Microsoft, Oracle, SAP, and VMware.
-
-**Note:** The publisher pack add-on must be activated to see the Software Publisher Analytics dashboard.
-
--   Office 365 and Adobe Cloud
-
-**Note:** The publisher pack add-on must be activated to see the Office 365 and Adobe Cloud dashboard.
-
--   Software Asset Management: Overview, Optimization, Compliance Analysis
-
-</td></tr><tr><td>
 
 Licensing
 

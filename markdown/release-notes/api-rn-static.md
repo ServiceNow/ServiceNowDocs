@@ -1,13 +1,14 @@
 ---
 title: API release notes
-description: The ServiceNow APIs enable organizations to programmatically integrate ServiceNow with other systems, automate business processes, and extend platform capabilities to create seamless, end-to-end workflows across their entire IT and business ecosystem. See the following sections for release notes by family and store release.ServiceNow APIs were enhanced and updated in the ServiceNow Store November 19, 2026 release. This release is considered a second November 2026 store release, referred to as Nov2, and is released with AP9 and BP3 patch updates.ServiceNow APIs enable you to build custom applications and experiences. APIs were enhanced and updated in the ServiceNow Store release.ServiceNow APIs enable you to build custom applications and experiences. APIs were enhanced and updated in the ServiceNow Store release.ServiceNow APIs enable you to build custom applications and experiences. APIs were enhanced and updated in the Brazil release.ServiceNow APIs enable you to build custom applications and experiences. APIs were enhanced and updated in the ServiceNow Store release.
+description: The ServiceNow APIs enable organizations to programmatically integrate ServiceNow with other systems, automate business processes, and extend platform capabilities to create seamless, end-to-end workflows across their entire IT and business ecosystem. See the following sections for release notes by family and store release.ServiceNow APIs enable you to build custom applications and experiences. APIs were enhanced and updated in the ServiceNow Store release.ServiceNow APIs were enhanced and updated in the ServiceNow Store November 19, 2026 release. This release is considered a second November 2026 store release, referred to as Nov2, and is released with AP9 and BP3 patch updates.ServiceNow APIs enable you to build custom applications and experiences. APIs were enhanced and updated in the ServiceNow Store release.ServiceNow APIs enable you to build custom applications and experiences. APIs were enhanced and updated in the ServiceNow Store release.ServiceNow APIs enable you to build custom applications and experiences. APIs were enhanced and updated in the Brazil release.ServiceNow APIs enable you to build custom applications and experiences. APIs were enhanced and updated in the ServiceNow Store release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/api-rn-static.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 9
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 13
+keywords: [API, REST, Server, Javascript, Client, MobileScripting]
+breadcrumb: [Product release notes]
 ---
 
 # API release notes
@@ -21,7 +22,7 @@ The ServiceNow® APIs enable organizations to programmatically integrate Service
 -   Use inbound REST APIs to interact with various ServiceNow functionalities within your application.
 -   Client Next Experience APIs include client APIs compatible with the Next Experience UI.
 
-See [API implementation and reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/api-implementation-reference.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -30,8 +31,304 @@ See [API implementation and reference](https://raw.githubusercontent.com/Service
     API activation is dependent on the specific product or application where the API is required. Consult your product documentation or contact your ServiceNow® administrator to determine activation steps for your use case.
 
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 
+## December 2026
+
+ServiceNow® APIs enable you to build custom applications and experiences. APIs were enhanced and updated in the ServiceNow Store release.
+
+### What's new
+
+-   ****
+
+<table id="table_djq_2qv_bkc"><thead><tr><th>
+
+Application
+
+</th><th>
+
+App Version
+
+</th><th>
+
+API type
+
+</th><th>
+
+API
+
+</th><th>
+
+Endpoints
+
+</th></tr></thead><tbody><tr><td>
+
+Data Catalog
+
+</td><td>
+
+1.1.3
+
+</td><td>
+
+REST
+
+</td><td>
+
+
+
+</td><td>
+
+The new Data Quality API Lets data quality tools such as Snowflake, Databricks, dbt, and Monte Carlo send their results to ServiceNow Data Catalog. Use it to publish check results, set High, Medium, or Low health badges, and remove retired checks for databases, tables, and columns. Results then appear on the resource page and in lineage.This API supports the following endpoints:
+
+-   GET /data-quality/logs
+-   POST /data-quality/badges
+-   POST /data-quality/checks/delete
+-   POST /data-quality/ checks
+
+
+</td></tr><tr><td>
+
+Data Catalog
+
+</td><td>
+
+2.0.1
+
+</td><td>
+
+REST
+
+</td><td>
+
+
+
+</td><td>
+
+Use the new Data Catalog Classification API to send sensitive-data scan results from tools such as BigID, Varonis, ALTR, and Immuta to ServiceNow Data Catalog. Classifications appear on each resource's Sensitivity tab, so data consumers can see which databases, schemas, tables, and columns need protection. You can also check classifications for a resource and its child resources, and look up why items in a batch failed so that you can fix and resend them.This API supports the following endpoints:
+
+-   GET /data-classification/logs
+-   POST /data-classification/ingestion
+-   POST /data-classification/ \{sysClassName\}
+
+
+</td></tr><tr><td>
+
+Telecommunication Open APIs
+
+</td><td>
+
+8.0.4
+
+</td><td>
+
+REST
+
+</td><td>
+
+
+
+</td><td>
+
+Manage telephone number block capacity from external systems with the new Resource Pool Management Open API, a ServiceNow implementation of the TM Forum TMF685 specification. Check how many numbers in a block are available, reserve numbers ahead of an order without assigning them, and release reserved numbers back to the block when they're no longer needed.This API supports the following endpoints:
+
+-   GET /reservation/\{id\}
+-   GET /resourcePool/\{id\}
+-   PATCH /resourcePool/\{id\}
+-   PATCH /reservation
+
+
+</td></tr><tr><td>
+
+Telecommunication Open APIs
+
+</td><td>
+
+8.0.4
+
+</td><td>
+
+REST
+
+</td><td>
+
+
+
+</td><td>
+
+The new Opportunity Management Open API, based on the TM Forum TMF699 Sales Management specification, lets external systems such as a sales portal or CRM create, retrieve, list, and update opportunities in Opportunity Management.Supported endpoints:
+
+-   GET /salesOpportunity
+-   GET /salesOpportunity/\{id\}
+-   PATCH /salesOpportunity/\{id\}
+-   POST /salesOpportunity
+
+
+</td></tr><tr><td>
+
+Product Catalog Management
+
+</td><td>
+
+21.0.0
+
+</td><td>
+
+REST
+
+</td><td>
+
+
+
+</td><td>
+
+Use the Catalog Export API to export a product catalog or pricing record, along with the records under it, as a signed JSON payload. You create an export job, check its status, and get the data through REST calls instead of the user interface, so a CI/CD pipeline can move catalog content between instances.Supported endpoints:
+
+-   GET /\{job\_id\}/data
+-   GET /\{job\_id\}/status
+-   POST /export
+
+
+</td></tr><tr><td>
+
+Product Catalog Management
+
+</td><td>
+
+21.0.0
+
+</td><td>
+
+REST
+
+</td><td>
+
+
+
+</td><td>
+
+Use the Catalog Import API to load a signed Catalog Export API payload into another instance through a REST call. The API verifies the payload's signature and validates it before writing anything, then reports the result for each record so that your pipeline can confirm the import succeeded.Supported endpoints:
+
+-   GET /dataset/\{import\_set\_id\}
+-   GET /importlog/\{import\_set\_id\}
+-   POST /import
+
+
+</td></tr><tr><td>
+
+Workforce Optimization for Customer Service
+
+</td><td>
+
+v2.2
+
+</td><td>
+
+REST
+
+</td><td>
+
+
+
+</td><td>
+
+A new Shift Planning Scripted REST API returns the number of agents scheduled to work in each time bucket, for each assignment group. GET /shift\_planning/coverage accepts 15, 30, or 60-minute intervals and returns one count per bucket per group, so a client can plot scheduled staffing alongside forecast demand.
+
+</td></tr></tbody>
+</table>
+### What's changed
+
+-   ****
+
+<table id="table_rgg_kz3_sjc"><thead><tr><th>
+
+Application
+
+</th><th>
+
+App Version
+
+</th><th>
+
+API type
+
+</th><th>
+
+API
+
+</th><th>
+
+Methods/Endpoints
+
+</th></tr></thead><tbody><tr><td>
+
+Accounts Payable Invoice Processing
+
+</td><td>
+
+13.3.4
+
+</td><td>
+
+REST
+
+</td><td>
+
+
+
+</td><td>
+
+Added new request body parameters to support remit-to party details.-   POST /sn\_spend\_intg/ap\_invoice/cxml: **Contact\[@role="remitTo"\]/Name**
+-   POST /sn\_spend\_intg/ap\_invoice/json: **remit\_to\_party\_name**, **remit\_to\_erp\_code**, **account\_number**, **routing\_number**, **iban**, **bic**, and **swift\_code**
+-   POST /sn\_spend\_intg/ap\_invoice/xml: **/Invoice/RemitToPartyName**
+
+
+</td></tr><tr><td>
+
+Sales Cart
+
+</td><td>
+
+ 
+
+</td><td>
+
+REST
+
+</td><td>
+
+
+
+</td><td>
+
+Added an endpoint that updates a single line item in a draft cart, so that a client does not have to resend the whole cart.-   PATCH /sn\_sales\_cart/v1/sales\_cart/\{cartId\}/line-item/\{cartLineId\}
+
+
+</td></tr><tr><td>
+
+Network Inventory Core
+
+</td><td>
+
+v7.1.1
+
+</td><td>
+
+REST
+
+</td><td>
+
+
+
+</td><td>
+
+-   PATCH no longer clears unspecified characteristics. A PATCH request to /api/sn\_ni\_core/resource/\{id\} now updates only the characteristics included in the **resourceCharacteristic** array, so values maintained by other integrations, such as Correlation ID, Asset tag, and Serial number, are preserved. Integrations that omitted a characteristic to clear it must now send that characteristic with `“value”: null`.
+-   Status code tables now show the codes the API actually returns. POST /sn\_ni\_core/resource returns 201 Created, and the Location response header gives the URL of the new resource. DELETE /sn\_ni\_core/resource/\{id\} returns 202 Accepted, and the deletion completes asynchronously.
+-   The resourceSpecification.id query parameter for GET /sn\_ni\_core/resource now lists the model tables that exist on the instance, such as Cable Models \[sn\_ent\_cable\_model\] and Equipment Models \[sn\_ent\_nw\_equipment\_model\]. The earlier list named sn\_ni\_core\_\*\_product\_model tables, which don't exist.
+
+
+</td></tr></tbody>
+</table>
 ## November 19, 2026
 
 ServiceNow® APIs were enhanced and updated in the ServiceNow Store November 19, 2026 release. This release is considered a second November 2026 store release, referred to as Nov2, and is released with AP9 and BP3 patch updates.
@@ -87,7 +384,7 @@ REST
 
 </td><td>
 
-[Trouble Ticket Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/trouble-ticket-open-api.md)
+
 
 </td><td>
 
@@ -109,7 +406,7 @@ Server
 
 </td><td>
 
-[TroubleTicketNotificationUtilOOB - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/server-api-reference/TroubleTicketNotifScopedAPI.md)
+
 
 </td><td>
 
@@ -141,7 +438,7 @@ POST /openframe/voice-interaction endpoint now returns an existing callback inte
 
 -   **Trouble Ticket Open API**
 
-    [Trouble Ticket Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/trouble-ticket-open-api.md) endpoints under the `sn_ind_tsm_sdwan` scope are deprecated but remain available until the Denmark release, at which point they will be officially removed and inaccessible. Endpoints use a new `sn_ind_tsm_core` scope as of the November 2026 release. See Trouble Ticket documentation for migration guidance and timeline information.
+     endpoints under the `sn_ind_tsm_sdwan` scope are deprecated but remain available until the Denmark release, at which point they will be officially removed and inaccessible. Endpoints use a new `sn_ind_tsm_core` scope as of the November 2026 release. See Trouble Ticket documentation for migration guidance and timeline information.
 
 
 ## October 2026
@@ -154,9 +451,9 @@ ServiceNow® APIs enable you to build custom applications and experiences. APIs 
 
     |Application|App Version|API type|API|Methods/Endpoints|
     |-----------|-----------|--------|---|-----------------|
-    |Mobile SDK Libraries - Android|2.26.0|Mobile SDK|[NowChatConfiguration class - Android](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/cllent-mobile-api-reference/NowChatOptionsAndroid.md)|VoiceInputButton\(\)|
-    |Mobile SDK Libraries - iOS|2.26.0|Mobile SDK|[NowChatConfiguration class - iOS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/cllent-mobile-api-reference/NowChatOptionsiOS.md)|VoiceInputButton\(\)|
-    |Zero Copy Connector for ERP \(com.snc.sn\_erp\_integration\)|10.6.0|Server|[sn\_erp\_integration API - Scoped, Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/server-api-reference/sn_erp_integrationBothAPI.md)|getRowCount\(\)|
+    |Mobile SDK Libraries - Android|2.26.0|Mobile SDK||VoiceInputButton\(\)|
+    |Mobile SDK Libraries - iOS|2.26.0|Mobile SDK||VoiceInputButton\(\)|
+    |Zero Copy Connector for ERP \(com.snc.sn\_erp\_integration\)|10.6.0|Server||getRowCount\(\)|
 
 
 ### What's changed
@@ -197,7 +494,7 @@ Server
 
 </td><td>
 
-[MCPClient - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/server-api-reference/MCPClientAPI.md)
+
 
 </td><td>
 
@@ -221,7 +518,7 @@ Mobile SDK
 
 </td><td>
 
-[NowChatConfiguration class - Android](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/cllent-mobile-api-reference/NowChatOptionsAndroid.md)
+
 
 </td><td>
 
@@ -243,7 +540,7 @@ Mobile SDK
 
 </td><td>
 
-[NowChatConfiguration class - iOS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/cllent-mobile-api-reference/NowChatOptionsiOS.md)
+
 
 </td><td>
 
@@ -265,7 +562,7 @@ REST
 
 </td><td>
 
-[Product Order Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/tmf622_product_ordering-api.md)
+
 
 </td><td>
 
@@ -285,7 +582,7 @@ REST
 
 </td><td>
 
-[Product Inventory Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/product-inventory-open-api.md)
+
 
 </td><td>
 
@@ -305,7 +602,7 @@ REST
 
 </td><td>
 
-[Voice Interaction Resource API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/voice-interaction-resource-api.md)
+
 
 </td><td>
 
@@ -320,6 +617,8 @@ ServiceNow® APIs enable you to build custom applications and experiences. APIs 
 ### What's new
 
 -   ****
+
+    The **glide.authenticate.basic\_auth.restriction.active** system property controls whether inbound basic authentication API requests are evaluated against allowed access paths. If this property is set to `true` \(default\), users must have the snc\_basic\_auth\_api\_access role to access REST APIs with basic auth. For more information, see .
 
 <table id="table_djq_2qv_bkc"><thead><tr><th>
 
@@ -347,7 +646,7 @@ REST
 
 </td><td>
 
-[Developer Sandbox Management API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/developer-sandbox-management-api.md)
+
 
 </td><td>
 
@@ -368,7 +667,7 @@ REST
 
 </td><td>
 
-[Schema Registry API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/schema_registry-api.md)
+
 
 </td><td>
 
@@ -393,7 +692,7 @@ REST
 
 </td><td>
 
-[Sales Cart REST API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/sales-cart-api.md)
+
 
 </td><td>
 
@@ -417,14 +716,14 @@ Mobile Scripting
 
 </td><td>
 
--   [MobileGlideDate - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/MobileGlideDateScopedAPI.md)
--   [MobileGlideDateTime - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/MobileGlideDateTimeScopedAPI.md)
--   [MobileGlideElement - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/MobileGlideElementScopedAPI.md)
--   [MobileGlideRecord - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/MobileGlideRecordScopedAPI.md)
--   [MobileGlideSystem - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/MobileGlideSystemScopedAPI.md)
--   [MobileGlideTime - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/MobileGlideTimeScopedAPI.md)
--   [MobileGlideUser - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/MobileGlideUserScopedAPI.md)
--   [MobileScripts - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/MobileScriptsScopedAPI.md)
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
 
 
 </td><td>
@@ -441,7 +740,7 @@ Server
 
 </td><td>
 
-[ProcessMiningIntegrationAPI - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/server-api-reference/ProcessMiningIntAPIScoped.md)
+
 
 </td><td>
 
@@ -457,7 +756,7 @@ Server
 
 </td><td>
 
-[SecretsAPI - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/server-api-reference/SecretsAPI.md)
+
 
 </td><td>
 
@@ -477,7 +776,7 @@ REST
 
 </td><td>
 
-[Custom Connector Gateway API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/custom-connector-gateway-api.md)
+
 
 </td><td>
 
@@ -498,12 +797,12 @@ Push documents and user principals from a connector in your own environment into
 
     |Application|API type|API|Endpoints|
     |-----------|--------|---|---------|
-    |Virtual Agent and Live Agent|REST|[Virtual Agent Bot Integration API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/bot-api.md)|POST /bot/integration: The `history` parameter of the Virtual Agent Bot Integration API now supports an `attachment` type, letting the primary bot include files that were shared earlier in the conversation when it passes chat history to Virtual Agent or Live Agent.|
+    |Virtual Agent and Live Agent|REST||POST /bot/integration: The `history` parameter of the Virtual Agent Bot Integration API now supports an `attachment` type, letting the primary bot include files that were shared earlier in the conversation when it passes chat history to Virtual Agent or Live Agent.|
 
 
 ### What's deprecated or removed
 
--   **[ProcessMiningIntegrationAPI - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/server-api-reference/ProcessMiningIntAPIScoped.md)**
+-   ****
 
     The createProject\(\) method is deprecated. Use createProjectFromApi\(\) instead. The properties **promin.api.allow\_no\_role\_mining** and **promin.api.auto\_share\_project\_with\_creator** are also deprecated.
 
@@ -550,7 +849,7 @@ REST
 
 </td><td>
 
-[Product Offering Qualification API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/product-offering-qualification-api.md)
+
 
 </td><td>
 
@@ -598,7 +897,7 @@ REST
 
 </td><td>
 
-[WSD Recurring Reservation API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/wsd_recur_reserv-api.md)
+
 
 </td><td>
 
@@ -618,7 +917,7 @@ Client
 
 </td><td>
 
-[openFrameAPI - Client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/c_openFrameAPI.md)
+
 
 </td><td>
 
@@ -639,7 +938,7 @@ REST
 
 </td><td>
 
-[Product Catalog Search API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/product-catalog-search-api.md)
+
 
 </td><td>
 
@@ -659,7 +958,7 @@ Server
 
 </td><td>
 
-[CatalogSearchAPI - Scoped, Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/server-api-reference/CatalogSearchAPI-scoped_global.md)
+
 
 </td><td>
 
@@ -679,7 +978,7 @@ REST
 
 </td><td>
 
-[Product Order Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/tmf622_product_ordering-api.md)
+
 
 </td><td>
 
@@ -702,7 +1001,7 @@ REST
 
 </td><td>
 
-[Service Order Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/service-order-open-api.md)
+
 
 </td><td>
 
@@ -722,7 +1021,7 @@ REST
 
 </td><td>
 
-[Product Inventory Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/product-inventory-open-api.md)
+
 
 </td><td>
 
@@ -742,7 +1041,7 @@ REST
 
 </td><td>
 
-[Product Catalog Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/product-catalog-open-api.md)
+
 
 </td><td>
 
@@ -762,7 +1061,7 @@ REST
 
 </td><td>
 
-[Service Test Management Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/service-test-management-api.md)
+
 
 </td><td>
 
@@ -782,7 +1081,7 @@ REST
 
 </td><td>
 
-[Product Catalog Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/product-catalog-open-api.md)
+
 
 </td><td>
 

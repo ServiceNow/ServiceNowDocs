@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Level Management reference
@@ -17,7 +19,7 @@ breadcrumb: [Service Level Management, IT Service Management]
 Reference sections provide additional information about components installed with Service Level Management.
 
 -   **[Flows for SLA](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/flows-for-sla.md)**  
-Use the flow actions to send SLA notifications when the duration specified in the SLA definition is crossed.
+xFlow actions send SLA notifications when the duration specified in the SLA definition is crossed.
 -   **[SLA notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/c_SLANotifications.md)**  
 SLA sends notifications at certain events defined in the workflow.
 -   **[SLA duration types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/c_SLADuration.md)**  
@@ -39,7 +41,7 @@ As work is done on the relevant task, the SLA may change stage appropriately, de
 -   **[Scheduled jobs for SLA](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/c_ScheduledJobsForSLA.md)**  
 SLA has default scheduled jobs to regularly refresh the time calculations on each active task SLA.
 -   **[SLA timeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/c_SLATimeline.md)**  
-The SLA timeline is a feature of the Service Level Management application. The SLA timeline detail helps you understand the progress of an SLA. The timeline provides detailed insight to the task updates which triggered stage changes during the life cycle of a task SLA.
+The SLA timeline is a feature of the Service Level Management application. The SLA timeline detail helps you understand the progress of an SLA. The timeline provides detailed insight into the task updates that triggered stage changes during the life cycle of a task SLA.
 -   **[Service Level Agreement \(Legacy\) engines](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/c_GetStartedWithSLAs.md)**  
 If you are on an earlier version of the SLA engine, you can upgrade to the 2011 engine to use the complete service level management functionality.
 -   **[Task SLA table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/r_TaskSLATable.md)**  

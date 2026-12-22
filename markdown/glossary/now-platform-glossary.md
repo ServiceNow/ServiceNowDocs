@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/glossary/now-platform-glossary.
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 101
+reading_time_minutes: 102
 keywords: [glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, dashboard, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms, glossary terms]
 ---
 
@@ -174,13 +174,13 @@ The AI agent is a virtual worker that performs specific tasks leveraging tools f
 
 AI compliance refers to the adherence to regulatory requirements, standards, and guidelines governing the development, deployment, and use of artificial intelligence systems. It involves ensuring that AI systems are designed and implemented in a way that meets legal, ethical, and organizational standards. This includes addressing issues related to data privacy, bias, transparency, and accountability. You can manage it through audit trails, model life cycle management, and data masking by using Control Tower in ServiceNow AI Platform.
 
-### AI Control Tower
+### Super Intelligence Control Tower
 
-AI Control Tower is a centralized governance location for managing AI models, agents, and compliance across the ServiceNow AI Platform. It provides visibility into model usage, performance, and risk and compliance.
+Provides centralized visibility and governance across your organization's AI portfolio, connecting AI asset discovery, monitoring, risk and compliance, security, and value measurement in a single workspace.
 
 ### AI governance
 
-AI governance refers to the set of policies, procedures, and standards that guide the development, deployment, and use of AI systems within an organization. Its purpose is to help keep AI systems aligned with organizational values and regulatory requirements, and used in a responsible and transparent manner. In ServiceNow AI Platform, you can manage AI governance with AI Control Tower.
+AI governance refers to the set of policies, procedures, and standards that guide the development, deployment, and use of AI systems within an organization. Its purpose is to help keep AI systems aligned with organizational values and regulatory requirements, and used in a responsible and transparent manner. In ServiceNow AI Platform, you can manage AI governance with Super Intelligence Control Tower.
 
 ### AI steward
 
@@ -218,7 +218,7 @@ App shells are the static elements of a web experience \(for example, the header
 
 Provides predefined data, experience, logic and automation, and security to support a certain use case. For example, the Travel Request template provides application content for submitting and approving employee travel requests.
 
-For more information on the available templates, see [Available templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/template-library.md).
+For more information on the available templates, see .
 
 ### applet launcher
 
@@ -387,7 +387,7 @@ Glossary terms are grouped alphabetically.
 
 ### BAPI
 
-
+A Business Application Programming Interface \(BAPI\) is a standard interface to the business object models in SAP products, similar to an API.
 
 ### base class
 
@@ -496,11 +496,11 @@ A case created by a customer service agent to flag an issue that may be a wider 
 
 ### candidate
 
-
+A candidate is a group of recommended remote tables that you can use to create an application based on a custom transaction \(ERP root\) in the system. Candidates can also be existing applications that sit on top of the legacy ERP system of record.
 
 ### candidate score
 
-
+A metric for how well a custom application \(ERP root\) fits to a remote table in ERP Semantic Mining.
 
 ### canvas
 
@@ -708,7 +708,7 @@ A connection-specific variable to pass values to IntegrationHub steps.
 
 ### connection and credential alias
 
-
+The credential alias is the system connection access enabler that's maintained in the ServiceNow credential alias. The credential alias is used to access the ERP system of record.
 
 ### connection &amp; credential alias
 
@@ -839,7 +839,7 @@ A user-defined AI capability tailored to meet specific business needs. It is cre
 
 ### customer access management
 
-Customer access management supports multiple related parties in handling cases, sold products, and install bases by providing them with varying levels of access. For more information about Customer Access Management, see [Configuring customer access management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configuring-cam.md).
+Customer access management supports multiple related parties in handling cases, sold products, and install bases by providing them with varying levels of access. For more information about Customer Access Management, see .
 
 ### customer data model
 
@@ -1133,7 +1133,7 @@ A configuration mechanism in Service Exchange that determines which remote conte
 
 ### entity
 
-
+The table or Business Application Programming Interface \(BAPI\) function call that Zero Copy Connector for ERP uses to read or update the system of record.
 
 ### entity view action mapper
 
@@ -1145,15 +1145,15 @@ Instance that you use for the developing, testing, or launching an application. 
 
 ### ERP application
 
-
+The ERP \(Enterprise Resource Planning\) custom application that you choose to replatform using ERP Semantic Mining is an ERP root in the ERP system.
 
 ### ERP model
 
-
+The model represents a distinct set of features and functionalities tailored to address specific business processes or activities. A model encompasses multiple tables from the system of record, as well as APIs and ETL processes, to create a holistic dataset. For example, you can have one model for sales orders and another for inventory.
 
 ### ERP module
 
-
+The functional business area on the ERP system. The ERP root can only have one selected business area.
 
 ### Enterprise resource planning systems
 
@@ -1161,11 +1161,11 @@ Enterprise resource planning \(ERP\) systems used for managing business processe
 
 ### ERP system
 
- 
+An ERP system represents a connection to a section of your ERP system of record. The Zero Copy Connector for ERP system plays a crucial role in data synchronization, sharing, and collaboration, enabling seamless integration and operation between the model and the connected ERP system.
 
 ### ERP table
 
-
+Individual tables \(both custom and standard\) in the ERP system are part of the remote tables. For example, in sales, ERP tables could include VBAK, VBAP, VBFA, VBPA, VBEP, MKPF, or MSEG.
 
 ### escalation
 
@@ -1241,7 +1241,7 @@ A graphical interface users interact with to create workspaces, portals, catalog
 
 ### Experience
 
-Graphical interface that your users interact with. For example, you can create a portal where users find information, submit requests, or complete business tasks. For more information on the available application experiences, see [Add an application experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/add-experience.md).
+Graphical interface that your users interact with. For example, you can create a portal where users find information, submit requests, or complete business tasks. For more information on the available application experiences, see .
 
 ### export definition
 
@@ -1648,7 +1648,7 @@ Repository of articles and information that helps agents and customers resolve i
 
 ### Knowledge Graph
 
-Knowledge Graph organizes structured and unstructured enterprise data into a semantic network that AI agents can query. The ServiceNowKnowledge Graph application enhances the performance of ServiceNow Otto for Virtual Agent, AI agents, and generative AI skills by leveraging structured and unstructured data from various sources. It provides a customized user experience by creating and managing Knowledge Graph schemas through a user-friendly interface. The application integrates with AI agents and Virtual Agent, offering prebuilt integrations for seamless functionality.
+Knowledge Graph organizes structured and unstructured enterprise data into a semantic network that AI agents can query. The ServiceNow Knowledge Graph application enhances the performance of ServiceNow Otto for Virtual Agent, AI agents, and generative AI skills by leveraging structured and unstructured data from various sources. It provides a customized user experience by creating and managing Knowledge Graph schemas through a user-friendly interface. The application integrates with AI agents and Virtual Agent, offering prebuilt integrations for seamless functionality.
 
 ### KPI
 
@@ -1844,7 +1844,7 @@ A ServiceNow Store listing filter for applications and integrations that have do
 
 ### multi-turn catalog ordering
 
-A feature in ServiceNow Otto for Virtual Agent that allows users to order catalog items from the service catalog through a conversational interface.
+A feature in ServiceNow Otto for Virtual Agent that allows users to order catalog items from the Service Catalog through a conversational interface.
 
 ## N
 
@@ -1990,7 +1990,7 @@ A message-bus agnostic framework that supports publishing notifications to any o
 
 ### operation
 
-
+Individual maintenance task performed to read or update the system of record.
 
 ### operations account 360
 
@@ -2252,9 +2252,9 @@ A request sent by a requester to procure specific goods or services, requiring a
 
 Glossary terms are grouped alphabetically.
 
-### Q&amp;A genius result
+### Q&amp;A Genius Results
 
-Q&amp;A Genius Results in ServiceNow Otto provide users with concise, actionable answers generated from relevant knowledge articles and other sources. These results are displayed as actionable cards, each including a link to the source knowledge article for further reference.
+Q&amp;A Genius Results in ServiceNow Otto provide users with concise, actionable answers generated from relevant knowledge articles. These answers are displayed as actionable cards, each including a link to the source knowledge article for further reference.
 
 ### qualifier
 
@@ -2366,7 +2366,7 @@ The information about what's included in each new version of the deployed app. R
 
 ### remote table
 
-
+A remote table is an aggregation of the system of record tables that provide value when gathered in one table. The remote table is the foundation of the model. A candidate can consist of several remote tables.
 
 ### repeater
 
@@ -2934,7 +2934,7 @@ The user-defined top or bottom limit of the normal range of scores for an indica
 
 ### TMF 621 rest API
 
-A standard API that is used to create incident records from external systems, enabling integration with network management systems. To learn more, see [Trouble Ticket Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/trouble-ticket-open-api.md).
+A standard API that is used to create incident records from external systems, enabling integration with network management systems. To learn more, see .
 
 ### tolerance rules
 

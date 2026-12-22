@@ -33,7 +33,7 @@ ServiceNow® RaptorDB Professional is a database tier for ServiceNow AI Platform
 
 <table id="table_gkd_mnb_2kc" class="nav-card"><tbody><tr><td>
 
-[Database capabilities\[Omitted image "bus-database.svg"\] Alt text:Column store index, query parallelism, resource allocation.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/exploring-raptordb-professional.md)
+[Live Perform \(database capabilities\)\[Omitted image "bus-database.svg"\] Alt text:Column store index, query parallelism, resource allocation.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/exploring-raptordb-professional.md)
 
 </td><td>
 

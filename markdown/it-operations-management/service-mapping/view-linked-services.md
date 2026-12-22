@@ -1,6 +1,6 @@
 ---
-title: View dependent application services in classic Service Mapping
-description: Check which application services depend on an application service and open maps for dependent application services.
+title: View dependent service instances in classic Service Mapping
+description: Check which service instances depend on a service instance and open maps for dependent service instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/view-linked-services.html
 release: brazil
@@ -9,12 +9,14 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Application service analysis and maintenance using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance analysis and maintenance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# View dependent application services in classic Service Mapping
+# View dependent service instances in classic Service Mapping
 
-Check which application services depend on an application service and open maps for dependent application services.
+Check which service instances depend on a service instance and open maps for dependent service instances.
 
 ## Before you begin
 
@@ -38,19 +40,19 @@ The service that contains a reference to another service instance, becomes a dep
 
 2.  Right-click the entry point and select **Show dependent services**.
 
-    The pop-up window displays the links to all dependent services for this application service.
+    The pop-up window displays the links to all dependent services for this service instance.
 
 3.  Select the link for the dependent service whose map you want to view.
 
-    \[Omitted image "linked-services-show-dependent.png"\] Alt text: View dependent application services
+    \[Omitted image "linked-services-show-dependent.png"\] Alt text: View dependent service instances
 
     The map window shows the map for the dependent service you selected.
 
 
-**Parent Topic:**[Application service analysis and maintenance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/c_SvcPlanningAndAnalysisUsingMaps.md)
+**Parent Topic:**[Service instance analysis and maintenance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/c_SvcPlanningAndAnalysisUsingMaps.md)
 
 **Related topics**  
 
 
-[Link application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/link-services-to-services.md)
+[Link service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/link-services-to-services.md)
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 24
 keywords: [Cybersecurity Executive Dashboard, servicenow, Chief Information Security Officers, cybersecurity, cybersecurity dashboard, cybersecurity executive, benchmarking, benchmark plugin, benchmarks dashboard, target, targets, performance analytics, dashboard, dashboards, ceo dashboard, share dashboard, cybersecurity executive dashboard, executive dashboard, reports and dashboards, ciso dashboard, responsive dashboard, breakdown dashboard, performance analytics dashboard, security operations dashboard, cxo dashboards, platform analytics dashboard, compliance dashboard]
 breadcrumb: [Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Cybersecurity Executive Dashboard

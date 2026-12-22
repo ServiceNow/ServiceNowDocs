@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, EMR Help, Healthcare and Life Sciences Service Management, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customize the URL and REST API task parameters for EMR systems
@@ -83,4 +85,8 @@ Include the transformURLParams method in the sn\_ind\_rmt\_help.RemoteHelpParamT
 </td></tr></tbody>
 </table>5.  On the Extension Point form, click **Update**.
 
+
+## What to do next
+
+To have EMR Help create a different type of record, such as one from another record producer, create a request definition that references that record producer. For more information, see [Configure request definitions for EMR systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/healthcare-life-sciences/emr-help/configure-emr-help-req-def.md).
 

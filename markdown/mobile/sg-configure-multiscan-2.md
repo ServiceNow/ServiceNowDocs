@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure grouped input, Barcode scanning, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create UI parameters for your grouped input

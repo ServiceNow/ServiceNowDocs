@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [license types, reconciliation, impact on reconciliation, entitlement, SAM reconciliation, software management]
 breadcrumb: [Software Asset Management references, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Impact of different license types on software reconciliation

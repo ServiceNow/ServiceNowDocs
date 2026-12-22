@@ -8,7 +8,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [program budget, award allocation, grants management, budget categories]
-breadcrumb: [Set up a grant program, Grants Management Program Setup, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Set up a grant program, Grants Management Program Setup, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the Grant program budget and award allocation
@@ -96,6 +98,8 @@ The program budget step displays inline error messages when validation rules are
 |**Target number of awards**|The number should be greater than 1|Multiple equal awards is selected and the Target number of awards field is empty or set to 1 or less.|
 |**Target number of awards**|Could not parse \[value\] as an integer|A non-integer value such as a decimal number is entered in the Target number of awards field.|
 |**Max budget per award**|Must be less than \[total award budget amount\].|The Max budget per award value exceeds the Total award budget allocated amount. This validation applies to the Multiple variable awards type.|
+
+To understand how these settings become the disbursement plan on an award, see [Establish the Grant Program Budget in Grants Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-config-gmp-pgr-budget.md) and [How disbursements are generated from the award setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-gmp-award-setup-disbursement-generation.md).
 
 **Related topics**  
 

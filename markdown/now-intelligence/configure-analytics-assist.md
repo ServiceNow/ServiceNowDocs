@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [data visualization generation skill, skill activation, Now Assist Panel]
 breadcrumb: [Configure, Platform Analytics in the ServiceNow Otto panel, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Activate the data visualization generation skill
@@ -18,7 +21,7 @@ Give users generative AI capabilities for creating data visualizations from the 
 
 The data visualization generation skill is included in Generative AI Controller, which is in most ServiceNow Otto® applications from the ServiceNow® Store.
 
-The Query Generation skills "analytics query generation" and "analytics insight generation" are required. To support queries on indicator data, the Query Generation skill "analytics query generation for indicators" is required. These skills are active by default. For more information, see [Query Generation skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/enable-query-generation.md).
+This application calls Query Generation skills. Those skills are activated by default. Query Generation skills are not available in the AI Admin Hub.
 
 Role required: admin
 

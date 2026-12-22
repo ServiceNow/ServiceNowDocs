@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Prioritizing on ServiceNow Agent, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Start work on a work order task
@@ -40,15 +42,15 @@ Administrators can enable push notifications in Studio. For information on setti
 
 5.  Perform any of the following actions.
 
-<table id="choicetable_jsf_24s_4fb"><thead><tr><th align="left" id="d155956e132">
+<table id="choicetable_jsf_24s_4fb"><thead><tr><th align="left" id="d161358e134">
 
 Option
 
-</th><th align="left" id="d155956e135">
+</th><th align="left" id="d161358e137">
 
 Details
 
-</th></tr></thead><tbody><tr><td id="d155956e141">
+</th></tr></thead><tbody><tr><td id="d161358e143">
 
 **To start traveling to the job site**
 
@@ -66,7 +68,7 @@ Perform one of the following actions:-   To record your travel start time using 
     -   The **Start Travel** button transforms into**Check-In** before initiating check-in actions. The **Check-In** option is visible only when the `Enable/Disable Onsite Arrival Check-in for Agents` property is enabled. For more information, see [Global domain configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/t_ConfigureFieldService.md).
 
 
-</td></tr><tr><td id="d155956e215">
+</td></tr><tr><td id="d161358e217">
 
 **To check-in at job site before starting work**
 
@@ -79,7 +81,7 @@ Tap **Check-In** after reaching the destination.**Note:**
 -   A notification is sent to the customer, informing them that the agent has arrived on-site and is ready to begin the work. For more information, see [Customer notifications for work order tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/Customer-notification-work-order-tasks.md).
 
 
-</td></tr><tr><td id="d155956e256">
+</td></tr><tr><td id="d161358e258">
 
 **To start directly working on the task with automatic check-in**
 
@@ -99,7 +101,7 @@ Perform one of the following actions:-   To record the work start time using the
 -   Tap **Quick Actions** and update your status to **On break** if you want to take a break from the task or **Off Shift** if you are out of your shift time.
 
 
-</td></tr><tr><td id="d155956e320">
+</td></tr><tr><td id="d161358e322">
 
 **To change the expected start or estimated end time for the task**
 

@@ -10,6 +10,10 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, IT Remediation Workspace, Vulnerability Response Workspaces, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create change request form fields
@@ -111,6 +115,14 @@ Implementation plan
 </td><td>
 
 Pre-populated with preferred solution information if it is available. View the solution or enter a justification plan.
+
+</td></tr><tr><td>
+
+Created date
+
+</td><td>
+
+This feild is populated based on the change request form created date
 
 </td></tr></tbody>
 </table>**Related topics**  

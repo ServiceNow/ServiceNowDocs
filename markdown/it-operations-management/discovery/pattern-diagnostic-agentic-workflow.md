@@ -11,6 +11,8 @@ last_updated: "2026-09-01"
 reading_time_minutes: 4
 keywords: [Discovery, agentic workflow, Now Assist, Pattern Diagnostic, missing attribute, CMDB, data quality]
 breadcrumb: [Using Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Pattern Diagnostic agentic workflow

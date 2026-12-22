@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/declarative-resposibility-framework.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-04"
+reading_time_minutes: 3
 breadcrumb: [Configuring customer access management, User management, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure access through the responsibility access configuration
@@ -68,7 +70,7 @@ Roles required
 
 </td><td>
 
-Roles required in addition to responsibilities to get the access.
+Roles that the user must have, in addition to the responsibility, to get the access. The user needs at least one of the listed roles. Enter each role by its full name, for example, sn\_customerservice.relationship\_agent. A role entered without its scope doesn't match, and no error is shown.
 
 </td></tr><tr><td>
 
@@ -84,7 +86,7 @@ Access levels
 
 </td><td>
 
-Levels of access for the accessible entities. The list shows the access levels, including read, write, and full. **Note:** Full represents a special access level that is equivalent to read, write, and create.
+Levels of access for the accessible entities: Read, Write, Create, and Full. **Note:** Full is equivalent to Read, Write, and Create. Delete isn't supported.
 
 </td></tr><tr><td>
 
@@ -127,7 +129,7 @@ Type
 Type of association between the accessible and relationship table. Listed are three types of association:
 
 -   Simple
--   Dependent
+-   Dependent \(stored as M2M\)
 -   Advanced
 
 
@@ -177,19 +179,9 @@ Field values script
 
 </td><td>
 
-Script that returns the valid association values for advanced association logic.
-
-</td></tr><tr><td>
-
-Description
-
-</td><td>
-
-Provides a description of the purpose or function of the responsibility definition.
+Script that returns the values used to join the relationship table and the accessible table for an Advanced association. The script doesn't check access.
 
 </td></tr></tbody>
-</table>    **Note:** To create entries to the **Applies to Relationship**, **Access Levels**, or **Accessible Entities** fields in the Responsibility Access Configuration table, you must migrate all existing configurations for these fields in the global.CSMRelationshipConstantsSNC script include.
-
-5.  Select **Submit**.
+</table>5.  Select **Submit**.
 
 

@@ -1,6 +1,6 @@
 ---
-title: Using the compliance case overview related list
-description: The compliance case overview related list shows the details about a case. For example, you can see the description, state, schedule and milestones, case tasks, and issues that are related to a case in the GRC: Compliance Case Management application.
+title: Overview tab for compliance cases and requests
+description: The Overview tab shows the details about a compliance case or a compliance request. For example, you can see the description and state of a case or request. For a case, you can also see the schedule and milestones, case tasks, and issues in the GRC: Compliance Case Management application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/compliance-case-management/compliance-case-overview.html
 release: brazil
@@ -8,30 +8,58 @@ product: Compliance Case Management
 classification: compliance-case-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Explore, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Using the compliance case overview related list
+# Overview tab for compliance cases and requests
 
-The compliance case overview related list shows the details about a case. For example, you can see the description, state, schedule and milestones, case tasks, and issues that are related to a case in the GRC: Compliance Case Management application.
+The Overview tab shows the details about a compliance case or a compliance request. For example, you can see the description and state of a case or request. For a case, you can also see the schedule and milestones, case tasks, and issues in the GRC: Compliance Case Management application.
 
-The Compliance Case Management overview related list includes the following sections:
+The Compliance Case Management Overview tab for a compliance case includes the following sections:
 
 -   Description
 -   State
+-   Status
 -   Case schedules and milestones
--   Case tasks overview
+-   Action tasks overview
 -   Tracking
+-   Attachments
+
+The Overview tab for a compliance request includes the following sections:
+
+-   Description
+-   State
 -   Attachments
 
 ## Description section
 
-The Description section includes the detailed information that you can fill in when you’re creating a compliance case. For example, you can add the purpose, action being taken, time line, applicable rules and regulations, and any relevant evidence or documents. By using this section, you can understand the context of the case and take the necessary steps to resolve it.
+The Description section includes the detailed information that you can fill in when you’re creating a compliance case or request. For example, you can add the purpose, action being taken, time line, applicable rules and regulations, and any relevant evidence or documents. By using this section, you can understand the context of the case or request and take the necessary steps to resolve it.
 
 ## State section
 
-The State section includes the workflow states of a compliance case. For example in this section, you see various stages of the compliance case, such as New, Triage, Investigate, Resolve, Post case review, and Close. These states determine the status of the case. A compliance case administrator can configure these states in the GRC: Compliance Case Management application. For more information, see [Create a compliance state model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/create-state-model.md).
+The State section includes the workflow states of a compliance case or request.
+
+For a compliance case, the states are New, Triage, Investigate, Resolve, Post case review, and Close. These states determine the status of the case.
+
+For a compliance request, the states are New, Triage, In progress, Awaiting approval, and Closed. Triage is optional.
+
+A compliance case administrator can configure these states in the GRC: Compliance Case Management application. For more information, see [Create a compliance state model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/create-state-model.md).
+
+## Status section
+
+The Status section shows the breach status and the reporting status of a compliance case:
+
+-   **Breach status**
+
+    Whether a breach occurred. The options are To be determined, Breach detected, Future potential, and Not a breach. The default is To be determined.
+
+-   **Reporting status**
+
+    Whether the case must be reported to regulators. The options are To be determined, Potentially reportable, Reportable, and Non-reportable. The value is set from the reporting status of the regulations that are associated with the case.
+
 
 ## Case schedules and milestones section
 
@@ -103,7 +131,7 @@ The Tracking section displays the following information:
 
 ## Attachments section
 
-The Attachment section enables you to upload a file as an attachment to a case. In this section you can find all the attachments that have been added.
+The Attachment section enables you to upload a file as an attachment to a case or request. In this section you can find all the attachments that have been added.
 
 **Parent Topic:**[Exploring Compliance Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/ccm-overview.md)
 

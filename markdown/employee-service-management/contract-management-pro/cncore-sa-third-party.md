@@ -11,6 +11,8 @@ last_updated: "2026-10-04"
 reading_time_minutes: 3
 keywords: [standalone contract request, record producer, third-party paper]
 breadcrumb: [Standalone contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit a standalone third-party paper contract request
@@ -31,15 +33,15 @@ Third-party paper contracts are created by uploading a document provided by the 
 
 1.  Navigate to the contract request form.
 
-<table><thead><tr><th align="left" id="d638306e89">
+<table><thead><tr><th align="left" id="d651912e91">
 
 Entry point
 
-</th><th align="left" id="d638306e92">
+</th><th align="left" id="d651912e94">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d638306e98">
+</th></tr></thead><tbody><tr><td id="d651912e100">
 
 **Employee Center \(sn\_cm\_core.contract\_user\)**
 
@@ -50,7 +52,7 @@ Navigation
 3.  Select **Contract request**.
 
 
-</td></tr><tr><td id="d638306e134">
+</td></tr><tr><td id="d651912e136">
 
 **Contract Workspace \(sn\_cm\_core.contract\_fulfiller\)**
 
@@ -93,15 +95,15 @@ Navigation
 
     Adding at least one contract document is mandatory for third-party paper requests. You must classify the attached document as either a supporting document or the contract type selected.
 
-<table><thead><tr><th align="left" id="d638306e280">
+<table><thead><tr><th align="left" id="d651912e282">
 
 Method
 
-</th><th align="left" id="d638306e283">
+</th><th align="left" id="d651912e285">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d638306e289">
+</th></tr></thead><tbody><tr><td id="d651912e291">
 
 **Choose a file**
 
@@ -111,7 +113,7 @@ Actions
 2.  Select the files to attach and select **Open**.
 
 
-</td></tr><tr><td id="d638306e313">
+</td></tr><tr><td id="d651912e315">
 
 **Drag and drop**
 

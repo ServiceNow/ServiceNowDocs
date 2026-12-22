@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/now-assist-center-overview-dashboard.html
 release: brazil
 topic_type: concept
-last_updated: "2026-10-05"
-reading_time_minutes: 4
+last_updated: "2026-12-09"
+reading_time_minutes: 5
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [View AI assets usage and performance \(Next Experience UI\), Monitor, AI Admin Center, Getting started with AI, Enable AI Experiences]
 ---
@@ -27,7 +27,7 @@ In AI Admin Center version 6.1, the Next Experience and Lux user interfaces are 
 
 The AI Admin Center Overview dashboard displays a summary of AI asset activation, adoption, and usage across your organization. Use the dashboard to monitor the state of your AI assets and track user engagement across departments.
 
-Use the **Date** filter at the top of the Overview dashboard to set the time range for all metrics on the page. The default time range is **Last 3 months**.
+Use the **Date** filter at the top of the Overview dashboard to set the time range for all metrics on the page. The default time range is **Last 3 months**.Each department chart in the **Adoption** section counts users over a rolling 12-month period.
 
 \[Omitted image "now-assist-center-monitor-overview.png"\] Alt text: AI Admin Center Overview dashboard
 
@@ -62,15 +62,15 @@ The **Adoption** section shows how users across departments are engaging with AI
 
 -   **Number of users using skills**
 
-    This area of the dashboard displays the number of users who used skills in the selected time range, grouped by department. Use this visualization to identify which departments have the highest skill adoption and which may benefit from further enablement.
+    This area of the dashboard displays the number of users who used skills in the last 12 months, grouped by department. Use this visualization to identify which departments have the highest skill adoption and which may benefit from further enablement.
 
 -   **Number of users using assistants**
 
-    This area of the dashboard displays the number of users who used assistants in the selected time range, grouped by department. Use this visualization to compare assistant adoption levels across departments and identify engagement patterns.
+    This area of the dashboard displays the number of users who used assistants in the last 12 months, grouped by department. Use this visualization to compare assistant adoption levels across departments and identify engagement patterns.
 
 -   **Number of users using AI agents**
 
-    This area of the dashboard displays the number of users who used AI agents in the selected time range, grouped by department. Use this visualization to track AI agent adoption across your organization and identify departments with strong or limited engagement.
+    This area of the dashboard displays the number of users who used AI agents in the last 12 months, grouped by department. Use this visualization to track AI agent adoption across your organization and identify departments with strong or limited engagement.
 
 -   **Users by asset type**
 

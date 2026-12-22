@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create or update form views for EAP work items
@@ -42,15 +44,15 @@ Configuration for form views of work item tables determines the fields that are 
 
 5.  Create form views or update them.
 
-<table id="choicetable_xcm_cz1_f1c"><thead><tr><th align="left" id="d107015e131">
+<table id="choicetable_xcm_cz1_f1c"><thead><tr><th align="left" id="d108827e133">
 
 Option
 
-</th><th align="left" id="d107015e134">
+</th><th align="left" id="d108827e136">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d107015e140">
+</th></tr></thead><tbody><tr><td id="d108827e142">
 
 **Create form views**
 
@@ -69,7 +71,7 @@ You can also rearrange them in the order of your choice.
 5.  Repeat the steps to complete creating the other two form views.
 
 
-</td></tr><tr><td id="d107015e213">
+</td></tr><tr><td id="d108827e215">
 
 **Edit existing form views**
 

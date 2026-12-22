@@ -48,7 +48,7 @@ Two users take part in this workflow. The AI practitioner does most of the work.
 
 1.  [Create a skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skill-kit/create-new-skill.md) in AI Skill Kit.
 
-2.  Add records from an instance table as a dataset. If you don't have suitable records, [generate synthetic data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/na-data-kit-generate-data.md) instead.
+2.  [Add records from an instance table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/add-dataset-instance-table.md) or [import a file](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/add-dataset-file.md) as a dataset. If you don't have suitable records, [generate synthetic data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/na-data-kit-generate-data.md) instead.
 
 3.  \(Optional\) [Create a derived dataset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/create-derived-dataset.md) to work with a smaller set of records.
 
@@ -75,7 +75,7 @@ Two users take part in this workflow. The AI practitioner does most of the work.
 
 |Benefit|Feature|Users|
 |-------|-------|-----|
-|Curate records from an instance table into a dataset that you can reuse for AI development and evaluation.||AI practitioner|
+|Curate records from an instance table into a dataset that you can reuse for AI development and evaluation.|[Add a dataset from an instance table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/add-dataset-instance-table.md)|AI practitioner|
 |Create a smaller dataset from an existing one so that you can evaluate a skill without processing every record.|[Create a derived dataset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/create-derived-dataset.md)|AI practitioner|
 |Generate records when you don't have production data, or when using production data raises privacy concerns.|[Generate synthetic data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/na-data-kit-generate-data.md)|AI practitioner|
 |Scan a dataset for sensitive data, such as names and email addresses, and cleanse what the scan finds.|[Find and cleanse sensitive data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/sensitive-data.md)|AI practitioner|

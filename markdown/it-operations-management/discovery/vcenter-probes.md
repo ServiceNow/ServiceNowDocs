@@ -10,6 +10,10 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [List of Discovery probes, Discovery probes and sensors, Using Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # vCenter probes and probe parameters

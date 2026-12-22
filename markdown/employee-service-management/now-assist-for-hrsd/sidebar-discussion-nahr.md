@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use generative AI skills, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Summarize a Sidebar discussion by using ServiceNow Otto for HRSD
@@ -30,7 +32,7 @@ You can do these actions by using Sidebar discussion summarization:
 
 **Note:** The Sidebar discussion summarization skill can be found in the **HRSD** tab under the **Employee** group in AI Admin Hub.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 You can make a copy of this skill to configure it to meet your business needs. For more information, see [Make a copy of an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/make-a-copy-of-a-now-assist-skill.md).
 
@@ -54,15 +56,15 @@ You can make a copy of this skill to configure it to meet your business needs. F
 
 4.  After summarizing the Sidebar discussion, you can add it to the case work notes, and provide feedback about it.
 
-<table id="choicetable_vzl_myv_bcc"><thead><tr><th align="left" id="d597053e220">
+<table id="choicetable_vzl_myv_bcc"><thead><tr><th align="left" id="d608658e218">
 
 Option
 
-</th><th align="left" id="d597053e223">
+</th><th align="left" id="d608658e221">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d597053e229">
+</th></tr></thead><tbody><tr><td id="d608658e227">
 
 **Save the summary information by adding it to the case work notes**
 
@@ -73,7 +75,7 @@ Procedure
 3.  Select **Save to Work notes**.
 
 
-</td></tr><tr><td id="d597053e256">
+</td></tr><tr><td id="d608658e254">
 
 **Provide feedback for the summary**
 

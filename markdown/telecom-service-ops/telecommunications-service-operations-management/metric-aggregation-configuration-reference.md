@@ -7,10 +7,10 @@ release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 3
+last_updated: "2026-12-22"
+reading_time_minutes: 4
 keywords: [metric aggregation configuration, aggregation parameters, metric aggregation, TSOM]
-breadcrumb: [Reference, Telecommunications Service Operations Management]
+breadcrumb: [Metrics and data collection, Reference, Telecommunications Service Operations Management]
 ---
 
 # Metric aggregation configuration reference
@@ -33,6 +33,7 @@ The configuration object passed to the metric aggregation scripted extension poi
 |`rangeEnd`|String|Both|Optional|End of the contiguous range of source resources identified by name, for example `SIM050`.|
 |`filters`|Array|Both|Optional|Field filters that restrict the source CIs to those meeting a condition. Each element is an object with `field`, `operator`, and `value`. See [Filter object](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/metric-aggregation-configuration-reference.md).|
 |`anchorCiSysId`|String|Flat|Required \(flat\)|The `sys_id` of the anchor CI that holds the calculated metric. In flat mode the result is not tied to an existing parent CI, so you specify an anchor CI to hold it.|
+|`useSourceTimestamp`|Boolean|Both|Optional|If `true`, the calculated metric is published with the latest timestamp of the collected source values. If omitted or `false`, or if no source timestamp is available, the current time is used.|
 
 ## Filter object
 

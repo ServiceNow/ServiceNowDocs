@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Service Level Agreement \(SLA\) definition, Configure Service Level Agreement \(SLA\), Configuring Service Level Management, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an SLA definition
@@ -26,7 +28,7 @@ If the requirement is to pause when incident.company.cost\_center is Engineering
 
 **Note:** The deeper the dot walk, the more business rules are required.
 
-Role required: admin
+Role required: adminsla\_admin, sla\_manager, or admin
 
 ## Procedure
 

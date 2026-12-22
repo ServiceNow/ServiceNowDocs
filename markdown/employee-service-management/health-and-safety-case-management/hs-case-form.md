@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Case Management
 classification: health-and-safety-case-management
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 3
 breadcrumb: [Reference, Health and Safety Case Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Health and Safety case form
@@ -50,7 +52,7 @@ Requested for
 
 </td><td>
 
-Person for whom the information is requested.
+Person for whom the information is requested.The case appears in the **My Requests** list of this person in both the Employee Center and the Now Mobile app.
 
 </td></tr><tr><td>
 

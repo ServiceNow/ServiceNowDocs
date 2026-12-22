@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Dashboard record, Clear dashboard filters]
 breadcrumb: [Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Common dashboard tasks in the in-line editor

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Viewing account-level entitlements, Explore, Subscription Management, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Monitoring Now Assist usage in Subscription Management
@@ -52,6 +54,9 @@ Access details about Now Assist usage by navigating to **Admin** &gt; **Subscrip
 -   View and filter the number of assists used by domain from the **Used assists** column of the **Domain** list. The **Domain** list is only available if domain separation is enabled and there are domain values other than global.
 -   Determine cumulative Now Assist usage by skill on your current instance. Data in the table is updated nightly. If your current instance doesn’t have any active subscriptions with assists, the list of skills is empty.
     -   View Moveworks assists broken down by skill. Moveworks skill names are distinguished by the "MW" prefix.
+
+        **Note:** If you don't see Moveworks skills in the Skills section with the "MW" prefix, you can create a custom report using the Gen AI Usage Log table and filter by the Moveworks skill family. For more information, see the [Moveworks Assist in Subscription Management: Rollout Timeline, Customer Actions &amp; FAQ \[KB3147691\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3147691) article in the Now Support Knowledge Base.
+
     -   View the number of times a skill has been used in the **Number of actions** column.
     -   View the relative cost for each assist in the **Assist ratio** column.
     -   Determine which skills are consuming the most Now Assist entitlements by checking the **Total assists** column. Total assists are calculated by multiplying values in the **Number of actions** column by values in the **Assist ratio** column.

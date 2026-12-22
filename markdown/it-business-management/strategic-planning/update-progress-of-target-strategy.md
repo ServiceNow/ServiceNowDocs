@@ -7,9 +7,11 @@ release: brazil
 product: Strategic Planning
 classification: strategic-planning
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Add a target for goal, Manage enterprise goals, Strategy and Goals, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update the progress of a manual target
@@ -34,15 +36,15 @@ Role required: sn\_apw\_advanced.spw\_goal\_user
 
 3.  Update the target for your goal using one of the following methods depending on your board type.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d366309e79">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d376563e81">
 
 Option
 
-</th><th align="left" id="d366309e82">
+</th><th align="left" id="d376563e84">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d366309e88">
+</th></tr></thead><tbody><tr><td id="d376563e90">
 
 **From the Goals page**
 
@@ -62,7 +64,7 @@ In the Actual to date column, double click the cell for the target.
 
  Alternatively, you can select the row context menu icon \(\[Omitted image "action-menu-icon.png"\] Alt text: Row context menu icon.\) next to the target that you want to update and then select **Check in actuals**.
 
-</td></tr><tr><td id="d366309e129">
+</td></tr><tr><td id="d376563e131">
 
 **From the Strategy page**
 

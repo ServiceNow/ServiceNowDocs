@@ -7,8 +7,8 @@ release: brazil
 product: Employee Experience Foundation
 classification: employee-experience-foundation
 topic_type: concept
-last_updated: "2026-04-29"
-reading_time_minutes: 1
+last_updated: "2026-12-11"
+reading_time_minutes: 2
 keywords: [canvas module, customizable workspace, widget library, personalized dashboard]
 breadcrumb: [Use, ServiceNow EmployeeWorks Web App, EmployeeWorks, Employee Service Management]
 ---
@@ -63,6 +63,8 @@ Administrators configure the canvas experience and validate changes before deplo
 Employees can customize their canvas workspace:
 
 -   Add widgets by selecting the plus icon and choosing from the administrator-provided library.
--   Resize widgets by dragging widget corners to fit information density preferences.
+-   Re-size widgets by dragging widget corners to fit information density preferences.
 -   Reposition the widgets by dragging them to any location on the canvas.
+
+**Note:** Microsites for EmployeeWorks support content creation in dark theme. To switch, select your profile avatar at the bottom left of the page, then turn on the Dark theme toggle.
 

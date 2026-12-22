@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [View and download a signed contract document, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # View and download a signed contract document as a legal user
@@ -24,15 +26,15 @@ Role required: sn\_lg\_ops.legal\_user and sn\_cm\_core.contract\_user
 
 1.  Open the legal request either from the platform view or using Service Portal.
 
-<table id="choicetable_uth_mkz_czb"><thead><tr><th align="left" id="d696248e57">
+<table id="choicetable_uth_mkz_czb"><thead><tr><th align="left" id="d711715e59">
 
 Method
 
-</th><th align="left" id="d696248e60">
+</th><th align="left" id="d711715e62">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d696248e66">
+</th></tr></thead><tbody><tr><td id="d711715e68">
 
 **Using platform view**
 
@@ -48,7 +50,7 @@ Actions
     -   If an external storage integration is not available, select the document name to view the revision. From the **Manage Attachments** field, select the document to download it. You can also select the **view** option to view the document.
 
 
-</td></tr><tr><td id="d696248e128">
+</td></tr><tr><td id="d711715e130">
 
 **Using Service Portal**
 

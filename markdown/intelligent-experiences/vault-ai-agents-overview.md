@@ -14,8 +14,6 @@ breadcrumb: [ServiceNow Vault AI agents, AI agents library, AI agents and agenti
 
 The following AI agents are available for ServiceNow Vault.
 
--   **[Access Observer configuration manager AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/vault-access-observer-configuration-manager-ai-agent.md)**  
-This ServiceNow Vault agent helps users to manage Access Observer configurations for specific fields
 -   **[Access validation for privacy advanced configurations AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/vault-access-validation-for-privacy-advanced-configurations-ai-agent.md)**  
 This ServiceNow Vault agent checks a user's access to manage privacy policy advanced configuration.
 -   **[Create Data Privacy advanced configuration AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/vault-create-data-privacy-advanced-configuration-agent-ai-agent.md)**  
@@ -38,8 +36,6 @@ This ServiceNow Vault agent fetches data using tools or topics to display list o
 This ServiceNow Vault agent helps users complete tasks related to edit data privacy advanced configuration mapping agent.
 -   **[Edit privacy advanced configuration AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/vault-edit-privacy-advanced-configuration-agent-ai-agent.md)**  
 This ServiceNow Vault agent helps users complete tasks related to edit privacy advanced configuration agent.
--   **[Summarize Access Observer logs AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/vault-summarize-access-observer-logs-ai-agent.md)**  
-This ServiceNow Vault agent summarizes access observer logs and provides detailed breakdowns by caller type, users, and roles for specific table and column combinations.
 -   **[Vault crypto module manager AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/vault-vault-crypto-module-manager-ai-agent.md)**  
 This ServiceNow Vault agent manages the Vault crypto module configuration and access policies. The agent handles encrypted field configurations for fields, and manages module access policies for roles.
 -   **[Anonymization Policy Creation AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/vault-anonymization-policy-creation-agent-ai-agent.md)**  

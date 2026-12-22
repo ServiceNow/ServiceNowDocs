@@ -11,6 +11,8 @@ last_updated: "2026-11-02"
 reading_time_minutes: 1
 keywords: [WIP limits, Kanban lanes, Planning board]
 breadcrumb: [Explore, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # WIP limits in EAP

@@ -7,7 +7,7 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Telecommunications, Media, and Technology release notes
@@ -62,5 +62,5 @@ The ServiceNow® Telecommunications Service Operations Management \(TSOM\) appli
 -   **[Telecommunications Customer 360 release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/telecom-customer-360-rn.md)**  
 The ServiceNow® Telecommunications Customer 360 application provides a unified interface that aggregates data from multiple systems into a single platform. See the following sections for release notes by version.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

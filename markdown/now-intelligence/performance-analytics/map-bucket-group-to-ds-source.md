@@ -9,8 +9,10 @@ classification: performance-analytics
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-keywords: [bucket group, data snapshots, performance analytics]
+keywords: [value ranges, numeric filtering, performance analytics]
 breadcrumb: [Bucket group mappings and calculated fields, Data snapshots and multiple breakdowns, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Map a bucket group to a Data snapshots source field

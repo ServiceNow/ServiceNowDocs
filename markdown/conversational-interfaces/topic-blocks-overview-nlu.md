@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Virtual Agent, Designer, Topic block, reusable, pre-built, utility, code reuse]
 breadcrumb: [Exploring other Virtual Agent NLU features, Build and deploy NLU conversations, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Maximizing code reuse with NLU topic blocks

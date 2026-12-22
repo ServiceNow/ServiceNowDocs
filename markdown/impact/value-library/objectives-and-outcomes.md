@@ -7,9 +7,10 @@ release: brazil
 product: Value Library
 classification: value-library
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-18"
 reading_time_minutes: 2
-breadcrumb: [Value Management, Using Impact, Impact]
+keywords: [objectives and outcomes, business objective, business outcome, success metric, outcome tracking, outcome model, reference quarter]
+breadcrumb: [Value management, Using Impact, Impact]
 ---
 
 # Objectives and outcomes

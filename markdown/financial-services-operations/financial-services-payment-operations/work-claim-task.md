@@ -9,7 +9,9 @@ classification: financial-services-payment-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Work on a claim with an external refund, Managing payment claims and debit approvals, Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Work on a claim with an external refund, Managing payment claims and debit approvals, Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a claim task for an external refund
@@ -34,15 +36,15 @@ You can create an ad hoc claim task by navigating to the **Claim Tasks** tab of 
 
 3.  Open the claim task from a claim case or from the Claim Tasks list.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d139649e110">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d142775e112">
 
 Option
 
-</th><th align="left" id="d139649e113">
+</th><th align="left" id="d142775e115">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d139649e119">
+</th></tr></thead><tbody><tr><td id="d142775e121">
 
 **From a claim case**
 
@@ -53,7 +55,7 @@ Steps
 3.  In the case, click the **Claim Tasks** tab and click the claim task.
 
 
-</td></tr><tr><td id="d139649e152">
+</td></tr><tr><td id="d142775e154">
 
 **From the Claim Tasks list**
 
@@ -79,7 +81,7 @@ Steps
 
 Update the associated claim case as per the refund or information that you receive from the refund bank.
 
-**Note:** If the claim is not closed within the number of days mentioned in the **sn\_bom\_payment.claim\_follow \_up\_interval\_in\_days** [payment property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/properties-installed-with-payment-operations.md), the system creates another follow-up claim task for the claim.
+**Note:** If the claim is not closed within the number of days mentioned in the **sn\_bom\_payment.claim\_follow \_up\_interval\_in\_days** [payment property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/properties-installed-with-payment-operations.md), the system creates another follow-up claim task for the claim.
 
 **Parent Topic:**[Work on a claim with an external refund](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/work-claim-with-external-refund.md)
 

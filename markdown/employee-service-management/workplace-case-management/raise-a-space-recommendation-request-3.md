@@ -10,6 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Requesting a workplace service, Workplace Case Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Raise a space assistance request
@@ -338,9 +344,7 @@ The option that you selected is submitted. At any time, you can view your select
 
 [Create a Space Recommender rule]()
 
-[Create a view-by configuration]()
-
-[]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

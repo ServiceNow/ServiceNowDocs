@@ -7,9 +7,11 @@ release: brazil
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-22"
 reading_time_minutes: 5
 breadcrumb: [ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ITOM Content Service
@@ -31,6 +33,8 @@ ITOM Content Service provides the following benefits:
 -   Identifies irrelevant processes that aren’t suitable candidates for CIs.
 -   Discovers a higher number of products by using AI capabilities that cluster and classify running application processes.
 
+Classifiers delivered by ITOM Content Service are inactive by default so that discovery doesn't identify products you didn't intend to discover. Activate a classifier only for products that you want to discover, because activating it can add or change CI records in the CMDB and application mappings in Service Mapping. For more information, see [Enable discovery with ITOM Content Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/ics-activate-classifiers.md).
+
 ## Benefits of Software Asset Management integration with ITOM Content Service
 
 ITAM Software Asset Management \(SAM\) users benefit from the integration with ITOM Content Service in multiple ways.
@@ -39,7 +43,7 @@ ITAM Software Asset Management \(SAM\) users benefit from the integration with I
 -   ITOM Content Service compliments Software Asset Management in cases of services that don't require installation, for example, an Oracle database that runs as a service and isn’t installed. In cases like this, ITOM Content Service creates the installed software record based on combining the process fingerprint data with the data discovered by SAM. Without ITOM Content Service, you can’t gain this kind of visibility.
 -   Using file-based discovery capabilities, ITOM Content Service can discover a running system file that is identified with an app. For example, ITOM Content Service can match an installed software record to an Apache Kafka running an `exe` file. For more information, see [File-based Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/file-based-discovery.md).
 
-For more information on Software Asset Management, see .
+For more information on Software Asset Management, see [Software Asset Management Content Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/c_SAMContentService.md).
 
 ## Benefits of using Service Mapping with ITOM Content Service
 
@@ -124,7 +128,7 @@ Service's publisher.
 **Service Fingerprints** tab in Service Mapping workspace
 
 </td></tr></tbody>
-</table>For more information about using Service Fingerprints in Service Mapping, see [Map application services based on Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/map-application-suggestion.md).
+</table>For more information about using Service Fingerprints in Service Mapping, see [Map service instances based on Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/map-application-suggestion.md).
 
 For more information about Service Fingerprints candidates, see [KB1706310](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1706310).
 

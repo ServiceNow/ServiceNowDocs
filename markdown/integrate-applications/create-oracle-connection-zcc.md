@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/create-oracle-connection-zcc.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-11"
-reading_time_minutes: 3
+last_updated: "2026-12-10"
+reading_time_minutes: 5
 breadcrumb: [Oracle DB, Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an Oracle DB connection
@@ -22,7 +24,9 @@ Role required: df\_connection\_admin
 
 ## About this task
 
-Work with your data source admin to create a connection to Oracle. For additional information about connecting to Oracle, refer to the [Oracle documentation](https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/adbsb/connect-jdbc-thin-wallet.html#GUID-BE543CFD-6FB4-4C5B-A2EA-9638EC30900D).
+This connector supports personal authentication. For more information, see [Personal authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/personal-auth-zcc.md).
+
+Work with your data source admin to create a connection to Oracle DB. For additional information about connecting to Oracle, refer to the [Oracle documentation](https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/adbsb/connect-jdbc-thin-wallet.html#GUID-BE543CFD-6FB4-4C5B-A2EA-9638EC30900D).
 
 ## Procedure
 
@@ -30,7 +34,7 @@ Work with your data source admin to create a connection to Oracle. For additiona
 
     -   Navigate to **All** &gt; **Zero Copy Connector Hub** &gt; **Available connectors** &gt; **Primary connectors**.
     -   Navigate to **Admin** &gt; **Zero Copy Connector Hub** &gt; **Available connectors** &gt; **Primary connectors**.
-2.  Find the Oracle connector and select **Connect**.
+2.  Find the **Oracle** connector and select **Connect**.
 
 3.  On the form, fill in the fields.
 
@@ -93,17 +97,17 @@ Option to enable table statistics. Optimize SQL queries using table statistics b
 **Note:** You must ensure that gathering table statistics is enabled in the data source before selecting this option.
 
 </td></tr></tbody>
-</table>4.  Configure the authentication method that you want to use with Oracle.
+</table>4.  Configure the authentication method that you want to use with Oracle DB.
 
-<table id="choicetable_hsy_pmb_2fc"><thead><tr><th align="left" id="d683583e240">
+<table id="choicetable_hsy_pmb_2fc"><thead><tr><th align="left" id="d679900e259">
 
 Option
 
-</th><th align="left" id="d683583e243">
+</th><th align="left" id="d679900e262">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d683583e249">
+</th></tr></thead><tbody><tr><td id="d679900e268">
 
 **Username / Password**
 
@@ -115,7 +119,7 @@ Option to use basic authentication.
 2.  Enter the database password associated with the username.
 
 
-</td></tr><tr><td id="d683583e270">
+</td></tr><tr><td id="d679900e289">
 
 **OAuth**
 
@@ -123,24 +127,35 @@ Option to use basic authentication.
 
 Option to use OAuth authentication.
 
- OAuth authentication requires an OAuth entity profile configured in the Application Registries \[oauth\_entity\] table with your Oracle or IdP credentials. Oracle supports only the Access Token credential type.
+ Oracle DB supports only the Access Token credential type.
+
+ Before you use the Access Token credential type, create a record in the Application Registries \[oauth\_entity\] table with an OAuth entity profile for your data source or identity provider. For details, see [Use a third-party OAuth provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/t_UseAThirdPartyOAuthProvider.md).
 
  This option keeps credentials within the instance and uses the ServiceNow AI Platform OAuth framework for token lifecycle management. For details on creating an OAuth entity profile, see [Use a third-party OAuth provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/t_UseAThirdPartyOAuthProvider.md). When configuring the profile, select **Client Credentials** as the grant type. If your OAuth provider requires scopes, add them on the OAuth Entity Scopes tab. Consult your data source or identity provider documentation for the required scope values.
 
- Select the OAuth entity profile for your Oracle or IdP service principal.
+ Select the OAuth entity profile for your Oracle DB or IdP service principal.
+
+ Select the OAuth integration type that you want to use:
+
+ -   **System**: Use the selected OAuth entity profile for all users of this connection. This is the default option.
+-   **Personal**: Require each user to authenticate individually with their own credentials before they can access Oracle DB data through this connection. Select **Get OAuth Token** to open the authentication flow in a new browser tab and sign in.
+
+**Note:** Each user can view, renew, or revoke their personal access token from the Personal Integrations Dashboard in the Zero Copy Connector Hub. If a user's token expires or is missing, an alert appears when that user tries to access data assets for this connection, with a link to sign in again.
+
+ For field descriptions, see [Oracle DB authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/oracle-db-authentication-method-fields-zcc.md).
 
 </td></tr></tbody>
 </table>5.  Configure connection security.
 
-<table id="choicetable_ejt_ldh_b3c"><thead><tr><th align="left" id="d683583e310">
+<table id="choicetable_ejt_ldh_b3c"><thead><tr><th align="left" id="d679900e379">
 
 Option
 
-</th><th align="left" id="d683583e313">
+</th><th align="left" id="d679900e382">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d683583e319">
+</th></tr></thead><tbody><tr><td id="d679900e388">
 
 **Default**
 
@@ -148,7 +163,7 @@ Description
 
 Select this option to use Java security CA certificates to establish a secure connection with the data source.This option uses public certificates that are already available in the Java security truststore.
 
-</td></tr><tr><td id="d683583e330">
+</td></tr><tr><td id="d679900e399">
 
 **mTLS**
 
@@ -159,15 +174,15 @@ Select this option if your data source requires two-way SSL and uses its own cer
 </td></tr></tbody>
 </table>6.  If you selected mTLS, select a keystore type and configure the required certificates.
 
-<table id="choicetable_zzc_z2h_b3c"><thead><tr><th align="left" id="d683583e349">
+<table id="choicetable_zzc_z2h_b3c"><thead><tr><th align="left" id="d679900e418">
 
 Option
 
-</th><th align="left" id="d683583e352">
+</th><th align="left" id="d679900e421">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d683583e358">
+</th></tr></thead><tbody><tr><td id="d679900e427">
 
 **Keystore - PEM \(secure\)**
 
@@ -202,7 +217,7 @@ and ending with:
 2.  Enter the PEM file password associated with the wallet.
 
 
-</td></tr><tr><td id="d683583e398">
+</td></tr><tr><td id="d679900e467">
 
 **Keystore - JKS \(secure\)**
 
@@ -242,4 +257,9 @@ A test connection is made to the external data source, verifying that the connec
 If the connection succeeds, configure data steward access on the **Access Control** tab. See [Manage access to an established connection using roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/manage-access-connection-zcc.md).
 
 If the connection fails, verify the connection details with your data source administrator and try again.
+
+**Related topics**  
+
+
+[Oracle DB authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/oracle-db-authentication-method-fields-zcc.md)
 

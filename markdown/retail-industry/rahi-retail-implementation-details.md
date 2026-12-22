@@ -8,6 +8,9 @@ topic_type: concept
 last_updated: "2026-04-29"
 reading_time_minutes: 1
 breadcrumb: [Retail store plans tracking, Retail store plans, Explore, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Implementation details

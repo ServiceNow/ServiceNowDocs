@@ -8,8 +8,10 @@ product: Workplace Central
 classification: workplace-central
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Working with Case management, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Cancel or delete a case
@@ -82,4 +84,10 @@ Role required: admin \(to delete a case\) and sn\_wsd\_case.manager \(to cancel 
 [Print a workplace case]()
 
 [Managing print case]()
+
+[Manage workplace cases in calendar view in Workplace Central]()
+
+[Workplace cases in List view in Workplace Central]()
+
+[View facility assets in Workplace Central]()
 

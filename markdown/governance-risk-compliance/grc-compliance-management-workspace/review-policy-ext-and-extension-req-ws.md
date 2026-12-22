@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage policy exceptions and extensions using the Compliance Workspace, Use, GRC Compliance workspace, Use, Policy and Compliance Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Review the policy exception and extension request using the Compliance Workspace
@@ -32,15 +34,15 @@ Role required: sn\_compliance.manager
 
 5.  Perform one of the following actions.
 
-<table id="choicetable_qjq_2vw_x1b"><thead><tr><th align="left" id="d396202e108">
+<table id="choicetable_qjq_2vw_x1b"><thead><tr><th align="left" id="d400909e110">
 
 Option
 
-</th><th align="left" id="d396202e111">
+</th><th align="left" id="d400909e113">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d396202e117">
+</th></tr></thead><tbody><tr><td id="d400909e119">
 
 **To view or add impacted controls to the policy exception**
 
@@ -51,7 +53,7 @@ Action
 3.  Choose the controls to associate to the policy exception.
 
 
-</td></tr><tr><td id="d396202e144">
+</td></tr><tr><td id="d400909e146">
 
 **To view mitigating controls on the policy exception**
 
@@ -59,7 +61,7 @@ Action
 
 Click the Mitigating Controls tab.
 
-</td></tr><tr><td id="d396202e153">
+</td></tr><tr><td id="d400909e155">
 
 **To view or add risks to the policy exception**
 
@@ -67,7 +69,7 @@ Click the Mitigating Controls tab.
 
 Click the Risks tab.**Note:** This option is available when Risk Management plugin is also activated.
 
-</td></tr><tr><td id="d396202e165">
+</td></tr><tr><td id="d400909e167">
 
 **To view or add approvers to the policy exception**
 
@@ -75,7 +77,7 @@ Click the Risks tab.**Note:** This option is available when Risk Management plug
 
 Click the Approvers tab.
 
-</td></tr><tr><td id="d396202e178">
+</td></tr><tr><td id="d400909e180">
 
 **To request extension**
 
@@ -91,15 +93,15 @@ Click the Approvers tab.
 </td></tr></tbody>
 </table>6.  Perform one of the following actions.
 
-<table id="choicetable_rg1_mrb_gqb"><thead><tr><th align="left" id="d396202e236">
+<table id="choicetable_rg1_mrb_gqb"><thead><tr><th align="left" id="d400909e238">
 
 Option
 
-</th><th align="left" id="d396202e239">
+</th><th align="left" id="d400909e241">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d396202e245">
+</th></tr></thead><tbody><tr><td id="d400909e247">
 
 **To approve the policy exception**
 
@@ -109,7 +111,7 @@ Click **Approve**.
 
  An email notification is sent to the requester that the PER was approved and goes into effect.
 
-</td></tr><tr><td id="d396202e263">
+</td></tr><tr><td id="d400909e265">
 
 **To reject the policy exception**
 
@@ -119,7 +121,7 @@ Click **Reject**.
 
  An email notification is sent to the requester that the PER was rejected and the request is closed.
 
-</td></tr><tr><td id="d396202e281">
+</td></tr><tr><td id="d400909e283">
 
 **To approve the policy extension**
 
@@ -129,7 +131,7 @@ Click **Approve Extension**.
 
  An email notification is sent to the requester that the extension request was approved and goes into effect.
 
-</td></tr><tr><td id="d396202e299">
+</td></tr><tr><td id="d400909e301">
 
 **To reject the policy extension**
 
@@ -139,7 +141,7 @@ Click **Reject Extension**.
 
  An email notification is sent to the requester that the extension request was rejected and the request is closed.
 
-</td></tr><tr><td id="d396202e318">
+</td></tr><tr><td id="d400909e320">
 
 **To request a risk assessment on the policy exception**
 
@@ -151,7 +153,7 @@ Click **Request Risk Assessment**.
 
  **Note:** This option is available when Risk Management is also activated.
 
-</td></tr><tr><td id="d396202e342">
+</td></tr><tr><td id="d400909e344">
 
 **To request business owner approval**
 

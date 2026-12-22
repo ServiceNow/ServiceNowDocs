@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/import-product-catalog-entities.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-27"
 reading_time_minutes: 2
-breadcrumb: [Exporting and importing product catalog entities, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Exporting and importing product catalog entities, Maintaining and scaling the product catalog, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Import product catalog entities
@@ -16,17 +18,17 @@ Import product catalog entities by using the ServiceNow Platform import function
 
 ## Before you begin
 
-The application scope must be set to Product Catalog Management core. You can change the application scope using the application picker \[Omitted image "globe-outline-24.svg"\] Alt text: in the Unified Navigation bar.
+The application scope must be set to Product Catalog Management Core. You can change the application scope using the application picker \[Omitted image "globe-outline-24.svg"\] Alt text: in the Unified Navigation bar.
 
-Role required: product\_catalog\_admin
+Role required: sn\_prd\_pm.product\_catalog\_admin
 
 ## About this task
 
 You import certain product catalog entities to your target instance in the following order:
 
--   Import the exported base entities.
+-   Import the exported base entities, for example characteristics, characteristic options, template, and Unit of Measure \(UOM\).
 -   Import the product offering catalog if you're exporting product offerings.
--   Import product offerings and product specifications.
+-   Import service specifications, product specifications, and then product offerings.
 
 ## Procedure
 
@@ -67,10 +69,12 @@ You import certain product catalog entities to your target instance in the follo
 -   [View export job status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/view-export-job-status.md)
 -   [View import job status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/view-import-job-status.md)
 
+**Parent Topic:**[Exporting and importing product catalog entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/export-import-product-catalog-entities.md)
+
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Project export to Microsoft Project, Importing and exporting projects, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Export project data
@@ -30,15 +32,15 @@ The option for exporting the project data in MPP and CSV format is available whe
 
 1.  Export the project data from any of the following options.
 
-<table id="choicetable_jrq_jjk_jlb"><thead><tr><th align="left" id="d353356e88">
+<table id="choicetable_jrq_jjk_jlb"><thead><tr><th align="left" id="d363361e90">
 
 Location
 
-</th><th align="left" id="d353356e91">
+</th><th align="left" id="d363361e93">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d353356e97">
+</th></tr></thead><tbody><tr><td id="d363361e99">
 
 **From the Export module**
 
@@ -48,7 +50,7 @@ Steps
 2.  Select a project From the Project to export list and select **Export**.
 
 
-</td></tr><tr><td id="d353356e133">
+</td></tr><tr><td id="d363361e135">
 
 **From the Project form**
 
@@ -59,7 +61,7 @@ Steps
 3.  In the Project form, select **Export to MS Project** from the context menu.
 
 
-</td></tr><tr><td id="d353356e172">
+</td></tr><tr><td id="d363361e174">
 
 **From the Planning Console**
 

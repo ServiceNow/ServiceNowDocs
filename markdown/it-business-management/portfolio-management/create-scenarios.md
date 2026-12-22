@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Scenario Planning for PPM, Portfolio Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create planning scenarios
@@ -30,15 +32,15 @@ You can create up to four planning scenarios with different combinations of proj
 
 1.  Navigate to the Portfolio Planning Workbench from either of two starting points.
 
-<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d289254e80">
+<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d297423e82">
 
 Location
 
-</th><th align="left" id="d289254e83">
+</th><th align="left" id="d297423e85">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d289254e89">
+</th></tr></thead><tbody><tr><td id="d297423e91">
 
 **From application navigator**
 
@@ -48,7 +50,7 @@ Steps
 2.  From the **Portfolio** choice list, select the portfolio that you want to perform the planning for.
 
 
-</td></tr><tr><td id="d289254e122">
+</td></tr><tr><td id="d297423e124">
 
 **From the portfolio list**
 

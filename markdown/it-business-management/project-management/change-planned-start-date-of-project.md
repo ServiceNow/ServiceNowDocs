@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-07"
 reading_time_minutes: 7
 breadcrumb: [Starting a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change the planned start date of a project
@@ -38,15 +40,15 @@ Changing the planned start date of a project to a new date also moves all its ta
 
 1.  Change the planned start date of a project using either of the following options.
 
-<table id="choicetable_bx2_kjj_wfb"><thead><tr><th align="left" id="d360292e116">
+<table id="choicetable_bx2_kjj_wfb"><thead><tr><th align="left" id="d370450e118">
 
 Option
 
-</th><th align="left" id="d360292e119">
+</th><th align="left" id="d370450e121">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d360292e125">
+</th></tr></thead><tbody><tr><td id="d370450e127">
 
 **From the Planning console**
 
@@ -57,7 +59,7 @@ Steps
 3.  In the Planning Console, select the more actions icon \(\[Omitted image "gannt\_chart\_icon.png"\] Alt text: More Actions icon\) and then select the **Move project** option.
 
 
-</td></tr><tr><td id="d360292e170">
+</td></tr><tr><td id="d370450e172">
 
 **From the Project form**
 

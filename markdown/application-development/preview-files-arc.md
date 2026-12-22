@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-10-27"
 reading_time_minutes: 1
 keywords: [file preview, preview files, Word, Excel, PowerPoint, PDF]
-breadcrumb: [Use, ServiceNow Arc, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
+breadcrumb: [Chats in Arc, Use, ServiceNow Arc, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
 # Preview files in Arc
@@ -29,10 +29,10 @@ Role required: sn\_app\_arc.user
 
     -   Download the file.
     -   Open the file in its native app.
-    -   Show the file in Finder.
+    -   Show the file in Finder on macOS or in File Explorer on Windows.
     -   View the file full screen.
     -   Zoom in or out.
     -   Rotate a PNG image.
 
-**Parent Topic:**[Using ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-cowork-using.md)
+**Parent Topic:**[Chats in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/chats-arc.md)
 

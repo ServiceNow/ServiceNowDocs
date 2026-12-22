@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # Order Management release notes
@@ -44,7 +44,7 @@ The October 2026 release includes enhancements for creating new orders.
 
     Enable users to create and manage orders for a buyer organization. Two new fields have been added: Buyer Organization and Buyer Organization Member. Buyer Organization captures the name of the organization for which the order is created and Buyer Organization Member is the employee for whom the order is created.
 
--   **[Order capture AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/om-order-capture-ai-agent.md)**
+-   ****
 
     Automate order creation from multiple sources including completed quotes, Excel attachments, and email documents. The Order Assist Agent intelligently matches products using Catalog AI Search, extracts details from Zoom transcripts, and automatically splits orders by delivery location. The Order capture AI agent can also perform order reprocessing, multi-source line creation via natural language, and quote data preservation.
 

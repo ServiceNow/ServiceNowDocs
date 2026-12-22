@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure work plans, Planned Work Management, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create planned work records
@@ -18,7 +20,7 @@ Create a list of planned work records based on the number of configured work sch
 
 ## Before you begin
 
-You must assign a schedule to the work plan. For more information, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-work-plan.md).
+You must assignAssign a schedule to the work plan. For more information, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-work-plan.md).
 
 Role required: sn\_fsm\_planned\_wm.planned\_work\_admin and model\_manager
 
@@ -36,15 +38,15 @@ You can also create planned work records through the Planned Work Management Wor
 
 2.  Create planned work records.
 
-<table id="choicetable_nqq_y3j_35b"><thead><tr><th align="left" id="d80132e131">
+<table id="choicetable_nqq_y3j_35b"><thead><tr><th align="left" id="d82864e139">
 
 To
 
-</th><th align="left" id="d80132e134">
+</th><th align="left" id="d82864e142">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d80132e140">
+</th></tr></thead><tbody><tr><td id="d82864e148">
 
 **Create planned work records for all the schedules defined for matching records**
 
@@ -54,7 +56,7 @@ Do this
 2.  In the related links section, select **Associate plan with filtered records**.
 
 
-</td></tr><tr><td id="d80132e161">
+</td></tr><tr><td id="d82864e169">
 
 **Create planned work records for an individual schedule defined for matching records**
 
@@ -71,4 +73,8 @@ Do this
 ## Result
 
 The configured work schedule is applied to the matching records of that plan and generates a list of planned work records.
+
+## What to do next
+
+[Generate work orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/generate-work-orders.md)
 

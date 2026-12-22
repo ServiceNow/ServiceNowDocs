@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [WMB, IBM WMB, IBM WebSphere Message Broker, HTTP listener, IBM WebSphere Message Broker HTTP listener, IBM Integration Bus, IIB, IBM App Connect Enterprise, IBM ACE]
 breadcrumb: [Software discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # IBM App Connect Enterprise and HTTP listener discovery

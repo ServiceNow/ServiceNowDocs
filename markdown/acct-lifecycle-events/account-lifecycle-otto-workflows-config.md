@@ -9,6 +9,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 3
 keywords: [configure agentic workflows, Customer Success Management]
 breadcrumb: [Configure ServiceNow Otto for Customer Success Management, Configure, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure agentic workflows for Customer Success Management

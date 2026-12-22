@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [contract approval workflow]
 breadcrumb: [Contract Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Contract approval flow
@@ -44,6 +46,8 @@ Submit your contract for approval by selecting an approver in the contract recor
 [Contract Management use]()
 
 [Condition check definitions]()
+
+[Contract model types]()
 
 [Domain separation and Contract Management]()
 

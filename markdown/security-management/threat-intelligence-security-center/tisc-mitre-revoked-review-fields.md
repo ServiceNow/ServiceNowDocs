@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [MITRE Tactic Technique Review, Revoked Collection Version, Action Taken]
 breadcrumb: [Review revoked pairs, MITRE-ATT&amp;CK repository, TISC Library Repository, Threat Intel Library, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Revoked MITRE tactic-technique review fields

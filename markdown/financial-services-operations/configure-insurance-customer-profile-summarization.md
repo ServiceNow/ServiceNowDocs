@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Configuring Agentic Contact Center for Insurance, Agentic Contact Center for Insurance, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Agentic Contact Center for Insurance, Insurance, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure insurance customer profile summarization in ServiceNow Otto for FSO
@@ -33,7 +35,7 @@ When the skill is not activated, the **Customer summary** section is not display
 
 ## Procedure
 
-1.  Navigate to **Admin** &gt; **** &gt; **AI Skills**.
+1.  Navigate to **Admin** &gt; **AI Admin Hub** &gt; **AI Skills**.
 
 2.  Select the **Customer** &gt; **FSO** workflow group.
 

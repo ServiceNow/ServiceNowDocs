@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Mobile experience for GRC Risk Management, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Reassign overdue Risk Management assessments with the GRC Mobile application
@@ -58,15 +60,15 @@ Reassign a risk assessment that is past its due date directly from the list of r
 
     \[Omitted image "mobile\_risk\_assment\_rcd.jpg"\] Alt text: Assessment record details.
 
-<table id="choicetable_y2s_tlz_xhb"><thead><tr><th align="left" id="d45450e220">
+<table id="choicetable_y2s_tlz_xhb"><thead><tr><th align="left" id="d45490e222">
 
 Option
 
-</th><th align="left" id="d45450e223">
+</th><th align="left" id="d45490e225">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d45450e229">
+</th></tr></thead><tbody><tr><td id="d45490e231">
 
 **Reassign**
 
@@ -74,7 +76,7 @@ Description
 
 With the record displayed, review the details and tap the menu icon \(\[Omitted image "mobile-top-menu.png"\] Alt text: Top menu icon.\) to reassign the assessment.
 
-</td></tr><tr><td id="d45450e244">
+</td></tr><tr><td id="d45490e246">
 
 **Tap a screen icon at the bottom of the screen.**
 

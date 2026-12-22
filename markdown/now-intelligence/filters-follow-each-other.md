@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [filter dependencies, filter following, many-to-many, direct connection]
 breadcrumb: [Select or cascading filters, Filters, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Conditions for two filters to follow each other

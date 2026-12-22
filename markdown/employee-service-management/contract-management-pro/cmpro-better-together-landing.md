@@ -11,6 +11,8 @@ last_updated: "2026-08-14"
 reading_time_minutes: 1
 keywords: [Better Together, Contract Management Pro integrations, Sales and Order Management, Procurement Service Management, Contract lifecycle automation]
 breadcrumb: [Explore, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Contract Management Pro integrations

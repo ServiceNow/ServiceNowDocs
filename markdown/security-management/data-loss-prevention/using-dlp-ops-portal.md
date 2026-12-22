@@ -11,6 +11,20 @@ last_updated: "2026-09-10"
 reading_time_minutes: 15
 keywords: [Preview Evidence Files, DLP analyst workspace, Data Loss Prevention Incident Response, add a new DLP Playbook]
 breadcrumb: [Manage incidents, Data Loss Prevention Incident Response, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Data Loss Prevention Incident Response Analyst Workspace

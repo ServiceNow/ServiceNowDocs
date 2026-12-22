@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Configuring, smart links, Microsoft Teams, MSTeams, Virtual Agent, Task module]
 breadcrumb: [Configure link authentication and opening experience in Microsoft Teams, Configure VA for Teams, Microsoft Teams, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configuring smart links in Microsoft Teams

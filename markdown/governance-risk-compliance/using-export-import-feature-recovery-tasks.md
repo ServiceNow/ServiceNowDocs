@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 18
 keywords: [BCM, import, export, Excel, recovery task]
 breadcrumb: [Structured workflows for BCPs, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Import and export recovery tasks

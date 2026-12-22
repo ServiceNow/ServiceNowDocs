@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-20"
 reading_time_minutes: 4
 breadcrumb: [Record pages, Record pages and page templates, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CSM centered chat interaction record page
@@ -62,7 +64,7 @@ Right panel
 </td><td>
 
 The right panel contains the [contextual side panel component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/centered-chat-side-panel-component.md), which includes the following tabs:-   Recommended Actions search
--   Related Items
+-   Related Lists
 -   Attachments
 -   Templates
 -   Collaborate

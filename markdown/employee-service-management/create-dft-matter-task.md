@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Work on a digital forensic legal matter, Manage, Legal Digital Forensics, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create a task for a digital forensic legal matter
@@ -30,15 +32,15 @@ As a collaborator added to a legal matter, you can access and work on the legal 
 
 3.  In the **Lists** tab, open a legal matter by selecting an option under **Matters**.
 
-<table id="choicetable_qbl_2bj_gtb"><thead><tr><th align="left" id="d348884e107">
+<table id="choicetable_qbl_2bj_gtb"><thead><tr><th align="left" id="d355551e109">
 
 Option
 
-</th><th align="left" id="d348884e110">
+</th><th align="left" id="d355551e112">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d348884e116">
+</th></tr></thead><tbody><tr><td id="d355551e118">
 
 **As an assignee**
 
@@ -50,7 +52,7 @@ Steps
 
 The state of the legal matter updates to Work in Progress.
 
-</td></tr><tr><td id="d348884e145">
+</td></tr><tr><td id="d355551e147">
 
 **As a collaborator**
 

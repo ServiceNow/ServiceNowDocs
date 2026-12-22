@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 8
 keywords: [NSX-T, NSX Cluster, VMware NSX, NSX discovery, NSX patterns]
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # VMware NSX-T cluster pattern-based discovery

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Process flow for Slack communication, Collaboration services, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add a collaborative communication task

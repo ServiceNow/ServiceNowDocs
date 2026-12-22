@@ -7,10 +7,12 @@ release: brazil
 product: Configuration Management Database \(CMDB\)
 classification: configuration-management-database-cmdb
 topic_type: reference
-last_updated: "2026-11-03"
+last_updated: "2026-11-10"
 reading_time_minutes: 2
 keywords: [CMDB workspace product highlight cards, card button labels, AI-generated summary caption, advisor card entitlement]
 breadcrumb: [CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Advisor card states in Service Graph Workspace
@@ -23,7 +25,7 @@ In the Governance view of Service Graph Workspace, the CMDB success advisor sect
 -   If the advisor scope is configured and no AI-generated summary is available, the button is labeled **View insights**. Select it to open the advisor dashboard for that product.
 -   If the advisor scope is configured and an AI-generated summary is available, the button is labeled **View remediations**. Select it to open the advisor dashboard for that product.
 
-A card may also show an **Auto-setup** tag. For more information, see [Automatic dashboard setup for Data Foundations in CMDB success advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-auto-setup.md).
+The Data Foundations card and the HAM card may also show an **Auto-setup** tag. For more information, see [Automatic dashboard setup for Data Foundations in CMDB success advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-auto-setup.md).
 
 ## Card content by state
 
@@ -37,4 +39,6 @@ The content and timestamp shown on a product card depend on setup status, entitl
 |Advisor scope not configured, product not entitled|The card doesn't appear in the CMDB success advisor section.|Not applicable.|
 
 **Note:** The AI-generated summary is available for Data Foundations and HAM only.
+
+**Note:** Before you configure the scope, the card for Data Foundations always appears. Data Foundations has no entitlement or installation check. The card for HAM is hidden when HAM isn't entitled, and the card for SAM is hidden when SAM isn't entitled or installed.
 

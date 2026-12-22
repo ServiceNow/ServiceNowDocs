@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Playbook for successful VPN attempts from service accounts, Flow-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use the Successful VPN Attempts from the Service Accounts playbook
@@ -53,7 +57,7 @@ Role required:
 
         Look out for authentication logs like Active Directory logs, Audit logs, Okta logs, Office 365 logs, and so on.
 
-    4.  In Action 13, find the machine certification details used to authenticate with the IT Support team's assistance.
+    4.  In Action 13, find the machine certificate details used to authenticate with the IT Support team's assistance.
 
     5.  In Action 14, lift containment and bring systems back to operational standards.
 

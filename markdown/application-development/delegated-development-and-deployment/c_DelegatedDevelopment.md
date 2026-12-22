@@ -7,9 +7,9 @@ release: brazil
 product: Delegated Development and Deployment
 classification: delegated-development-and-deployment
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-24"
 reading_time_minutes: 3
-breadcrumb: [Explore, Delegated Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Explore, Delegated Development, Application planning, Classic app development, Building applications]
 ---
 
 # Delegated development and deployment
@@ -24,7 +24,7 @@ You can also delegate deployment tasks \(application publishing, first-time inst
 
 <table id="table_ugl_svv_jdb"><thead><tr><th>
 
-Assignment Method
+Assignment method
 
 </th><th>
 
@@ -65,13 +65,13 @@ Developer and deployment permissions are application-specific. For example, a de
 
 **Important:** If [Application administration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/application-administration.md) is enabled, only an application administrator for the target application can delegate developers for an application. Application administrators do not have system admin privileges. To enable a delegated developer to perform the functions granted in the developer permissions, the delegated developer must also be given the application administrator role.
 
-Setting each permission grants one or more system-managed delegated development roles, allowing system admins to retain control over the system. System admins no longer have to elevate developers \(or users who deploy applications\) to the system admin role to enable them to develop or deploy applications.
+Setting each permission grants one or more system-managed delegated development roles, so that system admins retain control over the system. System admins no longer have to elevate developers \(or users who deploy applications\) to the system admin role to enable them to develop or deploy applications.
 
 ## Developer and deployment permissions example
 
 As a system administrator, you want to assign Abel Tuter certain developer and deployment permissions for a specific application in your development instance. For more details on developer and deployment permissions, see [Delegate development and deployment permissions to personnel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/delegated-development-and-deployment/t_AddADeveloper.md).
 
-\[Omitted image "ManageDevelopers2.png"\] Alt text: manage developers permissions..
+\[Omitted image "ManageDevelopers2.png"\] Alt text: Manage Developers permissions
 
 **Related topics**  
 

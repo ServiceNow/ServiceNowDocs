@@ -7,9 +7,11 @@ release: brazil
 product: Integration Hub
 classification: integration-hub
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-14"
 reading_time_minutes: 1
 breadcrumb: [PagerDuty Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Set up PagerDuty spoke
@@ -27,9 +29,13 @@ Set up an outbound integration between your ServiceNow instance and the PagerDut
 
 1.  Set up PagerDuty as the OAuth provider.
 
-    1.  Log in to the PagerDuty application.\[Omitted image "pagerduty-spoke-log-in.png"\] Alt text: Log in page for PagerDuty application.
+    1.  Log in to the PagerDuty application.
 
-    2.  Navigate to **Integrations** &gt; **DEVELOPER TOOLS** &gt; **App Registration.**\[Omitted image "pagerduty-spoke-app-reg.png"\] Alt text: App registration link.
+        \[Omitted image "pagerduty-spoke-log-in.png"\] Alt text: Log in page for PagerDuty application.
+
+    2.  Navigate to **Integrations** &gt; **DEVELOPER TOOLS** &gt; **App Registration.**
+
+        \[Omitted image "pagerduty-spoke-app-reg.png"\] Alt text: App registration link.
 
     3.  Select **Create New App**.
 
@@ -39,13 +45,17 @@ Set up an outbound integration between your ServiceNow instance and the PagerDut
 
     6.  Select **Save**.
 
-    7.  Under the Classic User OAuth heading, select **Add**.\[Omitted image "pagerduty-spoke-add-oauth.png"\] Alt text: Add OAuth button.
+    7.  Under the Classic User OAuth heading, select **Add**.
+
+        \[Omitted image "pagerduty-spoke-add-oauth.png"\] Alt text: Add OAuth button.
 
     8.  In the Redirect URL field, enter your ServiceNow instance URL.
 
     9.  Select **Save**.
 
-        PagerDuty generates the client ID and client secret.\[Omitted image "pagerduty-oauth-secret.png"\] Alt text: Client ID and secret.
+        PagerDuty generates the client ID and client secret.
+
+        \[Omitted image "pagerduty-oauth-secret.png"\] Alt text: Client ID and secret.
 
     10. Copy and store the client ID and secret.
 
@@ -53,13 +63,17 @@ Set up an outbound integration between your ServiceNow instance and the PagerDut
 
         You have set the PagerDuty OAuth app.
 
+    **Note:** If you want to provide granular read or write access to PagerDuty resources, select **Scopes OAuth** under **Authorization** and select the required permissions under **Permission Scope**.
+
+    \[Omitted image "pagerduty-spoke-add-oauth-2.png"\] Alt text:
+
 2.  Set up the connection and credential record.
 
     1.  Log in to your ServiceNow instance.
 
     2.  Navigate to **All** &gt; **Process Automation** &gt; **Flow Designer.**
 
-    3.  Select Connections.
+    3.  Select **Connections**.
 
     4.  In the Search all connections field, enter `PagerDuty`.
 
@@ -69,7 +83,7 @@ Set up an outbound integration between your ServiceNow instance and the PagerDut
 
     7.  Fill the Create Connection form.
 
-<table id="table_mqb_dnl_4xb"><thead><tr><th>
+<table id="table_sfy_pg3_4lc"><thead><tr><th>
 
 Field
 

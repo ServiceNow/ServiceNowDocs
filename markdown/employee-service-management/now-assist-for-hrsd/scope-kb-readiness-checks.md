@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-27"
 reading_time_minutes: 1
 breadcrumb: [Check data readiness, Configure, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Scope KB readiness checks to HR knowledge
@@ -50,6 +52,4 @@ By default, the Knowledge Base and Content Readiness checks run on every knowled
 ## What to do next
 
 Continue to [Check data readiness](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/check-data-readiness.md)
-
-**Parent Topic:**[Check data readiness](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/check-data-readiness.md)
 

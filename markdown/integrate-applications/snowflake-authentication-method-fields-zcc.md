@@ -9,6 +9,8 @@ last_updated: "2026-11-12"
 reading_time_minutes: 2
 keywords: [Snowflake, authentication, personal authentication, zero copy connector, OAuth, JWT]
 breadcrumb: [Connection form fields, Reference, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Snowflake authentication method fields

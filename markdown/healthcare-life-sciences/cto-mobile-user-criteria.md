@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-24"
 reading_time_minutes: 1
 breadcrumb: [Reference, Care Team Mobile, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # User criteria for Care Team Mobile

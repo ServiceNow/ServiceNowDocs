@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/monitoring-cloud-entitlements.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-13"
 reading_time_minutes: 2
 breadcrumb: [Viewing account-level entitlements, Explore, Subscription Management, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Monitoring cloud capacity in Subscription Management
@@ -35,7 +37,7 @@ Access details about cloud capacity by navigating to **Admin** &gt; **Subscripti
 
 -   View the total amount of capacity purchased by your account by checking the **Total purchased pool capacity \(TB\)** card.
 -   View the total amount of capacity used by checking the **Used pool capacity \(TB\)** card.
--   Monitor available capacity or overage by checking the value in the **Excess pool capacity \(TB\)** card.
+-   Monitor available capacity or overage by checking the value in the **Excess pool capacity \(TB\)** card. The **Excess pool capacity \(TB\)** card appears only when your usage exceeds your purchased capacity.
 -   View cloud capacity usage for the instances associated with your account in the **Instances** list.
 
     -   View the amount of capacity each instance has consumed in the **Used pool capacity \(TB\)** column. This applies to shared, dedicated, and hybrid capacity types.

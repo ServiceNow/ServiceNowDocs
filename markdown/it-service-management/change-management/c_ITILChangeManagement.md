@@ -1,6 +1,6 @@
 ---
 title: Change Management
-description: The ServiceNow Change Management application provides a systematic approach to control the life cycle of all changes. Use it to make beneficial changes with minimum disruption to IT services.
+description: ServiceNow Change Management controls the life cycle of every change to IT services and configuration items, so you can make beneficial changes with minimum disruption. Evaluate risk, authorize, schedule, and track each change through a fit-for-purpose process based on its change model.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/change-management/c\_ITILChangeManagement.html
 release: brazil
@@ -10,13 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change Management
 
-The ServiceNow® Change Management application provides a systematic approach to control the life cycle of all changes. Use it to make beneficial changes with minimum disruption to IT services.
-
-ServiceNow Change Management integrates with the [Vulnerability response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/c_VulnerabilityResponse.md) plugin to extend Change Management capabilities.
+ServiceNow® Change Management controls the life cycle of every change to IT services and configuration items, so you can make beneficial changes with minimum disruption. Evaluate risk, authorize, schedule, and track each change through a fit-for-purpose process based on its change model.
 
 ## Get started
 

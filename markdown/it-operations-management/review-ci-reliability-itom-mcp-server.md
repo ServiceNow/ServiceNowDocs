@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [CI reliability and topology assessment, Use the ITOM MCP Server Console, AI in ITOM, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Review CI reliability with an MCP Client

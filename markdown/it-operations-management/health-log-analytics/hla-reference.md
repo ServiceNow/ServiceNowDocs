@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Health Log Analytics reference
@@ -38,6 +40,8 @@ Domain separation is supported for Health Log Analytics. Domain separation enabl
 Description of the JavaScript function test outcome fields.
 -   **[Health Log Analytics severity mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/health-log-analytics/hla-severity-mapping.md)**  
 Health Log Analytics \(HLA\) uses common severity values to identify severity labels in the Source Type Structure.
+-   **[Source type cleanup rules in Health Log Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/health-log-analytics/hla-source-type-cleanup-rules.md)**  
+Health Log Analytics uses these rules to delete source types automatically. These rule specify the conditions a source type must meet and the settings that control each rule.
 -   **[Sections and cards on the alert Overview tab in Health Log Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/health-log-analytics/hla-alert-overview-tab.md)**  
 The **Overview** tab helps you understand Log Analytics alerts, Log Analytics alert groups, and component-based alerts.
 -   **[Integration configuration fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)**  

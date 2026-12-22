@@ -28,7 +28,7 @@ You should manually retire sandboxes when your work is complete to maintain a he
 
 **Warning:** Because sandboxes are retired automatically after a clone and after upgrades before Brazil Patch 3, ensure any work that you want to keep is preserved before cloning or upgrading.
 
--   For upgrades before Brazil Patch 3, you can restore work from the remote update sets that Developer Sandboxes automatically created from prior sandboxes.
+-   Starting with Brazil Patch 3, upgrades will not destroy sandboxes. For instances on Brazil Patch 2 or earlier, you can restore work from the remote update sets that Developer Sandboxes automatically created from prior sandboxes.
 -   For clones, you must manually save and restore all work in sandboxes.
 -   Any custom table configuration changes or fixes must be reapplied after an upgrade. Contact Now Support to open a case.
 

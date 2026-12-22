@@ -11,6 +11,8 @@ last_updated: "2026-06-15"
 reading_time_minutes: 2
 keywords: [Amazon AWS LB Pool Member, AWS load balancer target discovery, AWS discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS LB Pool Member pattern-based discovery
@@ -105,7 +107,7 @@ Pool \[pool\]
 References the Load Balancer Pool \[cmdb\_ci\_lb\_pool\] table.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
 The Amazon AWS - LB Pool Member\(LP\) pattern creates the following relationships and references to support AWS LB Pool Member discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 

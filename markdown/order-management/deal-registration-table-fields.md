@@ -1,26 +1,26 @@
 ---
 title: Deal registration table fields
-description: Store the main details related to a deal submitted by a partner and track the life cycle of the deal through its stages on the deal registration \(sn\_prm\_dr\_deal\_registration\) table.
+description: Fields on the deal registration \(sn\_prm\_dr\_deal\_registration\) table store details about deals submitted by partners and track the deal life cycle through its stages.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/deal-registration-table-fields.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 1
+last_updated: "2026-12-22"
+reading_time_minutes: 2
 breadcrumb: [Partner Relationship Management, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Deal registration table fields
 
-Store the main details related to a deal submitted by a partner and track the life cycle of the deal through its stages on the deal registration \(sn\_prm\_dr\_deal\_registration\) table.
+Fields on the deal registration \(sn\_prm\_dr\_deal\_registration\) table store details about deals submitted by partners and track the deal life cycle through its stages.
 
 <table id="table_j4s_gct_ghc"><thead><tr><th>
 
 Field
-
-</th><th>
-
-Type
 
 </th><th>
 
@@ -32,10 +32,6 @@ Number
 
 </td><td>
 
-String
-
-</td><td>
-
 Number assigned to the deal registration
 
 </td></tr><tr><td>
@@ -44,11 +40,7 @@ Channel partner
 
 </td><td>
 
-Reference
-
-</td><td>
-
-Reference to the channel partner \(sn\_prm\_channel\_partner\) table
+The channel partner that submits the deal.
 
 </td></tr><tr><td>
 
@@ -56,11 +48,7 @@ Submitted by
 
 </td><td>
 
-Reference
-
-</td><td>
-
-Reference to the user and the initiator of the channel partner
+The user who submitted the deal. The list shows users with a deal registration initiator role who are members of the selected channel partner.
 
 </td></tr><tr><td>
 
@@ -68,11 +56,15 @@ Partner program
 
 </td><td>
 
-Reference
+The partner program under which the deal is registered.
+
+</td></tr><tr><td>
+
+Segment
 
 </td><td>
 
-Reference to partner program \(sn\_prm\_partner\_program\) table
+The segment that the deal belongs to.
 
 </td></tr><tr><td>
 
@@ -80,11 +72,7 @@ Deal registration type
 
 </td><td>
 
-Reference
-
-</td><td>
-
-Reference to deal registration type \(sn\_prm\_dr\_deal\_registration\_type\) table
+The type of deal registration, which defines how the channel partner is associated with the deal.
 
 </td></tr><tr><td>
 
@@ -92,11 +80,7 @@ Account
 
 </td><td>
 
-Reference
-
-</td><td>
-
-Reference to account \(customer\_account\)
+The customer account that the deal is for.
 
 </td></tr><tr><td>
 
@@ -104,19 +88,11 @@ Contact
 
 </td><td>
 
-Reference
-
-</td><td>
-
-Reference to contact \(customer\_contact\)
+The primary contact at the customer account for the deal.
 
 </td></tr><tr><td>
 
 Short description
-
-</td><td>
-
-String
 
 </td><td>
 
@@ -128,10 +104,6 @@ Description
 
 </td><td>
 
-String
-
-</td><td>
-
 Detailed information about the deal
 
 </td></tr><tr><td>
@@ -140,17 +112,13 @@ State
 
 </td><td>
 
-Choice
-
-</td><td>
-
 Current state of the deal registration-   Draft
--   Pending approval
+-   Pending Approval
 -   Approved
 -   Submitted
 -   Closed
--   Under-review
--   Canceled
+-   Under Review
+-   Cancelled
 
 </td></tr><tr><td>
 
@@ -158,19 +126,11 @@ Sales cycle type
 
 </td><td>
 
-Reference
-
-</td><td>
-
-Choice of sales cycle type field in the Opportunity \(sn\_opty\_mgmt\_core\_opportunity\) table
+The type of sales cycle that applies to the deal.
 
 </td></tr><tr><td>
 
 Estimated deal size
-
-</td><td>
-
-Currency
 
 </td><td>
 
@@ -182,11 +142,15 @@ Estimated close date
 
 </td><td>
 
-Date/Time
+Estimated end date of the deal
+
+</td></tr><tr><td>
+
+Exclusivity expiry date
 
 </td><td>
 
-Estimated end date of the deal
+Date and time when the channel partner's exclusive rights to the deal expire
 
 </td></tr><tr><td>
 
@@ -194,11 +158,7 @@ Assignment group
 
 </td><td>
 
-Reference
-
-</td><td>
-
-Reference to the user group
+The group that the deal is assigned to.
 
 </td></tr><tr><td>
 
@@ -206,11 +166,7 @@ Assigned to
 
 </td><td>
 
-Reference
-
-</td><td>
-
-Reference to the user \(sys\_user\) that the deal is assigned to.If the deal registration is a B2B deal, only B2B agents are visible in this list. If the deal registration is a B2C deal, only B2C agents are visible in this list.
+The user that the deal is assigned to.If the deal registration is a B2B deal, only B2B agents are visible in this list. If the deal registration is a B2C deal, only B2C agents are visible in this list.
 
 </td></tr><tr><td>
 
@@ -218,19 +174,11 @@ Consumer
 
 </td><td>
 
-Reference
-
-</td><td>
-
-Reference to consumer \(csm\_consumer\)
+The consumer that the deal is for, when the deal is a B2C deal.
 
 </td></tr><tr><td>
 
 Account name
-
-</td><td>
-
-String
 
 </td><td>
 
@@ -242,19 +190,11 @@ First name
 
 </td><td>
 
-String
-
-</td><td>
-
 First name of the contact or consumer
 
 </td></tr><tr><td>
 
 Last name
-
-</td><td>
-
-String
 
 </td><td>
 
@@ -266,10 +206,6 @@ Email
 
 </td><td>
 
-String
-
-</td><td>
-
 Email of the contact or consumer
 
 </td></tr><tr><td>
@@ -278,11 +214,7 @@ Opportunity
 
 </td><td>
 
-Reference
-
-</td><td>
-
-Reference to the Opportunity \(sn\_oppty\_mgmt\_core\_opportunity\)
+The opportunity that the deal is converted to.
 
 </td></tr><tr><td>
 
@@ -290,14 +222,18 @@ Closure code
 
 </td><td>
 
-Choice
-
-</td><td>
-
-State of the closure code.-   Rejected
+Reason the deal was closed-   Rejected
 -   Duplicate
 -   Converted
 -   Incomplete
+
+</td></tr><tr><td>
+
+Closure notes
+
+</td><td>
+
+Notes about why the deal was closed
 
 </td></tr><tr><td>
 
@@ -305,19 +241,11 @@ Active
 
 </td><td>
 
-Boolean
-
-</td><td>
-
-Determines whether the deal registration is active or not
+Indicates whether the deal registration is active
 
 </td></tr><tr><td>
 
 Comments
-
-</td><td>
-
-Journal input
 
 </td><td>
 
@@ -329,11 +257,7 @@ Work notes
 
 </td><td>
 
-Journal input
-
-</td><td>
-
-Comments and important information related to the deal, only visible to enterprise personas
+Comments and important information related to the deal, visible only to enterprise personas
 
 </td></tr><tr><td>
 
@@ -341,12 +265,10 @@ Domain
 
 </td><td>
 
-Domain id
-
-</td><td>
-
 Domain to which the deal registration belongs
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/partner-relationship-management-reference.md)
+
+**Parent Topic:**[Deal Registration reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/reference-deal-registration.md)
 

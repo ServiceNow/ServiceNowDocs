@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Alert lifecycle configuration, Manage and monitor alerts, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure alert flapping
@@ -30,15 +32,15 @@ Flapping occurs when the event source continues to generate events even after it
 
 2.  Edit the following properties, as appropriate.
 
-<table id="choicetable_ofd_yxs_xtb"><thead><tr><th align="left" id="d670567e98">
+<table id="choicetable_ofd_yxs_xtb"><thead><tr><th align="left" id="d692121e100">
 
 Property
 
-</th><th align="left" id="d670567e101">
+</th><th align="left" id="d692121e103">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d670567e107">
+</th></tr></thead><tbody><tr><td id="d692121e109">
 
 **evt\_mgmt.update\_alert\_restricted\_fields\_elapsed\_time**
 
@@ -50,7 +52,7 @@ When the system receives events that do not update alerts, system fields are not
 
  If an identical event is received within this interval, the update is suppressed to avoid generating frequent, redundant notifications. By default, the interval is set to 86,400 seconds \(24 hours\).
 
-</td></tr><tr><td id="d670567e125">
+</td></tr><tr><td id="d692121e127">
 
 **evt\_mgmt.flap\_interval**
 
@@ -60,7 +62,7 @@ Flap interval, in seconds, which is the time period within which an alert enters
 
  An alert enters the flapping state when its current **Flap Count** value reaches or exceeds the given **evt\_mgmt.flap\_frequency** property value within the time period specified by the **__evt\_mgmt.flap\_interval__** property.
 
-</td></tr><tr><td id="d670567e150">
+</td></tr><tr><td id="d692121e152">
 
 **evt\_mgmt.flap\_frequency**
 
@@ -68,7 +70,7 @@ Flap interval, in seconds, which is the time period within which an alert enters
 
 Flap frequency, frequency an alert must reoccur to enter the flapping state.
 
-</td></tr><tr><td id="d670567e159">
+</td></tr><tr><td id="d692121e161">
 
 **evt\_mgmt.flap\_quiet\_interval**
 

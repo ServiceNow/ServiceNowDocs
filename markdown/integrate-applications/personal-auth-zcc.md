@@ -5,10 +5,14 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/personal-auth-zcc.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-13"
-reading_time_minutes: 2
+last_updated: "2026-12-14"
+reading_time_minutes: 3
 keywords: [personal authentication, per-user authentication, user-level access, end-user credentials, OAuth on behalf of the user, row-level security, alternative to a service account, personal access tokens, Personal Integrations Dashboard, renew token, revoke token]
 breadcrumb: [Explore, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Personal authentication
@@ -28,11 +32,14 @@ Personal authentication uses the Personal integration type for OAuth 2.0 credent
 
 ## Supported connectors
 
+**Note:** Personal authentication is available for these connectors starting with the Australia Patch 6 release.
+
 |Connector|Support tier|Personal authentication|Authentication method|Field reference|
 |---------|------------|-----------------------|---------------------|---------------|
 |Databricks|Primary|Supported|OAuth \(Access Token\)|[Databricks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/databricks-zcc.md)|
 |Microsoft SQL Server|Primary|Supported|OAuth \(Access Token\)|[Microsoft SQL Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/sqlserver-zcc.md)|
 |Oracle DB|Primary|Supported|OAuth \(Access Token\)|[Oracle DB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/oracle-zcc.md)|
+|ServiceNow Remote Instance|Primary|Supported|OAuth \(Access Token\)|[ServiceNow Remote Instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/servicenow-remote-instance-zcc.md)|
 |Snowflake|Primary|Supported|OAuth \(Access Token\)|[Snowflake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/snowflake-zcc.md)|
 |Teradata|Primary|Supported|OAuth \(Access Token\)|[Teradata](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/teradata-zcc.md)|
 

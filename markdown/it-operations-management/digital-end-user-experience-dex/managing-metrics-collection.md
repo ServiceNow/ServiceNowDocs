@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [dex metrics, collect metrics, metrics collection, metric collection frequency, stop collecting metric, agent policy metrics, device performance metrics, application performance metrics]
 breadcrumb: [Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Collecting DEX metrics

@@ -9,6 +9,8 @@ last_updated: "2026-11-02"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configuring ServiceNow AI settings
@@ -31,7 +33,7 @@ AI model provider settings limit your AI systems to the providers your organizat
 
 ## Who can change these settings
 
-Users with the AI steward \[sn\_ai\_governance.ai\_steward\] or admin role can view and change ServiceNow AI settings.
+Users with the sn\_ai\_governance.ai\_steward or admin role can view and change ServiceNow AI settings.
 
 ## Settings in a multi-instance environment
 

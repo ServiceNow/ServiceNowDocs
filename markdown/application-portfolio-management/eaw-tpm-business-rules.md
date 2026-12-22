@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure Technology Lifecycle Management, Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Business rules for TLM in EA Workspace
@@ -24,9 +26,9 @@ The following business rules are added for Technology Lifecycle Management \(TLM
 
 |Business rule|Table|Description|
 |-------------|-----|-----------|
-|**TPM Audit on TPM Lifecycle Exception**|TPM Technology Lifecycle Exception \[sn\_apm\_tpm\_technology\_lifecycle\_exception\]|Fetches the life cycles that were approximated or couldn't be found from Software Asset Management \(SAM\) Professional or Hardware Asset Management \(HAM\) Professional.|
+|**TPM Audit on TPM Lifecycle Exception**|TPM technology lifecycle exception \[sn\_apm\_tpm\_technology\_lifecycle\_exception\]|Fetches the life cycles that were approximated or couldn't be found from Software Asset Management \(SAM\) Professional or Hardware Asset Management \(HAM\) Professional.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-reference.md)
+**Parent Topic:**[Configure Technology Lifecycle Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-config-tech-portfolio-mgmt.md)
 
 **Related topics**  
 

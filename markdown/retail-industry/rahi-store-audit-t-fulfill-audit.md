@@ -9,6 +9,9 @@ last_updated: "2026-07-07"
 reading_time_minutes: 1
 keywords: [fulfill audit, complete store audit, close complete, auditor, work notes]
 breadcrumb: [Manage Store Audit, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Complete a store audit

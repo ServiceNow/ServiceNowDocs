@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Requesting a workplace service, Workplace Case Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit heating and cooling request
@@ -28,15 +30,15 @@ Use the **Heating and cooling** workplace service to report temperature issues f
 
 1.  Navigate to the portal from one of the following locations.
 
-<table id="choicetable_presence_dashboard"><thead><tr><th align="left" id="d678383e72">
+<table id="choicetable_presence_dashboard"><thead><tr><th align="left" id="d693425e74">
 
 Location
 
-</th><th align="left" id="d678383e75">
+</th><th align="left" id="d693425e77">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d678383e81">
+</th></tr></thead><tbody><tr><td id="d693425e83">
 
 **Workplace Service Portal**
 
@@ -56,7 +58,7 @@ The portal homepage opens.
 3.  Select **Submit a maintenance request**.
 
 
-</td></tr><tr><td id="d678383e151">
+</td></tr><tr><td id="d693425e153">
 
 **Employee Center**
 

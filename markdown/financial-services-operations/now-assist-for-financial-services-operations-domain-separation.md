@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [generative AI for financial services operations domain separation, generative AI for FSO domain separation]
 breadcrumb: [AI in FSO, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Domain separation and ServiceNow Otto for Financial Services Operations \(FSO\)

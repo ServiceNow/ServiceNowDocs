@@ -5,9 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/retail-industry/breakfix-respond-resolution.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Create and manage Break-Fix cases, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Respond to resolutions through Portal or Mobile
@@ -32,11 +35,9 @@ After HQ proposes a resolution, review it from the portal or mobile app. Accept/
 
 3.  Open the break-fix case with "Resolution Proposed" state
 
-    **Note:** Accept and Reject actions only appear when the case is in the Resolution Proposed state.
-
 4.  Review the proposed resolution details
 
-    **Note:** Check troubleshooting steps, incident details, or work order information provided by HQ.
+    Check the troubleshooting steps, incident details, or work order information that HQ provided.
 
 5.  Choose one of three actions:
 
@@ -44,7 +45,7 @@ After HQ proposes a resolution, review it from the portal or mobile app. Accept/
 
     2.  **Action 2 - Reject Resolution:** Click \(portal\) or tap \(mobile\) **Reject**, enter a reason in the **Rejection reason** field, then click/tap **Submit**.
 
-        **Note:** Mandatory reason. Example: "Printer still not printing" or "Software issue still occurring."
+        The reason is required. For example, "Printer still not printing" or "Software issue still occurring."
 
         Case state changes to "New" and reopens to HQ queue with your reason documented.
 

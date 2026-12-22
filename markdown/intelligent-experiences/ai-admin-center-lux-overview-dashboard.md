@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-admin-center-lux-overview-dashboard.html
 release: brazil
 topic_type: concept
-last_updated: "2026-10-05"
+last_updated: "2026-12-09"
 reading_time_minutes: 4
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [View AI assets usage and performance \(Lux UI\), Monitor, AI Admin Center, Getting started with AI, Enable AI Experiences]
@@ -27,7 +27,9 @@ In AI Admin Center version 6.1, the Next Experience and Lux user interfaces are 
 
 The Overview dashboard displays a summary of AI asset activation, adoption, and usage across your organization. Use the dashboard to monitor the state of your AI assets and track user engagement across departments.
 
-Use the **Date** filter at the top of the Overview dashboard to set the time range for all metrics on the page. The default time range is **Last 3 months**.
+Use the **Date** filter at the top of the Overview dashboard to set the time range for the metrics on the page. The default time range is **Last 3 months**.The **Number of users using skills**, **Number of users using assistants**, and **Number of users using AI agents** charts in the **Adoption** section don't use the **Date** filter. These charts show data for the last 12 months.
+
+Bar charts on the dashboard list departments in descending order of value. Departments with a value of zero aren't shown.
 
 \[Omitted image "ai-admin-center-lux-analytics-overview.png"\] Alt text: Overview dashboard on the Analytics page of the AI Admin Center.
 
@@ -45,7 +47,7 @@ The Activation section displays the current number of active AI assets and their
 
 -   **Active AI agents**
 
-    This area of the dashboard displays the total number of AI agents that are currently active in your instance. Use this count to understand the scope of your active AI agent deployments.
+    This area of the dashboard displays the total number of AI agents that are currently active in your instance. Use this count to understand the scope of your active AI agent deployments.AI agent configurations that aren't linked to an AI agent aren't included in the count.
 
 -   **Active asset trends**
 
@@ -54,23 +56,23 @@ The Activation section displays the current number of active AI assets and their
 
 ## Adoption
 
-The **Adoption** section shows how users across departments are engaging with AI assets over the selected time range.
+The **Adoption** section shows how users across departments are engaging with AI assets.
 
 -   **Number of users using skills**
 
-    This area of the dashboard displays the number of users who used skills in the selected time range, grouped by department. Use this visualization to identify which departments have the highest skill adoption and which may benefit from further enablement.
+    This area of the dashboard displays the number of users who used skills in the last 12 months, grouped by department. Use this visualization to identify which departments have the highest skill adoption and which may benefit from further enablement.
 
 -   **Number of users using assistants**
 
-    This area of the dashboard displays the number of users who used assistants in the selected time range, grouped by department. Use this visualization to compare assistant adoption levels across departments and identify engagement patterns.
+    This area of the dashboard displays the number of users who used assistants in the last 12 months, grouped by department. Use this visualization to compare assistant adoption levels across departments and identify engagement patterns.
 
 -   **Number of users using AI agents**
 
-    This area of the dashboard displays the number of users who used AI agents in the selected time range, grouped by department. Use this visualization to track AI agent adoption across your organization and identify departments with strong or limited engagement.
+    This area of the dashboard displays the number of users who used AI agents in the last 12 months, grouped by department. Use this visualization to track AI agent adoption across your organization and identify departments with strong or limited engagement.
 
 -   **Users by asset type**
 
-    This area of the dashboard displays a trend line chart showing the number of users per asset type \(skills, assistants, and AI agents\) over the selected time range. Use the trend lines to compare adoption levels across asset types and identify shifts in user preferences over time.
+    This area of the dashboard displays a trend line chart showing the cumulativenumber of users per asset type \(skills, assistants, and AI agents\) over the selected time range, on a daily basis. Use the trend lines to compare adoption levels across asset types and identify shifts in user preferences over time.
 
 
 ## Usage

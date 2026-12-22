@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [approvals, intelligent approvals]
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Intelligent approvals release notes
@@ -22,7 +22,7 @@ The ServiceNow® Intelligent approvals application automatically evaluates incom
 -   Translate an approval policy document into AI-generated approval rules.
 -   Use a approval policy document as the source of truth.
 
-See [Intelligent approvals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/intelligent-approvals.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 

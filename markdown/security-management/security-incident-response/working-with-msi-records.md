@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Working with MSI Records
@@ -27,7 +31,7 @@ The Major Security Incident Management \(MSIM\) UI actions are displayed on the 
 -   **[Propose as Major Security Incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/propose-to-major-security-incident.md)**  
 Propose a security incident as a Major Security Incident \(MSI\).
 -   **[Promote to Major Security Incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/promote-to-major-security-incident.md)**  
-Promote a security incident to major security incident.
+Promote a security incident to a major security incident.
 -   **[Link to Major Security Incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/link-to-major-security-incident.md)**  
 Link a security incident to a major security incident as child security incident\(s\).
 

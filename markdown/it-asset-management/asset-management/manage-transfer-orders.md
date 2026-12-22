@@ -23,12 +23,7 @@ Consumable assets and non-consumable assets can be transferred as follows:
 -   If an asset is consumable, it can be transferred and the quantity can be greater than one. Consumable parts are tracked by the system qualitatively.
 -   If an asset is non-consumable, it must be transferred as a single entity with a quantity of one. Non-consumable parts correspond to assets defined in the system.
 
-**Important:** In the Base Asset Management application, the Transfer Order Line workflow manages the processing of transfer order lines. If your ServiceNow instance has the following plugins activated, the transfer order lines are processed using a workflow, depending on the plugin installed.
-
--   If the Service Management Core plugin is activated, the Transfer Order Line SM core workflow manages the processing of the transfer order lines.
--   If the Field Service Management plugin \(com.snc.work\_management\) is activated, the Transfer Order Line SMCore workflow manages the processing of the transfer order lines.
-
-For more information, see [Move an asset through the transfer process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/create-transfer-order-line-task.md).
+**Important:** In the Base Asset Management application, the Transfer Order Line workflow manages the processing of transfer order lines. If the Service Management Core plugin or the Field Service Management plugin \(com.snc.work\_management\) is activated, the Transfer Order Line SMCore workflow manages only the transfer order lines that are created from a part requirement, such as when you source a part for a work order task. Transfer order lines that aren't linked to a part requirement, such as those created from the service catalog or directly in Base Asset Management, continue to use the Transfer Order Line workflow. For more information, see [Move an asset through the transfer process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/create-transfer-order-line-task.md).
 
 ## Transfer order lines
 

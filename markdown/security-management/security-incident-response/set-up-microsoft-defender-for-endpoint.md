@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [Microsoft Defender for Endpoint, configuration, security incident response]
 breadcrumb: [Microsoft Defender for Endpoint integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Get started with the Microsoft Defender for Endpoint integration
@@ -58,7 +63,7 @@ Before you enable the approval option for profiles, verify that you have created
 
 </td><td>
 
-An optional approval workflow is available for isolating host machines, restoring them back to the network, and running additional actions on end point.If your organization wants an extra level of control over these actions, enable the Require approval option during the configuration of the profiles.
+An optional approval workflow is available for isolating host machines, restoring them back to the network, and running additional actions on endpoint.If your organization wants an extra level of control over these actions, enable the Require approval option during the configuration of the profiles.
 
  In a scenario where the profile is available, the profile configuration for approval takes precedence. In a scenario where the profile is unavailable, the approvals are handled based on the default settings.
 

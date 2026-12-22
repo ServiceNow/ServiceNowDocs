@@ -8,16 +8,18 @@ product: Contract Management Pro
 classification: contract-management-pro
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 keywords: [Obligation extraction, Configure obligation extraction]
-breadcrumb: [Configure agentic workflows, Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+breadcrumb: [Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure Conversational contract search and insights
 
 Configure Conversational contract search and insights skill to enable searching information in contracts using natural language and dialogue-driven queries, making it easier to find relevant information.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
 
 Complete the following steps to configure Conversational contract search and insights.
 
@@ -45,18 +47,4 @@ Complete the following steps to configure Conversational contract search and ins
 
     Set the data access permissions for the skills- Contracts query enhancer, Contracts query classifier and Search contract with contextual input.
 
-
-## Accessing the Agentic Workflow
-
-If your generative AI service provider isn’t Now LLM Service, verify that the API connections and credentials are configured. For more information, see [Configuring API credentials for generative AI capabilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-api-credentials-for-generative-ai-capabilities.md).
-
-1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Create and manage**.
-2.  Search for **Conversational Contract Search and Insights** and open it.
-
-## AI agents used in Search for Conversational Contract Search and Insights Workflow
-
-|Name|Description|
-|----|-----------|
-|Search contracts AI agent|This agent helps you find and understand legal contracts and documents by giving search results for questions asked in natural language. It works as a conversational search and Q&amp;A tool within the Contract Lifecycle Management system.|
-|Document and visual insights AI agent|This agent helps with tasks related to processing of documents.|
 

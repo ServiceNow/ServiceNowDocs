@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
+keywords: [MITRE ATT&amp;CK matrices, activate matrix, disable matrix, MITRE import, TAXII collection, manual deactivation overwritten]
 breadcrumb: [MITRE-ATT&amp;CK administration, MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Manage matrices
@@ -17,6 +20,8 @@ Manage the matrices that have been imported from the MITRE TAXII collections. Ma
 ## Before you begin
 
 **Note:** Review and verify that only the matrix you intend to use in your organization is set to active and disable the other matrices. For example, if you intend to use the Enterprise ATT&amp;CK matrix, then the Enterprise ATT&amp;CK matrix is activated at the [TAXII collection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/setup-mitre-profile.md) level and in the Matrices level. Disable the other Mobile ATT&amp;CK and ICS ATT&amp;CK matrices at the TAXII collection and at the Matrices level.
+
+**Important:** Each import of the MITRE collection, whether scheduled or started by selecting **Execute Now**, sets all objects that are present in the MITRE data to active and not revoked. Manual deactivations are overwritten. Objects that are no longer in the MITRE data are marked as revoked and inactive. You can't exclude MITRE objects permanently, so you might need to redo your customizations, such as deactivations, after each import.
 
 Role required:
 

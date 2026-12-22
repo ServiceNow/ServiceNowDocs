@@ -9,7 +9,9 @@ classification: financial-services-payment-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Work on a claim with an internal refund, Managing payment claims and debit approvals, Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Work on a claim with an internal refund, Managing payment claims and debit approvals, Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a debit approval case for an internal refund
@@ -42,7 +44,7 @@ Role required: sn\_bom\_payment.claim\_agent or sn\_bom\_payment.claim\_agent\_c
     -   Debit customer or Debit account
     -   Debit financial account
     -   Receiving transaction
-    For information on the Claim form field descriptions, see [Field descriptions for a claim case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/claim-form-fields.md).
+    For information on the Claim form field descriptions, see [Field descriptions for a claim case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/claim-form-fields.md).
 
 6.  Click **Create Debit Approval**.
 

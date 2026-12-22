@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate an email response by using ServiceNow Otto for IT Service Management \(ITSM\)
@@ -38,15 +40,15 @@ As an agent, you can do these actions using the ServiceNow Otto icon:
 
 2.  Start composing an email using the More actions icon or from the activity stream.
 
-<table id="choicetable_gdb_tkm_pdc"><thead><tr><th align="left" id="d234786e127">
+<table id="choicetable_gdb_tkm_pdc"><thead><tr><th align="left" id="d359178e129">
 
 Method
 
-</th><th align="left" id="d234786e130">
+</th><th align="left" id="d359178e132">
 
 Instructions
 
-</th></tr></thead><tbody><tr><td id="d234786e136">
+</th></tr></thead><tbody><tr><td id="d359178e138">
 
 **Compose email using More actions icon\[Omitted image "now-assist-itsm-more-actions-icon.png"\] Alt text: More actions icon**
 
@@ -65,7 +67,7 @@ ServiceNow Otto creates an email response as a recommendation.
 
 Get an email response as a recommendation for the agent to ask more questions or sent notes to an end user.
 
-</td></tr><tr><td id="d234786e197">
+</td></tr><tr><td id="d359178e199">
 
 **Compose an email from Activity stream**
 
@@ -79,15 +81,15 @@ Get an email response as a recommendation for the agent to ask more questions or
 </td></tr></tbody>
 </table>3.  In the email message window, either type a response or leave it empty, and then select the ServiceNow Otto \[Omitted image "now-assist-sn-otto-dark-icon.png"\] Alt text: ServiceNow Otto icon icon.
 
-<table id="choicetable_e5x_3yv_bcc"><thead><tr><th align="left" id="d234786e254">
+<table id="choicetable_e5x_3yv_bcc"><thead><tr><th align="left" id="d359178e256">
 
 Email message window
 
-</th><th align="left" id="d234786e257">
+</th><th align="left" id="d359178e259">
 
 ServiceNow Otto icon
 
-</th></tr></thead><tbody><tr><td id="d234786e266">
+</th></tr></thead><tbody><tr><td id="d359178e268">
 
 **Typed response**
 
@@ -97,7 +99,7 @@ Provides the option to refine your response:-   Elaborate
 -   Shorten
 
 
-</td></tr><tr><td id="d234786e283">
+</td></tr><tr><td id="d359178e285">
 
 **Left blank**
 

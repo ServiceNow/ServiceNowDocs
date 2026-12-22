@@ -7,9 +7,11 @@ release: brazil
 product: GRC Common Functions
 classification: grc-common-functions
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 3
-breadcrumb: [Use the item generation process, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Item generation process, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Components installed with the item generation process
@@ -60,7 +62,7 @@ ItemGenerationV2Action
 
 </td><td>
 
-Single view of all the action handlers that are used for item generation.
+Single view of all the action handlers that are used for item generation. It reads the type of each action in the queue and passes the action to the handler for that type.
 
 </td></tr><tr><td>
 

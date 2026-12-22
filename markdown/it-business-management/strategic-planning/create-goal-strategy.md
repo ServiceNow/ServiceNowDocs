@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage enterprise goals, Strategy and Goals, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a goal
@@ -30,15 +32,15 @@ Role required: sn\_apw\_advanced.spw\_goal\_user
 
 3.  Create a goal using one of the following methods depending on your board type.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d359610e85">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d369748e87">
 
 Option
 
-</th><th align="left" id="d359610e88">
+</th><th align="left" id="d369748e90">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d359610e94">
+</th></tr></thead><tbody><tr><td id="d369748e96">
 
 **From the Strategy page**
 
@@ -52,7 +54,7 @@ The strategic priority details page opens.
 3.  Select **New**.
 
 
-</td></tr><tr><td id="d359610e123">
+</td></tr><tr><td id="d369748e125">
 
 **From the Goals page**
 

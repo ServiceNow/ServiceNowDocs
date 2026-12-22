@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-11-11"
 reading_time_minutes: 6
 breadcrumb: [Explore, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Advanced Risk Assessment

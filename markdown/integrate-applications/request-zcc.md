@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Request Zero Copy Connectors
@@ -20,7 +22,7 @@ The Zero Copy Connectors app requires a separate subscription and must be activa
 
 To purchase a subscription, contact your ServiceNow account manager. The account manager can arrange to have the plugin activated on your organization's production and subproduction instances, generally within a few days.
 
-**Important:** The Zero Copy Connectors app is only supported on production and non-production instances. The Zero Copy Connectors app is not supported on demo instances.
+**Warning:** The Zero Copy Connectors app is only supported on production and non-production instances. The Zero Copy Connectors app is not supported on demo instances.
 
 If you don't have an account manager, decide to delay activation after purchase, or want to evaluate the product on a subproduction instance without charge, follow these steps.
 
@@ -56,7 +58,11 @@ Plugin Name
 
 </td><td>
 
-Enter: `Zero Copy Connectors (sn_data_fabric_zcc)`
+The plugin to activate depends on whether you're also installing primary and community connectors.
+
+ To install primary connectors with the Zero Copy Connector Hub, enter `Zero Copy Connectors Primary (sn_zcc_primary)`.
+
+ To install both primary and community connectors with the Zero Copy Connector Hub, enter `Zero Copy Connectors (sn_data_fabric_zcc)`.
 
 </td></tr><tr><td>
 

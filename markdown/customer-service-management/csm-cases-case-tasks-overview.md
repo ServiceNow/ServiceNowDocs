@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 11
 breadcrumb: [Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Cases and case tasks
@@ -277,7 +279,7 @@ Can view the **Account**, **Contact** and **Consumer** fields for the case tasks
 -   Update the status of case tasks.
 -   Perform additional actions from case tasks such as sending email.
 
-**Note:** Available with the Customer Data Models for B2B2C plugin \(com.sn\_csm\_b2b\_consumers\).
+**Note:** Available with the CRM B2B2C Entities plugin \(com.sn\_csm\_b2b\_consumers\).
 
 </td></tr><tr><td class="sub-head" id="case-task-contributor-roles" colspan="2">
 

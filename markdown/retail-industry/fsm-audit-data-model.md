@@ -9,6 +9,9 @@ last_updated: "2026-07-08"
 reading_time_minutes: 1
 keywords: [Field Service for Audit, fsm audit data model, wm\_audit\_task, data model]
 breadcrumb: [Reference, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Field Service for Audit data model

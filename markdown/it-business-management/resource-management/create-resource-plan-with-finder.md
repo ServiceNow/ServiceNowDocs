@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Resource plans, Resource Management classic, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Use Resource Finder to analyze resource availability
@@ -32,15 +34,15 @@ In the Resource Finder, search for the resources that you need, and create a pla
 
 1.  Open the Resource Plans page for a project or demand.
 
-<table id="choicetable_b5v_xq4_tcb"><thead><tr><th align="left" id="d128709e120">
+<table id="choicetable_b5v_xq4_tcb"><thead><tr><th align="left" id="d130886e122">
 
 Option
 
-</th><th align="left" id="d128709e123">
+</th><th align="left" id="d130886e125">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d128709e129">
+</th></tr></thead><tbody><tr><td id="d130886e131">
 
 **From a project**
 
@@ -51,7 +53,7 @@ Steps
 3.  In the **Resource Plan** related list, select **Manage** to open the Resources tab.
 
 
-</td></tr><tr><td id="d128709e168">
+</td></tr><tr><td id="d130886e170">
 
 **From a demand**
 

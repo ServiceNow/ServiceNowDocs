@@ -9,7 +9,11 @@ classification: journey-designer
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Generate onboarding ramp-up plan agentic workflow, AI in Journey designer, Use, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+breadcrumb: [Generate onboarding ramp-up plan agentic workflow, AI in Journey designer, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Add Employee Center to Now Assist in Virtual Agent
@@ -42,8 +46,4 @@ Role required: virtual\_agent\_admin
 
 7.  Select **Save and continue**.
 
-
-**Parent Topic:**[Generate onboarding ramp-up plan agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/journey-designer/onboarding-ramp-up-plan-agentic-wf.md)
-
-**Parent Topic:**[Offboarding knowledge transfer plan generation agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/journey-designer/offboarding-knowledge-x-agentic-wf.md)
 

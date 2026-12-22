@@ -8,8 +8,10 @@ product: Journey Designer
 classification: journey-designer
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
-breadcrumb: [Offboarding knowledge transfer plan generation agentic workflow, AI in Journey designer, Use, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+reading_time_minutes: 3
+breadcrumb: [Offboarding knowledge transfer plan generation agentic workflow, AI in Journey designer, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Generate offboarding knowledge transfer plans using Now Assist
@@ -86,6 +88,4 @@ The knowledge transfer request is completed. The AI agent discovers and categori
 ## What to do next
 
 The departing employee must review and approve the knowledge transfer summary before it’s shared with the manager. For more information about this process, see [Review offboarding knowledge transfer summaries using Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/journey-designer/review-knowledge-xfer-na.md).
-
-**Parent Topic:**[Offboarding knowledge transfer plan generation agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/journey-designer/offboarding-knowledge-x-agentic-wf.md)
 

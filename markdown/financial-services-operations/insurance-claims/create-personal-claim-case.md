@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Personal Lines Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage personal lines claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a personal claim case
@@ -28,15 +30,15 @@ Role required: sn\_ins\_claim\_pers.fnol\_representative or sn\_ins\_claim\_pers
 
 3.  Create a case from the personal auto claim cases list.
 
-<table><thead><tr><th align="left" id="d124126e87">
+<table><thead><tr><th align="left" id="d127594e89">
 
 Option
 
-</th><th align="left" id="d124126e90">
+</th><th align="left" id="d127594e92">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d124126e96">
+</th></tr></thead><tbody><tr><td id="d127594e98">
 
 **Personal auto claim case from the personal auto claim case list**
 

@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Reference, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Certificate Inventory and Management tables
@@ -74,7 +76,7 @@ Contains URLs targeted for certificate discovery.
 
 </td></tr><tr><td>
 
-Certificate Management Credential\[sn\_disco\_certmgmt\_certificate\_management\_credential\]
+Certificate Management Credentials\[sn\_disco\_certmgmt\_certificate\_ca\_credentials\]
 
 \(Version 1.1.7 Certificate Inventory and Management\)
 
@@ -84,11 +86,11 @@ Stores the CA types including GoDaddy and DigiCert. Others are populated based o
 
 </td></tr><tr><td>
 
-Scheduled Certificate URL\[sn\_discovery\_cert\_url\_sched\_m2m\]
+Scheduled Certificate URL\[sn\_disco\_certmgmt\_cert\_url\_sched\_m2m\]
 
 </td><td>
 
-Links the URLs to discover \[discovery\_cert\_url\] to a particular Discovery schedule \[discovery\_schedule\].
+Links the URLs to discover \[sn\_disco\_certmgmt\_cert\_url\] to a particular Discovery schedule \[discovery\_schedule\]. Contains the status of the scheduled URL and the date of the last successful discovery.
 
 </td></tr><tr><td>
 
@@ -162,7 +164,7 @@ Extends from \[sn\_disco\_certmgmt\_task\] and contains revoke certificate reque
 
 </td></tr><tr><td>
 
-Certificate Extensions \[sn\_disco\_certmgmt\_certificate\_extension\]
+Certificate Extension \[sn\_disco\_certmgmt\_certificate\_extension\]
 
 \(Version 1.3.8 Certificate Inventory and Management\)
 
@@ -194,7 +196,7 @@ Stores the Microsoft Teams channel notification settings for certificate events.
 
 Certificate Metadata \[sn\_disco\_certmgmt\_certificate\_metadata\]
 
-\(Version \[OXY-PLACEHOLDER\] Certificate Inventory and Management\)
+\(Version 3.12.0 Certificate Inventory and Management\)
 
 </td><td>
 
@@ -204,7 +206,7 @@ Stores one record for each certificate in the Unique Certificate \[cmdb\_ci\_cer
 
 DNS Task \[sn\_disco\_certmgmt\_dns\_task\]
 
-\(Version \[OXY-PLACEHOLDER\] Certificate Inventory and Management\)
+\(Version 3.4.0 Certificate Inventory and Management\)
 
 </td><td>
 
@@ -214,7 +216,7 @@ Extends from Task \[task\] and tracks the DNS validation for a certificate reque
 
 DNS Challenge \[sn\_disco\_certmgmt\_dns\_challenge\]
 
-\(Version \[OXY-PLACEHOLDER\] Certificate Inventory and Management\)
+\(Version 3.4.0 Certificate Inventory and Management\)
 
 </td><td>
 
@@ -224,7 +226,7 @@ Contains the DNS challenges for a DNS task \[sn\_disco\_certmgmt\_dns\_task\]. E
 
 Certificate Request UID to Task Map \[sn\_disco\_certmgmt\_uid\_to\_task\_map\]
 
-\(Version \[OXY-PLACEHOLDER\] Certificate Inventory and Management\)
+\(Version 3.1.0 Certificate Inventory and Management\)
 
 </td><td>
 

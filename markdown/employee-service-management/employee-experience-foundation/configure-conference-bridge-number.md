@@ -36,7 +36,7 @@ Role required: Microsoft Teams admin
 
     \[Omitted image "path-phone-numbers.png"\] Alt text: Path for phone numbers
 
-3.  Click **Add**.
+3.  Select **Add**.
 
 4.  On the form, fill the fields.
 
@@ -54,15 +54,15 @@ Role required: Microsoft Teams admin
 
         \[Omitted image "add-phone-number-3.png"\] Alt text: Options to fill the order form
 
-    6.  Click **Next**.
+    6.  Select **Next**.
 
         The reserved number is displayed.
 
-    7.  Click **Place order**.
+    7.  Select **Place order**.
 
         Upon placing the order, the conference numbers appear in the phone numbers for the tenant.
 
-    8.  Click **Finish**.
+    8.  Select **Finish**.
 
         \[Omitted image "add-phone-number-4.png"\] Alt text: Order for conference number placed successfully
 
@@ -85,7 +85,7 @@ Role required: Microsoft Teams admin
 
 2.  Navigate to **Meetings** &gt; **Conference bridges**.
 
-3.  Click **Add**, and then select the conference bridge type.
+3.  Select **Add**, and then select the conference bridge type.
 
     \[Omitted image "add-conference-bridge.png"\] Alt text: Add conference bridge type
 
@@ -99,7 +99,7 @@ Role required: Microsoft Teams admin
 
     \[Omitted image "add-number.png"\] Alt text: Add conference bridge number
 
-6.  Click **Apply**.
+6.  Select **Apply**.
 
     The selected number is added to the list of conference bridge numbers.
 
@@ -118,11 +118,11 @@ Role required: admin
 
 2.  Navigate to **Users** &gt; **Manage users**.
 
-3.  Click **Service User**.
+3.  Select **Service User**.
 
     \[Omitted image "manage-users.png"\] Alt text: Manage users
 
-4.  Edit the Audio Conference details by clicking the **Edit** button.
+4.  Edit the Audio Conference details by selecting the **Edit** button.
 
     \[Omitted image "edit-audio-conference.png"\] Alt text: Edit audio conference
 
@@ -130,6 +130,6 @@ Role required: admin
 
     \[Omitted image "audio-conference-settings.png"\] Alt text: Audio conference settings
 
-6.  Click **Apply**.
+6.  Select **Apply**.
 
 

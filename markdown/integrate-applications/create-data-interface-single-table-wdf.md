@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Managing data interfaces, Data Products, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a data interface from a single table
@@ -16,7 +18,7 @@ Create a governed data interface on a single source table and publish it to the 
 
 ## Before you begin
 
-Role required: data\_product\_admin, df\_data\_steward, delegated\_developer, and delegatedadmin \(scope admin\)
+Role required: data\_interface\_author, delegated\_developer, and delegatedadmin \(scope admin\)
 
 ## Procedure
 

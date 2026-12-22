@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Tag Governance Insights dashboard, Tag policy coverage, Overall compliance status, CI compliance by infrastructures, Compliance trends, Most used tags, Least used tags]
 breadcrumb: [Explore, Tag Governance, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View Tag Governance metrics

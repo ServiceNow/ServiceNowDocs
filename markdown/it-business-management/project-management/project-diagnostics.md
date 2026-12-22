@@ -7,9 +7,11 @@ release: brazil
 product: Project Management
 classification: project-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Project Diagnostics, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Use Project Diagnostics to detect corrupt project data
@@ -28,15 +30,15 @@ Project Diagnostics can also detect whether date calculations in a project appea
 
 1.  Determine whether you want to run a diagnostic scan on a single project or multiple projects.
 
-<table id="choicetable_ez5_jcj_hkb"><thead><tr><th align="left" id="d128542e57">
+<table id="choicetable_ez5_jcj_hkb"><thead><tr><th align="left" id="d130717e59">
 
 Scope
 
-</th><th align="left" id="d128542e60">
+</th><th align="left" id="d130717e62">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d128542e66">
+</th></tr></thead><tbody><tr><td id="d130717e68">
 
 **All Projects**
 
@@ -44,7 +46,7 @@ Steps
 
 Navigate to **All** &gt; **Project Administration** &gt; **Project Diagnostics**.
 
-</td></tr><tr><td id="d128542e90">
+</td></tr><tr><td id="d130717e92">
 
 **Single Project**
 
@@ -62,15 +64,15 @@ Navigate to **All** &gt; **Project Administration** &gt; **Project Diagnostics**
 
 4.  From the **Diagnostics** section, run a single diagnostic scan or multiple scans on the projects matching the filter criteria.
 
-<table id="choicetable_hqd_pcj_hkb"><thead><tr><th align="left" id="d128542e156">
+<table id="choicetable_hqd_pcj_hkb"><thead><tr><th align="left" id="d130717e158">
 
 Task
 
-</th><th align="left" id="d128542e159">
+</th><th align="left" id="d130717e161">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d128542e165">
+</th></tr></thead><tbody><tr><td id="d130717e167">
 
 **Run multiple diagnostic scans**
 
@@ -80,7 +82,7 @@ Steps
 2.  Select **Run Diagnostics** at the top-right corner of the page.
 
 
-</td></tr><tr><td id="d128542e186">
+</td></tr><tr><td id="d130717e188">
 
 **Run a specific diagnostic scan**
 

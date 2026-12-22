@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [CI de-duplication experience in a workspace, Duplicate CIs remediation, CMDB data management, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a de-duplication template
@@ -178,15 +180,15 @@ When merging duplicate CIs into the main CI:-   Prevents updates to main CI attr
 
 10. **Merge related items**: Select the method to use for merging related items associated with the duplicate CIs into the main CI, and then select **Next**.
 
-<table id="choicetable_azk_5gj_yyb"><thead><tr><th align="left" id="d153752e547">
+<table id="choicetable_azk_5gj_yyb"><thead><tr><th align="left" id="d156138e549">
 
 Choice
 
-</th><th align="left" id="d153752e550">
+</th><th align="left" id="d156138e552">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d153752e556">
+</th></tr></thead><tbody><tr><td id="d156138e558">
 
 **Merge default related items**
 
@@ -194,7 +196,7 @@ Description
 
 Merge only related items in the default related items list, from duplicate CIs into the main CI.
 
-</td></tr><tr><td id="d153752e565">
+</td></tr><tr><td id="d156138e567">
 
 **Do not merge any related items**
 
@@ -202,7 +204,7 @@ Merge only related items in the default related items list, from duplicate CIs i
 
 Don't merge related items from any duplicate CI into the main CI.
 
-</td></tr><tr><td id="d153752e574">
+</td></tr><tr><td id="d156138e576">
 
 **Merge all available related items**
 
@@ -210,7 +212,7 @@ Don't merge related items from any duplicate CI into the main CI.
 
 Merge all related items from all duplicate CIs into the main CI.
 
-</td></tr><tr><td id="d153752e583">
+</td></tr><tr><td id="d156138e585">
 
 **Merge related items based on condition**
 

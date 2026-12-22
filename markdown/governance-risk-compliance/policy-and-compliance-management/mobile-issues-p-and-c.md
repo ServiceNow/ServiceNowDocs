@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Managing mobile experience for GRC Policy and Compliance, Use, Policy and Compliance Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Assign Policy and Compliance Management issues with the GRC Mobile application
@@ -57,15 +59,15 @@ Time to complete this task: 5-10 minutes.
 
     \[Omitted image "mobile-issue-record.jpg"\] Alt text: Issue record.
 
-<table id="choicetable_sgf_5fd_xhb"><thead><tr><th align="left" id="d95314e238">
+<table id="choicetable_sgf_5fd_xhb"><thead><tr><th align="left" id="d96064e240">
 
 Option
 
-</th><th align="left" id="d95314e241">
+</th><th align="left" id="d96064e243">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d95314e247">
+</th></tr></thead><tbody><tr><td id="d96064e249">
 
 **Details tab**
 
@@ -82,7 +84,7 @@ Tap the **Control/Risk** field to expand it. A list of records is displayed. Tap
 -   At the top right of the screen with the Issue screen displayed, tap the menu icon \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon.\) to edit and assign the issue. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d95314e291">
+</td></tr><tr><td id="d96064e293">
 
 **Activity Stream tab**
 
@@ -92,7 +94,7 @@ Choose one to continue.-   View work notes and additional comments. Tap the plus
 -   At the top right of the screen, tap the menu icon \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon.\) to edit and assign the issue. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d95314e321">
+</td></tr><tr><td id="d96064e323">
 
 **Related List tab**
 
@@ -105,7 +107,7 @@ View the related lists.
 3.  After your review, navigate back to the issue record and tap the menu \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon.\) to edit and assign the issue. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d95314e354">
+</td></tr><tr><td id="d96064e356">
 
 **Screen icons at the bottom of the screen.**
 

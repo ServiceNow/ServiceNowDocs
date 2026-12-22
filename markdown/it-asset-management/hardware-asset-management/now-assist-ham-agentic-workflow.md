@@ -11,11 +11,15 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [AI Agents, agentic AI]
 breadcrumb: [AI in Hardware Asset Management, Explore, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Using agentic workflows in ServiceNow Otto for HAM
 
 Use the ServiceNow Otto for HAM AI agent collection to complete hardware asset sourcing tasks autonomously and optimize the asset repair workflow. These AI agents help resolve hardware requests quickly, improve the productivity of asset managers, and speed up repairs.
+
+**Important:** Starting with the December 2026 release \(ServiceNow Otto for HAM version 5.3.0, Brazil Patch 4\), these agentic workflows are inactive by default. Administrators with the system administrator or sn\_aia.admin role must activate them, along with their triggers, AI agents, and any dependencies, before use. Activate all related components together. To activate AI agents or agentic workflows, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
 <table id="table_gfn_c1l_w2c"><thead><tr><th>
 
@@ -70,11 +74,7 @@ Automates and optimizes the repair workflow for hardware assets by validating re
 ServiceNow Otto for Hardware Asset Management \(HAM\) v2.0
 
 </td></tr></tbody>
-</table>**Important:** If the agentic workflows and AI agent records are inactive, follow the steps below to activate them
-
--   Activate the agentic workflow.
--   Activate all agents within the agentic workflow.
--   Activate the trigger to invoke the agentic workflow automatically. If you prefer to invoke it manually, activating the trigger isn’t necessary.
+</table>**Important:**
 
 By default, all agentic workflows and AI agent records are read-only. To customize them, you must first [duplicate the agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/clone-aia-usecase.md), and then activate the duplicated workflow.
 

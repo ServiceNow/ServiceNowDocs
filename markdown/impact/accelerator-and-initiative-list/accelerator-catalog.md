@@ -59,6 +59,7 @@ Accelerators that offer USPS specific versions are indicated as such in the sub-
 |[Health Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/health-assessment.md)| | |\[Omitted image "dark-green-checks.png"\] Alt text: Green check mark icon|\[Omitted image "blueplus.png"\] Alt text: Blue plus sign icon|\[Omitted image "blueplus.png"\] Alt text: Blue plus sign icon| |
 |[Integration Strategy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/integration-strategy.md)| |✓|✓|\[Omitted image "dark-green-checks.png"\] Alt text: Green check mark icon|\[Omitted image "green-checkmark.png"\] Alt text: Green check mark icon| |
 |[Multi-instance Topologies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/multi-instance-topologies.md)| |✓|✓|✓|✓| |
+|[Product Activation Demo](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/product-activation-demo.md)| |✓|✓|✓|✓| |
 |[Release and Deployment Advisory for Pro-code Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/release-deployment-advisory-pro-code-development.md)| |✓|✓|✓|✓| |
 |[Technical Governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/technical-governance.md)| |✓|✓|✓|✓| |
 
@@ -81,7 +82,6 @@ Accelerators that offer USPS specific versions are indicated as such in the sub-
 |:---------:|:------------:|:---------------------:|:--------------:|:-----------:|:----------------:|:-------:|
 |[Adopt AI Governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/adopt-ai-governance.md)| |✓|✓|✓|✓| |
 |[Center of Excellence &amp; Innovation Design](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/CoEI-design.md)​| |✓|✓|\[Omitted image "dark-green-checks.png"\] Alt text: Green check mark icon|\[Omitted image "dark-green-checks.png"\] Alt text: Green check mark icon| |
-|[Center of Excellence and Innovation Maturity Assessment Accelerator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/coei-maturity-assessment-accelerator.md)| |✓|✓|✓|✓| |
 |[Champion Engagement](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/champion-engagement.md)| |✓|✓|\[Omitted image "dark-green-checks.png"\] Alt text: Green check mark icon|\[Omitted image "dark-green-checks.png"\] Alt text: Green check mark icon| |
 |[Citizen Development Program Design](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/citizen-development-accelerator.md)| |✓|✓|✓|✓| |
 |[CoEI Influencing Funding Strategy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/coei-influencing-factor-assessment-part-2.md)| |✓|✓|✓|✓| |
@@ -129,8 +129,8 @@ Accelerators that offer USPS or SPP-AU specific versions are indicated as such i
 |[Introduction to ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/introduction-to-servicenow-studio.md)|✓|✓|✓|✓|✓|✓| |
 |[Introduction to ServiceNow Vault](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/introduction-to-servicenow-vault.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your AI Agent Advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-ai-agent-advisor.md)|✓|✓|✓|✓|✓|✓| |
-|[Jumpstart your AI Control Tower: Foundations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-control-tower.md)|✓|✓|✓|✓|✓|✓| |
-|[Jumpstart Your AI Control Tower: AI Lifecycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-ai-control-tower-ai-lifecycle.md)|✓|✓|✓|✓|✓|✓| |
+|[Jumpstart your Super Intelligence Control Tower: Foundations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-control-tower.md)|✓|✓|✓|✓|✓|✓| |
+|[Jumpstart Your Super Intelligence Control Tower: AI Lifecycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-ai-control-tower-ai-lifecycle.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your AI Control Tower: Observe Your AI Value](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-ai-control-tower-observe-your-ai-value.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-data-explorer.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-search.md)|✓|✓|✓|✓|✓|✓| |
@@ -176,7 +176,6 @@ Accelerators that offer USPS or SPP-AU specific versions are indicated as such i
 |[Jumpstart Your Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-service-operations-workspace.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your ServiceNow AI Journey](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-snow-ai-journey.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your ServiceNow Otto for Creator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-now-assist-creator.md)|✓|✓|✓|✓|✓|✓| |
-|[Jumpstart Your ServiceNow Otto for Document Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-now-assist-document-intelligence.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your ServiceNow Otto for Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-now-assist-virtual-agent.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-software-asset-management.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your Strategic Portfolio Management - Collaborative Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-spm-collaborative-work-management.md)|✓|✓|✓|✓|✓|✓| |
@@ -190,7 +189,7 @@ Accelerators that offer USPS or SPP-AU specific versions are indicated as such i
 |[Jumpstart Your Walk-up Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-walkup-experience.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your Workflow Automation: Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-workflow-automation-playbooks.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your Zero Copy Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-zero-copy-connectors.md)|✓|✓|✓|✓|✓|✓| |
-||✓|✓|✓|✓|✓|✓| |
+|[Setup Your Impact App](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/setup-your-impact-app.md)|✓|✓|✓|✓|✓|✓| |
 |[TuneUp Your AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/tuneup-ai-search.md)|✓|✓|✓|✓|✓|✓| |
 |[TuneUp Your CMDB​](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/tuneup-your-cmdb.md)|✓|✓|✓|✓|✓|✓| |
 |[TuneUp Your Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/tuneup-employee-center.md)| |✓|✓|✓|✓|✓| |

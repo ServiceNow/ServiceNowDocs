@@ -10,6 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Dynamic topic pages, Setup Employee Center browse experience features, Configuring Employee Center, Employee Center, Employee Center \(Pro\), Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Customize topic pages with various templates

@@ -7,9 +7,9 @@ release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 2
-breadcrumb: [Reference, Telecommunications Service Operations Management]
+last_updated: "2026-12-22"
+reading_time_minutes: 3
+breadcrumb: [Cisco Meraki, Reference, Telecommunications Service Operations Management]
 ---
 
 # Cisco Meraki Service Graph Connector API endpoints
@@ -28,12 +28,15 @@ API response
 
 Organizations API response`URL:/organizations`
 
+The connector stores the organization licensing model \(`licensing.model`\) as the `licensing_model` key-value pair for the organization.
+
 </td><td>
 
 ```json
 {                                                                    │
 │    "id": "123456",                                                    │
 │    "name": "My Organization",                                         │
+│    "licensing": { "model": "co-term" },                                │
 │    "management": {                                                    │
 │      "details": {                                                     │
 │        "MSP ID": "...",                                               │
@@ -71,6 +74,31 @@ Networks API response`URL:/organizations/{orgId}/networks`
 │    "notes": "Network description"                                     │
 │  } 
 ```
+
+</td></tr></tbody>
+</table><table><thead><tr><th>
+
+Description
+
+</th><th>
+
+Details
+
+</th></tr></thead><tbody><tr><td>
+
+Uplink selection endpoint`URL: /networks/{networkId}/appliance/trafficShaping/uplinkSelection`
+
+</td><td>
+
+Called once per network during discovery. Controlled by the `sn_sgc_meraki.api.uplinkSelection.enabled` system property. Default value: `true`. Set the property to `false` to skip this call, for example in large organizations that need to stay under the Meraki per-organization API rate limit. Any value other than `false` keeps the call enabled.
+
+</td></tr><tr><td>
+
+Uplink bandwidth endpoint`URL: /networks/{networkId}/appliance/trafficShaping/uplinkBandwidth`
+
+</td><td>
+
+Called once per network during discovery. Controlled by the `sn_sgc_meraki.api.uplinkBandwidth.enabled` system property. Default value: `true`. Set the property to `false` to skip this call, for example in large organizations that need to stay under the Meraki per-organization API rate limit. Any value other than `false` keeps the call enabled.
 
 </td></tr></tbody>
 </table><table><thead><tr><th>

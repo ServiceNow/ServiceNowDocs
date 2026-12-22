@@ -1,5 +1,5 @@
 ---
-title: Disable public access to favorites \[Updated in Security Center 1.3 and 2.0\]
+title: Disable public access to favorites
 description: Use the glide.ui.magellan.favorites.allow\_public to specify whether unauthenticated users are allowed to see Favorites in the navigator.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/public-access-favorites.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Disable public access to favorites \[Updated in Security Center 1.3 and 2.0\]
+# Disable public access to favorites
 
 Use the **glide.ui.magellan.favorites.allow\_public** to specify whether unauthenticated users are allowed to see **Favorites** in the navigator.
 

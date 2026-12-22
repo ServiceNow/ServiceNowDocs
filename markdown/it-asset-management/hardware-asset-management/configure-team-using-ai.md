@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuration Console for HAM, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure assignment groups, roles, and users using AI
@@ -52,7 +54,7 @@ The Configuration Console includes a **Configure with AI** option that opens a c
     -   Select **Choose something else** to view all available options, including groups, users, and roles.
 5.  Based on your selection, follow the prompts in the panel.
 
-<table id="choicetable_otq_dy3_hkc"><tbody><tr><td id="d351682e250">
+<table id="choicetable_otq_dy3_hkc"><tbody><tr><td id="d360280e252">
 
 **__Assignment groups \(Team management\)__ or __Roles \(Team management\)__**
 
@@ -65,7 +67,7 @@ Select one of the following options or enter a natural-language prompt: -   **As
 -   **Search by Org Chart**
 
 
-</td></tr><tr><td id="d351682e286">
+</td></tr><tr><td id="d360280e288">
 
 **__Users \(Team management\)__**
 

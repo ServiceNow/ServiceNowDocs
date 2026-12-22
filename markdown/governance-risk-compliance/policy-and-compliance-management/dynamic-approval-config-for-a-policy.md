@@ -8,8 +8,10 @@ product: Policy and Compliance Management
 classification: policy-and-compliance-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 6
 breadcrumb: [Use, Policy and Compliance Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up dynamic approval configuration on a policy record
@@ -64,7 +66,7 @@ You can set up various approval rules using the Approval Configurator:
 To set up approval configuration on a record, see the following sections.
 
 1.  To set up an approval configuration record, see [Set up an approval configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-configurator.md).
-2.  To assign an approval level for the approval configuration record, see [Assign an approval level for the approval configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-levels.md).
+2.  To assign an approval level for the approval configuration record, see [Assign approval level for approval configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-levels.md).
 3.  To set up an approval rule for the approval level in the approval configuration record, see [Set up an approval rule for the approval level](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-rules.md).
 
 **Note:**

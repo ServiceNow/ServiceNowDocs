@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 14
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Microsoft SharePoint Online Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft SharePoint Online spoke v2.11.5 is the latest version. For version history of the spoke, see [Microsoft SharePoint Online spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sharepoint.html).
+Microsoft SharePoint Online spoke v2.11.6 is the latest version. For version history of the spoke, see [Microsoft SharePoint Online spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sharepoint.html).
 
 **Note:** The Microsoft SharePoint online spokes does not support the On-premise SharePoint.
 

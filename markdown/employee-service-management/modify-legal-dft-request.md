@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Requests, Legal Digital Forensics, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Update a submitted digital forensic request
@@ -30,15 +32,15 @@ Role required: sn\_lg\_ops.legal\_user
 
 4.  On the Standard Ticket page, review and edit the request details or cancel the request.
 
-<table id="choicetable_pdc_mqj_znb"><thead><tr><th align="left" id="d239100e104">
+<table id="choicetable_pdc_mqj_znb"><thead><tr><th align="left" id="d243399e106">
 
 Action
 
-</th><th align="left" id="d239100e107">
+</th><th align="left" id="d243399e109">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d239100e113">
+</th></tr></thead><tbody><tr><td id="d243399e115">
 
 **Edit request details**
 
@@ -61,7 +63,7 @@ Steps
 4.  Click **Back** to return to the Standard Ticket page.
 The digital forensic request is updated with the new information. The changes appear as comments in the Additional Comments section of the request.
 
-</td></tr><tr><td id="d239100e207">
+</td></tr><tr><td id="d243399e209">
 
 **Cancel the request**
 
@@ -77,15 +79,15 @@ The request is canceled and the cancellation comments appear in the Additional C
 
 6.  Manage documents supporting your request.
 
-<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d239100e255">
+<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d243399e257">
 
 Option
 
-</th><th align="left" id="d239100e258">
+</th><th align="left" id="d243399e260">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d239100e264">
+</th></tr></thead><tbody><tr><td id="d243399e266">
 
 **If the Attachments tab is visible**
 
@@ -96,7 +98,7 @@ Steps
 -   To remove an attached file, select the delete icon \(\[Omitted image "delete-icon.png"\] Alt text: Delete icon.\).
 
 
-</td></tr><tr><td id="d239100e303">
+</td></tr><tr><td id="d243399e305">
 
 **If the Documents tab is visible**
 

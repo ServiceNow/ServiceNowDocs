@@ -1,6 +1,6 @@
 ---
 title: List - Related component setup
-description: The List - Related component is used in a record to see and access tables that have relationships to the record you’re viewing.Configure the filtering and sorting capabilities of your List - Related component with these properties.Select event handlers to configure the actions \(events\) provided with the List - Related component.
+description: The List - Related component is used in a record to see and access tables that have relationships to the record you’re viewing.Configure the filtering and sorting capabilities of your component with these properties.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/list-related-component-uib-setup.html
 release: brazil
@@ -8,8 +8,14 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 10
+reading_time_minutes: 9
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # List - Related component setup
@@ -18,19 +24,15 @@ The List - Related component is used in a record to see and access tables that h
 
 ## Before you begin
 
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
-
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
 1.  Define a label for your List - Related that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md). For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see . For instructions on using the content tree, see .
 
-    \[Omitted image "list-related-content-tree.png"\] Alt text: List- Related content tree.
+    \[Omitted image "image.list-related-content-tree"\] Alt text: List- Related content tree.
 
 2.  Select the List - Related component, using one of these methods:
 
@@ -43,12 +45,12 @@ Role required: admin or ui\_builder\_admin
 
 ## List - Related component properties
 
-Configure the filtering and sorting capabilities of your List - Related component with these properties.
+Configure the filtering and sorting capabilities of your  component with these properties.
 
 To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 <table id="table_lcc_qsb_kvb"><thead><tr><th>
 
@@ -410,15 +412,13 @@ Title of the related list.
 </td></tr></tbody>
 </table>## List - Related component events
 
-Select event handlers to configure the actions \(events\) provided with the List - Related component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the List - Related component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the List - Related actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 

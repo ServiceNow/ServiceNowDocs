@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setting up the integration between Jira and Agile Development 2.0, Atlassian Jira Integration for Agile Development, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Reset mapping configuration of Jira projects
@@ -35,15 +37,15 @@ If you've cleared the **Mapping Config** field or deleted the existing table map
 
 3.  Reset the mappings of multiple Jira projects using one of the following ways.
 
-<table id="choicetable_evm_cms_ymb"><thead><tr><th align="left" id="d84550e104">
+<table id="choicetable_evm_cms_ymb"><thead><tr><th align="left" id="d85777e106">
 
 Choice
 
-</th><th align="left" id="d84550e107">
+</th><th align="left" id="d85777e109">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d84550e113">
+</th></tr></thead><tbody><tr><td id="d85777e115">
 
 **Reset mappings for a single project**
 
@@ -53,7 +55,7 @@ Action
 2.  Click **Reset Mappings**.
 
 
-</td></tr><tr><td id="d84550e134">
+</td></tr><tr><td id="d85777e136">
 
 **Reset mappings of multiple projects that belong to different project styles**
 
@@ -64,7 +66,7 @@ Action
 3.  Click **Reset Mappings**.
 
 
-</td></tr><tr><td id="d84550e161">
+</td></tr><tr><td id="d85777e163">
 
 **Reset mappings of multiple projects that belong to the same project style**
 
@@ -78,7 +80,7 @@ From the Project Style Mappings related list, open a project template.For exampl
 4.  Click **Reset Mappings**.
 
 
-</td></tr><tr><td id="d84550e200">
+</td></tr><tr><td id="d85777e202">
 
 **Reset mappings of all projects that belong to the same project style**
 

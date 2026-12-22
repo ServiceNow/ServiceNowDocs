@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage hardware asset repair tasks using the Mobile Agent application, Manage hardware asset tasks using the Mobile Agent application, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Close a hardware asset repair task using the Mobile Agent application
@@ -48,15 +50,15 @@ You can close any task that belongs to the following task types:
 
 7.  On the Repair task input form screen, enter the result of your task.
 
-<table id="choicetable_g14_wv2_yxb"><thead><tr><th align="left" id="d43597e170">
+<table id="choicetable_g14_wv2_yxb"><thead><tr><th align="left" id="d44086e172">
 
 Task
 
-</th><th align="left" id="d43597e173">
+</th><th align="left" id="d44086e175">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d43597e179">
+</th></tr></thead><tbody><tr><td id="d44086e181">
 
 **Troubleshoot asset**
 
@@ -67,7 +69,7 @@ In the **Troubleshoot result** field, select any of the following:-   **Repairab
 -   **Redeployable**
 
 
-</td></tr><tr><td id="d43597e205">
+</td></tr><tr><td id="d44086e207">
 
 **Repair asset**
 
@@ -78,7 +80,7 @@ In the **Repair result** field, select any of the following: -   **Repaired**
 -   **Redeployable**
 
 
-</td></tr><tr><td id="d43597e231">
+</td></tr><tr><td id="d44086e233">
 
 **Evaluate asset**
 

@@ -9,7 +9,10 @@ classification: performance-analytics
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
+keywords: [job step mapping, classic workflow, troubleshooting map]
 breadcrumb: [Data collection, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Log details for classic data collector

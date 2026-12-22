@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-08-04"
 reading_time_minutes: 1
 breadcrumb: [Use, Policy and Compliance Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Unified content management

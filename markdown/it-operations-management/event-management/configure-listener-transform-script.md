@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Configure a push connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate with push connectors
@@ -196,7 +198,9 @@ The MID WebService metric Collector enables you to collect JSON and protobuf for
 Integrate New Relic with Event Management by adding a standard webhook in the New Relic old and new consoles.
 -   **[Integrate Catchpoint events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/catchpoint-event-collection.md)**  
 Integrate Catchpoint with Event Management by adding an alert webhook in the Catchpoint platform.
--   **[Integrate Google Cloud Platform \(GCP\) events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/gcp-events-integration.md)**  
+-   **[Integrate Google Cloud Platform \(GCP\) events using Basic Authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/gcp-events-integration.md)**  
+Integrate Google Cloud Platform \(GCP\) with Event Management by adding a standard webhook in the GCP console.
+-   **[Integrate Google Cloud Platform \(GCP\) events using API Key Authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/gcp-events-integration-api-key.md)**  
 Integrate Google Cloud Platform \(GCP\) with Event Management by adding a standard webhook in the GCP console.
 -   **[Event collection from Google Cloud Platform \(GCP\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/event-collection-GCP.md)**  
 The MID WebService Event Collector enables you to collect JSON formatted event messages sent from Google Cloud Platform \(GCP\).

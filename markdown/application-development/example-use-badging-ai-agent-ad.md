@@ -36,7 +36,7 @@ Confirm that the following system requirements are met:
 
 -   If applicable, confirm that the `snada://` custom URI protocol is registered to launch the AI Desktop Actions application in the browser.
 
-**Note:** Screen resolution and scaling must be the same between the systems used for recording and execution of desktop actions that are created before AI Desktop Actions v1.0.1.
+**Note:** Screen resolution and scaling must be the same between the systems used for recording and execution of desktop actions that are created using AI Desktop Actions v1.0.1.
 
 Familiarize yourself with the AI Desktop Actions Execution workspace. For more information, see [AI Desktop Actions Execution workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/agentic-desktop-excution-workspace.md).
 
@@ -115,15 +115,15 @@ The Execution workspace returns to the ready state.
 
 6.  Use the smart sizing options to enable your desktop executions automatically adapt to your display.
 
-<table id="choicetable_tbg_qwv_23c"><thead><tr><th align="left" id="d129312e407">
+<table id="choicetable_tbg_qwv_23c"><thead><tr><th align="left" id="d108824e407">
 
 Option
 
-</th><th align="left" id="d129312e410">
+</th><th align="left" id="d108824e410">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d129312e416">
+</th></tr></thead><tbody><tr><td id="d108824e416">
 
 **Fit to window**
 
@@ -131,7 +131,7 @@ Description
 
 Scales the execution screen to fit within the display area of the Execution workspace. The entire screen is visible without scrolling.Shortcut: `ctrl+shift+w`
 
-</td></tr><tr><td id="d129312e429">
+</td></tr><tr><td id="d108824e429">
 
 **Original resolution**
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Install SAM, Install SAM using Product Hub]
 breadcrumb: [Configuring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software Asset Management installation methods
@@ -26,7 +28,7 @@ Choose an installation method based on your needs:
 |Method|When to use|
 |------|-----------|
 |Product Hub|You are installing the SAM application for the first time and want a guided installation experience. Product Hub installs your entitled application and displays additional applications and plugins available for your subscription tier.|
-|ServiceNow Store|You are installing the SAM application without using the guided Product Hub experience, or your instance does not have the [Setup Hub](https://store.servicenow.com/store/app/4f085e4997e9831876b932471153afa8) \(sn\_ia\_base\) or ServiceNow Otto for Setup \(sn\_ia\) application installed.|
+|ServiceNow Store|You are installing the SAM application without using the guided Product Hub experience, or your instance does not have the [Setup Hub](https://store.servicenow.com/store/app/4f085e4997e9831876b932471153afa8) \(sn\_ia\_base\) or Setup Agent \(sn\_ia\) application installed.|
 
 -   **[Product Hub for Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sam-product-hub.md)**  
 The Product Hub provides a guided installation and management interface for the Software Asset Management application. Administrators can install the application, apply default configurations, track progress, and access the Configuration Console from the Software Asset Management Admin Home tile.

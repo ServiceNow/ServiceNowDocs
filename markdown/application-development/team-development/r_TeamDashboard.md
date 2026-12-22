@@ -7,9 +7,9 @@ release: brazil
 product: Team Development
 classification: team-development
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 6
-breadcrumb: [Explore, Team Development, Planning your application, Classic app development, Building applications]
+last_updated: "2026-12-08"
+reading_time_minutes: 5
+breadcrumb: [Explore, Team Development, Application planning, Classic app development, Building applications]
 ---
 
 # Team dashboard
@@ -22,28 +22,28 @@ To access the dashboard, navigate to **Team Development** &gt; **Team Dashboard*
 
 \[Omitted image "TeamDashboard.png"\] Alt text: Team dashboard
 
-The control panel in the top left provides status indicators and Team Development actions.
+The control panel provides status indicators and Team Development actions.
 
--   Parent: indicates the status of the connection to the parent instance. If a problem or warning is detected, point to the indicator to view the error messages, or click the indicator to open the remote instance record.
+-   Parent: indicates the status of the connection to the parent instance. If a problem or warning is detected, hover over the indicator to view the error messages, or select the indicator to open the remote instance record.
 -   **Change**: changes the parent instance. See [Changing the Parent Instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ChangeTheParentInstance.md).
 -   **Reconcile**: compares the development instance to the parent instance. See [Reconciling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_Reconcile.md).
 -   Ready to Pull: indicates the number of changes on the parent that have not been pulled to the local instance.
 -   **Pull**: initiates a pull. See [Pulling Versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_PullAVersion.md).
--   **Push**: opens a page that allows you to review the changes before a push. See [Pushing Versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_PushAVersion.md).
+-   **Push**: opens a page that enables you to review the changes before a push. See [Pushing Versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_PushAVersion.md).
 -   **Refresh**: updates the status indicators on the control panel. The dashboard updates only when you reload or refresh the page.
--   Local: indicates the status of the most recent comparison with another instance. If collisions are detected, click the indicator to open the list and resolve the collisions. See [Resolve a collision in Team Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ResolveACollision.md).
--   Collisions: appears only if any local changes collide with versions pulled from the parent and indicates the number of collisions. Click the indicator to open the list and resolve the collisions. See [Resolve a collision in Team Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ResolveACollision.md).
--   **Compare to**: allows you to select another development instance to compare with the local instance. See [Comparing to Peer Instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_CompareToAPeerInstance.md).
+-   Local: indicates the status of the most recent comparison with another instance. If collisions are detected, select the indicator to open the list and resolve the collisions. See [Resolve a collision in Team Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ResolveACollision.md).
+-   Collisions: appears only if any local changes collide with versions pulled from the parent and indicates the number of collisions. Select the indicator to open the list and resolve the collisions. See [Resolve a collision in Team Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ResolveACollision.md).
+-   **Compare to**: enables you to select another development instance to compare with the local instance. See [Comparing to Peer Instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_CompareToAPeerInstance.md).
 -   Ready to Push: indicates the number of local changes that are queued for the next push. See [Queuing and Ignoring Local Changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_QueueALocalChangeForAPush.md).
--   Local changes: indicates the number of local changes that have not been queued or ignored. Click the indicator to open a list of these changes.
--   Ignored: appears only if any local changes are ignored and indicates the number of ignored changes. Click the indicator to open a list of these changes.
+-   Local changes: indicates the number of local changes that have not been queued or ignored. Select the indicator to open a list of these changes.
+-   Ignored: appears only if any local changes are ignored and indicates the number of ignored changes. Select the indicator to open a list of these changes.
 
 The team dashboard includes lists for tracking local changes and viewing the history of Team Development activities.
 
 -   Local changes: lists the local changes that have not been queued or ignored.
 -   Pushes and Pulls: provides a history of pushes and pulls. Expand a row to see the customized records for which versions were transferred as part of the push or pull.
 -   Instance Comparisons: provides a history of comparisons with other development instances.
--   Collisions: lists the collisions that must be resolved before the next pull or push. You can right-click a row and select **Resolve Collision**. See [Resolving Collisions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ResolveACollision.md).
+-   Collisions: lists the collisions that must be resolved before the next pull or push. You can select and hold \(or right-click\) a row and select **Resolve Collision**. See [Resolving Collisions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ResolveACollision.md).
 -   Ready to Push: lists the local changes that have been queued for the next push.
 -   Ignored: lists the local changes that are ignored for all pushes.
 
@@ -78,7 +78,7 @@ The team dashboard includes lists for tracking local changes and viewing the his
 
 [Cancel a code review request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_CancelACodeReviewRequest.md)
 
-[Compare to peer instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_CompareToAPeerInstance.md)
+[Compare peer instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_CompareToAPeerInstance.md)
 
 [Change the parent instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ChangeTheParentInstance.md)
 

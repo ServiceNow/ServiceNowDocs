@@ -11,6 +11,8 @@ last_updated: "2026-06-15"
 reading_time_minutes: 3
 keywords: [Amazon AWS Classic Load Balancer, AWS Classic LB discovery, AWS discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Classic Load Balancer pattern-based discovery

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a quote
@@ -24,24 +26,25 @@ When you start a quote, a dialog box prompts you for quote information. You can 
 
 -   Account – The quote is created for an existing customer account.
 -   Consumer – The quote is created for an existing consumer.
+-   Service Organization - The quote is created for an existing service organization.
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  In the CSM/FSM Configurable Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
 
 2.  Navigate to **Quotes** &gt; **All** and select **New**.
 
 3.  On the **Create new quote** form, fill in the fields.
 
-<table id="choicetable_wss_lcm_11c"><thead><tr><th align="left" id="d171931e116">
+<table id="choicetable_wss_lcm_11c"><thead><tr><th align="left" id="d199320e123">
 
 To
 
-</th><th align="left" id="d171931e119">
+</th><th align="left" id="d199320e126">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d171931e125">
+</th></tr></thead><tbody><tr><td id="d199320e132">
 
 **Create quote for an account**
 
@@ -60,7 +63,7 @@ Select the **Account** and enter the following:-   Expiration date: Date and tim
 -   Short description: Brief description of the quote for this account.
 
 
-</td></tr><tr><td id="d171931e177">
+</td></tr><tr><td id="d199320e184">
 
 **Create quote for a consumer**
 
@@ -78,9 +81,9 @@ Select the **Consumer** name and enter the following:-   Deal type: Indicates th
 -   Short description: Brief description of the quote for this consumer.
 
 
-</td></tr><tr><td id="d171931e225">
+</td></tr><tr><td id="d199320e232">
 
-**Create quote for a buyer organization**
+**Create quote for a service organization**
 
 </td><td>
 

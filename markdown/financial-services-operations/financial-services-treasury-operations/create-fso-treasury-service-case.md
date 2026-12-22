@@ -9,7 +9,9 @@ classification: financial-services-treasury-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Treasury Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage treasury operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a treasury service case
@@ -36,15 +38,15 @@ A treasury agent can also create a treasury service case by navigating to **Trea
 
 3.  Create a treasury case from the treasury case list or an interaction record.
 
-<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d137553e129">
+<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d140231e131">
 
 Option
 
-</th><th align="left" id="d137553e132">
+</th><th align="left" id="d140231e134">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d137553e138">
+</th></tr></thead><tbody><tr><td id="d140231e140">
 
 **Treasury case from the treasury case list**
 
@@ -54,7 +56,7 @@ Steps
 2.  Click **New**.
 
 
-</td></tr><tr><td id="d137553e168">
+</td></tr><tr><td id="d140231e170">
 
 **Treasury case from an interaction record**
 

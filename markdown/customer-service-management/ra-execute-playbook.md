@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [playbooks, recommended actions, execute, launch]
 breadcrumb: [Using the Recommended Actions application, Automate and optimize, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Execute a playbook from Recommended Actions

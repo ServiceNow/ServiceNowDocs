@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Major issue management overview, Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Approve or reject a major case candidate
@@ -30,15 +32,15 @@ You can also approve or reject a major case candidate from Agent Workspace.
 
 3.  Select one of the following from the Case form context menu.
 
-<table id="choicetable_oz5_snv_ndb"><thead><tr><th align="left" id="d128618e95">
+<table id="choicetable_oz5_snv_ndb"><thead><tr><th align="left" id="d132841e97">
 
 Option
 
-</th><th align="left" id="d128618e98">
+</th><th align="left" id="d132841e100">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d128618e104">
+</th></tr></thead><tbody><tr><td id="d132841e106">
 
 **Approve Major Case Candidate**
 
@@ -50,7 +52,7 @@ Approves the current major case candidate as a major case. Upon approval:
 -   If the candidate case was created directly, the candidate case becomes the major case.
 
 
-</td></tr><tr><td id="d128618e124">
+</td></tr><tr><td id="d132841e126">
 
 **Reject Major Case Candidate**
 

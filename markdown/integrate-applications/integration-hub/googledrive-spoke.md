@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 6
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Google Drive Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Drive spoke v2.3.0 is the latest version. For version history of the spoke, see [Google Drive Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-googledrive.html).
+Google Drive spoke v2.3.1 is the latest version. For version history of the spoke, see [Google Drive Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-googledrive.html).
 
 ## Supported versions
 

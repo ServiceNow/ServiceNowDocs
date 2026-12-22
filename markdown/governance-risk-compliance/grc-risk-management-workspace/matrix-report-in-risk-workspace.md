@@ -10,11 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use Risk Workspace, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Matrix report in Risk Workspace
 
 Matrix report is a structured report that you can configure to view in a grid or table format in the Risk Workspace. You can use the matrix report to access and analyze the risk posture of your organization using entity-related data, such as risks, controls, KRIs, and events.
+
+Risk Workspace and the Matrix report plugin \(**sn\_matrix\_report**\) must be installed to use the matrix report.
 
 The Matrix Report offers a configurable, grid-based view within the Risk Workspace, designed to centralize and simplify access to entity-related risk data, including risks, controls, KRIs, and events. By consolidating fragmented information into a single interface, the Matrix Report provides risk managers with a clear, comprehensive picture of an entity's risk posture.
 

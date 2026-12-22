@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Multicurrency in demands, Configure financials for demands, Configure, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Select demand currency preference
@@ -28,15 +30,15 @@ Role required: admin
 
 2.  From the Demand currency setup list, select a currency option.
 
-<table id="choicetable_lc1_qht_dnb"><thead><tr><th align="left" id="d65011e100">
+<table id="choicetable_lc1_qht_dnb"><thead><tr><th align="left" id="d65700e102">
 
 Demand currency preference
 
-</th><th align="left" id="d65011e103">
+</th><th align="left" id="d65700e105">
 
 Currency option
 
-</th></tr></thead><tbody><tr><td id="d65011e109">
+</th></tr></thead><tbody><tr><td id="d65700e111">
 
 **Manage demands using the functional currency**
 
@@ -44,7 +46,7 @@ Currency option
 
 **Follow functional currency**: Manage demands using your organization's functional currency. When you create a project from the demand, the project currency carries over to the Project form. You can change the project currency later.For example, if your functional currency is USD, both demands and projects use USD.
 
-</td></tr><tr><td id="d65011e123">
+</td></tr><tr><td id="d65700e125">
 
 **Manage demands using the same currency as the project currency**
 
@@ -52,7 +54,7 @@ Currency option
 
 **Drive project currency**: Manage demands and projects using the same currency. This currency can be your functional currency or any other currency. For example, to manage demands and projects in GBP, select this option and specify GBP as your demand currency. The **Project Currency** field in the demand form automatically populates with GBP when you save the form.
 
-</td></tr><tr><td id="d65011e139">
+</td></tr><tr><td id="d65700e141">
 
 **Manage demands and projects in different currencies**
 

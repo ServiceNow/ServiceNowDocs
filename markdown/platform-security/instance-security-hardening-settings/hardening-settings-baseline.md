@@ -20,6 +20,7 @@ Security Center works by ingesting a subset of system properties from an instanc
 
 |Security Center version|Hardening settings baseline version|Supported families|Store release date|Installed by default with|
 |-----------------------|-----------------------------------|------------------|------------------|-------------------------|
+|SSC v 3.5.4|Baseline v9.1|Brazil|December 2026|Brazil|
 |SSC v 3.5|Baseline v9.0|Brazil|September 2026|Brazil|
 |SSC v 3.3|Baseline v8.0|Australia|March 2026|Australia|
 |SSC v 3.2|Baseline v7.0|Zurich|August 2025|Zurich|
@@ -30,13 +31,6 @@ Security Center works by ingesting a subset of system properties from an instanc
 |SSC v1.3|Baseline v2.0|Vancouver, Washington DC|Nov 2023|Washington family|
 |SSC v1.2|Baseline v1.0|Utah, Vancouver|Aug 2023|Store only|
 |SSC v1.1|Baseline v1.0|Utah, Vancouver|May 2023|Vancouver family|
-
--   **[New hardening settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/hardening-settings-new.md)**  
-New hardening settings are broken out by baseline release.
--   **[Updated hardening settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/hardening-settings-updated.md)**  
-Updated hardening settings are broken out for each baseline release.
--   **[Deleted hardening settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/hardening-settings-deleted.md)**  
-Some hardening settings are removed from Security Center baselines.
 
 **Parent Topic:**[Hardening settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/security-hardening-settings.md)
 

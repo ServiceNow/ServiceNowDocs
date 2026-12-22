@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety
 classification: health-and-safety
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-07"
 reading_time_minutes: 3
 breadcrumb: [Explore, Health and Safety Environmental Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Chemical management overview
@@ -30,7 +32,7 @@ The chemical management workflow enables chemical managers effectively track che
 
 -   **As a chemical manager**
 
-    The chemical manager receives the chemical request and can approve or reject it in the Health and Safety Workspace.
+    The chemical manager receives the chemical request, reviews it, and submits it for approval in the Health and Safety Workspace. The approver assigned for the request location or the default approver then approves or rejects it.
 
 
 ## Benefits
@@ -63,7 +65,7 @@ The system supports integration with external databases like 3E Protect, enablin
 
 ## Chemical group
 
-A chemical group is a way to organize chemicals together within the system, allowing you to group similar chemicals for easier management. For example, Acids chemical group contains different types of acids listed under it. The group aggregates information like the number of chemicals, chemical requests, ingredients, hazard identification, related documents, and risk assessments, providing a consolidated view of key details for all chemicals in that group.
+A chemical group organizes similar chemicals for easier management. For example, an Acids group contains different types of acids. The group aggregates key details for all chemicals in it, including the number of chemicals, chemical requests, ingredients, hazard identification, related documents, and risk assessments.
 
 **Parent Topic:**[Exploring Health and Safety Environmental Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-exploring-environmental-management.md)
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure Slack chat connector for major security incidents, Configure, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a chat channel template for Slack
@@ -38,7 +42,7 @@ The new channel that you create will be your channel name in Slack as well. You 
 
     **Note:** The team name provided here will be used across all Major Security Incident records. To verify that the actual Slack is displayed in Slack application and has a unique name value for different Major Security Incidents, it’s recommended that you use an incident field value, which is unique such as the `MSI000000 - {channel name}`.
 
-5.  Right-click the configuration, and select **Save**.
+5.  Select and hold \(or right-click\) the configuration, and select **Save**.
 
 6.  Navigate to the Chat Channel Configuration section.
 
@@ -46,15 +50,15 @@ The new channel that you create will be your channel name in Slack as well. You 
 
 8.  On the form, fill the fields.
 
-<table id="choicetable_t4z_2qt_gbc"><thead><tr><th align="left" id="d218998e166">
+<table id="choicetable_t4z_2qt_gbc"><thead><tr><th align="left" id="d224665e170">
 
 Field
 
-</th><th align="left" id="d218998e169">
+</th><th align="left" id="d224665e173">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d218998e175">
+</th></tr></thead><tbody><tr><td id="d224665e179">
 
 **__Chat Team Configuration__**
 
@@ -62,7 +66,7 @@ Description
 
 Name of the Chat Team configuration. For example, Slack channel configuration.
 
-</td></tr><tr><td id="d218998e185">
+</td></tr><tr><td id="d224665e189">
 
 **__Channel Name__**
 
@@ -74,7 +78,7 @@ Name of the channel. For example, legal.**Note:**
 -   The new channel that you create here will be your channel name in Slack as well. You can search for the same channel and add your conversations.
 
 
-</td></tr><tr><td id="d218998e209">
+</td></tr><tr><td id="d224665e213">
 
 **__Channel Description__**
 
@@ -82,7 +86,7 @@ Name of the channel. For example, legal.**Note:**
 
 Unique description for the channel.
 
-</td></tr><tr><td id="d218998e219">
+</td></tr><tr><td id="d224665e223">
 
 **__Channel Users__**
 
@@ -90,7 +94,7 @@ Unique description for the channel.
 
 Select the **Unlock Channel Users** icon, and add the users who can access this channel from the lookup list. Select the **Lock Channel Users** icon to lock the selected list of channel users.
 
-</td></tr><tr><td id="d218998e238">
+</td></tr><tr><td id="d224665e242">
 
 **__Channel User Groups__**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage neighborhoods using Space Planning, Working with Space Planning, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage a single neighborhood
@@ -42,15 +44,15 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
 
 6.  Manage the neighborhood based on your requirement.
 
-<table id="choicetable_d2c_yt5_g3c"><thead><tr><th align="left" id="d166010e119">
+<table id="choicetable_d2c_yt5_g3c"><thead><tr><th align="left" id="d169238e121">
 
 Action
 
-</th><th align="left" id="d166010e122">
+</th><th align="left" id="d169238e124">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d166010e128">
+</th></tr></thead><tbody><tr><td id="d169238e130">
 
 **Add a space**
 
@@ -62,7 +64,7 @@ Steps
 4.  Select **Save**.
  **Important:** If you have Workplace Space Management installed, the Create New Space form contains fields from the `Space` form. For more information about the Space form, see [Add a space using Workplace Space Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/add-a-space.md).
 
-</td></tr><tr><td id="d166010e183">
+</td></tr><tr><td id="d169238e185">
 
 **Remove a space**
 
@@ -73,7 +75,7 @@ Steps
 3.  On the confirmation pop-up, select **Delete all**.
 
 
-</td></tr><tr><td id="d166010e213">
+</td></tr><tr><td id="d169238e215">
 
 **Export space details**
 
@@ -99,7 +101,7 @@ If you select email, you must enter the email address of the recipient.
 6.  Select **Export**.
 
 
-</td></tr><tr><td id="d166010e285">
+</td></tr><tr><td id="d169238e287">
 
 **Assign a workplace profile**
 
@@ -111,7 +113,7 @@ If you select email, you must enter the email address of the recipient.
 
 For a description of the field values, see [Workplace Profile Location Assignment form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/wsd-location-assignment-form.md).
 
-</td></tr><tr><td id="d166010e322">
+</td></tr><tr><td id="d169238e324">
 
 **Remove a workplace profile**
 
@@ -122,7 +124,7 @@ For a description of the field values, see [Workplace Profile Location Assignmen
 3.  On the confirmation pop-up, select **Delete all**.
 
 
-</td></tr><tr><td id="d166010e352">
+</td></tr><tr><td id="d169238e354">
 
 **Create a space assignment task**
 
@@ -137,7 +139,7 @@ For a description of the field values, see [Workplace Task form - Space Assignme
 4.  Select **Save**.
  **Note:** Assigning spaces based on the task can take several minutes.
 
-</td></tr><tr><td id="d166010e400">
+</td></tr><tr><td id="d169238e402">
 
 **Create a user assignment rule**
 

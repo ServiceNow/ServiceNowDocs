@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [relay service endpoints, FQDN, Reverse Tunnel, relay management]
 breadcrumb: [Use, Reverse Tunnel, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Manage relay service endpoints through Reverse Tunnel
@@ -33,7 +35,7 @@ Service endpoints specify the hostname and port of each data source routed throu
 
 3.  In the relay record, select **Unlock Services** to unlock the Services field.
 
-4.  Select **Lookup using list** to open the Service Endpoints list.
+4.  Select the Lookup using list icon \[Omitted image "lookup-using-list-icon.png"\] Alt text: to open the Service Endpoints list.
 
 5.  Select **New**.
 
@@ -45,12 +47,10 @@ Service endpoints specify the hostname and port of each data source routed throu
 
 7.  Select **Submit**.
 
-8.  Save the relay record.
-
 
 ## Result
 
-The new service endpoint is reported to the gateway, which routes incoming traffic from Zero Copy Connectors to the correct relay.
+At its next configuration poll, which runs every 30 seconds by default, the relay picks up the new service endpoint and reports it to the gateway. The gateway then routes incoming traffic from Zero Copy Connectors to the correct relay.
 
 ## What to do next
 

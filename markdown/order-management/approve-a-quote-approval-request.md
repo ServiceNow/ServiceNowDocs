@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/approve-a-quote-approval-request.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-14"
+reading_time_minutes: 2
 breadcrumb: [Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Approve an approval request for a quote
@@ -18,7 +20,7 @@ Review and approve or reject a quote advanced approval request that is routed to
 
 Advanced Approval Management must be installed to approve a quote advanced approval request.
 
-Role required: sn\_adv\_appr\_mgmt.approval\_request\_approver
+Role required: sn\_adv\_appr\_mgmt.approval\_request\_approver and sn\_quote\_mgmt\_core.quote\_viewer or another quote role to open the quote
 
 ## About this task
 
@@ -31,6 +33,8 @@ You can approve a quote advanced approval request from several locations:
 -   My Tasks in Now Mobile.
 
 This task describes how to approve a request directly from a quote.
+
+You can also approve or reject a request from the approval record, for example from My Approvals. A comment is required to reject a request from the approval record too.
 
 If your administrator has configured reminder schedules, you receive automated notifications when your approval steps are pending. If an approval step has been escalated, the step card displays the escalated approver in the **Remaining by** section and removes all other remaining approvers, so you know who is responsible for the next action. Your administrator configures reminder and escalation settings.
 
@@ -48,18 +52,24 @@ If your administrator has configured reminder schedules, you receive automated n
 
 6.  Locate the approval step assigned to you.
 
-7.  From your approval box, select the **ellipsis** menu, then select **Approve** or **Reject**.
+7.  From your approval box, select the **More options** menu, then select **Approve** or **Reject**.
+
+    The **More options** menu is available only on approval steps where you're a named approver, as a user or as a member of an approval group, and your approval is still in the Requested state.
 
     1.  If you select **Approve**, then enter comments \(if needed\) and select **Approve** to confirm.
 
     2.  If you select **Reject**, then enter a comment explaining the reason for rejection and select **Reject** to confirm.
+
+        You can't reject the request without entering a comment.
 
 
 ## Result
 
 If approved, your decision is recorded for the quote approval step, and the approval workflow continues based on the configured sequencing.
 
-If rejected, the approval request is marked as rejected and the quote is returned for further review or updates, based on the configured approval process.
+If rejected, the approval request and the quote move to the Rejected state, and the other pending approval steps are canceled, based on the approval process
+
+On the Approvals tab, a Quote has been rejected banner displays who rejected the request and the rejection reason.
 
 **Parent Topic:**[Using Quote Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-mgmt-using.md)
 

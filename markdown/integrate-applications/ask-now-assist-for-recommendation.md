@@ -1,16 +1,18 @@
 ---
-title: Ask ServiceNow Otto for Workflow Data Fabric \(WDF\) for recommendations
+title: Ask ServiceNow Otto for WDF for recommendations
 description: Find guidance on setting up integrations, understand the advantages of different integration tools, and get links to sources of information.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/ask-now-assist-for-recommendation.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-20"
 reading_time_minutes: 2
-breadcrumb: [ServiceNow Otto for Workflow Data Fabric \(WDF\), Workflow Data Fabric Home, Workflow Data Fabric]
+breadcrumb: [ServiceNow Otto for WDF, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
-# Ask ServiceNow Otto for Workflow Data Fabric \(WDF\) for recommendations
+# Ask ServiceNow Otto for WDF for recommendations
 
 Find guidance on setting up integrations, understand the advantages of different integration tools, and get links to sources of information.
 
@@ -22,9 +24,9 @@ Role required: df\_data\_steward, connection\_admin, wdf\_operator, wdf\_builder
 
 1.  Navigate to **All** &gt; **Workflow Data Fabric** &gt; **Workflow Data Fabric Home**.
 
-2.  On the landing page, enter your question in the Now Assist search field \[Omitted image "now-assist-sparkle-icon-dark.png"\] Alt text:.
+2.  On the landing page, enter your question in the ServiceNow Otto for WDF search field \[Omitted image "now-assist-sparkle-icon-dark.png"\] Alt text:.
 
-    Ask for information in plain language. For example, `How can I connect to Jira`.
+    Ask for information in plain language. For example, `How can I connect to Jira?`.
 
     If specific applications have data available that you want to use, enter the application name and get relevant links. For example, `MySQL`.
 
@@ -32,14 +34,14 @@ Role required: df\_data\_steward, connection\_admin, wdf\_operator, wdf\_builder
 
 3.  Select source links to see more information about a topic.
 
-    **Note:** You can access support information and toggle audio notifications from the Support and setting icon \[Omitted image "wdf-na-support-icon.png"\] Alt text:.
+    **Note:** You can access support information and toggle audio notifications from the Support and settings icon \[Omitted image "wdf-na-support-icon.png"\] Alt text:.
 
 
 ## Result
 
-ServiceNow Otto for Workflow Data Fabric \(WDF\) provides the information that you requested, including alternatives, sources, and a summary.
+ServiceNow Otto for WDF provides the information that you requested, including alternatives, sources, and a summary.
 
-\[Omitted image "wdf-na-request-1.png"\] Alt text: Screenshot showing query and Now Assist response.
+\[Omitted image "wdf-na-request-1.png"\] Alt text: Screenshot showing query and ServiceNow Otto for WDF response.
 
 ## Search documents across cloud drives
 
@@ -55,7 +57,7 @@ I want to generate incidents in ServiceNow automatically when critical events ar
 
 ## Unify customer data
 
-Customer data exists across Salesforce SAP, and internal databases. We need a unified view for support and operations without syncing everything into a single system.
+Customer data exists across Salesforce, SAP, and internal databases. We need a unified view for support and operations without syncing everything into a single system.
 
 ## Search the data catalog
 

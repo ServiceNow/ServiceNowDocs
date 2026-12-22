@@ -9,6 +9,8 @@ last_updated: "2026-09-16"
 reading_time_minutes: 2
 keywords: [SSRS collector, SQL Server Reporting Services, metadata collector, authentication, permissions]
 breadcrumb: [SQL Server Reporting Services \(SSRS\) metadata collector, Configuring metadata collectors, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Prepare SSRS for metadata collection

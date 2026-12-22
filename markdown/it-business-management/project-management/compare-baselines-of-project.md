@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-12"
 reading_time_minutes: 3
 breadcrumb: [Create baseline of a project, Starting a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Compare financial baselines of a project
@@ -28,15 +30,15 @@ You can [create](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/bra
 
 1.  To compare the financial baselines of a project, use one of the following options.
 
-<table id="choicetable_wgp_h4y_tfb"><thead><tr><th align="left" id="d235104e80">
+<table id="choicetable_wgp_h4y_tfb"><thead><tr><th align="left" id="d241026e82">
 
 Option
 
-</th><th align="left" id="d235104e83">
+</th><th align="left" id="d241026e85">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d235104e89">
+</th></tr></thead><tbody><tr><td id="d241026e91">
 
 **From the Project Workspace**
 
@@ -48,7 +50,7 @@ Steps
 4.  Select the **Baselines** from header and then select **Compare baselines**.
 
 
-</td></tr><tr><td id="d235104e137">
+</td></tr><tr><td id="d241026e139">
 
 **From the Project form**
 
@@ -61,7 +63,7 @@ Steps
 5.  On the **Financials** tab, select the baseline information icon \(\[Omitted image "gannt\_chart\_icon.png"\] Alt text: Baseline information icon\) and then select **Compare Baselines**.
 
 
-</td></tr><tr><td id="d235104e200">
+</td></tr><tr><td id="d241026e202">
 
 **From the Baseline form**
 

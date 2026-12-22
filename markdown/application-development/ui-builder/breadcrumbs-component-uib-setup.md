@@ -1,6 +1,6 @@
 ---
 title: Breadcrumbs component setup
-description: Breadcrumbs provide a browser path to navigate a hierarchy of linked pages with related content. The component provides a digital trail from the user's starting point to the current content, with the ability to navigate to each link.​Configure the display characteristics and overflow behavior of your Breadcrumbs component.Select event handlers to configure the actions \(events\) provided with the Breadcrumbs component.
+description: provide a browser path to navigate a hierarchy of linked pages with related content. The component provides a digital trail from the user's starting point to the current content, with the ability to navigate to each link.​Configure the display characteristics and overflow behavior of your component.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/breadcrumbs-component-uib-setup.html
 release: brazil
@@ -8,34 +8,36 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 2
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Breadcrumbs component setup
 
-Breadcrumbs provide a browser path to navigate a hierarchy of linked pages with related content. The component provides a digital trail from the user's starting point to the current content, with the ability to navigate to each link.​
+ provide a browser path to navigate a hierarchy of linked pages with related content. The component provides a digital trail from the user's starting point to the current content, with the ability to navigate to each link.​
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Breadcrumbs component that differentiates it from other components in the content tree.
+1.  Define a label for your  component that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "breadcrumbs-content-tree.png"\] Alt text: Content tree showing custom named breadcrumbs component
+    \[Omitted image "image.breadcrumbs-content-tree"\] Alt text: Content tree showing custom named breadcrumbs component
 
-2.  Select the Breadcrumbs component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Breadcrumbs label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,12 +45,7 @@ Role required: admin or ui\_builder\_admin
 
 ## Breadcrumbs component properties
 
-Configure the display characteristics and overflow behavior of your Breadcrumbs component.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the display characteristics and overflow behavior of your  component.
 
 <table id="table_txn_1dh_ynb"><thead><tr><th>
 
@@ -126,15 +123,13 @@ Default: **Start**
 </td></tr></tbody>
 </table>## Breadcrumbs component events
 
-Select event handlers to configure the actions \(events\) provided with the Breadcrumbs component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Breadcrumbs component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Breadcrumbs actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 

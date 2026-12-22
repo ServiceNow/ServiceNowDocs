@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Scheduling your teams' work, Scheduling, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add events to the team calendar
@@ -40,15 +42,15 @@ You can create custom event types and add or remove the desired fields. For more
 
 5.  Create an event.
 
-<table id="choicetable_yff_2rw_1nb"><thead><tr><th align="left" id="d82654e140">
+<table id="choicetable_yff_2rw_1nb"><thead><tr><th align="left" id="d64421e142">
 
 To
 
-</th><th align="left" id="d82654e143">
+</th><th align="left" id="d64421e145">
 
 Perform these tasks
 
-</th></tr></thead><tbody><tr><td id="d82654e149">
+</th></tr></thead><tbody><tr><td id="d64421e151">
 
 **Create a meeting, training, or time-off request**
 
@@ -74,7 +76,7 @@ In the **Attendees** field, start entering the name of each of the attendees for
     7.  In the **Description** field, enter a description for the meeting.
 
 
-</td></tr><tr><td id="d82654e256">
+</td></tr><tr><td id="d64421e258">
 
 **Create a custom event**
 
@@ -94,7 +96,7 @@ In the **Attendees** field, start entering the name of each of the attendees for
 9.  In the **Select Incident** field, select an incident you want to associate with this event.
 
 
-</td></tr><tr><td id="d82654e331">
+</td></tr><tr><td id="d64421e333">
 
 **Create a work shift**
 

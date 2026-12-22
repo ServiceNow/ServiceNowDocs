@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [RPA overview, RPA Hub overview, Robotic Process Automation overview, Robotic Process Automation Hub overview, Learn about Robotic Process Automation Hub, Learn about RPA Hub, Robotic Process Automation RPA automation types, Robotic Process Automation RPA benefits]
 breadcrumb: [Explore, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Learn about RPA suite of applications

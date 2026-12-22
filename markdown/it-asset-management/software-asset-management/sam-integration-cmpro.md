@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [software asset management and CM Pro integration, obligation management]
 breadcrumb: [Exploring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Use Software Asset Management with Contract Management Pro

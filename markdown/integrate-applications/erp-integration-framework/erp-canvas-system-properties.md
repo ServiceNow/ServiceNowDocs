@@ -8,9 +8,11 @@ product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: reference
 last_updated: "2026-11-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, system, property, properties]
 breadcrumb: [Reference, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Zero Copy Connector for ERP system properties
@@ -155,6 +157,22 @@ Enables cloning and modification of models in the Zero Copy Connector for ERP ap
 
 </td></tr><tr><td>
 
+sn\_erp\_integration.etl.rfc\_response\_timeout\_minutes
+
+</td><td>
+
+integer
+
+</td><td>
+
+Number of minutes to wait for the MID Server response to an RFC extraction before the extraction queue, and the extraction task if it's still extracting, are set to Error. The wait time includes flow queueing, MID Server pickup, and the SAP page generation call. The default is 30.
+
+ Increase the value if healthy RFC extractions on your instance take longer than the timeout. A MID Server response that arrives after the queue is set to Error is ignored. Set the value to 0 or less to turn off the check.
+
+ Applies to RFC extractions only. For more information, see [Zero Copy Connector for ERP troubleshooting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erp-canvas-troubleshooting.md).
+
+</td></tr><tr><td>
+
 sn\_erp\_integration.heartbeat\_enabled
 
 </td><td>
@@ -200,18 +218,6 @@ integer
 </td><td>
 
 Limits the number of records fetched for GET calls by adding the $top parameter to the OData calls. This reduces the number of records read from the OData endpoint.
-
-</td></tr><tr><td>
-
-sn\_erp\_integration.odata\_service\_path \(this property must be created manually\)
-
-</td><td>
-
-string
-
-</td><td>
-
-After the hostname and port, this path is used to connect with any SAP OData service. Add a URL in **Value** to specify the OData service. The value is a single path, not a list of paths. The default is `/sap/opu/odata/sap`.
 
 </td></tr><tr><td>
 

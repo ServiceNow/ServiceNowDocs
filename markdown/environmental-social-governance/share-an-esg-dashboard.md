@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/environmental-social-governance/share-an-esg-dashboard.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Monitoring assessment data using Operational Sustainability Management dashboards, Configure, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Share an Operational Sustainability Management dashboard
@@ -46,7 +48,7 @@ Only admins can see roles in the Sharing panel.
 
 6.  Select one of the following options.
 
-<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d24664e126">
+<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d24752e128">
 
 **Add as viewer**
 
@@ -54,7 +56,7 @@ Only admins can see roles in the Sharing panel.
 
 Grant only viewing permissions to the users, groups, or roles you’re sharing the dashboard with. They can’t edit it.
 
-</td></tr><tr><td id="d24664e135">
+</td></tr><tr><td id="d24752e137">
 
 **Add as editor**
 

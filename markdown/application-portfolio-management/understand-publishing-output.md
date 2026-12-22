@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Working with the publishing center, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with the publishing center, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Understanding the publishing results and knowledge base output
@@ -22,14 +24,14 @@ When you publish or republish a TRM catalog, the Publishing Center tracks the ou
 
 Publishing a TRM catalog generates knowledge base content that you can browse and search. After publishing, a catalog link is generated. For more information, see [Access the published TRM catalog knowledge base](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/access-the-published-kb.md).
 
-**Note:** The **Authored by** and **Revised by** fields on knowledge base articles reflect the account that triggered the update:
+**Note:** The **Authored by** and **Revised by** fields on knowledge articles reflect the account that triggered the update:
 
 -   Articles created or updated through the **Publish** button in the Publishing Center show **System Administrator** in both fields, because publishing runs as a scheduled job.
 -   Articles updated automatically when a TRM product or product lifecycle record changes show the logged-in user who made the change.
 
 ## How TRM content is structured in the knowledge base
 
-Each TRM product is published as a Knowledge Base article with predefined sections. Common sections include:
+Each TRM product is published as a knowledge article with predefined sections. Common sections include:
 
 -   General Information- This section presents high‑level product details, such as:
     -   Product name
@@ -55,12 +57,10 @@ Access to the published TRM catalog depends on how the catalog and Knowledge Bas
 
 **Note:** The knowledge base content is always read‑only. To make changes, update TRM data or publishing configuration, and publish or republish the catalog.
 
-**Parent Topic:**[Working with the publishing center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/working-with-publishing-center.md)
-
 **Related topics**  
 
 
-[Publish a TRM catalog to the knowledge base](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/publish-trm-cat-to-kb.md)
+[Publish a TRM catalog to the knowledge portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/publish-trm-cat-to-kb.md)
 
 [Create a configuration to publish TRM data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/config-trm-data-to-publish.md)
 

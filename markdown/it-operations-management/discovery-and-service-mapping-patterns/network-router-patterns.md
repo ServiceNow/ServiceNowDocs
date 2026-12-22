@@ -7,9 +7,11 @@ release: brazil
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 6
+last_updated: "2026-11-26"
+reading_time_minutes: 7
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Network router discovery using patterns
@@ -26,7 +28,7 @@ For information on probe-based network switch and router discovery, see [Network
 
 ## Cisco Nexus Virtual Routing and Forwarding \(VRF\) data model
 
-The pattern introduces the following CI class starting with Discovery and Service Mapping Patterns version 1.35.1.
+The pattern introduces the following CI class starting with Discovery and Service Mapping Patterns version 1.35.2.
 
 |CI class|Extends from|
 |--------|------------|
@@ -57,7 +59,11 @@ The pattern introduces the following CI class starting with Discovery and Servic
 
 <table id="table_ljq_hnr_hkc"><thead><tr><th>
 
-System property
+Property
+
+</th><th>
+
+Property type
 
 </th><th>
 
@@ -66,6 +72,10 @@ Description
 </th></tr></thead><tbody><tr><td>
 
 glide.discovery.max\_concurrent\_invocations\_per\_schedule
+
+</td><td>
+
+System property
 
 </td><td>
 
@@ -81,15 +91,23 @@ glide.discovery.bgp\_router\_disable
 
 </td><td>
 
+System property
+
+</td><td>
+
 Disables running the SNMP – Routing pattern when discovering a router running the BGP protocol. If you must populate the Device Neighbors \[discovery\_device\_neighbors\] table during horizontal layer 2 discovery of the BGP-enabled devices, set the **glide.discovery.bgp\_router\_disable** property to **false**. Notice that enabling this property can cause performance issues including out-of-memory issues on the MID Server.
 
 -   **Type:** Boolean
 -   **Default value:** true
 
 
-</td></tr><tr><td>
+</td></tr><tr id="router-glide.discovery.disable-next-hop-data-property"><td>
 
 glide.discovery.disable\_next\_hop\_data
+
+</td><td>
+
+System property
 
 </td><td>
 
@@ -99,12 +117,26 @@ Skips populating the Next Hop Routing Rule table for BGP-enabled routers during 
 -   **Default value:** false
 For more information, see [Turn off next-hop route data collection for BGP routers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/turn-off-bgp-next-hop-collection.md).
 
+</td></tr><tr id="router-switch-guard-enabled-property"><td>
+
+mid.discovery.router\_switch\_guard.enabled
+
+</td><td>
+
+MID Server property
+
+</td><td>
+
+Helps prevent the Network Router pattern from classifying a switch as a router when the switch returns unreliable SNMP data. When the value is true, the pattern stops if the device matches a switch class.-   **Type:** Boolean
+-   **Default value:** false
+For more information, see [Keep switches from being classified as routers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/prevent-switch-classified-as-router.md).
+
 </td></tr></tbody>
 </table>-   **For Cisco Nexus VRF discovery**
 
     Verify the following requirements:
 
-    -   Discovery and Service Mapping Patterns starting from version 1.35.1.
+    -   Discovery and Service Mapping Patterns starting from version 1.35.2.
     -   Read permissions for the following commands on the Cisco Nexus device:
         -   `sh vrf`
         -   `sh hsrp br`
@@ -164,7 +196,7 @@ Discovery populates the data in the CMDB when running the Network Router pattern
 
 \* Populated for Cisco Nexus VRF discovery only.
 
-## CI relationships
+## CI relationships and references
 
 Discovery creates these relationships and references to support the network router discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -206,6 +238,8 @@ Discovery creates these relationships and references to support the network rout
 
 -   **[Turn off next-hop route data collection for BGP routers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/turn-off-bgp-next-hop-collection.md)**  
 You can turn off Next Hop Routing Rule \[dscy\_route\_next\_hop\] table collection for BGP-enabled routers to reduce MID Server memory load during router discovery.
+-   **[Keep switches from being classified as routers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/prevent-switch-classified-as-router.md)**  
+Keep switches that return unreliable SNMP data from being classified as routers by the Network Router pattern.
 
 **Parent Topic:**[Available on-premise discovery patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/available-patterns.md)
 

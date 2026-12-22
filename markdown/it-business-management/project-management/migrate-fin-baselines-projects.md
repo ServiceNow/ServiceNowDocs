@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-07"
 reading_time_minutes: 7
 breadcrumb: [Starting a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Migrate financial baselines of projects to Next Experience
@@ -43,15 +45,15 @@ Role required: it\_project\_manager
 
 2.  Migrate baselines using one of the following options.
 
-<table id="choicetable_v4j_f5z_d1c"><thead><tr><th align="left" id="d53879e167">
+<table id="choicetable_v4j_f5z_d1c"><thead><tr><th align="left" id="d54355e169">
 
 Choice
 
-</th><th align="left" id="d53879e170">
+</th><th align="left" id="d54355e172">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d53879e176">
+</th></tr></thead><tbody><tr><td id="d54355e178">
 
 **Using list actions**
 
@@ -62,7 +64,7 @@ Description
 3.  Select **OK** on the Migrate Financial Baselines confirmation window.
 
 
-</td></tr><tr><td id="d53879e206">
+</td></tr><tr><td id="d54355e208">
 
 **Using related links**
 
@@ -72,7 +74,7 @@ Description
 2.  Select the **Migrate Financial Baselines** related link.
 
 
-</td></tr><tr><td id="d53879e227">
+</td></tr><tr><td id="d54355e229">
 
 **Activate a scheduled job**
 

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/mcp-registry.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Connect, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # ServiceNow MCP Registry
@@ -16,7 +18,7 @@ Model Context Protocol \(MCP\) enables AI agents to connect to external systems 
 
 ## AI-native discovery
 
-The Registry enables AI models and humans query available MCP servers and select the ones best suited to solve a business problem. Every server exposed to an LLM is pre-approved in AICT, helping to ensure autonomous decisions never bypass enterprise governance. It works with AI Agent Studio, Claude, and so on.
+The Registry enables AI models and humans to query available MCP servers and select the ones best suited to solve a business problem. Every server exposed to an LLM is pre-approved in AICT, helping to confirm autonomous decisions never bypass enterprise governance. It works with AI Agent Studio, Claude, and so on.
 
 ## Governed server catalog
 
@@ -28,7 +30,7 @@ The Registry unifies three server types into a single trusted catalog:
 
 ## Agentic workflow support
 
-Business unit agentic workflows need their MCP servers trusted and available before execution begins. Pre-requesting approvals for all servers through AICT and centralizing them in the registry eliminates per-run approval overhead and helps ensure every workflow runs without connectivity surprises.
+Business unit agentic workflows need their MCP servers trusted and available before execution begins. Pre-requesting approvals for all servers through AICT and centralizing them in the registry eliminates per-run approval overhead and helps confirm every workflow runs without connectivity surprises.
 
 ## Request apps on Store
 

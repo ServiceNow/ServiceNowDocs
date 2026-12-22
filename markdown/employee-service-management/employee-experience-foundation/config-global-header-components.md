@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Employee Center global header, Admin configurations, Configuring Employee Center, Employee Center, Employee Center \(Pro\), Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Enable or disable global header options
@@ -36,15 +38,15 @@ Role required: admin
 
 5.  Edit the **Additional options, JSON format** field.
 
-<table id="choicetable_osb_gxg_5qb"><thead><tr><th align="left" id="d464891e115">
+<table id="choicetable_osb_gxg_5qb"><thead><tr><th align="left" id="d473962e117">
 
 Option
 
-</th><th align="left" id="d464891e118">
+</th><th align="left" id="d473962e120">
 
 Parameter setting
 
-</th></tr></thead><tbody><tr><td id="d464891e124">
+</th></tr></thead><tbody><tr><td id="d473962e126">
 
 **Cart**
 
@@ -58,7 +60,7 @@ To enable this option, set the `enable_cart` value to **true** ```
 
 Default value: False
 
-</td></tr><tr><td id="d464891e142">
+</td></tr><tr><td id="d473962e144">
 
 **Update Cart**
 
@@ -72,7 +74,7 @@ To enable this option, set the `auto_update_cart` value to **true**. Update the 
 
 Default value: True
 
-</td></tr><tr><td id="d464891e160">
+</td></tr><tr><td id="d473962e162">
 
 **Search bar**
 
@@ -86,7 +88,7 @@ To enable this option, set the `exclude_search_on_homepage` value to **false**.`
 
 Default value: true**Note:** By default, the search widget is displayed in the Employee Center homepage. Search bar on the global header is hidden by default that you can enable, if needed.
 
-</td></tr><tr><td id="d464891e184">
+</td></tr><tr><td id="d473962e186">
 
 **Wishlist**
 
@@ -100,7 +102,7 @@ To enable this option, set the `enable_wishlist` value to **true** ```
 
 Default value: False
 
-</td></tr><tr><td id="d464891e203">
+</td></tr><tr><td id="d473962e205">
 
 **My Requests**
 
@@ -114,7 +116,7 @@ To disable this option, set the `enable_requests` value to **false** ```
 
 Default value: True
 
-</td></tr><tr><td id="d464891e221">
+</td></tr><tr><td id="d473962e223">
 
 **My Tasks**
 
@@ -128,7 +130,7 @@ To disable this option, set the `enable_tasks` value to **false** ```
 
 Default value: True
 
-</td></tr><tr><td id="d464891e239">
+</td></tr><tr><td id="d473962e241">
 
 **More**
 

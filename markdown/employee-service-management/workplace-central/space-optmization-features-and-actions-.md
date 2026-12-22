@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Reference, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Space Optimization - Key features and actions
@@ -108,4 +110,10 @@ When you select a building, the building is opened in a stack plan view where yo
 [Neighborhood User Assignment Rule form]()
 
 [User Workplace Profile form]()
+
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
+[Resolving custom variant issues in Workplace Central]()
 

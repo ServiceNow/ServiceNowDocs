@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing Operational vulnerability, Manage, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add or create an issue for the operational vulnerability
@@ -30,15 +32,15 @@ While addressing the Operational vulnerability, an issue can be in the open stat
 
 3.  Select the Issues related list and add or create an issue.
 
-<table id="choicetable_d5s_yl5_yvb"><thead><tr><th align="left" id="d161281e110">
+<table id="choicetable_d5s_yl5_yvb"><thead><tr><th align="left" id="d163326e112">
 
 Option
 
-</th><th align="left" id="d161281e113">
+</th><th align="left" id="d163326e115">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d161281e119">
+</th></tr></thead><tbody><tr><td id="d163326e121">
 
 **To add an existing issue**
 
@@ -49,7 +51,7 @@ Action
 3.  Select **Add**.
 
 
-</td></tr><tr><td id="d161281e145">
+</td></tr><tr><td id="d163326e147">
 
 **To create an issue**
 

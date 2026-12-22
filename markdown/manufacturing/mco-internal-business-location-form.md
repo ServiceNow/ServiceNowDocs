@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Repair form, Reference, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Internal business location form
@@ -163,7 +165,7 @@ Status
 
 </td><td>
 
-Current status of the business location whether In progress, Operational, non-operational, or closed.
+Current status of the business location whether In progress, Operational, non-operational, or closed.**Note:** When the status is non-operational, dealer service advisors and dealer sales agents of this location can't access claim services or active campaigns in the dealer portal.
 
 </td></tr><tr><td>
 

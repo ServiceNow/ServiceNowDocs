@@ -5,9 +5,11 @@ locale: en-us
 canonical_url: https://www.servicenow.com/docs/r/acct-lifecycle-events/account-lifecycle-setup-zoom-int.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Customer success, Configure, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Zoom and touchpoint integration

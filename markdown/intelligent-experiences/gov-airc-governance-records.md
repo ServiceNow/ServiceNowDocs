@@ -1,6 +1,6 @@
 ---
 title: Governance record types
-description: Record types under the Governance section of an AI asset's Risk &amp; Compliance tab in Control Tower, used to support governance review.
+description: Record types under the Governance section of an AI asset's Risk &amp; Compliance tab in Super Intelligence Control Tower, used to support governance review.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-airc-governance-records.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [reference, governance]
 breadcrumb: [Reference, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Governance record types
 
-Record types under the Governance section of an AI asset's Risk &amp; Compliance tab in Control Tower, used to support governance review.
+Record types under the Governance section of an AI asset's Risk &amp; Compliance tab in Super Intelligence Control Tower, used to support governance review.
 
 The Governance section of an AI asset organizes related governance records into four categories: Assessments, Governance, Tasks, and Tracking.
 

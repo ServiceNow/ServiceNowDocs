@@ -1,6 +1,6 @@
 ---
 title: MCP server approval workflow
-description: Explore the MCP server approval workflow.
+description: Explore the MCP server approval workflow in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/playbook-workflow-of-mcp-server-approval-request.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Process flow of MCP servers via AI Gateway, AI Gateway, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Process flow of MCP servers via AI Gateway, AI Gateway, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # MCP server approval workflow
 
-Explore the MCP server approval workflow.
+Explore the MCP server approval workflow in Super Intelligence Control Tower.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **AI assets** &gt; **Approvals**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **AI assets** &gt; **Approvals**.
 
 2.  Select the MCP server from the asset type filter or navigate to Lifecycle and filter by the current state: **New**.
 

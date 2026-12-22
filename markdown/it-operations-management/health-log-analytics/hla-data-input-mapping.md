@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 9
 keywords: [ServiceNow, Health Log Analytics, HLA, logs, manual mapping, auto-mapping, data input, source type, JavaScript function]
 breadcrumb: [Log data auto-mapping and mapping, Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Map raw log data manually

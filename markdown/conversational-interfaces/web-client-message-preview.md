@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Message preview, chat widget, advanced work assignment, AWA, com.glide.cs.advanced-chat-popover]
 breadcrumb: [General chat settings, Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Enable message preview on the chat widget

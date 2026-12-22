@@ -11,6 +11,8 @@ last_updated: "2026-09-15"
 reading_time_minutes: 10
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Microsoft Teams external content connector, Configure, External Content Connectors, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a Microsoft Teams external content connector

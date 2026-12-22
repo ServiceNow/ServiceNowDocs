@@ -20,6 +20,8 @@ The **glide.basicauth.required.unl** system property performs authentication whi
 
 Ensure the property **glide.basicauth.required.unl** exists in the System Properties \[sys\_properties\] table and is set to **true**.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>

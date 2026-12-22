@@ -18,7 +18,7 @@ After a user registers from the Service Portal, a user record is added to the Re
 
 ## Before you begin
 
-Role required: external\_user\_self\_registration\_admin
+Role required: user\_registration\_admin
 
 ## Procedure
 

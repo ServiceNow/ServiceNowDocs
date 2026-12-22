@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Set up Contracts Core
@@ -38,7 +40,7 @@ On installing Contract Management Pro for Legal Service Delivery, Contracts Core
 
     Configure reminders for expiring contracts that each business unit can use without the need to create their own.
 
--   **[Configure templates for a contract requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-document-templates.md)**
+-   **[Contract templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-document-templates.md)**
 
     Create a contract template of type .docx that can be used when submitting a legal contract request to generate a standard legal contract with predefined content.
 

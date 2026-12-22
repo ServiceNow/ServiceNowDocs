@@ -18,9 +18,9 @@ The **com.glide.snap.enable\_scan** property activates the antivirus scan functi
 
 If **com.glide.snap.enable\_scan** isn't set to the recommended value of **true**, then antivirus scanning is disabled.
 
-Set **com.glide.snap.enable\_scan** to the recommended value of **true** to enable antivirus scanning.
+Ensure **com.glide.snap.enable\_scan** is set to the recommended value of **true** to enable antivirus scanning.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

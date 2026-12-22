@@ -9,7 +9,9 @@ classification: financial-services-payment-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Investigate an inquiry case, Managing payment inquiries, Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Investigate an inquiry case, Managing payment inquiries, Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on an inquiry task
@@ -32,15 +34,15 @@ An inquiry task is automatically generated for a Beneficiary Claim Non-Receipt -
 
 3.  Open the inquiry task from a payment inquiry case or from the **Inquiry Tasks** list.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d76364e101">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d78969e103">
 
 Option
 
-</th><th align="left" id="d76364e104">
+</th><th align="left" id="d78969e106">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d76364e110">
+</th></tr></thead><tbody><tr><td id="d78969e112">
 
 **From a payment inquiry case**
 
@@ -51,7 +53,7 @@ Steps
 3.  In the case, click the **Inquiry Tasks** tab and click the inquiry task.
 
 
-</td></tr><tr><td id="d76364e143">
+</td></tr><tr><td id="d78969e145">
 
 **From the __Inquiry Tasks__ list**
 
@@ -78,7 +80,7 @@ Steps
 -   After you've received the requested information from the recipient bank and you've closed the inquiry task, update the associated inquiry case as per the received information.
 -   Change the state of the associated case to **Work in Progress** and work on the case to resolve it.
 
-    **Note:** If the inquiry case is not resolved or closed within the number of days that are mentioned in the **sn\_bom\_payment.inquiry\_task\_folow\_up\_interval\_in\_days** [payment property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/properties-installed-with-payment-operations.md), the system creates another follow-up inquiry task for the case.
+    **Note:** If the inquiry case is not resolved or closed within the number of days that are mentioned in the **sn\_bom\_payment.inquiry\_task\_folow\_up\_interval\_in\_days** [payment property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/properties-installed-with-payment-operations.md), the system creates another follow-up inquiry task for the case.
 
 
 **Parent Topic:**[Investigate a payment inquiry case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/investigate-payment-inquiry-case.md)

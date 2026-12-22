@@ -7,8 +7,8 @@ release: brazil
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2026-11-05"
-reading_time_minutes: 12
+last_updated: "2026-12-14"
+reading_time_minutes: 14
 keywords: [AI Agent, Agentic AI]
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
@@ -29,7 +29,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Exchange Online spoke v4.1.3 is the latest version. For version history of the spoke, see [Microsoft Exchange Online Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-exchange-online.html).
+Microsoft Exchange Online spoke v4.2.0 is the latest version. For version history of the spoke, see [Microsoft Exchange Online Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-exchange-online.html).
 
 ## Spoke dependencies
 
@@ -104,7 +104,7 @@ Create or Update Subscription Record
 
 </td><td>
 
-Checks if the specified subscription record exists in Microsoft Exchange Online and updates the subscription record if it exists. If the subscription record doesn’t exist, a new subscription record is created.
+Checks if the specified subscription record exists in Microsoft Exchange Online and updates the subscription record if it exists. If the subscription record doesn’t exist, a new subscription record is created.**Note:** After you configure the KMF module, set the Include Resource Data input to true to receive and process rich notifications from Microsoft Exchange Online.
 
 </td></tr><tr><td>
 
@@ -264,6 +264,9 @@ The Microsoft Exchange Online spoke provides actions to automate calendar and ma
 |Look up Event by ID|Retrieves the calendar event details for the specified ID.|Delegated \(work or school account\)|Calendars.ReadBasic, Calendars.Read|
 |Delegated \(personal Microsoft account\)|Calendars.ReadBasic, Calendars.Read|
 |Application|Calendars.ReadBasic, Calendars.Read|
+|Look up Occurrence Stream by SeriesMaster ID|Retrieves the occurrences of the specified recurring event \(series master\) in the user’s calendar for the specified time period.|Delegated \(work or school account\)|Calendars.ReadBasic, Calendars.Read|
+|Delegated \(personal Microsoft account\)|Calendars.ReadBasic, Calendars.Read|
+|Application|Calendars.ReadBasic, Calendars.Read|
 |Look up Schedules|Retrieves the list of schedules.|Delegated \(work or school account\)|Calendars.ReadBasic, Calendars.Read, Calendars.ReadWrite|
 |Delegated \(personal Microsoft account\)|Not supported.|
 |Application|Calendars.ReadBasic, Calendars.Read, Calendars.ReadWrite|
@@ -299,7 +302,7 @@ The Microsoft Exchange Online spoke provides actions to automate calendar and ma
 |Renew Webhook Subscription|Renews the subscription of the specified webhook.|Depending on the resource and the permission type \(delegated or application\) requested, the permission specified in the [Update subscription - Permissions](https://learn.microsoft.com/en-us/graph/api/subscription-update?view=graph-rest-1.0&tabs=http#permissions) table is the least privileged required to call this API.|
 |Subscribe Webhook|Creates a webhook subscription for the specified resource.|Depending on the resource and the permission type \(delegated or application\) requested, the permission specified in the [Create subscription - Permissions](https://learn.microsoft.com/en-us/graph/api/subscription-post-subscriptions?view=graph-rest-1.0&tabs=http#permissions) table is the least privileged required to call this API.|
 |Unsubscribe Webhook|Deletes the specified webhook subscription.|Depending on the resource and the permission type \(delegated or application\) requested, the permission specified in the [Delete subscription - Permissions](https://learn.microsoft.com/en-us/graph/api/subscription-delete?view=graph-rest-1.0&tabs=http#permissions) table is the least privileged required to call this API.|
-|Mailbox Management|Create MailBox|Creates mailboxes and user accounts simultaneously.|These actions uses powershell cmdlets and hence doesn’t requires API permissions.|
+|Mailbox Management|Create MailBox|Creates mailboxes and user accounts simultaneously.|These actions run PowerShell cmdlets on a MID Server and don’t use Microsoft Graph API permissions. They need the Office 365 Exchange Online application permission `Exchange.ManageAsApp`, with admin consent, and a supported directory role, such as Exchange Administrator, assigned to the app. See [Configure certificate-based authentication for the Microsoft Exchange Online spoke Mailbox actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/create-conn-ms-exchange-online-mailbox-action.md).|
 |Delete MailBox|Deletes or disables mailboxes and user accounts simultaneously.|
 |Enable MailBox|Enables a mailbox in Microsoft Exchange Online. The mailbox can be in an archived state.|
 |Look up MailBox|Retrieves the list of mailboxes.|
@@ -336,17 +339,26 @@ There might be AI agents installed on your instance that are not used in agentic
 
 ## Microsoft account requirements
 
-The Microsoft Exchange Online spoke needs registering an application using the Microsoft Azure portal to generate OAuth 2.0 tokens.
+The Microsoft Exchange Online spoke needs an app registered in Microsoft Entra ID:
+
+-   **Microsoft Graph actions:** the app generates OAuth 2.0 tokens. See [Configure OAuth for Microsoft Exchange Online spoke Graph actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/reg-app-msexch-online.md).
+-   **Mailbox Management actions:** the app uses a certificate for app-only authentication. See [Configure certificate-based authentication for the Microsoft Exchange Online spoke Mailbox actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/create-conn-ms-exchange-online-mailbox-action.md).
 
 ## Connection and credential alias requirements
 
 Integration Hub uses aliases to manage connection and credential information, and OAuth credentials. Using an alias eliminates the need to configure multiple credentials and connection information profiles when using multiple environments. If the connection or credential information changes, you don't need to update any actions that use the connection.
 
+The spoke uses these aliases:
+
+-   **Microsoft\_Exchange\_Online**: OAuth 2.0 connection for the Microsoft Graph actions. See [Set up Microsoft Exchange Online spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/setup-ms-exch-ol.md).
+-   **Microsoft\_Exchange\_Online\_clientCred**: child alias with an app-only OAuth 2.0 connection, used by a few Graph actions. See [Set up Microsoft Exchange Online spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/setup-ms-exch-ol.md).
+-   **Microsoft Exchange Online MID**: connection for the Mailbox Management actions, through a MID Server. See [Configure certificate-based authentication for the Microsoft Exchange Online spoke Mailbox actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/create-conn-ms-exchange-online-mailbox-action.md).
+
 For information about setting up the spoke, see [Set up Microsoft Exchange Online spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/setup-ms-exch-ol.md).
 
 ## MID Server requirements
 
-To use these actions, your instance must have a MID Server set up and configured to use PowerShell. Make sure that PowerShell with the ExchangeOnlineManagement \(EXO\) module version 3.6.x or prior is installed. This module is required for executing the Mailbox management actions. Versions 3.7.0 and later aren’t supported. Use the connection record associated with the Mailbox alias to configure where actions run as well as set MID Server selection attributes. For more information about the MID Server, see [MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-landing.md).
+Only the Mailbox Management actions use a MID Server. For more information about the MID Server, see [MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-landing.md).
 
 To set up the MID Server for this spoke, see [Set up MID Server for a spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/config-adv-mid-settings-for-oauth-on-mid.md).
 

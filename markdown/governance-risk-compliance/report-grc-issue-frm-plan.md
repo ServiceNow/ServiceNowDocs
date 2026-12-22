@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/report-grc-issue-frm-plan.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 keywords: [GRC, issue, compliance, Otto]
 breadcrumb: [Reporting an issue from Business Continuity Workspace, Managing issues from Business Continuity Workspace, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Report an issue
@@ -41,9 +43,9 @@ Role required: sn\_bcm.program\_manager, sn\_bcm.bcm\_viewer
 
         After submission, the ServiceNow Otto for IRM panel confirms the receipt and displays your issue request number.
 
-3.  To activate a Report a GRC issue AI agent from the ServiceNow Otto for IRM panel, see [Activate the Report a GRC issue AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/activate-the-issue-submission-ai-agent.md).
+3.  To activate a Report a GRC issue AI agent from the ServiceNow Otto for IRM panel, see .
 
-4.  To report a GRC issue from the Employee Center, follow the steps outlined in [Report a GRC issue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/report-a-grc-issue.md).
+4.  To report a GRC issue from the Employee Center, follow the steps outlined in .
 
 5.  Track your issue requests from the Employee Center.
 

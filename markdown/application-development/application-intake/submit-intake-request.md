@@ -1,32 +1,32 @@
 ---
-title: Submit your idea for app development
-description: With your carefully-planned idea in hand, you are ready to submit it through Application Intake for approval and development in App Engine Studio \(AES\).
+title: Submit an app development idea
+description: Submit an app development idea through Application Intake for review and approval by your App Engine Studio admin.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/application-intake/submit-intake-request.html
 release: brazil
 product: Application Intake
 classification: application-intake
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-24"
 reading_time_minutes: 2
-breadcrumb: [Planning your application, Classic app development, Building applications]
+breadcrumb: [Application planning, Classic app development, Building applications]
 ---
 
-# Submit your idea for app development
+# Submit an app development idea
 
-With your carefully-planned idea in hand, you are ready to submit it through Application Intake for approval and development in App Engine Studio \(AES\).
+Submit an app development idea through Application Intake for review and approval by your App Engine Studio admin.
 
 ## Before you begin
 
-If you have not already [activated the Apply for Citizen Development standard catalog item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/app-engine-management-center/activate-catalog-item-for-app-intake.md), you must do so before you can perform this procedure.
+If you have not already activated the catalog item, see [Activate the Apply for Citizen Development catalog item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/app-engine-management-center/activate-catalog-item-for-app-intake.md) before continuing.
 
 Role required: none
 
 ## About this task
 
-The intake request process streamlines submitting ideas for app development. Using Application Intake, the idea is shared with your App Engine Studio admin for review. The admin either approves or denies the request based on how well you have sold the business value of the idea.
+The intake request process manages how ideas for app development are submitted and reviewed. Using Application Intake, the idea is shared with your App Engine Studio admin for review. The admin either approves or denies the request based on the business value described in the submission.
 
-If the idea is approved, developers can build the app with the guided, intuitive app development environment provided in App Engine Studio.
+If the idea is approved, developers can build the app in App Engine Studio.
 
 ## Procedure
 
@@ -38,7 +38,7 @@ If the idea is approved, developers can build the app with the guided, intuitive
 
     \[Omitted image "apply-for-cit-dev.png"\] Alt text: Apply for Citizen Development catalog item
 
-3.  Select the **Apply for Citizen Development** catalog item to open the Application Intake form.
+3.  Open the Application Intake form by selecting the **Apply for Citizen Development** catalog item.
 
 4.  On the form, fill in the fields.
 
@@ -49,7 +49,7 @@ If the idea is approved, developers can build the app with the guided, intuitive
     |Is your process repeatable?|Option to indicate whether the app idea could be used in other areas of the business.|
     |Do you have an email or excel-based process?|Option to indicate whether an existing process is in place that this application would replace.|
     |How many users are involved in this?|Number of users who would use the resulting application.|
-    |Does this involve any sensitive/PII data?|Option to indicate if the application would use any of the users' health, financial, or personally identifying information.|
+    |Does this involve any sensitive/PII data?|Option to indicate if the application would use any of the users' health, financial, or personally identifiable information.|
     |Do you need data from other departments?|Option to indicate whether other departments must supply data for the application.|
     |Who are the users that will have access to the data in this application?|Users or groups who need access to the application.|
 
@@ -58,7 +58,7 @@ If the idea is approved, developers can build the app with the guided, intuitive
 
 ## Result
 
-If the admin approves your request, you can start building your app in App Engine Studio. You should receive a confirmation email with access to build the app.
+If the admin approves your request, you can start building your app in App Engine Studio. A confirmation email with access to build the app is sent to you.
 
-If you are an admin who approves requests, learn more about [managing AEMC requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/app-engine-management-center/manage-aemc-requests.md).
+If you're an admin who approves requests, manage them in AEMC. For more information, see [Managing requests using AEMC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/app-engine-management-center/manage-aemc-requests.md).
 

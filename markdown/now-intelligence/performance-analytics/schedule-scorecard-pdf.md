@@ -8,8 +8,11 @@ product: Performance Analytics
 classification: performance-analytics
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
+keywords: [scorecard PDF, scheduled delivery, recurring reports]
 breadcrumb: [Indicators, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Schedule the export and distribution of an indicator

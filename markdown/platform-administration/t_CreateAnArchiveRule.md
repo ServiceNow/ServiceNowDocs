@@ -8,6 +8,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Archiving records in Core UI, Manage data growth in Core UI, Data Management, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create an archive rule in Core UI
@@ -24,15 +30,15 @@ Role required: admin
 
 1.  Access the new archive rule form in one of the following ways.
 
-<table id="choicetable_bxv_hjk_1bc"><thead><tr><th align="left" id="d169758e68">
+<table id="choicetable_bxv_hjk_1bc"><thead><tr><th align="left" id="d173465e70">
 
 Option
 
-</th><th align="left" id="d169758e71">
+</th><th align="left" id="d173465e73">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d169758e77">
+</th></tr></thead><tbody><tr><td id="d173465e79">
 
 **Using the Data Management Console**
 
@@ -42,7 +48,7 @@ Steps
 2.  On the Overview tab, select **New archive rule**.
 
 
-</td></tr><tr><td id="d169758e112">
+</td></tr><tr><td id="d173465e114">
 
 **Using a data management policy**
 
@@ -53,7 +59,7 @@ Steps
 3.  In the Archive Rules related list, select **New**.
 
 
-</td></tr><tr><td id="d169758e148">
+</td></tr><tr><td id="d173465e150">
 
 **Using the Archive Rules module**
 
@@ -179,15 +185,15 @@ The sample archive rules are inactive by default.
 
 1.  Access the archive rule that you want to activate in one of the following ways.
 
-<table id="choicetable_cxh_nkk_1bc"><thead><tr><th align="left" id="d169758e462">
+<table id="choicetable_cxh_nkk_1bc"><thead><tr><th align="left" id="d173465e466">
 
 Option
 
-</th><th align="left" id="d169758e465">
+</th><th align="left" id="d173465e469">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d169758e471">
+</th></tr></thead><tbody><tr><td id="d173465e475">
 
 **Using a data management policy**
 
@@ -198,7 +204,7 @@ Steps
 3.  In the Archive Rules related list, select the archive rule that you want to activate.
 
 
-</td></tr><tr><td id="d169758e504">
+</td></tr><tr><td id="d173465e508">
 
 **Using the Archive Rules module**
 

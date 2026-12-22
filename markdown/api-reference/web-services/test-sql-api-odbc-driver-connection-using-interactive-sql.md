@@ -25,7 +25,7 @@ Role required: admin
 
 ## Procedure
 
-1.  From the Start menu, select and hold \(or right-click\) Interactive SQL \(ODBC\), then select **Run as administrator**.
+1.  From the Start menu, select and hold \(or right-click\) **ServiceNow Live Connect - ODBC Manager** &gt; **Interactive SQL \(ODBC\)**, then select **Run as administrator**.
 
 2.  Connect to your ServiceNow instance by entering the following command:
 

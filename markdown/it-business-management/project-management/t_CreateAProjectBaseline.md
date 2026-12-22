@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Starting a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create baseline of a project
@@ -42,15 +44,15 @@ You can create as many financial baselines as necessary and [compare them](https
 
 3.  To create schedule and financial baselines of a project, use any of the following options.
 
-<table id="choicetable_zvg_42n_1cb"><thead><tr><th align="left" id="d168577e123">
+<table id="choicetable_zvg_42n_1cb"><thead><tr><th align="left" id="d171998e125">
 
 Option
 
-</th><th align="left" id="d168577e126">
+</th><th align="left" id="d171998e128">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d168577e132">
+</th></tr></thead><tbody><tr><td id="d171998e134">
 
 **From the Financials tab**
 
@@ -62,7 +64,7 @@ Steps
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d168577e165">
+</td></tr><tr><td id="d171998e167">
 
 **From the Project Workspace**
 
@@ -74,7 +76,7 @@ Steps
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d168577e198">
+</td></tr><tr><td id="d171998e200">
 
 **From a related link**
 
@@ -85,7 +87,7 @@ Steps
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d168577e225">
+</td></tr><tr><td id="d171998e227">
 
 **From a related list**
 

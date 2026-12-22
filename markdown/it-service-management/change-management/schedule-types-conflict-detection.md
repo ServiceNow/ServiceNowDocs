@@ -11,6 +11,8 @@ last_updated: "2026-10-14"
 reading_time_minutes: 4
 keywords: [information schedule, schedule category, blackout schedule, maintenance schedule, schedule owner]
 breadcrumb: [Conflict detection, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Schedule types in conflict detection

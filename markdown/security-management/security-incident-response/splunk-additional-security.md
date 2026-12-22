@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
+keywords: [Splunk Enterprise, incident updates, event ingestion]
 breadcrumb: [Set up a profile for scheduled notable event ingestion, Create an event profile, Splunk Enterprise Security event ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Automate notable event updates and closures
@@ -32,15 +37,15 @@ Role required: sn\_si.ingestion\_profile\_admin
 
 2.  Follow the instructions below to complete the configuration for updating notable events based on security incident updates.
 
-<table id="choicetable_bsh_yxn_kjb"><thead><tr><th align="left" id="d239171e96">
+<table id="choicetable_bsh_yxn_kjb"><thead><tr><th align="left" id="d245546e106">
 
 Option or Field
 
-</th><th align="left" id="d239171e99">
+</th><th align="left" id="d245546e109">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d239171e105">
+</th></tr></thead><tbody><tr><td id="d245546e115">
 
 **Update Notable Events upon SIR Incident Creation**
 
@@ -48,7 +53,7 @@ Description
 
 Select this option if you want to update the notable event status and add additional comments when a security incident is created from the notable event. This can occur for both the initial triggering notable events that create the security incident, as well as aggregated events.
 
-</td></tr><tr><td id="d239171e114">
+</td></tr><tr><td id="d245546e124">
 
 **Initial Notable Event Status Update**
 
@@ -56,7 +61,7 @@ Select this option if you want to update the notable event status and add additi
 
 You must select a status option from the menu that displays all available status values retrieved from the Splunk Enterprise Security server. This may include a custom created status, such as ServiceNow - Assigned as shown in the screen shot below. Select the status value to be set for all notable events when a security incident is created for an ingested notable event. This includes notables that create new incidents and notables that are ingested and aggregated to an existing open incident.
 
-</td></tr><tr><td id="d239171e129">
+</td></tr><tr><td id="d245546e139">
 
 **Initial Comments posted back to Notable Event**
 
@@ -64,7 +69,7 @@ You must select a status option from the menu that displays all available status
 
 In addition to updating the notable status value, you can also post comments to the notable event incident review history. As indicated in the instructions, you may edit the default text displayed in the comments section including adding or modifying the substitution variables using format $⁠\{field name\}$ for any field on the Security Incident Response incident form.
 
-</td></tr><tr><td id="d239171e141">
+</td></tr><tr><td id="d245546e151">
 
 **Close out Notable Events upon SIR Incident Closure**
 
@@ -72,7 +77,7 @@ In addition to updating the notable status value, you can also post comments to 
 
 Select this option if you want to update the notable event status and add additional comments when a security incident is closed from the notable event. This will occur for both the initial triggering notable events that create the security incident, as well as aggregated events.
 
-</td></tr><tr><td id="d239171e151">
+</td></tr><tr><td id="d245546e161">
 
 **Closure Notable Event Status Update**
 
@@ -80,7 +85,7 @@ Select this option if you want to update the notable event status and add additi
 
 You must select a status option from the list menu that displays all available status values that are retrieved from the Splunk Enterprise Security server. This may include a custom created status, such as ServiceNow - Assigned as shown in the screen shot below. Select the status value to be set for all notable events when a security incident is created for an ingested notable event. This includes notables that create new incidents as well as notables that are ingested and aggregated to an existing open incident.
 
-</td></tr><tr><td id="d239171e166">
+</td></tr><tr><td id="d245546e176">
 
 **Closure Comments Posted back to Notable Event**
 
@@ -88,7 +93,7 @@ You must select a status option from the list menu that displays all available s
 
 In addition to updating the notable status value, you can also post closure comments to the notable event incident review history. As indicated in the instructions, you may edit the default text displayed in the comments section including adding or modifying the substitution variables using format $⁠\{field name\}$ for any field on the Security Incident Response incident form.
 
-</td></tr><tr><td id="d239171e178">
+</td></tr><tr><td id="d245546e188">
 
 **Update SIR Automation Activity with Splunk Event comments**
 
@@ -98,7 +103,7 @@ Option to update your Splunk Event comments in the SIR Automation Activity. The 
 
 Starting from Splunk Enterprise Security version 8.0.x, the comments field has been deprecated, and therefore our application can no longer retrieve comments from Splunk Enterprise Security.
 
-</td></tr><tr><td id="d239171e207">
+</td></tr><tr><td id="d245546e217">
 
 **Update Splunk comments with SIR work notes**
 

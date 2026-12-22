@@ -8,8 +8,10 @@ product: Financial Services Card Operations
 classification: financial-services-card-operations
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Setting up a new credit card account, Use, Card Operations, Banking applications, Financial Services Operations \(FSO\)]
+reading_time_minutes: 3
+breadcrumb: [Setting up a new credit card account, Manage credit card service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Retrieve a credit assessment and evaluate the risks for a customer
@@ -35,30 +37,28 @@ This credit assessment task is automatically created in one of the following con
 
 2.  Select the lists icon \(\[Omitted image "inline-data-vis-96px-list.png"\] Alt text: lists icon\).
 
-3.  In the **Lists** tab, under **Credit Assessment** and then open the task list.
+3.  In the **Lists** tab, navigate to **Credit Tasks** and open the task list.
 
     -   For your assigned tasks, click **Assigned to me**.
     -   For all credit assessment tasks, click **All**.
 4.  In the list, select the task that you want to work on.
 
-    To work on a task that is not assigned to you yet, assign it to yourself by clicking **Assign to me**.
+    To work on a task that is not assigned to you yet, assign it to yourself by clicking **Assign to me**. The **State** updates to Work in Progress.
 
-5.  In the **State** field, change the state of the task to **Work in Progress**.
+5.  In the **Risk score** field, select a risk score that is based on your findings.
 
-6.  In the **Risk score** field, select a risk score that is based on your findings.
+6.  In the **Approved credit limit** field, enter a credit limit that is based on your assessment for the customer.
 
-7.  In the **Credit approved** field, select **Yes** to approve or **No** to reject the credit card request.
+7.  In the **Work notes** field, enter any comments.
 
-8.  In the **Approved credit limit** field, enter a credit limit that is based on your assessment for the customer.
+8.  Select an outcome action.
 
-9.  In the **Work notes** field, enter any comments.
-
-10. Click **Close**.
-
+    -   Select **Reject** to reject the credit assessment. **Credit approved** is set to No.
+    -   Select **Approve** to approve the assessment. **Credit approved** is set to Yes.
 
 ## Result
 
--   The credit assessment task moves to the Closed – Complete state.
+-   The credit assessment task moves to the Closed Complete state if approved, or Closed Rejected if rejected.
 -   If you approved the credit request, the following occurs:
     -   **For a new credit card request**
         -   The stage of the associated credit card service case changes from Credit Risk Assessment to Customer Agreement.
@@ -66,5 +66,5 @@ This credit assessment task is automatically created in one of the following con
     -   **For an increase credit limit request**
         -   The stage of the associated credit card service case changes from Credit Risk Assessment to Update Account.
         -   A credit card task that increases the credit limit is automatically generated in the **Tasks** tab of the associated case. The task is created in the Open state and assigned to an assignment group or a credit card agent in the credit card services department. The assignment group or user that the task is assigned to is based on the assignment rule.
--   If you rejected the credit request, the associated credit card service case is automatically closed and the stage of the case changes from Credit Risk Assessment to Closed – Rejected.
+-   If you rejected the credit request, the associated credit card service case is automatically closed and the stage of the case changes from Credit Risk Assessment to Closed Rejected.
 

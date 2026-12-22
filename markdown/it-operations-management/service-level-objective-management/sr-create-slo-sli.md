@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Using SLO Management, Service Level Objective Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create SLOs, SLIs, and error budget policies
@@ -46,15 +48,15 @@ Each SLI can be associated with only one SLO, helping prevent conflicting perfor
 
 4.  In the Service Level Indicators \(SLI\) form, select the data source for your SLI.
 
-<table id="choicetable_bsn_r5m_dhc"><thead><tr><th align="left" id="d446784e180">
+<table id="choicetable_bsn_r5m_dhc"><thead><tr><th align="left" id="d458690e182">
 
 Data source
 
-</th><th align="left" id="d446784e183">
+</th><th align="left" id="d458690e185">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d446784e189">
+</th></tr></thead><tbody><tr><td id="d458690e191">
 
 **Alerts**
 
@@ -62,7 +64,7 @@ Description
 
 Base the SLI on alerts from integrated monitoring tools.Use alerts when you want your SLI to include early warning signs and a broader view of reliability.
 
-</td></tr><tr><td id="d446784e200">
+</td></tr><tr><td id="d458690e202">
 
 **Outages**
 

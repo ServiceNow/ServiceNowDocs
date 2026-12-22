@@ -9,6 +9,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, arc policies, manage arc policies]
 breadcrumb: [Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Managing ServiceNow Arc policies
@@ -27,7 +29,8 @@ New policies start at priority 100, so a policy you create outranks the default 
 
 ## Important considerations
 
--   The **Arc policies** tab appears only for users with the Arc admin \[sn\_app\_arc.admin\] role, and only on instances where ServiceNow Arc is installed.
+-   The **Arc policies** tab appears only for users with the sn\_app\_arc.admin role, and only on instances where ServiceNow Arc is installed.
 -   Changes reach the users a policy covers at their next policy sync. For how policies reach the Arc application, see [Policy management and governance in ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/policy-management-cowork.md).
 -   Pausing a policy keeps it and its rules for later. Deleting a policy can't be undone, and it also deletes the policy's capability overrides.
+-   An MCP server is available only to the users that a policy covers, after you add the server to that policy. The default Arc policy includes no MCP servers, so none are available until you add one to a policy. Built-in connectors, such as Microsoft 365, aren't affected.
 

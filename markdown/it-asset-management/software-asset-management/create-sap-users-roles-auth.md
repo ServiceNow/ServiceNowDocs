@@ -9,8 +9,10 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-keywords: [SAP users, SAP roles, SAP authorizations, PFCG, SAM integration]
-breadcrumb: [Set up SAP integration to establish a connection with SAP, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+keywords: [SAP users, SAP roles, SAP authorizations, PFCG, SAM integration, S\_SERVICENOW user, authorization objects, central system role, satellite system role, role maintenance, S\_RFC, S\_TABU\_DIS, S\_BTCH\_JOB, Remote Function Call, SAP Basis administrator]
+breadcrumb: [SAP integration setup, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create SAP users, roles, and authorizations
@@ -19,13 +21,13 @@ Create the SAP user, roles, and authorization objects required for the Software 
 
 ## Before you begin
 
-The SAP transport files must be imported into the central system before configuring users and roles.
+The SAP transport files must be imported into the central system before you configure users and roles.
 
 Role required: SAP Basis administrator
 
 ## About this task
 
-The Software Asset Management integration requires a dedicated SAP user with separate roles for the central system and each satellite system. Central system roles control background job scheduling and service access. Satellite system roles control RFC execution and table display access.
+The Software Asset Management integration requires a dedicated SAP user with separate roles for the central system and each satellite system. Central system roles control background job scheduling and service access. Satellite system roles control Remote Function Call \(RFC\) execution and table display access.
 
 ## Procedure
 
@@ -37,7 +39,7 @@ The Software Asset Management integration requires a dedicated SAP user with sep
 
     1.  Navigate to transaction code **PFCG**.
 
-    2.  On the Role Maintenance page, enter a role name in the **Role** field.
+    2.  On the **Role Maintenance** page, enter a role name in the **Role** field.
 
         For example, `Z_SNOW_CTR`.
 
@@ -67,7 +69,7 @@ The Software Asset Management integration requires a dedicated SAP user with sep
 
     1.  Navigate to transaction code **PFCG**.
 
-    2.  On the Role Maintenance page, enter a role name in the **Role** field.
+    2.  On the **Role Maintenance** page, enter a role name in the **Role** field.
 
         For example, `Z_SNOW_CLT`.
 
@@ -174,12 +176,12 @@ Table Name
     |S\_TABU\_DIS|Controls table access to users.|
     |S\_TABU\_NAM|Provides authorizations for tables based on the table name instead of the table authorization group.|
     |S\_TOOLS\_EX|Monitors tool performance.|
-    |S\_USR\_GRP|Performs user maintenance for several transactions.|
+    |S\_USER\_GRP|Performs user maintenance for several transactions.|
 
 
 ## What to do next
 
-If you're integrating with SAP S/4HANA Cloud, Private Edition, then upload the license ruleset file to your SAP system to enable Full Usage Equivalent \(FUE\) user classification. For more information, see [Upload the license ruleset for SAP S/4HANA Private Cloud](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/upload-license-ruleset-sap-private-cloud.md). In case of on-premises integration, select the Remote Function Call \(RFC\) connections that the SAP ABAP program uses to import data from your SAP clients. For more information, see [Select SAP clients to import data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/select-sap-clients-import.md).
+If you're integrating with SAP S/4HANA Cloud, Private Edition, then upload the license ruleset file to your SAP system to enable Full Usage Equivalent \(FUE\) user classification. For more information, see [Upload the license ruleset for SAP S/4HANA Cloud, Private Edition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/upload-license-ruleset-sap-private-cloud.md). In case of on-premises integration, select the Remote Function Call \(RFC\) connections that the SAP ABAP program uses to import data from your SAP clients. For more information, see [Select SAP clients to import data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/select-sap-clients-import.md).
 
-**Parent Topic:**[Set up SAP integration to establish a connection with SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setup-sap-integration.md)
+**Parent Topic:**[SAP integration setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setup-sap-integration.md)
 

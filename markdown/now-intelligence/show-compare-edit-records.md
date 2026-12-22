@@ -7,7 +7,16 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [records, KPI details, record comparison, record creation, record editing, KPI details, quick view, record update, record comparison, compared periods, periods, breakdowns, record list actions, KPI details, record export, record list refresh]
 breadcrumb: [Examining indicators, KPI Details, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Show, compare, create, and edit records in KPI Details

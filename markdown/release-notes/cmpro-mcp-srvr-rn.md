@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [parallel signing order, parallel signature, signing order, sequential order, Wet/Offline signature, Signatories tab, Contract Workspace, DocuSign, AdobeSign]
-breadcrumb: [Contract Management Pro release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Contract Management Pro release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # Contract Management Pro MCP Server release notes
@@ -24,7 +24,7 @@ The Contract Management Pro MCP Server connects external AI tools to Contract Ma
 
 See [Contract Management Pro MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/cmpro-negotiation-mcp.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 ## Activation and other requirements
 

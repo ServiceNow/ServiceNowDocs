@@ -8,8 +8,10 @@ product: Workplace Central
 classification: workplace-central
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Reference, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Excel column lengths for move projects
@@ -65,4 +67,10 @@ The Excel columns must be within the specified length to create a move project.
 [Neighborhood User Assignment Rule form]()
 
 [User Workplace Profile form]()
+
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
+[Resolving custom variant issues in Workplace Central]()
 

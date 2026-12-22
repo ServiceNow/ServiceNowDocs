@@ -183,3 +183,5 @@ At most four faces are preloaded per theme, in declaration order. A preloaded fa
 
 The `fonts` field registers font faces but doesn't select a family for components. During theme generation, valid faces become one `theme-font-faces` style block in the document head. This block registers each family once for the page rather than duplicating `@font-face` rules in every shadow root.
 
+**Parent Topic:**[Theming with Lux](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/theming.md)
+

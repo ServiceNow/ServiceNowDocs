@@ -7,9 +7,11 @@ release: brazil
 product: On-Call Scheduling
 classification: on-call-scheduling
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 5
+last_updated: "2026-12-11"
+reading_time_minutes: 6
 breadcrumb: [Reference for on-call scheduling, On-Call Scheduling, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # System properties for On-Call Scheduling
@@ -19,6 +21,8 @@ The property settings configure On-Call Scheduling operations.
 ## Setting properties from the UI
 
 You can set most property values from the On-Call Properties page at **On-Call Scheduling** &gt; **Administration** &gt; **On-Call Properties**.
+
+You can update the system properties if you have the On-call administrator \[sn\_on\_call\_admin\] role.
 
 <table id="table_yrn_sy2_q5"><thead><tr><th>
 
@@ -335,6 +339,24 @@ com.snc.on\_call\_rotation.new\_trigger\_engine
 </td><td>
 
 If true, a new on-call trigger engine is activated which enables on-call subflows get triggered via flow runner queue. As the on-call subflows are marked as high priority they get processed faster via flow runner queue compared to the traditional event queue especially when multiple events are triggered at the same time and are in the process queue.
+
+</td></tr><tr><td>
+
+com.snc.on\_call\_rotation.trigger\_rule.safe\_event\_dispatch
+
+</td><td>
+
+Determines when the instance processes the trigger rules. Processing of the trigger rule starts based on the value set here.-   If true \(default\), the instance processes the trigger rule after it saves the record to the database.
+
+**Note:** When the value is true, escalations may still fail if a business rule disables engines for the record — for example, by calling setUseEngines\(false\). For the impacted configurations and resolution options, see the [Impact of setUseEngines\(false\) on On-Call Trigger Rule Escalations and Their Resolution After Record Save \[KB3235156\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3235156) article in the Now Support Knowledge Base.
+
+-   If false, the instance may process the trigger rule before saving the record to the database, which can cause on-call notifications to fail intermittently.
+
+Default value: true
+
+This property is available starting with Brazil Patch 4.
+
+Location: System Property \[sys\_properties\] table
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Reference for on-call scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/on-call-scheduling/reference-for-on-call-scheduling.md)

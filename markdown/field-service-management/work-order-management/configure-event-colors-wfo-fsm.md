@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [event color, event indicator, border color, background color]
 breadcrumb: [Embedded breaks and lunches, Work order tasks, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure event colors

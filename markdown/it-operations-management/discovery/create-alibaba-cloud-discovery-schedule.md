@@ -7,9 +7,11 @@ release: brazil
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Discovery for Alibaba Cloud, Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a Discovery schedule for Alibaba Cloud
@@ -39,15 +41,15 @@ Role required: discovery\_admin
     -   **Specific MID Cluster**: A MID Server cluster that you choose from the **MID Cluster** drop-down list.
 6.  Either create a new account or select an existing one.
 
-<table id="choicetable_wm3_pvr_ghc"><thead><tr><th align="left" id="d473409e173">
+<table id="choicetable_wm3_pvr_ghc"><thead><tr><th align="left" id="d487915e175">
 
 Existing or new account
 
-</th><th align="left" id="d473409e176">
+</th><th align="left" id="d487915e178">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d473409e182">
+</th></tr></thead><tbody><tr><td id="d487915e184">
 
 **Add account**
 
@@ -65,7 +67,7 @@ For more information, see [Create Alibaba Cloud API Credentials](https://raw.git
 5.  Enter the URL of a datacenter in the **Datacenter URL** field.
 
 
-</td></tr><tr><td id="d473409e253">
+</td></tr><tr><td id="d487915e255">
 
 **Select Account**
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure SLA definitions
@@ -73,6 +75,7 @@ Financial Services Card Operations
 -   Credit Card Task \[sn\_bom\_credit\_card\_task\]
 -   Card Disputes Task \[sn\_bom\_credit\_card\_disputes\_task\]
 -   Card Disputes Service Case \[sn\_bom\_credit\_card\_disputes\_service\]
+-   Document Verification \[sn\_doc\_processor\_verification\_task\]
 
 
 </td></tr><tr><td>
@@ -83,7 +86,6 @@ Financial Services Business Loan Operations
 
 -   Loan Service Case \[sn\_bom\_loan\_b2b\_service\]
 -   Loan Task \[sn\_bom\_loan\_b2b\_task\]
--   Credit Service Case \[sn\_bom\_credit\_asmt\_loan\_b2b\_service\]
 
 
 </td></tr><tr><td>
@@ -94,7 +96,6 @@ Financial Services Personal Loan Operations
 
 -   Loan Service Case \[sn\_bom\_loan\_service\]
 -   Loan Task \[sn\_bom\_loan\_task\]
--   Credit Service Case \[sn\_bom\_credit\_asmt\_loan\_service\]
 
 
 </td></tr><tr><td>
@@ -159,7 +160,6 @@ Intelligent Servicing for Fraud
 
 -   Fraud Case \[sn\_bom\_fraud\_case\]
 -   Fraud Task \[sn\_bom\_fraud\_task\]
--   Fraud Transaction \[sn\_bom\_fraud\_transaction\]
 
 
 </td></tr><tr><td>

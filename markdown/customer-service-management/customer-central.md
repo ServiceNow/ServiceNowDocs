@@ -6,15 +6,19 @@ canonical_url: https://www.servicenow.com/docs/r/customer-service-management/cus
 release: brazil
 topic_type: concept
 last_updated: "2026-11-12"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer Central
 
 Customer Central provides customer service agents with all the information about the customer in one central place. It enables them to quickly zoom in on the customer issues and provide efficient and supportive service to their customers.
 
-Customer service agents or location agents can view customer central on the interaction, case, account, contact, or consumer records in CRM Workspace in the form of two views: Customer Information and Customer History.
+Customer service agents or location agents can view customer central on the interaction, case, account, contact, or consumer records in CRM Workspace in the form of two views: Customer Information and Customer History. Customer Central isn't available on incident or request records.
+
+To view a customer's contact information from an incident or request, select the information icon next to the **Caller** field \(incident\) or **Requested for** field \(request\), and then select **Open record**. The contact record opens in a new tab, showing the customer's contact details and the Customer Information and Customer History views.
 
 Starting with the Yokohama release, the [Customer History component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/customer-central.md) displays customer activity information on some record pages in CRM Workspace.
 

@@ -1,6 +1,6 @@
 ---
 title: Exploring AI Gateway
-description: Learn how AI Gateway governs connections between AI agents and MCP servers, where you manage it, and how an MCP server is approved for agent traffic.
+description: Learn how AI Gateway in Super Intelligence Control Tower governs connections between AI agents and MCP servers, where you manage it, and how an MCP server is approved for agent traffic.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-exploring.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-22"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, explore, AI Gateway, MCP server]
 breadcrumb: [AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Exploring AI Gateway
 
-Learn how AI Gateway governs connections between AI agents and MCP servers, where you manage it, and how an MCP server is approved for agent traffic.
+Learn how AI Gateway in Super Intelligence Control Tower governs connections between AI agents and MCP servers, where you manage it, and how an MCP server is approved for agent traffic.
 
 ## AI Gateway overview
 

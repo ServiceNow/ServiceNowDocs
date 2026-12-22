@@ -7,10 +7,12 @@ release: brazil
 product: Agent Client Collector
 classification: agent-client-collector
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 keywords: [license key discovery, parser script, file-based discovery, configuration]
 breadcrumb: [Discovering a license key in a file-based discovery framework, ACC File-Based Discovery, ACC deployment - endpoints, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure a license key discovery rule and write a parser script

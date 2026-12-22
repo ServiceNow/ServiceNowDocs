@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Create a catalog request to reclaim assets, Using Software Asset Workspace, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Close an asset reclamation request
@@ -52,13 +54,17 @@ Role required: sam\_user or asset.
 
     If the asset that was updated has software install records, then a software asset reclamation line task titled **Remove software installs** is created. All the software install records on that Asset \(CI\) are removed, and the task is marked as **Closed complete**.
 
+    **Note:** This task removes the software installation records associated with the configuration item \(CI\) in ServiceNow. It does not uninstall software from the device.
+
     Once all the device reclamation tasks are complete and if a user reclamation line item is not created, then the status of the catalog request changes to **Complete**. However, if a user reclamation task is created, then you need to take care of the following steps to complete and close the user reclamation line item.
 
     **Note:** A user reclamation task is created if the **Employee Separation** check box was selected in the Reclaim Asset form.
 
-    A user reclamation workflow is initiated once the reclaimed date mentioned in the Asset Reclamation Request form has lapsed. A user license allocation task titled **Revoke user license allocations** is automatically created to remove all user license allocations. A few manual tasks are also created that need to be completed.
+    A user reclamation workflow starts after the Reclaim date specified in the asset reclamation request has passed. A user license allocation task titled **Revoke user license allocations** is automatically created to remove all user license allocations. A few manual tasks are also created that need to be completed.
 
 7.  Complete the following manual user reclamation tasks:
+
+    These tasks track the required reclamation activities. Complete the corresponding action in the applicable system, and then close the task in ServiceNow.
 
     -   Revoke SSO access \(if the employee had any SSO provider plugin enabled\)
     -   Revoke Citrix access \(if the employee had the Citrix plugin enabled\)

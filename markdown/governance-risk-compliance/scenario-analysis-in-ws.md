@@ -6,13 +6,17 @@ canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/scen
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 9
+reading_time_minutes: 10
 breadcrumb: [Scenario analysis, Manage, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Conducting a scenario analysis
 
 By performing a scenario analysis, you can determine the risks that might impact your business. You can analyze the impact of the scenarios and events on your business services. You can also track the actions and improvements from the scenario analysis in Operational Resilience Workspace.
+
+**Note:** This topic describes the legacy, form-based scenario analysis flow, which includes plan and analysis approvals. For the advanced scenario analysis with the Playbook experience, see [Scenario analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/scenario-analysis-ov.md).
 
 ## Overview of a scenario analysis
 

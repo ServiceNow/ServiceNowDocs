@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Retail Strategic Portfolio Management Suite, SPM retail, SPM Retail, retail portfolio planning]
 breadcrumb: [Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Retail Strategic Portfolio Management Suite

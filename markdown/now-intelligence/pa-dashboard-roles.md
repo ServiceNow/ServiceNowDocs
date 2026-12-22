@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
+keywords: [dashboard roles, dashboard\_admin, sharing, roles]
 breadcrumb: [Reference, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Platform Analytics dashboard roles

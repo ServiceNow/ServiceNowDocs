@@ -10,13 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Delegated request experience
 
 You can request a catalog item on behalf of another user or multiple users using the Requested For variable.
 
-Delegated request experience comprises of the following entities:
+Delegated request experience comprises the following entities:
 
 -   Requested For variable for a catalog item. For information about this variable, see .
 -   Requested For field on a requested item \(RITM\)
@@ -28,22 +30,22 @@ Delegated request experience comprises of the following entities:
 
 The following configuration options are available:
 
--   Specify who you want to submit the request for using the Requested For variable. You can also map the Requested For variable to a field on the table for record producers.
+-   Specify the user for whom to submit the request using the Requested For variable. You can also map the Requested For variable to a field on the table for record producers.
 -   If required, configure the **Requested For** field on the RITM form. This field automatically stores the value of the Requested For variable.
 -   Allow delegated requests for a catalog item using its **Access Type** field, where you can specify if a request can be submitted for a user who does not have access to the catalog item.
--   Submit a single request for an item on behalf of multiple users in Service Portal
+-   Submit a single request for an item on behalf of multiple users in Service Portal.
 
 **Important:** If two-step checkout is enabled, the delegated request experience is not supported.
 
 ## Request Management
 
-After you submit a catalog item request, the Requested For variable value is copied to the **Requested For** field of the RITM. In case this field is not available on the RITM form, you should configure it.
+After you submit a catalog item request, the Requested For variable value is copied to the **Requested For** field of the RITM. If this field is not available on the RITM form, you should configure it.
 
 **Note:** After you submit a catalog item, the **Requested For** field value is not automatically updated when the Requested For variable is modified, and vice versa.
 
 In Service Portal,
 
--   If RITMs have different Requested For users, the following information is displayed in the order status page.
+-   If RITMs have different Requested For users, the following information is displayed in the Order Status page.
     -   The **Requested For** column to display the RITM's Requested For user.
     -   When the user viewing the Order Status page is not the user who submitted the request, the **Requestor** information to display the request's Requested For user. This is also applicable in Now Mobile, when the user viewing the RITM is not the user who requested it.
 -   If the RITM's Requested For user is different from the request's \(REQ\) Requested For user, My Requests menu displays the RITM records to the user who the RITM is being requested for. If the RITM Requested for is the same as the REQ requested for user, My Requests menu displays REQs.
@@ -65,7 +67,7 @@ A catalog item is included in an order guide based on the Requested For user's a
 -   When the user has no access to the catalog item and its **Access Type** is set as `Restricted`, that item is not included in the order guide.
 -   When the user has no access to the catalog item and its **Access Type** is set as `Delegated`, that item is included in the order guide.
 
-The Requested For variable value from the **Describe Needs** section is always cascaded to the Requested For variable of catalog items in rule bases.
+The Requested For variable value from the **Describe Needs** section is cascaded to the Requested For variable of catalog items in rule bases.
 
 -   The cascading of the Requested For variable value depends just on the variable type, but not the variable name.
 -   The Requested For variable value is cascaded even when the **Cascade Variables** check box is not selected for the order guide.
@@ -96,7 +98,7 @@ After you configure the Requested For variable of a catalog item, the **Also req
 -   Catalog client scripts, catalog UI policies, and g\_form\(\) APIs are not applicable for the **Also request for** field.
 -   The **Also request for** field is displayed only if the Requested For variable is editable. For example, the field is not displayed if the requesting user has no write permissions for the Requested For variable, or if the variable is made read-only via catalog client scripts.
 -   You can add up to a maximum of 50 users in the **Also request for** field.
--   If any of the users does not have access to a catalog item with **Access Level** set as **Restricted**, then the item cannot be added to cart.
+-   If any of the users does not have access to a catalog item with **Access Level** set as **Restricted**, then the item cannot be added to the cart.
 
 ## Request cloning
 
@@ -117,7 +119,7 @@ For information about cloning requests, see .
 
 ## Cart behavior
 
-Using the Requested For variable, you can add multiple catalog items to the cart for different users and submit the cart as one request. When you submit a request for a cart with multiple items, a single request is created with separate RITMs, one for each catalog item. In this case, the **Requested for** field of each RITM inherits the corresponding Requested For variable value.
+Using the Requested For variable, you can add multiple catalog items to the cart for different users and submit the cart as one request. When you submit a request for a cart with multiple items, a single request is created with separate RITMs, one for each catalog item. In this case, the **Requested For** field of each RITM inherits the corresponding Requested For variable value.
 
 When you add multiple items to the cart for different users and submit the request, a single request is created with a separate RITM for each catalog item with the corresponding Requested For user.
 
@@ -158,7 +160,7 @@ No items in the cart have a Requested For variable
 
 </td></tr><tr><td>
 
-Few items in the cart have a Requested for Variable while others do not
+Few items in the cart have a Requested For variable while others do not
 
 </td><td>
 
@@ -186,7 +188,7 @@ You can use parameters in ServiceNow AI Platform and Service Portal to specify t
 **Note:** The Requested For value is set after the catalog form is loaded.
 
 -   **[Configure the default behavior to request items for other users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/config-default-behavior-request-other-user.md)**  
-Define the default behavior when no roles are specified in the **glide.sc.req\_for.roles** property.
+Set whether any user or no user can request items for other users when no roles are specified to allow it.
 
 **Parent Topic:**[Configuring Request Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/configuring-request-management.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a case type, Configure, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create view rule
@@ -18,15 +20,24 @@ Define the view rules for the workspace and default view in the GRC: Compliance 
 
 ## Before you begin
 
-Role required: sn\_compliance\_case\_admin
+Role required: sn\_comp\_case.compliance\_case\_admin
+
+## About this task
+
+When you save a case type, the **View Rules** related list shows the default view rule for compliance cases. The default rule has no conditions, so it applies to all case types. Create a view rule if a case type needs a different form view or a view for specific roles.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Compliance Case Management** &gt; **Case types**.
+1.  Define view rules for case types and request types.
 
-2.  Open a case type from the list.
+    |Option|Action|
+    |------|------|
+    |**For case types**|Navigate to **All** &gt; **Compliance Case Management** &gt; **Case types**.|
+    |**For request types**|Navigate to **All** &gt; **Compliance Case Management** &gt; **Request types**.|
 
-3.  On the case type form, select **View Rules**.
+2.  Open a case or request type from the list.
+
+3.  On the record, select **View Rules**.
 
 4.  Select **New**.
 

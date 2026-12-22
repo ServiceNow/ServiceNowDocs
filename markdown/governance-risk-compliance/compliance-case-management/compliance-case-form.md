@@ -9,7 +9,9 @@ classification: compliance-case-management
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Create compliance case, Report compliance case, Use, Compliance Case Management, Governance, Risk, and Compliance]
+breadcrumb: [Report through Compliance Workspace, Report compliance case, Use, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Compliance Case form

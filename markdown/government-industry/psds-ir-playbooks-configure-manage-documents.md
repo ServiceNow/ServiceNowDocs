@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Information Request Playbook, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the Manage documents activity UI in Information Request Administration
@@ -16,7 +18,7 @@ Configure the Manage Documents activity UI in Information Request Administration
 
 ## Before you begin
 
-This task requires the Document Management \[com.snc.platform\_document\_management\] plugin to be active on your instance. If Document Management \[com.snc.platform\_document\_management\] is not active on your instance, see [Activate a plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_ActivateAPlugin.md) for instructions.
+This task requires the Document Management \[com.snc.platform\_document\_management\] plugin to be active on your instance. If Document Management \[com.snc.platform\_document\_management\] is not active on your instance, see  for instructions.
 
 Role required: admin
 

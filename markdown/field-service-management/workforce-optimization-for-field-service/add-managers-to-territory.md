@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure resources, Territory Planning, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add managers to a territory
@@ -26,14 +28,14 @@ You can add different types of managers to a territory:
 
 -   Primary manager: The primary manager is the permanent managers for a dedicated territory.
 -   Secondary manager: The secondary manager can improve and manage territory when primary manager is not available.
--   Territory manager: The territory manager can access and manage all territories.
+-   Territory manager: The territory manager can access and manage the assigned territories.
 -   Resource manager: The resource manager has restricted access only to manage resources and create child territories in the assigned territory.
 
 To understand the difference between the manager types and their access rights, see [Managing territories and agents from Territory Planning console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-manager-workforce/using-territory-planning-console.md) and [Field Service Territory Planning components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/territory-planning-components-fsm.md).
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Field Service** &gt; **Territories**.
+1.  Navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territory**.
 
 2.  From the territories list, open the territory where you want to assign managers.
 
@@ -59,11 +61,11 @@ Name of the territory.
 
 </td></tr><tr><td>
 
-Membership type
+Manager type
 
 </td><td>
 
-Manager type for the group, either territory manager or resource manager, that sets the access and priority for assignments in a territory.**Note:** You can add a resource manager for only a specified duration.
+Type of manager, either Territory manager or Resource manager, that sets the access and priority for assignments in a territory.**Note:** You can add a resource manager for only a specified duration.
 
 </td></tr><tr><td>
 

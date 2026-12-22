@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-10-01"
 reading_time_minutes: 4
 breadcrumb: [Implement, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install and configure AI Security Exposure Management

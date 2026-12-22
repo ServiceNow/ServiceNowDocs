@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Planning console - Legacy, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Open the project planning console
@@ -24,15 +26,15 @@ Role required: it\_project\_manager
 
 -   Open the planning console using any of the following methods.
 
-<table id="choicetable_tt5_jhn_sdb"><thead><tr><th align="left" id="d308972e70">
+<table id="choicetable_tt5_jhn_sdb"><thead><tr><th align="left" id="d317762e72">
 
 Option
 
-</th><th align="left" id="d308972e73">
+</th><th align="left" id="d317762e75">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d308972e79">
+</th></tr></thead><tbody><tr><td id="d317762e81">
 
 **From project workspace**
 
@@ -42,7 +44,7 @@ Steps
 2.  Select the **Planning** tab.
 
 
-</td></tr><tr><td id="d308972e107">
+</td></tr><tr><td id="d317762e109">
 
 **From a project record**
 
@@ -52,7 +54,7 @@ Steps
 2.  Select the **Planning Console** related link.
 
 
-</td></tr><tr><td id="d308972e131">
+</td></tr><tr><td id="d317762e133">
 
 **From Project Workbench**
 

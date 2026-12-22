@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Use agentic AI in CSM, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer Service Management AI agent collection provide customer 360 insights

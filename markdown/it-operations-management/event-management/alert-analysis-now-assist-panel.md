@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Generative AI for IT Operations Management, Generative AI for ITOM, alert analysis, Now Assist panel]
 breadcrumb: [Responding to and working with alerts in Express List, Express List, Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Launch an alert analysis from the ServiceNow Otto panel
@@ -35,15 +37,15 @@ Role required: evt\_mgmt\_operator
 
 4.  Initiate an alert analysis from the ServiceNow Otto panel using one of the available methods.
 
-<table id="choicetable_jyk_xts_5cc"><thead><tr><th align="left" id="d749895e149">
+<table id="choicetable_jyk_xts_5cc"><thead><tr><th align="left" id="d773871e151">
 
 Launch an alert analysis
 
-</th><th align="left" id="d749895e152">
+</th><th align="left" id="d773871e154">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d749895e158">
+</th></tr></thead><tbody><tr><td id="d773871e160">
 
 **From the list**
 
@@ -59,7 +61,7 @@ The panel displays.
 
 The alert analysis displays in the panel.
 
-</td></tr><tr><td id="d749895e196">
+</td></tr><tr><td id="d773871e198">
 
 **From an alert form**
 

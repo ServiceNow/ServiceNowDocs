@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use, Configuration Compliance, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a change request in Configuration Compliance
@@ -73,15 +77,15 @@ Starting with version 19.0 of Vulnerability Response, you can create change requ
 
     1.  From the list of the **Applies to** field, choose one to continue.
 
-<table id="choicetable_llc_1nk_b4b"><thead><tr><th align="left" id="d445951e247">
+<table id="choicetable_llc_1nk_b4b"><thead><tr><th align="left" id="d463002e251">
 
 Option
 
-</th><th align="left" id="d445951e250">
+</th><th align="left" id="d463002e254">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d445951e256">
+</th></tr></thead><tbody><tr><td id="d463002e260">
 
 **All active test results in this group**
 
@@ -89,7 +93,7 @@ Description
 
 If selected, all active test results from this remediation task with a state other than **Closed** are added automatically to the change request after you click **Create Change**.
 
-</td></tr><tr><td id="d445951e271">
+</td></tr><tr><td id="d463002e275">
 
 **All active test results in this group matching a set of conditions**
 
@@ -109,15 +113,15 @@ State is **Open** and Risk Score is greater than **50**.
 
 6.  From the list for the **Change type** field, choose one to continue.
 
-<table id="choicetable_vkc_zvk_b4b"><thead><tr><th align="left" id="d445951e344">
+<table id="choicetable_vkc_zvk_b4b"><thead><tr><th align="left" id="d463002e348">
 
 Option
 
-</th><th align="left" id="d445951e347">
+</th><th align="left" id="d463002e351">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d445951e353">
+</th></tr></thead><tbody><tr><td id="d463002e357">
 
 **Emergency**
 
@@ -125,7 +129,7 @@ Description
 
 A change to resolve a major incident.
 
-</td></tr><tr><td id="d445951e362">
+</td></tr><tr><td id="d463002e366">
 
 **Normal**
 
@@ -133,7 +137,7 @@ A change to resolve a major incident.
 
 A change type that is used to implement any change to a service that is not a standard or emergency change.
 
-</td></tr><tr><td id="d445951e371">
+</td></tr><tr><td id="d463002e375">
 
 **Standard**
 

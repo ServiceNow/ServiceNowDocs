@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Sales promotion management, Sales promotion, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # My promotions
@@ -21,6 +23,8 @@ Role required: manufacturing operations admin \(sn\_mfg\_cmn.manufacturing\_oper
 ## Procedure
 
 1.  Navigate to **Workspaces** &gt; **CRM Workspace** &gt; **Lists** &gt; **Sales Promotion Management** &gt; **My Promotion**.
+
+    **Note:** In the promotions list, **Max incentive** applies only to promotions with the amount incentive type, and **Max percentage** applies only to promotions with the percentage incentive type. The column that doesn't apply to a promotion shows 0.
 
 2.  Select **New**.
 

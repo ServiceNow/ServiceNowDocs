@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [IBM Watson Assistant, Virtual Agent, chat widget, NLU, Natural Language Understanding]
 breadcrumb: [Integrating IBM Watson Assistant conversations, Integrate VA for NLU with messaging apps, Virtual Agent channel integrations, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Integrating Virtual Agent with IBM Watson Assistant

@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist Security Operations]
 breadcrumb: [Use generative AI skills, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Request generative AI skills
@@ -23,6 +27,10 @@ See [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/Service
 
 Roles required: si\_analyst, si\_manager, or sn\_si.basic
 
+## About this task
+
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
 ## Procedure
 
 1.  Log in to an instance where the ServiceNow Otto for Security Incident Response \(SIR\) application is installed.
@@ -33,15 +41,15 @@ Roles required: si\_analyst, si\_manager, or sn\_si.basic
 
 4.  Select the ServiceNow Otto icon \(\[Omitted image "icon-ai-sparkle.png"\] Alt text: AI Sparkle icon.\) icon.
 
-<table id="choicetable_wp5_pvr_1cc"><thead><tr><th align="left" id="d314897e137">
+<table id="choicetable_wp5_pvr_1cc"><thead><tr><th align="left" id="d324912e150">
 
 Option
 
-</th><th align="left" id="d314897e140">
+</th><th align="left" id="d324912e153">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d314897e146">
+</th></tr></thead><tbody><tr><td id="d324912e159">
 
 **Generate resolution notes**
 
@@ -57,7 +65,7 @@ In the panel, select **Generate resolution notes**.
 
  See [Generate closure notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/generate-closure-notes-si-now-assist-sec-incident.md) for more information.
 
-</td></tr><tr><td id="d314897e180">
+</td></tr><tr><td id="d324912e193">
 
 **Summarize a security incident**
 
@@ -71,7 +79,7 @@ In the panel, select **Summarize a record**.
 
  See [Summarize a security incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/summarize-security-incident-now-assist-sec-incident.md) for more information.
 
-</td></tr><tr><td id="d314897e211">
+</td></tr><tr><td id="d324912e224">
 
 **Generate correlation insights**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Event rules, Processing Events, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create or edit an event rule
@@ -54,7 +56,7 @@ You can refresh an existing event rule with new event data. For more information
 
 1.  Navigate to **All** &gt; **Event Management** &gt; **Rules** &gt; **Event Rules** and take one of the following actions.
 
-<table id="choicetable_u5d_w1m_zt"><tbody><tr><td id="d654110e198">
+<table id="choicetable_u5d_w1m_zt"><tbody><tr><td id="d674978e200">
 
 **Create an event rule from an existing event**
 
@@ -68,7 +70,7 @@ You can refresh an existing event rule with new event data. For more information
 
 The event fields are copied to the Event Field Rules section of the rule.
 
-</td></tr><tr><td id="d654110e226">
+</td></tr><tr><td id="d674978e228">
 
 **Edit an existing event rule**
 
@@ -81,7 +83,7 @@ Rule cannot be viewed in the
           event rule designer. To modify the rule click 'Save and Upgrade'.
 ```
 
-</td></tr><tr><td id="d654110e250">
+</td></tr><tr><td id="d674978e252">
 
 **Create an event rule**
 
@@ -149,7 +151,7 @@ When the rules are running – first the global rules run and then the rules tha
 </td></tr></tbody>
 </table>4.  Define the event rule using these Event Rule Designer features.
 
-<table id="choicetable_n2q_nks_sy"><tbody><tr><td id="d654110e380">
+<table id="choicetable_n2q_nks_sy"><tbody><tr><td id="d674978e382">
 
 **Event Filter**
 
@@ -157,7 +159,7 @@ When the rules are running – first the global rules run and then the rules tha
 
 Define a filter to restrict to which events the event rule must apply. See [Filter the events that an event rule applies to](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/t_EMCreateFilter.md).
 
-</td></tr><tr><td id="d654110e396">
+</td></tr><tr><td id="d674978e398">
 
 **Transform and compose alert output**
 
@@ -165,7 +167,7 @@ Define a filter to restrict to which events the event rule must apply. See [Filt
 
 Configure the customization of alert content. See [Configure an event rule to customize alert content](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/t_EMComposeOuput.md).
 
-</td></tr><tr><td id="d654110e415">
+</td></tr><tr><td id="d674978e417">
 
 **Threshold**
 
@@ -173,7 +175,7 @@ Configure the customization of alert content. See [Configure an event rule to cu
 
 Create or close alerts according to the specified threshold. See [Set a threshold to suppress alert generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/t_EMISetThresholdEvent.md).
 
-</td></tr><tr><td id="d654110e434">
+</td></tr><tr><td id="d674978e436">
 
 **Binding**
 
@@ -190,7 +192,7 @@ Configure event rules to automatically bind alerts to CI information from the CM
 **Related topics**  
 
 
-[bundle-platadm.c_PatternMatching]
+[Pattern matching](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_PatternMatching.md)
 
 [Use event input information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/event-input-information.md)
 

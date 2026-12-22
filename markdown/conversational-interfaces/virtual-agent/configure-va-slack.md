@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Virtual Agent, integration, Manage, Slack, Conversational Integration, branding, bot-specific]
 breadcrumb: [Integrate Virtual Agent with Slack, Slack, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Manage the Virtual Agent integration with Slack

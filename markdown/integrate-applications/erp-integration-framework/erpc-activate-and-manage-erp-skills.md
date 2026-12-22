@@ -1,21 +1,23 @@
 ---
-title: View and deactivate ERP skills
-description: View the ERP data discovery and ERP data query skills in Otto admin, and deactivate a skill if necessary.
+title: Activate ERP skills
+description: Activate the ERP data discovery and ERP data query skills in Otto admin so that users can use them, and deactivate a skill if necessary.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.html
 release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: task
-last_updated: "2026-11-03"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 keywords: [erp, zero, copy, connector, ai, otto, skill, activate, deactivate, data discovery, data query]
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
-# View and deactivate ERP skills
+# Activate ERP skills
 
-View the ERP data discovery and ERP data query skills in Otto admin, and deactivate a skill if necessary.
+Activate the ERP data discovery and ERP data query skills in Otto admin so that users can use them, and deactivate a skill if necessary.
 
 ## Before you begin
 
@@ -30,18 +32,28 @@ The ServiceNow Otto for Zero Copy Connector plugin includes the following skills
 -   [ERP data discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-query-sap-data-with-erp-data-discovery.md)
 -   [ERP data query](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-identify-sap-objects-with-erp-data-query.md)
 
-**Important:** Some generative AI skills, AI agents, and agentic workflows are turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+Both skills are inactive by default. Activate each skill that you want users to use.
 
 For more information about managing skills, see [Overview tab in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-now-assist.md).
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Otto admin** &gt; **Skills** and select **Other**.
+1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Skills** &gt; **Data and Analytics** &gt; **Analytics**.
 
     The ERP data discovery and ERP data query skills appear in the list.
 
-2.  To deactivate a skill, select the options icon next to the **Last modified** column and select **Deactivate skill**.
+2.  To activate a skill, select **Turn on**.
 
+    Repeat this step for each skill that you want users to use.
+
+3.  To deactivate a skill, select the options icon and select **Deactivate**.
+
+    \[Omitted image "erpc-deactivate-ai-skill.png"\] Alt text: Select the options and then select deactivate.
+
+
+## What to do next
+
+Configure the skills by following the steps in [Prepare ServiceNow Otto for agentic workflows and AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prepare-otto-for-erp-agentic-workflows.md).
 
 **Parent Topic:**[Configuring Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erp-integration-configuration-overview.md)
 

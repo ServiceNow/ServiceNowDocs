@@ -1,6 +1,6 @@
 ---
 title: Create a catalog request in Agent Workspace
-description: You can create a catalog request in Agent Workspace to join the Service Catalog flow from a different flow. For example, from an incident flow, you can create a request, and associate the request with the incident. It helps you in tracking the requests associated with an incident and vice versa.
+description: Create a catalog request in Agent Workspace from another flow, such as an incident, and associate it with the incident to track related requests.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/create-request-workspace.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using Request Management, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a catalog request in Agent Workspace
 
-You can create a catalog request in Agent Workspace to join the Service Catalog flow from a different flow. For example, from an incident flow, you can create a request, and associate the request with the incident. It helps you in tracking the requests associated with an incident and vice versa.
+Create a catalog request in Agent Workspace from another flow, such as an incident, and associate it with the incident to track related requests.
 
 ## Before you begin
 
@@ -63,15 +65,15 @@ You can create a catalog request in Agent Workspace to join the Service Catalog 
 
 1.  Initiate a catalog request using any of the following options.
 
-<table id="choicetable_khj_fll_zdb"><thead><tr><th align="left" id="d368619e123">
+<table id="choicetable_khj_fll_zdb"><thead><tr><th align="left" id="d208529e130">
 
 Option
 
-</th><th align="left" id="d368619e126">
+</th><th align="left" id="d208529e133">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d368619e132">
+</th></tr></thead><tbody><tr><td id="d208529e139">
 
 **From an incident using the Create Request UI action**
 
@@ -79,23 +81,23 @@ Steps
 
 1.  From the List panel, select an open incident.
 2.  In the **Details** tab, from the **More UI Actions** menu, select **Create Request**. The Service Catalog categories page is displayed with available categories.
-3.  Navigate to a catalog item, order guide, or record producer that you want to order.
+3.  Navigate to a catalog item, order guide, or record producer that you need to order.
 
 **Note:** You can only order items from the catalogs that are accessible.
 
-</td></tr><tr><td id="d368619e164">
+</td></tr><tr><td id="d208529e171">
 
 **From an incident using Agent Assist**
 
 </td><td>
 
 1.  From the List panel, select an open incident.
-2.  In the **Details** tab, click the **Toggle Sidebar**.
-3.  From **Agent Assist** in the contextual sidebar, search for the catalog item, order guide, or record producer that you want to request.
-4.  Click **Order**.
+2.  In the **Details** tab, select the **Toggle Sidebar**.
+3.  From **Agent Assist** in the contextual sidebar, search for the catalog item, order guide, or record producer that you need to request.
+4.  Select **Order**.
 
 
-</td></tr><tr><td id="d368619e200">
+</td></tr><tr><td id="d208529e207">
 
 **From an interaction record**
 
@@ -103,12 +105,12 @@ Steps
 
 1.  Select **Add New** &gt; **Interaction**.
 2.  From the **More UI Actions** menu, select **Create Request**. The Service Catalog categories page is displayed with available categories.
-3.  Navigate to a catalog item or order guide that you want to order.
+3.  Navigate to a catalog item or order guide that you need to order.
 
 **Note:** You can only order items from the catalogs that are accessible.
 
 </td></tr></tbody>
-</table>2.  Click **Order Now**.
+</table>2.  Select **Order Now**.
 
     The Order Confirmation window is displayed.
 
@@ -118,13 +120,13 @@ Steps
     -   If the request was started from an interaction, the value is set to the person with whom the interaction is happening.
 3.  Specify the **Delivery Information** and **Special instructions**.
 
-4.  Click **Checkout**.
+4.  Select **Checkout**.
 
     The request is created and associated with the parent incident.
 
-5.  Click **Close**.
+5.  Select **Close**.
 
-6.  To view the created request, click **View Details**.
+6.  To view the created request, select **View Details**.
 
 
 **Parent Topic:**[Using Request Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/using-request-management.md)

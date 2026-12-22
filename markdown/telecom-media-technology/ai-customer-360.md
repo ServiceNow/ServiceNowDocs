@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/telecom-media-technology/ai-cus
 release: brazil
 topic_type: concept
 last_updated: "2026-10-05"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Explore, Telecommunications Customer 360, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
@@ -29,5 +29,10 @@ Within Telecommunications Customer 360, ServiceNow Otto capabilities fall into t
 
 Most skills and workflows are available directly on the relevant record page, and can also be started conversationally from the ServiceNow Otto panel. For more information about the panel, see [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-panel-overview.md). To activate the panel, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-now-assist-panel.md).
 
-Most skills are inactive by default. Activate a skill in the AI Admin Hub using the general procedure in [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md), selecting the **TMT** workflow group, or clone and edit a skill's prompt directly in AI Skill Kit; see [Clone and edit a ServiceNow skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/clone-and-edit-servicenow-skill.md). For the specific tables and fields these skills rely on, see [Skill inputs for ServiceNow Otto for Telecommunications Customer 360](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/skill-inputs-c360.md). To configure an agentic workflow, see [Configure agentic workflows for Telecommunications Customer 360](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/configure-agentic-workflows-C360.md).
+Skills, agentic workflows, and AI agents are inactive by default. You can activate AI skills in AI Admin Hub, and activate AI agents and agentic workflows in AI Agent Studio. Activate AI skills using [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md), selecting the **TMT** workflow group, or clone and edit a skill's prompt directly in AI Skill Kit; see [Clone and edit a ServiceNow skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/clone-and-edit-servicenow-skill.md). For the specific tables and fields these skills rely on, see [Skill inputs for ServiceNow Otto for Telecommunications Customer 360](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/skill-inputs-c360.md). To configure an agentic workflow, see [Configure agentic workflows for Telecommunications Customer 360](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/configure-agentic-workflows-C360.md).
+
+**Related topics**  
+
+
+[Configure ServiceNow Otto for TMT](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/configure-servicenow-otto-c360.md)
 

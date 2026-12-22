@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [log viewer, alert analysis, anomaly detection, log data, anomaly frequency, mean time to repair, configuration errors, service impact, log anomalies, alert investigation]
 breadcrumb: [Review alert-related logs on the Log Viewer, Analyzing and resolving alerts, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View log data for an alert in Health Log Analytics

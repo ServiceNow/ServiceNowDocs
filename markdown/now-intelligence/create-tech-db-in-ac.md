@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-keywords: [Create an advanced dashboard, Create a dashboard in UI Builder]
+keywords: [advanced dashboard creation, UI Builder dashboard creation]
 breadcrumb: [Technical dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a technical dashboard in UI Builder

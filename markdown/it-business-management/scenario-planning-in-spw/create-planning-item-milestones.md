@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace, roadmap]
 breadcrumb: [Plan roadmaps, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add milestones for roadmap items
@@ -37,15 +39,15 @@ However, any existing milestones of the project are visible on the roadmap if yo
 
 1.  Navigate to **Workspaces** &gt; **Strategic Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d269056e141">
+<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d276362e143">
 
 Roadmap type
 
-</th><th align="left" id="d269056e144">
+</th><th align="left" id="d276362e146">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d269056e150">
+</th></tr></thead><tbody><tr><td id="d276362e152">
 
 **Portfolio plan roadmap**
 
@@ -55,7 +57,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d269056e171">
+</td></tr><tr><td id="d276362e173">
 
 **Free-form roadmap**
 
@@ -79,6 +81,8 @@ From the Free-form Roadmaps tab, select a roadmap.
 5.  On the form, fill in the fields.
 
     For field information, see [Planning item milestone form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/scenario-planning-in-spw/planning-item-milestone-form.md).
+
+    **Note:** The due date must fall within the approved start and end dates of the planning item. Otherwise, the milestone moves to an error state.
 
 6.  Select **Save**.
 

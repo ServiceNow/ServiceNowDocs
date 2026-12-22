@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Scheduled jobs installed with Enterprise Architecture Workspace
@@ -46,10 +48,16 @@ Syncs the names of Technology Reference Model \(TRM\) products of type Software 
 
 Populates the TCO score range field on existing Indicator Score \[apm\_app\_indicator\_score\] records. Run this job on upgraded instances so the **Business applications by TCO score** widget on the **Portfolio TCO** dashboard displays TCO score bands instead of **\(empty\)**. The job is inactive by default and must be run on demand.
 
-</td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-reference.md)
+</td></tr><tr><td>
 
-**Related topics**  
+**Update Capability Hierarchies In Grid**
+
+</td><td>
+
+Updates business capabilities hierarchy in the Business Portfolio page. A hierarchy ID is assigned to the newly created capability.
+
+</td></tr></tbody>
+</table>**Related topics**  
 
 
 [Install Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/install-ea-workspace.md)

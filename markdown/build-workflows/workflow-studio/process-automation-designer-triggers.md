@@ -1,5 +1,5 @@
 ---
-title: Triggers
+title: Defining triggers
 description: Triggers specify when to start running your playbook.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/build-workflows/workflow-studio/process-automation-designer-triggers.html
@@ -9,10 +9,12 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Design playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# Triggers
+# Defining triggers
 
 Triggers specify when to start running your playbook.
 
@@ -112,5 +114,5 @@ Create a scheduled trigger that starts your playbook at the required time and in
 -   **[Configure an on-demand trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/configure-on-demand-trigger.md)**  
 Configure an on-demand launcher so that users can start a playbook when they decide the work begins, instead of waiting for a record change or a schedule.
 
-**Parent Topic:**[Understanding the playbook components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-building-blocks.md)
+**Parent Topic:**[Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/building-a-process.md)
 

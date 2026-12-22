@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring Field Service Capacity and Reservations Management
@@ -43,9 +45,13 @@ The steps for configuring Field Service Capacity and Reservations Management are
 
 7.  [Create a capacity assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/assign-work-based-on-the-defined-capacity-.md)
 
-    Create the assignment of work based on the selected source, such as agent schedules, tasks, or hours.
+    Create the assignment of work based on the selected source, such as aggregated agent schedules, tasks, or hours.
 
-8.  [Create a capacity assignment override](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/override-capacity-assignment.md)
+8.  [Associate technicians with demand channels](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/map-resource-demand-channel.md)
+
+    Associate technicians in a territory with demand channels to appropriately assign tasks to the technicians.
+
+9.  [Create a capacity assignment override](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/override-capacity-assignment.md)
 
     Change the default capacity assignment rules for any change in plan within a capacity definition. You can update the capacity assignments for the existing capacity definition rule at different time intervals and for different capacity buckets rather than creating a new capacity definition.
 
@@ -58,4 +64,8 @@ The steps for configuring Field Service Capacity and Reservations Management are
 [Field Service Capacity and Reservations Management components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-management-components.md)
 
 [Field Service Territory Capacity Analytics dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-dashboard.md)
+
+[Capacity and reservations management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-management.md)
+
+[Example workflow for task assignment using capacity reservations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/example-for-capacity-and-reservations-management.md)
 

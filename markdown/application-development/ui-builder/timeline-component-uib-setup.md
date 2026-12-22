@@ -1,6 +1,6 @@
 ---
 title: Timeline component setup
-description: Timeline shows different activities in chronological order spread over a set time range. In a case record, agents can see a time line view of case activity. In CMDB, you can see different events that occur for a configuration item over a period of time.Configure the appearance and time range of your Timeline with these properties.Select event handlers to configure the action \(event\) provided with the Timeline component.
+description: shows different activities in chronological order spread over a set time range. In a case record, agents can see a time line view of case activity. In CMDB, you can see different events that occur for a configuration item over a period of time.Configure the appearance and time range of your with these properties.Select event handlers to configure the action \(event\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/timeline-component-uib-setup.html
 release: brazil
@@ -8,49 +8,46 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 5
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Timeline component setup
 
-Timeline shows different activities in chronological order spread over a set time range. In a case record, agents can see a time line view of case activity. In CMDB, you can see different events that occur for a configuration item over a period of time.
+ shows different activities in chronological order spread over a set time range. In a case record, agents can see a time line view of case activity. In CMDB, you can see different events that occur for a configuration item over a period of time.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for Timeline that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "timeline-content-tree.png"\] Alt text: Shows the timeline component in the UI Builder content tree
+    \[Omitted image "image.timeline-content-tree"\] Alt text: Shows the timeline component in the UI Builder content tree
 
-2.  Select the Timeline component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component on the page.
     -   Select the label you created for your component in the content tree.
     The configuration options appear in the panel on the right.
 
-    \[Omitted image "timeline-properties.png"\] Alt text: Shows a portion of the configurable properties for the timeline component in the config tab
+    \[Omitted image "image.timeline-properties"\] Alt text: Shows a portion of the configurable properties for the timeline component in the config tab
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## Timeline component properties
 
-Configure the appearance and time range of your Timeline with these properties.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the appearance and time range of your  with these properties.
 
 ### Properties
 
@@ -399,17 +396,15 @@ Shows a loading state indication.Default: **false**
 </td></tr></tbody>
 </table>## Timeline component events
 
-Select event handlers to configure the action \(event\) provided with the Timeline component.
+Select event handlers to configure the action \(event\) provided with the  component.
 
-The Events tab shows the events used by the Timeline component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Timeline actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
-
-\[Omitted image "timeliine-component-events.png"\] Alt text: Shows the events available for the timeline component
+\[Omitted image "image.timeliine-component-events"\] Alt text: Shows the events available for the timeline component
 
 ### Event descriptions
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Send data from SIR Workspace to TISC, TISC integration within SIR Workspace, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Send Observables to TISC
@@ -60,7 +64,7 @@ Enable the `sn_ti.automatic_push_observable_to_tisc` system property to automati
 
         ```
         Following observables are successfully pushed to TISC. 
-        It may take sometime to reflect in TISC context tab. 
+        It may take some time to reflect in TISC context tab. 
         0.0.0.0
         ```
 

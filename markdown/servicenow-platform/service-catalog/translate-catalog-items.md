@@ -25,9 +25,7 @@ You can request translation for a single or multiple items from a catalog item l
 -   When you translate a catalog item from a form or list, the corresponding variables, variable sets, catalog client scripts and catalog UI polices associated with the catalog item also get translated.
 -   You can create catalog items only in the primary language. If you change the language and edit a catalog item using catalog builder, the corresponding content of the catalog item does not get translated.
 
-You can monitor the overall localization health of the Service Catalog items from the [Localization Insights dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-insights-dashboard.md). The dashboard provides the localization health of the system with reports that are generated from the localization insights records as per the scheduled jobs.
-
-Watch this six-minute video to learn more about the process of localizing catalog items.
+You can monitor the overall localization health of the Service Catalog items from the [Localization Insights dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-insights-dashboard.md). The dashboard provides the localization health of the system with reports that are generated from the localization insights records according to the scheduled jobs.
 
 **Parent Topic:**[Service Catalog items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/c_IntroductionToCatalogItems.md)
 

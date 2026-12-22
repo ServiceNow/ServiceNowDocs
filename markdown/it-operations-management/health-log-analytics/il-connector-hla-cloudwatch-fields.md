@@ -11,6 +11,8 @@ last_updated: "2026-11-11"
 reading_time_minutes: 5
 keywords: [CloudWatch, data input, integration, configuration, field, description, ServiceNow, Health Log Analytics, HLA]
 breadcrumb: [Integration configuration fields, Health Log Analytics reference, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Amazon CloudWatch integration configuration fields

@@ -1,6 +1,6 @@
 ---
 title: Troubleshoot import set performance
-description: Review these performance issues to troubleshoot and improve the performance of your import set jobs.Running business rules during transform may cause the transform to take longer than expected, or cause the instance to slow down.Using multiple GlideRecord queries or large loops may slow down transform scripts.Repeatedly importing data that has not changed leads to many skipped rows.Coalescing on non-indexed fields with a large amount of data may cause transforms to slow down.Running imports simultaneously may cause excessive load on the database.Failing to clean import set tables may lead to those tables becoming cluttered and slow.Changing the table schema, such as by importing a new column locks the import set table.Importing a very large data set takes longer than importing multiple smaller data sets.Importing a high volume of data with many references to resolve might take longer than expected or cause the database to slow down.
+description: Review these performance issues to troubleshoot and improve the performance of your import set jobs.Running business rules during transform may cause the transform to take longer than expected, or cause the instance to slow down.Using multiple GlideRecord queries or large loops may slow down transform scripts.Repeatedly importing data that has not changed leads to many skipped rows.Coalescing on non-indexed fields with a large amount of data may cause transforms to slow down.Running imports simultaneously may cause excessive load on the database.Failing to clean import set tables may lead to those tables becoming cluttered and slow.Changing the table schema, such as by importing a new column locks the import set table.Importing a very large data set takes longer than importing multiple smaller data sets.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/system-import-sets/c\_TroubleshootImportSetPerformance.html
 release: brazil
@@ -8,8 +8,26 @@ product: System Import Sets
 classification: system-import-sets
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 6
 breadcrumb: [Import sets, Imports, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Troubleshoot import set performance
@@ -101,25 +119,4 @@ Becomes an issue: When very large data sets are imported in a single job.
 Symptoms: The import job takes a long time to complete.
 
 How to avoid this: Break a very large data set into multiple, smaller jobs for faster results. Consider import sets under 100,000 records as a guideline. For example, importing 10 sets of 100,000 records completes faster than one import of 1 million records even though the total data imported is the same.
-
-## Large data imports with many reference fields
-
-Importing a high volume of data with many references to resolve might take longer than expected or cause the database to slow down.
-
-Becomes an issue: When using a transform map for high-volume data imports with many reference fields.
-
-Symptoms: The transform takes much longer than expected. While importing, the entire database slows down.
-
-How to avoid this: Use secondary storage to look up references. Secondary storage uses a secondary database for reference resolution. It enables some read queries to be redirected to the secondary database, reducing the load on the primary database.
-
-To enable secondary storage:
-
--   Activate the Secondary Database Pools \[com.glide.secondary\_db\_pools\] plugin. For more information, see [Request a plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_RequestAPlugin.md).
--   Confirm that the import\_reference\_resoultion category in the Secondary Database Categories \[sys\_db\_category\] table has been configured and enabled. When you request the plugin, ServiceNow support configures this category for you.
-
-After the plugin is activated and your secondary storage category has been configured and enabled, there will be a **Use Secondary Storage for References** check box on the form to [Create a transform map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/system-import-sets/t_CreateATransformMap.md). Use this check box to enable or disable secondary storage.
-
-When using secondary storage, set the **Choice action** field in the field map to **ignore** or **reject**. Setting the **Choice action** to **create** may cause multiple copies of a record to be created because the reference resolution doesn't detect newly created records immediately. For more information about choice actions, see [Create a field map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/system-import-sets/t_CreatingAFieldMap.md).
-
-A secondary database is always slightly out of date compared to the primary database. If your import requires completely up-to-date data, don't use secondary storage.
 

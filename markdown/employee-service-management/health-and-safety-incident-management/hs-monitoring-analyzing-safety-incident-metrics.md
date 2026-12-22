@@ -8,8 +8,10 @@ product: Health and Safety Incident Management
 classification: health-and-safety-incident-management
 topic_type: concept
 last_updated: "2026-11-11"
-reading_time_minutes: 9
+reading_time_minutes: 11
 breadcrumb: [Health and Safety Incident Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Monitoring and analyzing safety incident metrics
@@ -25,6 +27,10 @@ When you have the Generative AI plugin installed, you can view the incident patt
 ## Prerequisites
 
 -   Confirm that the Health and Safety Incident Management application is installed. For more information, see [Install Health and Safety Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-incident-management/install-hs-incident-mgmt.md).
+-   Add the total hours worked for each establishment. The frequency rate metrics are calculated from these hours. For more information, see [Add total hours worked for an establishment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/add-hs-total-hours-worked-establishment.md).
+-   Confirm that the **\[OHS\] Safety Metrics** and **\[Health &amp; Safety\] Daily Data Collection Job** scheduled jobs have run. The jobs run daily by default and collect the data that the dashboard metrics are calculated from.
+    -   To run the jobs on demand, see [Configure scheduled jobs to generate frequency rates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-incident-management/configure-job-generate-frequency-rates.md).
+    -   For all the scheduled jobs that collect data for the dashboard, see [Components installed with Health and Safety Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-incident-management/components-installed-with-hs-incident-mgmt.md).
 
 ## Required roles
 
@@ -41,6 +47,13 @@ Navigate to **Workspaces** &gt; **Health and Safety Workspace** and select the *
 -   To view top incident metrics with data broken down by each establishment for localized analysis, select the **Establishment Metrics** tab. Use the **Establishment** filter in this tab to show the data by establishment.
 
 ## Metrics on Incident Management tab
+
+-   TCIR, LTIR, LTIFR, TRIFR, TRSR, TRIR, DART, Incident near miss ratio, and % Change in open incidents are calculated from Performance Analytics indicators, and not counted directly from records. These cards don't show any data until the scheduled jobs that collect those indicators have run, even though incident and injury data is being collected.
+-   The **\[OHS\] Safety Metrics** job collects the data for the rate metrics, and the **\[Health &amp; Safety\] Daily Data Collection Job** collects the data for Incident near miss ratio and % Change in open incidents.
+
+    The rate metrics use the total hours worked for each establishment for the previous calendar year. When an establishment has no total hours for that year, the metrics use the value of the **Total hours worked** system property.
+
+-   Number of incidents is a daily snapshot, not a live count. If the data collection job stops, the card can show an outdated count without any error. % Change in open incidents needs at least two consecutive days of data for Number of incidents.
 
 The availability of cards and metrics in this tab depends on the user's access to the table where the data comes from.
 

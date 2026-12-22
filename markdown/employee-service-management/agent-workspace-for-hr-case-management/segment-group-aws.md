@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a bulk case request using Agent Workspace for HR Case Management, Use, Agent Workspace, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Specify user segment groups for bulk case requests
@@ -71,15 +73,15 @@ Further details about the user segment.
 
 8.  Indicate how you will indicate which users the bulk case request will create cases for in the **Filter by** field.
 
-<table id="choicetable_nwr_13z_bbc"><thead><tr><th align="left" id="d446193e187">
+<table id="choicetable_nwr_13z_bbc"><thead><tr><th align="left" id="d454882e189">
 
 Data source
 
-</th><th align="left" id="d446193e190">
+</th><th align="left" id="d454882e192">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d446193e196">
+</th></tr></thead><tbody><tr><td id="d454882e198">
 
 **File**
 
@@ -93,7 +95,7 @@ Upload a file with user names or email addresses.1.  Select the file type in the
 4.  Select **Process file**.
 
 
-</td></tr><tr><td id="d446193e247">
+</td></tr><tr><td id="d454882e249">
 
 **HR criteria**
 
@@ -101,7 +103,7 @@ Upload a file with user names or email addresses.1.  Select the file type in the
 
 Criteria based on conditions defined by the HR Profile \[sn\_hr\_core\_profile\] or User \[sys\_user\] tables.
 
-</td></tr><tr><td id="d446193e256">
+</td></tr><tr><td id="d454882e258">
 
 **User criteria**
 
@@ -109,7 +111,7 @@ Criteria based on conditions defined by the HR Profile \[sn\_hr\_core\_profile\]
 
 Criteria based on role, department, group, location, or company.
 
-</td></tr><tr><td id="d446193e265">
+</td></tr><tr><td id="d454882e267">
 
 **HR profile**
 
@@ -117,7 +119,7 @@ Criteria based on role, department, group, location, or company.
 
 Condition based on the HR profile \[sn\_hr\_core\_profile\] table.
 
-</td></tr><tr><td id="d446193e275">
+</td></tr><tr><td id="d454882e277">
 
 **Users**
 

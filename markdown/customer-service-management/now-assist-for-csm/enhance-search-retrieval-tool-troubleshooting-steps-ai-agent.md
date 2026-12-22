@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [AI Agents, Agentic AI]
 breadcrumb: [Set up the Troubleshooting steps identification AI agent, Configure, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the Troubleshooting steps identification AI agent to use the Search retrieval tool

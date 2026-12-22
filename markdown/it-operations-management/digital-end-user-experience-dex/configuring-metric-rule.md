@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Set up Proactive Engagement, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure Proactive Engagement resolutions with DEX
@@ -24,7 +26,7 @@ Role required: admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **SOW** &gt; **DEX Administration** &gt; **Metric rules** &gt; **Create metric rule**.
+1.  Navigate to **All** &gt; **SOW** &gt; **DEX Administration** &gt; **Alert rules** &gt; **Create new rule** &gt; **Metric rule**.
 
     \[Omitted image "select\_ci\_pe.png"\] Alt text: Select the CI window
 

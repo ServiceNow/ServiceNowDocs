@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/sales-cart-external-integration.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 10
+last_updated: "2026-12-03"
+reading_time_minutes: 11
 breadcrumb: [Configuring Sales Cart for Business Portal, Business Portal, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Sales Cart integration with external ordering systems
@@ -37,7 +39,7 @@ The following table summarizes what the external ordering system does at each st
 |-----|------------------------|----------|
 |Identify the customer|Sends either an account and contact, or a consumer.|Authorizes the caller and applies record-level access.|
 |Build the cart|Creates a cart, sends product offerings and configurations, or adds lines to an existing Draft cart.|Stores the line hierarchy, validates that offerings exist, and resolves default values.|
-|Maintain checkout|Retrieves the cart, updates existing lines, assigns supported line-level billing details, or removes top-level lines.|Enforces Draft-state rules and recalculates pricing unless pricing is suppressed.|
+|Maintain checkout|Retrieves the cart, updates existing linesor a single line item, assigns supported line-level billing details, or removes top-level lines.|Enforces Draft-state rules and recalculates pricing unless pricing is suppressed.|
 |Submit the order|Calls the submit-order operation when checkout is complete.|Validates top-level configurations, converts the cart to an order, and marks the cart Complete\(for carts with many line items, after the order finishes processing\).|
 
 ## Access and cart ownership
@@ -87,9 +89,19 @@ An integrated system doesn't have to supply every cart header value. The Sales C
 
 Sales Cart checks every product offering against the product catalog. If an offering can't be found, the complete request is rejected and the response identifies the invalid offerings so the client can correct and resend them.
 
-Line items form a hierarchy. A configured product creates a top-level line with child lines beneath it. Only top-level lines can be deleted directly, and deleting one also deletes its child lines. A request to delete a child line on its own is rejected. To change a configuration, the integrated system updates the top-level line instead of editing its children.
+Line items form a hierarchy. A configured product creates a top-level line with child lines beneath it. Only top-level lines can be deleted directly, and deleting one also deletes its child lines. A request to delete a child line on its own is rejected. To change a configuration, the integrated system updates the top-level line instead of editing its children.To change only one child line, use the line item update operation, which validates the change against the complete top-level configuration.
 
-Adding a line, changing a line, and removing a line are three separate operations. The update operation changes lines that are already in the cart, matching each one by its sys\_id, and it applies to line attributes, characteristics, and pricing adjustments. It doesn't add or remove lines. An integrated system that sends a line the cart doesn't already hold has that line ignored rather than created, so adding a line uses the create operation and removing one uses the delete operation. Characteristics are replaced, not merged. When updating a line, include the complete characteristic set. A characteristic omitted from the request is removed from the line.
+Adding a line, changing a line, and removing a line are three separate operations. The update operation changes lines that are already in the cart, matching each one by its sys\_id, and it applies to line attributes, characteristics, and pricing adjustments. It doesn't add or remove lines. An integrated system that sends a line the cart doesn't already hold has that line ignored rather than created, so adding a line uses the create operation and removing one uses the delete operation. When you update lines through the cart update operation, characteristics are replaced, not merged. When updating a line, include the complete characteristic set. A characteristic omitted from the request is removed from the line.
+
+To change one line without resending the cart, an integrated system can update a single line item, identified by the cart and the line item. Only the values in the request change; the other lines in the cart, including the parent line, stay as they are. The line item update can change the following values:
+
+-   Quantity
+-   Shipping location and shipping address \(street, city, state, ZIP code, country\)
+-   Service location
+-   Billing account and payment profile
+-   Characteristics that already exist on the line, both choice and free-text values
+
+Before saving, Sales Cart validates the complete proposed line against the product configuration rules, including cardinality and characteristic values. If the line fails validation, the request is rejected and nothing is saved. A request that includes a value that can't be updated, a characteristic that doesn't exist on the line, or a reference value that doesn't resolve to a valid record is also rejected. After a successful update, cart totals are recalculated, and skip\_pricing is honored the same way as for the cart update operation.
 
 To work with specific lines, an integrated system can query the cart line items that match an encoded query, for both account contacts and consumers. Results are limited to the specified cart, include only the line item fields configured for the cart that the caller can read, and return up to 50 line items per request. Consumers can retrieve line items only from their own carts. When it reads cart data \(retrieving a cart, retrieving a cart line item, or querying carts\), the response includes display values alongside the reference values for every attribute on the cart, its line items, and the line item characteristics. Create and update requests don't return display values. The external experience can then show readable names without extra lookups.
 
@@ -118,6 +130,8 @@ Keep billing context attached to the product by assigning a billing account and 
 |-----|--------|
 |Billing account|If the line has an account, the billing account must belong to it. For a consumer cart without a line account, the billing account must belong to that consumer. If neither applies, any active billing account is allowed.|
 |Payment profile|The payment profile must belong to the billing account already assigned to the line. Until a billing account is selected, any active payment profile is allowed. Assign the billing account first to maintain consistency.|
+
+The same rules apply when an integrated system updates a single line item. When one request changes both the billing account and the payment profile, the payment profile is checked against the new billing account.
 
 The billing account and payment profile are copied when a cart is cloned and carried to the matching order line when the cart is submitted. This preserves the supported billing selection for downstream order processing without manual re-entry.
 

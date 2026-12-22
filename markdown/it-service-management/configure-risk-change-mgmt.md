@@ -1,6 +1,6 @@
 ---
 title: Configure risk for Simplified Change Management
-description: Set up risk assessment questions, scoring thresholds, and risk levels so that the system can automatically evaluate the risk of a proposed change and route it to the appropriate approval workflow. Configuring risk helps your organization make consistent, data-driven decisions about change requests without requiring ITIL expertise.
+description: Set up risk assessment questions, scoring thresholds, and risk levels so the system automatically evaluates change risk and routes changes for approval.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/configure-risk-change-mgmt.html
 release: brazil
@@ -8,12 +8,14 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [change management, risk configuration, risk assessment, risk scoring, change risk, admin experience, configuration console]
-breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure integrations and ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure risk for Simplified Change Management
 
-Set up risk assessment questions, scoring thresholds, and risk levels so that the system can automatically evaluate the risk of a proposed change and route it to the appropriate approval workflow. Configuring risk helps your organization make consistent, data-driven decisions about change requests without requiring ITIL expertise.
+Set up risk assessment questions, scoring thresholds, and risk levels so the system automatically evaluates change risk and routes changes for approval.
 
 ## Before you begin
 
@@ -38,7 +40,7 @@ Risk configuration has two main parts:
 
 3.  On the Product Hub page for IT Service Management, from the Configure your product section, select **Configure**.
 
-4.  On the Configuration Console, from the left navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Risk configuration**. \[Omitted image "simplified-change-risk.png"\] Alt text: Change risk configuration page
+4.  On the Configuration Console, from the navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Risk configuration**. \[Omitted image "simplified-change-risk.png"\] Alt text: Change risk configuration page
 
 5.  Review the existing risk assessment questions in the Risk Assessment Questions table.
 
@@ -49,7 +51,7 @@ Risk configuration has two main parts:
     -   Data type: Response type \(for example, Single select\).
     -   Active: Indicates whether the question is currently included in the survey.
 
-        **Note:** You can double-click on a cell of the Active column and set the value for a question to **false** to disable the question.
+        **Note:** You can select a cell of the Active column and set the value for a question to **false** to turn off the question.
 
     The system provides eight pre-seeded questions by default. You can activate, deactivate, or add questions as needed.
 
@@ -99,7 +101,7 @@ Risk configuration has two main parts:
 
 ## Result
 
-Risk assessment is now configured. When a change requester submits a change request, the system presents the active risk assessment questions, calculates a cumulative score from the responses, and automatically maps the score to a risk level. The change is then routed to the appropriate approval workflow based on that risk level.
+Risk assessment is now configured. After a change requester submits a change request, the system presents the active risk assessment questions and calculates a cumulative score from the responses. The score maps automatically to a risk level, and the change routes to the appropriate approval workflow.
 
 **Parent Topic:**[Configuring Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configuring-change-management-experience-in-it-service-management.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring scenario planning in Strategic Planning, Configure, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure financial widgets in compare scenario
@@ -32,15 +34,15 @@ Role required: admin
 
 3.  Edit an existing widget or create a widget to use it in scenario planning.
 
-<table id="choicetable_rl1_scr_dfc"><thead><tr><th align="left" id="d283088e98">
+<table id="choicetable_rl1_scr_dfc"><thead><tr><th align="left" id="d290999e100">
 
 Choice
 
-</th><th align="left" id="d283088e101">
+</th><th align="left" id="d290999e103">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d283088e107">
+</th></tr></thead><tbody><tr><td id="d290999e109">
 
 **Edit an existing widget**
 
@@ -50,7 +52,7 @@ Description
 2.  Edit the **Script** field to customize and fetch required financial information into the widget.
 
 
-</td></tr><tr><td id="d283088e128">
+</td></tr><tr><td id="d290999e130">
 
 **Create a widget**
 

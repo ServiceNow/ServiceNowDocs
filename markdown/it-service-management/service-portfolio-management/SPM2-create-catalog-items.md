@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Service offerings in Service Portfolio Management, Use, Service Portfolio Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create catalog items for service offering subscribers in Service Portfolio Management

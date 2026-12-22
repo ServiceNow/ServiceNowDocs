@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Plan calendar, Create a work order for the planned work, Manage work orders, Prepare work orders, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Cancel events using the planning calendar
@@ -40,15 +42,15 @@ Role required: sn\_fsm\_planned\_wm.planned\_work\_admin
 
 7.  Cancel the event.
 
-<table id="choicetable_wgl_swd_byb"><thead><tr><th align="left" id="d133469e187">
+<table id="choicetable_wgl_swd_byb"><thead><tr><th align="left" id="d138130e189">
 
 Action
 
-</th><th align="left" id="d133469e190">
+</th><th align="left" id="d138130e192">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d133469e196">
+</th></tr></thead><tbody><tr><td id="d138130e198">
 
 **Cancel the schedule occurrence**
 
@@ -56,7 +58,7 @@ Steps
 
 On the calendar, right-click the schedule occurrence event that you want to cancel, and then select **Cancel schedule occurrence**.
 
-</td></tr><tr><td id="d133469e208">
+</td></tr><tr><td id="d138130e210">
 
 **Cancel work order for the schedule occurrence**
 
@@ -64,7 +66,7 @@ On the calendar, right-click the schedule occurrence event that you want to canc
 
 On the calendar, right-click the schedule occurrence event, and then select **Cancel work orders**.
 
-</td></tr><tr><td id="d133469e220">
+</td></tr><tr><td id="d138130e222">
 
 **Cancel work order**
 

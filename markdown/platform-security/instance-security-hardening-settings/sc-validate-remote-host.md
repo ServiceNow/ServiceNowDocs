@@ -20,7 +20,7 @@ If the **glide.update\_set.remote.check\_host** system property is not set to **
 
 Ensure that the property **glide.update\_set.remote.check\_host** is set to **true**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

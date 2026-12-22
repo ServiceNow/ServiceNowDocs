@@ -11,6 +11,8 @@ last_updated: "2026-06-17"
 reading_time_minutes: 2
 keywords: [Azure Resource Group, Azure discovery, Azure patterns, Resource Group pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Azure Resource Group pattern-based discovery

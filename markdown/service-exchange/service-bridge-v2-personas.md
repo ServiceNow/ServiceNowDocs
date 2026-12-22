@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure for providers, Service Exchange for Providers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Personas for providers
@@ -55,7 +57,7 @@ Developer
 -   admin
 -   sn\_sb.admin
 
- **Note:** If the user does not have the admin role, the catalog admin role is required to modify and publish Remote Record Producers.
+ **Note:** If the user does not have the admin role, the catalog admin role is required to modify and publish Remote Record Producers and to create variable sets.
 
 </td></tr><tr><td>
 
@@ -100,6 +102,24 @@ Has agent skills
 -   \*incident\_read​
 -   \*problem\_read​
 -   \*change\_read
+
+ **Note:** \* These roles aren't assigned by default. Assign them to Provider Fulfiller users as needed.
+
+</td></tr><tr><td>
+
+Consumer Requestor
+
+</td><td>
+
+End user
+
+</td><td>
+
+Makes requests from the Remote Catalog
+
+</td><td>
+
+sn\_sb.requestor
 
 </td></tr></tbody>
 </table>

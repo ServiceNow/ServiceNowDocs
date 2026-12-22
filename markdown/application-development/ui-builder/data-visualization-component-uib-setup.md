@@ -1,6 +1,6 @@
 ---
 title: Data Visualization component setup
-description: The Data visualization component contains various charts that let users visualize and compare system data.
+description: The component contains various charts that let users visualize and compare system data.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/data-visualization-component-uib-setup.html
 release: brazil
@@ -8,29 +8,31 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Data Visualization component setup
 
-The Data visualization component contains various charts that let users visualize and compare system data.
+The  component contains various charts that let users visualize and compare system data.
 
 ## Before you begin
 
-This task assumes you have placed the Data visualization component on the stage and are ready to configure the component properties and events. For instructions on accessing and using the UI Builder toolbox, see [Customize UI pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md). For instructions on overriding styles using the Styles pane, see [Change the default appearance of components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-styling-to-component.md).
+This task assumes you have placed the  component on the stage and are ready to configure the component properties and events. For instructions on accessing and using the UI Builder toolbox, see . For instructions on overriding styles using the Styles pane, see .
 
 Role required: For UI Builder: admin or ui\_builder\_admin. For Visualization Designer in runtime: any internal role
 
 ## Procedure
 
-1.  Define a label for your Data visualization component that differentiates it from other components in the content tree.
+1.  Define a label for your  component that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "data-vis-content-tree.png"\] Alt text: Data Visualization component with label displayed in the content tree
+    \[Omitted image "image.data-vis-content-tree"\] Alt text: Data Visualization component with label displayed in the content tree
 
-2.  Select the Data visualization component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
     -   Select the data visualization label you created for your component in the content tree.

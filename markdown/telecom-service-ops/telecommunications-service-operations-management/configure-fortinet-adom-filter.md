@@ -7,8 +7,8 @@ release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 1
+last_updated: "2026-12-22"
+reading_time_minutes: 2
 breadcrumb: [Configure Fortinet SGC, Configure service graph connectors, Configure Telecom Visibility, Configure, Telecommunications Service Operations Management]
 ---
 
@@ -26,7 +26,7 @@ By default, the Fortinet pull connector collects metric data from all ADOMs. To 
 
 |Parameter|Default|Description|
 |---------|-------|-----------|
-|`adom`|||
+|`adom`|Empty|Name of the ADOM that this connector instance collects metric data from. Each connector instance polls one ADOM. To collect from several ADOMs, create one connector instance per ADOM. For details, see [Configure Fortinet ADOM for connector instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/configure-fortinet-allowlist.md).|
 |`adomFilterEnabled`|`false`|Turns ADOM filtering on or off. When `false`, the connector collects all ADOMs and the filter is bypassed. When `true`, the connector collects only the ADOMs that the filter class accepts.|
 |`adomFilterClass`|`FortinetAdomFilterVF`|Name of the MID Server script include that implements the filter. Evaluated only when `adomFilterEnabled` is `true`. The class must be active, deployed to the MID Server, and expose a `shouldIncludeAdom(adomData)` handler that returns a Boolean.|
 
@@ -39,17 +39,17 @@ Two filter classes are provided:
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Event Management** &gt; **Connectors**.
+1.  Navigate to **All** &gt; **Event Management** &gt; **Integrations** &gt; **Connector Definitions**.
 
-2.  Open the Fortinet pull connector instance.
+2.  Search for `Fortinet`, select the **Fortinet Metrics \(Pull\)** connector definition, and then select the connector instance.
 
-3.  On the **Additional Parameters** related list, set `adomFilterEnabled` to `true`.
+3.  In the **Connector Instance Values** section, set `adomFilterEnabled` to `true`.
 
 4.  Set `adomFilterClass` to the name of the filter class you want to apply.
 
     Use `FortinetAdomFilterVF` for the Vodafone filter, `FortinetAdomFilter` to collect all ADOMs, or the name of a custom filter class.
 
-5.  Save the connector instance.
+5.  Select **Update**.
 
     The connector applies the filter at the next polling cycle and collects metric data only from the ADOMs that the filter class accepts.
 

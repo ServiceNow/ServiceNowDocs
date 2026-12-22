@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Assigning multi-day tasks to agents, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign multi-day tasks to agents
@@ -40,15 +42,15 @@ This procedure explains how you can assign a multi-day task to an agent using Se
 
 4.  Assign the task.
 
-<table id="choicetable_jln_msm_dsb"><thead><tr><th align="left" id="d128903e141">
+<table id="choicetable_jln_msm_dsb"><thead><tr><th align="left" id="d133477e143">
 
 Option
 
-</th><th align="left" id="d128903e144">
+</th><th align="left" id="d133477e146">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d128903e150">
+</th></tr></thead><tbody><tr><td id="d133477e152">
 
 **To assign a task manually**
 
@@ -58,7 +60,7 @@ Description
 2.  Click **Update**.
 
 
-</td></tr><tr><td id="d128903e174">
+</td></tr><tr><td id="d133477e176">
 
 **To auto-assign a task**
 

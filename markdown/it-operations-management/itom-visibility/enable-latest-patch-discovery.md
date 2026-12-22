@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Unix discovery, AIX discovery, HP-UX discovery, Solaris discovery, patch discovery, cmdb\_ci\_patches]
 breadcrumb: [Operating systems discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discover only the latest operating system patch versions
@@ -19,7 +21,7 @@ Collect only the current operating system patch level by configuring the **sn\_i
 
 ## Before you begin
 
-Verify that you have at least version 6.35.0 of Visibility Content.
+Verify that you have at least version 6.35.1 of Visibility Content.
 
 Role required: discovery\_admin
 

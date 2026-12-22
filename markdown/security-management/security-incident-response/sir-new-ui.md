@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Legacy: Manage security threats using the Security Analyst Workspace
@@ -58,7 +62,7 @@ The peek view provides a snapshot of vital information in a single view. This vi
 
 After you have selected and opened a specific security incident, you can perform time-saving actions on the record.
 
--   If you security incident is open, click the **Edit Record** icon to make quick changes to any of its fields. If the record is closed, you can change only its tag.
+-   If your security incident is open, click the **Edit Record** icon to make quick changes to any of its fields. If the record is closed, you can change only its tag.
 -   Click **Manage Attachments** to attach files to the security incident. You can also download or remove attached files and edit the encryption applied to the attachments.
 -   Click **Compose Email** to send a quick email to a colleague. Emails can be free-form, or you can send canned emails selected from a list of templates. Emails sent and replies received are captured in the Incident Timeline.
 

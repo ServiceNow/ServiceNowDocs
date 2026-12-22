@@ -1,56 +1,73 @@
 ---
-title: Redact data from documents
-description: Redact sensitive data from PDF documents by either searching keywords or selecting text.
+title: Redact data from a PDF document
+description: Redact sensitive content from a PDF document by drawing over areas manually or searching for a keyword. Redaction is available in UI16 and workspaces.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/document-management-services/redact-sensitive-data.html
 release: brazil
 product: Document Management Services
 classification: document-management-services
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-11-25"
+reading_time_minutes: 2
+keywords: [redact, sensitive data, PDF, document redaction]
 breadcrumb: [Redact sensitive data from documents, Use, Document Management, Document Services, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Redact data from documents
+# Redact data from a PDF document
 
-Redact sensitive data from PDF documents by either searching keywords or selecting text.
+Redact sensitive content from a PDF document by drawing over areas manually or searching for a keyword. Redaction is available in UI16 and workspaces.
 
 ## Before you begin
 
-Documents related list should be configured for the workspace.
+Document Management must be installed.
 
-Role required: none
+The PDF must be fully loaded, not password-protected, and the viewer must not be in compare mode.
+
+For Document Management documents, the version must be in Published or Draft state and you must have write access to the record.
+
+Role required: write access on the parent record
+
+## About this task
+
+The **Redact a PDF** button appears in the viewer toolbar and in the tools drop-down when all prerequisites are met. Only PDF files are supported. Password-protected PDFs are not supported.
+
+To use AI to detect sensitive content automatically, see [Redact sensitive data from documents using AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/redact-sensitive-data-using-AI.md).
 
 ## Procedure
 
-1.  From the workspace, navigate to the required record \(for example, Incident\).
+1.  Navigate to the record that has the PDF attachment.
 
-2.  Select the **Documents** tab.
+2.  Open the PDF in Document Viewer.
 
-3.  Select the document and version.
+3.  Select **Redact a PDF** from the viewer toolbar or from the tools drop-down.
 
-4.  Select and open the attached PDF document.
+    The redaction panel opens.
 
-5.  Select the redact icon \[Omitted image "redact-icon.png"\] Alt text: icon redact to enable data redaction.
+4.  Mark the content to redact.
 
-6.  Enter a keyword under **Search a keyword to redact** and select the search icon \[Omitted image "icon-search.png"\] Alt text: Search icon.
+    -   To redact a specific area, select **Draw and redact** and draw over the area.
+    -   To redact by keyword, enter the keyword in the **Search a keyword to redact** field and select the search icon.
 
-    **Note:**
+        **Note:** Keyword search can miss text that is split across multiple lines and text that appears only in images.
 
-    Searching and redacting data manually is applicable only for text and not for text within images or any other line art.
+5.  Assign a redaction code to the marked content.
 
-    If the redaction is unsuccessful, then check if there’s an issue with the PDF format, manually redact by highlighting the text.
+    Redaction codes come from the active records in the Redaction Codes table. To add or modify codes, see [Add or modify redaction codes for sensitive data redaction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/add-or-modify-redaction-codes.md).
 
-7.  To select and draw over an area to redact data, select **Draw and redact**.
+6.  To remove a mark, select the undo icon \[Omitted image "redact-undo-icon.png"\] Alt text:.
 
-8.  To undo, select the undo \[Omitted image "redact-undo-icon.png"\] Alt text: icon undo.
+7.  Select **Apply redaction**.
 
-9.  Select **Apply redaction**.
+    **Warning:** Applied redactions can't be changed. Verify all marks before applying.
 
-10. Select **Save changes**.
+8.  Select **Save changes**.
 
-11. To discard, select the close icon \[Omitted image "redact-close-icon.png"\] Alt text: icon close in the Redact document pane.
+    The save behavior depends on the document type:
+
+    -   For a Document Management document in Draft state, saving replaces the draft version.
+    -   For a Document Management document in Published state, saving creates a new version and retires the current one.
+    -   For a regular attachment, saving creates a new redacted attachment linked to the record. The original attachment is kept.
+9.  To discard all marks without saving, select the close icon \[Omitted image "redact-close-icon.png"\] Alt text: in the redaction panel.
 
 
 **Parent Topic:**[Redact sensitive data from documents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/data-redaction-documents.md)

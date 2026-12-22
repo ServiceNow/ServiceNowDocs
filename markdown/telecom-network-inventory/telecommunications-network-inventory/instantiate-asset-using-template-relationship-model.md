@@ -8,7 +8,7 @@ product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 8
 breadcrumb: [Use, Telecommunications Network Inventory]
 ---
 
@@ -68,8 +68,16 @@ Add equipment or rack to a logical composite using design and assign.
 Remove a rack or equipment from a logical composite using design and assign.
 -   **[Add an equipment to rack or cabinet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/add-equipment-rack.md)**  
 Add equipment to a rack or cabinet using design and assign function in the Telecommunications Network Inventory application. By adding the equipment to rack, you can fulfill a customer order request.
+-   **[Add or modify multiple equipment in a rack space](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/add-equipment-shelf-rack-slot.md)**  
+Add a shelf \(a horizontal platform or tray mounted inside a server or network rack to hold equipment\) to a rack and place multiple equipment on it in one change task, or change the equipment on a shelf that is already in the rack.
 -   **[Remove an equipment or shelf from a rack or cabinet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/remove-equipment-shelf-rack-cabinet.md)**  
 Remove an equipment or shelf from a rack or cabinet using design and assign function in the Telecommunications Network Inventory application. By removing the equipment from rack, you can fulfill a customer order request.
+-   **[Create an IP Address Block by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/create-an-ip-address-block-by-using-a-change-request.md)**  
+Create a top-level IPv4 or IPv6 IP Address Block from a change request.
+-   **[Create an IP Network Subnet by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/create-an-ip-subnetwork-by-using-a-change-request.md)**  
+Create an IPv4 or IPv6 IP Network Subnet under a parent IP Address Block or IP Network Subnet by using a change request.
+-   **[Create Allocated IPs for a subnet by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/convert-a-subnetwork-cidr-to-allocated-ips-by-using-a-change-request.md)**  
+Create an Allocated IP record for every address in the CIDR of an existing IP Network Subnet, for IPv4 or IPv6, from an IP Address Allocation change request.
 -   **[Data center infrastructure rack allocation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/data-center-infra-rack-allocation.md)**  
 Data center infrastructure allocation reserves rack unit space in a data center. The allocation is based on the requirements specified in a change request and the placement policies that you have configured.
 -   **[Create logical connection record using design and assign](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/create-logical-connection-record-using-design-assign.md)**  

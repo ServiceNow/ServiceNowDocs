@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Indoor positioning, Indoor Wayfinding and reservations, Using the mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Find resources with indoor positioning
@@ -46,15 +48,15 @@ Role required: none
 
 5.  Depending on whether you allowed the mobile app to use your location, use the following steps.
 
-<table id="choicetable_sht_lj2_zvb"><thead><tr><th align="left" id="d107286e176">
+<table id="choicetable_sht_lj2_zvb"><thead><tr><th align="left" id="d109057e178">
 
 Option
 
-</th><th align="left" id="d107286e179">
+</th><th align="left" id="d109057e181">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d107286e185">
+</th></tr></thead><tbody><tr><td id="d109057e187">
 
 **If you allowed the mobile app to use your location**
 
@@ -68,7 +70,7 @@ Your path to the person or resource appears on the map.
 
 Follow the path and your position is updated automatically. Directions appear on the top banner, which indicate the way to turn \(left or right\) and if you must climb stairs. In addition, the distance, time left to travel to the resource, and expected arrival time also appear on your device. This information is updated in real time.
 
-</td></tr><tr><td id="d107286e217">
+</td></tr><tr><td id="d109057e219">
 
 **If you didn't allow the mobile app to use your location**
 

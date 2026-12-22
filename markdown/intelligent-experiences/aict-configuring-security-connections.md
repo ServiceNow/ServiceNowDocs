@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aict-configuring-security-connections.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-15"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring integrations, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configuring security connections
@@ -28,7 +30,7 @@ A security connection authenticates Control Tower to the platform or identity pr
 Behind the scenes, AI agent containment is enforced differently depending on which connections you have in place:
 
 -   On a supported AI agent runtime platform \(AWS, Gemini Enterprise Agent Platform, and ServiceNow\), deactivating an AI agent using kill switch protocol applies a Deny Resource policy directly on that platform. This prevents the agent from acting on that platform.
--   On Azure AI Foundry, deactivating an AI agent using kill switch protocol disables the agent application directly through the Azure Resource Manager API, rather than applying a Deny Resource policy.
+-   On Azure AI Foundry, deactivating an AI agent using kill switch protocol turns off the agent through the Foundry Agent Service API, rather than applying a Deny Resource policy.
 -   If you also add an Okta connection, and the AI agent's identity is federated through Okta \(AWS Bedrock, AWS Bedrock Agent Core, Gemini Enterprise Agent Platform, and ServiceNow Agents\), deactivating the agent additionally prevents future tokens from being assigned to it.
 
 **Important:** AI agent containment for Gemini Enterprise Agent Platform agents is supported only for agents that have a unique agent identity configured. See [Add a Gemini Enterprise Agent Platform connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configure-gcp-vertex-ai-security-connection.md).

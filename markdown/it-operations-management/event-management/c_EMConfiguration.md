@@ -11,6 +11,8 @@ last_updated: "2026-11-15"
 reading_time_minutes: 2
 keywords: [AIOps, NOC, Setup Hub, Otto]
 breadcrumb: [Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Event Management setup
@@ -36,5 +38,5 @@ Set up Event Management by completing these tasks in the following order:
 
 ## Event Management configuration using Setup Hub
 
-ITOM configuration console provides a sequence of tasks to help you configure Event Management. For more information, see [Configure Event Management using ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/aiops-conf-console.md).
+ITOM configuration console provides a sequence of tasks to help you configure Event Management. For more information, see [Configure Event Management using ITOM Configuration Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/aiops-conf-console.md).
 

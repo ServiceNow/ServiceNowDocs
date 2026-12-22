@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 9
 keywords: [ServiceNow, Health Log Analytics, HLA, source type structure, adjust, inner log messages, anomalies, customize, properties, JavaScript]
 breadcrumb: [Source type structure adjustment, Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Refine the source type structure in Health Log Analytics

@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/release-notes/knowledge-center-
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 4
-breadcrumb: [ServiceNow AI Platform capabilities release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 3
+breadcrumb: [ServiceNow AI Platform capabilities release notes, Product release notes]
 ---
 
 # Knowledge Center release notes
@@ -21,7 +21,7 @@ The ServiceNow® Knowledge Center helps you manage knowledge articles from a sin
 -   Enables formatting and styling of knowledge articles using intuitive editing tools within the article editor to ensure consistent, professional presentation.
 -   Improves the quality and effectiveness of your knowledge base with article optimization scans that maintain article health and relevance.
 
-See [Knowledge Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/knowledge-center.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -42,38 +42,38 @@ The September 2026 release extends Health score configuration with Duplicate sco
 
 ### What's new
 
--   **[Health score configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/kc-health-score-configuration.md)**
+-   ****
 
     In the Health score configuration page you can assign custom weights to the different scans both at the Article level and the Knowledge base level.
 
--   **[Review stale and expiring articles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/kc-review-stale-expiring-articles.md)**
+-   ****
 
     Article optimization scan comes with a new capability to identify stale and expiring articles. Gain insights at the article and the knowledge base level.
 
--   **[Create knowledge articles using AI and Microsoft SharePoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/create-article-using-sharepoint.md)**
+-   ****
 
     Connect ServiceNow Otto to a SharePoint site through an external content connection \(XCC\) so its content can be used when creating knowledge articles with AI. Microsoft SharePoint appears as an available source in the source list when you create an article using AI in Knowledge Center. ServiceNow Otto searches, aggregates, and summarizes relevant Microsoft SharePoint content to help generate the article.
 
--   **[Using style guides in the Knowledge Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/using-style-guides-in-the-knowledge-center.md)**
+-   ****
 
     Style guides are now available in Knowledge Center, so you can define the tone, voice, and terminology that AI follows when it generates knowledge articles. Administrators create a style guide, assign it to a knowledge base, and set its order. Authors then select it when they generate an article.
 
 
 ### What's changed
 
--   **[Auto-fix article optimization findings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/auto-update-articles.md)**
+-   ****
 
     Auto-fix applies to an AI-based **Image Alt Tag** scan based on the confidence score. Also, the AO auto publish enabled flag is renamed to Enable automatic updating and publishing of articles from AO findings.
 
--   **[Merge and publish potential duplicate articles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/automerge-duplicate-articles.md)**
+-   ****
 
     A new system property **Define the eligibility of time to revert the automatically merged or automatically updated articles** is available to configure the period within which you can revert a run. Based on the confidence score, merging will automatically update the existing article. The **Enable auto merge publish** flag is renamed to **Enable automatic merging and publishing of duplicate articles**.
 
--   **[Article health score](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/healthscore-metrics.md)**
+-   ****
 
     Duplicate score is added as a part of the Article health score and contributes to the overall health score of the article along with the Article optimization score. The article editor features a side panel with an Overview of: the Article health score, Article Optimization issues, Usage insights and Duplicate content alert.
 
--   **[Configure skills for potential gaps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configure-na-km.md)**
+-   ****
 
     HR case data is included in knowledge gap analysis so that gaps related to HR cases appear in the Gaps area of Knowledge Center, alongside existing IT incident and CSM case gaps. To use this feature, an admin must turn on the **Knowledge gaps identification \(HR\)** AI skill in AI Admin Hub.
 

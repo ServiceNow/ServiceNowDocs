@@ -10,6 +10,20 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 11
 breadcrumb: [Using Dispatcher Workspace, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage work order tasks
@@ -61,15 +75,15 @@ If an agent is part of more than one assignment group or territory, then dispatc
 
 3.  Assign the work order task to agents.
 
-<table id="choicetable_sbq_vhp_b4b"><thead><tr><th align="left" id="d28387e313">
+<table id="choicetable_sbq_vhp_b4b"><thead><tr><th align="left" id="d28610e317">
 
 To
 
-</th><th align="left" id="d28387e316">
+</th><th align="left" id="d28610e320">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d28387e322">
+</th></tr></thead><tbody><tr><td id="d28610e326">
 
 **Assign a task manually from the task panel**
 
@@ -80,7 +94,7 @@ Do this
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d28387e346">
+</td></tr><tr><td id="d28610e350">
 
 **Assign a task manually from the contextual side panel**
 
@@ -93,7 +107,7 @@ Do this
 5.  Select **Save**.
 
 
-</td></tr><tr><td id="d28387e394">
+</td></tr><tr><td id="d28610e398">
 
 **Assign a task manually from the map**
 
@@ -105,7 +119,7 @@ Do this
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d28387e427">
+</td></tr><tr><td id="d28610e431">
 
 **Auto-assign a task from the task panel**
 
@@ -116,7 +130,7 @@ Do this
 3.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d28387e461">
+</td></tr><tr><td id="d28610e465">
 
 **Auto-assign a task from the contextual side panel**
 
@@ -128,7 +142,7 @@ Do this
 4.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d28387e503">
+</td></tr><tr><td id="d28610e507">
 
 **Auto-assign from the task record**
 
@@ -139,7 +153,7 @@ Do this
 3.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d28387e530">
+</td></tr><tr><td id="d28610e534">
 
 **Auto-assign a task from a list**
 
@@ -151,7 +165,7 @@ Do this
 4.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d28387e569">
+</td></tr><tr><td id="d28610e573">
 
 **Auto-assign a task from the map**
 
@@ -351,6 +365,6 @@ Role required: wm\_dispatcher
 
 -   The task is displayed on the calendar next to the outsourced service provider's name.
 -   The task is assigned to the manager of the outsourced service provider.
--   The calendar view of the outsourced service provider displays the capacity utilization information in percentage and definition. For example, if a company's defined capacity is five tasks and so far only two tasks are assigned to the company, the capacity utilization data displays that 40% capacity has been used and 2 out of 5 tasks have been assigned to the company. For more information about capacity reservation rules, see [Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-management.md).
+-   The calendar view of the outsourced service provider displays the capacity utilization information in percentage and definition. For example, if a company's defined capacity is five tasks and so far only two tasks are assigned to the company, the capacity utilization data displays that 40% capacity has been used and 2 out of 5 tasks have been assigned to the company. For more information about capacity reservation rules, see [Capacity and reservations management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-management.md).
 -   If the tasks assigned to the outsourced service provider is more than its defined capacity, a red vertical bar displays on the calendar, indicating over-allocation of tasks.
 

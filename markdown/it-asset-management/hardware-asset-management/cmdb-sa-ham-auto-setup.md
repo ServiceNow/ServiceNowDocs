@@ -11,6 +11,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 3
 keywords: [auto-setup, automatic dashboard setup, HAM advisor dashboard, model categories]
 breadcrumb: [Get started with dashboard setup, Set up advisor, Use HAM advisor, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Automatic dashboard setup for HAM in CMDB success advisor
@@ -21,7 +23,7 @@ CMDB success advisor can automatically configure the HAM advisor dashboard after
 
 When you install or upgrade CMDB success advisor, the **CMDB Advisor - Auto Setup** on-demand scheduled job configures the Hardware Asset Management \(HAM\) advisor dashboard automatically. The job checks eligibility conditions, applies the model category scope, creates the HAM content template, and triggers initial data collection.
 
-After data collection completes, users with the sn\_cmdb\_admin role receive a notification with a link to the configured dashboard.
+After data collection completes, a notification with a link to the configured dashboard is sent.
 
 The dashboard card on the CMDB success advisor landing page displays a badge with the number of model categories that auto-setup selected.
 
@@ -51,7 +53,7 @@ For each selected model category, auto-setup also marks the corresponding CI cla
 
 After auto-setup completes, data collection begins automatically. Data collection runs monthly and changes to daily after you open the dashboard for the first time.
 
-The **CMDB Advisor - Check Job Completion and Notify** scheduled job checks whether data collection has completed. When collection completes, the job sends a notification to users with the sn\_cmdb\_admin role that includes a link to the configured dashboard. After all notifications are sent, the job is deactivated.
+The **CMDB Advisor - Check Job Completion and Notify** scheduled job checks whether data collection has completed. When collection completes, the job sends a notification that includes a link to the configured dashboard. After all notifications are sent, the job is deactivated.
 
 When you first open the HAM advisor after auto-setup completes, a notification indicates that the advisor is ready and shows the number of model categories automatically selected based on asset footprint.
 

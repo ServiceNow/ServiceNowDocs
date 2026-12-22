@@ -11,6 +11,8 @@ last_updated: "2026-11-09"
 reading_time_minutes: 10
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [External Content Connectors, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Exploring External Content Connectors
@@ -127,7 +129,7 @@ Source system administrators configure settings to allow external content connec
 -   **[Creating external content connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/creating-ext-cont-connectors.md)**  
 Connector administrators can create external content connectors to retrieve searchable content and metadata and security permissions from supported source systems.
 -   **[Configuring crawl settings for external content connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/cfg-crawl-settings-ext-cont-connector.md)**  
-Connector administrators can configure crawl settings for each external content connector, such as which source system locations it crawls and which types of content it sends to AI Search for indexing.
+Connector administrators can configure crawl settings for each external content connector. Crawl settings typically include options such as which source system locations the connector crawls and which types of content it sends to AI Search for indexing.
 -   **[Delta content crawls for external content connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/delta-content-crawls-external-content-connectors.md)**  
 Delta content crawls improve content crawl performance by only retrieving newly added, changed, or deleted items from an external content connector's source system.
 -   **[Domain separation and External Content Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/ext-cont-connectors-domain-separation.md)**  

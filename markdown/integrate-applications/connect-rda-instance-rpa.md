@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Attended Robot, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Connect to an RPA Hub instance from Attended Robot
@@ -24,15 +26,15 @@ Role required: none
 
 1.  To connect to an RPA Hub instance, do any of the following actions in the Connection Manager dialog box.
 
-<table id="choicetable_ag1_lyx_jrb"><thead><tr><th align="left" id="d352799e106">
+<table id="choicetable_ag1_lyx_jrb"><thead><tr><th align="left" id="d352397e108">
 
 Option
 
-</th><th align="left" id="d352799e109">
+</th><th align="left" id="d352397e111">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d352799e115">
+</th></tr></thead><tbody><tr><td id="d352397e117">
 
 **If there is a single instance**
 
@@ -42,7 +44,7 @@ Action
 2.  Select **Connect**.
 
 
-</td></tr><tr><td id="d352799e142">
+</td></tr><tr><td id="d352397e144">
 
 **If there are multiple instances and none of them are marked as default**
 
@@ -57,7 +59,7 @@ Action
 7.  Select **Log in**.
 
 
-</td></tr><tr><td id="d352799e197">
+</td></tr><tr><td id="d352397e199">
 
 **If an instance is marked as default**
 

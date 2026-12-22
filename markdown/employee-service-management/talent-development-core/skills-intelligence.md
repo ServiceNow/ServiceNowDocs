@@ -10,11 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Growth Experiences, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Skills Foundation
 
 The ServiceNow® Skills Foundation application is an AI-driven platform that you can use in your organization to develop a workforce that is based on skills.
+
+**Note:** This application is being prepared for future deprecation. It will be hidden and no longer available for installation but will continue to be supported. For details, see the [Deprecation Process \[KB0867184\]](https://hi.service-now.com/kb_view.do?sysparm_article=KB0867184) article in the Now Support knowledge base.
 
 **Important:** Skills Foundation uses Artificial Intelligence \(AI\) to help your organization in talent management and employee development. Skills Management application enables you to manually create skills and skill categories, and also assign them to users manually. Activating the Skills Foundation plugin \(com.sn\_skills\_int\) will also activate the Skills Management plugin \(com.snc.skills\_management\). For information on Skills Management, see [Skills Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/skills-management.md).
 

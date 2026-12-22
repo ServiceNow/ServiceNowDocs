@@ -7,7 +7,7 @@ release: brazil
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [AI in Telecommunication Network Inventory, Explore, Telecommunications Network Inventory]
 ---
@@ -20,5 +20,5 @@ The following skill is available for Telecommunications Network Inventory. Skill
 
 |Skill|What it does|
 |-----|------------|
-|Remote Hands Request Summarization|Provides a contextual overview of a Remote Hands case, combining current case data with insights from similar historical cases. See [ServiceNow Otto in Remote Hands Request Management application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/servicenow-otto-in-remote-hands-request-management-application.md).|
+|Remote Hands Request Summarization|Provides a contextual overview of a Remote Hands case, combining current case data with insights from similar historical cases. See [ServiceNow Otto in Remote Hands Request Management application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/servicenow-otto-in-remote-hands-request-management-application.md). Skills are inactive by default. To activate the skills, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md).|
 

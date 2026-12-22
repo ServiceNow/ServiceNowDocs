@@ -26,9 +26,9 @@ Role required: notify\_admin
 
 1.  Navigate to **Notify** &gt; **Administration** &gt; **Twilio Configuration \(Legacy\)**.
 
-2.  Click **Migrate Now**.
+2.  Select **Migrate Now**.
 
-3.  Click **Ok** on the confirmation dialog.
+3.  Select **Ok** on the confirmation dialog.
 
     A disconnection of the Twilio driver is initiated and the Account SID and Auth Token are copied to Twilio Direct's configuration page. Twilio Direct is then autoconnected to that account, and you are redirected to the driver's configuration page.
 

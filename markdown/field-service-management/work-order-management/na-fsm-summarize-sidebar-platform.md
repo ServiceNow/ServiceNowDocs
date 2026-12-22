@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Execute work order tasks, Updating task status, Completing work orders on the web interface, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Summarize a Sidebar discussion
@@ -66,15 +68,15 @@ You can do these actions using Sidebar summarization:
     -   Select the quick action icon \(\[Omitted image "now-assist-sidebar-lightning-bolt-icon.png"\] Alt text: icon image\).
 10. After summarizing the Sidebar discussion, you can add it to the work notes, and provide feedback about it.
 
-<table id="choicetable_vzl_myv_bcc"><thead><tr><th align="left" id="d97164e291">
+<table id="choicetable_vzl_myv_bcc"><thead><tr><th align="left" id="d100411e293">
 
 Option
 
-</th><th align="left" id="d97164e294">
+</th><th align="left" id="d100411e296">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d97164e300">
+</th></tr></thead><tbody><tr><td id="d100411e302">
 
 **Save the summary information by adding it to the work notes**
 
@@ -85,7 +87,7 @@ Procedure
 3.  Select **Save to Work notes**.
 
 
-</td></tr><tr><td id="d97164e327">
+</td></tr><tr><td id="d100411e329">
 
 **Provide feedback for the summary**
 

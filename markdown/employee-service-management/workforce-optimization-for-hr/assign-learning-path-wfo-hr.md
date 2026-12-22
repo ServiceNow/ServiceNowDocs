@@ -9,7 +9,9 @@ classification: workforce-optimization-for-hr
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Learning in Workforce Optimization for HR, Coaching in Workforce Optimization for HR, Using Workforce Optimization for HR, Workforce Optimization overview, HR Service Delivery, Employee Service Management]
+breadcrumb: [Learning in Workforce Optimization for HR, Coaching in Workforce Optimization for HR, Using Workforce Optimization for HR, Workforce Optimization, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Assign a learning path to agents
@@ -40,15 +42,15 @@ Role required: sn\_hr\_wfo.admin
 
 6.  In the **Assign learning path** window, assign the learning path to groups or team members.
 
-<table id="choicetable_ksc_2y2_svb"><thead><tr><th align="left" id="d627556e149">
+<table id="choicetable_ksc_2y2_svb"><thead><tr><th align="left" id="d640347e151">
 
 To
 
-</th><th align="left" id="d627556e152">
+</th><th align="left" id="d640347e154">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d627556e158">
+</th></tr></thead><tbody><tr><td id="d640347e160">
 
 **Assign the path to all groups that you directly and additionally manage**
 
@@ -56,7 +58,7 @@ Do this
 
 Select **To my groups**.
 
-</td></tr><tr><td id="d627556e170">
+</td></tr><tr><td id="d640347e172">
 
 **Assign the path to specific groups or team members**
 

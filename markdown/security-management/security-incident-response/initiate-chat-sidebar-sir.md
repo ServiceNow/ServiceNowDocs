@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Collaborate using conference call or chat in Security Incident Response, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Start a Sidebar chat in Security Incident Response
@@ -38,15 +42,15 @@ Verify that you have activated the Omni-Experience Standard Feature Set plugin. 
 
 5.  On the Start a Sidebar discussion dialog box, fill in the fields.
 
-<table id="choicetable_ps5_3w2_2cc"><thead><tr><th align="left" id="d323150e122">
+<table id="choicetable_ps5_3w2_2cc"><thead><tr><th align="left" id="d334169e126">
 
 Field
 
-</th><th align="left" id="d323150e125">
+</th><th align="left" id="d334169e129">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d323150e131">
+</th></tr></thead><tbody><tr><td id="d334169e135">
 
 **Record number**
 
@@ -54,7 +58,7 @@ Description
 
 The task or incident number associated with the Sidebar discussion.
 
-</td></tr><tr><td id="d323150e140">
+</td></tr><tr><td id="d334169e144">
 
 **Subject**
 
@@ -62,7 +66,7 @@ The task or incident number associated with the Sidebar discussion.
 
 Provide a title for the sidebar discussion.
 
-</td></tr><tr><td id="d323150e149">
+</td></tr><tr><td id="d334169e153">
 
 **Add participants**
 
@@ -75,7 +79,7 @@ Option to add participants for the sidebar discussion. If you have integrated si
 -   By default, all users who have read access to the SIR records will also have access to sidebar chats, but this can be controlled using member query. For more information, see [Configuring Sidebar member query](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/configure-sidebar-member-query.md).
 
 
-</td></tr><tr><td id="d323150e179">
+</td></tr><tr><td id="d334169e183">
 
 **Include a brief message**
 

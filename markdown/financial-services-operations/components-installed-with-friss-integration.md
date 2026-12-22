@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [FRISS, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Integrations, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Financial Services Operations Integration with FRISS
@@ -75,5 +77,4 @@ Claim Fraud Indicator\[sn\_fso\_intg\_friss\_indicator\]
 Stores details on the indicators that contribute to the fraud score.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Financial Services Operations Integration with FRISS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integration-with-friss-overview.md)
-
+</table>

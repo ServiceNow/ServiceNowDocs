@@ -8,9 +8,23 @@ product: Performance Analytics
 classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 9
-keywords: [Forecast method used, Forecasting method used, Selecting the forecast method, Forecasting and targets, Forecasting with time series]
+reading_time_minutes: 10
+keywords: [Forecast method used, Forecasting method used, Selecting the forecast method, Forecasting and targets, Forecasting with time series, dotted lines, display settings, time series display, statistical methods, automatic selection, method fit, frequency-based lengths, series frequency, default lengths, target reach date, notification lead time, global notifications, period length effects, series types, frequency changes, confidence interval, chart settings, display settings]
 breadcrumb: [Indicators, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Performance Analytics scores forecasts
@@ -89,7 +103,7 @@ The highest meaningful value of a forecast score. If a score higher than this va
 </td></tr></tbody>
 </table>5.  Select which scores to base the forecast on.
 
-<table id="choicetable_jhq_bkr_5xb"><tbody><tr><td id="d213238e312">
+<table id="choicetable_jhq_bkr_5xb"><tbody><tr><td id="d217908e322">
 
 **All scores**
 
@@ -97,7 +111,7 @@ The highest meaningful value of a forecast score. If a score higher than this va
 
 All the scores that have been collected for this indicator
 
-</td></tr><tr><td id="d213238e321">
+</td></tr><tr><td id="d217908e331">
 
 **Previous periods**
 
@@ -105,7 +119,7 @@ All the scores that have been collected for this indicator
 
 The number of data periods before the present to base forecasts on. These data periods are the same length as the ones in **Periods to forecast**.If you select Previous periods, also specify the number of periods in the **Periods** field.
 
-</td></tr><tr><td id="d213238e338">
+</td></tr><tr><td id="d217908e348">
 
 **Fixed start**
 

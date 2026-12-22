@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [PostgreSQL, SSL, connection security configurations, zero copy connector]
 breadcrumb: [Connection form fields, Reference, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # PostgreSQL connection security configuration fields

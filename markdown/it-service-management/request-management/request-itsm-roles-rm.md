@@ -1,6 +1,6 @@
 ---
 title: Request ITSM Roles - Request Management
-description: Request the ITSM Roles plugin \(com.snc.itsm.roles\) to activate the ITSM Roles — Request Management plugin \(com.snc.itsm.roles.request\_management\) to gain more control over the access that different service desk agents, technicians, and managers have within your Request Management process.
+description: Request the ITSM Roles plugin to activate the ITSM Roles — Request Management plugin and control access for service desk agents, technicians, and managers.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/request-itsm-roles-rm.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request ITSM Roles - Request Management
 
-Request the ITSM Roles plugin \(com.snc.itsm.roles\) to activate the ITSM Roles — Request Management plugin \(com.snc.itsm.roles.request\_management\) to gain more control over the access that different service desk agents, technicians, and managers have within your Request Management process.
+Request the ITSM Roles plugin to activate the ITSM Roles — Request Management plugin and control access for service desk agents, technicians, and managers.
 
 ## Before you begin
 
@@ -22,7 +24,7 @@ Role required: admin
 
 ## About this task
 
-The ITSM Roles plugin \(com.snc.itsm.roles\) includes an additional security model. The security model provides more granular roles across ITSM applications as well as within them, allowing you flexibility in setting up access controls. The ITSM Roles plugin is available by default in new instances. Users upgrading from Madrid or earlier versions must request the plugin.
+The ITSM Roles plugin \(com.snc.itsm.roles\) includes an additional security model. The security model provides more granular roles across ITSM applications and within them, enabling you to set up access controls flexibly. The ITSM Roles plugin is available by default in new instances. Users upgrading from Madrid or earlier versions must request the plugin.
 
 <table id="table_ayg_r2j_nhb"><thead><tr><th>
 
@@ -69,22 +71,24 @@ ITSM Roles — Change Management \[com.snc.itsm.roles.change\_management\]
 
 </td></tr><tr><td>
 
-ITSM Roles — Request Management \[com.snc.service\_management.roles.request\_management\]
+ITSM Roles — Request Management \[com.snc.itsm.roles.request\_management\]
 
 </td><td>
 
 -   sn\_request\_read
 -   sn\_request\_write
--   sn\_request\_comment\_write
+-   sn\_request\_comments\_write
+-   sn\_request\_approver\_read \(read access only for users with an approval record\)
+-   sn\_request\_admin
 
- **Note:** The sn\_request\_comment\_write role alone doesn't give access to comments write, you need write access for the table.
+ **Note:** The sn\_request\_comments\_write role alone doesn't give access to comments write. You need write access for the table.
 
 </td></tr></tbody>
 </table>To purchase a subscription, contact your ServiceNow account manager. The account manager can arrange to have the plugin activated on your organization's production and subproduction instances, generally within a few days.
 
 If you don't have an account manager, decide to delay activation after purchase, or want to evaluate the product on a subproduction instance without charge, follow these steps.
 
-**Note:** Activate the ITSM Roles plugin on a subproduction environment and test the functionality before requesting activation in the production environment. For assistance, contact the ServiceNow Professional Services team.
+**Note:** Activate the ITSM Roles plugin on a non-production environment and test the functionality before requesting activation in the production environment. For assistance, contact the ServiceNow Professional Services team.
 
 ## Procedure
 

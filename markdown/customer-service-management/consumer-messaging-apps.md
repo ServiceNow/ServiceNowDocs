@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [consumer messaging, WhatsApp, Facebook Messenger, LINE, Apple Messages for Business, omnichannel, messaging integration]
 breadcrumb: [Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Consumer messaging apps

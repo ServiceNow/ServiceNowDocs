@@ -9,7 +9,14 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 9
+keywords: [facts table, record filtering, data set definition, filtered records, unique source names, source duplication, table joins, combined tables, joined data]
 breadcrumb: [Indicators, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Indicator sources
@@ -61,15 +68,15 @@ Role required: pa\_data\_collector or admin
 
 6.  Select a facts table, either directly or by reusing a report source.
 
-<table id="choicetable_bwt_24j_dbb"><thead><tr><th align="left" id="d133825e250">
+<table id="choicetable_bwt_24j_dbb"><thead><tr><th align="left" id="d136927e267">
 
 Field
 
-</th><th align="left" id="d133825e253">
+</th><th align="left" id="d136927e270">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d133825e259">
+</th></tr></thead><tbody><tr><td id="d136927e276">
 
 **Facts table**
 
@@ -77,7 +84,7 @@ Description
 
 Specify the facts table and any conditions for filtering the records of that table. You can specify a [database view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/performance-analytics/performance-analytics-glossary.md) as the facts table. Remote tables are not supported, but Workflow Data Fabric tables are supported.
 
-</td></tr><tr><td id="d133825e275">
+</td></tr><tr><td id="d136927e292">
 
 **Report source**
 

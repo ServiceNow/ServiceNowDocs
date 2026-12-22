@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integrate Major Security Incident Management with Microsoft Teams, Integrate, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Register an application at Azure portal for Microsoft Teams connections
@@ -32,7 +36,7 @@ Role required: admin, Azure admin
 
     For example, Microsoft Teams Graph.
 
-4.  Select **Supported account type: Accounts in this organizational directory only \(Service Now only - Single tenant\)**.
+4.  Select **Supported account type: Accounts in this organizational directory only \(ServiceNow only - Single tenant\)**.
 
 5.  Select **Web** type from drop down list under the Redirect URL.
 

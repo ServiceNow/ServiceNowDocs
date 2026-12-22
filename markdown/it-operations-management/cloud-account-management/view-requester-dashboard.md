@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Viewing Cloud Account Management dashboards, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Viewing the account requests page
@@ -18,7 +20,7 @@ View and manage cloud account requests on requester page. The home page provides
 
 You can access the home page by navigating to **Workspaces** &gt; **Cloud Workspace** &gt; **Manage and Configure** &gt; **Requests** &gt; **All requests**.
 
-\[Omitted image "cam-requests-dashboard-new.png"\] Alt text:
+\[Omitted image "cam-requests-dashboard-new.png"\] Alt text: Cloud Workspace Account requests
 
 ## Account requests tiles
 

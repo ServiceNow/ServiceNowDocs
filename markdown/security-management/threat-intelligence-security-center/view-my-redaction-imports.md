@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [my redaction imports, import records, redaction imports]
 breadcrumb: [Viewing Redaction Imports, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View my Redaction Imports

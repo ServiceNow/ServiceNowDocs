@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-10-23"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 keywords: [configure sudoers file, sudoers, acc permissions, sudo configuration, servicenow user permissions, grant sudo privileges]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure the ServiceNow sudoers file
@@ -20,6 +22,12 @@ Configure the ServiceNow sudoers file to grant the servicenow user the permissio
 ## Before you begin
 
 Role required: admin
+
+## About this task
+
+**Important:**
+
+If you don't update the sudoers file after the January upgrade, some of the remedial actions don't work as expected.
 
 ## Procedure
 
@@ -37,26 +45,13 @@ Role required: admin
     Cmnd_Alias SN_ALLOWED = /usr/bin/powermetrics, \
                             /usr/bin/mdls, \
                             /usr/bin/log, \
-                            /usr/bin/log show *, \
-                            /bin/kill, \
                             /usr/bin/defaults, \
                             /usr/local/bin/jamf, \
-                            /bin/rm, \
-                            /bin/ls, \
-                            /usr/bin/pgrep, \
-                            /usr/bin/find, \
                             /usr/bin/pmset, \
                             /usr/bin/open, \
                             /usr/sbin/networksetup, \
-                            /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/app_freeze.sh, \
-                            /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/zscaler_zpa_reconnect.sh, \
-                            /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/clear_google_chrome_browsing_data.sh, \
-                            /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/services.sh, \
-                            /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/restart_service.sh *, \
                             /Applications/Zscaler/Zscaler.app/Contents/PlugIns/zscli, \
-                            /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/elevate_temporary_admin.sh, \
-                            /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/flush_dns_mac.sh, \
-                            /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/disk_cleanup.sh *
+                            /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/*
     
     # ServiceNow user permissions
     # _servicenow user can run osqueryi and all SN_ALLOWED commands without password

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/widget-
 release: brazil
 topic_type: concept
 last_updated: "2026-10-01"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [Widget editor, Component and Script tabs, Complex widgets with additional files, Preview tab, Property panel, Save, Publish, and Build, Build Service]
 breadcrumb: [Lux widgets, Build with Lux, Lux Development, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
@@ -39,6 +39,8 @@ The **Preview** tab renders the widget live, in a resizable and zoomable viewpor
 
 If the preview can't load, it shows the specific problem, such as a missing dependency, a timeout, an import failure, or a registration error with a **Retry** button. A widget that hasn't been built yet shows "Preview not available yet — Click Build to compile" instead of an error.
 
+While chat creates or updates a widget, a progress card appears in the **Preview** tab to show the current step. For details, see [Create a widget](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-a-widget.md).
+
 \[Omitted image "aiux-builder-preview.png"\] Alt text: Preview tab with resize handles and zoom controls
 
 ## Property panel
@@ -68,4 +70,6 @@ The property panel on the right has two modes:
 
     Builds and deploys the widget to the instance. A new or cloned widget's first publish shows "Widget created and published"; later publishes show "Widget published". If publishing fails after a successful build, Widget Builder shows the error.
 
+
+**Parent Topic:**[Lux widgets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/widgets.md)
 

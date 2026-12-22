@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Entity classes, Explore entities, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Entity classes, Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Update entity classes for multiple entities

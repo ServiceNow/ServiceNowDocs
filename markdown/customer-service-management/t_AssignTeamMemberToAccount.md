@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/t\_AssignTeamMemberToAccount.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
-breadcrumb: [Creating an account team member, Create customer relationships, Configure accounts and contacts, Customer data, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Configure account teams, Create customer relationships, Configure accounts and contacts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign a team member to an account
@@ -23,7 +25,10 @@ Role required: One of the following roles:
 -   sn\_crm\_account\_relationship\_data\_manager
 -   sn\_customerservice\_manager
 
-**Note:** Install the CSM Contributor User \(com.snc.csm\_contributor\_user\) plugin, which has been moved to App Store beginning with Australia release.
+**Note:**
+
+-   Install the CRM Contributor User \(com.snc.csm\_contributor\_user\) plugin, which has been moved to App Store beginning with Australia release.
+-   Starting with v2.6, the CSM Contributor User \(com.snc.csm\_contributor\_user\) plugin has been renamed to CRM Contributor User \(com.snc.csm\_contributor\_user\).
 
 ## About this task
 
@@ -37,7 +42,7 @@ Administrators can assign a team member to an account using the Account Team Mem
 
 3.  From the Account Team Members related list, select **New**.
 
-    The account team member must have a sn\_customerservice.relationship\_contributor role.
+    The account team member must have the sn\_customerservice.relationship\_agent role. If the CRM Contributor User plugin \(com.snc.csm\_contributor\_user\) is installed, the sn\_customerservice.relationship\_contributor role also works.
 
 4.  On the form, fill in the fields.
 
@@ -71,7 +76,7 @@ Type
 
 </td><td>
 
-Defines the label for the relationship with the selected user. You can select the type from the list of related party configurations.**Note:** Starting with the Yokohama release, the **Type** field is added to the Account Team Member form. For more information on how to populate the **Type** field for existing data, see [Populate the Type field in relationship tables using the fix script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/migration-of-account-manager-responsibility-access.md).
+Defines the label for the relationship with the selected user. You can select the type from the list of related party configurations.**Note:** Starting with the Yokohama release, the **Type** field is added to the Account Team Member form. For more information on how to populate the **Type** field for existing data, see [Populate the Type field in relationship tables using the fix script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown).
 
 </td></tr><tr><td>
 
@@ -97,7 +102,7 @@ Active
 
 Indicates whether this team membership is currently in effect. **Note:** The default value is set to **True**.
 
-If the active flag is **True**, access is granted through the relationship. However, if the active flag is **False**, no access is granted through the relationship.
+If the active flag is **True**, access is granted through the relationship. However, if the active flag is **False**, no access is granted through the relationship. The **Start date** and **End date** fields don't change this field; set it yourself.
 
 </td></tr><tr><td>
 

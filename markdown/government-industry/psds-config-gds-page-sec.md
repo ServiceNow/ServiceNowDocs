@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-06-01"
 reading_time_minutes: 2
 breadcrumb: [Manage Portal Access by role, Configure UK GDS Service Portal, GOV.UK Developer Toolkit, Set up self-service, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure page security in the GDS Service Portal by role

@@ -8,6 +8,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Implement, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Access control lists \(ACLs\) for administration rules
@@ -50,4 +54,5 @@ Additional considerations for other rule types regarding create, update, and del
 -   **Auto-delete rules**: Only users with the admin role can create, update, or delete these rules.
 -   **Classification rules**: Personas can manage these rules if they have access to the specific table defined within the classification group.
 -   **Rollup Calculator rules**: Personas who have access to the corresponding target table can manage these rules.
+-   **Prioritization rules**: Personas can manage these rules if they have access to the specific table defined within the prioritization calculator.
 

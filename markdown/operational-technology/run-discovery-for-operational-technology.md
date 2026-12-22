@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [IT Discovery for Operational Technology \(OT\) Networks, Operational Technology Discovery, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create and run the OT Discovery schedule and the Discovery process
@@ -30,15 +32,15 @@ Role required: ot\_discovery\_admin
 
 2.  Run Quick Discovery or select or create an OT Discovery schedule.
 
-<table id="choicetable_dcf_hl5_vpb"><thead><tr><th align="left" id="d26729e156">
+<table id="choicetable_dcf_hl5_vpb"><thead><tr><th align="left" id="d26835e158">
 
 Task
 
-</th><th align="left" id="d26729e159">
+</th><th align="left" id="d26835e161">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d26729e165">
+</th></tr></thead><tbody><tr><td id="d26835e167">
 
 **Run an immediate Quick Discovery**
 
@@ -49,7 +51,7 @@ Select **Quick Discovery** and do the following actions:1.  In the **Target IP**
 3.  Select **OK**.
 
 
-</td></tr><tr><td id="d26729e207">
+</td></tr><tr><td id="d26835e209">
 
 **Select or create an OT Discovery schedule**
 
@@ -62,15 +64,15 @@ Select **Quick Discovery** and do the following actions:1.  In the **Target IP**
 </td></tr></tbody>
 </table>3.  In the form, fill in the OT Discovery Schedule fields.
 
-<table id="choicetable_fxf_qpx_nsb"><thead><tr><th align="left" id="d26729e246">
+<table id="choicetable_fxf_qpx_nsb"><thead><tr><th align="left" id="d26835e248">
 
 Field
 
-</th><th align="left" id="d26729e249">
+</th><th align="left" id="d26835e251">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d26729e255">
+</th></tr></thead><tbody><tr><td id="d26835e257">
 
 **Name**
 
@@ -78,7 +80,7 @@ Description
 
 Unique, descriptive name for your OT Discovery schedule.
 
-</td></tr><tr><td id="d26729e267">
+</td></tr><tr><td id="d26835e269">
 
 **Discover**
 
@@ -92,7 +94,7 @@ Uses Discovery identifiers to match devices with configuration items \(CIs\) in 
 
 Scans devices without the use of credentials. These scans discover all the active IP addresses in the specified range and create device history records, but do not update the CMDB. IP address scans also show multiple IP addresses that are running on a single device. Identify devices by class and by type, such as Windows computers and Cisco network gear.
 
-</td></tr><tr><td id="d26729e318">
+</td></tr><tr><td id="d26835e320">
 
 **Default Purdue level**
 

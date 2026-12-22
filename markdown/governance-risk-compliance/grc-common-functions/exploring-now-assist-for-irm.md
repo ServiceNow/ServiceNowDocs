@@ -8,9 +8,11 @@ product: GRC Common Functions
 classification: grc-common-functions
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 keywords: [Now Assist, generative AI]
 breadcrumb: [ServiceNow Otto for Integrated Risk Management \(IRM\), Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Exploring ServiceNow Otto for Integrated Risk Management \(IRM\)
@@ -30,34 +32,11 @@ The following generative AI capabilities are available in Now Assist for IRM:
 
 Now Assist for IRM includes generative AI capabilities that help you interpret and act on IRM records more efficiently. These capabilities support tasks such as summarizing issue details, reviewing control effectiveness, identifying risks, and analyzing policy exceptions.
 
-<table id="table_amn_nsd_bhc"><thead><tr><th>
+|Workflow|Feature|User role|
+|--------|-------|---------|
+|[Use agentic AI in ServiceNow Otto for Integrated Risk Management \(IRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/using-agentic-ai-workflows.md) agentic workflow|Leverage the power of AI agents to generate an action plan and suggest remediation tasks for a GRC issue.|sn\_grc\_genai.issue\_aiagent\_user, or sn\_irm\_gen\_ai.now\_assist\_user, together with a GRC issue access role. For the full list, see .|
 
-Workflow
-
-</th><th>
-
-Feature
-
-</th><th>
-
-User role
-
-</th></tr></thead><tbody><tr><td>
-
-[Using agentic workflows in IRM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/using-agentic-ai-workflows.md) agentic workflow
-
-</td><td>
-
-Leverage the power of AI agents to generate an action plan and suggest remediation tasks for a GRC issue.
-
-</td><td>
-
--   sn\_grc\_genai.issue\_user
--   sn\_irm\_gen\_ai.user
--   sn\_grc\_genai.issue\_aiagent\_user
-
-</td></tr></tbody>
-</table><table id="table_p1h_lgx_12c"><thead><tr><th>
+<table id="table_p1h_lgx_12c"><thead><tr><th>
 
 Skill
 
@@ -71,7 +50,7 @@ User role
 
 </th></tr></thead><tbody><tr><td>
 
-[Issue Summarization skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/issue-summarization-skill.md)
+
 
 </td><td>
 
@@ -80,7 +59,7 @@ Analyze issue records using generative AI to generate concise summaries, improvi
 </td><td>
 
 -   sn\_grc\_genai.issue\_user
--   sn\_irm\_gen\_ai.user
+-   sn\_irm\_gen\_ai.now\_assist\_user
 
 </td></tr><tr><td>
 
@@ -92,7 +71,7 @@ Control objective rationalization streamlines risk and compliance management by 
 
 </td><td>
 
--   sn\_irm\_gen\_ai.user
+-   sn\_irm\_gen\_ai.now\_assist\_user
 -   sn\_comp\_case.compliance\_​case\_analyst
 -   sn\_comp\_case.compliance\_​case\_manager
 
@@ -109,7 +88,7 @@ Use Now LLM Service to generate risk assessment summaries from inherent, residua
 -   sn\_grc\_sharegenai.risk\_asmt\_user
 -   sn\_risk\_advanced.ara\_assessor
 -   sn\_risk\_advanced.ara\_approver
--   sn\_irm\_gen\_ai.user
+-   sn\_irm\_gen\_ai.now\_assist\_user
 
 </td></tr><tr><td>
 
@@ -121,7 +100,7 @@ Leverage Now LLM Service to convert regulatory content into concise, business-re
 
 </td><td>
 
--   sn\_irm\_gen\_ai.user
+-   sn\_irm\_gen\_ai.now\_assist\_user
 -   sn\_grc\_reg\_change.user
 -   sn\_grc\_comp\_genai.reg\_change\_ai\_user
 
@@ -135,7 +114,7 @@ Use this skill to identify relevant control objectives linked to incoming regula
 
 </td><td>
 
--   sn\_irm\_gen\_ai.user
+-   sn\_irm\_gen\_ai.now\_assist\_user
 -   sn\_grc\_reg\_change.user
 -   sn\_grc\_comp\_genai.reg\_change\_ai\_user
 
@@ -148,9 +127,9 @@ To learn more about configuring and using ServiceNow Otto for IRM, see:
 -   [Configure ServiceNow Otto for Integrated Risk Management \(IRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/configure-now-assist-for-irm.md)
 -   [Activate skills in Now Assist for IRM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/activate-na-skills-in-irm.md)
 -   [Activate agentic workflows in Now Assist for IRM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/activate-agentic-workflows.md)
--   [Customize the issue summarization skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/customize-issue-summarization-skill.md)
+-   Customize the issue summarization skill
 -   [Using Now Assist for IRM skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/using-now-assist-for-irm-to-summarize-issues.md)
--   [Summarize an issue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/summarize-an-issue.md)
--   [Using agentic workflows in IRM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/using-agentic-ai-workflows.md)
--   [Optimize GRC issue resolution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/generate-grc-issue-resolution.md)
+-   Summarize an issue
+-   [Use agentic AI in ServiceNow Otto for Integrated Risk Management \(IRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/using-agentic-ai-workflows.md)
+-   Optimize GRC issue resolution
 

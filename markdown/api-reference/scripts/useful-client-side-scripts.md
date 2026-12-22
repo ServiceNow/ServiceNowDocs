@@ -32,7 +32,7 @@ This field passes a provided value to the **Company** field of the Service Catal
 
 This example makes the following assumptions:
 
--   The instance using two-step checkout. If two-step checkout is not enabled, enable it before beginning. For more information, see [Service Catalog checkout models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_EnableATwoStepCheckout.md).
+-   The instance using two-step checkout. If two-step checkout is not enabled, enable it before beginning. For more information, see [Service catalog checkout models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_EnableATwoStepCheckout.md).
 -   This example populates the **Company** field on the Service Catalog Request form. If the field does not appear on the form, configure the form before beginning. For instructions, see [Personalize a form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/t_PersonalizeAForm.md).
 
 ### Procedure

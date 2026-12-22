@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-24"
 reading_time_minutes: 2
 breadcrumb: [Views in AI Cost Management, Explore, AI Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Alerts center view in the AI Cost Management application
@@ -37,6 +39,8 @@ Each alert displays the following information:
 -   The alert category, such as Account, Cost Center, Department, or User.
 -   The affected entity, such as a specific user or cost center.
 -   The amount spent against the spend limit, in both percentage and dollars.
+
+If you have the AICM user role, the Alerts center view shows only user spend-limit alerts for you and everyone who reports to you, directly or indirectly. Account, cost center, department, and organization alerts aren't shown, and actions that only AI cost administrators can take aren't available to you.
 
 Filter the alerts that appear in this view by selecting the Filter icon. When the Refine list window opens, you can select filter by entity type such as the entire organization or users, and also by criticality.
 

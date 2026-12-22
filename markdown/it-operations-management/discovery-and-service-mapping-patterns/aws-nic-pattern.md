@@ -11,6 +11,8 @@ last_updated: "2026-06-16"
 reading_time_minutes: 3
 keywords: [Amazon AWS NIC, AWS network interface, AWS discovery, AWS patterns, NIC pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS NIC pattern-based discovery

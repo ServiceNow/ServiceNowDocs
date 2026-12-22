@@ -1,6 +1,6 @@
 ---
-title: Create an application service for unmapped servers
-description: Maximize the use of your organization's resources by mapping application service candidates that include unmapped servers. Use the Service Mapping workspace's unmapped servers widget to create an application service and ensure that your servers are used efficiently.
+title: Create a service instance for unmapped servers
+description: Maximize the use of your organization's resources by mapping application service candidates that include unmapped servers. Use the Service Mapping workspace's unmapped servers widget to create a service instance and ensure that your servers are used efficiently.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/unmapped-servers.html
 release: brazil
@@ -11,11 +11,13 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Service Mapping, Application Service, unmapped server, Service Mapping workspace]
 breadcrumb: [Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Create an application service for unmapped servers
+# Create a service instance for unmapped servers
 
-Maximize the use of your organization's resources by mapping application service candidates that include unmapped servers. Use the Service Mapping workspace's unmapped servers widget to create an application service and ensure that your servers are used efficiently.
+Maximize the use of your organization's resources by mapping application service candidates that include unmapped servers. Use the Service Mapping workspace's unmapped servers widget to create a service instance and ensure that your servers are used efficiently.
 
 ## Before you begin
 
@@ -37,17 +39,17 @@ Role required: service\_mapping\_admin
 
 1.  Navigate to **Workspaces** &gt; **Service Mapping**.
 
-2.  Select the unmapped server that you want to use to create an application service.
+2.  Select the unmapped server that you want to use to create a service instance.
 
-<table id="choicetable_vyc_pgt_zfc"><thead><tr><th align="left" id="d667293e137">
+<table id="choicetable_vyc_pgt_zfc"><thead><tr><th align="left" id="d688538e142">
 
 Version of Service Mapping Plus
 
-</th><th align="left" id="d667293e143">
+</th><th align="left" id="d688538e148">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d667293e149">
+</th></tr></thead><tbody><tr><td id="d688538e154">
 
 **Versions released before version 1.16.3**
 
@@ -66,7 +68,7 @@ Actions
 5.  Select **Map application service**.
 
 
-</td></tr><tr><td id="d667293e229">
+</td></tr><tr><td id="d688538e234">
 
 **Starting with version 1.16.3**
 
@@ -92,7 +94,7 @@ Actions
 </table>
 ## Result
 
-The selected application service candidate is converted to an application service, and the selected unmapped servers are mapped.
+The selected application service candidate is converted to a service instance, and the selected unmapped servers are mapped.
 
 **Parent Topic:**[Using Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/using-service-mapping.md)
 

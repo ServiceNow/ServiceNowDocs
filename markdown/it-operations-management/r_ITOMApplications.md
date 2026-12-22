@@ -7,6 +7,8 @@ release: brazil
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 6
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # IT Operations Management
@@ -39,8 +41,6 @@ Avoid and solve service issues effectively
 
 </td></tr></tbody>
 </table>## Get visibility into your infrastructure and services
-
-\[Omitted image "visibility-infrastructure\_50.png"\] Alt text: Visibility into discovered resources
 
 Instantly see the service impact of your infrastructure issues and changes, simplify root-cause analysis, and reduce mean time to repair \(MTTR\). End-to-end discovery and service mapping gives you an accurate, up-to-date CMDB view of your IT infrastructure and services. The resulting complete and reliable record is used by other ServiceNow applications, such as ITOM AIOps, ITOM Optimization, and Software Asset Management. In this way, you can improve service quality, strengthen change processes, reduce risk, optimize infrastructure spend, and minimize software compliance issues. For more information, see [ITOM Visibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/itom-visibility-landing-page.md).
 

@@ -6,8 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/now-intelligence/add-nacm.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
+keywords: [context menu, Dashboard Summary, AI skills, inline dashboard]
 breadcrumb: [Add elements, Edit a dashboard, Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Add the ServiceNow Otto context menu to an in-line dashboard

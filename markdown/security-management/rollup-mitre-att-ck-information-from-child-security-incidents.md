@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using MITRE-ATT&amp;CK to detect and analyze threats, MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Rollup MITRE-ATT&amp;CK information from child security incidents
@@ -60,5 +62,5 @@ If you have enabled [automatic roll up of MITRE-ATT&amp;CK information from chil
 
 [MITRE-ATT&amp;CK heat map and navigator]()
 
-[Using the MITRE-ATT&amp;CK dashboard]()
+[Use the MITRE-ATT&amp;CK dashboard]()
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-11-11"
 reading_time_minutes: 2
 breadcrumb: [Setting up Workplace Space Mapping, Configure, Workplace Space Mapping, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customize the map properties

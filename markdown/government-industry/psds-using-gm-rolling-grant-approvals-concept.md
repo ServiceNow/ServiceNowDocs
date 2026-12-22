@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
-breadcrumb: [Evaluate a grant application, Grants Management Proposal Playbook, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Evaluate a grant application, Grants Management Proposal Playbook, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use Rolling grant approvals
@@ -46,7 +48,7 @@ The following table describes how budget figures shift as proposals move through
 |Grant program manager marks proposal for decline|No budget movement. Declined proposals carry no allocated budget.|Marked for decline|Marked for Decline count increases. No budget change.|
 |Grant program manager submits funding request|Allocated budget moves from **Decisions in Progress** to **Pending Funding Approval**|Submitted for funding or Submitted for decline|Marked for Funding decreases; Pending Funding Approval increases|
 |Grant Program Director approves the funding request|Allocated budget moves from **Pending Funding Approval** to **Approved for Funding**. Funds are committed.|Funding confirmed|Pending Funding Approval decreases; Approved for Funding increases|
-|Grant Program Director rejects the funding request|Allocated budget is released from **Pending Funding Approval** back to **Remaining Budget**|Decline confirmed|Pending Funding Approval decreases; Remaining Budget increases|
+|Grant Program Director rejects the funding request|Allocated budget is released from **Pending Funding Approval** back to **Remaining Budget**|Returned|Pending Funding Approval decreases; Remaining Budget increases|
 
 **Note:**
 

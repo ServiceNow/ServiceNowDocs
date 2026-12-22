@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-06-24"
 reading_time_minutes: 2
 keywords: [verify documents, document correction, flag documents, grants management]
-breadcrumb: [Screen a grant application, Grants Management Proposal Playbook, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Screen a grant application, Grants Management Proposal Playbook, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Verify documents uploaded to a grant proposal

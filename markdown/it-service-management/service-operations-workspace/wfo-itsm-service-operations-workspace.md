@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Optimizing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Workforce Optimization for ITSM in the Service Operations Workspace
@@ -25,7 +27,7 @@ Monitor targets set by your manager, view learning tasks that you need to comple
 -   **[Access your profile in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/access-agent-profile-sow-wfo-itsm.md)**  
 Track the real-time status of your work by accessing your profile in Service Operations Workspace. View the number of incidents and interactions that you have closed or are working on, your roles and groups, and information about your manager and teammates.
 -   **[Service Operations Workspace - Scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/itsm-sow-workspace-scheduling.md)**  
-Use Service Operations Workspace to manage your schedule.
+Use the dashboard in Service Operations Workspace to see your shifts, training, time off, and upcoming PTO.
 -   **[Service Operations Workspace - Learning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/itsm-sow-coaching.md)**  
 Use Service Operations Workspace Learning to review learning courses and paths and complete them.
 -   **[Review skills to add to your skill set](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/review-skills-wfo-itsm.md)**  

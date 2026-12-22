@@ -36,7 +36,7 @@ The Twilio Notify bulk SMS feature is used to send SMS in bulk to customers. Use
 
 3.  Enter your **Auth Token**.
 
-4.  Click **Connect**.
+4.  Select **Connect**.
 
 5.  On the **Advance SMS Features** tab, check the **Intelligent SMS Handling** box.
 

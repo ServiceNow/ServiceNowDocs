@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Work with solution data in Digital Portfolio Management, Digital Portfolio Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Work with lists in Digital Portfolio Management

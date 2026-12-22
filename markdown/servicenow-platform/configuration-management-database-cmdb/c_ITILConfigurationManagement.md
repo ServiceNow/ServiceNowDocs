@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configuration Management Database \(CMDB\)
@@ -72,7 +74,7 @@ Use core features such as CMDB Health, CMDB Identification and Reconciliation, a
 
 </td></tr><tr><td>
 
-[Reference\[Omitted image "bus-learn.svg"\] Alt text:](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-reference.md)Reference topics provide detailed descriptions of tables, properties, forms, and roles.
+[Reference\[Omitted image "bus-learn.svg"\] Alt text:](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/cmdb-reference.md)Reference topics provide detailed descriptions of tables, properties, forms, and roles.
 
 </td><td>
 

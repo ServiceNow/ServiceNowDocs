@@ -30,7 +30,7 @@ Role required: notify\_view, notify\_admin or notify\_setup\_admin
 
     The Notify Zoom: Send SMS on Conference Change workflow is available with the demo data of the Notify Zoom Connector plugin \(sn\_notify\_zoom\).
 
-3.  Click **Update**.
+3.  Select **Update**.
 
 
 **Parent Topic:**[Using Notify with SMS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/notify/c_NotifySMS.md)

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using GRC: Metrics to provide data, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Review a metric data task
@@ -30,15 +32,15 @@ If you have been assigned as an approver as part of a metric definition record, 
 
 3.  Review the metric data tasks and perform one of the following actions.
 
-<table id="choicetable_ypj_xgr_z5b"><thead><tr><th align="left" id="d33183e88">
+<table id="choicetable_ypj_xgr_z5b"><thead><tr><th align="left" id="d33701e90">
 
 Choice
 
-</th><th align="left" id="d33183e91">
+</th><th align="left" id="d33701e93">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d33183e97">
+</th></tr></thead><tbody><tr><td id="d33701e99">
 
 **Reject**
 
@@ -48,7 +50,7 @@ Action
 2.  Select **Reject** and provide your reason for rejection.
 
 
-</td></tr><tr><td id="d33183e118">
+</td></tr><tr><td id="d33701e120">
 
 **Approve**
 

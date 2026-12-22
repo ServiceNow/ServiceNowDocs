@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-08"
 reading_time_minutes: 6
 breadcrumb: [Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Starting a project
@@ -43,15 +45,15 @@ You can also use the multi-currency feature to create a project in a local curre
 
 1.  Create a project in any of the following ways.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d284179e152">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d292131e154">
 
 Location
 
-</th><th align="left" id="d284179e155">
+</th><th align="left" id="d292131e157">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d284179e161">
+</th></tr></thead><tbody><tr><td id="d292131e163">
 
 **From the Projects list**
 
@@ -61,7 +63,7 @@ Steps
 2.  In the Project list, select **New**.
 **New**.
 
-</td></tr><tr><td id="d284179e200">
+</td></tr><tr><td id="d292131e202">
 
 **From the project workspace**
 

@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a scenario analysis record using simulation, Building a scenario analysis using simulation, Conducting a scenario analysis, Scenario analysis, Manage, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create Scenario Analysis form
@@ -77,7 +79,7 @@ Method
 </td><td>
 
 Method used to run the scenario analysis. This field is required and determines the rest of the playbook flow. Select one of the following options:-   **Statistical Modelling** — Uses a model and historical data to estimate outcome probabilities. This is the default option.
--   **Manual** — Uses a subject-matter-expert \(SME\) assessment template without simulation. When you select **Manual**, the **Statistical model profile** field is hidden and the playbook omits the Reference Data and Results steps.
+-   **Manual** — Uses a subject-matter-expert \(SME\) assessment template without simulation. When you select **Manual**, the **Statistical model profile** field is hidden and the playbook omits the Reference data and Results steps.
 
 </td></tr><tr><td>
 
@@ -85,7 +87,7 @@ Statistical model profile
 
 </td><td>
 
-Profile that controls how the simulation runs. This field is displayed only when **Method** is set to **Statistical Modelling**. The profile links an Annual loss model to the input and output assessment templates that the simulation uses. One profile ships with the base system: **Annual loss model driven by risk events**. This field is a reference picker, and only one profile can be selected per analysis.
+Profile that controls how the simulation runs. This field is displayed only when **Method** is set to **Statistical Modelling**. The profile links a statistical model to the input and output assessment templates that the simulation uses. Two profiles ship with the base system: **Annual loss model driven by risk events** and **Downtime model driven by incidents**. This field is a reference picker, and only one profile can be selected per analysis.
 
 </td></tr><tr><td>
 

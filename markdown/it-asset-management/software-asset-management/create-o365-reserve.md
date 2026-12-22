@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Creating reserve entitlements for Microsoft online services, Microsoft 365 integration, Software Asset Management publisher pack for Microsoft, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a reserve entitlement for Microsoft online services in Software Asset Management classic
@@ -44,7 +46,7 @@ Role required: sam\_user or sam\_admin
 
 ## What to do next
 
-Run a reconciliation to include the new reserve entitlement in the true-up cost calculation. Navigate to **Software Asset** &gt; **Office 365 &amp; Adobe Cloud** to view the [Office 365 &amp; Adobe Cloud dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/dashboard-microsoft.md). The cost of the reserve entitlement is included in True-up Cost and is not included in Current Subscription Spend.
+Run a reconciliation to include the new reserve entitlement in the true-up cost calculation. The cost of the reserve entitlement is included in True-up Cost and is not included in Current Subscription Spend.
 
 When you pass the end date of the reserve entitlement, the SAM - Subscription Maintenance scheduled job creates a new entitlement to replace it.
 
@@ -61,5 +63,5 @@ When you pass the end date of the reserve entitlement, the SAM - Subscription Ma
 |Allocations available|Same number of allocations available as the reserve entitlement.|
 |State|State of the entitlement. This field is set to **In use**.|
 
-The state of the reserve entitlement updates to **Retired**. On the Office 365 &amp; Adobe Cloud dashboard, the cost of the retired reserve entitlement is removed from the True-up Cost. The cost of the new entitlement is included in Current Subscription Spend.
+The state of the reserve entitlement updates to **Retired**. The cost of the retired reserve entitlement is removed from the True-up Cost. The cost of the new entitlement is included in Current Subscription Spend.
 

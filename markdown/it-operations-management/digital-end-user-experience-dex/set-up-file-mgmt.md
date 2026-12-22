@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [file management, track files, monitor exe files, malicious files, security files]
 breadcrumb: [DEX insights setup, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up file management
@@ -36,7 +38,7 @@ Role required: admin
     -   Application
     -   Malicious
     -   Security
-    -   Development tools
+    -   Development Tools
     -   System
     -   Others
     -   Installers

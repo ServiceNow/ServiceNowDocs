@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [offline monitoring, data loss handler, enable data loss job, offline data recovery]
 breadcrumb: [Application monitoring setup, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable offline monitoring

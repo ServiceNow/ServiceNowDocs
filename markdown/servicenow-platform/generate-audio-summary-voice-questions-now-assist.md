@@ -16,7 +16,7 @@ Generate audio summaries and interact using voice-based questions to understand 
 
 ## Before you begin
 
-Configure the Voice Assist for docs skill. For more information, see .
+Configure the Voice Assist for docs skill. For more information, see [Configure Voice Assist for Docs skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configure-skill-voice-assist.md).
 
 **Warning:** Voice Q&amp;A uses Google's Gemini API. Your use of this feature is subject to the Google Gemini API Terms of Service or other applicable agreement you may have with Google governing your use of this API. You must grant microphone access to use voice Q&amp;A.
 

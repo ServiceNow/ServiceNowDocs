@@ -1,6 +1,6 @@
 ---
 title: Request ITSM Roles for Change Management
-description: 
+description: Request the ITSM Roles plugin \(com.snc.itsm.roles\) to activate the ITSM Roles — Change Management plugin \(com.snc.itsm.roles.change\_management\). This plugin adds roles that control the access change agents, technicians, and managers have within your Change Management process.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/change-management/request-itsm-roles-cm.html
 release: brazil
@@ -8,11 +8,15 @@ product: Change Management
 classification: change-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 6
 breadcrumb: [Change Management plugins, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request ITSM Roles for Change Management
+
+Request the ITSM Roles plugin \(com.snc.itsm.roles\) to activate the ITSM Roles — Change Management plugin \(com.snc.itsm.roles.change\_management\). This plugin adds roles that control the access change agents, technicians, and managers have within your Change Management process.
 
 ## Before you begin
 
@@ -20,9 +24,15 @@ Role required: admin
 
 ## About this task
 
-The ITSM Roles plugin activates several related plugins, including Business Stakeholder \(com.snc\_business\_stakeholder\), ITSM Roles — Incident Management \(com.snc.itsm.roles.incident\_management\), ITSM Roles — Problem Management \(com.snc.itsm.roles.problem\_management\), ITSM Roles — Change Management \(com.snc.itsm.roles.change\_management\), and ITSM Roles — Request Management \(com.snc.service\_management.roles.request\_management\). The related plugins update the security model and introduce roles for each product.
+The ITSM Roles plugin activates several related plugins, including Business Stakeholder \(com.snc\_business\_stakeholder\), ITSM Roles — Incident Management \(com.snc.itsm.roles.incident\_management\), ITSM Roles — Problem Management \(com.snc.itsm.roles.problem\_management\), ITSM Roles — Change Management \(com.snc.itsm.roles.change\_management\), and ITSM Roles — Request Management \(com.snc.service\_management.roles.request\_management\).
+
+The related plugins update the security model and introduce roles for each product.
 
 With the introduction of the new roles, ITSM provides more control over the access that users have within the process.
+
+The ITSM Roles — Change Management plugin installs the sn\_change\_read and sn\_change\_write roles. For the full list of roles installed with Change Management, what each role allows, and the roles it contains, see [Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/installed-with-cm-itsm-roles.md).;
+
+**Note:** The business stakeholder \(business\_stakeholder\) contains the sn\_change\_read role, so business stakeholders can view change requests without being granted sn\_change\_read directly.
 
 By default, this feature is activated only in new instances created in New York or the above releases. It is not automatically activated when upgrading to New York or newer releases from a version prior to New York.
 
@@ -76,8 +86,8 @@ Select the date and time to activate the plugin.
     After the maintenance window, the system installs the plugin on your instance. To confirm the installation, go to the Installed tab in the Application Manager.
 
 
--   **[Components installed with ITSM Roles - Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/installed-with-cm-itsm-roles.md)**  
-Several user roles are installed with the activation of the ITSM Roles - Change Management plugin \(com.snc.itsm.roles.change\_management\). Security ACLs to support the security model for Change Management and related functionality are also installed.
+-   **[Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/installed-with-cm-itsm-roles.md)**  
+Several user roles are installed with the activation of the ITSM Roles — Change Management plugin \(com.snc.itsm.roles.change\_management\). Security ACLs to support the security model for Change Management and related functionality are also installed.
 
 **Parent Topic:**[Change Management plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/change-plugins.md)
 
@@ -125,4 +135,6 @@ Several user roles are installed with the activation of the ITSM Roles - Change 
 [Activate Change Management - Success Probability]()
 
 [Activate Change Management - Data Archiving]()
+
+[Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/installed-with-cm-itsm-roles.md)
 

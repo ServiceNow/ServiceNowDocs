@@ -7,16 +7,16 @@ release: brazil
 product: Portfolio Management
 classification: portfolio-management
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Portfolio Management
 
 With the ServiceNow® Portfolio Management application, you can create portfolios which are collections of related programs, projects, and demands. You can then perform financial planning and monitor the status and progress of these portfolios.
-
-Watch this four-minute video to learn about the portfolio structure, creating a portfolio and program, setting up a stakeholder registry.
 
 You must have the it\_portfolio\_manager [role](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/ppm-collaboration/roles-installed-with-PPS-finance.md) to manage a portfolio. The Portfolio Management application provides these capabilities to the portfolio manager:
 

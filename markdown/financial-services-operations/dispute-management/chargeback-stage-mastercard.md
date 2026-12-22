@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Processing a Mastercard dispute, Resolving disputes with Mastercard, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Mastercard transaction processing, Mastercard disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Chargeback in Mastercard transaction disputes
@@ -33,7 +35,7 @@ The Chargeback stage in Mastercard is described in these stages:
         -   The agent escalates the case to pre-arbitration or arbitration.
         -   If the merchant doesn't respond within the specified time frame, the agent manually acts on the disputed transaction based on Mastercard's response that displays on the agent's **Landing page**
 
-            **Note:** The agent can access Mastercard's response from **Landing Page** &gt; **Acquirer deadline expired tasks**. For more information, see [Dispute agent workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/workspace-for-agent.md)
+            **Note:** The agent can access Mastercard's response from **Landing Page** &gt; **Acquirer deadline expired tasks**. For more information, see [Dispute agent workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/workspace-for-agent.md)
 
 
 ## Submitting supporting documents
@@ -59,5 +61,5 @@ Issue immediate final credit to the card holder.
 -   **[Convert provisional credit to final credit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/convert-provisional-credit-to-final-credit_mc.md)**  
 Convert the provisional credit that was issued previously to a customer to a final credit issuance.
 
-**Parent Topic:**[Processing a Mastercard dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/processing-mastercard-dispute-case.md)
+**Parent Topic:**[Managing disputes integrated with Mastercard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-on-disputes-integrated-with-mc.md)
 

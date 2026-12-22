@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Clone Admin Console, Instance Clone, OAuth, Multi-Instance View, Now Assist, authentication, Clone Admin Console, Instance Clone, OAuth, Multi-Instance View, Now Assist, authentication]
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # Clone Admin Console release notes
@@ -23,7 +23,7 @@ The ServiceNow® Clone Admin Console application copies data and metadata from o
 -   Consolidates clone activity across multiple linked instances through Multi-Instance View.
 -   Offers AI-assisted answers to clone questions in the console through the Clone FAQ Agent, powered by Now Assist.
 
-See [Instance Clone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/system-clone-landing.md) for more information.
+See Instance Clone for more information.
 
 ## Activation and other requirements
 
@@ -33,9 +33,9 @@ See [Instance Clone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs
 
 -   **Additional requirements**
     -   The `clone_admin` role is required to request, cancel, or schedule clones.
-    -   OAuth-based clone target authentication requires Australia Patch 5 or later on both the source and target instances. The `oauth_admin` role is required on the target instance during initial OAuth setup only. See [OAuth 2.0 authentication for clone targets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/clone-oauth-authentication.md).
+    -   OAuth-based clone target authentication requires Australia Patch 5 or later on both the source and target instances. The `oauth_admin` role is required on the target instance during initial OAuth setup only. See .
     -   A Now Assist license is required to use the Clone FAQ Agent. If Now Assist is installed after the Clone Admin Console, reinstall the console from the Store to enable the skill.
-    -   Both the source and target instances must be on Australia Patch 5 or later to use Multi-Instance View.
+    -   Both the source and target instances must be on Australia Patch 2 or later to use Multi-Instance View.
 
 **Parent Topic:**[ServiceNow AI Platform administration release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/now-platform-admin-rn-landing.md)
 
@@ -45,13 +45,13 @@ Clone Admin Console was enhanced and updated in the Brazil release.
 
 ### What's new
 
--   **[OAuth 2.0 authentication for clone targets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/clone-oauth-authentication.md)**
+-   ****
 
     Authenticate clone requests to target instances using OAuth 2.0 without requiring local admin credentials. One-time target instance registration enables automatic token generation and expiration for each clone request, improving security and simplifying cross-instance authentication.
 
     Both the source and target instances must be on Australia Patch 5 or a subsequent release to use OAuth target authentication.
 
--   **[Multi-Instance View](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/clone-multi-instance-view.md)**
+-   ****
 
     View clone activity across connected instances from a single console. Opt in from **Configuration** &gt; **Multi-Instance View** to begin monitoring multiple instances simultaneously.
 
@@ -80,7 +80,7 @@ Clone Admin Console was enhanced and updated in the Brazil release.
 
     All clone-related functions are now available under the Clone Admin Console menu navigation item.
 
--   **[Configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/clone-configurations-tab.md)**
+-   ****
 
     All clone-related settings are now grouped under a single **Configuration** tab for improved organization and discoverability.
 
@@ -98,7 +98,7 @@ Clone Admin Console was enhanced and updated in the Brazil release.
 
 -   **Updated authentication model**
 
-    Clone Admin Console now uses JWT certificate-based authentication instead of username and password authentication, improving security and simplifying cross-instance authentication. See [Register an instance for cloning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/configure-target-instance.md).
+    Clone Admin Console now uses JWT certificate-based authentication instead of username and password authentication, improving security and simplifying cross-instance authentication. See .
 
 -   **Clone profile script updates**
 

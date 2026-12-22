@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-16"
 reading_time_minutes: 2
 breadcrumb: [Nested Playbooks, Playbooks patterns, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a parent playbook to host a nestable child playbook

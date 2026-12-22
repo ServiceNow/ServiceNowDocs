@@ -5,14 +5,18 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/creating-custom-csm-user-roles.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-04"
+reading_time_minutes: 2
 breadcrumb: [Roles installed with Customer Service Management, Components installed with Customer Service Management, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Creating custom user roles
 
 System administrators can create custom roles or modify the access of existing roles by using script includes and extension points/instances.
+
+**Note:** This topic describes the legacy approach, which applies only when the **sn\_cs\_queryrules.use\_query\_rules** property is false. When query rules are on, which is the default on new instances, give a custom role access by creating a query rule scoped to that role. For more information, see [CSM Query Rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-query-rules.md).
 
 The Customer Service Management application uses platform ACLs and query business rules to restrict data access based on user roles. If needed, users with the administrator role can create custom roles or modify the access of existing roles by using script includes and extension points/instances.
 

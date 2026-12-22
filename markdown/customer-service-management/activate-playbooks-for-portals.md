@@ -8,6 +8,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Playbooks for Portals, Playbooks in Customer Service Management, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up custom Playbooks for Portals
@@ -33,7 +39,7 @@ Plugins are available from the ServiceNow® Store. For more information, see [Pl
 
 You can set up Playbooks for Portals using the following high level steps.
 
-1.  Define your process using Workflow Studio. See [Create a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/create-process-definition.md) for more information.
+1.  Define your process using Workflow Studio. See [Create a playbook manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/create-process-definition.md) for more information.
 2.  Activate the record generator. For more information, see [Activate the record generator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-the-record-generator.md).
 3.  Set up ACLs \(Access Control Lists\) to provide the appropriate read, write, and create permissions for users. See [Explicit Roles in CSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/explicit-roles-in-csm.md) for more information.
 

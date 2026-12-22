@@ -1,6 +1,6 @@
 ---
 title: Configure the verification methods for service desk process in Service Operations Workspace
-description: Create and edit verification methods so they align with service desk processes, and map each verification to a specific process. After mapping the processes, integrate them with UXF routes to complete an end-to-end flow for resetting a password in Service Operations Workspace.
+description: Create and edit verification methods, map them to service desk processes, and integrate them with UXF routes to reset passwords in Service Operations Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/configuring-verification-methods-pr-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setting up Service Desk assisted Password Reset in Service Operations Workspace, Setting up integrations in Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure the verification methods for service desk process in Service Operations Workspace
 
-Create and edit verification methods so they align with service desk processes, and map each verification to a specific process. After mapping the processes, integrate them with UXF routes to complete an end-to-end flow for resetting a password in Service Operations Workspace.
+Create and edit verification methods, map them to service desk processes, and integrate them with UXF routes to reset passwords in Service Operations Workspace.
 
 -   **[Create verification settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-verification-settings-pr-sow.md)**  
 Create a verification type in the base system to authenticate the user credentials while resetting the password.

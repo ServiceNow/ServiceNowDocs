@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [RadarFirst, breach assessment, review, notification]
 breadcrumb: [Use, Privacy Case Management, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Perform RadarFirst analysis on a privacy breach assessment

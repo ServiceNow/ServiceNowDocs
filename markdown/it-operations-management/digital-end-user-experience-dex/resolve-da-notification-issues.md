@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Customizing Desktop Assistant notifications using API parameters, Setting up Desktop Assistant, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Troubleshoot Desktop Assistant notification delivery
@@ -39,7 +41,7 @@ Role required: admin
         -   The system property **sn\_dex\_desktop.enable\_push\_notification** is set to true.
 2.  Check the notification delivery queue.
 
-    1.  Navigate to **All** &gt; **System Definition** &gt; **Tables** and open the Desktop Assistant Notification Queue \[sn\_dex\_desktop\_notify\_queue\] table.
+    1.  Navigate to **All** &gt; **System Definition** &gt; **Tables** and open the Desktop Assistant Notify Queue \[sn\_dex\_desktop\_notify\_queue\] table.
 
     2.  Filter for records where the value of the **Notification** column matches the sys\_id of the corresponding notification record.
 
@@ -54,7 +56,7 @@ Role required: admin
 
 3.  Review event processing.
 
-    1.  Navigate to **System Logs** &gt; **Events** and search for the **sn\_dex\_desktop.trigger\_checkdef** event.
+    1.  Navigate to **System Logs** &gt; **Events** and search for the **sn\_dex\_desktop.triggerCheckdef** event.
 
     2.  If the event is not present, check if the **sn\_dex\_desktop.poll\_glide\_for\_notification** property is set to true.
 

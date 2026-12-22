@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [request dataset, dataset intake, AI governance]
 breadcrumb: [Use, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Request a dataset
@@ -19,25 +21,25 @@ Request a dataset to support AI model training, testing, validation, or analytic
 
 ## Before you begin
 
-Role required: sn\_ai\_case\_mgmt.ai\_case\_business\_user \(Employee Center\), sn\_ai\_asset\_mgmt.ai\_asset\_owner \(Control Tower dashboard\)
+Role required: sn\_ai\_case\_mgmt.ai\_case\_business\_user \(Employee Center\), sn\_ai\_asset\_mgmt.ai\_asset\_owner \(Super Intelligence Control Tower dashboard\)
 
 ## About this task
 
-Datasets are critical inputs for AI systems and models. Requesting a dataset initiates review of data origin, sensitivity, usage purpose, and compliance obligations before the data is used. Datasets can be associated with one or more AI models or AI systems as part of inventory tracking and governance. After you submit this request, you land on the confirmation page in Employee Center. The **here** link in the confirmation message and the **Open in AI Control Tower** link on the post-submission page open the corresponding dataset in Control Tower instead of the legacy Control Tower workspace. The dataset record header also displays the dataset name and identifier.
+Datasets are critical inputs for AI systems and models. Requesting a dataset initiates review of data origin, sensitivity, usage purpose, and compliance obligations before the data is used. Datasets can be associated with one or more AI models or AI systems as part of inventory tracking and governance. After you submit this request, you land on the confirmation page in Employee Center. The **here** link in the confirmation message and the **Open in Super Intelligence Control Tower workspace** link on the post-submission page open the corresponding dataset in Control Tower instead of the legacy Control Tower workspace. The dataset record header also displays the dataset name and identifier.
 
 ## Procedure
 
 1.  Request a dataset using one of the following options.
 
-<table><thead><tr><th align="left" id="d259883e108">
+<table><thead><tr><th align="left" id="d262127e110">
 
 Option
 
-</th><th align="left" id="d259883e111">
+</th><th align="left" id="d262127e113">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d259883e117">
+</th></tr></thead><tbody><tr><td id="d262127e119">
 
 **Employee Center**
 
@@ -50,13 +52,13 @@ Description
 
 AI Risk and Compliance Business User and AI Asset owner can complete this option.
 
-</td></tr><tr><td id="d259883e169">
+</td></tr><tr><td id="d262127e171">
 
-**AI Control Tower**
+**Super Intelligence Control Tower**
 
 </td><td>
 
-1.  Navigate to **All** &gt; **AI Control Tower**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower**.
 2.  On the Control Tower dashboard, select the list icon \[Omitted image "list-icon-airc-ws.png"\] Alt text:, and navigate to the **AI asset inventory - Managed** or **AI asset inventory - Unmanaged**.
 3.  Select **Datasets**, then select **Add dataset**.
  **Note:**
@@ -89,7 +91,7 @@ AI Product Owner or Requester \[`sn_grc_ai_gov.ai_risk_and_compliance_business_u
 
 AI Steward or AI Center of Excellence \(AI CoE\) \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager, sn\_ai\_asset\_mgmt.ai\_asset\_owner\]: Review submitted requests for business and strategy alignment, initiate the review process and trigger required assessments as applicable, and coordinate cross-functional reviews. Continue to oversee the dataset through its life cycle, including inventory tracking, governance activities, and collaboration across stakeholders.
 
-For more information, see [AI Control Tower dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-governance.md).
+For more information, see [Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-governance.md).
 
 Risk and Compliance Manager \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager\]: Assess the dataset for regulatory, policy, and risk considerations. Assign risk assessments, recommend controls and attestations, and monitor compliance throughout the dataset and associated AI system life cycle.
 

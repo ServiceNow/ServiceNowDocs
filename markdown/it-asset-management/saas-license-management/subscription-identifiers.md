@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Subscription identifiers for SaaS and SSO applications
@@ -26,8 +32,6 @@ Subscription identifiers uniquely identify your SaaS and SSO applications. Each 
 [Request SaaS License Management]()
 
 [SaaS License Management setup for large companies]()
-
-[]()
 
 [Integrate with SaaS applications]()
 

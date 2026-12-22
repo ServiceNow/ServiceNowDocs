@@ -7,6 +7,8 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Operational Sustainability Management

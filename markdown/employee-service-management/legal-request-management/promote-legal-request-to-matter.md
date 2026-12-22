@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Work on a legal request, Managing legal requests, Use, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Promote a legal request to a legal matter
@@ -34,15 +36,15 @@ As a collaborator added to a request, you can access and work on the request jus
 
 3.  In the **Lists** tab, open a legal request by selecting an option under **Legal Requests**.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d68315e114">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d68865e116">
 
 Option
 
-</th><th align="left" id="d68315e117">
+</th><th align="left" id="d68865e119">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d68315e123">
+</th></tr></thead><tbody><tr><td id="d68865e125">
 
 **As an assignee**
 
@@ -54,7 +56,7 @@ Steps
 
 The state of the legal request is Work in progress and the document is Legal review.
 
-</td></tr><tr><td id="d68315e152">
+</td></tr><tr><td id="d68865e154">
 
 **As a collaborator**
 
@@ -67,15 +69,15 @@ The state of the legal request is Work in progress and the document is Legal rev
 </td></tr></tbody>
 </table>4.  Promote a legal request to a legal matter by creating a new matter or adding it to an existing matter.
 
-<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d68315e182">
+<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d68865e184">
 
 Option
 
-</th><th align="left" id="d68315e185">
+</th><th align="left" id="d68865e187">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d68315e191">
+</th></tr></thead><tbody><tr><td id="d68865e193">
 
 **Create a new matter**
 
@@ -87,7 +89,7 @@ Steps
     -   To create a legal matter record without any predefined data, leave the Matter template field empty and select **OK**.
 
 
-</td></tr><tr><td id="d68315e226">
+</td></tr><tr><td id="d68865e228">
 
 **Add to an existing matter**
 

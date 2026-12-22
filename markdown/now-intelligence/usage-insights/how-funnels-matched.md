@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-20"
 reading_time_minutes: 2
 breadcrumb: [Conversion funnels, Using Usage Insights, Usage Insights, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Funnel matching

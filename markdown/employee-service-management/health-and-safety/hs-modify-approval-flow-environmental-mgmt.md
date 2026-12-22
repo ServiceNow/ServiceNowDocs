@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety
 classification: health-and-safety
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-07"
 reading_time_minutes: 1
 breadcrumb: [Configure, Health and Safety Environmental Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the chemical request approval flow
@@ -20,13 +22,15 @@ Modify the chemical request approval flow using Flow designer.
 
 The approval flows are built on [Flow Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/flow-designer.md). Before modifying, make sure that you're familiar with the basics of ServiceNow® Workflow Studio.
 
-Role required: Flow designer
+Role required: admin
 
 ## About this task
 
 Modifying the approval flow is an optional configuration step for a chemical request. The approval flow is ready to use but can be modified to meet your company’s requirements.
 
 If you decide to modify the flow, deactivate the original flow and make a copy. Make any desired changes to the new flow, and then activate it. Modifying the copy makes it easier when you must upgrade your ServiceNow® instance.
+
+The flow gets the approver from the **Chemical request location approvers** decision table. To change who approves chemical requests, see [Configure the chemical request approver based on location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-configure-approver-by-location.md).
 
 ## Procedure
 
@@ -46,7 +50,7 @@ If you decide to modify the flow, deactivate the original flow and make a copy. 
 
 
 -   **[Configure the chemical request approver based on location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-configure-approver-by-location.md)**  
-Configure approvers according to the location name entered on the request form. Multiple approvers can be associated with a single location.
+Configure approvers according to the location name entered on the chemical request form. Multiple approvers can be associated with a single location.
 
 **Parent Topic:**[Setting up Health and Safety Environmental Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-setting-up-environmental-management.md)
 

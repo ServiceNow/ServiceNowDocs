@@ -9,7 +9,7 @@ classification: employee-experience-foundation
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Integrate Meeting Extensions pre-published app with Microsoft Teams, Integration for Agent Experience, Setup for integrating pre-published apps, Setup the Servicenow instance, Integrating ServiceNow with Microsoft Teams and Microsoft 365, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
+breadcrumb: [Integrate Meeting Extensions pre-published app with Microsoft Teams, Meeting Extensions for Microsoft Teams, Employee Center \(Pro\), Employee Service Management]
 ---
 
 # Authorize pre-published SSO and Activity Notification Azure apps to grant required permissions
@@ -36,6 +36,4 @@ To connect your ServiceNow instance to your Microsoft 365 tenant and to Authoriz
 
     Upon successful authorization, the app status is displayed as Installed.
 
-
-**Parent Topic:**[Integrate Meeting Extensions pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/setup-meeting-extensibility-multi-tenant.md)
 

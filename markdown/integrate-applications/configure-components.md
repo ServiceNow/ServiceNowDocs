@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Use, RPA Desktop Design Studio, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Use a component in RPA Desktop Design Studio
@@ -62,15 +64,15 @@ Enhance the automation logic with text instructions, either in an empty activity
 
 4.  Do any of the following options for a desired action.
 
-<table id="choicetable_vmv_2f1_5rb"><thead><tr><th align="left" id="d260578e215">
+<table id="choicetable_vmv_2f1_5rb"><thead><tr><th align="left" id="d259780e217">
 
 Option
 
-</th><th align="left" id="d260578e218">
+</th><th align="left" id="d259780e220">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d260578e224">
+</th></tr></thead><tbody><tr><td id="d259780e226">
 
 **Search for a component that is available within the Toolbox**
 
@@ -78,7 +80,7 @@ Action
 
 Enter the text in the **Filter by Name** field.
 
-</td></tr><tr><td id="d260578e236">
+</td></tr><tr><td id="d259780e238">
 
 **Edit the configuration or settings of a component**
 
@@ -90,7 +92,7 @@ Either double-click the component title bar or click the settings icon \(\[Omitt
 
  The settings icon \(\[Omitted image "component-settings-icon.png"\] Alt text: Settings icon.\) doesn't appear for all components.
 
-</td></tr><tr><td id="d260578e281">
+</td></tr><tr><td id="d259780e283">
 
 **Edit the properties of a component**
 
@@ -98,7 +100,7 @@ Either double-click the component title bar or click the settings icon \(\[Omitt
 
 Change the required property in the Properties pane.
 
-</td></tr><tr><td id="d260578e290">
+</td></tr><tr><td id="d259780e292">
 
 **Set a breakpoint**
 
@@ -106,7 +108,7 @@ Change the required property in the Properties pane.
 
 Right-click the component title bar and select **Breakpoint** For more information on Breakpoints, see [Set a breakpoint to pause a component in RPA Desktop Design Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/set-breakpoint-rpa-studio.md).
 
-</td></tr><tr><td id="d260578e313">
+</td></tr><tr><td id="d259780e315">
 
 **Start the workflow execution from a selected component**
 
@@ -114,7 +116,7 @@ Right-click the component title bar and select **Breakpoint** For more informati
 
 Right-click the component title bar and select **Run From Here**.
 
-</td></tr><tr><td id="d260578e325">
+</td></tr><tr><td id="d259780e327">
 
 **Handle the errors at a component level**
 
@@ -122,7 +124,7 @@ Right-click the component title bar and select **Run From Here**.
 
 Right-click the component title bar and select **Error Handler** To learn more about handling errors, see [Handle errors in RPA Desktop Design Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/error-handling-rpa-studio.md).
 
-</td></tr><tr><td id="d260578e350">
+</td></tr><tr><td id="d259780e352">
 
 **Delete a component**
 
@@ -130,7 +132,7 @@ Right-click the component title bar and select **Error Handler** To learn more a
 
 Right-click the component title bar and select **Delete**.
 
-</td></tr><tr><td id="d260578e362">
+</td></tr><tr><td id="d259780e364">
 
 **Skip a component in an automation**
 
@@ -146,7 +148,7 @@ To enable the automation to skip a component, right-click the component title ba
 -   You can't use the **Skip This** option on the **Start**, **End**, or any event-related component.
 
 
-</td></tr><tr><td id="d260578e440">
+</td></tr><tr><td id="d259780e442">
 
 **Execute a single component**
 

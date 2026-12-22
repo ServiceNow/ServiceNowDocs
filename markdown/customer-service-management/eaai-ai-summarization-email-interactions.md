@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [AI summarization, email interactions, ServiceNow Otto]
 breadcrumb: [AI features for email interactions, Email Interaction, Configure Email, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # AI summarization of email interactions

@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/government-industry/psds-using-
 release: brazil
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Investigative Case Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an investigative case in Investigative Case Management

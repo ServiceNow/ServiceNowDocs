@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Mobile experience for GRC Risk Management, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Assign Risk Management remediation tasks with the GRC Mobile application
@@ -48,15 +50,15 @@ Edit or assign an unassigned remediation task directly from the list of records.
 
 5.  In the menu that is displayed, choose one to continue.
 
-<table id="choicetable_x5p_j3z_xhb"><thead><tr><th align="left" id="d272068e177">
+<table id="choicetable_x5p_j3z_xhb"><thead><tr><th align="left" id="d274538e179">
 
 Option
 
-</th><th align="left" id="d272068e180">
+</th><th align="left" id="d274538e182">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d272068e186">
+</th></tr></thead><tbody><tr><td id="d274538e188">
 
 **Edit**
 
@@ -66,7 +68,7 @@ In the Extend by days field on the Edit Remediation Task screen that is displaye
 
 Tap the Send icon \(\[Omitted image "mobile\_instances\_send\_droid.png"\] Alt text: Send icon.\) or **Submit** to save and submit your changes.
 
-</td></tr><tr><td id="d272068e210">
+</td></tr><tr><td id="d274538e212">
 
 **Assign**
 
@@ -81,15 +83,15 @@ On the Issue Assignment screen that is displayed, tap the **Assignment Group** a
 
     \[Omitted image "mobile-remediation-task-record.jpg"\] Alt text: Remediation task record.
 
-<table id="choicetable_sjk_w3z_xhb"><thead><tr><th align="left" id="d272068e253">
+<table id="choicetable_sjk_w3z_xhb"><thead><tr><th align="left" id="d274538e255">
 
 Option
 
-</th><th align="left" id="d272068e256">
+</th><th align="left" id="d274538e258">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d272068e262">
+</th></tr></thead><tbody><tr><td id="d274538e264">
 
 **Details tab**
 
@@ -102,7 +104,7 @@ Tap the **Issue** field to expand it. On the Issue screen, a list of records is 
 -   Navigate back to the Remediation Task record and tap the menu icon \(\[Omitted image "mobile-top-menu.png"\] Alt text: Top menu icon.\) to assign or edit the remediation task. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d272068e291">
+</td></tr><tr><td id="d274538e293">
 
 **Activity Stream tab**
 
@@ -112,7 +114,7 @@ With the Activity Stream tab selected, choose one to continue.-   View work note
 -   At the top right of the screen, tap the menu icon \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon.\) to edit and assign the remediation task. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d272068e321">
+</td></tr><tr><td id="d274538e323">
 
 **Tap a screen icon at the bottom of the screen.**
 

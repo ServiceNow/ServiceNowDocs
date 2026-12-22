@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Risk Workspace, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a risk framework in the Risk Workspace
@@ -18,7 +20,7 @@ Create risk frameworks to group risk statements into manageable categories and g
 
 ## Before you begin
 
-Role required: sn\_risk.manager, plus one of the Risk Workspace persona roles: sn\_risk\_workspace.operational\_risk\_manager, sn\_risk\_workspace.IT\_risk\_manager or sn\_risk\_workspace.business\_op\_risk\_manager. Without a persona role, the Risk Workspace is not available.
+Role required: sn\_risk.manager
 
 ## Procedure
 
@@ -89,15 +91,15 @@ Additional information for this risk framework.
 
 6.  To add risk statements, click the Risk Statements related list and do one of the following.
 
-<table id="choicetable_tsm_t3y_qpb"><thead><tr><th align="left" id="d355943e221">
+<table id="choicetable_tsm_t3y_qpb"><thead><tr><th align="left" id="d359652e223">
 
 Choice
 
-</th><th align="left" id="d355943e224">
+</th><th align="left" id="d359652e226">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d355943e230">
+</th></tr></thead><tbody><tr><td id="d359652e232">
 
 **To add an existing risk statement**
 
@@ -108,7 +110,7 @@ Steps
 3.  Click **Add**.
 
 
-</td></tr><tr><td id="d355943e256">
+</td></tr><tr><td id="d359652e258">
 
 **To create a risk statement**
 

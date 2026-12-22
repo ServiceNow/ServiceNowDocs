@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-10-22"
 reading_time_minutes: 4
 breadcrumb: [Reference, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Custom reporting on DEX tables

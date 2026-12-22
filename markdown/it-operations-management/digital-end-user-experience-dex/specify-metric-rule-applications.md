@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-10-23"
+last_updated: "2026-12-11"
 reading_time_minutes: 2
 keywords: [metric rule ci, configuration item, metric rule filter, zscore]
 breadcrumb: [DEX metric rule creation, Managing alert rules, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Specify the configuration item for a metric rule
@@ -33,7 +35,7 @@ Role required: sn\_dex.admin
 
 3.  Select **Create new rule** &gt; **Metric rule**.
 
-    A new tab opens for the Create metric rule window, with the **Select the CI** option preselected in the navigation pane.
+    A new tab opens for the Create alert rule window, with the **Select the CI** option preselected in the navigation pane.
 
 4.  Select one of the following types of configuration items that you want to monitor.
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [View SIR Workspace Dashboards, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View Security Incident Explorer dashboard
@@ -18,7 +22,7 @@ With this dashboard, security managers are able to view security incidents summa
 
 ## Before you begin
 
-By default, Security Incident Explorer dashboard is displayed for the users with sn\_si.manager access.
+By default, the Security Incident Explorer dashboard is displayed for the users with sn\_si.manager access.
 
 Role required: sn\_si.analyst \(Read\), sn\_si.manager or sn\_si.admin \(Write\)
 
@@ -26,7 +30,7 @@ Role required: sn\_si.analyst \(Read\), sn\_si.manager or sn\_si.admin \(Write\)
 
 1.  Navigate to **Workspaces** &gt; **Security Incident Response**.
 
-2.  Click **SIR Dashboards** icon, displayed on the left side of the workspace home page.
+2.  Select **SIR Dashboards** icon, displayed on the left side of the workspace home page.
 
 3.  Select **Security Incident Explorer** from the drop down list.
 
@@ -36,6 +40,6 @@ Role required: sn\_si.analyst \(Read\), sn\_si.manager or sn\_si.admin \(Write\)
 
     In the current release, the following list of reports is not supported in the Security Incident Explorer dashboard: 
 
-    -   Security Incident Assignment HeatMap - HeatMap visualisation is not available. 
-    -   Security Incident Map - Map visualisation is not available.
+    -   Security Incident Assignment HeatMap - HeatMap visualization is not available. 
+    -   Security Incident Map - Map visualization is not available.
 

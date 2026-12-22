@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Now Assist, user, data, usage, policy, mask sensitive data, data sharing]
 breadcrumb: [AI Admin Hub reference, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # User data usage policy for Now Assist
@@ -31,7 +33,7 @@ Further, to confirm quality of service, ServiceNow might use Azure-hosted GPUs f
 
 ## Mask sensitive data
 
-Sensitive data can be masked before sending it to LLMs using Now Assist for Data Privacy. To learn more, see [Configuring Data Privacy for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/configure-now-assist-data-privacy.md).
+Sensitive data can be masked before sending it to LLMs using Now Assist for Data Privacy. To learn more, see [Configure Data Privacy for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/configure-now-assist-data-privacy.md).
 
 After you enable the plugin, it’s designed to mask sensitive data before it’s sent to the LLM, but could result in less accurate results because the specific data isn’t included within the prompt.
 

@@ -8,8 +8,10 @@ product: Asset Management
 classification: asset-management
 topic_type: concept
 last_updated: "2026-09-24"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Views in AI Cost Management, Explore, AI Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Home view in the AI Cost Management application
@@ -19,6 +21,7 @@ The Home view is the landing page of the AI Cost Management application. This vi
 You can use the Home view to perform the following tasks:
 
 -   View the total overall spend across your AI providers.
+-   View a breakdown of subscription and consumption spend across providers.
 -   View the highest usages of your AI providers by account, product, model, cost center, department, and user.
 -   View alerts for AI spend that approaches or exceeds your defined thresholds on spend limits.
 
@@ -57,7 +60,7 @@ Consumption spend
 
 </td><td>
 
-Total overall spend across your consumption-based AI accounts. The AI Cost Management application calculates this spend based on your token consumption.**Note:** You can currently view the total spend for Claude only.
+Total overall spend across your consumption-based AI accounts.
 
 </td></tr><tr><td>
 
@@ -65,15 +68,23 @@ Subscriptions
 
 </td><td>
 
-Total spend across subscription accounts. Use the toggle to view the number of seats. By default, the widget shows the entitlement amount or number of sets. Use the dropdown menu to instead view by assigned or unassigned amount or seats.
+Total spend across subscription accounts. Use the toggle to view the total number of seats. By default, the widget shows the entitlement amount or number of seats. Use the dropdown menu to instead view by assigned or unassigned amount or seats.
 
 </td></tr><tr><td>
 
-Consumption
+SaaS consumption
 
 </td><td>
 
-Total consumption spend broken down by product.
+Total consumption spend broken down by SaaS account.
+
+</td></tr><tr><td>
+
+Cloud consumption \(AWS only\)
+
+</td><td>
+
+Total consumption spend broken down by cloud account.
 
 </td></tr><tr><td>
 
@@ -81,7 +92,7 @@ Consumption breakdown
 
 </td><td>
 
-Breakdown of consumption spend. Use the toggle to change the Y axis.
+Breakdown of consumption spend for both SaaS and cloud accounts. Use the toggle to change the Y axis.
 
 </td></tr><tr><td>
 
@@ -89,7 +100,16 @@ Top consumption spenders
 
 </td><td>
 
-Top five accounts, products, models, cost centers, departments, and users with the highest overall AI usage.Select an entity's link, such as department or user name, to drill down into details of their spend. See [View your AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/view-ai-usage-spend.md) for more information.
+Top five accounts, products, models, cost centers, departments, and users with the highest overall AI usage.Select an entity's link, such as department or user name, to drill down into details of their spend. See [View AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/view-ai-usage-spend.md) for more information.
+
+**Note:** For cloud accounts, consumption for Cost Center, Department, and User are bucketed into **Uncategorized**.
 
 </td></tr></tbody>
-</table>
+</table>If you have the AICM user role, the Home view shows the same widgets, limited to spend for you and everyone who reports to you, directly or indirectly:
+
+-   Every widget shows only spend for you and your reports.
+-   Widgets for cloud AI spend aren't shown.
+-   If no one on your team has AI spend, the widgets show an empty state instead of data for the whole organization.
+-   The **Top action items** widget shows only user spend-limit alerts for you and your reports.
+-   The **Subscriptions** widget shows the seats assigned to you and your reports. Purchased, available, and unassigned seats and subscription costs aren't shown.
+

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Category management in Security Incident Response, Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a security incident subcategory
@@ -19,6 +23,8 @@ Create subcategories for a category for a deeper classification of a security in
 ## Before you begin
 
 Role required: sn\_si.admin
+
+**Note:** Users who hold only the sn\_si.admin role might not see the **New** or edit options in **Category Management**. For a workaround, see [KB3237852](https://support.servicenow.com/kb_view.do?sysparm_article=KB3237852).
 
 ## Procedure
 

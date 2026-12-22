@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Location Based Holiday Calendar Management, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Location Based Holiday Calendar
@@ -26,15 +28,15 @@ Location‑based holiday calendars streamline workforce scheduling by aligning r
 
 1.  Navigate to **All** &gt; **Location Schedules** and perform one of the following actions:
 
-<table id="choicetable_l4w_jrb_m3c"><thead><tr><th align="left" id="d161038e75">
+<table id="choicetable_l4w_jrb_m3c"><thead><tr><th align="left" id="d166127e77">
 
 Option
 
-</th><th align="left" id="d161038e78">
+</th><th align="left" id="d166127e80">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d161038e84">
+</th></tr></thead><tbody><tr><td id="d166127e86">
 
 **Create a configuration from an existing event configuration**
 
@@ -44,7 +46,7 @@ Description
 -   Right-click the form header and select Insert and Stay.
 A copy of the selected event type configuration is created.
 
-</td></tr><tr><td id="d161038e101">
+</td></tr><tr><td id="d166127e103">
 
 **Create a new event configuration**
 

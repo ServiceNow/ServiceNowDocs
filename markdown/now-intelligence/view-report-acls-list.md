@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 1
+keywords: [report\_view ACLs, ACL list, access control]
 breadcrumb: [ACL Assessment for Data Visualizations, Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # The report\_view ACLs list

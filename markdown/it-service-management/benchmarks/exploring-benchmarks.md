@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Benchmarks, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring Benchmarks
@@ -22,7 +24,7 @@ Performance Analytics collects daily data on customer instances. The data from t
 
 This video provides an overview of how you can get started with Benchmarks.
 
-During the month the data is uploaded, the data is aggregated and monthly results \(your instance results, global results, and your ranking\) are downloaded to the customer instance mid month. Monthly recommendation candidates are provided that you can implement to help improve your KPI performance. An email notification is sent when the global data is available.
+After the data is uploaded, it is aggregated. Monthly results — including your instance results, global results, and your ranking — are downloaded to your instance by the 21st of each month. Monthly recommendation candidates are provided for you to implement to help improve your KPI performance. An email notification is sent when the global data is available.
 
 ServiceNow has over 2850 customers that have opted into the Benchmarks program. All ServiceNow customers are allowed to participate in the Benchmarks program by opting in from their ServiceNow production instance, except:
 

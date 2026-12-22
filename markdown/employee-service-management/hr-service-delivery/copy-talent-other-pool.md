@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Talent Profile, Hiring Experiences, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Copy talent to pool
@@ -30,15 +32,15 @@ Copy the suitable talent profiles to associate them to your pool from another ta
 
 2.  Go to the **Talent pool** tab.
 
-<table id="choicetable_m2k_wlt_zbc"><thead><tr><th align="left" id="d280735e81">
+<table id="choicetable_m2k_wlt_zbc"><thead><tr><th align="left" id="d286254e83">
 
 Selection
 
-</th><th align="left" id="d280735e84">
+</th><th align="left" id="d286254e86">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d280735e90">
+</th></tr></thead><tbody><tr><td id="d286254e92">
 
 **Copy talent from one pool to another pool**
 
@@ -46,7 +48,7 @@ Action
 
 Copy talent from one pool to the other from the **Talent pool** tab. Go to the talent pool and in the **Talent** tab, select the profiles to view the **Copy to another pool** button and select it.
 
-</td></tr><tr><td id="d280735e110">
+</td></tr><tr><td id="d286254e112">
 
 **Copy talent profile to a pool**
 

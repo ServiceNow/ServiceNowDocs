@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/configure-activity-types-ca.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-03"
 reading_time_minutes: 2
 breadcrumb: [Configure the Customer History view, Configure Customer Central, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure activity types for the Customer History view
@@ -60,7 +62,7 @@ Activity message
 
 </td><td>
 
-Enter the message that is displayed on the activity tile in the activity feed.**Note:** If the message is not yet defined, you can create a message. Refer to the video above on how to create a message.
+Enter the message that is displayed on the activity tile in the activity feed.**Note:** If the message is not yet defined, you can create a message.
 
 </td></tr><tr><td>
 
@@ -110,7 +112,15 @@ Verb
 
 </td><td>
 
-Select a verb that describes the activity performed.**Note:** If the verb is not yet defined, you can create a verb. Refer to the video above on how to create a verb.
+Select a verb that describes the activity performed.**Note:** If the verb is not yet defined, you can create a verb.
+
+</td></tr><tr><td>
+
+Module
+
+</td><td>
+
+Select the module that the activity type belongs to. The business rule script for the activity type uses this value.
 
 </td></tr><tr><td>
 

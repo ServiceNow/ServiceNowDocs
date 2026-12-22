@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Cloud Cost Management reference, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cloud Cost Management roles
@@ -41,7 +43,7 @@ Contains roles
 
 Insights Admin
 
- \[sn\_clin\_core.insights\_admin\]
+ \(sn\_clin\_core.insights\_admin\)
 
 </td><td>
 
@@ -66,7 +68,7 @@ The role is in the Cloud Cost Management Core plugin. You typically assign the r
 
 Insights Owner
 
- \[sn\_clin\_core.insights\_owner\]
+ \(sn\_clin\_core.insights\_owner\)
 
 </td><td>
 
@@ -79,13 +81,14 @@ The role is in the Cloud Cost Management Core plugin. The role spans only the Cl
 
 </td><td>
 
-insights\_user
+-   budget\_viewer
+-   spend\_owner
 
 </td></tr><tr><td>
 
 Insights User
 
- \[sn\_clin\_core.insights\_user\]
+ \(sn\_clin\_core.insights\_user\)
 
 </td><td>
 
@@ -95,13 +98,17 @@ The role is in the Cloud Cost Management Core plugin. The role spans only the Cl
 
 </td><td>
 
-— none —
+-   spend\_user
+-   sn\_cld\_intg\_core.read
+-   canvas\_user
+-   cmdb\_read
+-   sn\_change\_read
 
 </td></tr><tr><td>
 
 Spend Admin
 
- \[sn\_clin\_core.spend\_owner\]
+ \(sn\_cld\_spend\_core.spend\_admin\)
 
 </td><td>
 
@@ -116,7 +123,7 @@ cloud\_integrations\_admin
 </td></tr></tbody>
 </table><table id="secondary-roles"><thead><tr><th>
 
-Role title \[name\]
+Role title \(name\)
 
 </th><th>
 
@@ -124,7 +131,7 @@ Permissions
 
 </th></tr></thead><tbody><tr><td>
 
-Cloud Integrations Admin\[sn\_cld\_intg\_core.cloud\_integrations\_admin\]
+Cloud Integrations Admin\(sn\_cld\_intg\_core.cloud\_integrations\_admin\)
 
 </td><td>
 
@@ -132,7 +139,7 @@ The role is in the Cloud Integrations Core plugin.Configure Billing Download job
 
 </td></tr><tr><td>
 
-Spend Owner\[sn\_clin\_core.spend\_owner\]
+Spend Owner\(sn\_clin\_core.spend\_owner\)
 
 </td><td>
 
@@ -140,7 +147,7 @@ The role is in the Cloud Integrations Core plugin.Access all the spend data for 
 
 </td></tr><tr><td>
 
-Budget Viewer\[sn\_clin\_core.budget\_viewer\]
+Budget Viewer\(sn\_clin\_core.budget\_viewer\)
 
 </td><td>
 
@@ -150,7 +157,7 @@ The role is in the Cloud Cost Management Core plugin. The role spans only the Cl
 
 </td></tr><tr><td>
 
-Spend User\[sn\_cld\_spend\_core.spend\_user\]
+Spend User\(sn\_cld\_spend\_core.spend\_user\)
 
 </td><td>
 

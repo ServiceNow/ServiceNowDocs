@@ -7,7 +7,7 @@ release: brazil
 topic_type: reference
 last_updated: "2026-10-24"
 reading_time_minutes: 3
-breadcrumb: [UI component CLI extension reference, UI component CLI extension, Building pro-code applications, Developing your application, Classic app development, Building applications]
+breadcrumb: [Reference, UI component CLI extension, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
 
 # UI component CLI extension commands

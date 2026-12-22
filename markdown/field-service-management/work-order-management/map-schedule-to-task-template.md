@@ -8,8 +8,10 @@ product: Work Order Management
 classification: work-order-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Configure work plans, Planned Work Management, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Associate a task plan template to a work schedule
@@ -20,13 +22,15 @@ Map a single or multiple task plan templates to a planned work schedule. Add con
 
 Role required: sn\_fsm\_planned\_wm.planned\_work\_admin
 
+Configure a work schedule. For more information, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-work-plan.md).
+
 ## About this task
 
 If you set the template type of a work plan to Task plan template, you can link its planned work schedules with task plan templates. For more information, see [Create a work plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/create-work-plan.md).
 
 When the conditions specified in the Planned Work Schedule Task Template are met, tasks, cases, or incidents are created based on the defined task plan templates.
 
-For example, to meet the monthly audit requirement of inspecting multiple stores of the same organization simultaneously, you need to create individual planned work schedules for each audit. Link each schedule to a different task plan template. Include relevant conditions in each Planned Work Schedule Task Template to ensure the correct template is applied when generating tasks specific to each audit.
+For example, to meet the monthly audit requirement of inspecting multiple stores of the same organization simultaneously, you need to create individual planned work schedules for each audit. Link each schedule to a different task plan template. includeInclude relevant conditions in each Planned Work Schedule Task Templateplanned work schedule template to ensure the correct template is applied when generating tasks specific to each audit.
 
 ## Procedure
 
@@ -87,4 +91,13 @@ Filter conditions to determine the task plan template to be used to tasks based 
 ## Result
 
 Task plan templates are linked to schedules, and when generating tasks for a specific work plan, the corresponding template is used.
+
+## What to do next
+
+[Create planned work records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/create-planned-work-records.md)
+
+**Related topics**  
+
+
+[Associate a work order template to a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/associate-work-schedule-to-wotemplate.md)
 

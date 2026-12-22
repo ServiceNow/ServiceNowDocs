@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [analytics and reporting, IT issues predicted, cost savings, valuable insights, predictive analytics, issue prevention, user impact analysis, organizational savings, performance metrics, reporting dashboards, business value, proactive monitoring]
 breadcrumb: [Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Analytics and Reporting in Health Log Analytics

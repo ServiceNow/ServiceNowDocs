@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manual internal review, Review contract documents, Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on internal review task
@@ -24,15 +26,15 @@ Role required: sn\_cm\_core.contract\_reviewer
 
 1.  Open the review task from workspace that you are using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d78058e57">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d78980e59">
 
 Method
 
-</th><th align="left" id="d78058e60">
+</th><th align="left" id="d78980e62">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d78058e66">
+</th></tr></thead><tbody><tr><td id="d78980e68">
 
 **Contract Workspace Review tasks listing**
 
@@ -45,7 +47,7 @@ Steps
 5.  Open the review task from the list
 
 
-</td></tr><tr><td id="d78058e116">
+</td></tr><tr><td id="d78980e118">
 
 **Contract Workspace landing page**
 
@@ -56,7 +58,7 @@ Steps
 3.  Open the review task from the list
 
 
-</td></tr><tr><td id="d78058e149">
+</td></tr><tr><td id="d78980e151">
 
 **Workspace used by your application**
 
@@ -67,7 +69,7 @@ Steps
 3.  Open the review task from the list.
 
 
-</td></tr><tr><td id="d78058e170">
+</td></tr><tr><td id="d78980e172">
 
 **Contract Request Reviews tab**
 
@@ -104,15 +106,15 @@ Steps
 
     The reviewer edits the document, suggest changes through comments, and approve or reject any redlines.
 
-<table id="choicetable_qqw_xjr_5bc"><thead><tr><th align="left" id="d78058e296">
+<table id="choicetable_qqw_xjr_5bc"><thead><tr><th align="left" id="d78980e298">
 
 Type of storage
 
-</th><th align="left" id="d78058e299">
+</th><th align="left" id="d78980e301">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d78058e305">
+</th></tr></thead><tbody><tr><td id="d78980e307">
 
 **Internal storage**
 
@@ -128,7 +130,7 @@ Steps
 5.  Select **Submit**.
 
 
-</td></tr><tr><td id="d78058e349">
+</td></tr><tr><td id="d78980e351">
 
 **External storage**
 

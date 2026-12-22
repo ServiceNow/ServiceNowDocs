@@ -16,23 +16,15 @@ breadcrumb: [Entitlements and usage using capabilities, Product adoption, Using 
 
 View the various details for a capability using the Capability details page.
 
-<table id="table_ah3_3rr_tzb"><thead><tr><th>
+<table id="aemc-capability-table"><thead><tr><th>
 
-Capability
+Section
 
 </th><th>
 
 Description
 
 </th></tr></thead><tbody><tr><td>
-
-Workflow
-
-</td><td>
-
-View the workflow for the selected capability.
-
-</td></tr><tr><td>
 
 Product
 
@@ -50,27 +42,19 @@ View if the selected capability is entitled to a subscription.
 
 </td></tr><tr><td>
 
-Usage Status
+Usage status
 
 </td><td>
 
-View the current usage status of the selected capability.**Note:** You can edit the Usage status for the selected capability by selecting the edit icon.
+View the current usage status of the selected capability.**Note:** To edit the usage status for a capability, select the edit icon.
 
 </td></tr><tr><td>
 
-About this capability
+About
 
 </td><td>
 
-View a Now Assist generated summary of description, features, benefits, and related resources when you click on a capability.
-
-</td></tr><tr><td>
-
-Capability Notes
-
-</td><td>
-
-View and edit additional information specific to a capability. You can view these notes by either selecting the capability from the capabilities map or a product adoption roadmap.
+View a Now Assist generated summary of description, features, and benefits when you select a capability.
 
 </td></tr><tr><td>
 
@@ -82,39 +66,27 @@ View which subscriptions provide entitlement to an entitled capability.
 
 </td></tr><tr><td>
 
-Guidelines for phase \(Phase name\)
+Capability notes
 
 </td><td>
 
-View and edit notes specific to the phase for adoption guidance related to the capability that helps to ensure a smooth and effective product adoption. Some examples include prerequisites, dependencies, preparation materials, training, or any other adoption guidance fromServiceNow. **Note:** This section is only available when the capability is selected from the product adoption roadmap.
+View and edit additional information specific to a capability. You can view these notes by either selecting the capability from the capabilities map or a product adoption roadmap.
 
 </td></tr><tr><td>
 
-Support these business objectives
-
-</td><td>
-
-View and edit the business objectives related to a capability. Select **Add business objective** to add or remove business objectives for the selected capability.
-
-</td></tr><tr><td>
-
-Accelerators from the catalog
-
-</td><td>
-
-View the accelerators currently associated with the selected capability. Select an accelerator to view details for the accelerator including activities and time estimates.
-
- Select **View accelerator and initiative** catalog to view your list of accelerators and initiatives.
-
- From accelerator details, you can select **Request accelerator** to initiate the accelerator.
-
-</td></tr><tr><td>
-
-Requested Accelerators
+Related Accelerators
 
 </td><td>
 
 View all the previously requested accelerators for the selected capability.
+
+</td></tr><tr><td>
+
+Related Resources
+
+</td><td>
+
+Lists links to documentation, training, and other resources that help you learn about and adopt the capability. Each resource appears with a title and a short description. Use these links to find release notes, introductory courses, and best-practice guidance for the capability.
 
 </td></tr></tbody>
 </table>

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [View information in a security incident, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Identify all configuration items affected by a security incident
@@ -27,7 +31,7 @@ The BSM map displays the upstream and downstream dependencies for a selected roo
 There are two methods you can use to view the BSM map for a CI:
 
 -   If you want to view CIs from the context of a task, view from the security incident form.
--   If you do not want to view CIs from a task viewpoint, view from the navigation bar.
+-   If you don't want to view CIs from a task viewpoint, view from the navigation bar.
 
 ## Procedure
 
@@ -47,7 +51,7 @@ There are two methods you can use to view the BSM map for a CI:
 
 4.  If you opened the BSM map from the security incident form, you can add a dependent CI to the security incident by right-clicking the CI and selecting **Add Affected CIs**.
 
-    You can also add multiple CIs at a time. Drag a box around the CIs you want to add, right-click the box, and select **Add Affected CIs**.
+    You can also add multiple CIs at a time. Drag a box around the CIs you want to add, select and hold \(or right-click\) the box, and select **Add Affected CIs**.
 
     The CIs are added to the Affected CIs related list of the security incident.
 

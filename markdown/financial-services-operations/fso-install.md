@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Platform Analytics, Financial Services Operations \(FSO\)]
+breadcrumb: [Platform Analytics, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Activate the Platform Analytics solution for Financial Services Operations

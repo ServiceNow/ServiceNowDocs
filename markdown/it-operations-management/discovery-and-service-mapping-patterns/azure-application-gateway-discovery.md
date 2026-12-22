@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Microsoft Azure Application Gateway discovery with Patterns
@@ -253,7 +255,7 @@ Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]
 </td></tr></tbody>
 </table>## Connections discovered by Service Mapping during the top-down discovery
 
-Service Mapping performs the top-down discovery of the Azure Application Gateway in the context of application services. Service Mapping discovers the outgoing http connections from Azure Application Gateway service to pool members, such as virtual machines.
+Service Mapping performs the top-down discovery of the Azure Application Gateway in the context of service instances. Service Mapping discovers the outgoing http connections from Azure Application Gateway service to pool members, such as virtual machines.
 
 **Parent Topic:**[Microsoft Azure Cloud discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-cloud-discovery-patterns.md)
 

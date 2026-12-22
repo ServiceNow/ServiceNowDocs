@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Quality issue management form, Reference, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CoPQ financial requests form
@@ -44,7 +46,7 @@ Issue
 
 </td><td>
 
-Record for which CoPQ action must be performed.
+Record for which CoPQ action must be performed. When you create the financial request from the Financial Request related list of a remediation action plan, this field is automatically set to the issue from that plan. If you change the remediation action plan, the field updates to match. The issue must belong to the selected remediation action plan, or you can't save the record.
 
 </td></tr><tr><td>
 

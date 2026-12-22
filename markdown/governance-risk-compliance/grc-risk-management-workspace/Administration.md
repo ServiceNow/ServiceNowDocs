@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Risk Management detailed setup, Configure, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Risk Management Administration
@@ -29,6 +31,8 @@ Risk criteria thresholds define a high/likely or low/unlikely score as shown:
 |3 = Neutral|3 = Moderate|11-15 = Moderate|
 |4 = Likely|4 = High|16-20 = High|
 |5 = Extremely Likely|5 = Very High|21-25 = Very High|
+
+Each Likelihood, Impact and Score band has a maximum value. For a Likelihood band, it is a percentage \(for example, 60%\). For an Impact or Score band, it is a currency amount. The maximum value is the upper limit of the band: a value at or below it falls in that band. The system calculates a risk score by multiplying the impact amount by the likelihood percentage, and then finds the Score band that contains the result.
 
 |Name|Description|
 |----|-----------|

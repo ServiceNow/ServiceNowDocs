@@ -9,7 +9,9 @@ classification: privacy-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [Respond to an impact assessment, Use smart assessments, Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add data subject type to privacy impact assessment
@@ -18,7 +20,7 @@ Add data subject types to privacy impact assessment from the Employee Center.
 
 ## Before you begin
 
-Role required: sn\_privacy.business\_user or sn\_privacy.admin
+Role required: sn\_privacy.business\_user, sn\_privacy.assessment\_responder
 
 ## About this task
 
@@ -107,5 +109,5 @@ The data subject types appear in a tabular format.
 
 \[Omitted image "add-data-sub-type-to-pia.png"\] Alt text: Data subject types in a tabular format in Employee Center.
 
-**Parent Topic:**[Using Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/using-privacy-mgmt.md)
+**Parent Topic:**[Respond to privacy impact assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/respond-to-a-privacy-smart-assessment.md)
 

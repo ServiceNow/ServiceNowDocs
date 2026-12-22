@@ -11,6 +11,8 @@ last_updated: "2026-09-17"
 reading_time_minutes: 2
 keywords: [AWS Cloud Discovery, SSM Server CI, MID Server properties, AWS Systems Manager]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set the AWS SSM command wait time
@@ -20,7 +22,7 @@ Increase the wait time for AWS Systems Manager \(AWS SSM\) commands to support S
 ## Before you begin
 
 -   Verify that the **sn\_itom\_pattern.aws\_cloud\_discovery\_populate\_server\_ci** system property is set to `true`. For more information, see [Configure Server CI creation during AWS cloud discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/configure-aws-server-ci-cloud-discovery.md).
--   Verify that you have at least version 1.35.1 of Discovery and Service Mapping Patterns.
+-   Verify that you have at least version 1.35.2 of Discovery and Service Mapping Patterns.
 
 Role required: discovery\_admin
 

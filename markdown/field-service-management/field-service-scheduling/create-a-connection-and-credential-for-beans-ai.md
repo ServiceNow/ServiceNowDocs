@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Travel estimate provider, Create a scheduling attribute, Schedule Optimization, Setting up a Field Service scheduling method, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up a connection and credential for Beans.ai travel estimate provider
@@ -45,6 +47,8 @@ Role required: wm\_admin
 6.  Limit the number of location points for each inquiry to Beans.ai.
 
     For more information, see [Schedule Optimization properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/schedule-optimization-properties.md).
+
+    You can test your Beans.ai connection. For more information, see [Map Provider Integrations for Field Service Management: Configure Third-Party Map Providers \[KB2817991\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2817991).
 
 
 ## What to do next

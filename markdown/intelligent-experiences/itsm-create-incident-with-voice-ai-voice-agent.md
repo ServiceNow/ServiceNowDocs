@@ -16,6 +16,8 @@ This AI agent creates new incidents when the user explicitly mentions they want 
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 1.  Check whether the caller already stated their issue during the initial routing or transfer.
 2.  If more context would help, ask up to two follow-up questions \(one at a time\).
 3.  Summarize the issue in one sentence and briefly state any follow-up answers received.

@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [data analysis, agentic workflow, security incident, natural language]
 breadcrumb: [Use agentic workflows, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Analyze security incident data
@@ -25,9 +29,9 @@ Role required: sn\_si.analyst or sn\_si.manager.
 
 ## About this task
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
-This agentic workflow answers questions about the data in Security Incident Response Core. The AI agent returns only the data that you're authorized to access. If you ask about data that your roles don't grant access to, the AI agent responds that it can't provide that information at your access level.
+The Security Incident 360 agentic workflow answers questions about the data in Security Incident Response Core. The AI agent returns only the data that you're authorized to access. If you ask about data that your roles don't grant access to, the AI agent responds that it can't provide that information at your access level.
 
 ## Procedure
 

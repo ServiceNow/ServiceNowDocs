@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Create sightings search configuration records, Security Operations Integration- Sightings Search capability, Integration capabilities, Security Operations Integration Reference, Security Operations common functionality, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Run a Sightings Search
@@ -42,7 +44,7 @@ The Sightings Search capability has a flow, [Security Operations Integration - S
 
 6.  Choose the number of days or a date range to search for data.
 
-<table id="choicetable_cgw_qxn_qz"><tbody><tr><td id="d466084e132">
+<table id="choicetable_cgw_qxn_qz"><tbody><tr><td id="d484141e134">
 
 **Last**
 
@@ -50,7 +52,7 @@ The Sightings Search capability has a flow, [Security Operations Integration - S
 
 The number of hours or days prior to the creation of the incident to search. The default is 7 days. The limit is 99 hours or days.
 
-</td></tr><tr><td id="d466084e144">
+</td></tr><tr><td id="d484141e146">
 
 **between**
 

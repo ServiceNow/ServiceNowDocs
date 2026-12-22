@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Create a cloud catalog item, Cloud Admin Portal, Cloud Provisioning and Governance administration guide, Cloud Provisioning and Governance, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a cloud template-based catalog item
@@ -40,7 +42,7 @@ You can update a template as often as needed. With each update, a new version of
 
 3.  Specify the **Ingestion method**.
 
-<table id="choicetable_nck_fyq_cgb"><tbody><tr><td id="d350072e143">
+<table id="choicetable_nck_fyq_cgb"><tbody><tr><td id="d360206e145">
 
 **Import from URL**
 
@@ -48,7 +50,7 @@ You can update a template as often as needed. With each update, a new version of
 
 Import a template by specifying a public URL where the template resides. Select this option and then click the lock icon \(\[Omitted image "icon\_lock.png"\] Alt text: Lock image\) to unlock the **Cloud template URL** field. Enter the public URL in this field.**Note:** For the public URL, we support only HTTP and HTTPS protocols, and do not support FTP. Ensure that the size of the template does not exceed the default value of 3 MB. You can change the default value of the file size by changing the value in the **sn\_cmp.template\_content\_size\_supported\_inbytes** property in the sys\_properties table. Enter the file size in bytes. There's also a default time-out of five minutes for an HTTP request. You can change the time-out value in the **sn\_cmp.template\_url\_import\_http\_timeout** property in the sys\_properties table. Enter the new value in milliseconds.
 
-</td></tr><tr><td id="d350072e170">
+</td></tr><tr><td id="d360206e172">
 
 **Upload a file**
 
@@ -56,7 +58,7 @@ Import a template by specifying a public URL where the template resides. Select 
 
 Upload a template from your local workstation.
 
-</td></tr><tr><td id="d350072e179">
+</td></tr><tr><td id="d360206e181">
 
 **Use template body**
 
@@ -79,7 +81,7 @@ Paste the contents of the template file in the **Body** field.
 
 6.  Open each parameter with a **Decision** value of **Pending**, select a value, and then click the check mark \[Omitted image "icon-check-mark.png"\] Alt text: Check mark.
 
-<table id="choicetable_o1l_h5r_cgb"><tbody><tr><td id="d350072e270">
+<table id="choicetable_o1l_h5r_cgb"><tbody><tr><td id="d360206e272">
 
 **Skip Update**
 
@@ -87,7 +89,7 @@ Paste the contents of the template file in the **Body** field.
 
 Discards the updates to the template.
 
-</td></tr><tr><td id="d350072e279">
+</td></tr><tr><td id="d360206e281">
 
 **Use template**
 

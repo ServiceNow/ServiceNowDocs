@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Archive process contexts, Administering Playbooks, Configure, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure archive settings for process contexts
@@ -41,9 +43,9 @@ If you want to turn off automated archiving instead, see [Turn off automated arc
     Your change is saved.
 
 
-## Change the wait period to 30 days
+## Change the wait period for automated archival
 
-\[Omitted image "change-archive-wait-period.gif"\] Alt text: Changing the Value from 14 to 30
+\[Omitted video\] Description: Configure automated archival
 
 **Parent Topic:**[Archive process contexts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/archive-process-executions.md)
 

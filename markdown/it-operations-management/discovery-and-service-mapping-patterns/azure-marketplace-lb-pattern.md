@@ -11,6 +11,8 @@ last_updated: "2026-06-18"
 reading_time_minutes: 3
 keywords: [Azure Marketplace, Azure discovery, Azure patterns, Marketplace pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Azure Marketplace pattern-based discovery

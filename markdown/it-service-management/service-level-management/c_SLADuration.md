@@ -10,19 +10,21 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Service Level Management reference, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # SLA duration types
 
 You can select one of two SLA duration types to define the length of time within which a task must be completed before the SLA is breached.
 
-If an SLA schedule is defined, the duration works along with the schedule. In a user-specific duration, you can choose to specify the length of time that an SLA must run before it is marked as breached. Relative durations specify durations that are relative to the start time of the task SLA and are defined using a script.
+If an SLA schedule is defined, the duration works along with the schedule. In a user-specified duration, you can choose to specify the length of time that an SLA must run before it is marked as breached. Relative durations specify durations that are relative to the start time of the task SLA and are defined using a script.
 
 When you define an SLA, you can select either a **user specified duration** or a **relative duration**.
 
 -   **User specified duration**
 
-    Specifies a static duration period, such as **8 hours**, along with a business schedule. The **Duration** field is displayed, enabling you to specify the length of time in days, hours, minutes, and seconds that the SLA must run before it is marked as **breached**. The number of days specified in the **Duration** field is converted to 24- hour blocks.
+    Specifies a static duration period, such as **8 hours**, along with a business schedule. The **Duration** field is displayed, enabling you to specify the length of time in days, hours, minutes, and seconds that the SLA must run before it is marked as **breached**. The number of days specified in the **Duration** field is converted to 24-hour blocks.
 
     Each time you set a duration, an example breach time message is displayed at the top of the form. This helps you understand how the breach date is calculated. For example, with a current date of January 1, 2015, a time of 10:30 a.m., and a duration of 10 hours with no schedule selected, the system displays: `An SLA starting now will end breach on 2015-01-01 20:30 (Actual elapsed time: 10 Hours)`.
 

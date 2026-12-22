@@ -9,7 +9,9 @@ classification: workforce-optimization-for-hr
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Scheduling in Workforce Optimization for HR, Using Workforce Optimization for HR, Workforce Optimization overview, HR Service Delivery, Employee Service Management]
+breadcrumb: [Scheduling in Workforce Optimization for HR, Using Workforce Optimization for HR, Workforce Optimization, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Analyze staff alignment using Demand Forecast in Workforce Optimization for HR
@@ -42,15 +44,15 @@ Using Demand Forecast, you can:
 
 5.  You can click the filter icon and select the assignment groups and shift plans for which you want to view the staff alignment.
 
-<table id="choicetable_pwx_2tw_nnb"><thead><tr><th align="left" id="d382665e120">
+<table id="choicetable_pwx_2tw_nnb"><thead><tr><th align="left" id="d389962e122">
 
 To analyze staff alignment
 
-</th><th align="left" id="d382665e123">
+</th><th align="left" id="d389962e125">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d382665e129">
+</th></tr></thead><tbody><tr><td id="d389962e131">
 
 **For each day**
 
@@ -69,7 +71,7 @@ Select **Day** from the list.The **Total resources needed** row displays the dem
 |Red|The number of agents you have scheduled are less than the demand you have for that interval.|
 |Grey|The demand for the number of agents and the number of agents scheduled is zero for that interval.|
 
-</td></tr><tr><td id="d382665e216">
+</td></tr><tr><td id="d389962e218">
 
 **For a given week**
 

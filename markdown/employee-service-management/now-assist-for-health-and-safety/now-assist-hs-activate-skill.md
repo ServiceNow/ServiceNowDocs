@@ -7,9 +7,11 @@ release: brazil
 product: Now Assist for Health and Safety
 classification: now-assist-for-health-and-safety
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 2
 breadcrumb: [Configure, ServiceNow Otto for Health and Safety, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Activate a ServiceNow Otto for Health and Safety skill
@@ -18,19 +20,18 @@ Activate a ServiceNow Otto for Health and Safety skill to enable the safety team
 
 ## Before you begin
 
-[Install ServiceNow Otto for Health and Safety](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-health-and-safety/now-assist-hs-install.md).
+-   [Install ServiceNow Otto for Health and Safety](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-health-and-safety/now-assist-hs-install.md)
+-   To use the incident summarization and incident pattern skills, also install the Health and Safety Incident Management application \(sn\_hs\_im\_incident\).
 
 Role required: admin
 
 ## About this task
 
-The following table lists the skill that you can access from the AI Admin Hub console.
+The Health and Safety skills are available in the base system with the required configurations.
 
-|Health and Safety feature|Skill|
-|-------------------------|-----|
-|AI skills for Health and Safety|Health and Safety incident summarization|
+For a list of Health and Safety skills that you can access from the AI Admin Hub console, see [ServiceNow Otto for Health and Safety skills, AI agents, and agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-health-and-safety/hs-na-skills-activation-status.md).
 
-The Health and Safety incident summarization skill is available in the base system with the required configurations.
+**Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
 
 **Note:**
 

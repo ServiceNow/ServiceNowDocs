@@ -7,8 +7,14 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-keywords: [semantic table configuration, query generation, AI data explorer, workflow data fabric, WDF, batch add tables semantic table config, bulk add tables semantic table config]
+keywords: [semantic table configuration, query generation, AI data explorer, workflow data fabric, WDF, batch table semantic configuration, bulk table semantic configuration, Query Generation, semantic table configuration, batch addition, bulk addition, Workflow Data Fabric, WDF, semantic layer, Query Generation]
 breadcrumb: [Configure, Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Add a table to the semantic data layer

@@ -9,7 +9,10 @@ classification: performance-analytics
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [bulk removal, record cleanup, owner deletion]
 breadcrumb: [Targets and thresholds, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Bulk delete targets/thresholds or delete another user's personal target or threshold

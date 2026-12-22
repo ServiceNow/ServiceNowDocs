@@ -10,13 +10,15 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Exploring Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # SRM incidents
 
 Track and collaborate on incidents in the Incidents tab, helping you and your teams resolve issues efficiently.
 
-The Incidents tab appears in the Service Reliability Management \(SRM\) Reliability tasks page. Its top header shows description information, tags, priority information, state, service, and assignment group.
+The Incidents tab appears in the Service Reliability Management \(SRM\) Reliability activity page. Its top header shows description information, tags, priority information, state, service, and assignment group.
 
 **Note:** Tags are imported from third-party integrations and attached to incidents. However, you can also create tags to categorize data and drive system logic using the Tag icon \[Omitted image "icon-sr-tag.png"\] Alt text: Tag icon. For more information on creating and viewing tags, see [Manually create SRM tags](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-reliability-management/sr-create-tags.md).
 

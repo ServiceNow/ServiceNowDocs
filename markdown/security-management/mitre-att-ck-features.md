@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using MITRE-ATT&amp;CK to detect and analyze threats
@@ -30,7 +32,7 @@ If you have not enabled automatic rollup of MITRE-ATT&amp;CK information or MITR
 Correlate and perform link analysis of observables, security incidents, and MITRE-ATT&amp;CK related information so that your organization can start hunting for threats.
 -   **[MITRE-ATT&amp;CK heat map and navigator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/mitre-att-ck-heatmap-and-navigator.md)**  
 You can use the MITRE-ATT&amp;CK heat map and navigator for basic navigation and to visualize your overall technique detection coverage.
--   **[Using the MITRE-ATT&amp;CK dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/mitre-dashboards.md)**  
+-   **[Use the MITRE-ATT&amp;CK dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/mitre-dashboards.md)**  
 The MITRE-ATT&amp;CK dashboard provides an executive view of the data source coverage, tactics, and techniques that are used in your organization.
 
 **Parent Topic:**[MITRE-ATT&amp;CK framework overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/about-mitre-attack.md)

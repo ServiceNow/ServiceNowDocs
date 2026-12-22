@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Time series widgets, Performance Analytics widgets, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a relative compare visualization for a time series widget
@@ -40,15 +42,15 @@ For example, this visualization shows the change of the total number of open inc
 
 5.  Specify which indicators to include in the visualization with one of the following options.
 
-<table id="choicetable_pm3_bj1_kt"><thead><tr><th align="left" id="d68828e133">
+<table id="choicetable_pm3_bj1_kt"><thead><tr><th align="left" id="d70081e135">
 
 Option
 
-</th><th align="left" id="d68828e136">
+</th><th align="left" id="d70081e138">
 
 Note
 
-</th></tr></thead><tbody><tr><td id="d68828e142">
+</th></tr></thead><tbody><tr><td id="d70081e144">
 
 **Indicator group**
 
@@ -56,7 +58,7 @@ Note
 
 If you select an indicator group, you cannot select a single indicator.**Warning:** This option is not currently functional. Specify a single indicator and additional widget indicators.
 
-</td></tr><tr><td id="d68828e154">
+</td></tr><tr><td id="d70081e156">
 
 **Indicator**
 

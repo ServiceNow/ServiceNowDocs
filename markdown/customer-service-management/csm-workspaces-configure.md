@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 2
 breadcrumb: [Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace

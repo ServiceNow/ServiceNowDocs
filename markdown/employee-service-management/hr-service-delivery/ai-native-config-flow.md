@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [AI-Native HRSD Implementation, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure HR Service Delivery in AI-Native workflow
@@ -22,7 +24,7 @@ Role required: admin
 
 Install the HR Service Delivery applications: [Install HR Service Delivery apps in the AI-Native workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/hr-service-delivery/install-native-ai-hrsd.md)
 
-Complete the ServiceNow Otto for Setup Platform configuration flow: [Configure the Platform module in ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-config-platform-il.md)
+Complete the Setup Agent Platform configuration flow: [Configure the Platform module in Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-config-platform-il.md)
 
 ## Procedure
 

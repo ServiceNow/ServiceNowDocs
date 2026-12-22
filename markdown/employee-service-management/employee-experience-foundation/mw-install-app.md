@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2025-01-27"
 reading_time_minutes: 1
 breadcrumb: [Moveworks for Employee Center, Configuring Employee Center, Employee Center, Employee Center \(Pro\), Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Install Moveworks for Employee Center application

@@ -9,6 +9,8 @@ last_updated: "2026-09-17"
 reading_time_minutes: 1
 keywords: [enrichment job, statuses, AI confidence score, Data Catalog]
 breadcrumb: [Reference, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Data assets enrichment statuses and AI confidence scores

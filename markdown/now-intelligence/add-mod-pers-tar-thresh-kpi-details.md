@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2023-08-03"
 reading_time_minutes: 2
+keywords: [thresholds, personal thresholds, global thresholds, KPI details]
 breadcrumb: [Targets and thresholds, KPI Details, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create, modify, or delete a threshold in KPI Details

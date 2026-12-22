@@ -1,6 +1,6 @@
 ---
 title: Activate or deactivate a tool
-description: Allow agents to call one MCP server tool through AI Gateway, or block every call to it.
+description: Allow agents to call one MCP server tool through AI Gateway in Super Intelligence Control Tower, or block every call to it.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-activate-tool.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [MCP tools, activate tool, deactivate tool]
 breadcrumb: [Govern tools and data, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Activate or deactivate a tool
 
-Allow agents to call one MCP server tool through AI Gateway, or block every call to it.
+Allow agents to call one MCP server tool through AI Gateway in Super Intelligence Control Tower, or block every call to it.
 
 ## Before you begin
 

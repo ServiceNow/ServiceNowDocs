@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ColdFusion discovery
@@ -164,11 +166,11 @@ cmdb\_ci\_linux\_server
 </td></tr></tbody>
 </table>## Connections discovered by Service Mapping during the top-down discovery
 
-Service Mapping performs the top-down discovery of the Adobe ColdFusion in the context of application services. Service Mapping discovers the outgoing datasource connections from ColdFusion servers to instances of database.
+Service Mapping performs the top-down discovery of the Adobe ColdFusion in the context of service instances. Service Mapping discovers the outgoing datasource connections from ColdFusion servers to instances of database.
 
 ## Example
 
-In this example, the application service map shows the results of a top-down discovery of the ColdFusion Web application service. The application service is comprised of three CIs:
+In this example, the service map shows the results of a top-down discovery of the ColdFusion Web service instance. The service instance is comprised of three CIs:
 
 -   The ColdFusion application server is named **cfusion**.
 -   The ColdFusion application **hdStreetOracle**.

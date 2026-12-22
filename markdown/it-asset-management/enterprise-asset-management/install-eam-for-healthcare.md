@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Installing Enterprise Asset Management for Healthcare, Enterprise Asset Management for Healthcare, Industry-specific EAM solutions, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install Enterprise Asset Management for Healthcare from the ServiceNow Store

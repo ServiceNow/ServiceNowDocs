@@ -9,7 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Visa Spoke, Visa Resolve Online, VROL, Visa Stop Payment Service, VSPS, card disputes, payment disputes, dispute resolution, transaction inquiries, Visa API, REST API integration, merchant collaboration, digital insights, payment services, card services, Visa, Visa Spoke, IES, Interface Elements Specification, Spoke actions, dispute lifecycle, transaction inquiry, virtual account number, compelling evidence, financial services]
 audience: [integrator, administrator]
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
+category: Integration
 ---
 
 # Visa Spoke release notes
@@ -21,7 +22,7 @@ The ServiceNow® Visa Spoke application enables ServiceNow AI Platform to connec
 -   Connect with Visa's REST APIs to manage card disputes with VROL.
 -   Perform transaction inquiries, order digital insights, collaborate with merchants, and handle other dispute events with enhanced security through Visa spoke actions.
 
-See [Visa Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/visa-spoke.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 

@@ -1,47 +1,55 @@
 ---
-title: Configure the Create Work Order agentic workflow for the ServiceNow Otto panel
-description: Configure the Create Work Order AI agent and agentic workflow to appear in the ServiceNow Otto panel.
+title: Configure the Create work order AI agent
+description: Activate the Create work order AI agent and the Create a work order agentic workflow, and add the workflow to the ServiceNow Otto panel.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/field-service-management/work-order-management/configure-the-create-work-order-agentic-workflow.html
 release: brazil
 product: Work Order Management
 classification: work-order-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-25"
 reading_time_minutes: 1
-breadcrumb: [Configure, Set up work orders and tasks, Configure, Field Service Management]
+breadcrumb: [Configure ServiceNow Otto for Field Service Management \(FSM\), Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Configure the Create Work Order agentic workflow for the ServiceNow Otto panel
+# Configure the Create work order AI agent
 
-Configure the Create Work Order AI agent and agentic workflow to appear in the ServiceNow Otto® panel.
+Activate the Create work order AI agent and the Create a work order agentic workflow, and add the workflow to the ServiceNow Otto® panel.
 
 ## Before you begin
 
-Role required: wm\_admin
+The ServiceNow Otto® panel must be turned on for the instance. For more information, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-now-assist-panel.md).
+
+Role required: wm\_adminand sn\_aia.admin
 
 ## About this task
 
-The Create Work Order agentic workflow allows users to create work orders from the ServiceNow Otto® panel. The Create Work Order AI agentic workflow is not activated by default, and must be configured to appear in the ServiceNow Otto® panel.
+Starting with the December 2026 release, the Create work order AI agent and the Create a work order agentic workflow are inactive after a first install. Turn on the agent first, then the workflow. Turning on the workflow does not turn on the agent. Upgraded instances keep their current settings.
+
+In the ServiceNow Otto® panel, users reach the Create work order AI agent through the Create a work order agentic workflow. The agent does not need the ServiceNow Otto® panel channel switch configured separately.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Create and manage** &gt; **Agentic workflows**.
+1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Home**.
 
-2.  Select **Create work order**.
+2.  In the application picker, select **Field Service Management AI agent collection**.
 
-3.  Select **Select channels and status**.
+3.  Select **Agentic solutions**, select **AI Agents**, then select **Create work order**.
 
-4.  Toggle the **Display** for the ServiceNow Otto® panel so that it's turned on.
+4.  Select **Activate** to turn on the Create work order AI agent.
 
-    \[Omitted image "work-order-otto-panel.png"\] Alt text: servicenow otto panel selection
+5.  Select **Agentic solutions**, select **Agentic workflows**, then select **Create a work order**.
 
-    You have enabled the agentic workflow in the ServiceNow Otto® panel. If the option isn't available, you must enable the panel first. For more information, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-now-assist-panel.md).
+6.  Select **Activate** to turn on the Create a work order agentic workflow.
 
-5.  Select **Save and test**.
+7.  In **Channels**, turn on **Otto panel**.
+
+8.  Select **Save**.
 
 
 ## Result
 
-The Create Work Order agentic workflow will appear in the ServiceNow Otto® panel. The workflow can be triggered by asking ServiceNow Otto® to create a work order, or by selecting the Create Work Order button. For more information, see [Create a work order using ServiceNow Otto for Field Service Management \(FSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/create-work-order-now-assist-fsm.md).
+The Create a work order agentic workflow appears in the ServiceNow Otto® panel. Users can trigger it by asking ServiceNow Otto® to create a work order. For more information, see [Create a work order using ServiceNow Otto for Field Service Management \(FSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/create-work-order-now-assist-fsm.md).
 

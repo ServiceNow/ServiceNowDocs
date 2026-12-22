@@ -7,7 +7,7 @@ release: brazil
 product: Authentication
 classification: authentication
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 4
 keywords: [configure human-assisted SMS OTP, HA SMS OTP service configuration, delivery mode, phone number resolution]
 breadcrumb: [Human-assisted SMS OTP authentication, Authentication factors, Authentication, Access Management]
@@ -78,7 +78,7 @@ Global User Lockout Duration \(days\)
 
 </td><td>
 
-The number of days a user is prevented from requesting further OTPs after exhausting their allowed retry attempts.
+The number of days a user is prevented from requesting further OTPs after exhausting their allowed retry attempts. The maximum is 15 days.
 
 </td><td>
 
@@ -118,11 +118,11 @@ Phone Number Resolution
 
 How the platform resolves the end user's phone number for OOB delivery. -   Provided by calling application: phone number is passed in the API request.
 -   Resolved from configured table: platform looks up the phone from the table and column configured below.
-Applies to OOB only.
+Applies to OOB only. When Delivery Mode is BYO, this option isn't shown, and only Provided by calling application is available.
 
 </td><td>
 
-Config-table lookup
+Resolved from configured table
 
 </td></tr><tr><td>
 

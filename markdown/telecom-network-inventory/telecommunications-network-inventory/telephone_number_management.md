@@ -19,7 +19,7 @@ Learn about telephone blocks, telephone numbers, and allocating telephone number
 ## Telephone number infrastructure
 
 -   **Telephone block**: A telephone block is a pool of telephone numbers that are allocated to a telco operator by an administrator.
--   **Telephone number**: A telephone number is a unique numerical identifier that is assigned to a telephone line or device for making and receiving telephone calls. You can add, review, and update the list of telephone numbers.
+-   **Telephone number**: A telephone number is a unique numerical identifier that is assigned to a telephone line or device for making and receiving telephone calls. You can add, review, and update the list of telephone numbers.You can also record the carrier of an individual telephone number, for example for a ported-in number. For numbers that belong to a block, the carrier comes from the block.
 -   **Telephone number allocation**: A telephone number allocation consists of all the telephone numbers that are either allocated or available to allocate to the customer.
 
 .

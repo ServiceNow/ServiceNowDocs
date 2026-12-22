@@ -5,11 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ae-limitations.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 3
 keywords: [Autonomous Engineer, limitations, constraints, Build Agent, regulated environments]
 audience: programmer
 breadcrumb: [Overview, Autonomous Engineer, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: AI-assisted application development
 ---
 
 # Autonomous Engineer limitations
@@ -53,6 +54,10 @@ In regulated environments where Build Agent v2 is unavailable, you can continue 
 
 -   Core update set and Git workflows in ServiceNow Studio.
 -   Instance Scan
+
+## Work item limits
+
+A work item description can contain up to 40,000 characters.
 
 ## Feedback on Autonomous Engineer
 

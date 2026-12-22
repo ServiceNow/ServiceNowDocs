@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Renewal details, Contract repository record, Certificate of completion, Renewal history]
 breadcrumb: [Contract renewals, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # View renewal details

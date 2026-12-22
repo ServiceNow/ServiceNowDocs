@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage failure and resolution codes, Configure, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Import failure and resolution codes in bulk
@@ -75,6 +77,6 @@ Role required: sn\_eam.enterprise\_admin or inventory\_admin
     -   Code ignored
     -   Code skipped
     -   Code errors
--   If the import is successful, the Status of the asset import changes from **Draft** to **Completed**.
+-   If the import completed with or without any errors, the status of the asset import changes from Draft to Completed.
 -   If there are no issues with the template, all the codes that you imported are shown in the Codes list.
 

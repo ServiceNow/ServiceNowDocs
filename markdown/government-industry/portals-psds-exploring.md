@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Explore, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Self-service Portals for Public Sector Digital Services
@@ -35,7 +37,7 @@ Self-service in Public Sector offers the following benefits:
 
 ## Playbooks for Portals
 
-Whether you're a government service agent or a constituent using the Government Service Portal or Grants Management Portal, you can use Public Sector Digital Services playbooks on service portals to complete the tasks and activities needed to resolve your requests. Playbooks on service portals \(for constituents using the Government Service Portal or Grants Management Portal\) integrates seamlessly into Playbooks for government service agents using the Public Sector Workspace, giving both parties the step-by-step guidance for the case flow process and the contextual information that you need to successfully complete each stage of the flow and its associated activities.
+Government service agents and constituents can use Public Sector Digital Services playbooks on service portals to complete the tasks and activities needed to resolve requests. Portals support both the Government Service Portal and the Grants Management Portal. Playbooks on service portals integrate with Playbooks for government service agents using the Public Sector Workspace. Both parties receive step-by-step guidance for the case flow process and the contextual information needed to complete each stage and its associated activities.
 
 Guided intake with playbooks on service portals makes it effortless to fill out a form or provide information for a case. Playbooks offer a clear roadmap that indicates your progress in the submission process and the remaining steps that you need to complete. If needed, you can navigate back to a previous step, or use intuitive options and input controls that enable you to input information in a detailed manner. Additionally, you can save an application or intake form that is not yet ready for submission and resume work on it later.
 
@@ -49,7 +51,7 @@ With Playbooks for Portals, you get a guided interface where you can take prompt
 -   Decreased case resolution time. Track and complete the requested tasks promptly and accurately. You can get a faster case resolution with Playbooks for Portals.
 -   Increased visibility. Get visibility into the status of the case and get insights into the expected resolution time.
 
-These playbooks are designed to guide you through the steps of the intake process. Within the playbooks, you can locate the tasks that are assigned to the case, view all ongoing activities with the associated actions, and do the actions on the assigned tasks. The activity stream for the case playbook enables you to track your progress. If it's available, you can also see the related information about the case.
+These playbooks are designed to guide you through the steps of the intake process. Within the playbooks, you can locate the tasks assigned to the case and view all ongoing activities with their associated actions. You can also complete the actions on the assigned tasks. The activity stream for the case playbook enables you to track your progress. If it's available, you can also see the related information about the case.
 
 The playbook includes multiple activities. You can see the activity stream against the case playbook, the task on the playbook, and the related information for the case as available. When using a playbook, you can do the following actions:
 
@@ -92,5 +94,5 @@ As constituents answer questions and select options presented by Virtual Agent, 
 
 If constituents want to chat with an agent, Virtual Agent hands them off to a live agent. To provide this resource, use the Connect Support feature.
 
-To learn more about chat, see [Configure chat channel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/c_ChatFeature.md).
+To learn more about chat, see .
 

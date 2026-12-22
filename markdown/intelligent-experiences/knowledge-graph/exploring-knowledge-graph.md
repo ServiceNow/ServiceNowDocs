@@ -12,6 +12,7 @@ reading_time_minutes: 5
 keywords: [Knowledge Graph, knowledge graph schema, Knowledge Graph Designer, natural language queries, semantic layer, graph entities, graph relationships, slot-filling, user context, kg\_admin, workflow data fabric, no-code schema design, enterprise data graph, personalized AI experiences]
 audience: administrator
 breadcrumb: [Knowledge Graph, Managing data for AI, Enable AI Experiences]
+category: Knowledge Graph
 ---
 
 # Exploring Knowledge Graph

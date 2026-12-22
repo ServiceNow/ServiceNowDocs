@@ -5,10 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/configure-scan-engine-properties.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-08"
 reading_time_minutes: 5
 keywords: [impact scan engine, scan properties, scheduled scans]
-breadcrumb: [Scan Engine properties, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Scan Engine properties, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Configure Scan Engine properties
@@ -19,7 +19,7 @@ Configure the primary scanning capabilities and configuration options for schedu
 
 Review these properties before you [Run Scan Engine](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/run-scan-engine.md) or to make changes to Scan Engine behavior.
 
-Role required: scan\_engine\_admin and Impact \_admin
+Role required: sn\_se.scan\_engine\_admin
 
 ## Procedure
 
@@ -95,7 +95,7 @@ Scan read-only records
 </td><td>
 
 -   Include read-only records in the scan
--   API name: **scan\_read\_only**
+-   Field: **scan\_read\_only**
 -   Read-only records are set to scan by default
 
 
@@ -121,7 +121,7 @@ Average development rate
 
 </td><td>
 
-This figure calculates the cost of technical debt that displays on your dashboard by multiplying the hourly development rate by the estimated time to resolve each finding in the system.
+This figure calculates the cost of technical debt that displays on your dashboard. The hourly development rate is multiplied by the estimated time to resolve each finding in the system.
 
 </td></tr><tr><td>
 
@@ -190,6 +190,29 @@ Max Scan Retry Attempts
 -   This limit applies only to stalled scans. Scans that resume after a routine, expected platform or application upgrade pause don't count against it.
 -   This limit does not apply to on-demand scans, which have their own separate pre-start requeue limit.
 
+
+</td></tr><tr><td>
+
+Definition runtime warning \(minutes\)
+
+</td><td>
+
+-   Default: 30 minutes.
+-   When a definition runs longer than this limit on a table, the scan messages name the definition and the table.
+-   Set to `0` to turn off the warning.
+ **Note:** The 30 minute default applies automatically when you upgrade. If you have legitimately long scans on very large tables, raise the skip limit or set it to `0`.
+
+</td></tr><tr><td>
+
+Definition runtime skip \(minutes\)
+
+</td><td>
+
+-   Default: 120 minutes.
+-   When a definition runs longer than this limit on a table, the whole batch is skipped, as if **Skip batch** had been selected. Existing findings are kept. Records the batch hadn't reached aren't evaluated in that scan.
+-   Set to `0` to turn off the automatic skip.
+-   Accepts whole numbers only.
+ **Note:** The 120 minute default applies automatically when you upgrade. If you have legitimately long scans on very large tables, raise the skip limit or set it to `0`.
 
 </td></tr><tr><td>
 

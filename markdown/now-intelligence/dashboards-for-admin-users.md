@@ -5,9 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/now-intelligence/dashboards-for-admin-users.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-25"
 reading_time_minutes: 6
+keywords: [analytics admins, dashboard management, admin tools]
 breadcrumb: [Explore, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Dashboards for analytics admins
@@ -18,7 +21,7 @@ Use Platform Analytics dashboards to access, organize, and share data in a visua
 
 On Brazil instances, you can find both Core UI dashboards and Platform Analytics experience dashboards in the Dashboards library.
 
-To find dashboards in Platform Analytics, navigate to **All** &gt; **Platform Analytics** &gt; **Library** &gt; **Dashboards**. For users with admin roles, the dashboards page includes tools that are designed to help administrators efficiently manage the dashboards. Administrators can monitor the usage, perform dashboard-specific tasks, such as deleting or deactivating dashboards, and also identify the key insights with filters.
+To find dashboards in Platform Analytics, navigate to **All** &gt; **Platform Analytics** &gt; **Library** &gt; **Dashboards**. For users with admin roles, the dashboards page includes tools that help administrators efficiently manage the dashboards. Administrators can monitor the usage, perform dashboard-specific tasks, such as deleting or deactivating dashboards, and also identify the key insights with filters.
 
 You can also directly access Dashboards from the left navigation in Platform Analytics library pages.
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a project using agentic AI
@@ -34,15 +36,15 @@ You must have the agentic AI plugin installed.
 
 3.  Provide details on the Set objectives tab.
 
-<table id="choicetable_j24_f5k_nzb"><thead><tr><th align="left" id="d104612e98">
+<table id="choicetable_j24_f5k_nzb"><thead><tr><th align="left" id="d83252e100">
 
 Field
 
-</th><th align="left" id="d104612e101">
+</th><th align="left" id="d83252e103">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d104612e107">
+</th></tr></thead><tbody><tr><td id="d83252e109">
 
 **Select type**
 
@@ -50,7 +52,7 @@ Description
 
 Select `Project`.
 
-</td></tr><tr><td id="d104612e119">
+</td></tr><tr><td id="d83252e121">
 
 **Name**
 
@@ -58,7 +60,7 @@ Select `Project`.
 
 Provide an intuitive name for the project that you’re creating.
 
-</td></tr><tr><td id="d104612e128">
+</td></tr><tr><td id="d83252e130">
 
 **Short description**
 
@@ -66,7 +68,7 @@ Provide an intuitive name for the project that you’re creating.
 
 Provide a short description for the project you’re creating.
 
-</td></tr><tr><td id="d104612e137">
+</td></tr><tr><td id="d83252e139">
 
 **Source Type**
 
@@ -74,7 +76,7 @@ Provide a short description for the project you’re creating.
 
 Select `Agentic AI data` from the list.
 
-</td></tr><tr><td id="d104612e150">
+</td></tr><tr><td id="d83252e152">
 
 **Table**
 
@@ -82,7 +84,7 @@ Select `Agentic AI data` from the list.
 
 This is auto-populated \(Execution Plan\).
 
-</td></tr><tr><td id="d104612e159">
+</td></tr><tr><td id="d83252e161">
 
 **Mark as restricted**
 
@@ -92,7 +94,7 @@ Select the check box if you want to limit project access to the owner and the us
 
 When you’re dealing with sensitive data and must restrict access, you can use this option.
 
-</td></tr><tr><td id="d104612e172">
+</td></tr><tr><td id="d83252e174">
 
 **Auto retire**
 
@@ -108,7 +110,7 @@ This field is available only if you choose the type as **Project**.
 
  **Note:** If a project has been automatically retired, you can remine it directly. Remining a retired project automatically sets its state to Draft if the project wasn't shared earlier, or to Published if it was shared. Previously, you had to open the project and manually change its state to Draft or Published before you could remine it.
 
-</td></tr><tr><td id="d104612e212">
+</td></tr><tr><td id="d83252e214">
 
 **Add a KPI dashboard**
 
@@ -116,7 +118,7 @@ This field is available only if you choose the type as **Project**.
 
 Select the check box if you want to add a KPI dashboard. You must then select a dashboard. If you want to create a dashboard, select the **New Dashboard** button. It automatically takes you to the Performance Analytics workspace.
 
-</td></tr><tr><td id="d104612e227">
+</td></tr><tr><td id="d83252e229">
 
 **Quick start**
 

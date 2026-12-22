@@ -8,6 +8,9 @@ topic_type: task
 last_updated: "2026-09-30"
 reading_time_minutes: 1
 breadcrumb: [Fulfill In-store operations cases and tasks on the Retail Portal, Create and manage store plans, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a Store Task on the Retail Portal

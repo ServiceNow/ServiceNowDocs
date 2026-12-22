@@ -9,6 +9,8 @@ last_updated: "2026-07-26"
 reading_time_minutes: 2
 keywords: [product adoption roadmap, versioning, roadmap history, version control]
 breadcrumb: [View a product adoption roadmap, Product adoption, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Product adoption roadmap versioning

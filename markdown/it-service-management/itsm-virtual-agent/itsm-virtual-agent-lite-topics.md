@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setting up, ITSM Virtual Agent Lite, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # \(Legacy\) ITSM Virtual Agent Lite prebuilt topics

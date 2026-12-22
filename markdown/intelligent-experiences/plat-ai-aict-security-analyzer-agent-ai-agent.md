@@ -1,23 +1,23 @@
 ---
-title: AICT security analyzer AI agent
-description: This AI agent generates context for a detected AI security event by aggregating asset, prompt, cross-threat, and correlation data. It then computes a confidence score from detection strength, event risk, and authorization signals.Post-runtime probabilistic metrics require that the AICT Security Analyzer agent is turned on. Both the AI agent and probabilistic metrics are turned off by default, and the sampling rate for the metrics is set to 1%. Turn them on to get additional monitoring and analysis of your AI systems.
+title: Control Tower security analyzer AI agent
+description: This AI agent generates context for a detected AI security event by aggregating asset, prompt, cross-threat, and correlation data. It then computes a confidence score from detection strength, event risk, and authorization signals.If you've configured LLM-based event evaluation, Post-runtime probabilistic metrics require that the Control Tower Security Analyzer agent is turned on. Both the AI agent and probabilistic metrics are turned off by default, and the sampling rate for the metrics is set to 1%. Turn them on to get additional monitoring and analysis of your AI systems in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/plat-ai-aict-security-analyzer-agent-ai-agent.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-16"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [ServiceNow AI Platform AI agents, ServiceNow AI Platform, AI agents library, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
-# AICT security analyzer AI agent
+# Control Tower security analyzer AI agent
 
 This AI agent generates context for a detected AI security event by aggregating asset, prompt, cross-threat, and correlation data. It then computes a confidence score from detection strength, event risk, and authorization signals.
 
 ## Workflow
 
-For all security events, the agent deterministically executes outcomes in a single finalization step: creating a security incident for critical severity events with no open duplicate, saving a triage record capturing the full verdict and rationale, and triggering an AI insight for platform-wide visibility after the triage record is committed.
+For security events, the agent deterministically executes outcomes in a single finalization step: creating a security incident for critical severity events with no open duplicate, saving a triage record capturing the full verdict and rationale, and triggering an AI insight for platform-wide visibility after the triage record is committed.
 
 1.  Retrieve the detected AI security event record and gather its full context, including the related asset, prompt, cross-threat indicators, and recent threat correlation.
 2.  If the event context indicates an error, finalize the analysis immediately with the error details and stop. If the event is missing, or lacks its event type, asset, or target record, the agent saves a triage record with verdict error, score 0, and the error details.
@@ -118,9 +118,9 @@ Not applicable.
 </td></tr></tbody>
 </table>**Parent Topic:**[ServiceNow AI Platform AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/platform-ai-agents-overview.md)
 
-## AICT Security Analyzer agent and Post-runtime settings
+## Control Tower Security Analyzer agent and post-runtime settings
 
-Post-runtime probabilistic metrics require that the AICT Security Analyzer agent is turned on. Both the AI agent and probabilistic metrics are turned off by default, and the sampling rate for the metrics is set to 1%. Turn them on to get additional monitoring and analysis of your AI systems.
+If you've configured LLM-based event evaluation,Post-runtime probabilistic metrics require that the Control Tower Security Analyzer agent is turned on. Both the AI agent and probabilistic metrics are turned off by default, and the sampling rate for the metrics is set to 1%. Turn them on to get additional monitoring and analysis of your AI systems in Super Intelligence Control Tower.
 
 ### Metrics turned off by default
 

@@ -8,8 +8,10 @@ product: Incident Management
 classification: incident-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Managing incidents, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Working with the incident record form
@@ -18,6 +20,7 @@ After an incident is created, you can use the incident record form to track, pro
 
 On the incident form, you can perform actions to manage and resolve the incident:
 
+-   To summarize the incident record information, select **Summarize** in the Summarize this incident banner. This option is available only if ServiceNow Otto for IT Service Management \(ITSM\) incident summarization skill is activated on your instance. For more information on configuring and activating the skill, see [Customize a ServiceNow Otto for IT Service Management \(ITSM\) Incident Summarization skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/cust-now-assist-itsm-record-summ-skill.md).
 -   To email the incident record, select the more options icon \[Omitted image "more-options.png"\] Alt text: in the title bar and select **Email**.
 
     The user who requested the incident and the user who is assigned to the incident are automatically populated in the list of recipients.

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/mcp-dcr-a.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-03"
+last_updated: "2026-11-23"
 reading_time_minutes: 2
 breadcrumb: [Model Context Protocol connectors, Build integrations with connectors, Connect, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Dynamic client registration
@@ -21,7 +23,7 @@ Connect an MCP connector in Connect Hub to enable AI agents in Workflow Data Fab
 
 ## About this task
 
-Dynamic client registration enables you to connect an MCP connector that supports automatic OAuth authorization, such as Linear. In this, Connect Hub redirects you to the third-party provider's authorization page, where you approve the connection. No Client ID or Client secret is required. If the connector you want to use requires manual setup with a Client ID and Client secret, see [Manual client registration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/mcp-mcr-a.md).
+Dynamic client registration enables you to connect an MCP connector that supports automatic OAuth authorization, such as Linear. Connect Hub redirects you to the third-party provider's authorization page, where you approve the connection. No Client ID or Client secret is required. If the connector you want to use requires manual setup with a Client ID and Client secret, see [Manual client registration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/mcp-mcr-a.md).
 
 For the list of available MCP connectors, see [Available Enterprise MCP Registries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/mcp-reg-enterprise.md).
 
@@ -29,7 +31,7 @@ For the list of available MCP connectors, see [Available Enterprise MCP Registri
 
 1.  Navigate to **All** &gt; **Workflow Data Fabric** &gt; **Connect Hub**.
 
-2.  Click **Create** and select **Model Context Protocol**.
+2.  Select **Create** and select **Model Context Protocol**.
 
     The list of all available MCP connectors is displayed.
 

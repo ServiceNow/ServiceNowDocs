@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Working with SRM services, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Remove a service from SRM
@@ -32,7 +34,7 @@ Remove one or more services from SRM when you no longer need to track their reli
 -   Deletes all draft service level objectives \(SLOs\) associated with the service. Those SLOs aren't recoverable.
 -   Retires all active SLOs associated with the service. Those SLOs are no longer active but remain visible in SRM.
 
-Removing a service from SRM doesn't affect the service reliability tasks, such as alerts, change tasks, or incidents. The service also remains in the CMDB, and you can add it back to SRM at any time.
+Removing a service from SRM doesn't affect the service reliability activity, such as alerts, change tasks, or incidents. The service also remains in the CMDB, and you can add it back to SRM at any time.
 
 **Note:** The following procedure shows how to remove services from SRM using the Services page. You can also remove services using the Teams page by selecting a team and then the **Services managed** tab.
 

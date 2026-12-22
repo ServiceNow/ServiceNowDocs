@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Create and manage enterprise assets, Managing enterprise models and assets, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Asset performance reports in the Enterprise Asset Workspace
@@ -154,7 +156,7 @@ Mean time between failures \(MTBF\) \(in hours\)
 </td><td>
 
 ```
-(Operating hours - Total planned downtime - Total unplanned downtime)/(Total unplanned outages)
+(Operating hours - Total planned downtime)/(Total unplanned outages)
 ```
 
 </td></tr><tr><td>
@@ -192,7 +194,7 @@ Planned downtime
 
 </td><td>
 
-The duration from when the asset transitioned from the Work in progress state to the Closed complete state for work order tasks of the work types Planned Maintenance or Calibration, within the asset schedule.
+The duration from when the asset transitioned from the Work in progress state to the Closed complete or Closed incomplete state for work order tasks of the work types Planned Maintenance or Calibration, within the asset schedule.
 
 </td></tr><tr><td>
 
@@ -200,7 +202,9 @@ Unplanned downtime
 
 </td><td>
 
-The duration from when the asset transitions from the In use state to any repair state, such as In stock - Pending repair, In stock - Pending disposal, or In stock - Defective, until it returns to the In use state, within the asset schedule.If there's no repair state present on the asset through a repair order or other processes, the Work in progress duration of the Breakfix work order task type is used to determine the outage duration. However, if there are overlapping durations between the repair state and the Breakfix work order tasks, the combined duration of both is considered. The asset schedule is also considered when determining the outage duration.
+The duration from when the asset transitions from the In use state to any repair state, such as In stock - Pending repair, In stock - Pending disposal, or In stock - Defective, until it returns to the In use state.If there's no repair state present on the asset through a repair order or other processes, the Work in progress duration of the Breakfix work order task type is used to determine the outage duration. However, if there are overlapping durations between the repair state and the Breakfix work order tasks, the combined duration of both is considered.
+
+Unplanned downtime isn't limited to the asset schedule. The entire duration of an unplanned outage is counted, regardless of whether it occurs within, outside, or across the asset's scheduled hours.
 
 </td></tr><tr><td>
 

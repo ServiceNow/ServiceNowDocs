@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Synchronize agent calendar with the Microsoft Outlook calendar, Setting up, Scheduling, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up the Workforce Optimization for ITSM agent calendar integration with their Microsoft Outlook calendar

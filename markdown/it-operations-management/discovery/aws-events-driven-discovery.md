@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-15"
 reading_time_minutes: 3
 breadcrumb: [Discovery for AWS, Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS events-driven discovery

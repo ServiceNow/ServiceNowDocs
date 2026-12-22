@@ -18,7 +18,7 @@ Service Order Management \(SOM\) is a domain of order management that is respons
 
 Use service orders for the activation of new services or for the post-sales requests for the services that were activated for and delivered to customers at earlier dates. By using this process, you ensure that service orders are correct and handled efficiently throughout the entire fulfillment process.
 
-Most of the service orders that you process are captured from third-party customer order management systems through the Service Order Open API. The Service Order Open API is a ServiceNow implementation of the TM Forum TMF641 Service Ordering Open API specification. To learn more, see Service Order Open API.
+Most of the service orders that you process are captured from third-party customer order management systems through the Service Order Open API. The Service Order Open API is a ServiceNow implementation of the TM Forum TMF641 Service Ordering Open API specification. To learn more, see [Service Order Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/service-order-open-api.md).
 
 ## Service order direct entry
 
@@ -61,7 +61,7 @@ If the service order manager approves a service order, the following process occ
 -   The **State** field changes to In Progress.
 -   Service order decomposition takes place next. Decomposition is based on the service specification, specification relationships, and decomposition rules in the catalog. This process creates all required service and resource orders for each approved service order line item and then triggers the order fulfillment workflow for each domain order.
 -   To learn more, see the following:
-    -   [Create specification relationships, quantity mapping, and decomposition rules for Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-specification-rels.md)
+    -   [Create specification relationships and quantity mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-specification-rels.md)
     -   [Approving and fulfilling service orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/service-order-mgt-fulfillment-processing.md)
     -   [Service order decomposition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/service-order-mgt-order-decomposition.md)
 

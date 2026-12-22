@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Working with Space Planning, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage scenarios using Space Planning
@@ -43,15 +45,15 @@ Role required: sn\_wsd\_spcmgmt.space\_planner, sn\_wsd\_spcmgmt.scenario\_reade
 
 4.  Manage the scenarios based on your requirement.
 
-<table id="choicetable_zfx_yfn_g3c"><thead><tr><th align="left" id="d571192e134">
+<table id="choicetable_zfx_yfn_g3c"><thead><tr><th align="left" id="d582719e136">
 
 Action
 
-</th><th align="left" id="d571192e137">
+</th><th align="left" id="d582719e139">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d571192e143">
+</th></tr></thead><tbody><tr><td id="d582719e145">
 
 **Create a scenario**
 
@@ -69,7 +71,7 @@ The new scenario is created in the **Processing** state and takes some time to m
 4.  Select the Refresh icon \[Omitted image "refresh-icon.png"\] Alt text: to check if your scenario has moved to the **Draft** state.
 
 
-</td></tr><tr><td id="d571192e198">
+</td></tr><tr><td id="d582719e200">
 
 **Create a copy of a scenario**
 
@@ -77,7 +79,7 @@ The new scenario is created in the **Processing** state and takes some time to m
 
 Create a copy of an existing scenario to make minor changes to an already created scenario.For more information about creating a scenario copy, see [Create a copy of an existing scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/create-copy-of-scenario.md).
 
-</td></tr><tr><td id="d571192e216">
+</td></tr><tr><td id="d582719e218">
 
 **View or edit a scenario**
 
@@ -85,7 +87,7 @@ Create a copy of an existing scenario to make minor changes to an already create
 
 Select a scenario to view information like the floor details and space KPIs. Edit a scenario to allocate spaces to projects and neighborhoods, assign spaces to users, or edit space assignments.For more information about viewing and editing scenarios, see [Viewing or editing a scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/viewing-editing-scenario.md).
 
-</td></tr><tr><td id="d571192e234">
+</td></tr><tr><td id="d582719e236">
 
 **Publish a scenario**
 
@@ -93,7 +95,7 @@ Select a scenario to view information like the floor details and space KPIs. Edi
 
 Publish a scenario so it’s available for others to view in a read-only mode. Share the scenario with colleagues or stakeholders to review.For more information about publishing a scenario, see [Publish a scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/publish-a-scenario.md)
 
-</td></tr><tr><td id="d571192e252">
+</td></tr><tr><td id="d582719e254">
 
 **Review a scenario**
 
@@ -101,7 +103,7 @@ Publish a scenario so it’s available for others to view in a read-only mode. S
 
 Review a scenario created by a colleague, and share feedback before it is deployed.For more information about reviewing a scenario, see [Review a scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/review-a-scenario.md).
 
-</td></tr><tr><td id="d571192e270">
+</td></tr><tr><td id="d582719e272">
 
 **Send a scenario for approval**
 
@@ -109,7 +111,7 @@ Review a scenario created by a colleague, and share feedback before it is deploy
 
 Send a published scenario for approval to the workplace managers of your organization.For more information about sending a scenario for approval, see [Send a scenario for approval](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/send-a-scenario-for-approval.md).
 
-</td></tr><tr><td id="d571192e288">
+</td></tr><tr><td id="d582719e290">
 
 **Deploy a scenario**
 
@@ -117,7 +119,7 @@ Send a published scenario for approval to the workplace managers of your organiz
 
 Deploy a scenario to implement the changes in the production workplace data.For more information about deploying a scenario, see [Deploy a scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown).
 
-</td></tr><tr><td id="d571192e306">
+</td></tr><tr><td id="d582719e308">
 
 **Change the owner of a scenario**
 

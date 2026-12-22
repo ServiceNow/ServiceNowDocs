@@ -1,6 +1,6 @@
 ---
 title: Governing AI asset risk and compliance
-description: Get a consolidated view of your AI asset's regulatory risk classification, compliance posture, control effectiveness metrics, and governance artifacts from the Risk &amp; compliance tab.
+description: Get a consolidated view of your AI asset's regulatory risk classification, compliance posture, control effectiveness metrics, and governance artifacts from the Risk &amp; compliance tab in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-airc-ai-asset.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [AI asset risk and compliance, regulatory risk classification, compliance score, aggregated risk rating, risk heat map]
 breadcrumb: [Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Governing AI asset risk and compliance
 
-Get a consolidated view of your AI asset's regulatory risk classification, compliance posture, control effectiveness metrics, and governance artifacts from the Risk &amp; compliance tab.
+Get a consolidated view of your AI asset's regulatory risk classification, compliance posture, control effectiveness metrics, and governance artifacts from the Risk &amp; compliance tab in Super Intelligence Control Tower.
 
 When you open an AI asset record, the Risk &amp; compliance tab provides a consolidated view of regulatory risk classification, compliance posture, control effectiveness metrics, and associated governance tasks.
 

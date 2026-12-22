@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Datacenter, Alibaba Cloud, Alibaba Cloud datacenter discovery, Alibaba Cloud datacenter pattern, Alibaba Cloud patterns, Alibaba Cloud discovery]
 breadcrumb: [Alibaba Cloud discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Alibaba Cloud datacenter pattern-based discovery

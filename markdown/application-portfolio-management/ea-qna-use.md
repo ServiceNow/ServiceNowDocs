@@ -1,26 +1,30 @@
 ---
-title: Working with Enterprise Architecture query agent
-description: You can ask the Enterprise Architecture query agent natural language questions about your enterprise architecture portfolio using the ServiceNow Otto panel in Enterprise Architecture Workspace.
+title: Use the Enterprise Architecture query agent
+description: Ask the Enterprise Architecture query agent natural language questions about your enterprise architecture portfolio using the ServiceNow Otto panel in Enterprise Architecture Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/ea-qna-use.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Working with Enterprise Architecture query agent
+# Use the Enterprise Architecture query agent
 
-You can ask the Enterprise Architecture query agent natural language questions about your enterprise architecture portfolio using the ServiceNow Otto® panel in Enterprise Architecture Workspace.
+Ask the Enterprise Architecture query agent natural language questions about your enterprise architecture portfolio using the ServiceNow Otto® panel in Enterprise Architecture Workspace.
 
 ## Before you begin
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
 
-Before using the Enterprise Architecture query agent with CMDB relationship data, confirm that an administrator has activated the required Knowledge Graph system properties. For information, see [Enable Knowledge Graph system properties for the Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/set-kg-system-properties-ea-qna.md). Also, check if the ServiceNow Otto® panel is active. For information, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-now-assist-panel.md).
+Before using the Enterprise Architecture query agent with CMDB relationship data, confirm that an administrator has activated the required Knowledge Graph system properties. For information, see [Enable Knowledge Graph system properties for the Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/set-kg-system-properties-ea-qna.md). The ServiceNow Otto® panel must also be active. For information, see .
+
+The Enterprise Architecture Explorer Query Agent agentic workflow and the Enterprise Architecture Explorer for Analysis and Queries AI agent must be active. For information, see [Activate ServiceNow Otto for Enterprise Architecture \(EA\) AI agents and agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/activate-ea-ai-agents-workflows.md).
 
 Role required:
 
@@ -29,7 +33,7 @@ Role required:
 
 ## About this task
 
-The Enterprise Architecture query agent returns structured answers based on your enterprise architecture data. Depending on the question, the response may include a list of records, field values, trend comparisons, or an impact summary. The agent retains context within a session, so follow-up questions the agent interprets without requiring you to restate the original question.
+The Enterprise Architecture query agent returns structured answers based on your enterprise architecture data. Depending on the question, the response may include a list of records, field values, trend comparisons, or an impact summary. The agent retains context within a session, so the agent interprets follow-up questions without requiring you to restate the original question.
 
 Example questions:
 
@@ -55,9 +59,9 @@ Example questions:
 
     -   Select the ServiceNow Otto® icon \(\[Omitted image "now-assist-panel-icon.png"\] Alt text:\) in the navigation bar.
     -   Select the **Ask Otto** button on the Enterprise Architecture Workspace homepage.
-    \[Omitted image "ea-qna-icons.png"\] Alt text: The Enterprise Architecture Workspace home page with the ServiceNow Otto icon and Ask Otto icons highlighted.
+    \[Omitted image "ea-qna-icons.png"\] Alt text: Enterprise Architecture Workspace home page with the ServiceNow Otto icon and Ask Otto icons highlighted.
 
-3.  In the Ask or search for anything field, type your question in natural language.
+3.  In the **Ask or search for anything** field, enter your question in natural language.
 
 4.  Press Enter or select the send icon.
 
@@ -69,21 +73,21 @@ Example questions:
 
     If the response references a specific record, such as a business application or a capability, the record name appears as linked text. Select the linked text to open that record directly in Enterprise Architecture Workspace.
 
-    If you ask about an infrastructure CI and more than one CI matches the name that you entered, the response lists the matching CIs with their class. Specify the CI that you want in your next message to continue.
+    If you ask about an infrastructure CI and more than one CI matches the name that you entered, the response lists the matching CIs with their class. Specify the CI to use in your next message to continue.
 
 
 ## Result
 
-The Enterprise Architecture query agent returns a structured answer based on your enterprise architecture data. The agent retains context within a session, so follow-up questions such as `Now show me their owners` the agent interprets without requiring you to restate the original question.
-
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-managing-ea-workspace.md)
+The Enterprise Architecture query agent returns a structured answer based on your enterprise architecture data. The agent retains context within a session, so the agent interprets follow-up questions such as `Now show me their owners` without requiring you to restate the original question.
 
 **Related topics**  
 
 
 [Exploring Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-qna-overview.md)
 
-[Working with AI agent agentic workflow in ServiceNow Otto for Enterprise Architecture \(EA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/using-na-ea-ai-agents.md)
+[Working with AI agents and agentic workflows in ServiceNow Otto for Enterprise Architecture \(EA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/using-na-ea-ai-agents.md)
+
+[Activate ServiceNow Otto for Enterprise Architecture \(EA\) AI agents and agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/activate-ea-ai-agents-workflows.md)
 
 [Enable Knowledge Graph system properties for the Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/set-kg-system-properties-ea-qna.md)
 

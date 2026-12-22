@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Document Processor, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Integrations, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring Financial Services Operations Document Processor
@@ -25,5 +27,5 @@ Create a document list definition to later associate document list items to. For
 -   **[Create document list item definitions for a document list definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/doc-processor-associate-document-list-items-to-category.md)**  
 Create document list item definitions for a document list definition. For example, for the Proof of Name Change document category, the document list item could be Name change of customer.
 
-**Parent Topic:**[Integrate applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integrate-other-applications.md)
+**Parent Topic:**[Setting up FSO integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/setting-up-integrations.md)
 

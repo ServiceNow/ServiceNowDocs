@@ -10,6 +10,16 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [HR service catalog management, HR services, HR Administration, Configure, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # HR service catalog categorization

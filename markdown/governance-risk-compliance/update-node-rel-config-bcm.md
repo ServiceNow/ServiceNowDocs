@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2025-04-12"
 reading_time_minutes: 1
 breadcrumb: [Data Relationships Framework, Reference, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Update the node relationship configuration

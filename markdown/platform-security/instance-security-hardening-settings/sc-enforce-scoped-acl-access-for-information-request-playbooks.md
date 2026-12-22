@@ -1,5 +1,5 @@
 ---
-title: Enforce scoped ACL access for information request playbooks \[New in Security Center 1.3 and updated in 1.5\]
+title: Enforce scoped ACL access for information request playbooks
 description: Use the glide.enforce\_security\_scope.sn\_gsm\_info\_req property to control access to playbook data for the Information Request playbooks feature.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-scoped-acl-access-for-information-request-playbooks.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Enforce scoped ACL access for information request playbooks \[New in Security Center 1.3 and updated in 1.5\]
+# Enforce scoped ACL access for information request playbooks
 
 Use the **glide.enforce\_security\_scope.sn\_gsm\_info\_req** property to control access to playbook data for the Information Request playbooks feature.
 

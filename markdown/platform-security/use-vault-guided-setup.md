@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuring ServiceNow Vault, ServiceNow Vault]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Use guided setup for ServiceNow Vault

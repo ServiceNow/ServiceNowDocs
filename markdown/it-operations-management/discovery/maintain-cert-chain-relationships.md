@@ -1,5 +1,5 @@
 ---
-title: Maintaining certificate chain relationships
+title: Certificate chain relationships
 description: Maintaining certificate chain relationships via certificate import verifies the integrity and security of digital certificates, validating their authenticity in a system.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/discovery/maintain-cert-chain-relationships.html
@@ -10,9 +10,11 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Visibility to TLS certificates, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Maintaining certificate chain relationships
+# Certificate chain relationships
 
 Maintaining certificate chain relationships via certificate import verifies the integrity and security of digital certificates, validating their authenticity in a system.
 

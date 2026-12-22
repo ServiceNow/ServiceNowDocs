@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Using Project workbench - Legacy, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Components of project workbench
@@ -58,7 +60,7 @@ The color of the horizontal bar changes incrementally to reflect the completion 
 
 The available phases depend on how Project Management is installed. When Project Management is installed as a standalone app, the project manager can only create and edit the Waterfall phase type. When Project Management is installed as part of the Project Portfolio Management \(PPS\), the project manager can create and edit all phase types \(Waterfall, Agile, and Test\).
 
-When you point to a phase, the cursor changes from an arrow to a hand and a pop-up window displays the phase name and the start and end dates. Clicking a phase in the timeline displays the corresponding task information in the bottom pane of the project workbench.
+When you point to a phase, the cursor changes to a hand. A pop-up window displays the phase name and the start and end dates. Select a phase in the timeline to display the corresponding task information in the bottom pane of the project workbench.
 
 **Milestones in timeline**
 

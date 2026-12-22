@@ -11,6 +11,9 @@ last_updated: "2026-10-24"
 reading_time_minutes: 3
 keywords: [Virtual Agent, Secure, Input, Custom, Control]
 breadcrumb: [Use custom controls, Other Virtual Agent features, Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Secure custom input properties sheet

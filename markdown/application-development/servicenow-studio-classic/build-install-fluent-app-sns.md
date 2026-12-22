@@ -11,6 +11,8 @@ last_updated: "2026-10-08"
 reading_time_minutes: 2
 keywords: [Fluent application, Build and install application, ServiceNow Studio]
 breadcrumb: [Building apps in source code in ServiceNow Studio, Use, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Build and install a Fluent app in ServiceNow Studio

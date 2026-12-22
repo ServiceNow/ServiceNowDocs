@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [work on a fraud case, card fraud by alert, process fraud alerts, external fraud detection system, fraud risk evaluation, fraud risk low risk high risk, decision builder fraud rules, investigate fraud cases, fraud case playbook, case disposition, fraud write-off, manager approval for fraud, sn\_bom\_fraud.agent]
-breadcrumb: [Use, Intelligent Servicing for Fraud, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Work on fraud cases, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a fraud case for card fraud by alert

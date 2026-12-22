@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Playbook for Office 365 - Malicious File Detected, Flow-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use the Office 365 Malicious File Detected playbook
@@ -63,5 +67,5 @@ Role required:
 **Related topics**  
 
 
-[Set up the Office Malicous File Detected playbook]()
+[Set up the Office Malicious File Detected playbook]()
 

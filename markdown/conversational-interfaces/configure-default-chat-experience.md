@@ -8,6 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Customizing an NLU chat experience, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Configure a Virtual Agent NLU chat experience
@@ -131,15 +134,15 @@ Script editor for specifying the condition in a script, if you selected Advanced
 
     **Note:** the Live Agent and Virtual Agent Feedback topics are not listed in the Virtual Agent topic picker \(All Topics\) menu by default. You must associate a setup topic type to a setup topic as part of the default or custom chat experience.
 
-<table id="choicetable_c2f_2g2_3xb"><thead><tr><th align="left" id="d113448e348">
+<table id="choicetable_c2f_2g2_3xb"><thead><tr><th align="left" id="d115501e350">
 
 I want to...
 
-</th><th align="left" id="d113448e351">
+</th><th align="left" id="d115501e353">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d113448e357">
+</th></tr></thead><tbody><tr><td id="d115501e359">
 
 **Activate a setup topic, such as the Anything Else or Virtual Agent Feedback topic**
 
@@ -156,7 +159,7 @@ For example, **Anything Else topic**.
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d113448e400">
+</td></tr><tr><td id="d115501e402">
 
 **Remove a setup topic from a chat experience**
 
@@ -167,7 +170,7 @@ For example, **Anything Else topic**.
 3.  Select **Update**.
 
 
-</td></tr><tr><td id="d113448e430">
+</td></tr><tr><td id="d115501e432">
 
 **Add a new setup topic**
 

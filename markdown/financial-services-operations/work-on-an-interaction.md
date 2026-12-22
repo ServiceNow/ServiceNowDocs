@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [work on a banking interaction, manage banking customer interactions, customer context summarization, verify banking customer identity, agentic contact center ai-generated insights, agentic contact center wrap-up summary, agentic contact center interaction page, agentic contact center csr interaction workflow, agentic contact center create interaction record]
-breadcrumb: [Use, Agentic Contact Center for Banking, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use Agentic Contact Center for Banking, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on an interaction in Agentic Contact Center for Banking
@@ -58,7 +60,7 @@ Role required: sn\_fso\_csr.business\_agent, sn\_fso\_csr.personal\_agent
 
 The interaction is closed.
 
-**Parent Topic:**[Using Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-agentic-contact-center-for-banking.md)
+**Parent Topic:**[Using Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-fso-applications.md)
 
 **Related topics**  
 

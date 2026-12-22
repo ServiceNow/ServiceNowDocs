@@ -1,18 +1,18 @@
 ---
-title: Generate resolution notes for ADR case
-description: Generate the resolution notes for an Alternative Dispute Resolution \(ADR\) case by using the resolution notes generation for ADR skill in the ServiceNow Otto for TMT application.
+title: Generate resolution notes for dispute case
+description: Generate the resolution notes for a dispute case by using the resolution notes generation for ADR skill in the ServiceNow Otto for TMT application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-media-technology/now-assist-tmt-generate-resolution-notes-ad.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Close a customer dispute, Use Customer DIspute Management, Use, Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Close dispute, Use, Customer Dispute Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
-# Generate resolution notes for ADR case
+# Generate resolution notes for dispute case
 
-Generate the resolution notes for an Alternative Dispute Resolution \(ADR\) case by using the resolution notes generation for ADR skill in the ServiceNow Otto for TMT application.
+Generate the resolution notes for a dispute case by using the resolution notes generation for ADR skill in the ServiceNow Otto for TMT application.
 
 ## Before you begin
 
@@ -40,15 +40,15 @@ The resolution notes generation for ADR skill enables you to generate resolution
 
 6.  After you're finished summarizing the key findings, manage the results.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d25461e138">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d25884e138">
 
 Option
 
-</th><th align="left" id="d25461e141">
+</th><th align="left" id="d25884e141">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d25461e147">
+</th></tr></thead><tbody><tr><td id="d25884e147">
 
 **Provide feedback for the summary**
 
@@ -58,7 +58,7 @@ Procedure
 -   If you think that the resolution plan wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text: Not helpful icon.\).
  This feedback improves the generative AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated summary and stores it in the generative AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d25461e180">
+</td></tr><tr><td id="d25884e180">
 
 **Copy the case summary**
 
@@ -66,7 +66,7 @@ Procedure
 
 Select the copy to clipboard icon \(\[Omitted image "icon-copy.png"\] Alt text: Copy to clipboard icon.\) to use the resolution plan for another purpose, such as pasting into an email.
 
-</td></tr><tr><td id="d25461e195">
+</td></tr><tr><td id="d25884e195">
 
 **View the information about the case summary**
 
@@ -80,7 +80,7 @@ To check some details about the resolution plan, select the more info icon \(\[O
 
 ## What to do next
 
-Complete the remaining steps to execute the ADR case record. To learn more, see [Create a Customer Dispute Management case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/create-adr-case-record.md).
+Complete the remaining steps to execute the CDM case record. To learn more, see [Create a Customer Dispute Management case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/create-adr-case-record.md).
 
 **Parent Topic:**[Close a customer dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/close-customer-dispute.md)
 

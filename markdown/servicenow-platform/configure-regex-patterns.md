@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/configure-regex-patterns.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-30"
 reading_time_minutes: 1
 breadcrumb: [Redact sensitive data from documents using AI, Use, ServiceNow Otto in Document Management, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
 ---
@@ -20,7 +20,7 @@ Role required: platform\_document\_management\_admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **System Security** &gt; **Data Privacy** &gt; **Privacy Policy Advanced Configuration**.
+1.  Enter `dp_configuration_domain_separated.LIST` into the left navigation menu.
 
 2.  Select **Document Redaction-sn\_doc\_gen\_ai**.
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure SI design time investigation, Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Creating View for associated info tables
@@ -18,7 +22,9 @@ The investigation screen leverages the related list views created on security in
 
 ## Before you begin
 
-Role required: sn\_si.admin
+Role required: admin
+
+**Note:** Users with the sn\_si.admin role can use Configure Related Lists only if they also have the personalize\_list role. This role applies to list layouts on all tables, so assign it only to administrators who manage list layouts across the instance.
 
 The following is a procedure to create a view and add related lists to it.
 
@@ -34,11 +40,11 @@ The following is a procedure to create a view and add related lists to it.
 
     \[Omitted image "related-list-classic-ui.png"\] Alt text: Related list classic UI
 
-4.  Go to **View name** drop-down list and click **New** to create a new view.
+4.  Go to **View name** drop-down list and select **New** to create a view.
 
     You must add a name to the view.
 
-    \[Omitted image "create-new-view-related-list.png"\] Alt text: Create new view
+    \[Omitted image "create-new-view-related-list.png"\] Alt text: Create view
 
 5.  Add the desired related lists to the right bucket under the newly created view and save the view.
 

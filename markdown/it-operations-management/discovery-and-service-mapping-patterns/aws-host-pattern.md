@@ -11,6 +11,8 @@ last_updated: "2026-06-15"
 reading_time_minutes: 2
 keywords: [Amazon AWS Host, AWS Dedicated Host discovery, AWS discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Host pattern-based discovery
@@ -97,7 +99,7 @@ Is Virtual \[virtual\]
 Indicates whether this is a virtual host. The value is set to **false**.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
 The Amazon AWS - Host \(LP\) pattern creates the following relationships and references to support AWS Host discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -106,8 +108,8 @@ The Amazon AWS - Host \(LP\) pattern creates the following relationships and ref
 |Cloud Host \[cmdb\_ci\_cloud\_host\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
 |Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Runs on::Runs|Cloud Host \[cmdb\_ci\_cloud\_host\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Host \[cmdb\_ci\_cloud\_host\]|
 
 ## AWS Tag discovery

@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Insurance claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use the insurance claims workflow, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View the associated Insurance claims cases with Agent assist
@@ -32,15 +34,15 @@ This procedure references service definitions and products that are used in the 
 
 3.  Open the task from the case playbook or the Insurance claim adjuster tasks list.
 
-<table id="choicetable_fhd_gh3_vcc"><thead><tr><th align="left" id="d51472e105">
+<table id="choicetable_fhd_gh3_vcc"><thead><tr><th align="left" id="d52728e107">
 
 Option
 
-</th><th align="left" id="d51472e108">
+</th><th align="left" id="d52728e110">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d51472e114">
+</th></tr></thead><tbody><tr><td id="d52728e116">
 
 **From the case playbook**
 
@@ -50,7 +52,7 @@ Steps
 2.  In the list, select the case that contains the adjuster task.
 
 
-</td></tr><tr><td id="d51472e138">
+</td></tr><tr><td id="d52728e140">
 
 **From the Insurance claim adjuster tasks list**
 

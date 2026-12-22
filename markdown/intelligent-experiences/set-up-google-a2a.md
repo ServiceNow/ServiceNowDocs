@@ -19,7 +19,7 @@ Configure ServiceNow AI agents as secondary agents over the Agent2Agent \(A2A\) 
 Before you begin, verify the following requirements:
 
 -   Platform version: Yokohama Patch 11+ \(January 2026\) or Zurich Patch 4+ \(December 2025\)
--   Now Assist AI Agents 6.0.x or later \(December 2025 release or newer\)
+-   ServiceNow Otto AI Agents 6.0.x or later \(December 2025 release or newer\)
 -   Administrator access to configure system settings and API policies
 
 Role required: sn\_aia.admin

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [destroy rules, archive destroy rules, System Archiving, archive duration period]
 breadcrumb: [TISC Data Archival, TISC Data archival and cleanup, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Destroy Rules in TISC

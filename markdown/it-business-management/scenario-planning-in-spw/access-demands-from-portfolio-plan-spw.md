@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Prioritize portfolio plan work, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Access execution records from Portfolio Plans
@@ -32,15 +34,15 @@ An execution record is created in the Demands module for each planning item dema
 
 3.  Open an execution demand from the Prioritization, Kanban, or Roadmap view.
 
-<table id="choicetable_access_demands_ppw"><thead><tr><th align="left" id="d256151e120">
+<table id="choicetable_access_demands_ppw"><thead><tr><th align="left" id="d262967e122">
 
 View
 
-</th><th align="left" id="d256151e123">
+</th><th align="left" id="d262967e125">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d256151e129">
+</th></tr></thead><tbody><tr><td id="d262967e131">
 
 **Prioritization**
 
@@ -51,7 +53,7 @@ Action
 
 \[Omitted image "ppw-open-demand.png"\] Alt text: Row context menu with the Open demand option.
 
-</td></tr><tr><td id="d256151e157">
+</td></tr><tr><td id="d262967e159">
 
 **Kanban**
 
@@ -62,7 +64,7 @@ Action
 
 \[Omitted image "demand-kanban-ppw.png"\] Alt text: Actions menu with the Open demand option.
 
-</td></tr><tr><td id="d256151e185">
+</td></tr><tr><td id="d262967e187">
 
 **Roadmap view**
 

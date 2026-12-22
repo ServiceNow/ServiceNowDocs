@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Jenkins, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard Jenkins to DevOps Change Velocity — Workspace
@@ -30,15 +32,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
     You can connect a tool from an application if you also know which specific pipelines should be associated and tracked under that application to streamline the setup. This will allow you to easily associate and import data from Jenkins as well.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d47005e129">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d43642e131">
 
 Option
 
-</th><th align="left" id="d47005e132">
+</th><th align="left" id="d43642e134">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d47005e138">
+</th></tr></thead><tbody><tr><td id="d43642e140">
 
 **Homepage**
 
@@ -48,7 +50,7 @@ Steps
 2.  From the Connect to a tool modal, select the tool from the appropriate category. For example, if you want to connect to Jenkins as an orchestration tool, you'd select Jenkins under the **Orchestration** category.
 
 
-</td></tr><tr><td id="d47005e168">
+</td></tr><tr><td id="d43642e170">
 
 **Applications module**
 
@@ -60,7 +62,7 @@ Steps
 4.  From the Connect to a tool modal, select the tool from the appropriate category. For example, if you want to connect to Jenkins as an orchestration tool, you'd select Jenkins under the **Orchestration** category.
 
 
-</td></tr><tr><td id="d47005e223">
+</td></tr><tr><td id="d43642e225">
 
 **Tools module**
 

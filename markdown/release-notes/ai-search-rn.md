@@ -6,9 +6,9 @@ canonical_url: https://www.servicenow.com/docs/r/release-notes/ai-search-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-10-19"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [AI Search, AI Search]
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # AI Search release notes
@@ -40,7 +40,7 @@ See [AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/braz
 
 -   **Localization information**
 
-    AI Search supports indexing and search in all languages offered by the ServiceNow AI Platform. Search features, such as stop words and synonyms, are available in many supported languages. For details of language support by feature, see [Internationalization support for AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/international-language-support-ais.md).
+    AI Search supports indexing and search in all languages offered by the ServiceNow AI Platform. Search features, such as stop words and synonyms, are available in many supported languages. For details of language support by feature, see .
 
 
 **Parent Topic:**[ServiceNow AI Platform administration release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/now-platform-admin-rn-landing.md)
@@ -51,7 +51,7 @@ The Brazil Patch 2 release adds the ability to exclude high-churn fields from in
 
 ### What's new
 
--   **[Exclude high-churn fields from indexing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/high-churn-field-detection-ais.md)**
+-   **Exclude high-churn fields from indexing**
 
     Reduce the frequency and duration of indexing operations and improve search performance by excluding frequently updated fields from the index. Excluding these high-churn fields avoids needless reindexing and reduces the size of your index, making search more efficient.
 
@@ -62,18 +62,22 @@ The Brazil Early Availability 2 release adds the option to display search sugges
 
 ### What's new
 
--   **[Display search suggestion links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/display-search-suggestion-links-standard.md-anchors.md)**
+-   **Display search suggestion links as standard HTML anchors**
 
     Preserve your search state in portal search and global/workspace search by configuring display of search suggestion links as standard HTML anchors. With this setting configured, you can open search suggestions in new browser tabs using your browser's native right-click or long-press functionality.
 
--   **[Display search result title links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/display-search-result-links-standard.md-anchors.md)**
+-   **Display search result title links as standard HTML anchors**
 
     Preserve your search state in portal search and global/workspace search by configuring display of search result title links as standard HTML anchors. With this setting configured, you can open search results in new browser tabs using your browser's native right-click or long-press functionality.
+
+-   **Display Genius Result citation links as standard HTML anchors**
+
+    Preserve your search state in portal search and global/workspace search by configuring display of Genius Result citation links as standard HTML anchors. With this setting configured, you can open Genius Result citations in new browser tabs using your browser's native right-click or long-press functionality.
 
 
 ### What's changed
 
--   **[Expanded support for hybrid search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/hybrid-search-ais.md)**
+-   **Expanded support for hybrid search**
 
     Hybrid search now supports all indexed sources that have semantic vector indexing configured.
 

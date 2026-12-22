@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure the Platform module, Configure, ServiceNow Otto for Setup, Get started, ServiceNow AI Platform]
+breadcrumb: [Configure the Platform module, Configure, Setup Agent, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # AI Search
@@ -30,5 +32,5 @@ Enable employees to resolve issues themselves by searching internal sources.
 
 See [AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/overview-ais.md) for more information.
 
-**Parent Topic:**[Configure the Platform module in ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-config-platform-il.md)
+**Parent Topic:**[Configure the Platform module in Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-config-platform-il.md)
 

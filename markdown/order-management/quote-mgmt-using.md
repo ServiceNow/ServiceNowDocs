@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Quote Management
@@ -90,7 +92,7 @@ Review and approve or reject a quote advanced approval request that is routed to
 -   **[View and update products using the line items tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-management-line-items-tab.md)**  
 Use the line items tab to review and update products in your quote and to add additional line items.
 -   **[View and update manual pricing adjustments in quotes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-management-pricing-adjustments-tab.md)**  
-Use the Pricing Adjustments tab in Quote Management to view and update manual pricing adjustments made to order line items in your quote.
+Use the Show adjustments icon in Quote Management to view and update manual pricing adjustments made to line items in your quote.
 -   **[Initiate a contract request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-management-create-contract.md)**  
 Initiate a contract request from the Quote Management application.
 -   **[View an existing quote](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-management-viewing-a-quote.md)**  

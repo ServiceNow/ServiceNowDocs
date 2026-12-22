@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [install application device health, device health plugin, install dex application, activate dex plugin]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install Digital End-User Experience

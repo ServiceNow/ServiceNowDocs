@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Integrations, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Integrating with spokes
@@ -31,5 +33,5 @@ A spoke is a scoped application containing Workflow Studio content dedicated to 
 |[FRISS Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/friss-spoke.md)|Detect fraud and assess risk by analyzing customer data, identifying suspicious activity, and triggering fraud alerts. Integrate these actions into your workflows to enhance fraud prevention.|\[com.sn\_friss\_spoke\]|
 |[Guidewire Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/guidewire-spoke.md)|Manage insurance operations by creating policies, updating claims, and retrieving billing information directly within flows.|\[com.sn\_guidewire\_spoke\]|
 
-**Parent Topic:**[Integrate applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integrate-other-applications.md)
+**Parent Topic:**[Exploring FSO integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integrate-other-applications.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace, roadmap]
 breadcrumb: [Plan roadmaps, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Personalize roadmap view
@@ -31,15 +33,15 @@ Any settings that you apply here are saved as preferences per roadmap. All users
 
 1.  Navigate to **Workspaces** &gt; **Portfolio Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d44790e101">
+<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d45086e103">
 
 Roadmap type
 
-</th><th align="left" id="d44790e104">
+</th><th align="left" id="d45086e106">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d44790e110">
+</th></tr></thead><tbody><tr><td id="d45086e112">
 
 **Portfolio plan roadmap**
 
@@ -49,7 +51,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d44790e131">
+</td></tr><tr><td id="d45086e133">
 
 **Free-form roadmap**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add internal project task dependencies from Project Workspace
@@ -30,15 +32,15 @@ Role required: it\_project\_manager
 
 2.  Create task dependencies in one of the following ways.
 
-<table id="choicetable_qhm_kty_hsb"><thead><tr><th align="left" id="d209772e88">
+<table id="choicetable_qhm_kty_hsb"><thead><tr><th align="left" id="d214776e93">
 
 Option
 
-</th><th align="left" id="d209772e91">
+</th><th align="left" id="d214776e96">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d209772e97">
+</th></tr></thead><tbody><tr><td id="d214776e102">
 
 **From the data grid**
 
@@ -46,13 +48,13 @@ Action
 
 Use the dependency type-ahead feature.
 
-1.  Double-click \(or use the keyboard shortcut\) the dependency cell of the project task.
+1.  Double-click the dependency cell of the project task.
 2.  Select the task to set as a dependency to this task.
 3.  Select the type of dependency to be applied.
 4.  Select the lag period to be applied to the dependency.
 
 
-</td></tr><tr><td id="d209772e123">
+</td></tr><tr><td id="d214776e128">
 
 **From the timeline view**
 

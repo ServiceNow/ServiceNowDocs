@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [Carousel, user input, control, node, Virtual Agent, designer, images, photos]
 breadcrumb: [User input controls for NLU, Virtual Agent Designer interface reference, NLU reference, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Carousel user input control

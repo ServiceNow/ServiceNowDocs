@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [CMDB tables, CSDM v5, service mapping, CI, configuration items, service instance, Mapped Service Instance table, Configuration Item table, Dynamic CI Group table, alert routing, incident routing]
 breadcrumb: [Applying the CSDM guidelines to ITOM AIOps, Explore, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # CMDB tables used by ITOM AIOps

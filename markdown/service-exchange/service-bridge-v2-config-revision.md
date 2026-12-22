@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [configuration revisions, remote record producer, remote task definition, foundation data sync]
 breadcrumb: [Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring revisions

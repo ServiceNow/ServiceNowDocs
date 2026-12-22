@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-11-17"
 reading_time_minutes: 2
 breadcrumb: [Prometheus, Community connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Prometheus connection
@@ -113,15 +115,15 @@ Password associated with the username.
 </td></tr></tbody>
 </table>4.  Configure connection security.
 
-<table id="choicetable_ejt_ldh_b3c"><thead><tr><th align="left" id="d511470e257">
+<table id="choicetable_ejt_ldh_b3c"><thead><tr><th align="left" id="d508697e259">
 
 Option
 
-</th><th align="left" id="d511470e260">
+</th><th align="left" id="d508697e262">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d511470e266">
+</th></tr></thead><tbody><tr><td id="d508697e268">
 
 **Default**
 
@@ -129,7 +131,7 @@ Description
 
 Select this option to use Java security CA certificates to establish a secure connection with the data source.This option uses public certificates that are already available in the Java security truststore.
 
-</td></tr><tr><td id="d511470e277">
+</td></tr><tr><td id="d508697e279">
 
 **TLS**
 
@@ -140,7 +142,7 @@ Select this option if your data source requires one-way SSL and uses its own cer
 </td></tr></tbody>
 </table>5.  If you selected TLS, attach the Base64-encoded truststore PEM file using one of the following options.
 
-<table id="choicetable_iqc_pl2_h3c"><tbody><tr><td id="d511470e295">
+<table id="choicetable_iqc_pl2_h3c"><tbody><tr><td id="d508697e297">
 
 **Attach TrustStore file**
 
@@ -148,7 +150,7 @@ Select this option if your data source requires one-way SSL and uses its own cer
 
 Upload the PEM file by selecting **Attach PEM file** and selecting the file.
 
-</td></tr><tr><td id="d511470e307">
+</td></tr><tr><td id="d508697e309">
 
 **Enter TrustStore file contents**
 

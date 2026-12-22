@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Dispatcher Workspace, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Edit or delete an event
@@ -28,15 +30,15 @@ Role required: wm\_dispatcher
 
 3.  Edit or delete the event.
 
-<table id="choicetable_knz_ztn_11c"><thead><tr><th align="left" id="d75320e93">
+<table id="choicetable_knz_ztn_11c"><thead><tr><th align="left" id="d77216e95">
 
 Option
 
-</th><th align="left" id="d75320e96">
+</th><th align="left" id="d77216e98">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d75320e102">
+</th></tr></thead><tbody><tr><td id="d77216e104">
 
 **Edit the event**
 
@@ -48,7 +50,7 @@ Actions
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d75320e132">
+</td></tr><tr><td id="d77216e134">
 
 **Delete the event**
 

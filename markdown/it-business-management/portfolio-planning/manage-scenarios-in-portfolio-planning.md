@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Optimize planning with scenario planning, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage scenarios
@@ -34,15 +36,15 @@ Role required:sn\_align\_core.apw\_user
 
 4.  Do any of the following actions.
 
-<table id="choicetable_qhd_5v3_ccc"><thead><tr><th align="left" id="d316521e113">
+<table id="choicetable_qhd_5v3_ccc"><thead><tr><th align="left" id="d325483e115">
 
 Action
 
-</th><th align="left" id="d316521e116">
+</th><th align="left" id="d325483e118">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d316521e122">
+</th></tr></thead><tbody><tr><td id="d325483e124">
 
 **Delete a scenario**
 
@@ -52,7 +54,7 @@ Description
 2.  Select **Delete**.
 
 
-</td></tr><tr><td id="d316521e143">
+</td></tr><tr><td id="d325483e145">
 
 **Rename a scenario**
 

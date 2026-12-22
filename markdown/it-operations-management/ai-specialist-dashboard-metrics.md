@@ -8,7 +8,9 @@ topic_type: reference
 last_updated: "2026-11-02"
 reading_time_minutes: 5
 keywords: [Dashboard, metrics, AI specialist, MTTR, performance]
-breadcrumb: [Manage the AI specialist, AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [Manage the AI specialist, AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Monitoring AI operations in ITOM as an admin

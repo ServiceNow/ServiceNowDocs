@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-SAP S4 HANA RFC spoke v2.7.0 is the latest version. For version history of the spoke, see [SAP S4 HANA RFC spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-s4-hana-rfc.html).
+SAP S4 HANA RFC spoke v2.7.1 is the latest version. For version history of the spoke, see [SAP S4 HANA RFC spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-s4-hana-rfc.html).
 
 ## Supported versions
 
@@ -39,7 +39,7 @@ This spoke was built for SAP S4 HANA RFC 2023.
     -   `sapjco3.jar`.
     -   `libsapjco3.so`: If your MID Server is installed on a Linux machine, obtain this file.
     -   `sapjco3.dll`: If your MID Server is installed on a Windows machine, obtain this file.
-    A JAR file, `sapConnector-1.0.jar`, is available along with the spoke to provide custom interface to interact and execute RFCs and IDocs in the SAP S4 HANA RFC account. The JAR file is installed as part of the spoke in your ServiceNow instance.
+    A JAR file, `sapconnectorhanarfc-2.6.jar`, is available along with the spoke to provide custom interface to interact and execute RFCs and IDocs in the SAP S4 HANA RFC account. The JAR file is installed as part of the spoke in your ServiceNow instance.
 
 -   Copy and record the client value of the target host where the SAP S4 HANA RFC server is installed.
 -   Configure the values of these system properties:

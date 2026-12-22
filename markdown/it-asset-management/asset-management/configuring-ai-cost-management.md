@@ -11,6 +11,8 @@ last_updated: "2026-09-25"
 reading_time_minutes: 1
 keywords: [configure]
 breadcrumb: [AI Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring AI Cost Management
@@ -20,6 +22,7 @@ Configure the AI Cost Management application so that you can track usage and mon
 ## Configuration overview
 
 -   [Install AI Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/install-ai-cost-management.md)
+-   [Assign the AI Cost Management user role](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/assign-aicm-user-role.md)
 -   [Integrating with AI providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/integrating-ai-saas-providers.md)
 -   [Set up an AI spend limit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/set-up-spend-limits.md)
 

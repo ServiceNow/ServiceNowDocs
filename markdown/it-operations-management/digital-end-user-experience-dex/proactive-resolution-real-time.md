@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [real time proactive resolution, auto correction scripts, alert generation, alert remediation, silent execution, notify and engage, alert correlation, experience issue, automatic remediation]
 breadcrumb: [Resolve issues, Solve issues, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Real-time proactive resolution

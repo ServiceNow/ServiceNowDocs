@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [explore]
 breadcrumb: [ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring ITOM AIOps
@@ -214,5 +216,5 @@ A well-populated Configuration Management Database \(CMDB\) is crucial to get th
 
 Configure the MID Web Server extension to enable ITOM AIOps features. The MID Web Server is an extension that enables external clients to push metric data and events to the MID Server. This extension is required for Event Management, and many instances of Agent Client Collector, and Health Log Analytics.
 
-ServiceNow Otto for Setup provides a sequence of tasks that help you configure Event Management on your ServiceNow instance. For more information about using the ServiceNow Otto for Setup, see [Configure Event Management using ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/aiops-conf-console.md).
+Setup Agent provides a sequence of tasks that help you configure Event Management on your ServiceNow instance. For more information about using the Setup Agent, see [Configure Event Management using ITOM Configuration Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/aiops-conf-console.md).
 

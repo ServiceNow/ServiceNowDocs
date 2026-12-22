@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-11-03"
 reading_time_minutes: 5
 breadcrumb: [Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change Management plugins
@@ -59,7 +61,7 @@ Change Management - Risk Assessment \(`com.snc.change_management.risk_assessment
 
 </td></tr></tbody>
 </table>-   **[Request ITSM Roles for Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/request-itsm-roles-cm.md)**  
-
+Request the ITSM Roles plugin \(com.snc.itsm.roles\) to activate the ITSM Roles — Change Management plugin \(com.snc.itsm.roles.change\_management\). This plugin adds roles that control the access change agents, technicians, and managers have within your Change Management process.
 -   **[Activate Business Stakeholder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/activate-business-stakeholders.md)**  
  Activate the Business Stakeholder plugin \(com.snc.business\_stakeholder\) if you have an admin role. This plugin installs the Business Stakeholder role. Users with this role can view and approve records at all ITSM product levels.
 -   **[Activate Change Management - State Model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/t_ActivateStateModel.md)**  

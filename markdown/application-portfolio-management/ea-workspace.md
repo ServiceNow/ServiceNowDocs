@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/application-portfolio-managemen
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enterprise Architecture Workspace
@@ -53,17 +55,6 @@ The Enterprise Architecture Workspace \(EA Workspace\) is part of the Enterprise
 -   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=kb_home)
 -   [Contact Customer Service and Support](https://support.servicenow.com/now?draw=case)
 -   [Find articles on APM learning path, implementing, and other resources.](https://www.servicenow.com/community/enterprise-architecture/ct-p/application-portfolio-management)
-
--   **[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/explore-eaw.md)**  
-The Enterprise Architecture Workspace is part of the Enterprise Architecture application. The workspace is a unified interface with multiple views that help you manage your portfolio efficiently. You can use these views to stay up to date with your tasks, insights, tasks that need attention, portfolio health, and dashboards.
--   **[Configuring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/configure-eaw.md)**  
-As an administrator, use this section to configure the Enterprise Architecture Workspace.
--   **[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-managing-ea-workspace.md)**  
-Use the Enterprise Architecture Workspace \(EAW\) for managing portfolios, modeling architecture, and visualizing IT landscapes.
--   **[Integrating Enterprise Architecture Workspace with other applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-integrate-eaw-with-other-apps.md)**  
-Understand the process required to set up Enterprise Architecture Workspace to work with key applications in the ServiceNow platform to provide a deep insight into the applications.
--   **[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-reference.md)**  
-Reference topics that provide additional details about Enterprise Architecture Workspace such as the field descriptions, user roles, tables, guidelines, and domain separation information.
 
 **Parent Topic:**[Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/application-portfolio-management-landing-page.md)
 

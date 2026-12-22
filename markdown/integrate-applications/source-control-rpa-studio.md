@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, RPA Desktop Design Studio, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Resolve conflicts when merging changes from multiple sources of the same activity
@@ -32,15 +34,15 @@ Role required: none
 
 4.  In the COMPARE PROCESSES dialog box, under the Remote section, select any of the following source types to open the automation project from the **Source** field.
 
-<table id="choicetable_kpm_xyv_prb"><thead><tr><th align="left" id="d360626e136">
+<table id="choicetable_kpm_xyv_prb"><thead><tr><th align="left" id="d360139e138">
 
 Option
 
-</th><th align="left" id="d360626e139">
+</th><th align="left" id="d360139e141">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d360626e145">
+</th></tr></thead><tbody><tr><td id="d360139e147">
 
 **Remote**
 
@@ -53,7 +55,7 @@ Action
 5.  From the Select a Document version list, select a package version.
 
 
-</td></tr><tr><td id="d360626e184">
+</td></tr><tr><td id="d360139e186">
 
 **Local**
 

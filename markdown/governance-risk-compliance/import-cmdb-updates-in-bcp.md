@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/import-cmdb-updates-in-bcp.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-12"
 reading_time_minutes: 1
 breadcrumb: [Scheduling auto-update of related assets, Structured workflows for BCPs, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Update the planning dependencies

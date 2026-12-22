@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Integrating with Microsoft 365, Microsoft 365 integration, Software Asset Management publisher pack for Microsoft, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Upload the Microsoft 365 Copilot, Visio Online, Planner, and Project usage reports to your ServiceNow instance
@@ -51,15 +53,15 @@ You can export the usage reports for Microsoft Copilot, Visio Online, Planner, a
 
 6.  From a web browser, open your ServiceNow instance.
 
-<table id="choicetable_yzk_rml_bcc"><thead><tr><th align="left" id="d171592e222">
+<table id="choicetable_yzk_rml_bcc"><thead><tr><th align="left" id="d174941e224">
 
 Interface
 
-</th><th align="left" id="d171592e225">
+</th><th align="left" id="d174941e227">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d171592e231">
+</th></tr></thead><tbody><tr><td id="d174941e233">
 
 **Core UI**
 
@@ -67,7 +69,7 @@ Action
 
 Open the Integration Profiles \[samp\_sw\_subscription\_profile\] table.Integration profiles open in the list view.
 
-</td></tr><tr><td id="d171592e243">
+</td></tr><tr><td id="d174941e245">
 
 **Software Asset Workspace**
 
@@ -80,15 +82,15 @@ Open the Integration Profiles \[samp\_sw\_subscription\_profile\] table.Integrat
 </td></tr></tbody>
 </table>7.  Apply filters to open integration profiles for a specific Tenant id for which you want to upload the usage reports.
 
-<table id="choicetable_np5_wnl_bcc"><thead><tr><th align="left" id="d171592e289">
+<table id="choicetable_np5_wnl_bcc"><thead><tr><th align="left" id="d174941e291">
 
 Interface
 
-</th><th align="left" id="d171592e292">
+</th><th align="left" id="d174941e294">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d171592e298">
+</th></tr></thead><tbody><tr><td id="d174941e300">
 
 **Core UI**
 
@@ -99,7 +101,7 @@ Action
 3.  Select **Run**.
 
 
-</td></tr><tr><td id="d171592e326">
+</td></tr><tr><td id="d174941e328">
 
 **Software Asset Workspace**
 
@@ -115,15 +117,15 @@ Action
 </td></tr></tbody>
 </table>8.  Add the usage reports to an integration profile.
 
-<table id="choicetable_my4_mcm_bcc"><thead><tr><th align="left" id="d171592e378">
+<table id="choicetable_my4_mcm_bcc"><thead><tr><th align="left" id="d174941e380">
 
 Interface
 
-</th><th align="left" id="d171592e381">
+</th><th align="left" id="d174941e383">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d171592e387">
+</th></tr></thead><tbody><tr><td id="d174941e389">
 
 **Core UI**
 
@@ -137,7 +139,7 @@ Action
 6.  The uploaded CSV files appear next to the Manage Attachments icon.
 
 
-</td></tr><tr><td id="d171592e424">
+</td></tr><tr><td id="d174941e426">
 
 **Software Asset Workspace**
 

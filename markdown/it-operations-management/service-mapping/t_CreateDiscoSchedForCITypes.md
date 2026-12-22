@@ -9,7 +9,9 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Application service completion, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance completion, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Schedule a top-down discovery by Service Mapping
@@ -18,9 +20,9 @@ After Service Mapping discovers configuration items \(CIs\) belonging to your se
 
 ## Before you begin
 
-Define your application services prior to defining discovery schedules for discovering CIs which are part of these services.
+Define your service instances prior to defining discovery schedules for discovering CIs which are part of these services.
 
-When creating a schedule for CI types or specific CIs, make sure that at least one application service containing the relevant CI is in the **operational** state.
+When creating a schedule for CI types or specific CIs, make sure that at least one service instance containing the relevant CI is in the **operational** state.
 
 Learn about different types of [top-down discovery schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/top-down-discovery-schedules.md).
 
@@ -123,18 +125,18 @@ This field contains the condition builder and is available when `Service Group A
 
 
 -   **[Top-down discovery schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/top-down-discovery-schedules.md)**  
-Learn about schedules that trigger top-down discovery of application services.
+Learn about schedules that trigger top-down discovery of service instances.
 
-**Parent Topic:**[Application service completion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/advanced-business-service-definitions.md)
+**Parent Topic:**[Service instance completion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/advanced-business-service-definitions.md)
 
 **Related topics**  
 
 
-[Define criticality for application services]()
+[Define service instance criticality]()
 
-[Group application services]()
+[Group service instances]()
 
-[Control user access to application services]()
+[Control access to service instances]()
 
 [Service definition transfer from one instance to another]()
 

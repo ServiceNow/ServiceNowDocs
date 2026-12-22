@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 11
 audience: [sn\_cm\_core.contract\_fulfiller, sn\_cm\_core.contract\_user]
 breadcrumb: [Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Signature workflow for a contract request

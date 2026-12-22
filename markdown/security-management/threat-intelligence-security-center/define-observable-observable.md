@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [observable-observable relationships, define relationships]
 breadcrumb: [Relationships Objects, TISC Library Repository, Threat Intel Library, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define observable-observable relationships
@@ -33,15 +35,15 @@ Role required: sn\_sec\_tisc.analyst
 
 5.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d398434e109">
+<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d413527e111">
 
 Field
 
-</th><th align="left" id="d398434e112">
+</th><th align="left" id="d413527e114">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d398434e118">
+</th></tr></thead><tbody><tr><td id="d413527e120">
 
 **Source Observable**
 
@@ -49,7 +51,7 @@ Description
 
 Select and define the source object.
 
-</td></tr><tr><td id="d398434e127">
+</td></tr><tr><td id="d413527e129">
 
 **Target Observable**
 
@@ -57,7 +59,7 @@ Select and define the source object.
 
 Select and define the target object.
 
-</td></tr><tr><td id="d398434e136">
+</td></tr><tr><td id="d413527e138">
 
 **Relationship Type**
 
@@ -69,7 +71,7 @@ A description that provides more details and context about the relationship type
 -   Direct - This is the type of relationship between the object and observable.
 
 
-</td></tr><tr><td id="d398434e155">
+</td></tr><tr><td id="d413527e157">
 
 **Basis For Correlation**
 

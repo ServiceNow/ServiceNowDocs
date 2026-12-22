@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Mapping policies in DevOps Config, Configuring DevOps Config, DevOps Config, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Map policies to a deployable

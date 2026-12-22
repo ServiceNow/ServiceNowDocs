@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Generative AI, Gen AI, Now Assist, Security Operations, quality assessment, security incident response]
 breadcrumb: [Use generative AI skills, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Exploring Security incident quality assessment
@@ -18,6 +22,8 @@ breadcrumb: [Use generative AI skills, Use, Security Incident Response Workspace
 Use generative AI to create a quality assessment report of a security incident. The reports are generated using a predefined, natural language rule set. The report provides an overall assessment summary followed by the detailed assessment for all the rules.
 
 Use the Security Incident Quality Assessment skill to generate an assessment report of a security incident based on the predefined rules. The quality assessment rules are written in natural language and consider the context within a security incident in the Security Incident Response Workspace.
+
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 \[Omitted image "na-quality-report.png"\] Alt text: Security Incident Quality Analysis report.
 

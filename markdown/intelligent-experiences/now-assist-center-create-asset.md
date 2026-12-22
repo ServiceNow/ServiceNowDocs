@@ -233,9 +233,5 @@ An asset is created and can be seen in the related asset inventory list.
 
 [Create an asset in AI Admin Center \(Lux UI\)]()
 
-[Create an intent in AI Admin Center \(Lux UI\)]()
-
-[Edit an intent in AI Admin Center \(Lux UI\)]()
-
-[Create a data asset in AI Admin Center \(Lux UI\)]()
+[Managing intents in AI Admin Center \(Lux UI\)]()
 

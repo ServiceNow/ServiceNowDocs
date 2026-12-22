@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/eaw-tpm.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-19"
 reading_time_minutes: 10
-breadcrumb: [Exploring Technology Portfolio view, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Exploring Technology Portfolio view, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring Technology Lifecycle Management \(TLM\) in Enterprise Architecture Workspace
@@ -38,7 +40,7 @@ By default, the data for the software products are populated from the Computer \
 
 For instructions to install Technology Lifecycle Management, see [Activate the Technology Lifecycle Management \(TLM\) plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-install-tpm.md).
 
-**Important:** Technology Lifecycle Management \(TLM\) fetches the hardware life-cycle data for your enterprise. To fetch the software life-cycle data, you must activate the Software Asset Management \(SAM\) Professional plugin. Before installing the SAM Foundation plugin, carefully review the [Basic Software Asset Management migration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/c_SAMMigrationSAMF.md) documentation.
+**Important:** Technology Lifecycle Management \(TLM\) fetches the hardware life-cycle data for your enterprise. To fetch the software life-cycle data, you must activate the Software Asset Management \(SAM\) Professional plugin. Before installing the SAM Foundation plugin, carefully review the  documentation.
 
 ## TLM indicators in EA Workspace
 
@@ -46,11 +48,11 @@ The following are the indicators for Technology Lifecycle Management \(TLM\) in 
 
 |Indicator|Description|
 |---------|-----------|
-|Technology Lifecycle Risk \[sn\_apm\_tpm\_technology\_risk\]|Calculates the lifecycle risk score for business applications.|
+|\[sn\_apm\_tpm\_technology\_risk\]|Calculates the lifecycle risk score for business applications.|
 
 ## TLM reference model in EA Workspace
 
-In EA Workspace, the Technology Lifecycle Management enables you to align technologies using the **Update TPM data** action from a business application record or using the schedule job **Populate TPM Discovered Technologies and Lifecycles**.
+In EA Workspace, the Technology Lifecycle Management enables you to align technologies using the action from a business application record or using the schedule job **Populate TPM Discovered Technologies and Lifecycles**.
 
 \[Omitted image "new-tpm-ref-model.png"\] Alt text: TLM Reference Model in Enterprise Architecture Workspace
 
@@ -65,7 +67,7 @@ The following is the technology discovery and alignment process for business app
     \[Omitted image "eaw-tpm-serv-con-item-asso.png"\] Alt text: Service Configuration Item Associations
 
 -   For each computer identified in the Service Configuration Item Associations \[svc\_ci\_assoc\] table, you can see the installed software by selecting the Software Installations tab. Also, if a Hardware Model is associated with the computer, you can see the Hardware type details in the TLM Discovered Technologies tab.
--   For each software install, you can see the associated discovery model. The software discovery models must be of a product type Licensable or Unknown and they must be normalized or manually normalized to get any appropriate information. You can also also use the **sn\_apm\_tpm.softwareDiscoveryModelProductFilterForTPMsystem** property to gather data on non-licensable software products. For information see, [Filter software results using an encoded query in TLM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/use-tpm-encoded-query.md).
+-   For each software install, you can see the associated discovery model. The software discovery models must be of a product type Licensable or Unknown and they must be normalized or manually normalized to get any appropriate information. You can also use the **sn\_apm\_tpm.softwareDiscoveryModelProductFilterForTPM** property to gather data on non-licensable software products. For information see, [Filter software results using an encoded query in TLM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/use-tpm-encoded-query.md).
 -   For each discovery model, create a TLM Discovered Technology record.
 -   When you create a record for the TLM Discovered Technology, it triggers the creation of an associated TLM Technology Lifecycles record and it fetches the lifecycle information for the hardware or software technology. An unique TLM lifecycle record identifier is also generated. On selecting the record identifier, more information on the TLM lifecycle record is displayed.
 
@@ -108,13 +110,13 @@ You can track the technology lifecycle risk for business applications, applicati
 -   Use the **Show only production instances** toggle button to see only production instances that are having technology lifecycle risks. By default, this filter is off.
 -   Select the **View all technology lifecycle risks** link to see the list of all technology lifecycle risks sorted by earliest lifecycle date. This is the earliest date when a technology lifecycle risk is to happen. You can export the information to Excel, CSV, JSON, or PDF as required.
 
-    The data in the Technology lifecycle risks table is fetched from the TLM Discovered Technologies \[sn\_apm\_tpm\_discovered\_technology\] table.
+    The data in the Technology lifecycle risks table is fetched from the TLM discovered technologies \[sn\_apm\_tpm\_discovered\_technology\] table.
 
 -   Execute the Populate Technology Lifecycle Risks scheduled job to generate the TLM technology lifecycle risks. This scheduled job populates the risk scores for business applications \(BA\), application services \(AS\), software products, and hardware models. The scores are calculated for a fiscal period of type month in the Technology lifecycle risks \(sn\_apm\_tpm\_technology\_risk\) table. For more details, see [Schedule a job to generate TLM technology risk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-schedule-job-generate-tpm-risk.md).
 
 ## View TLM analysis run logs
 
-You can track the progress of TLM analysis by examining the TPM Discovered Technology Run Logs \[sn\_apm\_tpm\_discovered\_technology\_run\_log\] table. Each time the analysis is run, an entry is added to this table. Navigate to **EA Workspace** &gt; **Setup** &gt; **Logs** section view the logs.
+You can track the progress of TLM analysis by examining the TPM discovered technology run logs \[sn\_apm\_tpm\_discovered\_technology\_run\_log\] table. Each time the analysis is run, an entry is added to this table. Navigate to **EA Workspace** &gt; **Setup** &gt; **Logs** section view the logs.
 
 ## TLM lifecycle timelines on Gantt chart
 
@@ -133,7 +135,7 @@ Assess the technology risks of your business applications by calculating their r
 -   **[Working with technology portfolio audit details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-view-technology-portfolio-audit-risk.md)**  
 The  **Technology portfolio audit** tab shows audit information for your applications. An entry in this table indicates that at least one lifecycle for that software product or hardware model was either approximated, or not found, or doesn’t exist.
 
-**Parent Topic:**[Exploring Technology Portfolio view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-technology-portfolio-view.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

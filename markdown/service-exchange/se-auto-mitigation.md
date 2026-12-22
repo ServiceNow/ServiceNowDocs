@@ -11,6 +11,8 @@ last_updated: "2026-10-01"
 reading_time_minutes: 6
 keywords: [automatic mitigation, known error, connection down, connection health, work notes]
 breadcrumb: [Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Automatic mitigation for connection issues

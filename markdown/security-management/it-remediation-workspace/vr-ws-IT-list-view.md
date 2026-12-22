@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use, IT Remediation Workspace, Vulnerability Response Workspaces, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a list in the IT Remediation Workspace
@@ -42,15 +46,15 @@ Role required:
 
 5.  Create the list either based on an existing list or your own setup.
 
-<table id="choicetable_exp_nhg_jdc"><thead><tr><th align="left" id="d40755e163">
+<table id="choicetable_exp_nhg_jdc"><thead><tr><th align="left" id="d40905e167">
 
 Creation type
 
-</th><th align="left" id="d40755e166">
+</th><th align="left" id="d40905e170">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d40755e172">
+</th></tr></thead><tbody><tr><td id="d40905e176">
 
 **List based on an existing list**
 
@@ -61,7 +65,7 @@ Actions
 3.  Provide the name for the list in the**List Name** field.
 
 
-</td></tr><tr><td id="d40755e202">
+</td></tr><tr><td id="d40905e206">
 
 **Newly created list**
 
@@ -91,15 +95,15 @@ Actions
 
 7.  Refer to the following table for what you can do from the list view.
 
-<table id="choicetable_vkx_cs4_1qb"><thead><tr><th align="left" id="d40755e299">
+<table id="choicetable_vkx_cs4_1qb"><thead><tr><th align="left" id="d40905e303">
 
 Task
 
-</th><th align="left" id="d40755e302">
+</th><th align="left" id="d40905e306">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d40755e308">
+</th></tr></thead><tbody><tr><td id="d40905e312">
 
 **Click My Lists**
 
@@ -111,7 +115,7 @@ Create new lists and view the lists you have created. In the modal that displays
 
  To delete a list, with the list displayed, on the far right of the page click the gear icon.
 
-</td></tr><tr><td id="d40755e326">
+</td></tr><tr><td id="d40905e330">
 
 **Assign remediation task records to yourself**
 
@@ -119,7 +123,7 @@ Create new lists and view the lists you have created. In the modal that displays
 
 On the Lists tab with **Assigned to my group** selected, click a remediation task record \(VUL\) to open it. On the record that displays, click **Assign to me**. This option is only available if a remediation task is not already assigned to you.
 
-</td></tr><tr><td id="d40755e341">
+</td></tr><tr><td id="d40905e345">
 
 **Open a remediation task \(VUL\)**
 
@@ -133,7 +137,7 @@ With a remediation task record displayed, click a related list item to open and 
 -   State Change Approvals - View the false positive and exception requests associated with this record. If there are no requests, this related list item is not displayed.
  Opened records remain displayed as tabs until you close them. See [Use remediation task records in the IT Remediation Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/it-remediation-workspace/vr-ws-remed-task.md) for what you can do from the remediation task record.
 
-</td></tr><tr><td id="d40755e385">
+</td></tr><tr><td id="d40905e389">
 
 **Open a vulnerable item \(VIT\) record**
 
@@ -146,7 +150,7 @@ With a vulnerable item record displayed, click a related list item to open and v
 -   Remediation Tasks - The remediation tasks this VI is associated with.
  Opened VIT records remain displayed as tabs until you close them. See [Use remediation task records in the IT Remediation Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/it-remediation-workspace/vr-ws-remed-task.md) for what you can do from the remediation task record.
 
-</td></tr><tr><td id="d40755e426">
+</td></tr><tr><td id="d40905e430">
 
 **Set filters for a column on a list**
 
@@ -154,7 +158,7 @@ With a vulnerable item record displayed, click a related list item to open and v
 
 Select a column and expand the vertical dots menu to view options that further filter the data in the column. For example, from a list of vulnerable items selected, you might prefer to sort the Risk rating column so that only critical items are displayed.
 
-</td></tr><tr><td id="d40755e438">
+</td></tr><tr><td id="d40905e442">
 
 **Filter out items or match items from a row in a column**
 
@@ -164,7 +168,7 @@ Select a cell in a column and refine the data displayed by choosing one:-   Show
 -   Filter Out - Filter out the items from the column that match the selected cell in the column.
 
 
-</td></tr><tr><td id="d40755e456">
+</td></tr><tr><td id="d40905e460">
 
 **On the List view, to the left of the Number column with a list displayed, roll over a row and click the small information icon \(i\) for a record.**
 

@@ -1,6 +1,6 @@
 ---
 title: Create a price increase adjustment
-description: Create a price increase adjustment such as an renewal uplift. Use the Price Increase Defaulting Matrix to define conditions that control the price increase applied.
+description: Create a price increase adjustment such as a renewal uplift. Use the Price Increase Defaulting Matrix to define conditions that control the price increase applied.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/create-price-increase-adjustment.html
 release: brazil
@@ -8,31 +8,39 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Blended pricing for contract consolidation of subscription renewals, Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a price increase adjustment
 
-Create a price increase adjustment such as an renewal uplift. Use the Price Increase Defaulting Matrix to define conditions that control the price increase applied.
+Create a price increase adjustment such as a renewal uplift. Use the Price Increase Defaulting Matrix to define conditions that control the price increase applied.
 
 ## Before you begin
 
-Role required: sn\_csm\_pricing.pricelist\_administrator or sn\_csm\_pricing. pricelist\_manager
+Role required: sn\_csm\_pricing.pricelist\_administrator or sn\_csm\_pricing.pricelist\_manager
+
+## About this task
+
+The Price Increase Defaulting Matrix sets default values on the quote header when they're empty: the API % for price ramps, and the renewal adjustment type and value when the **Renewal adjustment basis** is Contracted price. Sales agents can change these values on the quote.
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Context Rule Management** &gt; **Rule Matrices**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  In the Rule Matrices list, select Price Increase Defaulting Matrix.
+3.  Navigate to **Context Rule Management** &gt; **Rule Matrices**.
+
+4.  In the Rule Matrices list, select Price Increase Defaulting Matrix.
 
     The matrix details are displayed.
 
-4.  Select **Edit Rule** to define conditions for the price increase.
+5.  Select **Edit Rule** to define conditions for the price increase.
 
     The Decision Table for the adjustment opens in Workflow Studio and displays the inputs for the price increase, and the decision table that contains the columns for setting the price increase conditions.
 
-5.  Set the default price increase rule.
+6.  Set the default price increase rule.
 
     1.  In the Conditions section, select **Add new decision row**.
 
@@ -48,7 +56,7 @@ Role required: sn\_csm\_pricing.pricelist\_administrator or sn\_csm\_pricing. pr
 
     6.  Select **Save**.
 
-6.  Select **Publish**.
+7.  Select **Publish**.
 
 
 ## Result

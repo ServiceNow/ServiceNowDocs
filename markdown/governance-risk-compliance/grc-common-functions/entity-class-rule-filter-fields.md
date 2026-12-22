@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Create an entity class rule filter, Entity class rules, Explore entities, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Create an entity class rule filter, Entity class rules, Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Entity class rule filter fields

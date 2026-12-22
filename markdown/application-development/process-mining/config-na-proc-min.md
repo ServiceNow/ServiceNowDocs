@@ -10,13 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Otto for Process Mining, Use, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configuring ServiceNow Otto for Process Mining
 
 Configure ServiceNow Otto for Process Mining to use the feature.
 
-## ServiceNow Otto for Process Mining plugin
+Verify that you’re entitled to the AI features that you plan to use for Process Mining.
 
 -   **[Working with transition work notes using AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining/worknotes.md)**  
 To work effectively with transition work notes analysis using AI, you must activate the Transition Work Notes Analysis skill and configure work notes analysis for the process table.

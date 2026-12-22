@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Lambda discovery with Patterns
@@ -54,7 +56,7 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 
 -   **Amazon Resource Name \(ARN\)**
 
-    \(Optional for application services using ARN as an entry point\) Ensure that you know the ARN for the AWS Lambda you need to discover. ARNs serve as the resource identifiers for Amazon Web Services.
+    \(Optional for service instances using ARN as an entry point\) Ensure that you know the ARN for the AWS Lambda you need to discover. ARNs serve as the resource identifiers for Amazon Web Services.
 
 -   **Host**
 
@@ -140,7 +142,7 @@ Cloud Event Source \[cmdb\_ci\_cloud\_event\_source\]This CI could be any event 
 </td></tr></tbody>
 </table>## Connections discovered by Service Mapping during the top-down discovery
 
-Service Mapping performs the top-down discovery of the AWS Lambda in the context of application services. It discovers outgoing connections of the AWS Lambda:
+Service Mapping performs the top-down discovery of the AWS Lambda in the context of service instances. It discovers outgoing connections of the AWS Lambda:
 
 -   AWS API Gateway
 -   Amazon Relational Database Service \(RDS\)

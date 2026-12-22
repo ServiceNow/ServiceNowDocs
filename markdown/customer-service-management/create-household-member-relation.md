@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/create-household-member-relation.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 breadcrumb: [Configuring households, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a relationship between household members
@@ -29,6 +31,8 @@ Role required: One of the following roles:
 
 Relationships are based on responsibilities. A responsibility definition describes a role or a function that supports a customer or consumer. To create a relationship between two consumers in a household, use the Authorized Representative responsibility.
 
+On the Consumer Service Portal, an authorized representative can create cases on behalf of the consumer they represent, see those cases in All Cases, add comments and attachments, accept or reject a solution, and close the case. For more information, see [Consumer Service Portal changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/industry-data-model-portal-changes.md).
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **Customer Service** &gt; **Customer** &gt; **Households**.
@@ -47,7 +51,7 @@ Relationships are based on responsibilities. A responsibility definition describ
 
 7.  In the **Type** field, select the type from the list of related party configurations and the **Order** field specifies the sequence in which records are displayed, organized according to business preferences.
 
-    **Note:** Starting with the Yokohama release, the **Type** field is added to the Consumer Relationships form. For more information on how to populate the **Type** field for existing data, see [Populate the Type field in relationship tables using the fix script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/migration-of-account-manager-responsibility-access.md).
+    **Note:** Starting with the Yokohama release, the **Type** field is added to the Consumer Relationships form. For more information on how to populate the **Type** field for existing data, see [Populate the Type field in relationship tables using the fix script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown).
 
 8.  Select **Submit**.
 

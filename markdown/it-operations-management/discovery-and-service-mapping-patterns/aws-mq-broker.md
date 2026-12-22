@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Amazon MQ Broker, AWS MQ discovery, AWS patterns, Amazon MQ Extended Inventory]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Amazon MQ Broker pattern-based discovery
@@ -129,7 +131,7 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 
-## CI relationships
+## CI relationships and references
 
 The Amazon AWS - MQ Broker - Extended Inventory \(LP\) pattern creates the following relationships and references to support Amazon MQ Broker discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -137,8 +139,8 @@ The Amazon AWS - MQ Broker - Extended Inventory \(LP\) pattern creates the follo
 |---|------------|---|
 |Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |AWS MQ Broker \[cmdb\_aws\_mq\_broker\]|Configuration Item \[configuration\_item\]|Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|
 

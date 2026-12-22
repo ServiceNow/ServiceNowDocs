@@ -1,6 +1,6 @@
 ---
 title: Set up your retail support team
-description: Set up your retail support team by creating a group then assigning the sn\_retail.support\_agent role to members of that group.
+description: Set up your retail support team by creating a group then assigning the sn\_retail.support\_agent role to members of that group. The role gives headquarters support agents the access they need to work retail cases across your stores.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/retail-industry/rahi-retail-setup-support-team.html
 release: brazil
@@ -8,15 +8,27 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up your retail support team
 
-Set up your retail support team by creating a group then assigning the sn\_retail.support\_agent role to members of that group.
+Set up your retail support team by creating a group then assigning the sn\_retail.support\_agent role to members of that group. The role gives headquarters support agents the access they need to work retail cases across your stores.
 
 ## Before you begin
 
 Role required: user\_admin
+
+The `sn_retail.support_agent` role is for headquarters support agents who help stores resolve their cases. A user with this role can:
+
+-   Work retail cases as an agent. The role includes the Customer Service agent role.
+-   View retail organizations and the stores in them.
+-   View retail reports and dashboards.
+-   Create and update retail tasks. You see only tasks that have no consumer on them.
+
+Store staff who fulfill cases need a different role. For those roles, see [Assign roles to Retail users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-assign-roles-users.md).
 
 You can assign a role to a group to grant access to applications and modules to group members.
 

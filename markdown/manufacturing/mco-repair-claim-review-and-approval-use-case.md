@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [repair claim review and approval, warranty claim adjudication, line-level claim approval]
 breadcrumb: [Repair claim, MCO core, Explore, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Repair claim review and approval use case

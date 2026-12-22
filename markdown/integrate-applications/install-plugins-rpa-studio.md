@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Build, RPA Desktop Design Studio, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Manage plugins in RPA Desktop Design Studio
@@ -167,15 +169,15 @@ Connector for interacting with SAP applications.For more information about the S
 
 7.  Perform the following steps for more plugin options.
 
-<table id="choicetable_sx3_1wd_b2c"><thead><tr><th align="left" id="d561805e570">
+<table id="choicetable_sx3_1wd_b2c"><thead><tr><th align="left" id="d558497e572">
 
 Action
 
-</th><th align="left" id="d561805e573">
+</th><th align="left" id="d558497e575">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d561805e579">
+</th></tr></thead><tbody><tr><td id="d558497e581">
 
 **Update a plugin version**
 
@@ -189,7 +191,7 @@ Steps
 6.  Save, close and reopen the project to load the updated plugins to the current project.
 
 
-</td></tr><tr><td id="d561805e622">
+</td></tr><tr><td id="d558497e624">
 
 **Remove a plugin**
 

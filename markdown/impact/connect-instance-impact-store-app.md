@@ -58,7 +58,7 @@ State \(read-only\)
 </td><td>
 
 -   Pending: Connection is in progress.
--   Awaiting validation: After saving the record, Service Exchange Health scan checks are performed.
+-   Awaiting validation: After saving the record, Health scan checks are performed.
 -   Validated: Health checks succeed and the provider is connected.
 -   Validation failed: Health checks failed, the provider isn't connected.
 
@@ -132,5 +132,5 @@ Inbound status \(read-only\)
 
 **Previous topic:**[Initiate the connection to Impact data with manual registration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/initiate-the-connection-impact-delivery-instance.md)
 
-**Next topic:**[Secure data transfer using Service Bridge](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/service-bridge-overview.md)
+**Next topic:**[Secure data transfer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/service-bridge-overview.md)
 

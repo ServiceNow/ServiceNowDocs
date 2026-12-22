@@ -1,19 +1,21 @@
 ---
 title: Turn access management on or off for an MCP server
-description: Turn on access management to limit each client to the tools that its policies grant, or turn it off to let every client use all active tools.
+description: Turn on access management for an MCP server in Super Intelligence Control Tower to limit each client to the tools that its policies grant, or turn it off to let every client use all active tools.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-turn-access-management.html
 release: brazil
 topic_type: task
 last_updated: "2026-10-26"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [access management, client access policy, MCP server]
 breadcrumb: [Control client access, Configure, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Turn access management on or off for an MCP server
 
-Turn on access management to limit each client to the tools that its policies grant, or turn it off to let every client use all active tools.
+Turn on access management for an MCP server in Super Intelligence Control Tower to limit each client to the tools that its policies grant, or turn it off to let every client use all active tools.
 
 ## Before you begin
 

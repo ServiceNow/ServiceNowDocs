@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Virtual Agent topics for ITSM Success Dashboard, ITSM Success Dashboard Admin console, Configure, ITSM Success Dashboard indicators, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure Virtual Agent topics for ITSM Success Dashboard indicators

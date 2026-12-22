@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-10-18"
 reading_time_minutes: 2
 keywords: [AIOps Supervisor, AIOps AI Specialist, Service Operations Workspace, Event Management, evt\_mgmt\_operator]
-breadcrumb: [Overseeing AIOps AI specialist, Manage the AI specialist, AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [Overseeing AIOps AI Specialist, Manage the AI specialist, AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Review work on the AIOps Supervisor home page
@@ -17,7 +19,7 @@ Review alerts, incidents, and AIOps AI Specialist activity across selected assig
 
 ## Before you begin
 
-[AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/ai-specialist-aiops-overview.md)
+[AIOps AI specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/ai-specialist-aiops-overview.md)
 
 Role required: evt\_mgmt\_operator
 
@@ -27,7 +29,7 @@ Role required: evt\_mgmt\_operator
 
 2.  From the **Service Operations Workspace** navigation menu, select **Home**.
 
-    If the AIOps Supervisor home page does not appear, a customized home page might be configured. To show the AIOps Supervisor home page, revert to the default home page. For more information, see .
+    If the AIOps Supervisor home page does not appear, a customized home page might be configured. To show the AIOps Supervisor home page, revert to the default home page. For more information, see [Customize Service Operations Workspace landing page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-service-operations-workspace-landing-page.md).
 
 3.  Set the assignment group scope.
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Benchmarks, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable Benchmarks
@@ -38,15 +40,15 @@ Six months of global data is available after opting in. If available, the corres
 
 1.  Opt into Benchmarks using the guided setup or by navigating using the application navigator.
 
-<table id="choicetable_s1g_hly_clb"><thead><tr><th align="left" id="d438561e138">
+<table id="choicetable_s1g_hly_clb"><thead><tr><th align="left" id="d464612e140">
 
 Using
 
-</th><th align="left" id="d438561e141">
+</th><th align="left" id="d464612e143">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d438561e147">
+</th></tr></thead><tbody><tr><td id="d464612e149">
 
 **Guided setup**
 
@@ -56,7 +58,7 @@ Do this
 2.  Go to the **Enable Benchmarks** section and click **Configure**.
 
 
-</td></tr><tr><td id="d438561e183">
+</td></tr><tr><td id="d464612e185">
 
 **Application navigator**
 

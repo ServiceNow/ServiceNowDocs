@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-11-10"
 reading_time_minutes: 1
 keywords: [scan filters, scan exclusions, exclude application, exclude table, exclude record, scan scope]
-breadcrumb: [Configure Scan Engine properties, Scan Engine properties, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Configure Scan Engine properties, Scan Engine properties, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Configure scan filters

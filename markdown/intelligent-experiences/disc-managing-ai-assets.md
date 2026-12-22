@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/disc-ma
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, use]
 breadcrumb: [Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Working with AI asset records
@@ -19,9 +21,9 @@ An asset record consolidates the state of a single AI asset and the actions you 
 
 AI stewards typically open an asset record after a portfolio view, recommendation, or task points them to a specific AI asset. The record brings together information about that asset, including its scores, lifecycle position, connected assets, and pending work. It also provides the actions to respond to what needs attention, without piecing data together from monitoring dashboards, task queues, and inventory lists.
 
--   [Reviewing AI asset status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/reviewing-ai-asset-status.md)
+-   [AI asset overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/reviewing-ai-asset-status.md)
 
-    Check the governance posture, pending work, key details, and value delivered by an asset at a glance from the **Overview** tab, and act on what needs attention without leaving the record.
+    View a summary of an asset and what it still needs to be fully governed on the **Overview** tab. Follow the asset journey to its next governance step, and act on recommendations, tasks, and header actions without leaving the record.
 
 -   [Managing AI asset details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-ai-asset-details.md)
 
@@ -31,11 +33,11 @@ AI stewards typically open an asset record after a portfolio view, recommendatio
 
     Advance an asset through its Onboard, Maintain, and Retire stages, work through the playbook tasks generated for each stage, and initiate change or offboarding requests from the Maintain stage.
 
--   [Planning AI work from Inventory in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-inventory-plan.md)
+-   [Planning AI work from Inventory](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-inventory-plan.md)
 
     Track the strategic priorities, goals, targets, demands, and projects tied to an asset across the Strategize, Prioritize, and Execute sub-tabs on the **Plan** tab.
 
--   [Governing AI assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-governing-ai-assets.md)
+-   [Governing AI asset risk and compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-ai-asset.md)
 
     Review an asset's regulatory risk classification, compliance score against controls for frameworks like the EU AI Act and NIST AI RMF, residual and inherent risk posture, and the AI cases, controls, and policy exceptions associated with it.
 
@@ -56,16 +58,16 @@ AI stewards typically open an asset record after a portfolio view, recommendatio
     Review your asset's security score, access issues, and possible security events, and see how it relates to other AI agents in the AI agent map.
 
 
--   **[Reviewing AI asset status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/reviewing-ai-asset-status.md)**  
-Check the governance posture, pending work, key details, and value delivered by a specific AI asset, and act on what needs attention without leaving the record.
+-   **[AI asset overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/reviewing-ai-asset-status.md)**  
+View a summary of an AI asset and what it still needs to be fully governed.
 -   **[Managing AI asset details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-ai-asset-details.md)**  
 Confirm what an AI asset is, who owns it, how it operates, and what other assets depend on it before approving a change, investigating a score, or responding to an audit question.
 -   **[Managing your AI asset lifecycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/manage-lifecycle-newexperience.md)**  
-Get a structured view of an AI asset's progression through its operational stages in Super Intelligence Control Tower, from initial onboarding to retirement.
--   **[Planning AI work from Inventory in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-inventory-plan.md)**  
-View all planning data for a specific AI system in one location. The Plan tab automatically filters goals, intake items, and delivery records to show only those linked to your selected AI system across Strategize, Prioritize, and Execute workflows.
+Get a structured view of an AI asset's progression through its operational phases in Super Intelligence Control Tower, from initial onboarding to retirement.
+-   **[Planning AI work from Inventory](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-inventory-plan.md)**  
+View all planning data for a specific AI system in one location. The Plan tab in Super Intelligence Control Tower automatically filters goals, intake items, and delivery records to show only those linked to your selected AI system across Strategize, Prioritize, and Execute workflows.
 -   **[Governing AI asset risk and compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-ai-asset.md)**  
-Get a consolidated view of your AI asset's regulatory risk classification, compliance posture, control effectiveness metrics, and governance artifacts from the Risk &amp; compliance tab.
+Get a consolidated view of your AI asset's regulatory risk classification, compliance posture, control effectiveness metrics, and governance artifacts from the Risk &amp; compliance tab in Super Intelligence Control Tower.
 -   **[Monitoring an AI system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-asset-monitor.md)**  
 Assess the quality and safety performance of a specific AI system by reviewing its scores, metric breakdowns, trends, and evaluated sessions.
 -   **[Viewing value metrics for an AI system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/measuring-ai-asset-value-engagement.md)**  
@@ -73,7 +75,9 @@ View productivity gains, net returns, usage volume, and cost metrics so you can 
 -   **[Viewing templates associated with an AI system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/measuring-ai-asset-value-templates.md)**  
 Learn how value is being measured for an AI system by viewing the value templates mapped to the asset and the productivity calculation each template uses.
 -   **[Governing AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-ai-asset.md)**  
-Get a snapshot of your AI asset's security posture and visualize how your asset relates to other agentic assets in your enterprise in the AI agent map.
+Get a snapshot of your AI asset's security posture and visualize how your asset relates to other agentic assets in your enterprise in the AI agent map in Super Intelligence Control Tower.
+-   **[AI Passport](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-agent-passport.md)**  
+An AI Passport is a signed record that Super Intelligence Control Tower issues for an AI agent. It states who the agent is, what it's built to do, what it relies on, and how risky it is.
 
 **Parent Topic:**[Discovering and managing AI assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-discovering-ai-assets.md)
 

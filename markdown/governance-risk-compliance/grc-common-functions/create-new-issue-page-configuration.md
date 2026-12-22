@@ -1,5 +1,5 @@
 ---
-title: Create a new Issue Page Configuration record
+title: Create an Issue Page Configuration record
 description: Create a new issue page configuration record in the Issue Page Configuration module in the classic user interface. The Issue Page Configuration module displays the configurations related to the Issues section in the landing pages of the workspaces. The newly created issue is displayed in the Issue overview landing page in the selected workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/grc-common-functions/create-new-issue-page-configuration.html
@@ -10,9 +10,11 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Issue Page Configuration module, Landing Page Configurations module, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Create a new Issue Page Configuration record
+# Create an Issue Page Configuration record
 
 Create a new issue page configuration record in the Issue Page Configuration module in the classic user interface. The Issue Page Configuration module displays the configurations related to the Issues section in the landing pages of the workspaces. The newly created issue is displayed in the Issue overview landing page in the selected workspace.
 
@@ -24,7 +26,7 @@ Role required: sn\_grc.admin
 
 1.  Navigate to **Landing Page Configurations** &gt; **Issue Page Configuration**.
 
-2.  Click **New**.
+2.  Select **New**.
 
     The Issue page configuration record is displayed.
 

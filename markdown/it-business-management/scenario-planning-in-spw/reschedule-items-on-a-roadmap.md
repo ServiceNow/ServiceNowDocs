@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Plan roadmaps, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Reschedule roadmap items
@@ -24,15 +26,15 @@ Role required: sn\_align\_core.apw\_user
 
 1.  Navigate to **Workspaces** &gt; **Strategic Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d59329e72">
+<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d59938e74">
 
 Roadmap type
 
-</th><th align="left" id="d59329e75">
+</th><th align="left" id="d59938e77">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d59329e81">
+</th></tr></thead><tbody><tr><td id="d59938e83">
 
 **Portfolio plan roadmap**
 
@@ -42,7 +44,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d59329e102">
+</td></tr><tr><td id="d59938e104">
 
 **Free-form roadmap**
 

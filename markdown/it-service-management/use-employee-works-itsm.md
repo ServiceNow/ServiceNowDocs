@@ -1,5 +1,5 @@
 ---
-title: Use Employee Slate for ITSM
+title: Use EmployeeWorks Web App for ITSM
 description: View active outages and degradations using the Service Health Broadcast widget. Ask Otto for a summary of current issues, check in for walk-in help, or book appointments using the Tech Lounge widget.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/use-employee-works-itsm.html
@@ -7,10 +7,12 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-16"
 reading_time_minutes: 3
-breadcrumb: [Employee Slate for ITSM, IT Service Management]
+breadcrumb: [EmployeeWorks Web App for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Use Employee Slate for ITSM
+# Use EmployeeWorks Web App for ITSM
 
 View active outages and degradations using the Service Health Broadcast widget. Ask Otto for a summary of current issues, check in for walk-in help, or book appointments using the Tech Lounge widget.
 
@@ -20,7 +22,7 @@ View active outages and degradations using the Service Health Broadcast widget. 
 
 -   Must activate the Service health banner widget in the widget library so that you can view the banner for P1 outages.
 -   Can add or remove quick links from the Home section in the Configuration console.
--   Must have configured the URL to access the Employee Slate for ITSM homepage.
+-   Must have configured the URL to access the EmployeeWorks Web App for ITSM homepage.
 
 For more information, see [Configure EmployeeWorks Web App](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/empworks-configure-employee-slate-moveworks.md).
 
@@ -39,7 +41,7 @@ The following status values classify entries in the Service Health Broadcast wid
 
 ## Procedure
 
-1.  Navigate to the Employee Slate for ITSM homepage.\[Omitted image "employeeworks-landing-page.png"\] Alt text: Landing page showing Service Health Broadcast banner
+1.  Navigate to the EmployeeWorks Web App for ITSM homepage.\[Omitted image "employeeworks-landing-page.png"\] Alt text: Landing page showing Service Health Broadcast banner
 
     The Service Health Broadcast banner shows active outages, active maintenance, and degradations at the highest business criticality tier and displays for all users. The banner only displays the three most recently updated events.
 
@@ -47,19 +49,19 @@ The following status values classify entries in the Service Health Broadcast wid
 
     The **All services** page displays the service status for outages, degradations, the ones under maintenance, and the operational status for the services.
 
-3.  Select a service to drill down into the details for Employee Slate for ITSM.
+3.  Select a service to drill down into the details for EmployeeWorks Web App for ITSM.
 
     **Note:** Subscribe to service status updates to be informed on the status of service, such as when an outage or degradation occurs. When you subscribe to service status updates, you receive an email confirming that you've subscribed to those updates.
 
     \[Omitted image "employeeworks-service-details.png"\] Alt text: Service details page showing status and updates
 
-4.  From the Servicehealth banner in the Employee Slate for ITSM homepage, select **Ask Otto** to open a chat that automatically summarizes active outages for services you can access.
+4.  From the Service health banner in the EmployeeWorks Web App for ITSM homepage, select **Ask Otto** to open a chat that automatically summarizes active outages for services you can access.
 
     **Note:** Make sure the Outage lookup plugin is installed to view the Ask Otto conversations.
 
     \[Omitted image "employeeworks-ask-otto.png"\] Alt text: Otto chat interface showing outage summary
 
-5.  Add the **Tech lounge** quick link to the Employee Slate for ITSM homepage.
+5.  Add the **Tech lounge** quick link to the EmployeeWorks Web App for ITSM homepage.
 
     For more information, see [Configure EmployeeWorks Web App](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/empworks-configure-employee-slate-moveworks.md).
 

@@ -1,6 +1,6 @@
 ---
 title: Reviewing AI governance posture and compliance status
-description: The Risk &amp; Compliance tab under Govern displays regulatory classification, risk posture, and compliance information for AI assets.
+description: The Risk &amp; Compliance tab under Govern in Super Intelligence Control Tower displays regulatory classification, risk posture, and compliance information for AI assets.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-airc-using.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-03"
 reading_time_minutes: 3
 keywords: [use]
 breadcrumb: [Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Reviewing AI governance posture and compliance status
 
-The Risk &amp; Compliance tab under **Govern** displays regulatory classification, risk posture, and compliance information for AI assets.
+The Risk &amp; Compliance tab under **Govern** in Super Intelligence Control Tower displays regulatory classification, risk posture, and compliance information for AI assets.
 
 ## Overview of Govern
 
@@ -122,7 +124,7 @@ sn\_ai\_governance.ai\_steward
 </td></tr></tbody>
 </table>## Actionable intelligence insights
 
-The **Your top recommendations** widget is powered by two AI-generated insights, Stalled Lifecycle Tasks and Significant Issues, that evaluate your AI portfolio and surface governance work that needs attention. AI-generated insights may not reflect all relevant context — review recommendations before acting on them. For what each insight identifies, how it's determined, and how to act on its recommendations, see [Detecting governance insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-insight-detection.md).
+The **Your top recommendations** widget is powered by two AI-generated insights, Stalled Lifecycle Tasks and Significant Issues, that evaluate your AI portfolio and surface governance work that needs attention. AI-generated insights may not reflect all relevant context. Review recommendations before acting on them. For what each insight identifies, how it's determined, and how to act on its recommendations, see [Detecting governance insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-insight-detection.md).
 
 ## Risk posture
 

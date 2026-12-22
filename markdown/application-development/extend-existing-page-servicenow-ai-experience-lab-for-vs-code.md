@@ -1,18 +1,18 @@
 ---
-title: Extend an existing page
-description: Modify an existing page by extending it.
+title: Extend an existing route
+description: Modify an existing route by extending it.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/extend-existing-page-servicenow-ai-experience-lab-for-vs-code.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-04"
+reading_time_minutes: 2
 breadcrumb: [Extend an existing experience, Use, ServiceNow Lux Lab for VS Code extension, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
 
-# Extend an existing page
+# Extend an existing route
 
-Modify an existing page by extending it.
+Modify an existing route by extending it.
 
 ## About this task
 
@@ -95,26 +95,34 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade
 
 </td></tr></tbody>
 </table>## Procedure
 
-1.  In the ServiceNow Lux Lab for VS Code extension, open an experience that extends an existing experience.
+1.  In the ServiceNow Lux Lab for VS Code extension, open an extension project.
 
-    For more information about extending existing experiences, see [Extend an existing experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/extending-existing-experience-servicenow-ai-experience-lab-for-vs-code.md).
+    For more information about extending experiences, see [Extend an existing experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/extending-existing-experience-servicenow-ai-experience-lab-for-vs-code.md).
 
 2.  Access the command palette by pressing Ctrl+Shift+P on Windows or Command+Shift+P on macOS, or by navigating to **View** &gt; **Command Palette**.
 
 3.  Select **Lux: Create Page**.
 
-4.  Select **Extend Existing Page**.
+4.  Select **Extend existing route**.
 
-5.  Select the page that you want to extend from the list.
+5.  Select the route that you want to extend from the list.
 
-    The list of pages that appear is based on the instance that you're connected to and which pages can be extended. Pages that appear with the circle slash icon \[Omitted image "circle-slash-icon.png"\] Alt text:have already been extended.
+    The list of routes that appear is based on the experience that you're extending. Routes that appear with the circle slash icon \[Omitted image "circle-slash-icon.png"\] Alt text:have already been extended.
 
-    After selecting the page that you want to extend, ServiceNow Lux Lab for VS Code extension loads the folder and page file.
+6.  Select how you want to start the page.
+
+    -   Select **Start from base template** to start from the standard page boilerplate.
+    -   Select **Clone from existing** to start from a page that already exists on your connected instance.
+7.  If you selected **Clone from existing**, select the page that you want to clone.
+
+    Search by route, title, or tag. Pages at the route that you're extending appear first, then other pages in the experience, then all other pages. For more information about cloning, see [Clone a page or widget from an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/clone-from-instance-servicenow-ai-experience-lab-for-vs-code.md).
+
+8.  If you selected **Clone from existing**, review the confirmation and select **Clone**.
 
 
 ## Result

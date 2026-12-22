@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create a single CAB meeting occurrence, Working with the CAB Workbench, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View CAB meeting details
@@ -24,7 +26,7 @@ Role required: itil, sn\_change\_cab.cab\_manager, sn\_change\_read, sn\_change\
 
 1.  Use one of the following ways to navigate to the CAB meeting.
 
-<table id="choicetable_w32_vdm_jx"><tbody><tr><td id="d424083e57">
+<table id="choicetable_w32_vdm_jx"><tbody><tr><td id="d456854e59">
 
 **CAB meeting**
 
@@ -37,7 +39,7 @@ Role required: itil, sn\_change\_cab.cab\_manager, sn\_change\_read, sn\_change\
 2.  Select the **Go to this meeting in CAB workbench** related link.
 
 
-</td></tr><tr><td id="d424083e119">
+</td></tr><tr><td id="d456854e121">
 
 **CAB workbench**
 

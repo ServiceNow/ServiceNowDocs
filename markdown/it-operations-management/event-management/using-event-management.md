@@ -11,6 +11,8 @@ last_updated: "2026-11-15"
 reading_time_minutes: 3
 keywords: [AIOps, NOC, Setup Hub, Otto]
 breadcrumb: [Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring Event Management

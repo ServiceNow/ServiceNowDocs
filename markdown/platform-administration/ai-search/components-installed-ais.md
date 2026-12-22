@@ -10,6 +10,14 @@ topic_type: reference
 last_updated: "2026-11-13"
 reading_time_minutes: 6
 breadcrumb: [Reference, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Components installed with AI Search

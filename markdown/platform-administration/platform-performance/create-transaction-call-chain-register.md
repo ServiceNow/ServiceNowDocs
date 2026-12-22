@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Transaction call chains, Monitor, Platform performance, Maintain and monitor, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a transaction call chain register
@@ -24,15 +26,15 @@ Role required: admin
 
 1.  Navigate to the Transaction Log or Slow Transactions list, select the problematic transaction, and enable recording of the call chain.
 
-<table id="choicetable_nc2_kmn_f4b"><thead><tr><th align="left" id="d132442e56">
+<table id="choicetable_nc2_kmn_f4b"><thead><tr><th align="left" id="d135235e58">
 
 Type of Log
 
-</th><th align="left" id="d132442e59">
+</th><th align="left" id="d135235e61">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d132442e65">
+</th></tr></thead><tbody><tr><td id="d135235e67">
 
 **Transaction Log**
 
@@ -44,7 +46,7 @@ Steps
 4.  In the Transaction Log Entry form, select **Open Record**, then select **Record call chain of next occurrence**.
 
 
-</td></tr><tr><td id="d132442e103">
+</td></tr><tr><td id="d135235e105">
 
 **Slow Transactions**
 

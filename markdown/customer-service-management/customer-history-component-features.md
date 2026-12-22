@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/customer-history-component-features.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-03"
 reading_time_minutes: 3
 breadcrumb: [Customer Central, CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer History component features
@@ -19,7 +21,7 @@ Customer service agents can use several features in the Customer History compone
 The Search icon introduces keyword-based search functionality enabling agents to retrieve activities such as interactions, cases, and work orders by entering keywords or partial matches.
 
 -   By default, the search bar is hidden. Select the search icon to show or hide it.
--   Admins can configure a toggle option to have the search bar open by default when the page loads.
+-   Admins can select the **Display search field** property of the Customer History component in UI Builder to have the search bar open by default when the page loads.
 -   Agents can enter a keyword or partial match to find relevant results. For example, entering `connect` displays cases with terms like connect, connected, or connection.
 
 \[Omitted image "cust-central-search-feature.png"\] Alt text: Customer History search bar
@@ -59,8 +61,8 @@ The Cases facet has been updated to improve case categorization for agents. This
 
 The facet is divided into two subcategories: 
 
--   Open Cases 
--   Resolved Cases 
+-   Open cases
+-   Resolved cases
 
 ## Resizable layout blocks
 
@@ -84,8 +86,20 @@ The Customer History view updates in real time. When an agent adds a new case or
 
 ## Filter activities by time
 
-Agents can use the date range icon to filter customer activities by day, month, quarter, or year-based on the configuration set by the admin. The date range icon appears next to the search bar:
+Agents can use the **Date range** icon to filter customer activities by time. The date range icon appears next to the search bar when the **Enable date range filter** property is selected in UI Builder. This property is selected by default.
+
+Select the date range icon, and then select one of the following options:
+
+-   **Last 30 days**
+-   **Last 3 months**
+-   **Last 6 months**
+-   **Last 1 year**
+-   **Custom date range**: Select a start date and an end date to view activities within that period.
+
+Activities in the selected range are grouped based on the **Activity time period** property that the admin configures in UI Builder:
 
 -   If Day is configured, select a specific date to view activities for that day.
 -   If Month, Quarter or Year is configured, activities appear grouped by the selected time. The activity list updates based on the selected filter.
+
+When a date range is applied, keyword search returns only the activities within that range. The date range filter stays applied when you clear the search.
 

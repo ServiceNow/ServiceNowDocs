@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure for consumers, Service Exchange for Consumers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure settings on the consumer instance
@@ -32,6 +34,10 @@ Role required: admin
 
 5.  Enable the **Auto activate remote record producer** check box if you want the remote record producers to be automatically activated.
 
+    A new revision is activated automatically only when both of these conditions are met:
+
+    -   Your instance builds all the components of the revision.
+    -   No scripts in the revision are waiting for approval.
 6.  Select the **Remote Task Definitions** tab.
 
 7.  In the **Allowed tables** field, move the tables you want to expose to this provider for introspection to the Selected column.

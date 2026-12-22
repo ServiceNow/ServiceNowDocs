@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Contract Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Condition check definitions
@@ -37,6 +39,8 @@ You can define a condition check to change values in a contract when the **Contr
 [Contract approval flow]()
 
 [Contract Management use]()
+
+[Contract model types]()
 
 [Domain separation and Contract Management]()
 

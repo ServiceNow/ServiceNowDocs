@@ -1,6 +1,6 @@
 ---
 title: Summarize an incident by using ServiceNow Otto for IT Service Management \(ITSM\)
-description: Quickly understand the incident context and respond to a requester’s inquiries by using the incident summarization skill in the ServiceNow Otto for IT Service Management \(ITSM\) application.
+description: Understand the incident context and respond to requester inquiries by using the incident summarization skill in the ServiceNow Otto for IT Service Management \(ITSM\) application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/now-assist-for-it-service-management-itsm/summarize-incident-now-assist.html
 release: brazil
@@ -8,22 +8,29 @@ product: Now Assist for IT Service Management \(ITSM\)
 classification: now-assist-for-it-service-management-itsm
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Summarize an incident by using ServiceNow Otto for IT Service Management \(ITSM\)
 
-Quickly understand the incident context and respond to a requester’s inquiries by using the incident summarization skill in the ServiceNow Otto for IT Service Management \(ITSM\) application.
+Understand the incident context and respond to requester inquiries by using the incident summarization skill in the ServiceNow Otto for IT Service Management \(ITSM\) application.
 
 ## Before you begin
+
+Ensure the following skill and configuration are activated:
+
+-   Incident summarization skill - This skill enables you to generate the custom incident summary for Incident record in Core UI16. For more information, see [Customize a ServiceNow Otto for IT Service Management \(ITSM\) Incident Summarization skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/cust-now-assist-itsm-record-summ-skill.md).
+-   Summarize and generate plan in NACM configuration - Used with the Incident summarization skill. This configuration enables you to generate an incident summary, and resolution plan with suggested steps for an incident record in Service Operations Workspace \(SOW\) for ITSM. For more information, see [Customize the summarize and generate plan in NACM configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/cus-now-assist-itsm-summ-gen-plan-nacm.md).
 
 Role required: itil, sn\_service\_desk\_agent
 
 ## About this task
 
-The Incident summarization skill is turned on by default. The skill will be automatically available to appropriate role users for the application.When new customers install a ServiceNow Otto product, designated skills are turned on automatically. For existing users who upgrade, there will be no change to the skill activation. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 An incident summary provides you with a concise summary of an incident. The summary is based on the incident state and is generated from the information that you enter in the following fields:
 
@@ -37,7 +44,7 @@ An incident summary provides you with a concise summary of an incident. The summ
 
 For information about the incident states, see [Incident life cycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-management/c_IncidentManagementStateModel.md).
 
-You can summarize an incident in Core UI and Service Operations Workspace for ITSM.
+You can summarize an incident for both Core UI and SOW for ITSM. However, additionally for SOW, the **Generate** option, along with the incident summary, it also generates the resolution plan and suggested resolution steps.
 
 If incident summarization fails with the `Summarization could not be completed because access to the base table Incident was unsuccessful` error message, check the role masking and agent access role configuration. For more information on role masking, see the Role masking for ServiceNow Otto for ITSM agentic workflows, AI agents, and skills section in [Supporting information for ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/supporting-information-now-assist-itsm.md).
 
@@ -47,13 +54,17 @@ If incident summarization fails with the `Summarization could not be completed b
 
 1.  In Core UI or Service Operations Workspace for ITSM, open an incident that is assigned to you.
 
-2.  Select **Summarize**.
+2.  Select any of the following options.
 
+    -   **Summarize**: Displayed for incident record in Core UI. This option appears in the banner of the incident record. Selecting this option summarizes the incident record information such as short description, description, Work notes and so on.\[Omitted image "now-assist-itsm-incident-summarize-option-core-ui.png"\] Alt text: Summarize option in the incident record for Core UI16
+    -   **Generate**: Displayed for incident record in SOW. This option appears in the AI summary and suggestions card of the **Overview** tab. Selecting this option summarizes the incident record information and also generates the resolution plan and suggested steps for quick incident resolution.\[Omitted image "now-assist-itsm-incident-generate-sow.png"\] Alt text: Generate option in the incident record in SOW
     -   In Core UI, the summary appears in a banner of the incident record.
 
         \[Omitted image "incident-summary-core-ui.png"\] Alt text: Incident summary in Core UI that specifies the issue and actions taken.
 
-    -   In Service Operations Workspace for ITSM, the summary is generated in the **Overview** tab.
+    -   In Service Operations Workspace for ITSM, selecting the **Generate** generates incident summary, resolution plan and suggested resolution steps in the AI summary and suggestion card in the **Overview** tab.
+
+        \[Omitted image "now-assist-itsm-incident-generate-result-sow.png"\] Alt text: Incident summary in SOW that specifies the issue and actions taken.
 
         **Note:**
 
@@ -63,19 +74,17 @@ If incident summarization fails with the `Summarization could not be completed b
 
         You can provide feedback by selecting the thumbs up or thumbs down icon. You can also share the summary using the **Share** button.
 
-        \[Omitted image "incident-summary-now-assist.png"\] Alt text: Incident summary in Service Operations Workspace for ITSM that specifies the issue and actions taken.
-
 3.  When you're finished summarizing an incident, you can add it to the work notes, expand or collapse it, provide feedback, copy it, or view information about it.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d206735e250">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d124788e323">
 
 Option
 
-</th><th align="left" id="d206735e253">
+</th><th align="left" id="d124788e326">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d206735e259">
+</th></tr></thead><tbody><tr><td id="d124788e332">
 
 **Save the summary information by adding it to the incident work notes**
 
@@ -86,7 +95,7 @@ Procedure
 3.  Select **Save to Work notes**.
 
 
-</td></tr><tr><td id="d206735e286">
+</td></tr><tr><td id="d124788e359">
 
 **Expand or collapse the summary**
 
@@ -94,15 +103,15 @@ Procedure
 
 Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text: expand card icon.\) to view the complete summary or the collapse card icon \(\[Omitted image "icon-collapse.png"\] Alt text: collapse card icon.\) to view a collapsed summary.
 
-</td></tr><tr><td id="d206735e307">
+</td></tr><tr><td id="d124788e380">
 
 **Provide feedback for the summary**
 
 </td><td>
 
-If you think that the summary was helpful, select the helpful icon \(\[Omitted image "icon-helpful.png"\] Alt text: Helpful icon.\). If you think that the summary wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text: Not helpful icon.\).**Note:** This feedback improves the generative AI model and can help to improve future versions of this skill.
+If you think that the summary was helpful, select the helpful icon \(\[Omitted image "icon-helpful.png"\] Alt text: Helpful icon.\). If you think that the summary wasn't helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text: Not helpful icon.\).**Note:** This feedback improves the generative AI model and can help to improve future versions of this skill.
 
-</td></tr><tr><td id="d206735e330">
+</td></tr><tr><td id="d124788e403">
 
 **Copy the incident summary**
 
@@ -110,7 +119,7 @@ If you think that the summary was helpful, select the helpful icon \(\[Omitted i
 
 If you want to reuse the summary, select the copy to clipboard icon \(\[Omitted image "icon-copy.png"\] Alt text: Copy to clipboard icon.\).
 
-</td></tr><tr><td id="d206735e346">
+</td></tr><tr><td id="d124788e419">
 
 **View the information about the incident summary**
 

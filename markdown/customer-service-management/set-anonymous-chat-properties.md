@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Anonymous chat, Administer, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure anonymous chat properties
@@ -24,7 +26,7 @@ Role required: admin
 
 2.  Set the following properties.
 
-<table id="choicetable_ggp_x2b_fx"><tbody><tr><td id="d318098e98">
+<table id="choicetable_ggp_x2b_fx"><tbody><tr><td id="d330714e100">
 
 **Limit maximum number of guest conversations created in the last hour. \(__connect.support.max\_guest\_sessions\_per\_hour__\)**
 
@@ -32,7 +34,7 @@ Role required: admin
 
 Limits the number of guest chat requests that can be created in a one-hour time frame. The default value is 200.
 
-</td></tr><tr><td id="d318098e110">
+</td></tr><tr><td id="d330714e112">
 
 **Message shown to user when rate limit for guest conversations is breached. \(__connect.support.guest\_sessions\_rate\_limit\_reached\_message__\)**
 

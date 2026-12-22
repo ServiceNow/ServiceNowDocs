@@ -20,7 +20,7 @@ The **glide.basicauth.required.scriptedprocessor** system property determines wh
 
 Ensure the property **glide.basicauth.required.scriptedprocessor** exists in the System Properties \[sys\_properties\] table and is set to **true**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

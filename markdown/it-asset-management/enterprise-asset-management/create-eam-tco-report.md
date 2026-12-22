@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create and manage enterprise assets, Managing enterprise models and assets, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a TCO report in Enterprise Asset Workspace
@@ -26,15 +28,15 @@ Role required: sn\_eam.enterprise\_asset\_manager
 
 2.  Select **New**on the right side of the page.
 
-<table id="choicetable_xfs_scj_hzb"><thead><tr><th align="left" id="d100310e73">
+<table id="choicetable_xfs_scj_hzb"><thead><tr><th align="left" id="d101914e75">
 
 Field
 
-</th><th align="left" id="d100310e76">
+</th><th align="left" id="d101914e78">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d100310e82">
+</th></tr></thead><tbody><tr><td id="d101914e84">
 
 **Name**
 
@@ -42,7 +44,7 @@ Description
 
 Name of the report.
 
-</td></tr><tr><td id="d100310e91">
+</td></tr><tr><td id="d101914e93">
 
 **Type**
 
@@ -52,7 +54,7 @@ The type of report. Choose from the following options:-   TCO comparison: Evalua
 -   TCO vs benchmark: Evaluates how efficiently an asset or group of assets is managed in relation to industry or market standards.
 
 
-</td></tr><tr><td id="d100310e108">
+</td></tr><tr><td id="d101914e110">
 
 **Report Table**
 
@@ -60,7 +62,7 @@ The type of report. Choose from the following options:-   TCO comparison: Evalua
 
 The table this report is based on. This is a read-only field with the value **Enterprise asset**.
 
-</td></tr><tr><td id="d100310e123">
+</td></tr><tr><td id="d101914e125">
 
 **Total cost type**
 
@@ -74,7 +76,7 @@ The total cost type of the report. -   Actual TCO: The TCO value of the selected
     -   When useful life of the asset is lower than asset life, the Projected TCO \(at end of life\) is calculated by using the following formula:`Normalized TCO * Asset life`, where Normalized TCO \(TCO per month\) is `(Purchase cost + Sum of operational cost) / Asset life)`.
 
 
-</td></tr><tr><td id="d100310e169">
+</td></tr><tr><td id="d101914e171">
 
 **Description**
 
@@ -82,7 +84,7 @@ The total cost type of the report. -   Actual TCO: The TCO value of the selected
 
 Description of the report.
 
-</td></tr><tr><td id="d100310e178">
+</td></tr><tr><td id="d101914e180">
 
 **Show benchmark**
 
@@ -92,7 +94,7 @@ Shows the benchmark threshold on the TCO comparison report.
 
  This field appears only if you select TCO comparison as your report type.
 
-</td></tr><tr><td id="d100310e193">
+</td></tr><tr><td id="d101914e195">
 
 **Benchmark model**
 
@@ -100,7 +102,7 @@ Shows the benchmark threshold on the TCO comparison report.
 
 The enterprise model for the benchmark threshold.
 
-</td></tr><tr><td id="d100310e205">
+</td></tr><tr><td id="d101914e207">
 
 **Real time report**
 
@@ -108,7 +110,7 @@ The enterprise model for the benchmark threshold.
 
 When selected, generates real-time data on the report. You can deselect this check box to make it an offline report.
 
-</td></tr><tr><td id="d100310e214">
+</td></tr><tr><td id="d101914e216">
 
 **Workspace**
 

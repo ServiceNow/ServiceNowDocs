@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure healthcare case types, Configure, EMR Help, Healthcare and Life Sciences Service Management, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a custom healthcare case type
@@ -50,7 +52,7 @@ Set your scope to Healthcare and Life Sciences Service Management Core.
 
 7.  Click on the Additional Actions icon in the top left and click **Configure** &gt; **Dictionary**.
 
-8.  In the Dictionary Entries list view, locate the dictionary entry for the caste type you created by entering as follows into the corresponding column search fields:
+8.  In the Dictionary Entries list view, locate the dictionary entry for the case type you created by entering as follows into the corresponding column search fields:
 
     1.  Table: sn\_hcls\_emr\_case
     2.  Type: collection

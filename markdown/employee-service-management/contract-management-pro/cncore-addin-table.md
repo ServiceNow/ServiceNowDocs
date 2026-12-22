@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Add content controls, Create template using Word add-in, Configure contract templates, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Map contract tables using the Microsoft Word add-in for ServiceNow Contracts
@@ -68,15 +70,15 @@ Role required: sn\_cm\_core.contract\_config and canvas\_user
 
 7.  In the **Table display configuration** section, set the display properties to define how the data appears within the table in the contract document and then select **Next**.
 
-<table id="choicetable_cv4_gdw_bcc"><thead><tr><th align="left" id="d540531e327">
+<table id="choicetable_cv4_gdw_bcc"><thead><tr><th align="left" id="d551324e329">
 
 Field
 
-</th><th align="left" id="d540531e330">
+</th><th align="left" id="d551324e332">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d540531e336">
+</th></tr></thead><tbody><tr><td id="d551324e338">
 
 **Sort by**
 
@@ -84,7 +86,7 @@ Description
 
 The criteria by which to sort the data.
 
-</td></tr><tr><td id="d540531e345">
+</td></tr><tr><td id="d551324e347">
 
 **Sorting order**
 
@@ -92,7 +94,7 @@ The criteria by which to sort the data.
 
 Sorts the data either in ascending or descending order.
 
-</td></tr><tr><td id="d540531e354">
+</td></tr><tr><td id="d551324e356">
 
 **Enable hierarchy**
 
@@ -100,7 +102,7 @@ Sorts the data either in ascending or descending order.
 
 Option to group the data based on parent-child relationships.
 
-</td></tr><tr><td id="d540531e363">
+</td></tr><tr><td id="d551324e365">
 
 **Parent field**
 
@@ -108,7 +110,7 @@ Option to group the data based on parent-child relationships.
 
 The parent field for the hierarchy view.This field appears only when **Enable hierarchy** has been selected.
 
-</td></tr><tr><td id="d540531e378">
+</td></tr><tr><td id="d551324e380">
 
 **Hierarchy column\(s\)**
 
@@ -116,7 +118,7 @@ The parent field for the hierarchy view.This field appears only when **Enable hi
 
 The columns for which data should be displayed in the hierarchy view.This field appears only when **Enable hierarchy** has been selected.
 
-</td></tr><tr><td id="d540531e392">
+</td></tr><tr><td id="d551324e394">
 
 **Row indentation**
 

@@ -1,6 +1,6 @@
 ---
 title: Connect the SPM MCP server to an AI assistant
-description: Connect the SPM MCP server to an AI assistant so that the assistant can query goals, portfolio plans, and project insights directly from your ServiceNow instance.
+description: Connect the SPM MCP server to an AI assistant so that the assistant can create and update demands, fetch similar demands, query goals, portfolio plans, and project insights directly from your ServiceNow instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-business-management/connect-spm-mcp-server-to-ai-assistant.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [MCP server, AI assistant, SPM MCP, connect MCP]
 breadcrumb: [Configure, MCP for Strategic Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Connect the SPM MCP server to an AI assistant
 
-Connect the SPM MCP server to an AI assistant so that the assistant can query goals, portfolio plans, and project insights directly from your ServiceNow instance.
+Connect the SPM MCP server to an AI assistant so that the assistant can create and update demands, fetch similar demands, query goals, portfolio plans, and project insights directly from your ServiceNow instance.
 
 ## Before you begin
 

@@ -9,7 +9,9 @@ classification: financial-services-treasury-operations
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Treasury Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Financial Services Treasury Operations
@@ -106,5 +108,5 @@ Work on a document task to generate customer agreement documents that are requir
 -   **[Work on a treasury task for due diligence or fulfillment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-treasury-operations/work-fso-treasury-task.md)**  
 Work on a treasury task to perform due diligence or fulfillment activities for the parent treasury service case.
 
-**Parent Topic:**[Financial Services Treasury Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-treasury-operations/fso-treasury-ops-landing-page.md)
+**Parent Topic:**[Using Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-fso-applications.md)
 

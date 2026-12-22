@@ -1,5 +1,5 @@
 ---
-title: Change email notifications
+title: OT Change email notifications
 description: Use email notifications to alert users when an Operational Technology \(OT\) change request or a change task is updated.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/operational-technology/operational-technology-change-management/change-email-notifications.html
@@ -7,16 +7,18 @@ release: brazil
 product: Operational Technology Change Management
 classification: operational-technology-change-management
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 3
 breadcrumb: [Use, Operational Technology Change Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Change email notifications
+# OT Change email notifications
 
 Use email notifications to alert users when an Operational Technology \(OT\) change request or a change task is updated.
 
-The notifications for OT change requests and change tasks are listed in the following tables.
+The notifications for OT change requests and change tasks are listed in the following tables. These notifications are automatically sent by email when the conditions described in the tables are met. For example, when a work note is added to the OT change request record, the users in the **Work note list**, **Assigned to**, and **Assignment group** fields are automatically notified.
 
 <table id="table_n1f_vgd_mzb"><thead><tr><th>
 
@@ -48,7 +50,7 @@ User who's assigned the change
 
 </td><td>
 
-Subject: &lt;Change request \#&gt; notification Body:
+Subject: &lt;Change request number&gt; notification Body:
 
 Short Description: &lt;Short description&gt;
 
@@ -76,7 +78,7 @@ Assignment group
 
 </td><td>
 
-Subject: &lt;Change request \#&gt; has been assigned to group &lt;assignment group&gt;Body:
+Subject: Change &lt;number&gt; has been assigned to group &lt;assignment group&gt;Body:
 
 Short Description: &lt;Short description&gt;
 
@@ -105,7 +107,7 @@ When the change request is commented
 
 </td><td>
 
-Subject: &lt;Change request \#&gt; comments addedBody:
+Subject: &lt;Change request number&gt; comments addedBody:
 
 Short description: &lt;Short description&gt;
 
@@ -129,13 +131,13 @@ When a work note is added to the change request.
 
 </td><td>
 
-Subject: &lt;Change request \#&gt; work notes added Body:
+Subject: &lt;Change request number&gt; work notes added Body:
 
 Short description: &lt;Short description&gt;
 
 Click here to view Change Request: &lt;URL to change request&gt;
 
-Work Notes: &lt;Work notes added to change request&gt;
+Work notes: &lt;Work notes added to change request&gt;
 
 </td></tr><tr><td>
 
@@ -152,11 +154,11 @@ When the change request is approved
 
 </td><td>
 
-Subject: &lt;Change request \#&gt; has been approvedBody:
+Subject: &lt;Record class name&gt; &lt;number&gt; has been &lt;approval display value&gt;Body:
 
 Short Description: &lt;Short description&gt;
 
-Click here to view &lt;URL to change request&gt;
+Click here to view &lt;record class name&gt;: &lt;URL to record&gt;
 
 Description: &lt;Description&gt;
 
@@ -175,11 +177,11 @@ When the change request is rejected
 
 </td><td>
 
-Subject: &lt;Change request \#&gt; has been rejectedBody:
+Subject: &lt;Record class name&gt; &lt;number&gt; has been &lt;approval display value&gt;Body:
 
 Short Description: &lt;Short description&gt;
 
-Click here to view &lt;URL to change request&gt;
+Click here to view &lt;record class name&gt;: &lt;URL to record&gt;
 
 Description: &lt;Description&gt;
 
@@ -197,11 +199,11 @@ Requested By
 
 </td><td>
 
-Subject: &lt;Change request \#&gt; has been put on holdBody:
+Subject: &lt;Change request number&gt; has been put on holdBody:
 
 Hello &lt;user who created change request&gt;,
 
-The &lt;Change request \#&gt; you requested has been put on hold. The reason for the request being put on hold is: &lt;Reason for change request being put on hold&gt;
+The &lt;Change request number&gt; you requested has been put on hold. The reason for the request being put on hold is: &lt;Reason for change request being put on hold&gt;
 
 Click here to view your change request: &lt;URL to change request&gt;
 
@@ -219,11 +221,11 @@ Requested By
 
 </td><td>
 
-Subject: &lt;Change request \#&gt; has been taken off holdBody:
+Subject: &lt;Change request number&gt; has been taken off holdBody:
 
 Hello &lt;user who created change request&gt;,
 
-The &lt;Change request \#&gt; you requested has been taken off hold and is in the &lt;Updated state field&gt; state.
+The &lt;Change request number&gt; you requested has been taken off hold and is in the &lt;Updated state field&gt; state.
 
 Click here to view your change request: &lt;URL to change request&gt;
 
@@ -258,7 +260,7 @@ Person who is assigned the change task
 
 </td><td>
 
-Subject: &lt;Change task \#&gt; notification -- &lt;Short description&gt;Body:
+Subject: &lt;Change task number&gt; notification -- &lt;Short description&gt;Body:
 
 Short Description: &lt;Short description&gt;
 
@@ -286,7 +288,7 @@ Assignment group
 
 </td><td>
 
-Subject: Subject: &lt;Change task \#&gt; notification -- &lt;Short description&gt;Body:
+Subject: &lt;Change task number&gt; notification -- &lt;Short description&gt;Body:
 
 Short Description: &lt;Short description&gt;
 
@@ -316,9 +318,7 @@ When a work note is added to the change task
 
 </td><td>
 
-Subject: &lt;Change task \#&gt; work notes added -- &lt;Short description&gt;Body:
-
-Short description: &lt;Short description&gt;
+Subject: &lt;Change task number&gt; work notes added -- &lt;Short description&gt;Body:
 
 Click here to view Change Task: &lt;URL to change task&gt;
 

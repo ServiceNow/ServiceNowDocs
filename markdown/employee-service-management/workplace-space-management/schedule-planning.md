@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Explore, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Schedule Planning
@@ -71,7 +75,7 @@ A schedule plan can be in one of the following states:
 **Related topics**  
 
 
-[]()
+[Workplace Space Management]()
 
 [Space Optimization]()
 
@@ -92,4 +96,6 @@ A schedule plan can be in one of the following states:
 [Case management]()
 
 [Kiosk Indoor Mapping]()
+
+[Workplace entities in Workplace Central]()
 

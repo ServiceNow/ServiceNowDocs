@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [3E Regulatory Intelligence, 3E, Integration with third-party services, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a regulatory list manually
@@ -28,15 +30,15 @@ Role required: sn\_hs\_chm.manager
 
 3.  Add regulations to the regulatory list.
 
-<table id="choicetable_hp4_t5r_ljc"><thead><tr><th align="left" id="d392047e89">
+<table id="choicetable_hp4_t5r_ljc"><thead><tr><th align="left" id="d399463e91">
 
 Option
 
-</th><th align="left" id="d392047e92">
+</th><th align="left" id="d399463e94">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d392047e98">
+</th></tr></thead><tbody><tr><td id="d399463e100">
 
 **From Regulatory list**
 
@@ -44,7 +46,7 @@ Steps
 
 Select **Regulatory** list and then **All**.
 
-</td></tr><tr><td id="d392047e113">
+</td></tr><tr><td id="d399463e115">
 
 **From Chemical substance list**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Registering a visitor, Workplace Visitor Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use the host portal
@@ -32,15 +34,15 @@ Role required: sn\_wsd\_core.workplace\_user
 
 4.  Perform any of the following actions based on your preference.
 
-<table id="choicetable_x42_ksz_n3c"><thead><tr><th align="left" id="d472436e104">
+<table id="choicetable_x42_ksz_n3c"><thead><tr><th align="left" id="d481665e106">
 
 Action
 
-</th><th align="left" id="d472436e107">
+</th><th align="left" id="d481665e109">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d472436e113">
+</th></tr></thead><tbody><tr><td id="d481665e115">
 
 **Manage visits**
 
@@ -51,7 +53,7 @@ Select any of the following options:-   **Upcoming**: Displays upcoming visits i
 -   **Drafts**: Displays visits that are saved for later. You can edit and submit draft visits.
 You can select a visit to view its details. You can also edit or cancel a visit based on your preference.
 
-</td></tr><tr><td id="d472436e141">
+</td></tr><tr><td id="d481665e143">
 
 **Manage visitors**
 
@@ -65,7 +67,7 @@ Selecting the pending tasks displays the tasks that the visitor hasn't completed
 -   On the visit details page, you can edit a visitor's details or remove the visitor.
 
 
-</td></tr><tr><td id="d472436e166">
+</td></tr><tr><td id="d481665e168">
 
 **Create a visit**
 
@@ -86,7 +88,7 @@ For more information about adding visitors, see [Adding visitors](https://raw.gi
 5.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d472436e222">
+</td></tr><tr><td id="d481665e224">
 
 **Edit a visit**
 

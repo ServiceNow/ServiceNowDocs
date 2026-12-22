@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Prioritizing on ServiceNow Agent, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a sales opportunity
@@ -31,15 +33,15 @@ Role required: wm\_technician\_sales\_write
 
 2.  Create a sales opportunity.
 
-<table id="choicetable_z2w_ytf_ytb"><thead><tr><th align="left" id="d90736e107">
+<table id="choicetable_z2w_ytf_ytb"><thead><tr><th align="left" id="d93844e109">
 
 From
 
-</th><th align="left" id="d90736e110">
+</th><th align="left" id="d93844e112">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d90736e116">
+</th></tr></thead><tbody><tr><td id="d93844e118">
 
 **My Work**
 
@@ -51,7 +53,7 @@ Do this
 4.  Tap **Create opportunity**.
 
 
-</td></tr><tr><td id="d90736e155">
+</td></tr><tr><td id="d93844e157">
 
 **My Work**
 
@@ -62,7 +64,7 @@ Do this
 3.  In the **Related** tab, tap **Create opportunity**.
 
 
-</td></tr><tr><td id="d90736e188">
+</td></tr><tr><td id="d93844e190">
 
 **Sales**
 

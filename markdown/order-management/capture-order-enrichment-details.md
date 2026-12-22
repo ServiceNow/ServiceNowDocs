@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Enriching orders, Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Capture order enrichment details for complex fulfillment
@@ -34,15 +36,15 @@ You can enrich order and order line items that meet the following conditions:
 
 3.  Navigate to the order enrichment task using either of the following options.
 
-<table id="choicetable_ctl_t4y_pgc"><thead><tr><th align="left" id="d80870e112">
+<table id="choicetable_ctl_t4y_pgc"><thead><tr><th align="left" id="d93805e114">
 
 Navigation option
 
-</th><th align="left" id="d80870e115">
+</th><th align="left" id="d93805e117">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d80870e121">
+</th></tr></thead><tbody><tr><td id="d93805e123">
 
 **From Customer Orders**
 
@@ -54,7 +56,7 @@ Steps
 4.  Select the order enrichment task to open the task record and view its details.
 
 
-</td></tr><tr><td id="d80870e157">
+</td></tr><tr><td id="d93805e159">
 
 **From Order Tasks**
 

@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # Subscription Management release notes
@@ -21,7 +21,7 @@ The ServiceNow® Subscription Management application enables you to manage your 
 -   Maximize subscription usage and make informed decisions about purchases by viewing insights.
 -   Stay in compliance and avoid unexpected costs by tracking subscription usage and allocations over time.
 
-See [Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/subscription-management-landing-page-v2.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -38,7 +38,7 @@ Version 6.5 improves cloud capacity storage flexibility by pooling storage entit
 
 ### What's changed
 
--   **[Account-level cloud capacity storage pool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/monitoring-cloud-entitlements.md)**
+-   **Account-level cloud capacity storage pool**
 
     Cloud capacity storage is now pooled at the account level rather than capped at the instance level. This means your total storage entitlement can be used more flexibly, wherever it's needed across your environment.
 
@@ -49,7 +49,7 @@ Starting in version 6.1, Moveworks consumption can be reported as part of your A
 
 ### What's changed
 
--   **[Support for Moveworks consumption tracking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/monitoring-now-assist-usage.md)**
+-   **Support for Moveworks consumption tracking**
 
     Moveworks consumption can now be measured as part of your Assist meter, following the same subscription rules as other assist-based products. For more information about the timeline and required steps for integration, see [Moveworks Assist in Subscription Management: Rollout Timeline, Customer Actions &amp; FAQ \[KB3147691\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3147691) on the Now Support Knowledge Base.
 

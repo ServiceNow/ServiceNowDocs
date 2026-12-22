@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Routing work items, Channels, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Override channel capacity for an agent
@@ -34,15 +36,15 @@ By default, the override capacity is valid for 12 hours. Administrator can chang
 
 2.  Navigate to an agent's profile.
 
-<table id="choicetable_yv3_zcw_knb"><thead><tr><th align="left" id="d405096e105">
+<table id="choicetable_yv3_zcw_knb"><thead><tr><th align="left" id="d227362e107">
 
 To set the override capacity
 
-</th><th align="left" id="d405096e108">
+</th><th align="left" id="d227362e110">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d405096e114">
+</th></tr></thead><tbody><tr><td id="d227362e116">
 
 **From Channels**
 
@@ -53,7 +55,7 @@ Do this
 3.  Click an agent's record.
 
 
-</td></tr><tr><td id="d405096e138">
+</td></tr><tr><td id="d227362e140">
 
 **From Teams**
 

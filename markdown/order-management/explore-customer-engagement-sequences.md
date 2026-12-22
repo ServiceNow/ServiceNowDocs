@@ -1,6 +1,6 @@
 ---
 title: Customer Engagement Sequences
-description: Customer Engagement Sequences is a playbook that consists of a series of automated and manual activities that can be set up to engage with leads and customers at every stage of their relationship with your business​ through various channels.
+description: Customer Engagement Sequences is a playbook of automated and manual activities that engage leads and customers at every stage of their relationship with your business through various channels.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/explore-customer-engagement-sequences.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Sales automation, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer Engagement Sequences
 
-Customer Engagement Sequences is a playbook that consists of a series of automated and manual activities that can be set up to engage with leads and customers at every stage of their relationship with your business​ through various channels.
+Customer Engagement Sequences is a playbook of automated and manual activities that engage leads and customers at every stage of their relationship with your business through various channels.
 
 ## Customer Engagement Sequences overview
 
@@ -46,7 +48,7 @@ Sequence executor
 
 </td><td>
 
-Views sequence tasks that are assigned to them and executes targeted outreach strategies, often using a combination of emails, phone calls, and social media, to engage prospects and move them through the initial stages of the sales funnel using the predefined sequence steps.
+Views assigned sequence tasks and executes targeted outreach strategies using emails, phone calls, and social media. Engages prospects and moves them through the initial sales funnel stages using predefined sequence steps.
 
 </td></tr><tr><td>
 
@@ -77,7 +79,7 @@ The following illustration describes the tasks involved in configuring and using
     -   Day 1: Call the prospect
     -   Day 4: Make a follow-up call and use a questionnaire to gather more information
 6.  The sequence task moves to closed state when all sequence steps have been completed or the predefined exit condition is met.
-7.  Business stakeholders with sequence reader role can view the sequences in Workflow Studio to suggest process improvements to the SDMs and share high-performing sequences with other sales teams situated in different territories.
+7.  Business stakeholders with sequence reader role can view the sequences in Workflow Studio. They can suggest process improvements to the SDMs and share high-performing sequences with other sales teams in different territories.
 
 ## Customer Engagement Sequences benefits
 
@@ -176,7 +178,7 @@ Sequence admin, sequence writer
 The following topics provide more information about configuring and using Customer Engagement Sequences:
 
 -   [Configuring Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-customer-engagement-sequences.md)
--   [Using Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)
+-   [Use Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)
 -   [Components installed with Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/components-installed-customer-engagement-sequences.md)
 -   [Exploring Workflow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/exploring-workflow-studio.md)
 

@@ -7,7 +7,7 @@ release: brazil
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 7
 breadcrumb: [Manage IP addresses, Inventory number allocation, Define inventory records, Use, Telecommunications Network Inventory]
 ---
@@ -22,7 +22,7 @@ Install all required [Model your workflow](https://raw.githubusercontent.com/Ser
 
 The parent IP Address Block or IP Subnetwork must be in an active state \(Life Cycle Stage = Operational and Life Cycle Stage Status = In Use\).
 
-Role required: `core.dc_ops_agent, sn_ni_core.inventory_agent`
+Role required: `sn_ni_core.dc_ops_agent, sn_ni_core.inventory_agent`
 
 ## About this task
 
@@ -166,4 +166,6 @@ You can also review or update the fields, create a related tab record, or delete
 [Hierarchy rules for IP Subnetworks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/hierarchy-rules-for-ip-subnetworks.md)
 
 [IP Subnetwork form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/ip-subnetwork-form.md)
+
+[Create an IP Network Subnet by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/create-an-ip-subnetwork-by-using-a-change-request.md)
 

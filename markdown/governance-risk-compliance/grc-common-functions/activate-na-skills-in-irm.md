@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
 breadcrumb: [Configure, ServiceNow Otto for Integrated Risk Management \(IRM\), Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate Now Assist skills in ServiceNow Otto for Integrated Risk Management \(IRM\)
@@ -25,11 +27,11 @@ Role required: sn\_nowassist\_admin.nsa\_admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Admin Center** &gt; **Now Assist Admin**.
+1.  Navigate to **All** &gt; **Admin Center** &gt; **AI Admin Hub**.
 
-2.  On the **Now Assist Skills** tab, under the **Technology** workflow group, select **IRM**.
+2.  On the **AI Skills** tab, under the **Technology** workflow dropdown, select **Risk &amp; Sustainability**.
 
-3.  On the Now Assist skills for IRM page, activate a skill by selecting **Activate skill**.
+3.  On the AI skills for Risk &amp; Sustainability page, activate a skill by selecting **Activate skill**.
 
 4.  Review the details of the skills on each tab, configure the skills, and select **Save and continue**.
 

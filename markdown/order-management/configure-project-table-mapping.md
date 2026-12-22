@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuring the Strategic Portfolio Management integration, Order Management integration with Strategic Portfolio Management, Integrate, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure field mappings
@@ -55,15 +57,15 @@ The source and target tables in each table map are pre-populated.
 
     **Note:** If Order Management demo data is installed, the **Source Field** and **Target Field** values in the Basic Field Mapping related list display the mapping for demo data. You can use the mapping or change it as needed.
 
-<table id="choicetable_i3m_4wt_xxb"><thead><tr><th align="left" id="d147367e286">
+<table id="choicetable_i3m_4wt_xxb"><thead><tr><th align="left" id="d168583e288">
 
 Option
 
-</th><th align="left" id="d147367e289">
+</th><th align="left" id="d168583e291">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d147367e295">
+</th></tr></thead><tbody><tr><td id="d168583e297">
 
 **Define a new field mapping**
 
@@ -80,7 +82,7 @@ For example, select an item such as **work\_notes** from the Order Line Item \[s
 
 In this example, the order line **Short Description** is used as the **Project Name** in SPM.
 
-</td></tr><tr><td id="d147367e356">
+</td></tr><tr><td id="d168583e358">
 
 **Change an existing field mapping**
 

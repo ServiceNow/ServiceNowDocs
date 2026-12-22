@@ -9,7 +9,9 @@ classification: privacy-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Create a privacy assessment, Configure, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [Create classic assessments, Configure, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Map a risk statement to a question response
@@ -43,15 +45,15 @@ You can relate risk statements to an assessment question only if the questions a
 
 3.  Open the question for which you want to add risk statement
 
-<table id="choicetable_rlk_wqh_sqb"><thead><tr><th align="left" id="d337754e112">
+<table id="choicetable_rlk_wqh_sqb"><thead><tr><th align="left" id="d341125e114">
 
 Type of questions
 
-</th><th align="left" id="d337754e115">
+</th><th align="left" id="d341125e117">
 
 Steps to map risk statements
 
-</th></tr></thead><tbody><tr><td id="d337754e121">
+</th></tr></thead><tbody><tr><td id="d341125e123">
 
 **Boolean, Template**
 
@@ -66,7 +68,7 @@ To create and apply risk statements for a response, perform the following steps.
 4.  Click **Save**.
 
 
-</td></tr><tr><td id="d337754e156">
+</td></tr><tr><td id="d341125e158">
 
 **Choice, Image scale, Numeric, Ranking**
 
@@ -87,5 +89,5 @@ To create and apply risk statements for a response, perform the following steps.
 </table>4.  Click **Update**.
 
 
-**Parent Topic:**[Create a privacy assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/create-assessment-template.md)
+**Parent Topic:**[Create classic assessments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/create-assessment-template.md)
 

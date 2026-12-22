@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Recommended Actions for ITSM reference, Recommended Actions for ITSM in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Contexts in Recommended Actions for ITSM
@@ -30,7 +32,7 @@ Incident context
 
 </td><td>
 
-This will show all valid recommendations on incidents based on the active recommendations in the Service Operations Workspace.
+This context shows all valid recommendations on incidents based on the active recommendations in the Service Operations Workspace.
 
 </td></tr><tr><td>
 
@@ -38,7 +40,7 @@ Incident task
 
 </td><td>
 
-This will allow you to search for AI powered recommendations for incident tasks in Service Operations Workspace.
+You can search for AI powered recommendations for incident tasks in Service Operations Workspace.
 
 </td></tr><tr><td>
 
@@ -46,7 +48,7 @@ Problem
 
 </td><td>
 
-This will allow you to search for AI powered recommendations for problems in Service Operations Workspace.
+You can search for AI powered recommendations for problems in Service Operations Workspace.
 
 </td></tr><tr><td>
 
@@ -54,7 +56,7 @@ Problem task
 
 </td><td>
 
-This will allow you to search for AI powered recommendations for problem tasks in Service Operations Workspace.
+You can search for AI powered recommendations for problem tasks in Service Operations Workspace.
 
 </td></tr><tr><td>
 
@@ -62,7 +64,7 @@ Change request
 
 </td><td>
 
-This will allow you to search for AI powered recommendations for change requests in Service Operations Workspace.
+You can search for AI powered recommendations for change requests in Service Operations Workspace.
 
 </td></tr><tr><td>
 
@@ -70,7 +72,7 @@ Change task
 
 </td><td>
 
-This will allow you to search for AI powered recommendations for change tasks in Service Operations Workspace.
+You can search for AI powered recommendations for change tasks in Service Operations Workspace.
 
 </td></tr><tr><td>
 
@@ -78,7 +80,7 @@ Interaction
 
 </td><td>
 
-This will allow you to search for AI powered recommendations for interactions in Service Operations Workspace.
+You can search for AI powered recommendations for interactions in Service Operations Workspace.
 
 </td></tr><tr><td>
 
@@ -86,7 +88,7 @@ Request
 
 </td><td>
 
-This will allow you to search for AI powered recommendations for requests in Service Operations Workspace.
+You can search for AI powered recommendations for requests in Service Operations Workspace.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Recommended Actions for ITSM reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/recommended-actions-for-itsm-reference.md)

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Customizing the result-card interface of an AI Search application by using EVAM, Using AI Search Admin console, AI Search Admin console, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create or edit an EVAM view definition
@@ -80,15 +82,15 @@ Add a new result-card interface for your search application
 
 6.  Manage the EVAM view configuration.
 
-<table id="choicetable_s32_yx1_cdc"><thead><tr><th align="left" id="d381698e393">
+<table id="choicetable_s32_yx1_cdc"><thead><tr><th align="left" id="d392296e395">
 
 Option
 
-</th><th align="left" id="d381698e396">
+</th><th align="left" id="d392296e398">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d381698e402">
+</th></tr></thead><tbody><tr><td id="d392296e404">
 
 **Create an EVAM view configuration**
 
@@ -98,7 +100,7 @@ Procedure
 2.  In the Create new view config dialog box, review the auto-populated values, and then select **Create**.
 
 
-</td></tr><tr><td id="d381698e430">
+</td></tr><tr><td id="d392296e432">
 
 **Edit the existing EVAM view configuration**
 

@@ -9,6 +9,8 @@ last_updated: "2026-03-30"
 reading_time_minutes: 2
 keywords: [AI Data Explorer, Query Generation, protected scope, ACL, RCA]
 breadcrumb: [Configure, Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Enabling access to protected scope applications for AI Data Explorer and Query Generation

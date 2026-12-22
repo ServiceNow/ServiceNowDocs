@@ -9,6 +9,8 @@ last_updated: "2026-09-24"
 reading_time_minutes: 2
 keywords: [configuring generative AI for financial services operations, configuring generative AI for FSO]
 breadcrumb: [Configure AI skills, Enable AI capabilities, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure case summarization in ServiceNow Otto for Financial Services Operations \(FSO\)
@@ -37,7 +39,7 @@ The following table lists the FSO case summarization skills that you can access 
 
 ## Procedure
 
-1.  Navigate to **Admin** &gt; **** &gt; **AI Skills**.
+1.  Navigate to **Admin** &gt; **AI Admin Hub** &gt; **AI Skills**.
 
 2.  Select the **Customer** &gt; **FSO** workflow group.
 

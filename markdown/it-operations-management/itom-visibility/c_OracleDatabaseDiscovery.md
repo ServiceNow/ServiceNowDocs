@@ -8,8 +8,10 @@ product: ITOM Visibility
 classification: itom-visibility
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 11
+reading_time_minutes: 12
 breadcrumb: [Database discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Oracle database discovery
@@ -42,7 +44,7 @@ Additional information
 
 </td><td>
 
-Applicative credentials are mandatory for two use cases:
+Applicative credentials are required for the following use cases. For Oracle database discovery, you can use Oracle Wallet authentication instead.
 
 -   Executing SQL queries against the remote Oracle DB Instance
 -   Creating connections to database links
@@ -56,14 +58,6 @@ The user needs permissions for the SQL\*Plus command line tool and permissions t
 -   V$VERSION
 -   V$DATABASE
 -   V$PARAMETER
-
-</td></tr><tr><td>
-
-[Oracle Wallet authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/oracle-wallet-authentication.md)
-
-</td><td>
-
-You can use Oracle Wallet instead of applicative credentials.
 
 </td></tr><tr><td>
 
@@ -82,7 +76,9 @@ Required for Windows targets. The user must have read permissions to the `tnsnam
 Required for UNIX targets. The user must have read permission to the `oratab` file and read permission to the System Parameter file.For a list of privileged commands that you need for Discovery and Service Mapping, see [Service Mapping commands requiring a privileged user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/r_CommandsnCredentials.md). This list includes commands that require elevated rights to discover and map Unix-based hosts in your organization.
 
 </td></tr></tbody>
-</table>## Additional requirements
+</table>**Note:** Oracle Wallet authentication is an alternative to applicative credentials for Oracle database discovery. The Oracle credentials stay in a wallet that you manage on the database host or the MID Server host, and they aren't stored on the ServiceNow AI Platform. A central wallet on the MID Server host is currently supported only for Oracle databases running on Linux and UNIX based OS systems, and the MID Server must run on Windows. For more information, see [Oracle Wallet authentication for database discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/oracle-wallet-authentication.md).
+
+## Additional requirements
 
 Discovery identifies a running instance of an Oracle database on UNIX from the process that starts with `ora_pmon_`. Ensure this process is running in the IP range you designate for Discovery. Discovery identifies a running instance of an Oracle database on Windows from the `oracle.exe` process. Ensure this process is running in the IP range you designate.
 
@@ -474,7 +470,7 @@ edition
 
 For general information on Oracle options, see [https://docs.oracle.com/en/](https://docs.oracle.com/en/).
 
-Discovery can also find the Oracle options that you enable on the instance using the legacy pattern extension, Oracle option extension for Windows/Unix. Note that to discover Oracle options, the Software Asset Management Professional for Oracle \(com.snc.samp.oracle\) plugin is required.
+Discovery can find the Oracle options that you enable on the instance using the legacy pattern extensions, Oracle option extension for unix and Oracle option extension for windows. Note that to discover Oracle options, the Software Asset Management Professional for Oracle \(com.snc.samp.oracle\) plugin is required. The Oracle option extension patterns for UNIX and Windows don't support a central wallet and still require applicative credentials.
 
 |Label|Field name|
 |-----|----------|

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate a Security Incident Response flow
@@ -18,7 +22,7 @@ Security administrators and flow designers can use the Security Incident Respons
 
 ## Before you begin
 
-Role required: sn\_si.admin, action\_designer, and flow\_designer
+Role required: flow\_designer
 
 ## About this task
 
@@ -30,15 +34,15 @@ The flows provided with the base system are in an inactive state. Activate these
 
     This Spoke application provides security operations actions that you can use while defining Security Incident Response flows.
 
-2.  Navigate to **Flow Designer** &gt; **Designer** and search for the Security Operations Spoke application to view the Security Incident related flows.
+2.  Navigate to **Process Automation** &gt; **Flow Designer** and search for the Security Operations Spoke application to view the Security Incident related flows.
 
     \[Omitted image "cj-sir-flow-phishing.png"\] Alt text: Security Incident Management SpokesNotice that the flows have a published status and are inactive.
 
-3.  For example, if you want to activate the Automated Malware Playbook flow, select the **Security Incident - Automated Phishing Playbook - Template V1** link to view the flow.
+3.  For example, if you want to activate the Automated Phishing Playbook flow, select the **Security Incident - Automated Phishing Playbook - Template V1** link to view the flow.
 
     \[Omitted image "cj-sir-flow-auto.png"\] Alt text: Automated Phishing Playbook Template
 
-    **Note:** You cannot edit the flows provided with the base system as they are read-only flows. You can use these flows as they are or make a copy and modify them as required.
+    **Note:** You can't edit the flows provided with the base system as they are read-only flows. You can use these flows as they are or make a copy and modify them as required.
 
 4.  Select **Activate** to activate the flow.
 

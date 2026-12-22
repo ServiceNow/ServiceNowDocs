@@ -1,16 +1,16 @@
 ---
-title: Highlights for all Brazil features and products
+title: Highlights
 description: Cumulative release notes summary on highlights of Brazil features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-highlights.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-15"
 reading_time_minutes: 83
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Release summaries]
 ---
 
-# Highlights for all Brazil features and products
+# Highlights
 
 Cumulative release notes summary on highlights of Brazil features and products.
 
@@ -38,9 +38,9 @@ AI Admin Center
 -   Use the ServiceNow Otto conversational experience to perform admin tasks, set up AI solutions, troubleshootand resolve common issues, and get guided help.
 -   Review and evaluate the readiness of your instance for AI adoption and instance upgrades.
 
-See [AI Admin Center \(formerly Now Assist Center\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-center-landing-page.md) for more information.
+See  for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -48,11 +48,11 @@ AI Admin Hub
 
 </td><td>
 
-Starting from the Brazil release, AI Admin Hub is being prepared for future deprecation and replacement by [AI Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-center-landing-page.md).
+Starting from the Brazil release, AI Admin Hub is being prepared for future deprecation and replacement by AI Admin Center.
 
-See the following sections and [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/platform-now-assist-landing.md) for more information.
+See the following sections and  for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -64,9 +64,9 @@ AI Agent Advisor
 -   Match identified automation opportunities to existing AI agents on the platform, shortening the path from insight to action.
 -   Create and deploy new AI agents to implement automation opportunities.
 
-See [AI Agent Advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-agent-advisor-landing-page.md) for more information.
+See  for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -99,7 +99,7 @@ AI Agent Studio
 -   Run improved Platform agentic workflows, including Generate resolution plans, Generate my work plan, and Process images to tasks.
 -   Get more insights into agentic AI asset performance with issue tracing and suggested optimizations from results pages.
 
-See [AI Agent Studio \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/na-ai-agents.md) for more information.
+See  for more information.
 
 For the Platform AI release notes, see .
 
@@ -142,7 +142,7 @@ AI Risk and Compliance
 
 See [September 2026](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/grc-ai-risk-and-compliance-rn.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -169,7 +169,7 @@ AI Workflow Factory Prime
 -   Deploy, run, and govern custom applications at-scale with unlimited table capacity, embedded AI agents, centralized management for developers and apps, and faster query performance.
 -   Extend your platform's automation to the desktop, so that AI agents and actions can carry work across applications, browsers, email, and systems on behalf of employees.
 
-See [AI Workflow Factory Prime](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ai-workflow-factory-prime.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -185,9 +185,9 @@ AIOps AI Specialist
 
 For detailed information, see the following documentation:
 
--   [Autonomous Workforce](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-workforce.md)
--   [AI specialists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-ai-specialist.md)
--   [ITOM AIOps specialists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/now-assist-itom-specialists.md)
+-   
+-   
+-   
 
 </td></tr><tr><td>
 
@@ -200,7 +200,7 @@ API
 -   Use inbound REST APIs to interact with various ServiceNow functionalities within your application.
 -   Client Next Experience APIs include client APIs compatible with the Next Experience UI.
 
-See [API implementation and reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/api-implementation-reference.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -220,7 +220,7 @@ Access Analyzer
 -   Compare access between user records and access controls.
 -   Determine the right level of access for users on your ServiceNow AI Platform instance.
 
-See [Access Analyzer documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/explore-access-analyzer.md) for more information.
+See Access Analyzer documentation for more information.
 
 </td></tr><tr><td>
 
@@ -234,7 +234,7 @@ Access Management
 -   Restrict access to data by requiring users to pass a set of requirements before they can interact with it by using ACLs.
 -   Control which Customer Service and Support employees can access your instance, and when, using the SNC Access Control plugin \(com.snc.snc\_access\_control\).
 
-See [Access Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/access-management-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -250,7 +250,7 @@ Accounts Payable Operations
 
 For an overview of Accounts Payable Operations capabilities, see [Accounts Payable Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/acc-pay-mgmt-landing-page.md).
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -262,7 +262,7 @@ Advanced AI Search Management Tools
 -   Review key performance metrics and reports for your AI Search usage.
 -   Apply interactive filters to view performance analytics for individual search applications and to select the time frame to analyze.
 
-See [Platform Analytics Solution for Advanced AI Search Management Tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/adv-ais-mgmt-tools-content-pack.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -276,7 +276,7 @@ Advanced Risk
 -   Use the Risk Suggestion AI Agent to refine and confirm risks, by providing additional context and reviewing, updating, renaming, or removing suggested risks before they're added.
 -   Use a structured workflow to draft, review, and approve control objective updates before making them active.
 
-See [Advanced Risk Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/advanced-risk-assessment.md) for more information.
+See Advanced Risk Assessment for more information.
 
 </td></tr><tr><td>
 
@@ -288,7 +288,7 @@ Agent Chat
 -   Agent Chat connects directly to ServiceNow workflows, enabling agents to access customer context, update records, and resolve issues without switching between systems.
 -   AI-powered responses and automation handle routine inquiries, freeing agents to focus on complex, high-value interactions and improving overall productivity and job satisfaction.
 
-See [Agent Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ci-use-agent-chat.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -314,7 +314,7 @@ App Engine Management Center
 -   View insights into custom app production and usage across your organization.
 -   Analyze individual developer trends and contributions.
 
-See [App Engine Management Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/app-engine-management-center.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -327,7 +327,7 @@ App Engine Studio
 -   Use app templates, such as the Time Off template, to build applications, or create your own templates.
 -   Publish apps using the App Engine Management Center.
 
-See [App Engine Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/aes-overview.md) for more information.
+See App Engine Studio for more information.
 
 </td></tr><tr><td>
 
@@ -340,7 +340,7 @@ Application Runtime Policy
 -   Review, approve, and modify generated access policies to verify intended resource access.
 -   For ServiceNow Store partner developers, reduce ServiceNow Store certification time through structured declarations of an application's runtime resource access.
 
-See [Application Runtime Policy \(ARP\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/application-runtime-policy.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -354,7 +354,7 @@ Asset Audit Response
 
 See [Asset Audit Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-audit-response.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -365,7 +365,7 @@ Audit Management
 -   Plan and execute audit engagements – Plan engagements, execute them, and report findings to the audit committee and executive board.
 -   Assure stakeholders through engagement reporting – Assure key stakeholders that the organization's risk and compliance management strategy is effective.
 
-See [Audit Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/c_GRCAudits.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -383,7 +383,21 @@ Authentication
 -   Configure SSL/TLS certificate validation for individual outbound endpoints by creating outbound certificate policies, so you can adjust hostname verification, certificate chain validation, and revocation checking for a specific host without changing the global validation policy for every other endpoint.
 -   Register an external authorization server — such as Microsoft Entra ID or Okta — as a trusted token issuer for the MCP Server, so MCP clients can authenticate using tokens from your enterprise identity provider.
 
-See [Authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/c_Authentication.md) for more information.
+See  for more information.
+
+</td></tr><tr><td>
+
+Automated Test Framework
+
+</td><td>
+
+-   Reduce upgrade and development time by replacing manual testing with automated testing.
+-   Design tests once and reuse them in different contexts and with different test data sets.
+-   Keep test instances clean by rolling back test data and changes made after each test run.
+-   Create and schedule test suites to organize and run tests in batches.
+-   Reduce test design time by copying quick start tests and test suites. You can also create custom test steps to expand test coverage.
+
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -395,7 +409,7 @@ Automation Center
 -   Measure the value of your automations with dashboards that track time saved, cost savings, and return on investment.
 -   Speed up delivery by standardizing how teams submit, review, and approve automation requests.
 
-See [Automation Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/automation-center-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -408,7 +422,7 @@ Autonomous Workforce
 -   Deploy an AI specialist to every team based on the same foundation, then customize the configuration of each one to fit that team's specific needs.
 -   Equip your team with an AI specialist that improves with use, learning from its own track record and your feedback to handle future requests more effectively.
 
-See [Autonomous Workforce](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-workforce.md) for more information.
+See Autonomous Workforce for more information.
 
 </td></tr><tr><td>
 
@@ -422,7 +436,7 @@ Build Agent and Autonomous Engineer
 -   Decrease development costs because Build Agent handles code compilation, quality checks, and documentation of existing applications automatically.
 -   Enable agentic development by letting you create agentic workflows, custom AI agents, and skills tailored to your organization directly from within ServiceNow Studio.
 
-See [Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/build-agent.md) and [Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/autonomous-engineer.md) for more information.
+See  and  for more information.
 
 </td></tr><tr><td>
 
@@ -500,7 +514,7 @@ Certificate Inventory and Management
 -   Prevent outages by tracking expiration dates and notifying certificate owners through email, Microsoft Teams, and Slack before certificates expire.
 -   Automate certificate requests, renewals, and revocations through routing policies that connect to your certificate authorities and external vaults.
 
-See [Certificate Inventory and Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cert-inventory-mgmt.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -514,7 +528,7 @@ Change Management
 -   Run agentic AI workflows through a conversational interface. Use it to plan changes, assess conflicts, assess change quality, schedule changes, suggest configuration items, create outages, and generate standard change template proposals.
 -   Track team performance with the Change Success Score, which uses historical data to predict successful change completion. This feature requires an ITSM Professional subscription.
 
-See [Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/c_ITILChangeManagement.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -528,7 +542,7 @@ Clone Admin Console
 -   Consolidates clone activity across multiple linked instances through Multi-Instance View.
 -   Offers AI-assisted answers to clone questions in the console through the Clone FAQ Agent, powered by Now Assist.
 
-See [Instance Clone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/system-clone-landing.md) for more information.
+See Instance Clone for more information.
 
 </td></tr><tr><td>
 
@@ -553,7 +567,7 @@ Code Signing
 -   Streamline security enforcement by automating signature verification across integrations without requiring manual intervention.
 -   Support compliance needs by maintaining comprehensive audit records of all signature verification events.
 
-See [Code Signing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/code-signing-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -566,7 +580,7 @@ Collaborative Work Management \(CWM\)
 -   Run sprints end-to-end with built-in Agile capabilities, including sprint planning, scrum tasks, and cross-team dependency tracking.
 -   Reduce manual overhead with generative AI features that assist with task creation, formula building, and content generation.
 
-See [Collaborative Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/cwm-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -580,7 +594,7 @@ Common Governance, Risk, and Compliance features
 -   Improve efficiency with common workflows, approvals, notifications, and workspace experiences.
 -   Extend Governance, Risk, and Compliance processes with integrations, reporting, dashboards, and automation capabilities.
 
-See [Common Governance, Risk, and Compliance features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/common-grc-features.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -593,7 +607,7 @@ Configuration Management Database \(CMDB\)
 -   Monitors your network and help improve stability and performance.
 -   Enables and enhances the effectiveness of other ServiceNow applications, such as problem and change management, to support needed business goals.
 
-See [Configuration Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/manage-cmdb.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -631,7 +645,7 @@ Contract Management Pro MCP Server
 
 See [Contract Management Pro MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/cmpro-negotiation-mcp.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -721,7 +735,7 @@ Data Catalog
 -   Collect and synchronize metadata from 14 or more external platforms using automated collectors.
 -   Organize assets with tags and domains to improve discoverability and governance.
 
-See  for more information.
+See  for more information
 
 </td></tr><tr><td>
 
@@ -746,7 +760,7 @@ Data Management for CSM
 -   Manage related parties and deal context on sold products, and enable customers to create and track Return Merchandise Authorization \(RMA\) cases directly from the portal.
 -   Track business organization outages efficiently. As a major case manager, get auto-proposed major cases and child cases for every affected organization, ensuring consistent updates across all impacted accounts.
 
-See [Data management for Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-data-management.md) feature for more information.
+See  feature for more information.
 
 </td></tr><tr><td>
 
@@ -772,7 +786,7 @@ Decision tables
 -   Build rules with condition columns and multiple result columns.
 -   Reference decision tables in code snippets, flows, subflows, and playbooks.
 
-See [Workflow Studio decision tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio-decision-tables-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -784,7 +798,7 @@ DevOps Change Velocity
 -   Automate the change workflow and approval decisions to increase change velocity while ensuring governance and control.
 -   Track the progress of your work items, commits, artifacts, builds, and releases using the change requests to lend additional transparency and provide a single source of truth to all the personas involved.
 
-See [DevOps Change Velocity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/devops-landing-page-new.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -797,7 +811,7 @@ Developer Sandboxes
 -   Integrate with source control \(Git\), reducing merge conflicts and making co-development smoother compared to shared development instances.
 -   Safely test configurations, workflows, and integrations within your own sandbox before promoting changes, reducing rework and protecting system stability.
 
-See [Developer Sandboxes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/sandboxes-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -810,7 +824,7 @@ Digital End-User Experience
 -   With the DEX Desktop Assistant, you can troubleshoot local applications, use Virtual Agent, run network tests, and contact IT support. Admins can send alerts to your Desktop Assistant.
 -   DEX includes DEX Application and Device Health, DEX Content Playbook, and DEX Desktop Assistant. Application and Device Health provides end-to-end visibility into applications, networks, and devices, regardless of location.
 
-See [Digital End-User Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/dex-landing-cf.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -823,7 +837,7 @@ Digital Product Release
 -   Restrict release visibility to the teams that own a release, and inherit that access down to release phases, phase tasks, and linked records.
 -   Hand a validated release to Change Management, so change approval focuses on deployment scheduling and service impact.
 
-For more information, see [Digital Product Release](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/dpr-landing-page.md).
+For more information, see .
 
 </td></tr><tr><td>
 
@@ -831,7 +845,7 @@ Discovery
 
 </td><td>
 
-For more information, see [Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/r-discovery.md).
+For more information, see .
 
 </td></tr><tr><td>
 
@@ -839,23 +853,27 @@ Discovery store applications
 
 </td><td>
 
+-   Discovery and Service Mapping Patterns:
+    -   AWS Outposts discovery, Oracle OCI Exadata discovery, and Oracle centralized wallet authentication for UNIX on a MID Server host running on Windows.
+    -   12 Oracle and 7 Red Hat application patterns, AWS Marketplace and IBM Flash Storage patterns, Cisco Nexus Virtual Routing and Forwarding \(VRF\) discovery, and Oracle Wallet support on Windows.
+-   ITOM Content Service:
+    -   37 classifiers added since version 1.8.2, from publishers including Microsoft, Agilent, FIS, Quest Software, and others.
+    -   101 classifiers from publishers including Oracle, IBM, Microsoft, Apache Software Foundation, SAP, Dell EMC, Red Hat, BMC Software, and others.
 -   AI Agent Topology Mapping: Discover AI resources deployed on Microsoft Foundry \(new\) and Microsoft Foundry Hub.
--   Discovery and Service Mapping Patterns: 12 Oracle and 7 Red Hat application patterns, AWS Marketplace and IBM Flash Storage patterns, Cisco Nexus Virtual Routing and Forwarding \(VRF\) discovery, and Oracle Wallet support on Windows.
 -   Cloud Service Graph Connectors:
     -   Service Graph Connector for AWS
     -   Service Graph Connector for GCP
     -   Service Graph Connector for Microsoft Azure
 -   The Agent Client Collector for Visibility Content \(ACC-VC\) helps you perform effective discovery across on-premise and remote environments.
--   ITOM Content Service: 101 classifiers from publishers including Oracle, IBM, Microsoft, Apache Software Foundation, SAP, Dell EMC, Red Hat, BMC Software, and others.
 
 See the following documentation for more information:
 
--   [Discovery patterns used by ITOM Visibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/c_MappingPatternsCustomization.md)
--   [Service Graph Connector for AWS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/cmdb-integration-aws-sg.md)
--   [Service Graph Connector for Microsoft Azure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/cmdb-integration-azure.md)
--   [Service Graph Connector for GCP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/sgc-cmdb-integration-gcp.md)
--   [ITOM Content Service candidates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-content-service-classifiers.md)
--   [AI Agent Topology Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/ai-agent-topology-mapping-landing.md)
+-   Discovery patterns used by ITOM Visibility
+-   
+-   
+-   
+-   ITOM Content Service candidates
+-   
 
 </td></tr><tr><td>
 
@@ -865,7 +883,7 @@ Dispute Rules Content Pack for Mastercard
 
 Dispute Rules Content Pack for Mastercard enables you to manage and resolve Mastercard disputes, determine chargeback eligibility based on Mastercard rules, and categorize disputes using predefined criteria for accurate processing.
 
-See [Dispute Rules Content Pack for Mastercard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-rules-content-pack-for-mastercard-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -877,7 +895,19 @@ Dispute Rules Content Pack for Visa
 -   Determine chargeback eligibility for the disputed transactions based on the Visa Core Rules and Visa Product and Service Rules.
 -   Categorize disputes for accurate transaction processing.
 
-See [Dispute Rules Content Pack for Visa](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-rules-content-pack-for-visa-landing-page-1.md) for more information.
+See  for more information.
+
+</td></tr><tr><td>
+
+Document Services
+
+</td><td>
+
+-   Manage documents throughout their full life cycle \(upload, version, review, approve, and publish\) from a single document repository linked to platform records.
+-   Collaborate securely by sharing documents with users, groups, and external parties through granular access controls and shareable links.
+-   Integrate with external content providers such as Microsoft SharePoint, Google Drive, and Microsoft OneDrive to store and manage documents across platforms.
+
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -945,17 +975,17 @@ Use Now Mobile® to install the default taxonomy for the employee content store 
 
 </td></tr><tr><td>
 
-Employee Slate for ITSM
+EmployeeWorks Web App for ITSM
 
 </td><td>
 
--   View active outages and scheduled maintenance directly on the Employee Slate for ITSM home page.
+-   View active outages and scheduled maintenance directly on the EmployeeWorks Web App for ITSM home page.
 -   Open a dedicated Service Status page to see an expanded view of all services and a detail page for each affected service.
 -   Ask Otto to summarize current active outages directly from the home page banner.
 -   Check in for a walk-up visit to the tech lounge or schedule an in-person appointment directly from the home page, with live location status and available time slots.
 -   Ask Otto to request a tech lounge visit in natural language, and get routed to self-help or a booking.
 
-See [Employee Slate for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/employee-works-itsm.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -987,7 +1017,7 @@ Enterprise Architecture
 -   Work from a single Enterprise Architecture Workspace home page with role-based views for enterprise architects, administrators, and analysts, including portfolio insights, tasks that need your attention, and portfolio health.
 -   Ensure the accuracy, completeness, and reliability of enterprise architecture data with configurable Data Certification policies.
 
-See [Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-workspace.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1002,7 +1032,7 @@ Enterprise Asset Management
 
 See [Enterprise Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -1017,7 +1047,7 @@ Event Management
 -   Accelerate response with built-in playbooks and remediation actions.
 -   Reduce manual effort by automating alert handling with ServiceNow Otto for ITOM.
 
-See [Event Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/c_EM.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1030,7 +1060,7 @@ Export to PowerPoint
 -   Share status reports with stakeholders and teams to support collaboration and planning.
 -   Use default templates for detailed project reviews or high-level executive summaries.
 
-See [Export to PowerPoint for Strategic Portfolio Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/export-ppt-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1040,7 +1070,7 @@ Extended Security for Enterprise-Wide Deployment
 
 Enable additional ACL enforcement on partitioned tables \(Project, Demand, Portfolio, Program\) through the SPM Configuration console with table-specific configuration options for flexible, granular security deployment.
 
-See [SPM Enterprise-Wide Deployment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/ewd-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1052,7 +1082,7 @@ External Content Connectors
 -   Map your source system users to their ServiceNow AI Platform user accounts to preserve their access permissions for crawled content.
 -   Schedule content and user permission crawls or run them manually as needed.
 
-See [External Content Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ext-cont-connectors-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1079,7 +1109,7 @@ Financial Services Card Operations
 -   Enable agents to create and manage dispute cases for both personal and business, debit and credit card accounts, and ACH dispute cases.
 -   Enhanced user experience through guided workflows and real-time visibility.
 
-See [Financial Services Card Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/card-ops-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1089,7 +1119,7 @@ Financial Services Operations Core
 
 The case type selector in Financial Services Operations now uses the predefined Customer Service Management \(CSM\) implementation, replacing the previous FSO-specific override.
 
-See [Case type selector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-case-type-select-modals.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1100,7 +1130,7 @@ Financial Services Operations Integration with Visa
 -   Provides the framework for supporting dispute resolution use cases on ServiceNow which requires integration with VROL.
 -   Use predefined subflows to address primary integrations such as creating a dispute case, reporting fraud, and submitting a dispute questionnaire.
 
-See [Financial Services Operations Integration with Visa](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-operations-integration-with-visa-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1112,7 +1142,7 @@ Firewall Audits and Reporting
 -   Centralize firewall rule management across multiple vendors and platforms in a single interface.
 -   Generate comprehensive audit reports to support compliance requirements and security assessments.
 
-See [ITOM Visibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1125,7 +1155,7 @@ Flows, subflows, and actions
 -   Pass data between the steps of a flow.
 -   Pass data between child subflows and their parent calling flows.
 
-See [Workflow Studio flows, subflows, and actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio-flows-subflows-and-actions-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1137,7 +1167,7 @@ Goal Framework
 -   Associate work and planning items—including demand, projects, and portfolios—with strategic goals and targets to provide end-to-end performance visibility across the organization.
 -   Support Enterprise PMO \(EPMO\) and portfolio managers with customizable goal preferences, weighted progress calculations, and centralized governance to drive business outcomes aligned to strategic priorities.
 
-See [Goal Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/goal-framework.md) for more information.
+See Goal Framework for more information.
 
 </td></tr><tr><td>
 
@@ -1148,7 +1178,7 @@ Goal Framework for SPM
 -   Align work items to goals and targets, and automate actual value updates by configuring target sources, ensuring real-time progress tracking without manual updates.
 -   Set target breakdowns at daily, weekly, monthly, quarterly, or yearly intervals. Distribute the final target value cumulatively or non-cumulatively across the defined time duration.
 
-See [Goal Framework for SPM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/goal-framework.md) for more information.
+See Goal Framework for SPM for more information.
 
 </td></tr><tr><td>
 
@@ -1176,7 +1206,7 @@ Health Log Analytics
 -   Simplify log ingestion by processing high-volume log data at scale.
 -   Uncover patterns in log data using built-in AI and ML.
 
-See [Health Log Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/hla-landing-page.md) for more information.
+See Health Log Analytics for more information.
 
 </td></tr><tr><td>
 
@@ -1203,7 +1233,7 @@ Hermes Messaging Service
 -   Provides comprehensive usage tracking and reporting for messaging operations.
 -   Supports integration with applications such as Instance Data Replication and Log Export Service.
 
-See [Hermes Messaging Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/hermes-messaging-service.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1217,7 +1247,7 @@ ITOM AIOps
 -   Streamline incident response with structured workflows, automated escalation, and prioritized, context-rich alerts for faster resolution.
 -   Enable proactive service quality management through automated SLO tracking, alerting, and threshold monitoring across the IT environment.
 
-See [ITOM AIOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-health-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1231,7 +1261,7 @@ ITOM Cloud Accelerate
 -   Scan for violations of best-practice norms and remediate configuration drift with Cloud Configuration Governance.
 -   Drive hyperautomation for the cloud using the ready-to-use actions and subflows in the Cloud Action Library.
 
-See [ITOM Cloud Accelerate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-cloud-accelerate-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1245,9 +1275,9 @@ ITOM MCP Server Console
 -   Request and execute alert remediation suggestions.
 -   Set up MID-less log ingestion integrations for Health Log Analytics directly from your MCP Client.
 
-See [Using the ITOM MCP Server Console to perform ITOM tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/use-itom-mcp-server.md) for more information.
+See  for more information.
 
-The ITOM MCP Server Console includes AIOps, SRM, and LEAP tools. For details on LEAP tools, see [LEAP MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aiops-leap-mcp-server-overview.md).
+The ITOM MCP Server Console includes AIOps, SRM, and LEAP tools. For details on LEAP tools, see .
 
 </td></tr><tr><td>
 
@@ -1260,7 +1290,7 @@ ITOM Visibility
 -   Discover, monitor, and renew TLS/SSL certificates with a centralized inventory, and automate certificate requests, renewals, and revocations through supported certificate authorities with Certificate Inventory and Management.
 -   Cryptographic Asset Compliance helps you manage cryptographic assets across cloud and on-premises environments to support post-quantum cryptography \(PQC\) readiness and help maintain security compliance.
 
-See [ITOM Visibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1279,7 +1309,7 @@ Using ITSM MCP Server, manage incidents, change requests, and on-call schedule. 
 -   **On-call scheduling:** Retrieve rosters and shifts, request time off, and query availability through natural-language questions.
 
 
-See [ITSM MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-mcp-server-overview.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1290,8 +1320,9 @@ Identity
 -   Choose any unique field — not just User ID — as the identifier in a federated ID criteria for the User table, as long as the criteria includes at least one unique field for generating federated ID.
 -   Use role masking for AI agents and agentic workflows to limit the inherited roles during tool execution, verifying that AI agents run with restricted privileges, minimizing potential security risks and helping prevent unintended actions.
 -   Prevent the Conditional Script Writer group from being selected as the assignment group on task-based records, so the permission-only group is no longer used for operational assignment target.
+-   Issue and sign AI Passport from Control Tower to keep a verified record for each agent. Each passport is stored as the authoritative record for its agent. You can view passports, manage their lifecycle, reissue them, and retrieve them through the passport API.
 
-See [Identity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/identity-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1319,7 +1350,7 @@ Incident Management
 -   Escalate as necessary for further investigation and resolution.
 -   Use reports to monitor, track, and analyze service levels and improvement.
 
-See [Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/c_IncidentManagement.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1332,7 +1363,7 @@ Intelligent approvals
 -   Translate an approval policy document into AI-generated approval rules.
 -   Use a approval policy document as the source of truth.
 
-See [Intelligent approvals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/intelligent-approvals.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1345,7 +1376,7 @@ Knowledge Center
 -   Enables formatting and styling of knowledge articles using intuitive editing tools within the article editor to ensure consistent, professional presentation.
 -   Improves the quality and effectiveness of your knowledge base with article optimization scans that maintain article health and relevance.
 
-See [Knowledge Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/knowledge-center.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1357,7 +1388,7 @@ Knowledge Graph
 -   Improved search results accuracy with enhanced Knowledge Graph integration in ServiceNow® Otto for Virtual Agent Virtual Agent, ServiceNow Otto panel and AI Agent applications.
 
 
-See [Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/knowledge-graph-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1369,7 +1400,7 @@ Kubernetes Visibility Agent \(KVA\)
 -   Visualize Kubernetes resource relationships and dependencies through integrated dashboards and dependency views.
 -   Maintain an up-to-date inventory of containerized applications and infrastructure to support service mapping and incident management.
 
-See [ITOM Visibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1381,7 +1412,7 @@ L1 IT Service Desk AI Specialist
 -   Enables a human to intervene in the automated process, if needed.
 -   Helps free up live human agents to handle more complex issues.
 
-See [L1 IT Service Desk AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/l1-service-desk-ai-specialist.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1395,7 +1426,20 @@ LEAP
 -   Integrate with Red Hat Ansible to map resolution steps with Ansible playbooks and help in incident resolution for L1 agents.
 -   Automate knowledge base article creation to help L1 agent in faster resolution of similar incidents.
 
-See [Exploring LEAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/exploring-aiops-leap.md) for more information.
+See  for more information.
+
+</td></tr><tr><td>
+
+Language Governance Center
+
+</td><td>
+
+-   Manage and deliver multilingual content at scale.
+-   Streamline and automate task creation and translation workflows.
+-   Create and store glossaries of terms in the Language Asset Management area.
+-   Enhance language governance, quality, and consistency across the platform.
+
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1408,20 +1452,7 @@ Live Connect
 -   Supports OAuth authentication for secure, FedRamp-compliant connections.
 -   Integrates with enterprise analytics platforms such as Pyramid Analytics, Power BI, and Tableau.
 
-See [Access your ServiceNow data using Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/accessing-your-servicenow-data-using-sql-api.md) for more information.
-
-</td></tr><tr><td>
-
-Localization Workspace
-
-</td><td>
-
--   Manage and deliver multilingual content at scale.
--   Streamline and automate task creation and translation workflows.
--   Create and store glossaries of terms in the Language Asset Management area.
--   Enhance language governance, quality, and consistency across the platform.
-
-See [Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1434,7 +1465,7 @@ Log Export Service
 -   Manage and export large volumes of log events through highly scalable integration that's quick to set up with guided setup.
 -   Connect to your analytics tools using a dedicated MID Server, a Kafka connector from your analytics solution, or a direct Kafka connection.
 
-See [Log Export Service \(LES\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/les-intro.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1451,7 +1482,7 @@ Lux
 -   Share data across widgets with the Context API, and across pages with layout data.
 -   Deploy your scoped application to an instance on its own schedule with the ServiceNow SDK.
 
-See the Lux documentation for more information, [Lux Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/lux-development-landing.md).
+See the Lux documentation for more information, .
 
 </td></tr><tr><td>
 
@@ -1461,13 +1492,13 @@ Lux Lab
 
 -   Start a project from a base experience, an extension of an existing application, or a collection, and let Lux Lab scaffold it for you.
 -   Extend existing applications by adding extension targets from the file explorer's right-click menu.
--   Create collection pages and control which page each user sees by adding access rules in a guided, two-step flow.
+-   Create page variants and control which page each user sees by adding access rules in a guided, two-step flow.
 -   Preview your application locally and deploy it to your instance without leaving the app.
 -   Edit code with the built-in editor and source control, including inline Git blame that shows who last changed each line.
 -   Get started quickly with a first-launch setup that checks your environment and signs you in to your instance.
 -   Create store applications with a custom scope that doesn't require your instance's company code.
 
-For more information, see [Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/lux-lab-landing.md).
+For more information, see .
 
 </td></tr><tr><td>
 
@@ -1483,7 +1514,7 @@ MCP Server Console
 -   Create MCP Server Console servers and tools based on various categories including Now Assist skills for different use cases.
 -   Connect to any MCP Server Console client using OAuth 2.0 authentication.
 
-See [MCP Server Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mcp-platform-manager-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1491,11 +1522,12 @@ MCP for Strategic Portfolio Management
 
 </td><td>
 
--   Query goals, portfolio plans, and projects directly from any MCP-compatible AI assistant using natural language, without opening the ServiceNow instance.
--   Generate AI-powered insights — including at-risk goals, portfolio plan bottlenecks, project risks, and RAG status reports — using eight MCP tools exposed through the SPM MCP Server Console.
+-   Query goals, demands, portfolio plans, and projects directly from any MCP-compatible AI assistant using natural language, without opening the ServiceNow instance.
+-   Create and manage demands and identify similar demands through an AI assistant using MCP for Strategic Portfolio Management.
+-   Generate AI-powered insights — including at-risk goals, portfolio plan bottlenecks, project risks, and RAG status reports — using 13 MCP tools exposed through the SPM MCP Server Console.
 -   Identify and save RIDAC risks as AI drafts directly from your AI assistant, enabling project managers to act on risks without switching to ServiceNow.
 
-See [MCP for Strategic Portfolio Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/spm-mcp-server-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1507,7 +1539,7 @@ Mobile Platform
 -   Support field service technicians and engineers on the go by giving them off-site access to incidents, tasks, and workflows through the Mobile Agent app.
 -   Streamline everyday employee tasks by letting your entire organization view schedules, browse knowledge articles, and reserve resources through the Now Mobile app.
 
-See [Mobile Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/mobile-config-navigation.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1531,7 +1563,7 @@ Next Experience Components
 -   Build rich UI experiences with prebuilt system or custom components. To view the Next Experience Components API reference and usage guidance documentation, visit the [Horizon site Components section](https://horizon.servicenow.com/workspace/components).
 -   Use common web component patterns and principles, such as a JavaScript framework, immutable data, and simple action handlers.
 -   Reuse components across multiple user interfaces to create a cohesive experience for your end users.
--   Use preset property values to configure properties and event handlers automatically for a component. As a result, the component is ready to work when you add it to a page. Presets can connect to a controller that acts as a data resource for the component. For more information, see [Automatically configure components using presets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/presets.md) and [Bind data to UI Builder pages using controllers \(advanced feature\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/controllers.md).
+-   Use preset property values to configure properties and event handlers automatically for a component. As a result, the component is ready to work when you add it to a page. Presets can connect to a controller that acts as a data resource for the component. For more information, see  and .
 
 </td></tr><tr><td>
 
@@ -1543,7 +1575,7 @@ Notifications
 -   Control when notifications are sent, who receives them, and what content they contain.
 -   Improve communication efficiency with email digests that consolidate multiple notifications into a single message.
 
-See [Notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/notifications.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1554,7 +1586,7 @@ Notify
 -   Notify provides support for SMS and voice channels on the ServiceNow AI Platform for communicating internally with team members and externally with customers and contractors.
 -   Use and integrate Notify with the third-party service providers as a communication channel to meet with the stakeholders to resolve the incidents.
 
-See [Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/notify-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1566,7 +1598,7 @@ On-Call Scheduling
 -   Give every on-call responder one place to view their schedule, manage shifts, request time off, and track escalation status, from the desktop or the mobile app.
 -   Ensure faster response times by reaching responders over the channels they already use and see the delivery status of every notification sent.
 
-See [On-Call Scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/c_OnCallScheduling.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1577,7 +1609,7 @@ Operational Resilience
 -   Identify, assess, and monitor operational risks across people, processes, systems, and external dependencies to understand impact on critical business services and customer outcomes.
 -   Develop and execute resilience strategies, conduct scenario testing, and track remediation actions to strengthen your organization's ability to withstand and recover from operational disruptions.
 
-See [Operational Resilience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-opres-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1590,7 +1622,7 @@ Operational Sustainability Management
 -   Improve data quality and reporting accuracy through automation, integrations, and AI-powered capabilities.
 -   Support sustainability reporting and disclosure requirements with centralized governance and data management.
 
-See [Operational Sustainability Management \(formerly Environmental, Social, and Governance\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/esg-landing-page.md) for more information.
+See [Operational Sustainability Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/esg-landing-page.md) for more information.
 
 </td></tr><tr><td>
 
@@ -1611,12 +1643,12 @@ Operational Technology Setup
 
 </td><td>
 
--   By navigating through Admin Home and Product Hub using the ServiceNow Otto for Setup framework, you can access the OT Configuration Console.
+-   By navigating through Admin Home and Product Hub using the Setup Agent framework, you can access the OT Configuration Console.
 -   Complete admin configuration items in a consolidated location without having to navigate back and forth between pages.
 
 See [Operational Technology Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/ot-setup-landing.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -1673,7 +1705,7 @@ Partner Relationship Management
 -   Provide partners with role-based access to case management, knowledge articles, and program visibility to reduce manual escalations and enable faster independent problem resolution.
 -   View partner engagement, performance, and participation through partner overview for enterprise roles.
 
-See [Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/partner-relationship-management.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1698,7 +1730,7 @@ Performance Analytics
 -   Identify process patterns and potential bottlenecks before they occur.
 -   Continually visualize historical and real-time process statistics in role-based dashboards. The dashboards enable individual stakeholders to make informed decisions.
 
-See [Performance Analytics \(Indicator data sources\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/pa-overview.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1724,7 +1756,7 @@ Playbooks
 -   Benefits include eliminating the need to memorize processes, providing real‑time guidance, automating routine steps, and enabling administrators to update processes centrally, which applies to all users.
 -   Playbooks support use cases across multiple domains.
 
-See [Workflow Studio playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio-playbooks-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1737,7 +1769,7 @@ Portfolio Planning
 -   Capture, assess, and prioritize demands through configurable playbooks, using AI to summarize and identify similar items, before converting them into work items with full financial tracking.
 -   Track Risks, Issues, Decisions, Actions, and Changes \(RIDAC\), monitor capacity, and gain actionable insights through dashboards to maintain portfolio health and keep stakeholders informed.
 
-See [Portfolio Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/portfolio-planning-app-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1752,7 +1784,7 @@ With Predictive Intelligence you can harness the power of machine learning for u
 -   Recommend resolutions to cases that are similar to previous ones.
 -   Identify major outages based on incoming incidents.
 
-See [Predictive Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/predictive-intelligence-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1777,11 +1809,11 @@ Privacy Management
 
 -   Identify, assess, and mitigate privacy risk across your organization's processing activities.
 -   Maintain a central record of processing activities, entities, and privacy elements such as information objects and data subjects.
--   Maintain a library of authority documents, citations, control objectives, and risk statements with [Privacy content accelerator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-content-accelerator.md).
+-   Maintain a library of authority documents, citations, control objectives, and risk statements with Privacy content accelerator.
 -   Manage data subject rights requests from intake through fulfillment with Personal Data Rights.
 -   Track and resolve privacy issues from assessments, processing activities, and incidents with Privacy Case Management.
 
-See [Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-management.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1795,7 +1827,7 @@ Process Mining
 -   Prove every change works — side-by-side comparisons confirm improvements and catch regressions.
 -   Govern humans and AI, together — trace performance across people, automations, and AI agents in one view.
 
-See [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1806,7 +1838,7 @@ Process Mining for ITSM
 -   See your real processes, not assumptions — automated discovery maps actual workflow paths from audit logs.
 -   Find where work breaks down — bottleneck and root-cause analysis pinpoint stalled approvals and rework.
 
-See [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1814,13 +1846,13 @@ Product Catalog Management
 
 </td><td>
 
--   Accelerate product launches by creating, publishing, and managing commercial and technical offerings from a centralized catalog foundation.
+-   Accelerate product launches by creating, publishing, and managing commercial and technical offerings from a centralized catalog foundation via CRM Workspace or conversationally using ServiceNow Otto.
 -   Simplify complex product sales with support for configurable products, bundles, and service-based offerings.
 -   Connect sales and fulfillment processes through a unified catalog that powers the lead-to-cash life cycle.
 -   Manage catalog changes with confidence using controlled versioning and scheduled product updates.
 -   Help sellers find and sell the right products faster with organized catalogs, eligibility controls, and intuitive navigation.
 
-See [Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md) for more information.
+See [Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md) for more information.
 
 </td></tr><tr><td>
 
@@ -1845,7 +1877,7 @@ Project Portfolio Management
 -   Manage projects, programs, and portfolios, along with their resources and financials, from a single suite of applications.
 -   Execute work using a traditional waterfall methodology, an Agile approach, or a hybrid of the two.
 
-See [Project Portfolio Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/c_ProjectPortfolioSuite.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1859,7 +1891,7 @@ Project Workspace
 -   Create and compare schedule and financial baselines to monitor project performance against original plans.
 -   Collaborate with stakeholders through activity streams, attachments, and status reporting capabilities.
 
-See [Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1867,8 +1899,8 @@ Public Sector Digital Services
 
 </td><td>
 
--   Manage field operations and view/create investigative tasks directly within the case context using the Tasks tab, found within an ICM investigative case record. Use the **Create Work Order** button to allow a case to be escalated to an Field Service Management work order without leaving the ICM workspace.
--   ServiceNow Otto® is the new AI experience brand. This change is reflected in the name of ServiceNow products, including ServiceNow Otto for Public Sector Digital Services \(PSDS\). Your product entitlements remain unchanged. Check your entitlements to determine your access to specific features.
+-   Manage field operations and view/create investigative tasks directly within the case context using the Tasks tab, found within an  investigative case record. Use the **Create Work Order** button to allow a case to be escalated to an  work order without leaving the  workspace.
+-    is the new AI experience brand. This change is reflected in the name of  products, including . Your product entitlements remain unchanged. Check your entitlements to determine your access to specific features.
 -   Control the visibility of the grant program lifecycle stepper on the Grant Program record page by disabling or enabling it per instance.
 -   Route flagged documents back to applicants, prompting re-upload of the corrected document, maintaining a complete audit trail within the system. Flagged documents now persist in the system rather than being deleted immediately.
 -   Enter award information and allocate budget across categories using the restructured Program Budget activity. The new three-section workflow separates total program budget, budget categories, and award allocation types for a clearer, more intuitive budget configuration experience. Budget allocations and balances update in real-time as you enter percentages across categories.
@@ -1877,14 +1909,14 @@ Public Sector Digital Services
 -   Submit funding and decline recommendations as a Grant Program Manager for any scored subset of proposals as a Funding Allocation Request. This enables incremental funding decisions without waiting for the entire portfolio to complete review. The Grant Program Director can approve or reject each request, with rejected proposals returning to the working queue for future consideration.
 -   Release result letters per proposal as each Funding Allocation Request decision is approved, rather than waiting for all decisions across the program to be finalized. This enables rolling notification of award, decline, or ineligibility outcomes in Grants Management.
 
--   Consolidate the case narrative, evidence, entities, team assignments, investigative tasks, and related cases into a single record page with Investigative Case Management Foundation.
--   Manage persons, property, vehicles, organizations, locations, and events with Investigative Case Management Entity Management. Specialized entity types like firearms include detailed identification, specifications, origin, and ballistic information and can be linked to cases and to each other.
--   Manage physical and digital evidence tied to investigative cases using Investigative Case Management Evidence Management. Structured fields capture collection details, source, context, security classification, and links to related entities such as persons, vehicles, locations, and organizations.
+-   Consolidate the case narrative, evidence, entities, team assignments, investigative tasks, and related cases into a single record page with  Foundation.
+-   Manage persons, property, vehicles, organizations, locations, and events with  Entity Management. Specialized entity types like firearms include detailed identification, specifications, origin, and ballistic information and can be linked to cases and to each other.
+-   Manage physical and digital evidence tied to investigative cases using  Evidence Management. Structured fields capture collection details, source, context, security classification, and links to related entities such as persons, vehicles, locations, and organizations.
 -   Create Chain of custody documentation in every evidence record, capturing each transfer from the moment of collection.
--   Synthesize narratives, entities, evidence, and activity history into a structured summary using Investigative Case Management Case Summarization.
--   Validate large volumes of uploaded documents, verify information, flag issues, and highlight key details for case agents with the Document Screening Al Skill, used with ServiceNow Otto for Public Sector Digital Services \(PSDS\).
+-   Synthesize narratives, entities, evidence, and activity history into a structured summary using  Case Summarization.
+-   Validate large volumes of uploaded documents, verify information, flag issues, and highlight key details for case agents with the Document Screening Al Skill, used with .
 
-See [Public Sector Digital Services \(PSDS\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/bun-public-sector-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1910,7 +1942,7 @@ Regulatory Change Management
 -   Create and track action tasks to implement a regulatory change.
 -   Streamline regulatory alert analysis, summarization, and impact assessment with ServiceNow Otto skills and agentic workflows in Regulatory Change Management.
 
-See [Regulatory Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/reg-change-mgmt-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1925,7 +1957,7 @@ ReleaseOps
 -   Schedule releases for routine updates or trigger on-demand releases to fast-track patches and hotfixes.
 -   Resolve deployment issues efficiently with auto-generated deployment tasks that are assigned to the right stakeholders.
 
-See [ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1936,7 +1968,7 @@ Request Management
 -   Request Management streamlines fulfillment workflows, reduces manual effort, and improves visibility into request status for both users and agents.
 -   Request Management allows employees to submit requests for services, products, or information through a self-service portal.
 
-See [Request Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/c_RequestManagement.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1948,7 +1980,7 @@ Resource Management Workspace
 -   Improve capacity planning with real-time visibility into resource availability, utilization, and workload across the organization.
 -   Streamline workforce planning by consolidating resource requests, assignments, and scheduling into a unified workspace.
 
-See the [Resource Management Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/explore-rmw.md) documentation for more information.
+See the Resource Management Workspace documentation for more information.
 
 </td></tr><tr><td>
 
@@ -1964,7 +1996,7 @@ Retail
 
 See [Retail](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-operations-overview.md) for more information.
 
--   **[Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/c_CustomerServiceManagement.md)**
+-   ****
 
 The ServiceNow ® Customer Service Management \(CSM\) application provides the foundation for the Retail Core application. Leverage the functionality of CSM applications to provide support to customers as well as retail sites.
 
@@ -1985,7 +2017,7 @@ Retail Strategic Portfolio Management Suite
 -   Gain portfolio-level visibility across all store projects with consistent milestone tracking and automatic status rollups.
 -   Make project tasks visible to store teams so that headquarters and store personnel collaborate on the same platform.
 
-See [Retail Strategic Portfolio Management Suite](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/spm-retail-suite-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -1997,7 +2029,7 @@ SPM Enterprise-Wide Deployment
 -   Enforce partition visibility automatically across Project Workspace, Portfolio Planning Workspace, Resource Management Workspace, and Strategic Planning Workspace.
 -   Assign the EWD PMO role to users who require visibility across all partitions, such as PMO leads and portfolio managers.
 
-See [SPM Enterprise-Wide Deployment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/ewd-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2061,7 +2093,7 @@ Self-service and omnichannel engagement for CSM
 -   Handle inbound calls intelligently by configuring AI Voice Agents with ServiceNow Voice and Amazon Connect.
 -   Initiate WebRTC voice calls from portal pages or engagement messenger with a widget that maintains call state and context across page navigation.
 
-See [Self-service for Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/self-service-options-csm-customers.md), and [Omnichannel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/omnichannel.md) for more information.
+See , and  for more information.
 
 **Note:** Self-service and omnichannel applications are available in the ServiceNow Store. For details, see the "Activation information" section of these release notes.
 
@@ -2112,7 +2144,7 @@ Service Mapping
 -   Multi-source service mapping combines data from multiple discovery methods to create a single, comprehensive service map that provides complete visibility into your organization's hybrid IT infrastructure.
 -   The Lightweight Service Model is an optimized architecture for storing and determining service topology. It maintains current service data without storing historical snapshots, reducing storage overhead and improving performance for large configuration item inventories.
 
-See [Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/c_ServiceMappingOverview.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2162,7 +2194,7 @@ Service Reliability Management
 -   Support service operations with team ownership and on-call workflows that help coordinate response when issues occur.
 -   Access SRM features on the go with ITOM Mobile Agent on iOS and Android devices.
 
-See [Service Reliability Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/sr-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2188,7 +2220,7 @@ ServiceNow AI Platform core feature
 -   Maintain and monitor the ServiceNow AI Platform to identify issues or enhance performance.
 -   Plan and manage ServiceNow AI Platform upgrades to patches and new releases.
 
-See [Administer the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/intro-now-platform-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2196,7 +2228,7 @@ ServiceNow Arc
 
 </td><td>
 
-See [ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-cowork-landing.md) for more information.
+See ServiceNow Arc for more information.
 
 </td></tr><tr><td>
 
@@ -2211,7 +2243,7 @@ ServiceNow Lux Lab for VS Code
 -   Access relevant experiences, pages, and widgets from your instance.
 -   Develop tailored experiences with AI tools.
 
-See [ServiceNow Lux Lab for VS Code extension](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-ai-experience-lab-for-vs-code-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2224,6 +2256,8 @@ ServiceNow Otto for Cloud Cost Management \(CCM\)
 -   Optimize cloud costs using recommendations to reduce unnecessary spending.
 
 See [AI in Cloud Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/ai-ccm.md) for more information.
+
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -2239,7 +2273,7 @@ ServiceNow Otto for Contract Management Pro
 
 See [AI capabilities in Contract Management Pro](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/cncore-exp-now-assist-land.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -2253,7 +2287,7 @@ ServiceNow Otto for Hardware Asset Management \(HAM\)
 
 See [ServiceNow Otto for Hardware Asset Management \(HAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/now-assist-ham.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -2265,9 +2299,21 @@ ServiceNow Otto for IT Service Management \(ITSM\)
 -   Boost agent productivity with generative AI skills that summarize incidents, chat interactions, and change requests, and automatically generate resolution notes and knowledge articles.
 -   Extend AI-driven automation across Change Management, Incident Management, and Digital End-User Experience with purpose-built AI agents and agentic workflows.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
-See [ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-itsm.md) for more information.
+See  for more information.
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Legal Service Delivery \(LSD\)
+
+</td><td>
+
+-   ServiceNow Otto is the new AI experience brand. This change is reflected in the name of ServiceNow products, including ServiceNow Otto for Legal Service Delivery \(LSD\). Check your entitlements to determine your access to specific features.
+-   Disclose conflicts of interest using natural language from ServiceNow Otto in Virtual Agent rather than having to fill out intake forms.
+-   Legal Request and Matter summarization now considers data from extended practice area tables when summarizing.
+
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -2278,7 +2324,7 @@ ServiceNow Otto for Platform Analytics
 -   Generate and export Platform Analytics artifacts from conversational interactions in the ServiceNow Otto® panel.
 -   Benefit from a single, smooth experience in asking questions across all ServiceNow Otto® for Platform Analytics skills, and other applications that incorporate Platform Analytics and AI, through a shared backend.
 
-See [ServiceNow Otto for Platform Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/now-assist-platform-analytics.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2292,7 +2338,7 @@ ServiceNow Otto for Software Asset Management \(SAM\)
 
 See [ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/now-assist-sam.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -2304,9 +2350,9 @@ ServiceNow Otto for Virtual Agent
 -   Empower users to self-serve with AI agents, enhanced or premium chat with AI Search, conversational catalog skills, and more.
 -   Seamlessly transfer the entire conversation history and context to the right human agent so they can quickly address any escalations and resolve user issues.
 
-See [Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent-landing-page.md) for more information.
+See  for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -2314,14 +2360,14 @@ ServiceNow Quote Experience
 
 </td><td>
 
-The ServiceNow Quote Experience is enhanced to integrate with Subscription Management and supports the complete lifecycle of Subscription Management workflows. Using ServiceNow Quote Experience, you can:
+The ServiceNow Quote Experience provides a configurable workspace for managing quotes, including products, pricing, approvals, and the quote lifecycle. Using ServiceNow Quote Experience, you can:
 
--   Amend a contract by adding or removing products mid-term, including upsells and downsells. The Pricing Service automatically calculates deltas and adjusts pricing changes accordingly.
--   Swap one product offering with another. Initiate a full or partial swap, while maintaining contract continuity.
--   Create an auto-renewal automatically, enabling a renewal pipeline before expiration.
--   Initiate an early or late renewal and add or remove products during the renewal process, providing greater flexibility to accommodate changing needs.
+-   Create and manage quotes directly from your CRM opportunity workflow.
+-   Add products with the product configurator.
+-   Apply flexible pricing, including discounts, markups, and overrides.
+-   Integrates with Subscription Management and supports the complete lifecycle of Subscription Management workflows.
 
-See [Subscription Management in Quote Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/sm-quote-integration.md).
+See [Configuring ServiceNow Quote Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/sales-crm-tm-quoting-configure.md).
 
 </td></tr><tr><td>
 
@@ -2333,7 +2379,7 @@ ServiceNow Studio
 -   Access low-code builders available in the ServiceNow AI Platform, including Table Builder and flows in Workflow Studio, alongside other development tools.
 -   Package changes for deployment using update sets, pipelines, or the Application Repository without leaving ServiceNow Studio.
 
-See [ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2341,22 +2387,35 @@ ServiceNow Vault
 
 </td><td>
 
--   Protect sensitive data across its entire life cycle by implementing encryption, data discovery, classification, anonymization, zero trust access, code signing, and log export from a unified console.
--   Accelerate deployment by installing the Vault Suite application to activate all data security capabilities within ServiceNow Vault automatically in a single step, eliminating manual plugin configuration.
+-   Protect sensitive data across its entire life cycle by implementing encryption, data discovery, classification, anonymization, zero trust access, and log export from a unified console.
+-   Accelerate deployment by installing the Vault Suite store application, which installs all ServiceNow Vault plugins in a single step: Vault Console, Data Privacy, Field Encryption, and Zero Trust Access. You don't have to install or configure each plugin separately.
 -   Automate security administration tasks using AI capabilities provided by the ServiceNow Otto for Vault application to generate custom data patterns, recommend data classifications for applications, monitor data access, and secure custom applications
 -   Gain visibility into your security posture with a centralized dashboard that track metrics across all Vault tools.
 -   ServiceNow Vault is a bundle of the following products:
-    -   [ServiceNow Vault](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/servicenow-vault-landing.md)
-    -   [Data Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/data-discovery-landing.md)
-    -   [Data Privacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/data-privacy-landing.md)
-    -   [Zero Trust Access \(ZTA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/session-access.md)
-    -   [Field Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/field-encryption.md)
-    -   [Code Signing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/code-signing-landing.md)
-    -   [Log Export Service \(LES\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/les-intro.md)
+    -   Vault Console
+    -   
+    -   
+    -   
+    -   
+    -   Cloud Encryption
+    -   
 
-See [ServiceNow Vault](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/servicenow-vault-landing.md) for more information.
+See  for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
+
+</td></tr><tr><td>
+
+Setup Agent
+
+</td><td>
+
+-   Automates setup and configuration by installing required products and applying default settings.
+-   Simplifies administration with a clear, modular Admin Home UI that centralizes access and accelerates task completion.
+-   Introduces Product Hubs to centralize discovery, installation, and configuration of entitled ServiceNow Otto products through guided, modular setup flows.
+-   Delivers an intuitive, customizable experience with streamlined access to critical tools based on user entitlements.
+
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2364,7 +2423,7 @@ Smart Assessment Engine
 
 </td><td>
 
-See [Smart Assessment Engine](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/smart-asmnt-engine-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2394,7 +2453,7 @@ Sourcing and Procurement Operations
 
 For an overview of Sourcing and Procurement Operations capabilities, see [Sourcing and Procurement Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/psm-overview.md).
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 </td></tr><tr><td>
 
@@ -2407,7 +2466,7 @@ Strategic Planning
 -   Capture and assess customer feedback and demands through configurable playbooks, using AI to summarize, identify similar items, and accelerate prioritization before converting them into work items.
 -   Track risks, issues, decisions, actions, and changes \(RIDAC\) across planning items, iterations, and goals, and gain actionable insights through dashboards covering strategy, planning, feedback, and execution.
 
-See [Strategic Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/alignment-planner-workspace-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2421,7 +2480,7 @@ Stream Connect
 -   Monitor consumer and producer performance with detailed reporting of statistics and performance metrics.
 -   Integrate your ServiceNow instance directly with your local Kafka environment with Direct Kafka.
 
-See [Using Stream Connect for Apache Kafka](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/stream-connect-apache-kafka.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2434,7 +2493,7 @@ Subscription Management
 -   Maximize subscription usage and make informed decisions about purchases by viewing insights.
 -   Stay in compliance and avoid unexpected costs by tracking subscription usage and allocations over time.
 
-See [Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/subscription-management-landing-page-v2.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2449,7 +2508,7 @@ Super Intelligence Control Tower
 -   Quantify the business value of AI investments with productivity, cost savings, and adoption metrics tied to individual AI systems.
 -   Coordinate governance work across cross-functional teams with lifecycle playbooks, approval routing, and AI-generated recommendations.
 
-See [AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2461,7 +2520,20 @@ Supplier Lifecycle Operations enables you to onboard suppliers quickly, effortle
 
 For an overview of Supplier Lifecycle Operations capabilities, see [Supplier Lifecycle Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/supp-mgmt-landing-page.md).
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
+
+</td></tr><tr><td>
+
+Surveys for EmployeeWorks
+
+</td><td>
+
+-   Open your assigned surveys from the **Surveys** quick link on the EmployeeWorks Web App home page.
+-   Review all of your assigned surveys in one place. Each card shows the survey title, a short description, and, when applicable, your progress and due date.
+-   Save your progress as you move between pages, and return to the survey later.
+-   Answer questions and submit the survey, including attaching files where a question accepts them.
+
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2473,7 +2545,7 @@ Synthetic Monitoring
 -   Visualize synthetic test results.
 -   Update monitors to match your business needs.
 
-See [Exploring synthetic monitoring](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/exploring-synthetic-monitoring.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2500,7 +2572,7 @@ Table Builder
 -   Connect your data by adding reference fields that relate one table to another.
 -   Control who can access your data by configuring table permissions as you build.
 
-See [Table Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/tb-landing-page.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2525,20 +2597,6 @@ Telecommunications Customer 360
 -   Configure which entities appear in the map and what information displays on each node card.
 
 See [Telecommunications Customer 360](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/c360-land-page.md) for more information.
-
-</td></tr><tr><td>
-
-Telecommunications Service Operations Management \(TSOM\)
-
-</td><td>
-
--   Proactively identify and resolve network and service issues before they impact customers, reducing mean time to detect \(MTTD\) and mean time to resolve \(MTTR\).
--   Gain end-to-end visibility into how network and infrastructure issues affect customer-facing services, and prioritize remediation based on business impact.
--   Reduce operational noise and streamline resolution with event correlation, guided workflows, and automated remediation.
--   Integrate seamlessly with existing network monitoring and telemetry systems using open standards and TM Forum-aligned APIs.
--   Build and maintain a telecom-aware CMDB that links infrastructure, services, and configuration items for accurate root cause analysis.
-
-See [Exploring Telecommunications Service Operations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/exploring-tsom.md) for more information.
 
 </td></tr><tr><td>
 
@@ -2589,7 +2647,7 @@ Visa Spoke
 -   Connect with Visa's REST APIs to manage card disputes with VROL.
 -   Perform transaction inquiries, order digital insights, collaborate with merchants, and handle other dispute events with enhanced security through Visa spoke actions.
 
-See [Visa Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/visa-spoke.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2628,7 +2686,7 @@ Workforce Optimization for CSM
 -   Analyze the help requested interactions segmented by different channels, such as Chat, Email, Messaging, Phone and Video.
 -   Enable Schedule Management as a standalone capability, with backward compatibility for existing deployments and no additional configuration required after activation.
 
-See [Workforce Optimization for Customer Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configurable-wfo-cs.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2641,7 +2699,7 @@ Zero Copy Connector for ERP
 -   Use extracted and transformed data to build applications that access the models.
 -   Accelerate application development with Zero Copy Connector for ERP content packs that contain predefined models and process extensions.
 
-See [Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-overview.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2654,7 +2712,7 @@ Zero Copy Connectors
 -   Connect to MySQL and PostgreSQL databases using primary connectors.
 -   Authenticate to Databricks and Snowflake using your own credentials with personal authentication support.
 
-See [Zero Copy Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/zero-copy-connectors.md) for more information.
+See  for more information.
 
 </td></tr><tr><td>
 
@@ -2670,5 +2728,5 @@ Zing text indexing and search engine
 See [Zing text indexing and search engine](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_ZingTextSearch.md) for more information.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

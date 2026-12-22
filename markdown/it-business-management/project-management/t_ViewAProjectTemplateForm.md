@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Applying templates to projects, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a project template
@@ -28,15 +30,15 @@ When you create a template from a project, all the project attachments and check
 
 1.  Create a template.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d367540e70">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d377807e72">
 
 Option
 
-</th><th align="left" id="d367540e73">
+</th><th align="left" id="d377807e75">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d367540e79">
+</th></tr></thead><tbody><tr><td id="d377807e81">
 
 **From an existing template**
 
@@ -48,7 +50,7 @@ Steps
 4.  The Copy Template dialog box opens. The **Template** field is auto-filled with the current template name.
 
 
-</td></tr><tr><td id="d367540e124">
+</td></tr><tr><td id="d377807e126">
 
 **From a project**
 

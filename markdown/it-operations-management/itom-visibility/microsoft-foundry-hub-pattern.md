@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 9
 keywords: [Azure AI Foundry Hub, Microsoft Foundry Hub, AI Agent Topology Mapping, Azure AI, AI discovery]
 breadcrumb: [Reference, AI Agent Topology Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Microsoft Foundry Hub pattern-based discovery
@@ -91,7 +93,7 @@ The AI Agent Topology Mapping application populates data in both CMDB and non-CM
 
 The AI Agent Topology Mapping application populates data in non-CMDB tables when running the Microsoft Foundry Hub patterns.
 
-If you have the AI Control Tower application, you can view the information in the AI Control Tower Workspace.
+If you have the Super Intelligence Control Tower application, you can view the information in the AI Native Experience for Super Intelligence Control Tower.
 
 |Field|Description|
 |-----|-----------|

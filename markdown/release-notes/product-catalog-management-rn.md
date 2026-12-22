@@ -1,13 +1,13 @@
 ---
 title: Product Catalog Management release notes
-description: The ServiceNow Product Catalog Management application helps your organization manage product offerings by grouping them into catalogs and categories, which streamlines the ordering process for leads, opportunities, quotes, and orders. See the following sections for release notes by version.Retrieve smaller, more targeted responses from the Product Catalog Search REST API. Limit the catalog hierarchy to a single catalog and request only the product details you need.Validate catalog changes before publishing, control when a published offering becomes available on each sales channel. Add optional characteristics and child offerings to published records without creating new versions. Generate multilingual catalog configurations automatically and set a custom display order for catalogs and categories.
+description: The ServiceNow Product Catalog Management application helps your organization manage product offerings by grouping them into catalogs and categories, which streamlines the ordering process for leads, opportunities, quotes, and orders. See the following sections for release notes by version.Manage product offerings by chatting with an AI agent in ServiceNow Otto, and control when the agent is available to your catalog managers.Retrieve smaller, more targeted responses from the Product Catalog Search REST API. Limit the catalog hierarchy to a single catalog and request only the product details you need.Validate catalog changes before publishing, control when a published offering becomes available on each sales channel. Add optional characteristics and child offerings to published records without creating new versions. Generate multilingual catalog configurations automatically and set a custom display order for catalogs and categories.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/product-catalog-management-rn.html
 release: brazil
 topic_type: topic
-last_updated: "2026-09-10"
-reading_time_minutes: 6
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+last_updated: "2026-12-06"
+reading_time_minutes: 8
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # Product Catalog Management release notes
@@ -16,20 +16,28 @@ The ServiceNow® Product Catalog Management application helps your organization 
 
 ## About Product Catalog Management
 
--   Accelerate product launches by creating, publishing, and managing commercial and technical offerings from a centralized catalog foundation.
+-   Accelerate product launches by creating, publishing, and managing commercial and technical offerings from a centralized catalog foundation via CRM Workspace or conversationally using ServiceNow Otto.
 -   Simplify complex product sales with support for configurable products, bundles, and service-based offerings.
 -   Connect sales and fulfillment processes through a unified catalog that powers the lead-to-cash life cycle.
 -   Manage catalog changes with confidence using controlled versioning and scheduled product updates.
 -   Help sellers find and sell the right products faster with organized catalogs, eligibility controls, and intuitive navigation.
 
-See [Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md) for more information.
+See [Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md) for more information.
 
 ## Activation and other requirements
 
 -   **Activation information**
 
-    Activate Product Catalog Management Core \(sn\_prd\_pm\) from the plugin activation page. A System Administrator role is required. Activation includes demo data and installs any related applications and plugins that aren't already active on your instance.
+    Activate Product Catalog Management Core \(sn\_prd\_pm\) from the Application Manager. A System Administrator role is required. Activation includes demo data and installs any related applications and plugins that aren't already active on your instance.
 
+-   **ServiceNow Otto for Product Catalog Management**
+
+    Install the ServiceNow Otto for Product Catalog Management \(sn\_prd\_pm\_ai\) from the Application Manager and activate the following AI assets from the AI Agent Studio:
+
+    -   Product Catalog Management agentic workflow
+    -   Product Offering Agent
+    -   CPQ Advanced Rules Configurator AI agent
+    -   CPQ Advanced Field Configurator AI agent
 
 ## Accessibility and localization
 
@@ -40,17 +48,47 @@ See [Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/Se
 
 **Parent Topic:**[Sales Customer Relationship Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/sales-order-management-rn-landing.md)
 
+## December 2026
+
+Manage product offerings by chatting with an AI agent in ServiceNow Otto, and control when the agent is available to your catalog managers.
+
+### What's new
+
+-   **[ServiceNow Otto for Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-sn-otto-prd-cat-mgmt.md)**
+
+    Simplify catalog maintenance by managing product offerings through a conversation in ServiceNow Otto. Create and copy offerings, update offering details and relationships, create versions, synchronize configurations, and manage offering status changes. Review and approve field and status changes before they’re saved.
+
+-   **[Export and import catalog entities through REST APIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/export-import-product-catalog-entities.md)**
+
+    Enable CI/CD pipelines to move catalog data between instances by exporting and importing catalog entities through REST APIs. The export payload is signed with RS256 \(RSA Signature with SHA-256\) using a Key Management Framework \(KMF\) cryptographic module, and the target instance verifies the signature against its trusted signing keys before it imports the data.
+
+-   **Integrator role for catalog export and import**
+
+    Simplify integration setup by assigning one role, sn\_export\_entities.export\_import\_integrator, to the integration user for each domain. The role bundles the export\_user and Product Catalog, Pricing and Context Rule administrator roles that the user needs to export catalog entities from one instance and import them into another.
+
+
+### What's changed
+
+-   **Automatic deletion of export requests**
+
+    Previously, export requests, including those created from the UI, were kept indefinitely. Now they are deleted automatically. Requests in the Requested, Completed, or Error state are deleted after 7 days, and requests in the In progress state are deleted after 1 month.
+
+-   **Reasons for errors in the import log**
+
+    The import log now shows a reason for the errors encountered while records were written, such as publish failures.
+
+
 ## October 2026
 
 Retrieve smaller, more targeted responses from the Product Catalog Search REST API. Limit the catalog hierarchy to a single catalog and request only the product details you need.
 
 ### What's changed
 
--   **[Catalog filtering for the eligible catalog-category hierarchy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/product-catalog-search-api.md)**
+-   **Catalog filtering for the eligible catalog-category hierarchy**
 
     Retrieve only the catalog you need when loading the eligible catalog-category hierarchy. Previously, the response included the complete hierarchy for all eligible catalogs, even when a catalog was specified in the **selectedCatalog** parameter. Now, when you specify a catalog, the response includes only that catalog and its category hierarchy. The default value, `allCatalog`, still returns the complete hierarchy.
 
--   **[Optional product details in catalog search results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/product-catalog-search-api.md)**
+-   **Optional product details in catalog search results**
 
     Reduce response size and processing time by requesting only the product details your integration needs.
 
@@ -112,7 +150,7 @@ Validate catalog changes before publishing, control when a published offering be
     -   Effective from column has been added to the Product Offering Relationship \[sn\_prd\_pm\_product\_offering\_relationship\] and Specification Relationship \[sn\_prd\_pm\_specification\_relationship\] tables.
     -   Order column has been added to the Catalog Category \[sn\_prd\_pm\_catalog\_category\_relationship\] and Product Offering Catalog \[sn\_prd\_pm\_product\_offering\_catalog\] tables.
     -   Display Order column has been added to the Product Offering \[sn\_prd\_pm\_product\_offering\] table
--   **[Product offering family in catalog search results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/product-catalog-search-api.md)**
+-   **Product offering family in catalog search results**
 
     Identify the product offering family of each search result without a separate lookup. Previously, the catalog search REST API response didn't include the product offering family. Now, the response returns the **productOfferingFamily** object for each product offering, whether or not AI Search is turned on.
 

@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-11-02"
 reading_time_minutes: 2
+keywords: [filter library, Filter Designer, reusable filter, Platform Analytics]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a filter in the Filter Designer

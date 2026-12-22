@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/defining-products-with-ramps.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-11-26"
+reading_time_minutes: 6
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Price and quantity ramps
@@ -20,7 +22,9 @@ Different product adoption scenarios by customers can affect product pricing and
 
 Ramps provide a flexible pricing structure for sales agents to schedule pricing and quantity increases over specific time periods, called ramp segments. During the quote process, sales agents can create ramps for configurable products.
 
-**Note:** Products that can have ramps must have the **Price method** set to Recurring and the **Enable ramps** option selected. Your product catalog admin sets those options when [creating a product offering](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-product-offering.md).
+**Note:** Products that can have ramps must have the **Pricing method** set to Recurring and the **Enable ramps** option selected. Your product catalog admin sets those options when [creating a product offering](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-product-offering.md).
+
+Products that have a product specification, or that have an offering with a specification in their hierarchy, can't have ramps.
 
 Ramps can be defined using yearly, quarterly, or custom structures. Yearly and quarterly ramps generate ramp segments automatically based on the selected term and frequency. Custom ramps allow agents to define ramp segments with flexible durations, rather than relying on automatically generated segments.
 
@@ -33,10 +37,14 @@ Sales agents provide the following items to generate the ramps for a quote line:
 -   **Start date** and **End date**. The default dates come from the quote line. The agent can enter a different start or end date, which the system uses to update the settings accordingly. These dates are used with the **Term** to calculate the ramp segments. The start date is used as the starting date for the first ramp segment.
 -   **Ramp type**: Yearly, quarterly, or custom. Yearly and quarterly ramps generate segments automatically based on the selected frequency and term. Custom ramps allow agents to define and manage ramp segments manually.
 -   **Term**: Length of time, in months, for the ramps. The maximum term is 60 months. The Term is used with the Ramp type \(Start date and End date\) to determine the segments created.
--   **Annual % increase**: The percentage increase to be applied annually. The annual percentage increase is applied after the completion of the first year and is cascaded to all quote lines.
+-   **Annual % Increase**: The percentage increase for each later year of the ramp, shown as API % on the quote. On a yearly ramp, the pricing engine applies it from the second segment, each time on the price of the segment before it. API % isn't applied to custom ramps. If the **Term** of a yearly or quarterly ramp isn't a whole number of years or quarters, API % isn't applied to any segment.
 -   **Segment**: The number of time periods in the ramp to be created. Segments are determined as follows:
     -   Yearly ramp type: If the **Term** is a multiple of 12, the number of segments created is equal to the term/12. Each segment term is 12 months. If the **Term** isn’t a multiple of 12, the number of segments is term/12 +1, where the first segment is less than 12 months, but the other segments are 12 months each. Also, the first segment can be partial months.
-    -   Quarterly ramp type: If the **Term** is a multiple of 3, the number of segments isn’t equal to term/3. Each individual segment term is 3 months. If the term is not a multiple of 3, the number of segments is equal to \(Term/3+1\) with the first segment less than 3 months while the rest of the segments are 3 months each. The first segment can be partial months, such as 8 months, 5 days based on the **Start date** and **End date**.
+    -   Quarterly ramp type: If the **Term** is a multiple of 3, the number of segments is equal to term/3. Each individual segment term is 3 months. If the term is not a multiple of 3, the number of segments is equal to \(Term/3+1\) with the first segment less than 3 months while the rest of the segments are 3 months each. The first segment can be partial months, such as 8 months, 5 days based on the **Start date** and **End date**.
+
+For example, a 36-month yearly ramp has a cumulative net price of $144,000 for the first segment and an API % of 10. The second segment is $158,400 and the third is $174,240.
+
+The **Cumulative ramp price** of a ramped quote line is the total of the cumulative net prices of all its segments. In the example, the Cumulative ramp price is $476,640.
 
 ## Ramp generation and validation
 
@@ -99,7 +107,7 @@ Product catalog admin
 
 </td><td>
 
-Define the ramp settings for the quote line and generate the ramps. After creating the ramps, agents can update the settings, such as the **Ramp type** or **Annual % increase** to recalculate the ramp segments automatically.
+Define the ramp settings for the quote line and generate the ramps. After creating the ramps, agents can update the settings, such as the **Ramp type** or **Annual % Increase** to recalculate the ramp segments automatically.
 
 </td><td>
 

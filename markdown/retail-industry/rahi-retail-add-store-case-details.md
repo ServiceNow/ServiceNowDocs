@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Create a store plan, Manage store plans to generate cases and tasks, Create and manage store plans, Retail]
+breadcrumb: [Create a store plan, Create and manage store plans, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add store case details

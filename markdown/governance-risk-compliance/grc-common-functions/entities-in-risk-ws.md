@@ -7,9 +7,11 @@ release: brazil
 product: GRC Common Functions
 classification: grc-common-functions
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 4
-breadcrumb: [Explore entities, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # An entity in the workspace view
@@ -61,7 +63,7 @@ Hierarchy tab
 
 </td><td>
 
-Information about the upstream entities and downstream entities, entity class, owner information.
+Upstream and downstream entities of the selected entity, with their class and owner. Use this tab to add and remove upstream and downstream entities. For more information, see [Relate entities to form a hierarchy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/relate-entities-in-workspace.md).
 
 </td></tr><tr><td>
 

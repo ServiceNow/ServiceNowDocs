@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/task-cl
 release: brazil
 topic_type: concept
 last_updated: "2026-10-27"
-reading_time_minutes: 6
+reading_time_minutes: 7
 keywords: [task closure]
 breadcrumb: [Platform agentic workflows, Agentic workflows, AI agents and agentic workflows, Enable AI Experiences]
 ---
@@ -17,7 +17,7 @@ The Process task closure agentic workflow reviews open tickets to identify ones 
 
 ## Process task closure overview
 
-The Process task closure agentic workflow screens open tickets by priority, sentiment, age, and status to flag which are eligible for closure. After the list is determined, the agentic workflow then walks a human agent through each eligible ticket. Each ticket appears as a card showing its key details and a link to the full ticket for review. When closing a ticket, human agents can elect to add a customer-facing update, attach a knowledge article, or generate task reports. If a ticket lacks resolution notes, the workflow can draft them automatically before a final closure confirmation, and it wraps up with a summary of every ticket's outcome. This keeps human agents in control while cutting the manual work of reviewing and documenting ticket closures.
+The Process task closure agentic workflow screens open tickets by priority, sentiment, age, and status to flag which are eligible for closure. After the list is determined, the agentic workflow then walks a human agent through each eligible ticket. Each ticket appears as a card showing its key details and a link to the full ticket for review. When closing a ticket, human agents can elect to add a customer-facing update, create a knowledge article if none exists, or generate task reports. If a ticket lacks resolution notes, the workflow can draft them automatically before a final closure confirmation, and it wraps up with a summary of every ticket's outcome. This keeps human agents in control while cutting the manual work of reviewing and documenting ticket closures.
 
 By default, you can enable the agentic workflow so it is accessible in the ServiceNow Otto panel. Optionally, you can add triggers or UI actions to allow users to invoke the agentic workflow in other ways. See [Select channels and access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/channels-access-aw-new.md) and [Add a trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-trigger-aw-new.md) for more information.
 
@@ -31,7 +31,7 @@ After the workflow has been activated in AI Agent Studio, enter these or similar
 
 -   Close my tasks
 -   Close all tickets
--   Set my tickets to close
+-   Process task closure
 
 ## Prerequisites and setup
 
@@ -39,7 +39,7 @@ To access this workflow, you must have ServiceNow Otto for Platform installed on
 
 ## Role filtering
 
-Required role: sn\_uxc\_gen\_ai.task\_closure\_workflow
+Role required: sn\_uxc\_gen\_ai.task\_closure\_workflow
 
 Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aia-role-masking.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/define-sec-controls-aw.md).
 
@@ -47,11 +47,15 @@ In the data access settings, you must also add the necessary roles to enable rea
 
 ## Additional configuration
 
-You can change different settings related to the agentic workflow by changing values for the Now Assist Skill Config Var Set. To access the variable set and make changes, do the following while in the Platform AI Agents and Skills scope:
+The Now Assist Skill Config \[sn\_nowassist\_skill\_config\] record for **Task Closure Skill Config** contains one Now Assist Skill Config Var Set \[sn\_nowassist\_skill\_config\_var\_set\]:
+
+**Task Closure Eligibility Agent**: Settings for which tasks are eligible for closure, how much activity history the agentic workflow considers, and the state that tasks are set to when closed.
+
+To change the settings in the Var Set, do the following while in the Platform AI Agents and Skills scope:
 
 -   Go to the Now Assist Skill Config \[sn\_nowassist\_skill\_config\] table.
 -   Open the record named **Task Closure Skill Config**.
--   In the Now Assist Skill Config Var Set related list, select **Task Closure Eligibility Agent**.
+-   In the Now Assist Skill Config Var Set related list, select **Process task closure configuration**.
 -   Edit the variable values.
 -   Save or update the record.
 
@@ -141,6 +145,14 @@ To access the agentic workflow in AI Agent Studio:
 3.  Select **Process task closure**.
 
 The first step of the guided setup includes a complete list of included AI agents. Selecting the name of an AI agent opens it in a new browser tab, where you can see the full description, role, list of steps, and tools. Tools are displayed in the second step of the AI agent guided setup, Add tools and information.
+
+## In-product agentic AI and UI actions
+
+By default, after the agentic workflow is activated, it is accessible in the ServiceNow Otto panel.
+
+To enable users to access agentic workflows with UI actions, you can open the agentic workflow in AI Agent Studio and navigate to the **Select channels and access** step. You can select a UI action as a possible way to access the workflow.
+
+If you don't see your UI actions after configuring it in AI Agent Studio, ensure that the property **com.glide.agentic\_processes\_view.enabled** is set to `true`. See [Enable the in-product experience for agentic AI processes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/enable-inproduct-aia.md).
 
 ## Testing the Process task closure agentic workflow
 

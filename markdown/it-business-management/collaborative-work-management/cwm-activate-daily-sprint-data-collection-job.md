@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [scheduled job, sprint data, burndown chart, burnup chart]
-breadcrumb: [Configure, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Configure, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Activate the sprint data job for burnup and burndown widgets

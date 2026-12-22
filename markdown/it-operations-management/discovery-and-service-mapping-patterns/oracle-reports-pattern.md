@@ -8,9 +8,11 @@ product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [Oracle Reports, application pattern, pattern-based discovery]
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Oracle Reports pattern-based discovery
@@ -24,6 +26,10 @@ Discovery and Service Mapping Patterns uses the Oracle - Reports on Windows patt
     -   Visibility Content
     -   CMDB CI Class Models
     -   ITOM Content Service
+-   **Activate the ITOM Content Service classifier**
+
+    The classifier for this pattern is inactive by default. Activate it only if you want to discover this product. For more information, see [Enable discovery with ITOM Content Service]().
+
 -   **Create Windows credentials**
 
     For more information, see [Windows credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/r_WindowsCredentialsForm.md).

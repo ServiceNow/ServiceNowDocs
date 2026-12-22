@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-07"
 reading_time_minutes: 1
 breadcrumb: [Set up CRM Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure tabs in the contextual side panel

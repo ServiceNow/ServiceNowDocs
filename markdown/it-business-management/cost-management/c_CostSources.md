@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-19"
 reading_time_minutes: 4
 breadcrumb: [Cost Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cost sources

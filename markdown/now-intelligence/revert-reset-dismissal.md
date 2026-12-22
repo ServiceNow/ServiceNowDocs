@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [baseline reset reversal, dismissal reversal, KPI signals]
 breadcrumb: [Use, KPI Signals, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Revert baseline reset or signal dismissal

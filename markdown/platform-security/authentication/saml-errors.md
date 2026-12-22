@@ -349,5 +349,53 @@ When your IdP \(e.g. ADFS\) responds with a status of `oasis:names:tc:SAML:2.0:s
 
 Review the SAML request sent to the IDP, and work with your IDP administrator to update your instance SAML settings to avoid the error. You may need to contact your IDP provider understand the reason for the login failure.
 
+</td></tr><tr><td>
+
+Users see a Not Authorized page after SAML login in production.
+
+</td><td>
+
+
+
+</td><td>
+
+
+
+</td></tr><tr><td>
+
+`glide.saml2.session_id` is NULL in production but populated in sub-production environments.
+
+</td><td>
+
+
+
+</td><td>
+
+
+
+</td></tr><tr><td>
+
+Request correlation state is unavailable during SAML response validation.
+
+</td><td>
+
+
+
+</td><td>
+
+
+
+</td></tr><tr><td>
+
+The SAML SP signing or encryption keystore has expired or is approaching its expiry date, and a banner appears on the instance.
+
+</td><td>
+
+The banner is displayed when a SAML SP signing or encryption keystore is approaching or past its expiry date.
+
+</td><td>
+
+
+
 </td></tr></tbody>
 </table>

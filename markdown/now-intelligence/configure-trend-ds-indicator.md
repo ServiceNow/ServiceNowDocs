@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [Data snapshots trend, trend, calendar period, KPI details]
 breadcrumb: [Examining indicators, KPI Details, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure trend for a native Data snapshots indicator in KPI Details

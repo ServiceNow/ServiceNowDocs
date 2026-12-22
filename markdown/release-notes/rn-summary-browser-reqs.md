@@ -1,16 +1,16 @@
 ---
-title: Browser requirements for all Brazil features and products
+title: Browser requirements
 description: Cumulative release notes summary on browser requirements for Brazil features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-browser-reqs.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 2
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 3
+breadcrumb: [Release summaries]
 ---
 
-# Browser requirements for all Brazil features and products
+# Browser requirements
 
 Cumulative release notes summary on browser requirements for Brazil features and products.
 
@@ -67,13 +67,23 @@ ServiceNow workspaces don’t support mobile devices, Internet Explorer, or Micr
 
 </td></tr><tr><td>
 
+Automated Test Framework
+
+</td><td>
+
+Automated Test Framework supports running tests only from desktop browsers. You can't run tests or test suites from tablets, mobile browsers, or the mobile UI. Some desktop browsers require additional configuration. For more information, see .
+
+Automated Test Framework offers limited support for test design on tablets. You can't add new custom UI test steps from tablets because tablets can't retrieve components. Review any existing custom UI test steps that were added from a desktop browser instead.
+
+</td></tr><tr><td>
+
 Data Management for CSM
 
 </td><td>
 
 -   ****
 
-Starting with the Brazil release, data management for Customer Service Management doesn't support mobile devices and Internet Explorer. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/browser-support.md).
+Starting with the Brazil release, data management for Customer Service Management doesn't support mobile devices and Internet Explorer. For more information, see .
 
 
 </td></tr><tr><td>
@@ -93,7 +103,7 @@ Digital End-User Experience
 
 </td><td>
 
-Enable the DEX browser extension to monitor web applications for various operational or performance-based metrics on your system. For more information, see [Enable the DEX browser extension](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/enable-dex-browser-extension.md).
+Enable the DEX browser extension to monitor web applications for various operational or performance-based metrics on your system. For more information, see .
 
 </td></tr><tr><td>
 
@@ -169,7 +179,7 @@ ServiceNow Otto for Virtual Agent
 
 -   ****
 
-Virtual Agent supports various browsers, including Google Chrome and Microsoft Edge. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/browser-support.md).
+Virtual Agent supports various browsers, including Google Chrome and Microsoft Edge. For more information, see .
 
 
 </td></tr><tr><td>
@@ -206,5 +216,5 @@ For optimal performance, use Zing text indexing and search engine in the latest 
 
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

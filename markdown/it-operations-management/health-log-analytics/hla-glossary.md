@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [ServiceNow, Health Log Analytics, HLA, terminology, glossary, terms]
 breadcrumb: [Exploring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Health Log Analytics terminology

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Starting a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update a project
@@ -37,7 +39,7 @@ Role required: it\_project\_manager
     -   **Live feed**: a record of the collaboration between various project stakeholders.
     For project tasks, keep these fields up to date:
 
-    -   **State**: remember to change project task states to **Work in Progress** when the task should begin \(for tasks that have a specified start date\) and **Closed** when the task is finished. Task states do not change automatically except when the time constraint of the task is set to **Start ASAP** and the state of the predecessor task is changed to one of the closed states.
+    -   **State**: remember to change project task states to **Work in Progress** when the task should begin \(for tasks that have a specified start date\) and **Closed** when the task is finished. Task states don't change automatically. The exception is when the task constraint is set to **Start ASAP** and the predecessor task moves to a closed state.
     -   **Assignment group**: the group of resources currently working on the task.
     -   **Assigned to**: the individual assigned to the task.
     -   **Time cards**: the amount of time resources work on a project, which roll up into **Actual effort**. If a labor rate is configured for a time card, changes to the time cards affect the**Actual cost** of the project.

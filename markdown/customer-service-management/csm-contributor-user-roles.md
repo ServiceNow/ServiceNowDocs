@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Contributor users, Configure contributor users, User management, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Contributor user roles
@@ -17,7 +19,10 @@ The contributor user data model includes several roles that control access to ca
 These roles are included with several different plugins:
 
 -   Case Management Core \(com.sn\_customerservice\)
--   CSM Contributor User \(com.snc.csm\_contributor\_user\)
+-   CRM Contributor User \(com.snc.csm\_contributor\_user\)
+
+    **Important:** Starting with v2.6, the CSM Contributor User \(com.snc.csm\_contributor\_user\) plugin has been renamed to CRM Contributor User \(com.snc.csm\_contributor\_user\).
+
 -   Business Location \(com.snc.business\_location\)
 -   CSM Base Extension Entities \(com.snc.cs\_base\_extension\)
 
@@ -74,9 +79,9 @@ This role provides read access to all tables associated with a case if the user 
 -   wm\_read
 
 </td></tr></tbody>
-</table>## Roles included with the CSM Contributor User plugin
+</table>## Roles included with the CRM Contributor User plugin
 
-The following table lists the contributor roles that are included with the CSM Contributor User \(com.snc.csm\_contributor\_user\) plugin along with their descriptions and associated roles.
+The following table lists the contributor roles that are included with the CRM Contributor User \(com.snc.csm\_contributor\_user\) plugin along with their descriptions and associated roles.
 
 <table id="table_e1g_bnt_jnb"><thead><tr><th>
 

@@ -7,6 +7,8 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Financial Services
@@ -27,11 +29,11 @@ The ServiceNow® Financial Services Operations \(FSO\) solution helps financial 
 
 </td></tr><tr><td>
 
-[Banking applications\[Omitted image "bus-agent-workspace-1.svg"\] Alt text:Manage and configure banking solutions.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-banking-overview.md)
+[Banking applications\[Omitted image "bus-agent-workspace-1.svg"\] Alt text:Manage and configure banking solutions.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/exploring-banking-apps.md)
 
 </td><td>
 
-[Insurance applications\[Omitted image "ind-government.svg"\] Alt text:Manage and configure insurance solutions.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-insurance-overview.md)
+[Insurance applications\[Omitted image "ind-government.svg"\] Alt text:Manage and configure insurance solutions.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/exploring-insurance-apps.md)
 
 </td><td>
 

@@ -20,7 +20,7 @@ The **com.glide.security.check\_unsanitized\_html** system property enforces san
 
 Ensure that the property **com.glide.security.check\_unsanitized\_html** is set to `enforce`.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

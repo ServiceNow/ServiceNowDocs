@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [create word document template, manual content control, Microsoft Word add-in for ServiceNow Contracts]
 breadcrumb: [Microsoft Word add-in, Explore, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Word Document Templates

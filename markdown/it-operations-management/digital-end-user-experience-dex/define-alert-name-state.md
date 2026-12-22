@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [alert rule name, alert rule status, active alert rule, alert rule state]
 breadcrumb: [DEX metric rule creation, Managing alert rules, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define alert rule name and status

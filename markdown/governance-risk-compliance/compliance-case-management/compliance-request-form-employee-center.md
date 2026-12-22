@@ -9,7 +9,9 @@ classification: compliance-case-management
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Employee Center, Raise compliance request, Use, Compliance Case Management, Governance, Risk, and Compliance]
+breadcrumb: [Raise through Employee Center, Raise compliance request, Use, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Raise a Compliance Request form
@@ -56,7 +58,7 @@ Priority
 
 </td><td>
 
-Priority of the request:-   **1 - Critical**
+Priority of the request. The options are:-   **1 - Critical**
 -   **2- High**
 -   **3 - Moderate**
 -   **4 - Low**

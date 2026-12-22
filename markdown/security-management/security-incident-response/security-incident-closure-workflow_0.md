@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-10-08"
 reading_time_minutes: 3
 breadcrumb: [Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security Incident Closure workflow
@@ -34,7 +38,7 @@ Role required: sn\_si.analyst
 
 6.  Perform the closing activities.
 
-    -   This is a mandatory step to review any task before closing a security incident. Any response tasks must be reviewed by the analyst and closed or canceled before closing as security incident. When the Analyst selects on **Review active tasks**, it takes the user to the **Response Tasks** tab. A session message is displayed prompting that you're in the process of closing a security incident. Select **continue**.
+    -   This is a mandatory step to review any task before closing a security incident. Any response tasks must be reviewed by the analyst and closed or canceled before closing the security incident. When the Analyst selects on **Review active tasks**, it takes the user to the **Response Tasks** tab. A session message is displayed prompting that you're in the process of closing a security incident. Select **continue**.
 
     -   Select **Continue**. The first step – review active tasks in closing the security incident is complete.
 
@@ -46,7 +50,7 @@ Role required: sn\_si.analyst
 
         \[Omitted image "review-playbook-close.png"\] Alt text: Close the security incident pop-up window: Reviewing active playbooks.
 
-        \[Omitted image "review-playbook-to-close.png"\] Alt text: Using the Phishing Manual Playbook to analyse a user reported phishing incident.
+        \[Omitted image "review-playbook-to-close.png"\] Alt text: Using the Phishing Manual Playbook to analyze a user reported phishing incident.
 
     -   Post-incident review: You will now be moved to review the post-incident activities to proceed further with the closure. Select **Take assessment** to take the assessment and configure or preview the report together. If no assessment exists yet for the security incident, the button label reads **Take assessment and configure/preview report** instead. If the assessment is optional, you can skip this step.
 

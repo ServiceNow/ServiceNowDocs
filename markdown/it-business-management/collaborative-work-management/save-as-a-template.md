@@ -9,7 +9,9 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use templates for Boards and Docs, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Use templates for Boards and Docs, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Save a CWM Board or Doc as a template
@@ -31,15 +33,15 @@ Role required: sn\_cwm.cwm\_user
 
 3.  You can save a Board, a Doc, or a single Doc page as a template.
 
-<table id="choicetable_mfv_yn1_ddc"><thead><tr><th align="left" id="d296334e110">
+<table id="choicetable_mfv_yn1_ddc"><thead><tr><th align="left" id="d304832e112">
 
 Choice
 
-</th><th align="left" id="d296334e113">
+</th><th align="left" id="d304832e115">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d296334e119">
+</th></tr></thead><tbody><tr><td id="d304832e121">
 
 **Save a Board as template**
 
@@ -47,7 +49,7 @@ Action
 
 From the Board header, select the More options icon \(\[Omitted image "cwm-icon-board-more-options.png"\] Alt text: More options icon.\) and select **Save as template**.\[Omitted image "cwm-templates-save-board.png"\] Alt text: Option to save Board as a template.
 
-</td></tr><tr><td id="d296334e143">
+</td></tr><tr><td id="d304832e145">
 
 **Save a Doc as template**
 
@@ -55,7 +57,7 @@ From the Board header, select the More options icon \(\[Omitted image "cwm-icon-
 
 From the Doc header, select the More actions icon \(\[Omitted image "cwm-icon-doc-more-actions.png"\] Alt text: More actions icon.\) and select **Save as template**.\[Omitted image "cwm-templates-save-doc.png"\] Alt text: Option to save Doc as a template.
 
-</td></tr><tr><td id="d296334e167">
+</td></tr><tr><td id="d304832e169">
 
 **Save a Doc page as template**
 

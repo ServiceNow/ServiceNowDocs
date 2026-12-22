@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
+keywords: [AI Data Explorer, ask a question, questions and responses, data source]
 breadcrumb: [Use, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Questions and responses in an exploration
@@ -109,7 +112,7 @@ Edit a question in an AI Data Explorer exploration and submit it to overwrite th
 -   **[Regenerate a response in an AI Data Explorer exploration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/change-parms-exploration-source.md)**  
 Change the filter conditions for a table sourceor data visualization parameters for an indicator source. Then regenerate a response with updated visualizations.
 -   **[Duplicate, delete, copy, or move an answer in an exploration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/nowass-expl-dup-del-question-resp.md)**  
-Duplicate, delete or reorder an individual question and response from inside an exploration. Yiou can also copy a response to another exploration.
+Duplicate, delete or reorder an individual question and response from inside an exploration. You can also copy a response to another exploration.
 
 **Parent Topic:**[Using AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/use-aide.md)
 

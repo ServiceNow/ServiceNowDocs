@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Core
 classification: health-and-safety-core
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 1
 breadcrumb: [Manage safety knowledge articles, Use, Health and Safety Core, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a Health and Safety knowledge article

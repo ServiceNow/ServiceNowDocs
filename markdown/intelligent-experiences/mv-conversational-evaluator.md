@@ -1,6 +1,6 @@
 ---
 title: Conversational evaluator
-description: Conversational evaluator measures the quality of Virtual Agent conversations in Control Tower.
+description: Conversational evaluator measures the quality of Virtual Agent conversations in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mv-conversational-evaluator.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-09-23"
 reading_time_minutes: 2
 keywords: [Conversational Evaluator, Control Tower, Virtual Agent, auto-evaluation]
 breadcrumb: [Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Conversational evaluator
 
-Conversational evaluator measures the quality of Virtual Agent conversations in Control Tower.
+Conversational evaluator measures the quality of Virtual Agent conversations in Super Intelligence Control Tower.
 
 ## Conversational evaluator overview
 

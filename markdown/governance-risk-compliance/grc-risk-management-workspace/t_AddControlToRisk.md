@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add a control to a risk
@@ -30,15 +32,15 @@ Role required: sn\_risk.manager and sn\_compliance.manager
 
 3.  Continue with one of the following options.
 
-<table id="choicetable_y2l_kdz_pv"><thead><tr><th align="left" id="d408893e93">
+<table id="choicetable_y2l_kdz_pv"><thead><tr><th align="left" id="d413777e95">
 
 Option
 
-</th><th align="left" id="d408893e96">
+</th><th align="left" id="d413777e98">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d408893e102">
+</th></tr></thead><tbody><tr><td id="d413777e104">
 
 **Add an existing control**
 
@@ -49,7 +51,7 @@ Description
 3.  Select **Add relationship**.
  **Note:** The controls displayed after selecting the **Add** button are limited to controls where the entity of control matches the risk entity. If there are no eligible controls that can be related to the risk, the **Add** button isn’t displayed on the Controls related list.
 
-</td></tr><tr><td id="d408893e141">
+</td></tr><tr><td id="d413777e143">
 
 **Add a new control**
 
@@ -60,7 +62,7 @@ Description
 3.  Select **Submit**.
 
 
-</td></tr><tr><td id="d408893e178">
+</td></tr><tr><td id="d413777e180">
 
 **Inherit common controls**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Integrating with Microsoft 365, Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a Microsoft 365 integration profile
@@ -36,15 +38,15 @@ If you’re using Software Asset Workspace, the option to create the direct inte
 
 1.  From a web browser, open your ServiceNow instance.
 
-<table id="choicetable_w41_4c4_2cc"><thead><tr><th align="left" id="d198938e129">
+<table id="choicetable_w41_4c4_2cc"><thead><tr><th align="left" id="d202945e131">
 
 Interface
 
-</th><th align="left" id="d198938e132">
+</th><th align="left" id="d202945e134">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d198938e138">
+</th></tr></thead><tbody><tr><td id="d202945e140">
 
 **Core UI**
 
@@ -52,7 +54,7 @@ Action
 
 Navigate to **All** &gt; **Software Asset** &gt; **SaaS License** &gt; **Direct Integration Profiles**
 
-</td></tr><tr><td id="d198938e161">
+</td></tr><tr><td id="d202945e163">
 
 **Software Asset Workspace**
 

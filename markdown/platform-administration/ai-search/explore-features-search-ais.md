@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 3
 breadcrumb: [Explore, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Provide users with powerful and flexible search

@@ -18,7 +18,7 @@ Notifications in CBS provide multi-faceted and timely communication when a reque
 
 As an employee or a supplier when you raise a request on the CBS application, a portal notification is triggered acknowledge the submission. You receive a notification when your request is commented on, a task is assigned to you, or the request is closed.
 
-You can open the request on the portal and add your comments. You can also add any supporting attachments, or respond to any query from the agent assigned to your support ticket. You can also view the details of your case as an employee or a supplier who has raised the request. For more information, see .
+You can open the request on the portal and add your comments. You can also add any supporting attachments, or respond to any query from the agent assigned to your support ticket. You can also view the details of your case as an employee or a supplier who has raised the request.
 
 **Important:**
 
@@ -30,8 +30,6 @@ You can open the request on the portal and add your comments. You can also add a
 Workspace notifications are simultaneously triggered for the agent who is working on your request for the employee support ticket or the supplier support ticket. The agent can add a comment for the requester, employee or supplier, add work notes. The agents can also create a task and mark the request complete when is it fulfilled.
 
 The agent gets notifications when the requester has added a comment or an attachment to a request assigned to them.
-
-For more information on workspace notifications, see .
 
 ## Email notifications
 

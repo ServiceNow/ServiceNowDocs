@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Service Catalog for Enterprise Asset Management requests and flows, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a catalog request for onboarding multiple assets
@@ -36,15 +38,15 @@ A minimum of one asset is required to submit a catalog request. Each catalog req
 
 3.  On the form, fill in the fields.
 
-<table id="choicetable_isk_ybf_gzb"><thead><tr><th align="left" id="d198425e94">
+<table id="choicetable_isk_ybf_gzb"><thead><tr><th align="left" id="d202387e96">
 
 Field
 
-</th><th align="left" id="d198425e97">
+</th><th align="left" id="d202387e99">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d198425e103">
+</th></tr></thead><tbody><tr><td id="d202387e105">
 
 **Due by**
 
@@ -52,7 +54,7 @@ Description
 
 Date by when the asset onboarding must be complete.This field is optional.
 
-</td></tr><tr><td id="d198425e114">
+</td></tr><tr><td id="d202387e116">
 
 **Requested for**
 
@@ -60,7 +62,7 @@ Date by when the asset onboarding must be complete.This field is optional.
 
 Person for whom the asset is requested.This field is optional.
 
-</td></tr><tr><td id="d198425e125">
+</td></tr><tr><td id="d202387e127">
 
 **Stockroom**
 
@@ -68,7 +70,7 @@ Person for whom the asset is requested.This field is optional.
 
 Select a stockroom for the assets.
 
-</td></tr><tr><td id="d198425e134">
+</td></tr><tr><td id="d202387e136">
 
 **Is new model?**
 
@@ -80,7 +82,7 @@ Select this check box for a new model you want to create. Once selected, enter t
 -   Short description
 **Note:** The above information is collected for creating a model record. The model record gets created in the Enterprise Asset Workspace.
 
-</td></tr><tr><td id="d198425e163">
+</td></tr><tr><td id="d202387e165">
 
 **Model**
 
@@ -88,7 +90,7 @@ Select this check box for a new model you want to create. Once selected, enter t
 
 Select an existing model record for the assets.
 
-</td></tr><tr><td id="d198425e172">
+</td></tr><tr><td id="d202387e174">
 
 **Add**
 

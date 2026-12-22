@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Amazon RDS Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Set up the Amazon RDS spoke
@@ -44,15 +48,15 @@ Role required: admin
 
 5.  On the form, fill these fields.
 
-<table id="choicetable_prq_ckx_glb"><thead><tr><th align="left" id="d503144e194">
+<table id="choicetable_prq_ckx_glb"><thead><tr><th align="left" id="d500272e198">
 
 Field
 
-</th><th align="left" id="d503144e197">
+</th><th align="left" id="d500272e201">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d503144e203">
+</th></tr></thead><tbody><tr><td id="d500272e207">
 
 **Name**
 
@@ -60,7 +64,7 @@ Description
 
 Name to uniquely identify the connection record. For example, enter `AWS Credentials`.
 
-</td></tr><tr><td id="d503144e215">
+</td></tr><tr><td id="d500272e219">
 
 **Active**
 
@@ -68,7 +72,7 @@ Name to uniquely identify the connection record. For example, enter `AWS Credent
 
 Option to actively use the credential record.
 
-</td></tr><tr><td id="d503144e224">
+</td></tr><tr><td id="d500272e228">
 
 **Access Key ID**
 
@@ -76,7 +80,7 @@ Option to actively use the credential record.
 
 Access Key ID of the user with full access to Amazon RDS.
 
-</td></tr><tr><td id="d503144e233">
+</td></tr><tr><td id="d500272e237">
 
 **Secret Access Key**
 
@@ -84,7 +88,7 @@ Access Key ID of the user with full access to Amazon RDS.
 
 Secret Access Key of the user with full access to Amazon RDS.
 
-</td></tr><tr><td id="d503144e243">
+</td></tr><tr><td id="d500272e247">
 
 **Credential alias**
 
@@ -92,7 +96,7 @@ Secret Access Key of the user with full access to Amazon RDS.
 
 Associated credential record.
 
-</td></tr><tr><td id="d503144e252">
+</td></tr><tr><td id="d500272e256">
 
 **Authentication Algorithm**
 

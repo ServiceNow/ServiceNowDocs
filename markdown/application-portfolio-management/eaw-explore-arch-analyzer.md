@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/application-portfolio-managemen
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 1
+breadcrumb: [Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring the architecture analyzer
@@ -38,8 +40,6 @@ You can perform the following on the architecture analyzer page:
     -   To hide just the left navigation pane, select the toggle sidebar icon \(\[Omitted image "arch-anlyzer-hide-side-panel.png"\] Alt text: Toggle sidebar icon\)
     -   To clear all entities from the canvas and the selections made in the **Add to canvas** boxes, select the **Clear** button \(\[Omitted image "arch-anlyzer-clear-canvas.png"\] Alt text: Clear button icon\)
     -   To download the exploration canvas in image format, select the download as an image icon \(\[Omitted image "arch-anlyzer-download-exploration.png"\] Alt text: Download icon\)
-
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/explore-eaw.md)
 
 **Related topics**  
 

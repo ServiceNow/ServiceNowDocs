@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Monitoring order jeopardy
@@ -32,7 +34,7 @@ In Jeopardy enabled order forms, look for the **Jeopardy Level** column
 
 </td><td>
 
-Look for jeopardy status in the **Jeopardy Level** column of the order status form. Jeopardy levels include Low, Medium, High, and Critical.
+Jeopardy status is displayed in the **Jeopardy Level** column of the order status form. Jeopardy levels include Low, Medium, High, and Critical.
 
 </td></tr><tr><td>
 
@@ -40,8 +42,7 @@ Order timeline view
 
 </td><td>
 
-1.  Navigate to **Customer Order** &gt; **All** and select an order you're working with.
-2.  On the Order Details page, select **View order timeline** from the Order breakdowns section.
+The order timeline is accessible from the Order Details page by selecting **View order timeline** in the Order breakdowns section. The timeline shows jeopardy status across all tasks in the order.
 
 </td></tr><tr><td>
 
@@ -49,7 +50,7 @@ Order orchestration view
 
 </td><td>
 
-Navigate to **Customer Order** &gt; **Order** &gt; **Order Line Item** &gt; **Orchestration**. Each Orchestration tile shows the task and Service Level Agreements \(SLA\) progress.
+Each Orchestration tile displays the task and service level agreement \(SLA\) progress for the associated order line item.
 
 </td></tr><tr><td>
 
@@ -57,8 +58,8 @@ SLA Definition Progress Bar
 
 </td><td>
 
-Navigate to **Customer Order** &gt; **Order** &gt; **Order Line Item** &gt; **Task** &gt; **SLA** and view the status bar. The status bar shows the SLA progress, for example:-   Green: SLA progressing on its time line.
--   Red: Task is near the end of the critical percentage of allotted time.\[Omitted image "jm-sla-indicator.png"\] Alt text: The image shows a method of monitoring jeopardy risk level using the Order Task Characteristics Values table.
+The SLA progress bar is color-coded to indicate task status:-   Green: SLA is progressing on its timeline.
+-   Red: Task is near the end of the critical percentage of allotted time.
 
 </td></tr></tbody>
 </table>**Related topics**  

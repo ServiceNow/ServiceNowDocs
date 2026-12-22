@@ -1,13 +1,13 @@
 ---
 title: ServiceNow Otto for CSM
-description: The ServiceNow Otto for Customer Service Management \(CSM\) application is an AI-powered suite that brings generative and agentic AI to customer service channels- voice, chat, email, and web. Agents resolve issues faster with intelligent recommendations. Managers optimize team performance. Admins configure and govern AI workflows. ServiceNow Otto for CSM was enhanced and updated in the Brazil release. See the following sections for release notes by version.There is MCP Server support in ServiceNow Otto for Customer Service Management \(CSM\).The Live Agent Assist AI agent is renamed to Live interaction recommendations AI agent. You can now view the live interaction recommendation sources directly in the ServiceNow Otto panel.
+description: The ServiceNow Otto for Customer Service Management \(CSM\) application is an AI-powered suite that brings generative and agentic AI to customer service channels- voice, chat, email, and web. Agents resolve issues faster with intelligent recommendations. Managers optimize team performance. Admins configure and govern AI workflows. ServiceNow Otto for CSM was enhanced and updated in the Brazil release. See the following sections for release notes by version.AI assets for ServiceNow Otto for CSM are turned off by default.There is MCP Server support in ServiceNow Otto for Customer Service Management \(CSM\).The Live Agent Assist AI agent is renamed to Live interaction recommendations AI agent. You can now view the live interaction recommendation sources directly in the ServiceNow Otto panel.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/servicenow-otto-for-csm-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-07"
 reading_time_minutes: 5
-breadcrumb: [Customer Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Customer Service Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for CSM
@@ -20,9 +20,9 @@ The ServiceNow Otto for Customer Service Management \(CSM\) application is an AI
 -   Work on multiple cases and tasks within a single browser window. ServiceNow Otto for CSM suggests next best actions, auto-populates case details, and handles routine tasks, letting agents focus on complex customer needs.
 -   Quickly access a complete customer 360° view with interaction history, product entitlements, active cases, and AI-generated insights, so agents have everything needed to resolve issues on first contact.
 
-See [ServiceNow Otto for Customer Service Management \(CSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/now-assist-csm.md) for more information.
+See  for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 ## Activation and other requirements
 
@@ -30,7 +30,7 @@ See [ServiceNow Otto for Customer Service Management \(CSM\)](https://raw.github
 
     Customer Service Management is available with activation of the Case Management Core \(com.sn\_customerservice\). For details, see [Activate Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/t_ActivateCustomerService.md).
 
-    Gen AI features are available with activation of the ServiceNow Otto for CSM plugin. For more information, see [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
+    Gen AI features are available with activation of the ServiceNow Otto for CSM plugin. For more information, see .
 
     Starting with Vancouver Patch 4, ServiceNow Otto for CSM is supported. Beginning Q2 FY26, all CSM Advanced or Prime SKUs already include ServiceNow Otto. Licensing depends on your current base package entitlements within the native AI SKU structure.
 
@@ -85,13 +85,24 @@ See [ServiceNow Otto for Customer Service Management \(CSM\)](https://raw.github
 
 **Parent Topic:**[Customer Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/customer-service-mgmt-rn-landing.md)
 
+## Version 10.0
+
+AI assets for ServiceNow Otto for CSM are turned off by default.
+
+### What's changed
+
+-   **AI assets turned off by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be off by default. If you're actively using AI assets, those will remain on after the upgrade. To turn on generative AI skills, use the AI Admin Hub. To turn on AI agents, agentic workflows, or AI specialists, use AI Agent Studio.
+
+
 ## Version 2.0
 
 There is MCP Server support in ServiceNow Otto for Customer Service Management \(CSM\).
 
 ### What's new
 
--   **[Availability of MCP Server in ServiceNow Otto for Customer Service Management \(CSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-mcp-server.md)**
+-   **Availability of MCP Server in ServiceNow Otto for Customer Service Management \(CSM\)**
 
     ServiceNow Otto for Customer Service Management \(CSM\) can now provide key data and AI actions through MCP connectors, bringing intelligent case management to third-party interfaces seamlessly. CSM customers can now use subflow and actions such as retrieve cases and case task details or AI skills such as generate summaries and resolution notes, analyze sentiment, and draft activity responses when using any AI-enabled MCP client, such as Moveworks or frontier LLM model channels such as Claude in the web
 
@@ -109,15 +120,15 @@ The Live Agent Assist AI agent is renamed to Live interaction recommendations AI
 
 ### What's changed
 
--   **[Live Agent Assist AI agent renamed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/live-agent-assist-renamed-entities.md)**
+-   **Live Agent Assist AI agent renamed**
 
     The Live Agent Assist AI agent is renamed to Live interaction recommendations AI agent. All related references, including skill names, AI Search Profile name, and knowledge graph tags are updated to match the new name.
 
--   **[In-context recommendation source display in Live interaction recommendations AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-live-agent-assist.md)**
+-   **In-context recommendation source display in Live interaction recommendations AI agent**
 
     View recommendation sources directly within the ServiceNow Otto panel without leaving your workspace. The source information follows horizon-aligned presentation patterns, so you can validate a recommendation in place before acting on it.
 
--   **[Selectable clarification options in Live interaction recommendations AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-live-agent-assist.md)**
+-   **Selectable clarification options in Live interaction recommendations AI agent**
 
     Select a clarification option directly instead of typing a response. When the Live interaction recommendations AI agent presents a multi-question clarification, select an option from a list instead of typing text such as "Option 1" or "Option 2". The underlying AI agent behavior remains unchanged.
 

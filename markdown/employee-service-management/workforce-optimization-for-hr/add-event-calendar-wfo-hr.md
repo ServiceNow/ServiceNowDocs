@@ -9,7 +9,9 @@ classification: workforce-optimization-for-hr
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Scheduling in Workforce Optimization for HR, Using Workforce Optimization for HR, Workforce Optimization overview, HR Service Delivery, Employee Service Management]
+breadcrumb: [Scheduling in Workforce Optimization for HR, Using Workforce Optimization for HR, Workforce Optimization, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Add events to a team calendar
@@ -32,15 +34,15 @@ Role required: sn\_hr\_wfo.admin
 
 5.  Create an event.
 
-<table id="choicetable_yff_2rw_1nb"><thead><tr><th align="left" id="d595600e101">
+<table id="choicetable_yff_2rw_1nb"><thead><tr><th align="left" id="d607187e103">
 
 To
 
-</th><th align="left" id="d595600e104">
+</th><th align="left" id="d607187e106">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d595600e110">
+</th></tr></thead><tbody><tr><td id="d607187e112">
 
 **Create a meeting, training, or time-off request.**
 
@@ -65,7 +67,7 @@ In the **Attendees** field, start typing the name of each of the attendees for t
     6.  In the **Description** field, enter a description for the meeting.
 
 
-</td></tr><tr><td id="d595600e214">
+</td></tr><tr><td id="d607187e216">
 
 **Create a work shift**
 

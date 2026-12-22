@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
-breadcrumb: [Globalization Terminology Agent, Language Asset Management, Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, ServiceNow AI Platform]
+breadcrumb: [Globalization Terminology Agent, Language Asset Management, Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a glossary using AI
@@ -36,7 +38,7 @@ Both stages may take some time, depending on the count of articles and words. Wh
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Localization Workspace** &gt; **Language Asset Management**.
+1.  Navigate to **All** &gt; **Language Governance Center** &gt; **Language Asset Management**.
 
 2.  With the Glossaries tab open, select **Create glossary**.
 
@@ -50,7 +52,7 @@ Both stages may take some time, depending on the count of articles and words. Wh
 
 5.  In the **Use the optional filters to refine your search** step, you can adjust the following filters to limit the KB articles retrieved.
 
-<table id="choicetable_hjn_rxs_hkc"><tbody><tr><td id="d370951e164">
+<table id="choicetable_hjn_rxs_hkc"><tbody><tr><td id="d381180e166">
 
 **Updated from**
 
@@ -60,7 +62,7 @@ You can choose a date range using the calendar picker or by entering specific da
 -   If you don't apply a date filter, all published articles are candidates.
 
 
-</td></tr><tr><td id="d370951e181">
+</td></tr><tr><td id="d381180e183">
 
 **Search my articles only**
 
@@ -68,7 +70,7 @@ You can choose a date range using the calendar picker or by entering specific da
 
 When the check box is selected \(checked\), the search retrieves only articles authored by the current user.
 
-</td></tr><tr><td id="d370951e190">
+</td></tr><tr><td id="d381180e192">
 
 **Minimum number of views**
 

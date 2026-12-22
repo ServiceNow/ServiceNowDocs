@@ -1,6 +1,6 @@
 ---
 title: Exploring Delegated Development
-description: Delegated Development allows designated users without a system admin role to develop or deploy applications on the ServiceNow AI Platform.
+description: Delegated Development enables designated users without a system admin role to develop or deploy applications on the ServiceNow AI Platform.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/delegated-development-and-deployment/exploring-delegated-development.html
 release: brazil
@@ -9,12 +9,12 @@ classification: delegated-development-and-deployment
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Delegated Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Delegated Development, Application planning, Classic app development, Building applications]
 ---
 
 # Exploring Delegated Development
 
-Delegated Development allows designated users without a system admin role to develop or deploy applications on the ServiceNow AI Platform.
+Delegated Development enables designated users without a system admin role to develop or deploy applications on the ServiceNow AI Platform.
 
 ## Delegated Development overview
 
@@ -32,5 +32,5 @@ If you have the application-specific admin role or the system-level admin role, 
 To learn more about configuring and using Delegated Development, see:
 
 -   [Configuring Delegated Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/delegated-development-and-deployment/configuring-delegated-development.md)
--   [Administer Delegated Development Delegated Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/delegated-development-and-deployment/administer-delegated-development.md)
+-   [Administration of Delegated Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/delegated-development-and-deployment/administer-delegated-development.md)
 

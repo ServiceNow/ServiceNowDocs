@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [GitLab, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard GitLab to DevOps Change Velocity — Workspace
@@ -26,15 +28,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard GitLab.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d200176e99">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d338885e101">
 
 Option
 
-</th><th align="left" id="d200176e102">
+</th><th align="left" id="d338885e104">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d200176e108">
+</th></tr></thead><tbody><tr><td id="d338885e110">
 
 **Homepage**
 
@@ -44,7 +46,7 @@ Steps
 2.  From the Connect to a tool modal, select the tool from the appropriate category. For example, if you want to connect to GitLab as coding tool, you'd select GitLab under the **Code** category.
 
 
-</td></tr><tr><td id="d200176e138">
+</td></tr><tr><td id="d338885e140">
 
 **Applications module**
 
@@ -56,7 +58,7 @@ Steps
 4.  From the Connect to a tool modal, select the tool from the appropriate category. For example, if you want to connect to GitLab as coding tool, you'd select GitLab under the **Code** category.
 
 
-</td></tr><tr><td id="d200176e193">
+</td></tr><tr><td id="d338885e195">
 
 **Tools module**
 

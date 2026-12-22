@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reports in Security Incident Response, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Delete a report
@@ -34,7 +38,7 @@ Role required: sn\_si.analyst
 
 5.  Select **Delete**.
 
-    A confirmation messages appears.
+    A confirmation message appears.
 
 6.  Select **Delete** to delete the report.
 

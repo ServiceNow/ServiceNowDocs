@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure permit-to-work, Configure, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure a permit-to-work request
@@ -28,15 +30,15 @@ Role required: admin and sn\_hs\_rm.permit\_coordinator
 
 3.  Either add new questions or edit existing questions.
 
-<table id="choicetable_ltg_1fk_rgc"><thead><tr><th align="left" id="d686259e125">
+<table id="choicetable_ltg_1fk_rgc"><thead><tr><th align="left" id="d701458e127">
 
 Goal
 
-</th><th align="left" id="d686259e128">
+</th><th align="left" id="d701458e130">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d686259e134">
+</th></tr></thead><tbody><tr><td id="d701458e136">
 
 **Add a new question**
 
@@ -50,7 +52,7 @@ For a description of the field values, see [Variable new record form](https://ra
 3.  Select **Submit**.
 
 
-</td></tr><tr><td id="d686259e213">
+</td></tr><tr><td id="d701458e215">
 
 **Modify an existing question**
 

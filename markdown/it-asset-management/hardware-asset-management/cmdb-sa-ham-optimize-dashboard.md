@@ -11,6 +11,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 2
 keywords: [manage HAM advisor scope, edit model categories, HAM advisor scope management]
 breadcrumb: [Set up advisor, Use HAM advisor, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage HAM advisor scope in CMDB success advisor

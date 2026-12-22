@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Activate Service Level Management - SLA Timer Config API, Service Level Management plugins, Configuring Service Level Management, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Script Includes installed with SLA Timer Config API
@@ -20,7 +22,7 @@ SLA Timer Config API adds the following script includes.
 
 |Script include|Description|
 |--------------|-----------|
-|SLATimerConfigAPI|This script includes provides various functions to process and identify the task SLA that is about to breach.|
+|SLATimerConfigAPI|This script include provides various functions to process and identify the task SLA that is about to breach.|
 
 **Parent Topic:**[Activate Service Level Management - SLA Timer Config API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/activate-sla-timer-config-api.md)
 

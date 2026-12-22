@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-10-04"
 reading_time_minutes: 2
-breadcrumb: [Telecommunications, Media, and Technology release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Telecommunications, Media, and Technology release notes, Product release notes]
 ---
 
 # Customer Success Management release notes

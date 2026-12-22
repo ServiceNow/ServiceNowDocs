@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Virtual Agent, Designer, topic, block, channel, Slack, Workplace, Microsoft, Teams, MSTeams, channel, chat, custom]
 breadcrumb: [Other Virtual Agent features, Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Deploying Virtual Agent topics in other channels
@@ -52,7 +55,7 @@ When you're designing your conversation, built-in guardrails identify the Assist
 
 ## Finding the channels available in your instance
 
-To see a list of the available channels in your instance, use the filter icon \(\[Omitted image "filter-icon.png"\] Alt text:\) in the Assistant Designer Asset library \(Navigate to **All** &gt; **Conversational Interfaces** &gt; **Assistant Designer**, then select the **Asset library** tab\). The Messaging Channels \[sys\_cs\_channel\] table also shows the available channels.
+To see a list of the available channels in your instance, use the filter icon \[Omitted image "filter-icon.png"\] Alt text: in the Assistant Designer Asset library \(Navigate to **All** &gt; **Conversational Interfaces** &gt; **Assistant Designer**, then select the **Asset library** tab\). The Messaging Channels \[sys\_cs\_channel\] table also shows the available channels.
 
 \[Omitted image "va-custom-channels-2.png"\] Alt text: Use the filter icon to find topics based on channel support in the Assistant Designer Asset library.
 

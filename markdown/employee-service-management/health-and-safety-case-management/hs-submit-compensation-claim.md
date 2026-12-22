@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Case Management
 classification: health-and-safety-case-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 1
 breadcrumb: [Submit cases, Health and Safety Case Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a safety compensation claim
@@ -28,7 +30,7 @@ Employees can also submit safety-related compensation claims from their mobile d
 
 1.  Navigate to **All** &gt; **Self-Service** &gt; **Employee Center**.
 
-2.  In the Employee Center, select the **Health and Safety** menu and then **Submit a compensation claim**.
+2.  In the Employee Center, navigate to **Help center** &gt; **Health and Safety**, and then select the **Submit a compensation claim** quick link.
 
 3.  On the form, fill in the fields.
 

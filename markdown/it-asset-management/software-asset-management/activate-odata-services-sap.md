@@ -9,8 +9,10 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-keywords: [OData services, SAP system alias, ICF node, OAuth SAP, post-transport configuration]
-breadcrumb: [Set up SAP integration to establish a connection with SAP, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+keywords: [OData services, SAP system alias, ICF node, OAuth SAP, post-transport configuration, /IWFND/MAINT\_SERVICE, OAuth 2.0, LOCAL system alias, default system alias, customizing request, ODATA\_VALIDATE\_REFRESH\_SRV, ODATA\_PULL\_DATA\_SRV, SAP Gateway services, SAP Basis administrator]
+breadcrumb: [SAP integration setup, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Activate OData services and assign a system alias
@@ -19,13 +21,13 @@ Activate the OData services and assign a system alias to support OAuth 2.0 authe
 
 ## Before you begin
 
-The SAP transport must be imported into the target system before performing this configuration.
+The SAP transport must be imported into the target system before you perform this configuration.
 
-SAP Role required: SAP Basis administrator
+Role required: SAP Basis administrator
 
 ## About this task
 
-Activate the OData services and assign the system alias to activate and configure the OData services with OAuth support.
+Activate the OData services and assign the system alias to configure the services with OAuth support.
 
 ## Procedure
 
@@ -70,5 +72,5 @@ The OData services are active and the LOCAL system alias is assigned as the defa
 
 Create a system user for OAuth authentication. For details, see [Create a system user for OAuth authentication in SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/create-system-user-oauth-sap.md).
 
-**Parent Topic:**[Set up SAP integration to establish a connection with SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setup-sap-integration.md)
+**Parent Topic:**[SAP integration setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setup-sap-integration.md)
 

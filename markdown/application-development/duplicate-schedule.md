@@ -1,6 +1,6 @@
 ---
 title: Duplicate a schedule in Arc
-description: Copy an existing schedule as a starting point for a new one, so you don't enter the same details again.
+description: Copy an existing schedule as a starting point for a new one, so that you don't have to enter the same details again.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/duplicate-schedule.html
 release: brazil
@@ -13,17 +13,18 @@ breadcrumb: [Create and manage scheduled tasks in Arc, Use, ServiceNow Arc, Exte
 
 # Duplicate a schedule in Arc
 
-Copy an existing schedule as a starting point for a new one, so you don't enter the same details again.
+Copy an existing schedule as a starting point for a new one, so that you don't have to enter the same details again.
 
 ## Before you begin
 
-You have at least one schedule. For more information, see [Create and manage scheduled tasks in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-scheduled-tasks.md).
+At least one schedule must exist. For more information, see [Create and manage scheduled tasks in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-scheduled-tasks.md).
 
 Role required: sn\_app\_arc.user
 
 ## About this task
 
-The original schedule stays as it is. The copy is a separate schedule that you can change before you save it.
+-   The original schedule stays as it is. The copy is a separate schedule that you can change before you save it.
+-   The copy keeps the original's model and instance. You can't duplicate a schedule whose ServiceNow instance isn't connected. Reconnect the instance first.
 
 ## Procedure
 
@@ -33,7 +34,7 @@ The original schedule stays as it is. The copy is a separate schedule that you c
 
 2.  On the schedule's card, select the duplicate icon.
 
-3.  Change the **Name**, **Message**, or the settings under **What time?** as needed.
+3.  As needed, change the values in the **Name** and **Message** fields, or the settings under **What time?**.
 
 4.  Select **Schedule it**.
 

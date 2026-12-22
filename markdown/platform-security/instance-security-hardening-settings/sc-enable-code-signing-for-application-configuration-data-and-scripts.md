@@ -1,5 +1,5 @@
 ---
-title: Enable Code Signing for application configuration data and scripts \[Removed in Security Center 1.3\]
+title: Enable Code Signing for application configuration data and scripts
 description: Manage Code Signing for application configuration data and scripts on your instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enable-code-signing-for-application-configuration-data-and-scripts.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Malicious code, Hardening settings, Platform Security]
 ---
 
-# Enable Code Signing for application configuration data and scripts \[Removed in Security Center 1.3\]
+# Enable Code Signing for application configuration data and scripts
 
 Manage Code Signing for application configuration data and scripts on your instance.
 
@@ -20,7 +20,7 @@ Code Signing can help improve security by validating sensitive application confi
 
 Enable Code Signing on your instance by following the steps in [Configuring Code Signing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/config-code-signing.md). This results in the **com.snc.kmf.signature.validation.flag** system property being set to true.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It’s non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

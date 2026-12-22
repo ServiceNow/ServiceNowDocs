@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Vault Suite, install vault, vault plugins, Admin Home, product hub]
 breadcrumb: [Configuring ServiceNow Vault, ServiceNow Vault]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Install Vault Suite

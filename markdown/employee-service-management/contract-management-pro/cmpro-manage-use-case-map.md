@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Update use case mappings, Modify use case mappings, Edit use case mappings, Delete use case mappings, Deactivate use case mappings]
 breadcrumb: [Manage AI skills, Manage, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Manage use case mappings for ServiceNow Otto for Contract Management Pro

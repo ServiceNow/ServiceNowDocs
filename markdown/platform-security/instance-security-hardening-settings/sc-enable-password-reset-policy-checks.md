@@ -22,7 +22,7 @@ Ensure that the **glide.enable.password\_policy** system property exists in the 
 
 **Important:** The **glide.enable.password\_policy** does not apply when an administrator changes a password or adds a user through script.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

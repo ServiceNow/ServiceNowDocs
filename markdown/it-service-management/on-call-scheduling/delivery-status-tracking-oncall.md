@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-19"
 reading_time_minutes: 3
 breadcrumb: [Escalations in On-Call Scheduling, Defining On-Call Scheduling escalation process, On-Call Scheduling, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Delivery status tracking for On-Call Scheduling notifications

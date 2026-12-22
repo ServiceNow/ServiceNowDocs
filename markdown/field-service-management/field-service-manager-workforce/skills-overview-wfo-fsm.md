@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Coaching, Workforce Optimization, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Skills Overview in Workforce Optimization for Field Service
@@ -222,15 +226,15 @@ You can access Skills Overview from Manager Workspace using the Teams or Shift S
 
 2.  Access Skills Overview from either the Teams application or the Shift Scheduling application.
 
-<table id="choicetable_a5f_ty2_hwb"><thead><tr><th align="left" id="d149546e496">
+<table id="choicetable_a5f_ty2_hwb"><thead><tr><th align="left" id="d154541e500">
 
 Application
 
-</th><th align="left" id="d149546e499">
+</th><th align="left" id="d154541e503">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d149546e505">
+</th></tr></thead><tbody><tr><td id="d154541e509">
 
 **Teams**
 
@@ -242,7 +246,7 @@ Actions
 4.  Select a skill from the Skill list.
 
 
-</td></tr><tr><td id="d149546e544">
+</td></tr><tr><td id="d154541e548">
 
 **Shift Scheduling**
 

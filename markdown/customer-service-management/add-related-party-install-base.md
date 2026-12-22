@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using customer access management, Customer management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add related parties to an install base item
@@ -22,7 +24,7 @@ Role required: admin and sn\_customerservice\_manager
 
 An install base-related party is a list of contacts, consumers, contributors, service organization members, accounts, or service organizations. You add a related party to enable access to another party that isn't the owner of the install base. Related parties associated with an install base can access it and its related entities, including installed products, sold products, and associated cases.
 
-**Note:** You can enable additional contacts by using the **Restrict Contact Access** field. For details, see [Restrict contact access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/manage-account-access-cam.md).
+**Note:** You can enable additional contacts by using the **Restrict Contact Access** field. For details, see [Restrict contact access with Manage Account Access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/manage-account-access-cam.md).
 
 ## Procedure
 

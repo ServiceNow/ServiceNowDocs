@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Defaults required for FX Currency use, Configure, Currency administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Update a Currency Instance record
@@ -24,15 +26,15 @@ Role required: currency\_instance\_admin, with ACL access to the FX Currency fie
 
 1.  Access the Currency Instance record using one of the following methods.
 
-<table id="choicetable_wfb_pcw_5jb"><thead><tr><th align="left" id="d69168e75">
+<table id="choicetable_wfb_pcw_5jb"><thead><tr><th align="left" id="d69837e77">
 
 Access method
 
-</th><th align="left" id="d69168e78">
+</th><th align="left" id="d69837e80">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d69168e84">
+</th></tr></thead><tbody><tr><td id="d69837e86">
 
 **Direct access from an FX Currency field**
 
@@ -40,7 +42,7 @@ Description
 
 Select the edit icon \(\[Omitted image "currency-edit.png"\] Alt text: Edit icon\) that appears next to the FX Currency field in a transaction record.
 
-</td></tr><tr><td id="d69168e103">
+</td></tr><tr><td id="d69837e105">
 
 **From the navigator bar**
 

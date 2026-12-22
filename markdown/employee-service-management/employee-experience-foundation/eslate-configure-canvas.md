@@ -7,7 +7,7 @@ release: brazil
 product: Employee Experience Foundation
 classification: employee-experience-foundation
 topic_type: task
-last_updated: "2026-04-24"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 keywords: [default canvas, canvas dashboard, widget layout, preview experience]
 breadcrumb: [Personalized canvas, Working with EmployeeWorks capabilities, Configure, ServiceNow EmployeeWorks Web App, EmployeeWorks, Employee Service Management]
@@ -28,6 +28,8 @@ Role required: admin.
 ## About this task
 
 The default canvas dashboard is the starting layout that employees see on their canvas page. Employees can personalize their canvas after they land on it.
+
+**Note:** Microsites for EmployeeWorks support content creation in dark theme. To switch, select your profile avatar at the bottom left of the page, then turn on the Dark theme toggle.
 
 ## Procedure
 

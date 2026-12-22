@@ -1,6 +1,6 @@
 ---
-title: Add CIs to application services using connection rules
-description: Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Create rules that add CIs to multiple application services.
+title: Add CIs to service instances using connection rules
+description: Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Create rules that add CIs to multiple service instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/add-cis-connection-rules-multiple.html
 release: brazil
@@ -9,12 +9,14 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Map multiple application services suggested by classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map multiple service instances suggested by classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Add CIs to application services using connection rules
+# Add CIs to service instances using connection rules
 
-Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Create rules that add CIs to multiple application services.
+Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Create rules that add CIs to multiple service instances.
 
 ## Before you begin
 
@@ -83,10 +85,10 @@ In addition to connection rules that add CIs to multiple services, you can [crea
 
 Verify that Service Mapping added CIs as expected by performing the following steps:
 
-1.  After the scheduled jobs rediscover the application services, open the maps of the application services where you expected Service Mapping to add CIs.
+1.  After the scheduled jobs rediscover the service instances, open the maps of the service instances where you expected Service Mapping to add CIs.
 2.  Check that CIs are added correctly based on the connection rules.
 
-**Parent Topic:**[Map multiple application services suggested by classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/map-business-services-in-bulk.md)
+**Parent Topic:**[Map multiple service instances suggested by classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/map-business-services-in-bulk.md)
 
 **Related topics**  
 

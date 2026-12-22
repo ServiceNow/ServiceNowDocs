@@ -8,7 +8,9 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [components installed for agentic contact center for insurance, CSR insurance business agent, CSR insurance personal agent, sn\_ins\_csr.business\_agent, sn\_ins\_csr.personal\_agent, sn\_ins\_csr]
-breadcrumb: [Reference, Agentic Contact Center for Insurance, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Agentic Contact Center for Insurance, Insurance, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Agentic Contact Center for Insurance

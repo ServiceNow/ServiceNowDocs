@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [installing Now Assist, AI features, AI products, updating Now Assist, solutions, Now Assist, GenAI, generative AI, configure Now Assist]
 breadcrumb: [Analyze potential impact agentic workflow, AI in Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assess a change request with the Analyze potential impact workflow
@@ -24,6 +26,10 @@ Using the Analyze potential impact agentic workflow requires the installation of
 -   Service Mapping Plus version 1.16.3.
 -   ServiceNow Otto for IT Operations Management \(ITOM\) version 2.3.0.
 -   ServiceNow Otto for IT Service Management \(ITSM\) version 11.1.3.
+
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
+
+You must activate the agent in AI Agent Studio. When you upgrade, existing installations keep their activation state.
 
 Role required: sn\_change\_write
 
@@ -41,15 +47,15 @@ The agent verifies the prerequisites at the beginning of the agentic workflow. I
 
 1.  Either initiate the Analyze potential impact agentic workflow using a change request number or from an open change request.
 
-<table id="choicetable_rkr_bbt_3gc"><thead><tr><th align="left" id="d340624e154">
+<table id="choicetable_rkr_bbt_3gc"><thead><tr><th align="left" id="d350512e165">
 
 Situation
 
-</th><th align="left" id="d340624e157">
+</th><th align="left" id="d350512e168">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d340624e163">
+</th></tr></thead><tbody><tr><td id="d350512e174">
 
 **Change request number is known**
 
@@ -60,7 +66,7 @@ Steps
 3.  When prompted, enter the change request number.
 
 
-</td></tr><tr><td id="d340624e195">
+</td></tr><tr><td id="d350512e206">
 
 **Open change request**
 

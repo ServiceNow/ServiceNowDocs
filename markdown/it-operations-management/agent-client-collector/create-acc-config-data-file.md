@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [ACC deployment - servers, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an Agent Client Collector configuration data file
@@ -36,15 +38,15 @@ Domain separation is supported in the Agent Client Collector configuration data 
 
 3.  Add or remove an attachment.
 
-<table id="choicetable_v1p_3mr_3zb"><thead><tr><th align="left" id="d751412e118">
+<table id="choicetable_v1p_3mr_3zb"><thead><tr><th align="left" id="d775396e120">
 
 Action
 
-</th><th align="left" id="d751412e121">
+</th><th align="left" id="d775396e123">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d751412e127">
+</th></tr></thead><tbody><tr><td id="d775396e129">
 
 **Add a file**
 
@@ -58,7 +60,7 @@ The Attachments dialog box opens.
 3.  Close the Attachments dialog box.
 
 
-</td></tr><tr><td id="d751412e161">
+</td></tr><tr><td id="d775396e163">
 
 **Delete a file**
 

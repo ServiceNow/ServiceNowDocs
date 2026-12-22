@@ -10,6 +10,9 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Advanced Work Assignment, Manage people and work, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Properties for Advanced Work Assignment
@@ -68,6 +71,19 @@ Enable/disable execution of subflows**glide.awa.enable\_routing\_subflow**
 
 Enables/disables the execution of subflows defined on the AWA queues when work items are routed.-   **Type**: true \| false
 -   Default value: false
+
+</td></tr><tr><td>
+
+**glide.awa.work\_item.notifications.enabled**
+
+</td><td>
+
+If enabled, agents will see the Inbox Workspace Notifications preference in their Inbox settings. From the Inbox Workspace Notifications, agents can configure whether a workspace notification is sent when a new work item arrives in their Inbox.
+
+ This property must be created by an admin and you must have the awa\_agent role to have read access to the property. See [Add a system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md) for more information.
+
+ -   **Type**: true \| false
+-   Default value: true
 
 </td></tr><tr><td>
 

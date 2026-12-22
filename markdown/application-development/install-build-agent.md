@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/install-build-agent.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-04"
-reading_time_minutes: 2
+last_updated: "2026-12-07"
+reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Install Build Agent
@@ -17,7 +19,7 @@ For the Premium version of Build Agent, install the ServiceNow Otto for Creator 
 
 ## Before you begin
 
-The Premium version of Build Agent is part of ServiceNow Otto for Creator, and is a ServiceNow AI Platform® feature that's activated by default when ServiceNow Otto for Creator is installed. You don't need an entitlement to start exploring Build Agent.
+The Premium version of Build Agent is part of ServiceNow Otto for Creator, and is a ServiceNow AI Platform® feature that's turned off by default when ServiceNow Otto for Creator is installed. You don't need an entitlement to start exploring Build Agent.
 
 -   Review the [ServiceNow Otto for Creator](https://store.servicenow.com/sn_appstore_store.do#!/store/application/8178fec0ce0431105a7c9305875b2dca) application listing in the ServiceNow Store for information on dependencies, licensing or subscription requirements, and release compatibility.
 -   You can use Build Agent on a Personal Developer Instance \(PDI\) or in Developer Sandboxes. For more information, see [Accessing Build Agent in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/access-build-agent.md).
@@ -42,7 +44,9 @@ Role required: admin
 
 ## About this task
 
-Build Agent is enabled by default to create apps with AI, for example in ServiceNow Studio. To use other ServiceNow Otto products, such as the app generation skill, disable Build Agent. For example, using the setting in your ServiceNow Studio preferences.
+The Build Agent and Build Agent Preprocessor skills are turned off by default after you install ServiceNow Otto for Creator. An admin must turn on both skills in AI Admin Hub before anyone can use Build Agent. When the skill is off, Build Agent displays a message that it's turned off, and you can't enter prompts. If the skills are on before you upgrade to the Brazil Patch 4 release, they stay on after the upgrade.
+
+**Note:** Unlike Build Agent Premium, Build Agent \(Trial\) is automatically enabled by default.
 
 **Note:** The trial app was formerly called "Build Agent" and has been renamed to "Build Agent \(Trial\)."
 
@@ -62,17 +66,19 @@ For instructions on installing ServiceNow products from the ServiceNow Store, se
 
 4.  Select **Install**.
 
-5.  Enable the Build Agent skill:
+5.  Turn on the Build Agent and Build Agent Preprocessor skills:
 
-    1.  Navigate to **All** &gt; **AI Admin Hub****Skills**.
+    1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Skills**.
 
-    2.  Select the **Creator** tab.
+    2.  Select the workflow that contains the skills.
 
-        \[Omitted image "build-agent-enable.png"\] Alt text: Build Agent is listed as Now Assist for Creator skills.
+    3.  On the feature card for each skill, select **View details**, and then select **Activate Skill**.
 
-    3.  Select **Turn on** to enable the skill.
+    4.  Define access by adding the required user roles, choose where to display the skill, and then select **Activate**.
 
-    The skill is enabled for all users.
+        For more information, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md).
+
+    The skills are active.
 
 
 **Parent Topic:**[Build Agent configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configure-build-agent.md)

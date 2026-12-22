@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-09"
 reading_time_minutes: 2
 breadcrumb: [Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Data Catalog Analytics

@@ -1,6 +1,6 @@
 ---
 title: Digital End-User Experience and Service Observability UI experience on investigate tab
-description: Based on the Configuration Item \(CI\) selected in the Investigate tab, the user criteria and rules defined in the Investigate CI Experience Rules \(sn\_sow\_investigate\_ci\_ux\_rule\) table, the Investigate tab displays the CI metrics in different UI experience dashboard for the different CI classes.
+description: Based on the configuration item \(CI\) selected in the Investigate tab, the user criteria and rules defined in the Investigate CI Experience Rules \(sn\_sow\_investigate\_ci\_ux\_rule\) table, the Investigate tab displays the CI metrics in different UI experience dashboards for the different CI classes.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/dex-so-metric-views-investigate-tab.html
 release: brazil
@@ -10,19 +10,21 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Features of the Investigation tab, Incident Management in Service Operations Workspace reference, Incident Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Digital End-User Experience and Service Observability UI experience on investigate tab
 
-Based on the Configuration Item \(CI\) selected in the **Investigate** tab, the user criteria and rules defined in the **Investigate CI Experience Rules** \(**sn\_sow\_investigate\_ci\_ux\_rule**\) table, the Investigate tab displays the CI metrics in different UI experience dashboard for the different CI classes.
+Based on the configuration item \(CI\) selected in the **Investigate** tab, the user criteria and rules defined in the **Investigate CI Experience Rules** \(**sn\_sow\_investigate\_ci\_ux\_rule**\) table, the Investigate tab displays the CI metrics in different UI experience dashboards for the different CI classes.
 
-The following UI experiences dashboard are supported on the Investigate tab:
+The following UI experience dashboards are supported on the Investigate tab:
 
--   Default view: The CI metrics are display in default dashboard view on the tab.
+-   Default view: The CI metrics are displayed in default dashboard view on the tab.
 -   Digital End-User Experience \(DEX\) view: The CI metrics are displayed in DEX dashboard view on the tab.
 -   Service Observability \(SO\) view: The CI metrics are displayed in SO dashboard view on the tab. For more information, see [View overall service health](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/view-overall-service-health.md).
 
-You can navigate to the Investigate **CI Experience Rules** \(**sn\_sow\_investigate\_ci\_ux\_rule**\) table to configure user criteria, CI conditions, and rule order. You may also choose to match CI extensions, including subclasses. These configurations determine which UI experience view appears on the investigate tab when a specific CI class is selected.
+You can navigate to the Investigate **CI Experience Rules** \(**sn\_sow\_investigate\_ci\_ux\_rule**\) table to configure user criteria, CI conditions, and rule order. You can also match CI extensions, including subclasses. These configurations determine which UI experience view appears on the investigate tab when a specific CI class is selected.
 
 You can select the CI from the list of affected CIs or caller CIs associated with the incident record. The caller CIs are the CIs that are assigned to the caller.
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-03"
 reading_time_minutes: 7
 breadcrumb: [Playbooks in Next Experience for Demand Management, Manage demands, Use, Next Experience for Demand Management in Portfolio Planning, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize and create playbooks
@@ -100,7 +102,7 @@ This overview task covers the configuration of a demand process-specific playboo
 
 8.  If you override activities or actions, add the overrides to the Demand playbook experience.
 
-    Overrides that you add to another experience aren't available when the playbook runs in Next Experience for Demand Management. For more information, see [Designing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-experience-admins.md).
+    Overrides that you add to another experience aren't available when the playbook runs in Next Experience for Demand Management. For more information, see [Customizing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-experience-admins.md).
 
 9.  Select **Test** to test your playbook on the selected demand record and select `Demand playbook experience` as the Playbook preview.
 
@@ -118,9 +120,9 @@ The playbook runs for demands that match its trigger. Users see it on the **Play
 **Related topics**  
 
 
-[Building Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/building-a-process.md)
+[Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/building-a-process.md)
 
-[Designing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-experience-admins.md)
+[Customizing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-experience-admins.md)
 
 [Playbooks in Next Experience for Demand Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/portfolio-planning/playbooks-in-demand-workspace-ppw.md)
 

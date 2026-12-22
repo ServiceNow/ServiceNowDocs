@@ -8,8 +8,10 @@ product: Workforce Optimization for Field Service
 classification: workforce-optimization-for-field-service
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring Field Service Crew Operations
@@ -45,6 +47,14 @@ Auto-assignment of tasks in dynamic scheduling is enabled for work order tasks t
 -   A constraint helps prevent unassigning the task when it requires a crew.
 -   The auto-assigment feature helps prevent assigning tasks to the agents who are part of a crew at the same time for which the task is set to be scheduled.
 
+## Schedule Optimization for planned crews
+
+Use Schedule Optimization to assign tasks to planned crews based on crew schedules and locations.
+
+A planned crew is a crew that you've already created in Field Service Management, with assigned members, a schedule, and a location. Schedule Optimization assigns tasks only to planned crews.
+
+Schedule Optimization doesn't support ad hoc task-specific crews, which you create for a single task. To use Schedule Optimization with planned crews, activate the Field Service Crew Operations plugin and create crews with a location and schedule. The optimization engine uses the crew schedule and location to match tasks to available crews by time and geography.
+
 ## Configuration overview
 
 The steps for configuring Field Service Crew Operations are:
@@ -65,7 +75,7 @@ The steps for configuring Field Service Crew Operations are:
 
     Designate skills as equipment-related skills so that when a task that requires equipment skills is assigned, the correct equipment skills can be selected.
 
-5.  [Create ad hoc task-specific crews](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/create-adhoc-crew.md)
+5.  [Create task-specific crews](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/create-adhoc-crew.md)
 
     Create an ad-hoc task-specific crew for a task if existing crews aren’t available to work on the task or the task requires specific skills.
 

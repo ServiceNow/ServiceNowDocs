@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [guided setup, dex setup, get started with dex, install dex plugins, configure dex plugins]
 breadcrumb: [Before you begin, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DEX guided setup

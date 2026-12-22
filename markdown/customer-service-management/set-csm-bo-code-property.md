@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-09"
 reading_time_minutes: 1
-breadcrumb: [Import business organizations with guided setup, Create a business organization, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Import business organizations with guided setup, Create a business organization, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set the business organization code property

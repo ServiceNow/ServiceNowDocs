@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/ai-capabilities-sales-crm.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 7
+last_updated: "2026-12-10"
+reading_time_minutes: 9
 breadcrumb: [Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # AI capabilities in Sales CRM
@@ -21,8 +23,10 @@ ServiceNow AI Platform and the following ServiceNow Otto plugins together provid
 -   ServiceNow Otto for Sales Automation \(sn\_som\_gen\_ai\)
 -   ServiceNow Otto for Configure, Price, Quote \(CPQ\) \(sn\_som\_gen\_ai\_cpq\)
 -   ServiceNow Otto for Order Management \(sn\_som\_gen\_ai\_om\)
+-   ServiceNow Otto for Product Catalog Management \(com.sn\_prd\_pm\_ai\)
+-   ServiceNow Otto for Advanced Approval Management \(sn\_adv\_apr\_mgt\_ai\)
 
-These plugins are included in the existing Sales CRM products, bringing AI-powered automation through three licensing tiers each reflecting a different level of automation maturity:
+These plugins are included in the existing Sales CRM products, bringing AI-powered automation through three licensing tiers, each reflecting a different level of automation maturity:
 
 -   Foundation: Default AI assistance for simple sales processes.
 -   Advanced: Agentic workflows and multi-step automation.
@@ -34,21 +38,144 @@ Each ServiceNow Otto plugin packages the individual AI plugins and required depe
 
 ## ServiceNow Otto for Sales Automation benefits
 
-|Benefit|Feature|Store plugin|Used with|
-|-------|-------|------------|---------|
-|Manage the lead life cycle using an agentic workflow.|[Nurturing leads using agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/help-nurture-new-leads-agentic-workflow.md)|Sales Development AI Agents \(com.sn\_sd\_ai\_agents\)|Lead Management|
-|Retrieve, update, create, and delete opportunity records and related CRM data from ServiceNow Otto and an MCP client using natural language.|[CRM conversational query](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/manage-opportunity-records.md)|Opportunity Management AI Features \(com.sn\_opty\_mgmt\_ai\)|Opportunity Management|
-|Get an immediate view of key details, customer needs, recent activity, and risks about an opportunity without reviewing multiple records.|[Summarize opportunities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/now-assist-som-summarize-opportunity.md)|Opportunity Management AI Features \(com.sn\_opty\_mgmt\_ai\)|Opportunity Management|
-|Score opportunities, surface risk signals, and deliver qualitative insights that help sellers and leaders make faster, more confident decisions using machine learning.|[View opportunity scores and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/view-opty-scores-insights.md)|Opportunity Management ML \(sn\_opty\_mgmt\_ml\)|Opportunity Management|
-|Associate sales emails with CRM records using AI-powered workflow.|[AI sales activity association](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-ai-sales-activity-association.md)|AI sales activity association \(com.sn\_act\_assoc\_agent\)|Activity Management|
+<table><thead><tr><th>
 
-## ServiceNow Otto for CPQ
+Benefit
+
+</th><th>
+
+Feature
+
+</th><th>
+
+Store plugin
+
+</th><th>
+
+Used with
+
+</th></tr></thead><tbody><tr><td>
+
+Manage the lead life cycle using an agentic workflow.
+
+</td><td>
+
+[Nurturing leads using agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/help-nurture-new-leads-agentic-workflow.md)
+
+</td><td>
+
+Sales Development AI Agents \(com.sn\_sd\_ai\_agents\)
+
+</td><td>
+
+Lead Management
+
+</td></tr><tr><td>
+
+Retrieve, update, create, and delete opportunity records and related CRM data from ServiceNow Otto and an MCP client using natural language.
+
+</td><td>
+
+[CRM conversational query](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/manage-opportunity-records.md)
+
+</td><td>
+
+Opportunity Management AI Features \(com.sn\_opty\_mgmt\_ai\)
+
+</td><td>
+
+Opportunity Management
+
+</td></tr><tr><td>
+
+Get an immediate view of key details, customer needs, recent activity, and risks about an opportunity without reviewing multiple records.
+
+</td><td>
+
+[Summarize opportunities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/now-assist-som-summarize-opportunity.md)
+
+</td><td>
+
+Opportunity Management AI Features \(com.sn\_opty\_mgmt\_ai\)
+
+</td><td>
+
+Opportunity Management
+
+</td></tr><tr><td>
+
+Score opportunities, surface risk signals, and deliver qualitative insights that help sellers and leaders make faster, more confident decisions using machine learning.
+
+</td><td>
+
+[View opportunity scores and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/view-opty-scores-insights.md)
+
+</td><td>
+
+Opportunity Management ML \(sn\_opty\_mgmt\_ml\)
+
+</td><td>
+
+Opportunity Management
+
+</td></tr><tr><td>
+
+Associate sales emails with CRM records using AI-powered workflow.
+
+</td><td>
+
+[AI sales activity association](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-ai-sales-activity-association.md)
+
+</td><td>
+
+AI sales activity association \(com.sn\_act\_assoc\_agent\)
+
+</td><td>
+
+Activity Management
+
+</td></tr><tr><td>
+
+Create, update, and submit deal registrations, and manage their products, using natural language.
+
+</td><td>
+
+[Register a deal using conversationally using AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/register-deal-using-agentic-ai.md)
+
+</td><td>
+
+ServiceNow Otto for Sales Automation \(sn\_som\_gen\_ai
+
+\)
+
+</td><td>
+
+Partner Relationship Management
+
+</td></tr><tr><td>
+
+Prepare for an upcoming customer meeting with a briefing that includes details such as attendees, recent opportunity changes, customer priorities, risks, and talking points.
+
+</td><td>
+
+[Prepare for a meeting using AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/prepare-for-customer-meeting-ai-agent.md)
+
+</td><td>
+
+Opportunity Management AI Features\(sn\_opty\_mgmt\_ai\)
+
+</td><td>
+
+Opportunity Management
+
+</td></tr></tbody>
+</table>## ServiceNow Otto for CPQ
 
 |Benefit|Feature|Store plugin|Used with|
 |-------|-------|------------|---------|
 |Generate a consolidated report of a quote record to quickly understand the quote without manually reviewing multiple fields, line items, or related records.|[Summarize a quote using quote summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/summarize-quote.md)|Summarization for Quote Management \(com.sn\_qut\_sum\_skill\)|Quote Experience|
 |Automate and streamline the sales quote creation and modification process by using AI to detect quote needs from triggers like opportunity stage changes and keywords.|[Manage quotes using the Quote AI Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/manage-quote-using-quote-ai-agent.md)|Summarization for Quote Management \(com.sn\_qut\_sum\_skill\)|Quote Experience|
-|Enable agents to submit quotes for approval and approvers to take action on approval requests directly from their MCP client, such as the Claude Desktop application.|[Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-advanced-approval-mgmt-ai.md)|Advanced Approval Management AI \(sn\_adv\_apr\_mgt\_ai\)|Advanced Approval Management|
+|Enable agents to submit quotes for approval and approvers to take action on approval requests directly from their MCP client, such as the Claude Desktop application.|[ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-advanced-approval-mgmt-ai.md)|ServiceNow Otto for Advanced Approval Management \(sn\_adv\_apr\_mgt\_ai\)|Advanced Approval Management|
 
 ## ServiceNow Otto for Order Management benefits
 
@@ -58,6 +185,15 @@ Each ServiceNow Otto plugin packages the individual AI plugins and required depe
 |Improve productivity of order agents by enabling them to update order and order line details in bulk.|[Manage order updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/bulk-update-order-lines-with-now-assist.md)|Assist Order Management AI Agent \(com.sn\_order\_cap\_aias\)|Order Management|
 |Enable B2B customers to request changes to orders via chat and voice options.|[Manage order operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-business-portal.md)|Manage Order Operations \(com.sn\_ord\_ops\_aias\)|Business Portal|
 |Enable B2B customers to dispute invoices using chat and voice options.|[Manage invoice operation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-business-portal.md)|Manage Invoice Operations \(com.sn\_inv\_ops\_aias\)|Business Portal|
+
+## ServiceNow Otto for Product Catalog Management benefits
+
+|Benefit|Feature|Store app|Used with|
+|-------|-------|---------|---------|
+|Enable catalog admins and managers to create a product offering and complete it with fields, characteristics, a category, images, and relationships conversationally.|[Create a product offering using the product offering AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-offering-product-catalog-agent.md)|ServiceNow Otto for Product Catalog Management \(com.sn\_prd\_pm\_ai\)|Product Catalog Management|
+|Enable catalog admins and managers to copy a product offering, create a new version, sync its configuration to ServiceNow CPQ, and move it to a new status, including publishing it in natural language.|[Manage product offerings using the product offering AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/publish-offering-product-catalog-agent.md)|ServiceNow Otto for Product Catalog Management \(com.sn\_prd\_pm\_ai\)|Product Catalog Management|
+|Create a configuration rule for a configurable product offering and deploy it conversationally.|[Create and deploy configuration rules conversationally](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-config-rule-product-catalog-agent.md)|ServiceNow Otto for Product Catalog Management \(com.sn\_prd\_pm\_ai\)|CPQ Configurator|
+|Create a configuration field, add it to a configurable product offering, and deploy it conversationally.|[Create and deploy configuration fields conversationally](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-config-field-product-catalog-agent.md)|ServiceNow Otto for Product Catalog Management \(com.sn\_prd\_pm\_ai\)|CPQ Configurator|
 
 **Important:**
 
@@ -89,4 +225,9 @@ This application requires data to be transferred from ServiceNow customers' indi
 ServiceNow collects and uses the inputs, outputs, and edits to outputs of this application to develop and improve ServiceNow technologies including ServiceNow models and AI products. Customers can opt out of future data collection at any time, as described in the [AI Opt-Out page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/opt-out-of-data-sharing-for-now-assist.md).
 
 For more information, see the [ServiceNow AI documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-products.md).
+
+**Related topics**  
+
+
+[Sales CRM AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/sales-crm-ai-agents-overview.md)
 

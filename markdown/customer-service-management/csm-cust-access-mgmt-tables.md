@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/csm-cust-access-mgmt-tables.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 4
+last_updated: "2026-12-10"
+reading_time_minutes: 5
 breadcrumb: [Configuring customer access management, User management, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer access management tables and plugins
@@ -30,6 +32,21 @@ Tables
 
 </th></tr></thead><tbody><tr><td>
 
+CRM Base Entities \[com.snc.cs\_base\]
+
+</td><td>
+
+Provides the base customer data tables, such as accounts, contacts, consumers, and households.
+
+</td><td>
+
+-   Account Access
+
+\[sn\_csm\_account\_access\]
+
+
+</td></tr><tr><td>
+
 Case Management Core \[com.sn\_customerservice\]
 
 </td><td>
@@ -38,13 +55,17 @@ Enables customers to provide service and support to external customers by using 
 
 </td><td>
 
--   Account Access
+-   Account Team Member
 
-\[sn\_csm\_account\_access\]
+\[sn\_customerservice\_team\_member\]
 
 -   Case
 
 \[sn\_customerservice\_case\]​
+
+-   Contact Relationship
+
+\[sn\_customerservice\_contact\_relationship\]
 
 -   Related Party
 
@@ -53,6 +74,14 @@ Enables customers to provide service and support to external customers by using 
 -   Related Party Configuration
 
 \[sn\_customerservice\_related\_party\_configuration\]​
+
+-   Responsibility Access Configuration
+
+\[sn\_customerservice\_responsibility\_access\_config\]
+
+-   Responsibility Definition
+
+\[sn\_customerservice\_responsibility\_def\]
 
 
 </td></tr><tr><td>
@@ -77,6 +106,33 @@ Enables customers to capture the current state of a customer's install base and 
 
 \[sn\_install\_base\_related\_party\]
 
+
+</td></tr><tr><td>
+
+Billing Account Core \[com.snc.billing\_account\]
+
+</td><td>
+
+Provides billing accounts and their related parties.
+
+</td><td>
+
+-   Billing Account Related Party
+
+\[sn\_billing\_account\_related\_party\]
+
+
+</td></tr><tr><td>
+
+CSM Query Rules \[com.snc.csm\_query\_rules\]
+
+</td><td>
+
+Provides the **sn\_cs\_queryrules.use\_query\_rules** property and the query rules that filter customer data for the logged-in user. For more information, see [CSM Query Rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-query-rules.md).
+
+</td><td>
+
+None
 
 </td></tr></tbody>
 </table><table id="table_hsx_ctg_nrb"><thead><tr><th>
@@ -103,7 +159,7 @@ Account\[customer\_account\]
 
 Restrict Contact AccessAccess that is restricted to entities due to their associated contacts.
 
- If the value of the field is **False**, the contacts that are associated with the account can read the sold products and install bases that are associated with the account.
+ If the value of the field is **False**, account contacts can read the associated sold products and install bases.
 
  If the value of the field is **True**, the contacts that are associated with the accounts don’t get access to the sold products and install bases, unless they're added as a contact on the record or as a related party. The following contacts get access to the sold products and install bases:
 
@@ -118,7 +174,6 @@ Responsibility Definition\[sn\_customerservice\_responsibility\_def\]
 </td><td>
 
 -   Name
--   Applicable to
 -   Type
 -   Unique
 
@@ -178,7 +233,7 @@ Type\[sn\_customerservice\_related\_party\_configuration\]
 
 Responsibility\[sn\_customerservice\_responsibility\_def\]
 
- Access level that the user has on the sold product and associated entities.
+ Reference to the responsibility definition that the user has on the sold product.
 
 </td></tr><tr><td>
 
@@ -230,7 +285,7 @@ Type\[sn\_customerservice\_related\_party\_configuration\]
 
 Responsibility\[sn\_customerservice\_responsibility\_def\]
 
- Access level that the contact has on the sold product and associated entities.
+ Reference to the responsibility definition that the contact has on the sold product.
 
 </td></tr><tr><td rowspan="2">
 
@@ -250,7 +305,7 @@ Type\[sn\_customerservice\_related\_party\_configuration\]
 
 Responsibility\[sn\_customerservice\_responsibility\_def\]
 
- Access level that the consumer has on the sold product and associated entities.
+ Reference to the responsibility definition that the consumer has on the sold product.
 
 </td></tr><tr><td rowspan="2">
 
@@ -284,7 +339,7 @@ Install Base Itemsn\_install\_base\_item
 
 Responsibility\[sn\_customerservice\_responsibility\_def\]
 
- Access level to install the base and related information.
+ Reference to the responsibility definition that the party has on the install base.
 
 </td></tr><tr><td>
 

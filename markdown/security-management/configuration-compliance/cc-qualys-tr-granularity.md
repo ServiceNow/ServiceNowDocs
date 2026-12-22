@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Qualys, Integrate, Configuration Compliance, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure Qualys Test Result Granularity
@@ -18,9 +22,7 @@ Configure the Qualys test result granularity to ensure the system imports result
 
 ## Before you begin
 
-Role required:
-
--   sn\_vulc.admin
+Roles required: sn\_vul\_cmn.configure\_granularity, and sn\_vul\_cmn.read to open the form
 
 ## Procedure
 

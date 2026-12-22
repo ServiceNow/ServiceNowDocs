@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Third-Party paper contract request, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Modify supporting documents in the contract request
@@ -28,15 +30,15 @@ Role required: sn\_cm\_core.contract\_fulfiller
 
 3.  Modify the supporting documents.
 
-<table id="choicetable_phr_kxb_gzb"><thead><tr><th align="left" id="d698347e69">
+<table id="choicetable_phr_kxb_gzb"><thead><tr><th align="left" id="d713779e71">
 
 Action
 
-</th><th align="left" id="d698347e72">
+</th><th align="left" id="d713779e74">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d698347e78">
+</th></tr></thead><tbody><tr><td id="d713779e80">
 
 **Add supporting documents**
 
@@ -44,7 +46,7 @@ Steps
 
 [Add supporting documents to the contract request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-ss-add-suprt-doc.md)
 
-</td></tr><tr><td id="d698347e99">
+</td></tr><tr><td id="d713779e101">
 
 **Reclassify supporting documents**
 
@@ -52,7 +54,7 @@ Steps
 
 [Reclassify supporting documents in the contract request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-nss-reclassify-supdoc.md)
 
-</td></tr><tr><td id="d698347e113">
+</td></tr><tr><td id="d713779e115">
 
 **Remove the supporting document**
 

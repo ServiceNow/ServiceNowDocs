@@ -1,6 +1,6 @@
 ---
 title: Service catalog workflows
-description: Two service catalog workflows are provided in the base system. Use the Graphical Workflow Editor to modify the default workflows or to create additional service catalog workflows. Service catalog workflows support domain separation.
+description: Modify the two default service catalog workflows or create more in the Graphical Workflow Editor. Workflows support domain separation.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/c\_ServiceCatalogWorkflowDefinition.html
 release: brazil
@@ -8,18 +8,20 @@ product: Request Management
 classification: request-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service catalog workflows
 
-Two service catalog workflows are provided in the base system. Use the Graphical Workflow Editor to modify the default workflows or to create additional service catalog workflows. Service catalog workflows support domain separation.
+Modify the two default service catalog workflows or create more in the Graphical Workflow Editor. Workflows support domain separation.
 
 ## Default service catalog workflows
 
--   **Service Catalog Request**: a simple workflow that fulfills a simple order.
--   **Service Catalog Item Request**: a more complex workflow that fulfills a more complex order.
+-   Service Catalog Request: a simple workflow that fulfills a simple order.
+-   Service Catalog Item Request: a more complex workflow that fulfills a more complex order.
 
 \[Omitted image "image.SCWorkflow1"\] Alt text: Service Catalog Request workflow
 
@@ -47,7 +49,7 @@ When using service catalog workflows with domain separation, ensure your catalog
 -   **[Create a catalog workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/t_CreateANewServiceCatalogWorkflow.md)**  
 Create service catalog workflows when the default workflows are not appropriate for a fulfillment process.
 -   **[Add an activity to a catalog workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/t_AddActiviToServiceCataWorkflow.md)**  
-You can add activities to a workflow to perform tasks such as running a script, sending notifications, or requesting approvals. Activities can succeed or fail, which can result in actions performed by other activities.
+Add activities to a workflow to run scripts, send notifications, or request approvals. Activity results can trigger actions in other activities.
 -   **[Publish a catalog workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/t_PublishAServiceCatalogWorkflow.md)**  
 Publish the catalog workflow to make it available for use in the system.
 

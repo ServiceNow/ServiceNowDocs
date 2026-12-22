@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Relate risks to each other
@@ -28,7 +30,7 @@ Role required: sn\_risk.manager or sn\_risk.admin
 
 3.  Perform one of the following actions.
 
-<table id="choicetable_aj1_ssb_4w"><tbody><tr><td id="d298309e79">
+<table id="choicetable_aj1_ssb_4w"><tbody><tr><td id="d301357e81">
 
 **To specify that the current risk is downstream of another risk**
 
@@ -36,7 +38,7 @@ Role required: sn\_risk.manager or sn\_risk.admin
 
 Click the **Add** button in the **Upstream Risks** related list.
 
-</td></tr><tr><td id="d298309e94">
+</td></tr><tr><td id="d301357e96">
 
 **To specify that the current risk is upstream of another risk**
 

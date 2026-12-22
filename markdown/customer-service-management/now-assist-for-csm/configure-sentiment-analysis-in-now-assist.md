@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Activate ServiceNow Otto Skills, Configure, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure sentiment analysis case
@@ -45,6 +47,8 @@ The Sentiment Reasoning field in the record provides details on which factors we
 -   Exact tone in the given inputs.
 -   Feedback in recent comment.
 -   Task priority.
+
+**Note:** Sentiment is generated only for cases that the scheduler job processes after the Sentiment Analysis Case skill is activated. Cases created before activation have no sentiment value until you run the historical update. You run the historical update through the scheduled job "UpdateSentimentHistoricalRecords," which ships inactive. Go to &gt; &gt; **All** &gt; **System Definition** &gt; **Scheduled Jobs**, open "UpdateSentimentHistoricalRecords" and set Active to true.
 
 ## Procedure
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Change Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Work on a change request in Service Operations Workspace
@@ -37,15 +39,15 @@ Role required: itil
 
 4.  Perform any of the following actions on the change record page.
 
-<table id="choicetable_hvj_ccg_vsb"><thead><tr><th align="left" id="d156098e120">
+<table id="choicetable_hvj_ccg_vsb"><thead><tr><th align="left" id="d315414e122">
 
 Option
 
-</th><th align="left" id="d156098e123">
+</th><th align="left" id="d315414e125">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d156098e129">
+</th></tr></thead><tbody><tr><td id="d315414e131">
 
 **Create change tasks for delegation**
 
@@ -53,7 +55,7 @@ Description
 
 In the **Overview** tab, select **Add Task**. For more information about creating a change task, see [Create a change task in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-change-task-sow.md).
 
-</td></tr><tr><td id="d156098e151">
+</td></tr><tr><td id="d315414e153">
 
 **Compose an email from the change**
 
@@ -61,7 +63,7 @@ In the **Overview** tab, select **Add Task**. For more information about creatin
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Compose Email**.
 
-</td></tr><tr><td id="d156098e168">
+</td></tr><tr><td id="d315414e170">
 
 **Create outage**
 
@@ -69,7 +71,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Create Outage**.
 
-</td></tr><tr><td id="d156098e185">
+</td></tr><tr><td id="d315414e187">
 
 **View dependencies**
 
@@ -77,7 +79,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 View the entities associated with the CI that can be impacted as a result of the change request.In the **Impact** section of the **Details** tab, select the Configuration item dependency view icon \( \[Omitted image "dependency-icon-r.png"\] Alt text: \) displayed in the **Configuration item**, **Service offering**, or **Service** field, as applicable. The unified dependency Configuration Management Database \(CMDB\) map is displayed in a new tab within the workspace view.
 
-</td></tr><tr><td id="d156098e227">
+</td></tr><tr><td id="d315414e229">
 
 **Refresh impacted services on a change request form**
 
@@ -85,7 +87,7 @@ View the entities associated with the CI that can be impacted as a result of the
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Refresh Impacted Services**. For information about refreshing impacted services, see [Refresh impacted services and CIs for Change](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/refresh-impacted-services-cis.md).
 
-</td></tr><tr><td id="d156098e251">
+</td></tr><tr><td id="d315414e253">
 
 **Cancel the change**
 
@@ -93,7 +95,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Cancel**.
 
-</td></tr><tr><td id="d156098e268">
+</td></tr><tr><td id="d315414e270">
 
 **Delete the change**
 
@@ -101,7 +103,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Delete**.
 
-</td></tr><tr><td id="d156098e287">
+</td></tr><tr><td id="d315414e289">
 
 **Copy the record page URL to easily access the record**
 
@@ -109,7 +111,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Copy URL**.
 
-</td></tr><tr><td id="d156098e304">
+</td></tr><tr><td id="d315414e306">
 
 **View the record information such as SLAs**
 
@@ -117,7 +119,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 From the contextual side panel, select the record Information icon \(\[Omitted image "record-info-icon.png"\] Alt text:\).
 
-</td></tr><tr><td id="d156098e318">
+</td></tr><tr><td id="d315414e320">
 
 **Attach a record that helps in quick resolution of the change**
 
@@ -127,7 +129,7 @@ From the contextual side panel, select the record Information icon \(\[Omitted i
 2.  Search for a resource and perform the required action, for example, link the change to an incident.
 
 
-</td></tr><tr><td id="d156098e342">
+</td></tr><tr><td id="d315414e344">
 
 **Collaborate using Microsoft Teams**
 
@@ -135,7 +137,7 @@ From the contextual side panel, select the record Information icon \(\[Omitted i
 
 From the contextual side panel, select the collaborate icon \(\[Omitted image "collaborate-sidebar.png"\] Alt text:\).
 
-</td></tr><tr><td id="d156098e359">
+</td></tr><tr><td id="d315414e361">
 
 **Add attachments**
 
@@ -143,7 +145,7 @@ From the contextual side panel, select the collaborate icon \(\[Omitted image "c
 
 From the contextual side panel, select the attachments icon \(\[Omitted image "attachment-icon.png"\] Alt text:\).**Note:** The added attachments are displayed in the activity stream in the **Compose** section.
 
-</td></tr><tr><td id="d156098e379">
+</td></tr><tr><td id="d315414e381">
 
 **Create templates for reuse**
 
@@ -151,7 +153,7 @@ From the contextual side panel, select the attachments icon \(\[Omitted image "a
 
 From the contextual side panel, select the templates icon \(\[Omitted image "template-icon.png"\] Alt text:\) and create a template or reuse an existing one.
 
-</td></tr><tr><td id="d156098e393">
+</td></tr><tr><td id="d315414e395">
 
 **Approve the change**
 
@@ -159,7 +161,7 @@ From the contextual side panel, select the templates icon \(\[Omitted image "tem
 
 Select the **Related records** tab, and then select **Approvers**.
 
-</td></tr><tr><td id="d156098e411">
+</td></tr><tr><td id="d315414e413">
 
 **Implement the change**
 
@@ -167,7 +169,7 @@ Select the **Related records** tab, and then select **Approvers**.
 
 Select  **Implement**  to put the change request into action. The change request state changes to  **Implement**. The workflow creates two change tasks: **Implement**  and  **Post-implementation testing**. Review the change tasks and assign them to a user or group, as appropriate.
 
-</td></tr><tr><td id="d156098e435">
+</td></tr><tr><td id="d315414e437">
 
 **Review a change request**
 
@@ -177,7 +179,7 @@ Select  **Review**  after reviewing the details on the change request.
 
  The change request is moved to the  **Review**  state. All open change tasks are set to  **Canceled**.
 
-</td></tr><tr><td id="d156098e460">
+</td></tr><tr><td id="d315414e462">
 
 **Close a change request**
 

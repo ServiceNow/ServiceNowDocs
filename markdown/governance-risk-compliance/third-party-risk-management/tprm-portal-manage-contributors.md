@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-06-03"
 reading_time_minutes: 2
 breadcrumb: [Third-party portal contact roles and permissions, Manage the third-party portal, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Manage questionnaire contributors and ownership
@@ -38,15 +40,15 @@ Only the current questionnaire owner can use the **Manage Contributors** and **R
 
 3.  Choose the action based on what you need to do.
 
-<table id="choicetable_contributor_actions"><thead><tr><th align="left" id="d210367e94">
+<table id="choicetable_contributor_actions"><thead><tr><th align="left" id="d213034e96">
 
 Goal
 
-</th><th align="left" id="d210367e97">
+</th><th align="left" id="d213034e99">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d210367e103">
+</th></tr></thead><tbody><tr><td id="d213034e105">
 
 **Add or remove contributors**
 
@@ -54,7 +56,7 @@ Steps
 
 In the right panel under **Contributors**, select **Manage**. In the **Manage contributors** dialog, select contacts to add or remove, then select **Save and close**. Use **Sectional access** to assign contacts to specific sections of the questionnaire only.
 
-</td></tr><tr><td id="d210367e130">
+</td></tr><tr><td id="d213034e132">
 
 **Transfer questionnaire ownership**
 

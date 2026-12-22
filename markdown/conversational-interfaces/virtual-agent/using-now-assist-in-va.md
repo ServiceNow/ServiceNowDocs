@@ -11,6 +11,9 @@ last_updated: "2026-03-12"
 reading_time_minutes: 9
 keywords: [Using, Now Assist, Virtual Agent, AI Search, enhanced chat, dynamic window, full-page experience, full page experience, standard chat, genius results, generative AI]
 breadcrumb: [Use, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Using ServiceNow Otto for Virtual Agent
@@ -77,7 +80,7 @@ The following tables outline feature differences between standard, enhanced, and
 |Guest user elevation|Yes|Yes|Limited|
 |View all topics/Show all options|Yes|Yes|Yes|
 |Virtual Agent Notifications|Yes|Yes|No|
-|Post-chat survey|Yes|Yes|No|
+|Post-chat survey|Yes|Yes|Yes|
 
 |Feature|Standard chat|Enhanced chat|Premium chat|
 |-------|-------------|-------------|------------|
@@ -228,6 +231,6 @@ Want to learn more? Visit these resources.
 -   For more information on turning on a chat display, see [Display your assistant on a portal, channel, or mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/display-assistant-portal-channel.md).
 -   For more information on ServiceNow Otto, see [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/platform-now-assist-landing.md).
 -   For more information on ServiceNow Otto for AI Search, see [ServiceNow Otto for AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/now-assist-ais.md).
--   For more information on language support, see [Multilingual service for Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/translation-for-now-assist.md).
+-   For more information on language support, see [Multilingual service for AI applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/translation-for-now-assist.md).
 -   For more information on ServiceNow Otto for Virtual Agent analytics, see [Analyzing assistants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/ai-engagement-analytics.md).
 

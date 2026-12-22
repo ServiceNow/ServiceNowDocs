@@ -24,7 +24,7 @@ LES can export the following log sources:
     -   **sys\_audit**: Record changes made to tables chosen to be audited
     -   **sys\_audit\_delete**: Snapshots produced when audited records are deleted
     -   **sys\_audit\_relation**: Changes to tracked reference fields on audited records
--   Workflow/Process logs: **sys\_flow\_log** records execution details and status of workflow processes
+-   Workflow/Process logs: **sys\_flow\_log** records execution details and status of workflow processes. You can export existing **sys\_flow\_log** records with **Export Historical Logs**, but new records aren't forwarded as they're generated.
 -   Security and authentication logs: **sys\_user\_login\_history** tracks user login attempts and authentication events
 -   Application node log files: Use the localhost log files to view application node errors. Your instance has multiple nodes and each node has multiple log files.
 

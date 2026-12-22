@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Recommended Actions for OTSM, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Apply Recommended Actions to your Operational Technology incidents
@@ -26,7 +28,7 @@ Role required: sn\_ot\_incident\_write
 
 You can use the Recommendations panel and AI search when viewing an OT incident record to view and select relevant actions related to your incident.
 
-For more information about Recommended Actions, see [Using the Recommended Actions application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-using-recommended-actions.md).
+For more information about Recommended Actions, see .
 
 ## Procedure
 

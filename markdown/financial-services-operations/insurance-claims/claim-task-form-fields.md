@@ -7,9 +7,11 @@ release: brazil
 product: Insurance Claims
 classification: insurance-claims
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
-breadcrumb: [Create an ad-hoc task on a claim, Use, Individual Life Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Create an ad-hoc task on a claim, Manage individual life claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Claim Task form fields

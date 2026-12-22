@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 6
 breadcrumb: [ServiceNow CPQ, Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Glossary
@@ -20,7 +22,7 @@ A list of terms used in ServiceNow CPQ
 
 -   **API \(Application Programming Interface\)**
 
-    A way for two or more computer programs to communicate with each other. In the context of ServiceNow CPQ, APIs are categorized into runtime APIs \(create, update and save configurations\) and admin APIs \(works with blueprints, fields, rules, configurable products, managed tables, and various automation tasks\).
+    An API \(Application Programming Interface\) is a way for software programs to talk to each other. In ServiceNow CPQ, there are two kinds. Runtime APIs work with configurations: they create, update, and save them. Admin APIs work with the setup that configurations are built from, such as blueprints, fields, rules, configurable products, managed tables, and automation tasks.
 
 -   **Bill of materials \(BOM\)**
 
@@ -124,7 +126,7 @@ A list of terms used in ServiceNow CPQ
 
 -   **Production environment**
 
-    A ServiceNow CPQ Production environment represents your live and active environment currently being utilized, and is the most sensitive. Best practices are to do any implementation work in your test/sandbox ServiceNow CPQ environment, test it, and then migrate the work to your production environment along with some final testing.
+    The ServiceNow CPQ Production environment is your live environment, the one that's in active use. Because it's live, it needs the most care. Best practice is to do any implementation work in your test \(sandbox\) environment first. Test the work there, then move it to Production and run a final round of testing.
 
 -   **Quote Calculator Plugin \(QCP\)**
 
@@ -136,7 +138,7 @@ A list of terms used in ServiceNow CPQ
 
 -   **Rule**
 
-    Comprising conditions and actions, and associated with a blueprint, rules are the powerhouse that provides the ability to hide/show content, deliver recommendations and messages, add products to a BOM, and more.
+    A rule is an "if this, then that" instruction attached to a blueprint, which is the template for a configurable product. Each rule has two parts. The conditions are what the rule checks, like "the customer selected Premium support." The actions are what happens when those conditions are met, such as hiding or showing content, displaying a recommendation or message, or adding a product to the BOM \(the bill of materials, or list of items in the configuration\).
 
 -   **Rule action**
 
@@ -176,7 +178,7 @@ A list of terms used in ServiceNow CPQ
 
 -   **Twinning**
 
-    The ability to automatically pull data from a Salesforce quote field into a ServiceNow CPQ field by creating a CPQ quote custom field using the format “&lt;fieldName&gt;LGK” in Salesforce, and a matching “&lt;fieldName&gt;” in ServiceNow CPQ.
+    Twinning automatically brings a value from a Salesforce quote field into a matching field in ServiceNow CPQ, so you don't have to enter it twice. To set it up, create two fields with the same name. The only difference is that the Salesforce name ends in LGK. For example, for a field called Region, you would create a custom quote field named RegionLGK in Salesforce and a field named Region in ServiceNow CPQ.
 
 -   **User acceptance testing \(UAT\)**
 

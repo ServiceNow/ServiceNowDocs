@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [web application url, web application domain, monitored domains, view app url, application web address]
 breadcrumb: [Monitor application performance, Manage employee experience, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View the domain or URL for a web application

@@ -5,9 +5,13 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-business-management/configure-ewd.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [SPM Enterprise-Wide Deployment, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring SPM Enterprise-Wide Deployment
@@ -19,8 +23,8 @@ Configuring Enterprise-Wide Deployment \(EWD\) involves creating partitions, def
 EWD configuration is an administrative activity that requires planning before implementation. To achieve data separation with EWD, complete the following steps in order:
 
 1.  Create a partition record with assigning a new or existing role to it. For details, see [Create and configure a partition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/create-partition-ewd.md).
-2.  Configure partition criteria for each supported table that you want to define data partitioning for that partition. For details, see [Assign partition role for access to the partition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/assign-partition-role-ewd.md).
-3.  Assign the partition role associated with the partition record to the users or user groups who should have access to those partitioned tables. For details, see [Verify partition configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/verify-partition-configuration-ewd.md).
+2.  Configure partition criteria for each supported table that you want to define data partitioning for that partition. For details, see [Create and configure a partition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/create-partition-ewd.md).
+3.  Assign the partition role associated with the partition record to the users or user groups who should have access to those partitioned tables. For details, see [Assign partition role for access to the partition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/assign-partition-role-ewd.md).
 
     Repeat this process for each function partition you need to create. For example, create separate partitions for IT Operations and HR Learning and Development.
 

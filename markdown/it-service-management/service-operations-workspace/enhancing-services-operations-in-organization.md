@@ -1,6 +1,6 @@
 ---
 title: Operating IT services in your organization
-description: You can use a few Service Operations Workspace integrations to start operating IT services in your organization and set a path for your organization's performance and process improvements.
+description: Use Service Operations Workspace integrations to start operating IT services and drive performance and process improvements in your organization.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/enhancing-services-operations-in-organization.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Operating IT services in your organization
 
-You can use a few Service Operations Workspace integrations to start operating IT services in your organization and set a path for your organization's performance and process improvements.
+Use Service Operations Workspace integrations to start operating IT services and drive performance and process improvements in your organization.
 
 ## Agent journey when starting IT service operations
 
@@ -33,7 +35,7 @@ Service Operations Workspace enables agents to work on any incident created usin
 -   **[Interaction Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/interaction-sow.md)**  
 Interactions are a centralized location for all communication channels in Service Operations Workspace. You can respond to incoming chat, phone, walk-up, or messaging interactions from one location.
 -   **[Incident Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/incident-sow.md)**  
-You can create and manage your incidents in Service Operations Workspace.
+Create and manage incidents in Service Operations Workspace, and use the tabs of the incident record page to review incident details and investigate affected CIs.
 -   **[Request Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/request-sow.md)**  
 Service Operations Workspace for Request Management integrates the platform functionality for tier 1 agents into a multi-tab interface that helps agents manage multiple incidents, catalog requests, and catalog tasks.
 -   **[Change Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/change-sow.md)**  

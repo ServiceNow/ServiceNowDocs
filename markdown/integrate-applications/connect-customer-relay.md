@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/integrate-applications/connect-
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [private relay, relay registration, Reverse Tunnel, config.yaml]
 breadcrumb: [Configure, Reverse Tunnel, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Connect a private relay to the Reverse Tunnel gateway
@@ -20,7 +22,8 @@ Configure and register a private relay to establish an encrypted connection to t
 -   The host machine must be running Linux x86-64 or Windows x86-64.
 -   The host machine must have outbound network access to the ServiceNow instance on port 443.
 -   After the relay registers, the host machine must also have access to each gateway host on its data port and admin port. For the purpose of each port, see [Reverse Tunnel architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/reverse-tunnel-architecture.md).
--   A user account must be available to create a service account for the relay.
+-   A service account with the sn\_zc\_tunnel.relay\_user role must exist. The relay configuration needs the user name and password of this account before the relay can connect to the instance.
+-   Each data source that you connect through the relay must support TLS connections. The tunnel carries only encrypted connections, and the gateway closes any connection that doesn't begin an encrypted session.
 
 Role required: sn\_zc\_tunnel.relay\_manager
 
@@ -48,37 +51,32 @@ Role required: sn\_zc\_tunnel.relay\_manager
 
     For examples of the output, see [Verify outbound network access for a private relay](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/verify-relay-outbound-access.md).
 
-4.  Configure and start the relay following the README instructions included in the extracted artifact.
+4.  To register the relay with your instance, configure and start the relay.
+
+    In the `config.yaml` file in the extracted folder, set the following values:
+
+    -   **glide.instanceUrl**: The full URL of your ServiceNow instance.
+    -   **glide.relayUserId** and **glide.relayUserPassword**: The user name and password of the relay service account.
+    -   **name** \(optional\): A name for the relay. Each relay name must be unique on the instance. The default is `snc_relay`.
+    Then start the relay. On Linux, run `start.sh` with `sudo`. Before you start the relay for the first time, make root the owner of the installation folder. For details, see [Private relay maintenance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/maintain-private-relay.md). On Windows, run `start.bat` from an Administrator command prompt.
+
+    For the full onboarding steps, see [Onboarding to the Private Connectivity Relay \[KB3097669\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3097669) in the Now Support Knowledge Base.
 
 5.  Navigate to **All** &gt; **Private Relay** &gt; **Relays** and verify a relay record was created.
 
     **Note:** After successful registration, a record ID is stored in the `config.yaml` file. Do not modify or remove this value.
 
+    Gateway records appear in the **Gateways** field of the relay record. If the field is empty, select **Recreate Gateways** on the relay record.
+
 6.  Verify outbound network access from the relay host machine to each gateway host.
 
     Outbound firewall rules must permit access to each gateway host on its data port and admin port. For the required steps, see [Verify outbound network access for a private relay](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/verify-relay-outbound-access.md).
 
-7.  Register backend services to the relay.
+7.  Register service endpoints on the relay.
 
-    1.  Note the fully qualified domain name \(FQDN\) and port number of the data source you want to access through the tunnel.
+    Add a service endpoint for each data source that you want to access through the tunnel. For the steps, see [Manage relay service endpoints through Reverse Tunnel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/manage-relay-services.md). The relay reports the registered service endpoints to the gateway, which routes incoming traffic to the correct relay.
 
-        For example: `acme.snowflakecomputing.com:443`.
-
-    2.  In the relay record, select **Unlock Services**.
-
-    3.  Select Lookup using list icon \[Omitted image "lookup-using-list-icon.png"\] Alt text: to open the Service Endpoints list.
-
-    4.  Select **New**.
-
-    5.  Enter a name for the service endpoint and the FQDN and port number.
-
-    6.  Select **Submit**.
-
-    7.  Save the record.
-
-    Assigned services are reported to the gateway, which routes incoming traffic to the correct relay. To add or update service endpoints after initial setup, see [Manage relay service endpoints through Reverse Tunnel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/manage-relay-services.md).
-
-8.  Set up the zero copy connection.
+8.  Set up the Zero Copy Connectors connection.
 
     1.  Navigate to **All** &gt; **Zero Copy Connectors** \(Workflow Data Fabric\).
 
@@ -92,4 +90,10 @@ Role required: sn\_zc\_tunnel.relay\_manager
 
         If the connection test succeeds, the private tunnel setup is complete.
 
+
+## What to do next
+
+To verify that the relay is connected, see [Monitor relay connection health](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/monitor-relay-health.md).
+
+To change relay behavior, such as enabling debug logging, see [Configure relay behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/configure-relay-properties.md).
 

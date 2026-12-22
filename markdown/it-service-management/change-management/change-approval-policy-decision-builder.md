@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Creating change approval policies, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a change approval policy using Decision Builder
@@ -28,7 +30,7 @@ Role required: admin or change\_manager
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Change** &gt; **Change Policy** &gt; ****.
+1.  Navigate to **All** &gt; **Change** &gt; **Change Policy** &gt; ******Change Approval Policy Builder**.
 
 2.  Select **Create new change approval policy**.
 
@@ -36,7 +38,7 @@ Role required: admin or change\_manager
 
 4.  In the **Execution** field, select an option to determine the approach to implement your decision.
 
-<table id="choicetable_dsq_35w_f5b"><tbody><tr><td id="d187488e113">
+<table id="choicetable_dsq_35w_f5b"><tbody><tr><td id="d117025e117">
 
 **First decision that matches**
 
@@ -44,7 +46,7 @@ Role required: admin or change\_manager
 
 Uses the first matching decision in ascending order of the value defined in the **Order** column of the **Decisions** list. The associated approval definition is applied.
 
-</td></tr><tr><td id="d187488e131">
+</td></tr><tr><td id="d117025e135">
 
 **Run all decisions that match**
 

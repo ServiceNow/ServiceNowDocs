@@ -7,10 +7,14 @@ release: brazil
 product: AI Search
 classification: ai-search
 topic_type: concept
-last_updated: "2026-11-10"
-reading_time_minutes: 6
+last_updated: "2026-12-10"
+reading_time_minutes: 7
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring ServiceNow Otto for AI Search, ServiceNow Otto for AI Search, ServiceNow Store applications and integrations, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # ServiceNow Otto Summary Genius Results
@@ -127,6 +131,14 @@ In portal search, workspace search, and Now Assist in Virtual Agent enhanced cha
 Selecting this link opens the ServiceNow Otto panel so you can ask follow-up questions in the context of the Genius Result answer.
 
 To learn about using the panel conversational interface, see [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-panel-overview.md).
+
+## Using Summary Genius Results in portal search
+
+If a portal uses a search application configuration that's separate from the one for the chat assistant, ServiceNow Otto Summary Genius Results in portal search behave differently. In this use case, Summary Genius Result answers don't display chat links. The answers also exclude skills-based sources, because portal search can't hand off to the chat client. For the best experience, don't link skills-based sources to the search profile used in the search application configuration for portal search.
+
+To display Summary Genius Results in portal search with a separate search application configuration, use the AI Search Admin console to map them to the portal's search profile. For information on this procedure, see [Configure and manage AI Search in search applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/ais-admin-console-setup-manage-ais.md).
+
+For details on separating the portal search and chat assistant search application configurations, see [Separating portal search and chat assistant search application configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/portal-search-separate-config-ais.md).
 
 ## Activating ServiceNow Otto Summary Genius Results
 

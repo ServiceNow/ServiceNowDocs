@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [App Engine Studio, Platform Analytics workspace, prebuilt workspace]
 breadcrumb: [Creating Platform Analytics pages, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Platform Analytics workspace from App Engine Studio

@@ -1,6 +1,6 @@
 ---
 title: AI connections
-description: Explore the AI connections page and its features.
+description: Explore the AI connections page in Super Intelligence Control Tower and its features.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-discovery-setup.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Enterprise AI discovery: Unlock Visibility, Governance &amp; Value, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Enterprise AI discovery: Unlock Visibility, Governance &amp; Value, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # AI connections
 
-Explore the AI connections page and its features.
+Explore the AI connections page in Super Intelligence Control Tower and its features.
 
 ## AI connections overview
 

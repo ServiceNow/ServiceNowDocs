@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Add staff members to a business organization, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Add staff members to a business organization, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add staff members to an internal organization
@@ -23,7 +25,7 @@ Role required: admin, sn\_customerservice\_manager, sn\_customerservice.svc\_loc
 You can add internal users with the snc\_internal role as staff members to an internal organization.
 
 -   Administrators and customer service managers can add staff members to any business organization \(formerly business location\).
--   Location managers can add staff members to the business locations that they have access to.
+-   Location managers can add staff members to the business organizations that they have access to.
 
 **Important:** Some table and field labels have been changed across recent releases. For a mapping of former labels to current labels, see [Service Model Foundation renamed Entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/renamed-entities.md).
 

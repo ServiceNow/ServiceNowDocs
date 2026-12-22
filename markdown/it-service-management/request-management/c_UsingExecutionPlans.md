@@ -1,6 +1,6 @@
 ---
 title: Service catalog execution plans
-description: Service catalog enables you to associate execution plans with catalog items.After you submit the execution plan record, you select a catalog item to use the execution plan.
+description: Service catalog enables you to associate execution plans with catalog items.Associate an execution plan with a catalog item so you can access the item variables in the plan.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/c\_UsingExecutionPlans.html
 release: brazil
@@ -9,25 +9,29 @@ classification: request-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Execution Plans, Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+breadcrumb: [Execution plans, Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service catalog execution plans
 
 Service catalog enables you to associate execution plans with catalog items.
 
-Once you have created the execution plan record, you can associate it with catalog items, create task templates, and associate any catalog item variables to tasks, if required.
+After you have created the execution plan record, you can associate it with catalog items, create task templates, and associate any catalog item variables to tasks, if required.
 
 You can also:
 
 -   Apply conditions to tasks
 -   Create approval tasks, enabling you to step back to a previous step if the approver rejects the request.
 
-**Parent Topic:**[Execution Plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/c_ExecutionPlans.md)
+**Parent Topic:**[Execution plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/c_ExecutionPlans.md)
 
 ## Associate execution plan with items
 
-After you submit the execution plan record, you select a catalog item to use the execution plan.
+Associate an execution plan with a catalog item so you can access the item variables in the plan.
 
 ### Before you begin
 
@@ -43,8 +47,8 @@ This association can be done later, but doing it at this stage enables you to ac
 
 2.  Select a catalog item.
 
-3.  In the Execution Plan field, select the new execution plan.
+3.  In the **Execution Plan** field, select the new execution plan.
 
-4.  Click **Update**.
+4.  Select **Update**.
 
 

@@ -8,8 +8,10 @@ product: Workplace Central
 classification: workplace-central
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Workplace Central reference
@@ -50,6 +52,12 @@ The Workplace Task form specifies details to assign a space to a neighborhood.
 The Neighborhood User Assignment Rule form specifies conditions based on which users or their profiles must be assigned to the neighborhood.
 -   **[User Workplace Profile form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/user-workplace-profile-form.md)**  
 The User Workplace Profile form specifies details about an employee like their name, primary location, and allocation.
+-   **[Workplace entity features in Workplace Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/workplace-entity-features-in-workplace-central.md)**  
+Review the areas of Workplace Central where you can plan, allocate, or analyze space by workplace entity.
+-   **[Open and restricted neighborhoods](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/open-and-restricted-neighborhoods.md)**  
+The restricted status of a neighborhood determines which users can see and book its spaces.
+-   **[Resolving custom variant issues in Workplace Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/custom-variants-in-workplace-central.md)**  
+After upgrading Workplace Service Delivery \(WSD\) to a later release, custom variants created using the legacy application-specific screen collection model no longer display correctly in Workplace Central. Affected variants must be migrated to the new standardized unified screen collection model.
 
 **Parent Topic:**[Workplace Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/workplace-central-feat.md)
 

@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/som-managing-p
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 7
-breadcrumb: [Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+reading_time_minutes: 3
+breadcrumb: [Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring product offerings and catalogs
@@ -22,36 +24,30 @@ The following workflow example shows a typical series of steps for setting up ca
 
 **Note:** Review your entitlements to see the product offering options available to you.
 
-## Overview of product offering and catalog configuration
+-   **[Setting up catalog structure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/plan-setup-catalog-structure.md)**  
+Create the catalogs, categories, and product offering families that organize what your sales agents can browse and sell.
+-   **[Defining product characteristics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/defining-prod-characteristics.md)**  
+Define the characteristics and characteristic options that define and describe your products.
+-   **[Building the technical catalog with specifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/building-technical-catalog-specs.md)**  
+Create the resource, service, and product specifications that describe how your products are built and fulfilled.
+-   **[Creating product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/creating-product-offerings.md)**  
+Create the simple, configurable, and specification-based product offerings that agents add to opportunities, quotes, and orders.
+-   **[Relating and bundling product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/relating-bundling-product-offerings.md)**  
+Create relationships and relationship groups between product offerings to sell them together as bundles or configurable packages.
+-   **[Publishing and managing catalog entity versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/publishing-managing-catalog-entity-versions.md)**  
+Publish product offerings and specifications, and manage their versions and life cycle states as your products change.
+-   **[Configuring product offer eligibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-sales-eligibility.md)**  
+You can filter the product catalog, offering categories, and product offerings dynamically, to display only the appropriate catalog, categories, and offerings for which a customer is eligible. Your agents see this filtered product information when they're creating opportunities, quotes, and orders.
+-   **[Maintaining and scaling the product catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/maintaining-scaling-product-catalog.md)**  
+Move, localize, search, and tune the performance of your product catalog after the initial setup.
+-   **[Product offer bundling with product specifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-offer-bundles-with-specs.md)**  
+Product Catalog Management supports the bundling of product offers that have associated product specifications or specification hierarchies at any level of the bundle.
+-   **[Releasing product offerings by distribution channel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/channel-specific-availability.md)**  
+Channel-specific availability lets you release a published product offering to different distribution channels on different dates. Use channel overrides to coordinate phased rollouts instead of launching everywhere at once.
+-   **[Configuring needs analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-needs-analysis.md)**  
+As a product catalog administrator, you can create needs templates, which are questionnaires that agents use to find product offers to add to a lead or opportunity. Questionnaires function as product selection guides. When agents complete a questionnaire based on customer input, they get product recommendations that they can add to a lead or opportunity.
+-   **[Configuring product offering recommendations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-offer-recommendations.md)**  
+As a product catalog admin or manager, you can create product offering recommendations that agents can use to upsell or cross-sell additional products in quotes.
 
-Starting with the May 2024 release of Sales Customer Relationship Management applications, you can use the CRM Workspace to configure product offering catalogs, product offerings, and product offering relationships.
-
-The following table identifies the configuration tasks for setting up the various features available in Product Catalog Management.
-
-|Configuration task|Description|
-|------------------|-----------|
-|[Create a product offering catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-product-catalog.md)|Create a catalog, which is the top-level entity in the catalog hierarchy. Catalogs can have categories, and categories can have subcategories or product offers. Set a custom display order for a catalog so it appears in the sequence you choose instead of alphabetically.|
-|[Create a product offering category](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-product-offering-category.md)|Define a product offering category used to organize similar product offerings in a catalog. Catalog categories make it easier for agents to browse and navigate product offerings when creating opportunities, quotes, and orders. Set a custom display order for a category within a catalog so it appears in the sequence you choose instead of alphabetically.|
-|[Create a product offering family](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-product-offering-family.md)|Create a product offering family for products with similar or common features that have multiple variations. You can apply common rules or attributes for product offerings at the product offering family level instead of applying them individually to each product offering.|
-|[Create product characteristics and characteristic options](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-add-characteristics.md)|Define the specific attributes, properties, and options that distinguish a product offering, influencing its configuration and pricing.|
-|[Create product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-product-offering.md)|Configure and add product offerings to catalogs and categories. Once published, product offerings are available to Sales Customer Relationship Management agents as they create opportunities, quotes, and orders.|
-|[Add product visuals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-add-visuals.md)|Add images and thumbnails to your product offerings to help agents as they build opportunities, quotes, and orders.|
-|[Create product offering relationships](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-offering-relationships.md)|Create product relationships to bundle products and services together to streamline the order process. Product offering relationships drive the order capture experience by letting you group multiple product offerings into bundles. Bundles also let you offer special bundle pricing.|
-|[Control cascading quantity values in child product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-activate-cascade-quantity.md)|Control how the quantities for child line items in a product offering for a quote or order are calculated by using the **sn\_prd\_pm.enable\_cascade\_quantity** system property.|
-|[Add related contracts to product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-related-contracts.md)|Add related contracts to your product offerings in the Sales Customer Relationship Management application.|
-|[Add a unit of measure to a product offering](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-add-unit-of-measure.md)|Add a unit of measure \(UOM\) to a product offering in Sales Customer Relationship Management.|
-|[Create a product offering version](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-create-new-version.md)|Create a product version to add updates to a published product offering.|
-|[Create product offering relationship groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-relationship-groups.md)|Combine bundles of product offerings into related groups in Sales Customer Relationship Management.|
-|[Configure needs analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-needs-analysis.md)|Create needs templates, which are questionnaires from product selection guides that your agents use to determine what product offers can be added to opportunities.|
-|[Configure product offering recommendations for quotes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-offer-recommendations.md)|Create offer recommendations that sales agents can use to complement or supplement items in their quotes.|
-|[Export and import product catalog entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/export-import-product-catalog-entities.md)|Export and import product catalog entities between ServiceNow instances. For example, you can promote catalog entities from a non-production instance to a production instance.|
-|[View product offering hierarchy and associated specification hierarchy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-catalog-hierarchy.md)|View the complete hierarchy of a product offering and any associated specifications \(product, service, and resource\). Use these views to verify that all entities have been defined and associated correctly.|
-|[Configure product offer eligibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-sales-eligibility.md)|Filter the product catalog, product categories, and product offerings dynamically, to display only eligible product offerings for a customer in the product catalog.|
-
-**Related topics**  
-
-
-[Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
-
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+**Parent Topic:**[Configuring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/getting-started-prd-cat-mgmt.md)
 

@@ -20,7 +20,7 @@ Use the **glide.script\_processor.admin** system property to set a required role
 
 Ensure the property **glide.script\_processor.admin** is set to `background_script_admin`. This is also the default value.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

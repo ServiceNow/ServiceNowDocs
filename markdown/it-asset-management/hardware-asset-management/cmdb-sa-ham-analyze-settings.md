@@ -11,6 +11,12 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [HAM settings analysis, CI to asset synchronization, field and model category mappings, CMDB Data Manager policy coverage, CI state and substate usage, HAM settings evaluation, CI to asset field mappings, hardware model category mappings, Data Manager policies for HAM, Settings tab status tiles, HAM settings assessment, asset CI field mappings review, create asset on CI insertion, model category mapping review, CMDB Data Manager policies for HAM]
 breadcrumb: [Use HAM advisor, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Analyzing CMDB settings for HAM
@@ -38,7 +44,7 @@ Navigate to the CMDB success advisor landing page and for the HAM card, select *
 
 You need the sn\_cmdb\_admin role to access the CMDB success advisor for HAM.
 
-To manage business rules, change the application scope from CMDB success advisor to Global in the application picker.
+To manage business rules, change the application scope from CMDB success advisor to Global in the [application picker](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_ApplicationPicker.md).
 
 ## Use cases
 
@@ -94,15 +100,15 @@ Role required: sn\_cmdb\_admin
 
 5.  Evaluate each setting that requires attention and use the available actions to open the related configuration pages and make updates.
 
-<table id="choicetable_acr_fw5_ggc"><thead><tr><th align="left" id="d354584e491">
+<table id="choicetable_acr_fw5_ggc"><thead><tr><th align="left" id="d363266e495">
 
 Action
 
-</th><th align="left" id="d354584e494">
+</th><th align="left" id="d363266e498">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d354584e500">
+</th></tr></thead><tbody><tr><td id="d363266e504">
 
 **Manage rule**
 
@@ -110,7 +116,7 @@ Description
 
 Opens the configuration page for the related business rule that automates tasks between assets and CIs.
 
-</td></tr><tr><td id="d354584e509">
+</td></tr><tr><td id="d363266e513">
 
 **Manage model categories**
 
@@ -118,7 +124,7 @@ Opens the configuration page for the related business rule that automates tasks 
 
 Opens the Model categories list page where you can select a model category to review and update mappings between asset model categories and CI classes.
 
-</td></tr><tr><td id="d354584e518">
+</td></tr><tr><td id="d363266e522">
 
 **Manage mappings**
 
@@ -126,7 +132,7 @@ Opens the Model categories list page where you can select a model category to re
 
 Opens the Asset CI Field Mappings list page where you can select a CI and review and change how asset fields connect to CI fields to keep data accurate.
 
-</td></tr><tr><td id="d354584e527">
+</td></tr><tr><td id="d363266e531">
 
 **Manage policies**
 
@@ -134,7 +140,7 @@ Opens the Asset CI Field Mappings list page where you can select a CI and review
 
 Opens the Data Manager overview page where you can create or update policies for different CI classes to automate asset management.
 
-</td></tr><tr><td id="d354584e537">
+</td></tr><tr><td id="d363266e541">
 
 **Create policy**
 
@@ -146,6 +152,8 @@ Opens the New policy form to create a policy for a CI class. The **Create policy
 </table>    **Tip:** Select **Learn more** next to a setting to open a related help topic in a new browser tab or window with additional details about that setting.
 
 6.  To view any updated configuration status on the **Settings** tab, select the refresh icon \[Omitted image "refresh-list.png"\] Alt text:.
+
+    The refresh icon reloads the configuration status of each setting. It doesn't start data collection.
 
 
 **Related topics**  

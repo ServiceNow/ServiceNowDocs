@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 12
-breadcrumb: [Install Enterprise Architecture Workspace, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Install Enterprise Architecture Workspace, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ServiceNow Otto for Enterprise Architecture \(EA\) access roles
@@ -1465,6 +1467,8 @@ Requires EA Workspace role AND now\_assist\_explorer\_user.
 
 The Generate enterprise architecture diagram skill uses an AI agent to create Enterprise Modeling and Visualization diagrams from an uploaded image. After the diagram is generated, you can review the result in split-screen mode, where shapes with a low confidence are highlighted for review. You can accept or replace individual low-confidence shapes, then publish the diagram or discard it entirely.
 
+The sn\_apm.apm\_user role includes the lens\_user role, so you don't need to assign lens\_user separately to users who create diagrams from images.
+
 <table id="table_section_diagram_from_image"><thead><tr><th>
 
 Capability
@@ -2025,7 +2029,7 @@ No role required.
 
 [Exploring Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-qna-overview.md)
 
-[Working with Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-qna-use.md)
+[Use the Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-qna-use.md)
 
 [Create a business process map diagram from an image](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-bpm-diag-from-image.md)
 

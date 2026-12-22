@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage a business process, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a business process
@@ -24,7 +26,7 @@ Role required: business\_process\_admin
 
 1.  Navigate to **All** &gt; **CSDM** &gt; **Design** &gt; **Business Process**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  On the form, fill in the fields.
 
@@ -98,6 +100,14 @@ Ownership
 
 </td></tr><tr><td>
 
+Managed by
+
+</td><td>
+
+The user who manages the business process.
+
+</td></tr><tr><td>
+
 Managed by group
 
 </td><td>
@@ -118,7 +128,7 @@ Owned by
 
 </td><td>
 
-User responsible for the business process. This user is a member of the Managed by group.
+The user who owns the business process.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 
@@ -164,7 +174,7 @@ Business criticality determined
 
 </td><td>
 
-Computed criticality of the business process based on the assessment of the subprocesses. The choices are the following:-   **1- most critical**
+Criticality of the business process as determined by the system. This value is not set when you save a subprocess, so you set the impact fields and the declared criticality yourself. The choices are the following:-   **1- most critical**
 -   **2- somewhat critical**
 -   **3- less critical**
 -   **4- not critical**
@@ -182,11 +192,11 @@ Risk rating for the risk of impact to integrity. Impact to integrity has consequ
 
 
 </td></tr></tbody>
-</table>4.  Right-click on the form header and click **Save**.
+</table>4.  Right-click on the form header and select **Save**.
 
     The record moves to the Draft state.
 
-5.  To send the record for review and approval, click **Review**.
+5.  To send the record for review and approval, select **Review**.
 
     The values in the **Life cycle stage** field and the **Life cycle stage status** field change. The Approvals related list appears, and the members of the Approval list can view the record in their list of approvals.
 

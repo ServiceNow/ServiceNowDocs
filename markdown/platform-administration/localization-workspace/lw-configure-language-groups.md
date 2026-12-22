@@ -9,7 +9,9 @@ classification: localization-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Language setup in Localization Workspace, Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, ServiceNow AI Platform]
+breadcrumb: [Language setup in Language Governance Center \(formerly Localization Workspace\), Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure language groups
@@ -25,13 +27,13 @@ After setting up individual language providers, you can define one or more langu
 
 From version 2.0.2: When your users create translation requests, they can select configured language groups rather than adding each language individually to the request.
 
-Individual languages may be included in more than one language group. If a language is included multiple times in one translation request, Localization Workspace clears out the preconfigured value for translation service provider. Then the translation requester must manually select the desired translation service provider.
+Individual languages may be included in more than one language group. If a language is included multiple times in one translation request, Language Governance Center clears out the preconfigured value for translation service provider. Then the translation requester must manually select the desired translation service provider.
 
 **Note:** From version 3.0.0, a Guided Tour is available to assist localization admins and localization requesters \(localization\_admin and localization\_requestor\) with the setup of a language group. Access the guided tour by selecting the Help Center icon \[Omitted image "Banner\_HelpIcon.png"\] on the [Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-status-synchronization.md) screen.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Localization Workspace** &gt; **Language setup**, then select the **Language Groups** tab.
+1.  Navigate to **All** &gt; **Language Governance Center** &gt; **Language setup**, then select the **Language Groups** tab.
 
     \[Omitted image "lw-configure-language-group-grouped-list.png"\] Alt text: The Language setup area of Localization Workspace, with the Language Groups tab selected. Three groups have been configured.
 
@@ -76,5 +78,5 @@ You can edit a group as follows.
 
 \[Omitted image "lw-configure-language-groups-edit-modal.png"\] Alt text: In the edit modal window of Language Groups, three language rows have add and delete icons along with drop-down lists. The Edit button is highlighted.
 
-**Parent Topic:**[Language setup in Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-language-setup.md)
+**Parent Topic:**[Language setup in Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-language-setup.md)
 

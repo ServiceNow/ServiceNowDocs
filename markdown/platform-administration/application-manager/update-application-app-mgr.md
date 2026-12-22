@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Updating apps, Application Manager, Administering applications, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Update an application or plugin
@@ -55,15 +57,15 @@ Role required: admin or sn\_appclient.app\_client\_user
 
 8.  Install the update now or schedule installation for a later time.
 
-<table id="choicetable_a33_l3m_yfc"><thead><tr><th align="left" id="d97834e246">
+<table id="choicetable_a33_l3m_yfc"><thead><tr><th align="left" id="d99549e248">
 
 Installation option
 
-</th><th align="left" id="d97834e249">
+</th><th align="left" id="d99549e251">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d97834e255">
+</th></tr></thead><tbody><tr><td id="d99549e257">
 
 **Install now**
 
@@ -73,7 +75,7 @@ Procedure
 2.  Select **Install**.
 
 
-</td></tr><tr><td id="d97834e279">
+</td></tr><tr><td id="d99549e281">
 
 **Install later**
 

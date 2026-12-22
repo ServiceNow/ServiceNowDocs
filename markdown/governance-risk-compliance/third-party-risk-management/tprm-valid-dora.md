@@ -8,9 +8,11 @@ product: Third-party Risk Management
 classification: third-party-risk-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [DORA validation, RoI package, third-party risk, compliance]
 breadcrumb: [Validation framework for RoI, Use digital resilience third-party registers, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Validate Register of Information packages

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Working with SRM services, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add a service to SRM
@@ -45,15 +47,15 @@ When you add a technology management service to SRM, you also add its offerings.
 
 3.  In the Add services for your teams modal, you can either create a service or add existing services.
 
-<table id="choicetable_m3m_brg_n1c"><thead><tr><th align="left" id="d490218e168">
+<table id="choicetable_m3m_brg_n1c"><thead><tr><th align="left" id="d504993e170">
 
 Option
 
-</th><th align="left" id="d490218e171">
+</th><th align="left" id="d504993e173">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d490218e177">
+</th></tr></thead><tbody><tr><td id="d504993e179">
 
 **Create a new service**
 
@@ -64,7 +66,7 @@ Steps
 3.  Select **Next**.
 
 
-</td></tr><tr><td id="d490218e215">
+</td></tr><tr><td id="d504993e217">
 
 **Select existing services**
 

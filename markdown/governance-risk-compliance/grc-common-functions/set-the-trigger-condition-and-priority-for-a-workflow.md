@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Issue workflows, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set the trigger condition and priority for a workflow
@@ -34,15 +36,15 @@ If multiple active workflows on the same table match an issue, the workflow with
 
 1.  Define how the workflow's trigger condition is evaluated.
 
-<table><thead><tr><th align="left" id="d346636e92">
+<table><thead><tr><th align="left" id="d349847e94">
 
 Option
 
-</th><th align="left" id="d346636e95">
+</th><th align="left" id="d349847e97">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d346636e101">
+</th></tr></thead><tbody><tr><td id="d349847e103">
 
 **No condition**
 
@@ -50,7 +52,7 @@ Action
 
 No action is required. The workflow applies to any issue on the selected table.
 
-</td></tr><tr><td id="d346636e113">
+</td></tr><tr><td id="d349847e115">
 
 **__Field-based condition__**
 
@@ -58,7 +60,7 @@ No action is required. The workflow applies to any issue on the selected table.
 
 Leave **Scripted condition** cleared. Select **Edit conditions**, define the condition criteria, and then select **Set**.
 
-</td></tr><tr><td id="d346636e135">
+</td></tr><tr><td id="d349847e137">
 
 **__Scripted condition__**
 

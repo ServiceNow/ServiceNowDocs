@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [GCP Load Balancer, Google Cloud Platform Load Balancer, GCP discovery, GCP patterns, HTTP load balancer, HTTPS load balancer, TCP load balancer, UDP load balancer]
 breadcrumb: [GCP discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # GCP Load Balancer pattern-based discovery
@@ -270,9 +272,9 @@ Request path \[request\_path\]
 Request path for HTTP and HTTPS health checks.This field is populated only by the Google Cloud Platform \(GCP\) - Load Balancer - HTTP pattern.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-Both Load Balancer patterns create these relationships to support GCP Load Balancer discovery.
+Both Load Balancer patterns create these relationships and references to support GCP Load Balancer discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -291,7 +293,6 @@ The Google Cloud Platform \(GCP\) - Load Balancer - HTTP pattern creates relatio
 |CI|Relationship|CI|
 |---|------------|---|
 |Load Balancer Service \[cmdb\_ci\_lb\_service\]|Uses::Used by|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|
-|Load Balancer Service \[cmdb\_ci\_lb\_service\]|References|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|
 |Cloud Load Balancer Health Service \[cmdb\_ci\_lb\_health\_service\]|Used by::Uses|Load Balancer Service \[cmdb\_ci\_lb\_service\]|
 
 The Google Cloud Platform \(GCP\) - Load Balancer - TCP - UDP pattern creates relationships to support GCP Load Balancer discovery.
@@ -300,6 +301,10 @@ The Google Cloud Platform \(GCP\) - Load Balancer - TCP - UDP pattern creates re
 |---|------------|---|
 |Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|Uses::Used by|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|
 |Cloud Load Balancer Health Service \[cmdb\_ci\_lb\_health\_service\]|Used by::Uses|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Load Balancer Service \[cmdb\_ci\_lb\_service\]|Pool \[pool\]|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|
 
 **Parent Topic:**[Google Cloud Platform \(GCP\) Cloud discovery using Patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/gcp-cloud-discovery-patterns.md)
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI, AI Search]
 breadcrumb: [Exploring Otto, ServiceNow Otto for Mobile, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Otto AI Search on Mobile
@@ -24,4 +26,6 @@ To give feedback on the answers provided by Otto, you can select either the thum
 **Note:** To activate ServiceNow Otto for AI Search, the search card templates must be added by the administrator for your ServiceNow product. For example, Employee Service Management or Field Service Management.
 
 For more information on ServiceNow Otto for AI Search in AI Search on mobile, including installation, see [ServiceNow Otto for AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/now-assist-ais.md) for more information. For information on guided setup to configure AI Search on your instance, see [Configuring AI Search for Next Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/configuring-ais-next-experience.md)
+
+After ServiceNow Otto for AI Search is installed and AI Search for Next Experience is configured, you must enable Now Assist in Virtual Agent. Navigate to **All** &gt; **Conversational interfaces** &gt; **Assistant Designer** &gt; **, and**All-&gt; Conversational Interfaces -&gt; Assistant Designer and enable nable Now Assist in Virtual Agent..
 

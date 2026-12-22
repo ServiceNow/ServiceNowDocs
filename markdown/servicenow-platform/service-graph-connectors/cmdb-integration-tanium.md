@@ -83,26 +83,6 @@ Resource types
 
 </th></tr></thead><tbody><tr><td>
 
-SG-Tanium Applications
-
-</td><td>
-
-SG-Tanium Applications \[sn\_tanium\_integ\_sg\_tanium\_applications\]
-
-</td><td>
-
-[Application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/cmdb-tanium-classes.md)
-
- Running Process
-
- TCP
-
-</td><td>
-
-Applications
-
-</td></tr><tr><td>
-
 SG-Tanium Hardware and Software
 
 </td><td>
@@ -131,7 +111,7 @@ SG Tanium Import \[sn\_tanium\_integ\_sg\_tanium\_import\]
 
 </td><td>
 
-Server and software
+Software and endpoints \(computers, servers, and handheld devices\)
 
 </td></tr><tr><td>
 

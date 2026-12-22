@@ -1,20 +1,25 @@
 ---
-title: Use the Impact Setup Hub
-description: Use the Impact Setup Hub to install Impact and complete a sequence of tasks that configure it on your ServiceNow instance.
+title: Configure Impact
+description: Use the Configuration Console to install Impact and complete a sequence of setup activities that configure it on your ServiceNow instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/use-impact-setup-hub.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-08"
-reading_time_minutes: 3
+last_updated: "2026-12-14"
+reading_time_minutes: 4
+keywords: [Configure Impact, Impact setup, Configuration Console, Configuration Summary]
 breadcrumb: [Configuring Impact, Impact]
 ---
 
-# Use the Impact Setup Hub
+# Configure Impact
 
-Use the Impact Setup Hub to install Impact and complete a sequence of tasks that configure it on your ServiceNow instance.
+Use the Configuration Console to install Impact and complete a sequence of setup activities that configure it on your ServiceNow instance.
 
-The setup activities are similar to the Impact Guided Setup \(Legacy\) steps, with a more seamless experience. Installation is included as part of the same flow, instead of a separate step.
+## About this task
+
+The Configuration Console is the guided path for configuring Impact. It replaces the Impact Guided Setup \(Legacy\) steps with a more seamless experience, and installation is part of the same flow.
+
+The Configure Your Product window organizes setup into three levels: Enable AI, Basic setup, and Advanced setup. Each level has a card that shows how many of its items are configured.
 
 ## Before you begin
 
@@ -22,10 +27,10 @@ Role required: impact app admin, admin
 
 ## Procedure
 
-1.  Navigate to the Impact Setup Hub.
+1.  Navigate to the Configuration Console.
 
-    -   On the ServiceNow landing page, navigate to **Manage Your Products** &gt; **Impact**.
-    -   \(Optional\) If Impact is already installed, navigate directly to the Setup Hub by going to **All** &gt; **Impact** &gt; **Impact Setup Hub**. If you use this option, skip to step 3.
+    -   Go to **Admin** &gt; **Impact** &gt; **Configure**. If the **Impact** tile isn't shown, select **See all products**.
+    -   Optional, if Impact is already installed, go directly to the Configuration Console by going to **All** &gt; **Impact** &gt; **Configuration**. If you use this option, skip to step 3 and complete the configuration.
 2.  Select the Impact tile and install or configure Impact.
 
     The Impact Product Hub launches:
@@ -34,42 +39,70 @@ Role required: impact app admin, admin
 
     2.  Review the Apps and plugins sections:
 
-        -   Not installed: If Impact isn't installed select Install and follow the onscreen steps.
+        -   Not installed: If Impact isn't installed, select Install and follow the onscreen steps.
         -   Installed: Impact is already installed. Proceed to the **Configure** option.
-    The Configuration console opens. The Configuration summary shows the overall setup status, including the steps or tasks under each activity. For instance, the setup section for Platform Health has seven steps, as the progression status displays the count completed.
+    The Configuration Console opens. The Configuration Summary shows the overall setup status, with the items under each setup level and a count of completed items. For example, the Platform Health setup section has seven steps, and its progress shows how many are complete. Use **Search configurations** to find an item by name.
 
-3.  Select **Get Started** for each setup area to complete Impact configuration.
+    Every change is recorded in the Configuration activity list, which shows each configured item, its setup level, the user who configured it, and the date and time.
 
-    -   **Set up users and access**
+3.  Complete each setup level by selecting **Get Started** or **Continue** on its card.
 
-        [Assign roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/assign-roles.md)
+    -   **Enable AI**
 
-    -   **Set up Platform Health**
-        -   [Assign roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/assign-roles.md)
-        -   [Create a development team](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/create-development-team.md)
-        -   [Activate Scan Engine and review settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-initial-scan-engine-settings.md)
-        -   [Configure Scan Engine properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-scan-engine-properties.md) and [Configure real-time scanning properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-real-time-scanning-properties.md)
-        -   [Scan Engine integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-integration-scan-engine.md)
-    -   **Register your instance**
-        -   [Register and connect to the data provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/initiate-registration.md)
-        -   [Verify Impact data connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/verify-impact-data-connection.md)
-    -   **Sync and migrate data**
-        -   [Initiate data migration from IDI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/initiate-migration-idi.md)
-        -   [Grant temporary instance access to your Impact Squad](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/hop-access-impact-squad.md)
-    -   **Enable Value Management data**
+        Turn on AI capabilities in Impact and set guardrails for their usage.
 
-        [Configure an estimated data definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/value-library/configure-estimated-data-definition.md)
+        **Note:** This level appears only for customers with AI entitlements.
 
-        To configure Value Management data, you need one of these roles: admin, pa\_power\_user, pa\_admin, or pa\_data\_collector.
+        [Enable AI in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/enable-ai-level-configure-impact.md)
+
+    -   **Basic setup**
+
+        Set up the core of Impact for your organization. Complete this level to start using the Impact Store app.
+
+        [Complete the basic setup in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/basic-setup-in-configure-impact.md)
+
+    -   **Advanced setup**
+
+        Fine-tune Impact after the basic settings are in place. You can complete this level at any time.
+
+        [Complete the advanced setup in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/advanced-setup-in-configure-impact.md)
 
     **Note:** Some activities are sequential. Unless you complete the previous activity, you can't finish the next one.
 
-    You can return to the Configuration console at any time to complete the remaining activities.
+    See [Activate Scan Engine and review settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-initial-scan-engine-settings.md) for the Platform Health steps. They may vary for the onscreen selections in Configuration Console, but, the requirements are the same.
 
+    You can return to the Configuration Console at any time to complete the remaining activities.
+
+
+## Result
+
+When you finish setting up a configuration item, select **Mark as configured** so that it counts toward your setup progress and appears in the Configuration activity list. Some items start with default settings applied. Your progress doesn't update for these items until you review them and select **Mark as configured**.
+
+## What to do next
+
+After you enable the ServiceNow Otto panel, you can select **Configure with Otto** to get guided help as you set up Impact.
+
+-   **[Enable AI in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/enable-ai-level-configure-impact.md)**  
+Turn on the AI assistant, prepare the data that AI relies on, and set guardrails for AI usage in Impact.
+-   **[Complete the basic setup in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/basic-setup-in-configure-impact.md)**  
+Set up access, platform health scanning, usage tracking, expert connections, and performance monitoring to start using the core features of Impact.
+-   **[Complete the advanced setup in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/advanced-setup-in-configure-impact.md)**  
+Extend role access, fine-tune scanning, connect other instances, and improve success metric accuracy after you complete the basic setup for Impact.
 
 **Parent Topic:**[Configuring Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configuring-impact-platform.md)
 
 **Previous topic:**[Configuring Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configuring-impact-platform.md)
 
-**Next topic:**[Assign roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/assign-roles.md)
+**Next topic:**[Enable AI in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/enable-ai-level-configure-impact.md)
+
+**Related topics**  
+
+
+[Enable AI in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/enable-ai-level-configure-impact.md)
+
+[Complete the basic setup in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/basic-setup-in-configure-impact.md)
+
+[Complete the advanced setup in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/advanced-setup-in-configure-impact.md)
+
+[Activate Scan Engine and review settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-initial-scan-engine-settings.md)
 

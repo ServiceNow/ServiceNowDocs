@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/project
 release: brazil
 topic_type: reference
 last_updated: "2026-09-30"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [Project structure, What each entry is for, Fields in aiux.json, What the tree compiles to]
 breadcrumb: [Lux architecture, Exploring Lux, Lux Development, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
@@ -96,6 +96,8 @@ Deploying compiles each source file into its corresponding platform record.
 |Compiled bundles|JavaScript attachments on the widget records, served by the runtime|
 
 Pages, widgets, layouts, and internal helper components all compile to the same kind of widget record. A `category` field is what distinguishes them: `page`, `layout`, `discoverable`, or `internal`. There's 1 schema to learn, not 3.
+
+**Parent Topic:**[Lux architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/lux-architecture.md)
 
 **Related topics**  
 

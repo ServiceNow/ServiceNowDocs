@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 4
 breadcrumb: [Work with portfolios, Digital Portfolio Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Personal portfolios

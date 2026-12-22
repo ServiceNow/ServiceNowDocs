@@ -18,8 +18,6 @@ Allow the agents to work and manage the major incidents from Major Incident Mana
 
 -   **[Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/notify-connector-ms-teams.md)**  
 Notify connector for Microsoft Teams enables you to manage and initiate a Microsoft Teams meeting directly from any record such as an incident, or a task.
--   **[Meeting Extensions for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/meeting-extensibility-ms-teams.md)**  
-The Meeting extensions for Microsoft Teams enables the major incident manager, and the participants to view the communication tasks from within Microsoft Teams during an active conference call.
 
 **Parent Topic:**[Exploring ServiceNow for Microsoft 365](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/explore-sn-teams.md)
 

@@ -8,9 +8,11 @@ product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
 last_updated: "2026-06-18"
-reading_time_minutes: 6
+reading_time_minutes: 8
 keywords: [Azure Events, Azure event discovery, Azure patterns]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Azure Events pattern-based discovery
@@ -29,66 +31,255 @@ Download the [Cloud Discovery patterns spreadsheet](https://downloads.docs.servi
 
 Discovery uses patterns to find events created for Microsoft Azure Cloud components. If there are events that indicate the change of state in one of the Microsoft Azure Cloud components, it triggers the discovery of Microsoft Azure Cloud components using the patterns.
 
-|Pattern|CI|
-|-------|---|
-|Azure Application LB Event|Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|
-|Azure Availability Set Event|Availability Set \[cmdb\_ci\_availability\_set\]|
-|Azure Classic LB Event|Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|
-|Azure DataBase Event|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
-|Azure Express Route Circuit Event|Cloud Direct Connect \[cmdb\_ci\_cloud\_direct\_connect\]|
-|Azure Functions Event|Cloud Function \[cmdb\_ci\_cloud\_function\]|
-|Azure Local Network Gateway Event|Virtual Private Gateway \[cmdb\_ci\_virtual\_pvt\_gateway\]|
-|Azure NAT Gateway Event|NAT Gateway \[cmdb\_ci\_nat\_gateway\]|
-|Azure Network Event|Cloud Network \[cmdb\_ci\_network\]|
-|Azure NIC Event|Cloud Mgmt Network Interface \[cmdb\_ci\_nic\]|
-|Azure Private DNS Zone Event|DNS Zone \[cmdb\_ci\_dns\_zone\]|
-|Azure Public IP Event|Cloud Public IP Address \[cmdb\_ci\_cloud\_public\_ipaddress\]|
-|Azure Resource Group Event|Resource Group \[cmdb\_ci\_resource\_group\]|
-|Azure Security Group Event|Compute Security Group \[cmdb\_ci\_compute\_security\_group\]|
-|Azure Storage Account Event|Cloud Storage Account \[cmdb\_ci\_cloud\_storage\_account\]|
-|Azure Virtual Machine Event|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
-|Azure Virtual Network Gateway Connection Event|Virtual Network Gateway Connection \[cmdb\_ci\_vpc\_gateway\_connection\]|
-|Azure Virtual Network Peerings Event|Virtual Network Peering \[cmdb\_ci\_vnet\_peering\]|
-|Azure VM Scale Set Event|Instance Scale Set \[cmdb\_ci\_instance\_scale\_set\]|
+Event patterns monitor changes to Microsoft Azure Cloud resources and update the CIs that the parent discovery patterns populate.
 
-**Parent Topic:**[Microsoft Azure Cloud discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-cloud-discovery-patterns.md)
+<table id="table_fmp_4td_mmb"><thead><tr><th>
 
-**Related topics**  
+Pattern
+
+</th><th>
+
+CI
+
+</th><th>
+
+Parent pattern
+
+</th></tr></thead><tbody><tr><td>
+
+Azure Application LB Event
+
+</td><td>
+
+Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]
+
+</td><td>
+
+-   Azure - Application LB \(LP\).
+
+For more information, see [Azure Application LB pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-application-lb-pattern.md).
+
+-   Azure Application Gateway \(LP\).
+
+For more information, see [Microsoft Azure Application Gateway discovery with Patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-application-gateway-discovery.md).
 
 
-[Azure Application LB pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-application-lb-pattern.md)
+</td></tr><tr><td>
 
-[Azure availability sets discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-availability-sets-patterns.md)
+Azure Availability Set Event
 
-[Azure Classic Load Balancer pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-classic-load-balancer-pattern.md)
+</td><td>
 
-[Azure Database pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-database-pattern.md)
+Availability Set \[cmdb\_ci\_availability\_set\]
 
-[Azure Express Route Circuit pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-express-route-circuit-pattern.md)
+</td><td>
 
-[Microsoft Azure Functions discovery with Patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-function-discovery.md)
+Azure - Availability Set \(LP\).For more information, see [Azure availability sets discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-availability-sets-patterns.md).
 
-[Azure Local Network Gateway pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-local-network-gateway-pattern.md)
+</td></tr><tr><td>
 
-[Azure NAT Gateway pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-nat-gateway-pattern.md)
+Azure Classic LB Event
 
-[Azure Network and Subnet pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-network-subnet-pattern.md)
+</td><td>
 
-[Azure NIC pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-nic-pattern.md)
+Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]
 
-[Azure Private DNS Zone pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-private-dns-zone-pattern.md)
+</td><td>
 
-[Azure Public IP pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-public-ip-pattern.md)
+Azure - Classic LB \(LP\).For more information, see [Azure Classic Load Balancer pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-classic-load-balancer-pattern.md).
 
-[Azure Resource Group pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-resource-group-pattern.md)
+</td></tr><tr><td>
 
-[Azure Security Group pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-security-group-pattern.md)
+Azure DataBase Event
 
-[Azure Storage Account pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-storage-account-pattern.md)
+</td><td>
 
-[Azure virtual machine pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-vm-pattern.md)
+Cloud DataBase \[cmdb\_ci\_cloud\_database\]
 
-[Azure Virtual Network Gateway Connection pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-vng-connection-pattern.md)
+</td><td>
 
-[Azure Virtual Machine Scale Sets \(VMSS\) Instance discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/AzureVMScaleSetInstance.md)
+Azure DataBase \(LP\).For more information, see [Azure Database pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-database-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Express Route Circuit Event
+
+</td><td>
+
+Cloud Direct Connect \[cmdb\_ci\_cloud\_direct\_connect\]
+
+</td><td>
+
+Azure - Express Route Circuit \(LP\).For more information, see [Azure Express Route Circuit pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-express-route-circuit-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Functions Event
+
+</td><td>
+
+Cloud Function \[cmdb\_ci\_cloud\_function\]
+
+</td><td>
+
+Azure - Functions \(LP\).For more information, see [Microsoft Azure Functions discovery with Patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-function-discovery.md).
+
+</td></tr><tr><td>
+
+Azure Local Network Gateway Event
+
+</td><td>
+
+Virtual Private Gateway \[cmdb\_ci\_virtual\_pvt\_gateway\]
+
+</td><td>
+
+Azure - Local Network Gateway \(LP\).For more information, see [Azure Local Network Gateway pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-local-network-gateway-pattern.md).
+
+</td></tr><tr><td>
+
+Azure NAT Gateway Event
+
+</td><td>
+
+NAT Gateway \[cmdb\_ci\_nat\_gateway\]
+
+</td><td>
+
+Azure - NAT Gateway \(LP\).For more information, see [Azure NAT Gateway pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-nat-gateway-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Network Event
+
+</td><td>
+
+Cloud Network \[cmdb\_ci\_network\]
+
+</td><td>
+
+Azure - Network and Subnet \(LP\).For more information, see [Azure Network and Subnet pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-network-subnet-pattern.md).
+
+</td></tr><tr><td>
+
+Azure NIC Event
+
+</td><td>
+
+Cloud Mgmt Network Interface \[cmdb\_ci\_nic\]
+
+</td><td>
+
+Azure - NIC \(LP\).For more information, see [Azure NIC pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-nic-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Private DNS Zone Event
+
+</td><td>
+
+DNS Zone \[cmdb\_ci\_dns\_zone\]
+
+</td><td>
+
+Azure - Private DNS Zone \(LP\).For more information, see [Azure Private DNS Zone pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-private-dns-zone-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Public IP Event
+
+</td><td>
+
+Cloud Public IP Address \[cmdb\_ci\_cloud\_public\_ipaddress\]
+
+</td><td>
+
+Azure - Public IP \(LP\).For more information, see [Azure Public IP pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-public-ip-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Resource Group Event
+
+</td><td>
+
+Resource Group \[cmdb\_ci\_resource\_group\]
+
+</td><td>
+
+Azure - Resource Group \(LP\).For more information, see [Azure Resource Group pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-resource-group-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Security Group Event
+
+</td><td>
+
+Compute Security Group \[cmdb\_ci\_compute\_security\_group\]
+
+</td><td>
+
+Azure - Security Group \(LP\).For more information, see [Azure Security Group pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-security-group-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Storage Account Event
+
+</td><td>
+
+Cloud Storage Account \[cmdb\_ci\_cloud\_storage\_account\]
+
+</td><td>
+
+Azure - Storage Account \(LP\).For more information, see [Azure Storage Account pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-storage-account-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Virtual Machine Event
+
+</td><td>
+
+Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]
+
+</td><td>
+
+Azure - Virtual Machine \(LP\).For more information, see [Azure virtual machine pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-vm-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Virtual Network Gateway Connection Event
+
+</td><td>
+
+Virtual Network Gateway Connection \[cmdb\_ci\_vpc\_gateway\_connection\]
+
+</td><td>
+
+Azure - Virtual Network Gateway Connection \(LP\).For more information, see [Azure Virtual Network Gateway Connection pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-vng-connection-pattern.md).
+
+</td></tr><tr><td>
+
+Azure Virtual Network Peerings Event
+
+</td><td>
+
+Virtual Network Peering \[cmdb\_ci\_vnet\_peering\]
+
+</td><td>
+
+Azure - Network and Subnet \(LP\).For more information, see [Azure Network and Subnet pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-network-subnet-pattern.md).
+
+</td></tr><tr><td>
+
+Azure VM Scale Set Event
+
+</td><td>
+
+Instance Scale Set \[cmdb\_ci\_instance\_scale\_set\]
+
+</td><td>
+
+Azure - VM Scale Set \(LP\).For more information, see [Azure Virtual Machine Scale Sets \(VMSS\) Instance discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/AzureVMScaleSetInstance.md).
+
+</td></tr></tbody>
+</table>**Parent Topic:**[Microsoft Azure Cloud discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-cloud-discovery-patterns.md)
 

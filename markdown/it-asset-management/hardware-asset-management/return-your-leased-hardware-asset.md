@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Manage your expiring contracts for leased hardware assets, Asset lifecycle and disposal, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Return your leased hardware asset
@@ -28,15 +30,15 @@ After you choose to return your leased asset, various Contract Asset tasks are c
 
 1.  Open a lease record.
 
-<table id="choicetable_fkk_5d3_4xb"><thead><tr><th align="left" id="d309715e58">
+<table id="choicetable_fkk_5d3_4xb"><thead><tr><th align="left" id="d316997e60">
 
 UI
 
-</th><th align="left" id="d309715e61">
+</th><th align="left" id="d316997e63">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d309715e67">
+</th></tr></thead><tbody><tr><td id="d316997e69">
 
 **Core UI**
 
@@ -46,7 +48,7 @@ Action
 2.  Select a lease record.
 
 
-</td></tr><tr><td id="d309715e100">
+</td></tr><tr><td id="d316997e102">
 
 **Hardware Asset Workspace**
 

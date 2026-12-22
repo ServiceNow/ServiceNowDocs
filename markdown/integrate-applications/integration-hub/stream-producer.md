@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 8
 keywords: [Stream Producer, Change Data Capture, Kafka, Stream Connect, data export]
 breadcrumb: [Using Stream Connect for Apache Kafka, Import and stream data, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Stream Producer

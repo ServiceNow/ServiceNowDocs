@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-10-23"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 keywords: [event alert criteria, alert severity, alert thresholds, event alert conditions]
 breadcrumb: [Creating an event rule, Managing alert rules, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define alert criteria
@@ -31,7 +33,7 @@ Role required: sn\_dex.admin
 
 4.  In the Alert when section, select a time period.
 
-5.  Under **Clear the alert when**, define the conditions for when to clear the alert.
+5.  Under **Clear alert when**, define the conditions for when to clear the alert.
 
 6.  Select **Next**.
 

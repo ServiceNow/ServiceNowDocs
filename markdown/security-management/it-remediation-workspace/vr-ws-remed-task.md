@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Create a remediation task manually in the IT Remediation Workspace, Use, IT Remediation Workspace, Vulnerability Response Workspaces, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use remediation task records in the IT Remediation Workspace
@@ -49,15 +53,15 @@ See the vulnerable CIs assigned to you and your groups that have vulnerabilities
 
 5.  Refer to the following table for the UI actions you can perform from the remediation task record.
 
-<table id="choicetable_rrb_qt4_1qb"><thead><tr><th align="left" id="d325780e149">
+<table id="choicetable_rrb_qt4_1qb"><thead><tr><th align="left" id="d336861e153">
 
 Task
 
-</th><th align="left" id="d325780e152">
+</th><th align="left" id="d336861e156">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d325780e158">
+</th></tr></thead><tbody><tr><td id="d336861e162">
 
 **Click a related items link**
 
@@ -71,7 +75,7 @@ Description
 -   State Change Approvals - View the false positive and exception requests associated with this record. If there are no requests, this related list item is not displayed.
  Opened records remain displayed as tabs until you close them.
 
-</td></tr><tr><td id="d325780e192">
+</td></tr><tr><td id="d336861e196">
 
 **Click a link to open a record**
 
@@ -79,7 +83,7 @@ Description
 
 From list displayed on opened records from the related items links, view more details about the records, the associated vulnerabilities, affected CIs \(assets\), detection data, impacted services, and associated records.
 
-</td></tr><tr><td id="d325780e201">
+</td></tr><tr><td id="d336861e205">
 
 **Click a UI action**
 
@@ -94,7 +98,7 @@ From list displayed on opened records from the related items links, view more de
 -   Save - Save any changes and update the record.
 
 
-</td></tr><tr><td id="d325780e235">
+</td></tr><tr><td id="d336861e239">
 
 **Add a work note or attach a file**
 
@@ -102,7 +106,7 @@ From list displayed on opened records from the related items links, view more de
 
 In the far right of the screen, click the **Activity** icon \(lightening icon\) and enter a work note. Click the icon to toggle the panel.You can also upload a file.
 
-</td></tr><tr><td id="d325780e251">
+</td></tr><tr><td id="d336861e255">
 
 **Set filters for a column on a list**
 
@@ -110,7 +114,7 @@ In the far right of the screen, click the **Activity** icon \(lightening icon\) 
 
 Select a column and expand the vertical three dots menu to view options that further filter the data in the column. For example, with the Overview-related item selected, you might prefer to sort the Risk rating column so that only critical items display.
 
-</td></tr><tr><td id="d325780e263">
+</td></tr><tr><td id="d336861e267">
 
 **Filter a column by a selected row**
 

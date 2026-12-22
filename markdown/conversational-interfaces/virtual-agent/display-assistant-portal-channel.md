@@ -7,9 +7,12 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-10-27"
+last_updated: "2026-12-14"
 reading_time_minutes: 12
 breadcrumb: [Create a chat assistant, View assistants, Configure assistants overview, Create assistants, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Display your assistant on a portal, channel, or mobile app
@@ -34,7 +37,7 @@ For a comparison of standard, enhanced, and premium chat experiences, see [Using
 -   [Enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/nava-enhanced-chat.md) is a conversational experience that includes a dynamic, movable, and resizable chat window, plus access to multiple active conversations.
 -   [Premium chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/nava-integrated-chat.md) is a contextual chat experience that appears throughout the platform, adapting its behavior and interface based on where users are and what they’re doing.
 
-If your instance is eligible, you can opt in to the premium chat experience. ServiceNow performs a set of readiness checks to determine whether your instance is eligible for premium chat. The default chat experience is enhanced chat. However, if you also previously had standard chat enabled, you still have that as an option.
+Premium chat is available when your instance is eligible. ServiceNow performs a set of readiness checks to determine whether your instance is eligible for premium chat. For new customers, eligible display experiences default to premium chat. If premium chat isn’t an eligible option for a display experience, such as some legacy portals, the default is enhanced chat. If you’re an existing customer who already had at least one display experience configured before upgrading, you can choose between premium chat and enhanced chat. If you also previously had standard chat enabled, you still have that as an option.
 
 An alert is shown when:
 
@@ -63,13 +66,17 @@ In premium chat, some catalog items open in a catalog form instead of a conversa
 
     Natural Language Understanding \(NLU\) and large language model \(LLM\) topic discovery cannot coexist in the same portal.
 
-    1.  Choose the standard/enhanced chat experience or the premium chat experience. Select **Add**.
+    1.  Choose the standard/enhanced chat experience or the premium chat experience.
+
+        If you’re a new customer, premium chat is selected by default and is the only option shown. If premium chat isn’t eligible for the portal, enhanced chat is the default.
+
+        Select **Add**.
 
         For more information, see [Standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/nava-standard-chat.md), [Enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/nava-enhanced-chat.md), or [Premium chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/nava-integrated-chat.md).
 
         \[Omitted image "NAinVA-add-chat-exp-072026.png"\] Alt text: Opt in to premium chat for your portal.
 
-        When you add an assistant to a portal, the chat experience options are:
+        If you’re an existing customer, when you add an assistant to a portal, the chat experience options are:
 
         -   Enhanced chat with a dynamic, movable, and resizable chat window.
         -   Enhanced chat with the option to allow the search bar to open into a full-page chat experience.
@@ -92,7 +99,9 @@ In premium chat, some catalog items open in a catalog form instead of a conversa
             -   Enhanced chat with the option to allow the search bar to open into a full-page chat experience.
             -   Premium chat that opens the search bar into a full-page chat experience.
         -   For portals that do not have AI Search enabled, you can choose between standard chat and enhanced chat with a dynamic, movable, and resizable chat window.
-        Enhanced chat and premium chat \(full-page experience\) are supported for default Customer Service Management \(CSM\) portals such as Business Portal, CSM Portal, and Consumer Service Portal \(CSP\). CSM portals must have AI Search enabled. Enhanced chat is the default when an assistant is added to a default CSM portal.
+        Enhanced chat and premium chat \(full-page experience\) are supported for default Customer Service Management \(CSM\) portals such as Business Portal, CSM Portal, and Consumer Service Portal \(CSP\). CSM portals must have AI Search enabled.
+
+        For new customers, premium chat is the default when an assistant is added to a default CSM Portal that is eligible for premium chat. Otherwise, enhanced chat is the default.
 
         For premium chat, your premium messages and premium fallbacks are prefilled with what you had in your legacy messages and legacy fallbacks. Review the settings to verify that everything was prefilled correctly.
 
@@ -124,7 +133,11 @@ In premium chat, some catalog items open in a catalog form instead of a conversa
 
     In the **Mobile** tab, if no mobile app is selected to display standard chat or enhanced chat, users see the traditional NLU Virtual Agent in the mobile app. You can display an assistant with these mobile app components: mobile search widget, chat launcher, prominent action button override, and custom app \(mobile SDK\).
 
-    The following table shows the chat experiences that are available when you edit a mobile widget's display experience or add an assistant to a new mobile widget. Options vary based on existing configuration.
+    The table shows available chat experiences when you edit a mobile widget's display experience or add an assistant to a new mobile widget.
+
+    Options vary based on existing configuration.
+
+    For new customers, premium chat is the default. It is the only option shown, unless premium chat isn’t eligible for the mobile widget, in which case enhanced chat is the default.
 
 <table id="table_bx3_bh3_njc"><thead><tr><th>
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage enterprise asset repair tasks using the Mobile Agent application, Managing enterprise assets and tasks using the Mobile Agent application, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Close an enterprise asset repair task using the Mobile Agent application
@@ -48,15 +50,15 @@ You can close any task that belongs to the following task types:
 
 7.  On the Repair task input form screen, enter the result of your task.
 
-<table id="choicetable_g14_wv2_yxb"><thead><tr><th align="left" id="d194479e170">
+<table id="choicetable_g14_wv2_yxb"><thead><tr><th align="left" id="d198405e172">
 
 Task
 
-</th><th align="left" id="d194479e173">
+</th><th align="left" id="d198405e175">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d194479e179">
+</th></tr></thead><tbody><tr><td id="d198405e181">
 
 **Troubleshoot asset**
 
@@ -67,7 +69,7 @@ In the **Troubleshoot result** field, select any of the following:-   **Repairab
 -   **Redeployable**
 
 
-</td></tr><tr><td id="d194479e205">
+</td></tr><tr><td id="d198405e207">
 
 **Repair asset**
 
@@ -78,7 +80,7 @@ In the **Repair result** field, select any of the following: -   **Repaired**
 -   **Redeployable**
 
 
-</td></tr><tr><td id="d194479e231">
+</td></tr><tr><td id="d198405e233">
 
 **Evaluate asset**
 

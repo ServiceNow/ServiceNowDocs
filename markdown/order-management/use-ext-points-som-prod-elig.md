@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configuring product offer eligibility, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Configuring product offer eligibility, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use extension points in product eligibility
@@ -20,10 +22,23 @@ To access the available extension points, navigate to **All** &gt; **Scripted Ex
 |---------------|-----------|
 |sn\_prd\_pm.EligibilityRulesExtensionPoint|Extension point for defining eligibility methods for product catalogs, categories, and offerings.|
 
+Product eligibility filtering runs only through implementations of the sn\_prd\_pm.EligibilityRulesExtensionPoint extension point. The following default implementations are available:
+
+-   **SalesAgreementEligibilityImplementationOOB**
+
+    Part of Product Catalog Management and installed with Sales Agreement. Applies only when the transaction header has a sales agreement.
+
+-   **RuleMatrixEligibilityImplementationOOB**
+
+    Installed with the Product and Pricing Rules plugin \(com.sn\_csm\_price\_mtrx\). Applies the rules in the product eligibility matrices.
+
+
+**Parent Topic:**[Configuring product offer eligibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-sales-eligibility.md)
+
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

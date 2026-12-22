@@ -7,7 +7,7 @@ release: brazil
 product: Connections and Credentials
 classification: connections-and-credentials
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Create and test your credentials, Get started with credentials, Connections and Credentials, Access Management]
 ---
@@ -105,10 +105,13 @@ Integration Type
 
 </td><td>
 
-Indicates the integration type for the credential. Invoke an API of a third-party with an OAuth request that generates an OAuth token that is system or user specific. Following are the integration types:-   **System**: Pull the token information based on the requester profile. The **System** integration type supports the following authentication mechanisms:
-    1.  Security Assertion Markup Language \(SAML\)
-    2.  JSON Web Token \(JWT\)
--   **Personal**: Pull the token information that is user-specific. The MID Server user must have the `oauth_admin` role. The **Personal** and **System** integration types support the following grant types:
+Indicates the integration type for the credential. Invoke an API of a third-party with an OAuth request that generates an OAuth token that is system or user specific. Following are the integration types:-   **System**: Pull the token information based on the requester profile. The **System** integration type supports the following grant types:
+    1.  Authorization Code
+    2.  Resource Owner Password Credentials
+    3.  Client Credentials
+    4.  JWT \(JSON Web Token\) Bearer
+    5.  SAML2 \(Security Assertion Markup Language\) Bearer
+-   **Personal**: Pull the token information that is user-specific. The MID Server user must have the `oauth_admin` role. The **Personal** integration type supports the following grant types:
     1.  Authorization Code
     2.  Resource Owner Password Credentials
 

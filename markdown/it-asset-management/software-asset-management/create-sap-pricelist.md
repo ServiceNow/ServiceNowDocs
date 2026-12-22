@@ -9,7 +9,10 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [create custom SAP price list, SAP price list, SAP named user types, samp\_price\_list, default named user type, SAP license management]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create custom SAP price lists
@@ -18,11 +21,11 @@ Create custom SAP price lists so that you can track and manage SAP licenses base
 
 ## Before you begin
 
-Role required: sam\_admin
-
 **Note:** The custom SAP named user types that you create directly on your ServiceNow instance aren’t reflected in your SAP system. You must make the same changes in your SAP system.
 
 **Important:** You can create custom SAP price lists in both the Software Asset Management classic application and the Software Asset Workspace. Use the following steps to create custom SAP price lists in the Software Asset Management classic application. For details on how to create custom SAP price lists in the Software Asset Workspace, see [Create custom SAP price lists in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sap-prcielists-workspace.md).
+
+Role required: sam\_admin
 
 ## Procedure
 
@@ -53,7 +56,7 @@ Role required: sam\_admin
 
         The Custom Price List record opens.
 
-    2.  In the **Named User Types** related list, select **New**.
+    2.  In the Named User Types related list, select **New**.
 
     3.  On the form, fill in the fields.
 
@@ -63,14 +66,14 @@ Role required: sam\_admin
         |Price List|Price list that you want to associate the named user type with. This field populates automatically.|
         |Is developer|Option that indicates if users with this named user type have a developer role.|
         |Grants access to|Applications that the named user type has access to.|
-        |Value|Alphanumerical value that identifies the named user type.|
+        |Value|Alphanumeric value that identifies the named user type.|
         |Rank|Priority of the named user type during reconciliation. Lower rank values correlate with a higher priority during reconciliation.|
         |Is licensable|Option that indicates if the named user type can be licensed.|
         |Active|Option that indicates if the named user type is active.|
 
     4.  Select **Submit**.
 
-    5.  Repeat steps a to c for each custom named user type that you want to add.
+    5.  Repeat steps b to d for each custom named user type that you want to add.
 
 
 **Parent Topic:**[Software Asset Management publisher pack for SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sap-publisher-pack.md)
@@ -82,7 +85,9 @@ Role required: sam\_admin
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[Transform maps for the SAP publisher pack]()
+
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -105,8 +110,6 @@ Role required: sam\_admin
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Legacy: Additional Security Analyst Workspace configuration, Legacy: Configure the Security Analyst Workspace, Install and configure Security Incident Response, Security Incident Response setup, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Legacy: Related List configuration
@@ -25,7 +29,7 @@ The Security Incident Response UI \[sn\_app\_secops\_ui\] is no longer deployed,
 To add a Related List Group, follow these steps:
 
 1.  Navigate to **Security Incidents** &gt; **Analyst Workspace Setup \(New UI\)** &gt; **Related List Configurations**.
-2.  Click **New** to add a new Related List Group. Enter the Group Name and the Order in which it should be appear on the Incidents \(New UI\) page.
+2.  Click **New** to add a new Related List Group. Enter the Group Name and the Order in which it should appear on the Incidents \(New UI\) page.
 3.  Click **Submit**. The newly added group appears in the Related List Groups page.
 
 **Add a Related List**

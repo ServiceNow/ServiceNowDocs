@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Launcher screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a launcher screen
@@ -34,15 +36,15 @@ The launcher screen configuration page contains all the sections that make up a 
 
 3.  Create a launcher screen by using one of the following methods.
 
-<table id="choicetable_e2v_z3s_s1c"><thead><tr><th align="left" id="d84165e94">
+<table id="choicetable_e2v_z3s_s1c"><thead><tr><th align="left" id="d85351e96">
 
 Method
 
-</th><th align="left" id="d84165e97">
+</th><th align="left" id="d85351e99">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d84165e103">
+</th></tr></thead><tbody><tr><td id="d85351e105">
 
 **Using the Screens menu option**
 
@@ -52,7 +54,7 @@ Procedure
 2.  Select the Launcher screen type, and then select **Continue**.
 
 
-</td></tr><tr><td id="d84165e130">
+</td></tr><tr><td id="d85351e132">
 
 **Using the All mobile records menu option**
 

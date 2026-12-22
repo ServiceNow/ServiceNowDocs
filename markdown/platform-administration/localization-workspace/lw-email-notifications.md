@@ -1,25 +1,27 @@
 ---
-title: Creating email notifications for Localization Workspace
-description: As an admin, you can set up email notifications for events in Localization Workspace.
+title: Creating email notifications for Language Governance Center
+description: As an admin, you can set up email notifications for events in Language Governance Center.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/localization-workspace/lw-email-notifications.html
 release: brazil
 product: Localization Workspace
 classification: localization-workspace
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 1
-breadcrumb: [Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, ServiceNow AI Platform]
+breadcrumb: [Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# Creating email notifications for Localization Workspace
+# Creating email notifications for Language Governance Center
 
-As an admin, you can set up email notifications for events in Localization Workspace.
+As an admin, you can set up email notifications for events in Language Governance Center.
 
 Keep your requestors and fulfillers informed by configuring email notifications in the system. Emails can be triggered by events or dates.
 
 -   **[Create email notifications for completed translation jobs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-email-notif-completed-jobs.md)**  
-Configure email notifications so you can be informed when Localization Workspace translation jobs are completed.
+Configure email notifications so you can be informed when Language Governance Center translation jobs are completed.
 -   **[Create email notifications for translation request due dates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-email-notif-due-dates.md)**  
 As an admin, you can create email notifications triggered by translation request due dates.
 

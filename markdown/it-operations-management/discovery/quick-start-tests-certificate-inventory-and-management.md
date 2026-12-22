@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-10-22"
 reading_time_minutes: 1
 breadcrumb: [Reference, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Quick start tests for Certificate Inventory and Management

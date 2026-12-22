@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Issue Page Configuration module, Landing Page Configurations module, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Link a new Issue Page Configuration record to a workspace
@@ -30,7 +32,7 @@ When a new issue configuration is created and saved in the Issue Page Configurat
 
 1.  Create a new issue configuration in the Issue page configurations record.
 
-    For instructions, see [Create a new Issue Page Configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-new-issue-page-configuration.md).
+    For instructions, see [Create an Issue Page Configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-new-issue-page-configuration.md).
 
 2.  Copy the sys\_id of the new configuration and keep note of it.
 

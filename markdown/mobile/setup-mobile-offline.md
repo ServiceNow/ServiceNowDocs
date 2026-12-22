@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Offline mobile apps, Align apps, screens, and functions, Offline mode setup options, Offline mode, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Set up offline mode for mobile apps
@@ -38,7 +40,7 @@ Decide which mobile apps support offline mode to set the foundation for the enti
 
 4.  Under **Mobile push application**, select which app type the offline scheduled download should be associated with.
 
-    For more information, see [Configure scheduled offline caching](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/scheduled-offline-caching.md).
+    For more information, see [Configure scheduled offline caching process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/scheduled-offline-caching.md).
 
 5.  Under **Settings**, select **Offline enabled**.
 

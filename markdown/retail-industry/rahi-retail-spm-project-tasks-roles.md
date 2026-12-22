@@ -9,6 +9,9 @@ last_updated: "2026-09-17"
 reading_time_minutes: 3
 keywords: [location\_project\_stakeholder, location\_manager\_project\_stakeholder, project task roles, visible to customer]
 breadcrumb: [Reference, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Roles and visibility for project tasks

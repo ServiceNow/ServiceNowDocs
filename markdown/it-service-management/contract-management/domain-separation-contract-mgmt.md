@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Contract Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Domain separation and Contract Management
@@ -45,6 +47,8 @@ For more information on support levels, see [Application support for domain sepa
 [Contract Management use]()
 
 [Condition check definitions]()
+
+[Contract model types]()
 
 [Domain separation for service providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/domain-sep-landing-page.md)
 

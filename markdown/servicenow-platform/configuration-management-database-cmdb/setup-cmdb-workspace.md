@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configure, CMDB Workspace, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Set up CMDB Workspace
@@ -76,7 +78,7 @@ Home view is the default view of CMDB Workspace and you can also use other views
 -   [My Work view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-govern-view.md): Manage CMDB Data Manager tasks such as [attestation tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/attesting-cis.md), that are assigned to you.
 -   [CMDB 360 view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-cmdb360-view.md): View aggregations and analysis of CMDB 360 data on a dashboard, and create CMDB 360 queries.
 -   [Management view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-mangmnt-view.md): View recent key activities and health indicators for the CMDB, and access management tools and dashboards \(accessible only to CMDB admins\) that support your management tasks.
--   [Insights view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-insights-view.md): View level of adoption of key CMDB tools, features, and application services. Explore benefits and install those tools and features to maximize the efficiency of your CMDB functionality.
+-   [Insights view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-insights-view.md): View level of adoption of key CMDB tools, features, application services, and security exposure. Explore benefits and install those tools and features to maximize the efficiency of your CMDB functionality.
 
 **Parent Topic:**[Configuring CMDB Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/configuring-cmdb-workspace.md)
 

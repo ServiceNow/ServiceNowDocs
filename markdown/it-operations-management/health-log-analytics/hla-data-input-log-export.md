@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [ServiceNow, Log Export, Health Log Analytics, HLA, manual, data input, configuration]
 breadcrumb: [Manual data input configuration, Set up data inputs manually, Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure a ServiceNow Log Export data input in Health Log Analytics manually
@@ -21,7 +23,7 @@ Set up a data input for monitoring ServiceNow instance node logs from both Java 
 
 **Note:** Only a single ServiceNow Log Export data input can exist in the system. This data input doesn't run on a MID Server.
 
--   Verify that the Log Export Service \(LES\) is installed on your ServiceNow instance. LES is a ServiceNow Platform tool under a different license than Health Log Analytics that enables you to export your system logs seamlessly into HLA. For more information, see .
+-   Verify that the Log Export Service \(LES\) is installed on your ServiceNow instance. LES is a ServiceNow Platform tool under a different license than Health Log Analytics that enables you to export your system logs seamlessly into HLA. For more information, see [Log Export Service \(LES\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/les-intro.md).
 -   Verify that the Hermes Messaging Service is up and running:
     1.  Navigate to **All** &gt; **Hermes Messaging Service** &gt; **Diagnostics**.
     2.  Ensure that the status icon is green, signifying that the service is active.

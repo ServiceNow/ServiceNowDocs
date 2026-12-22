@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mc-ai-cost-net-ai-return.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
-reading_time_minutes: 4
+last_updated: "2026-12-22"
+reading_time_minutes: 5
 breadcrumb: [Cost, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # AI cost and net AI return
@@ -32,6 +34,8 @@ AI cost tracking provides the following benefits:
 Control Tower calculates cost at the vendor level, because usage details for external vendors are available for the vendor rather than for each agent. For each vendor, the calculation uses the unit consumption, such as tokens, and the cost. A breakdown at the AI system level appears where that data is available.
 
 Integrated vendors, such as ServiceNow, the Vertex AI service, the Amazon Bedrock service, and the Azure Foundry service, use the trace integration to capture token consumption. When the API endpoint and the validation key are configured, Control Tower tracks cost for those vendors automatically.
+
+**Note:** Integrated cost tracking for third-party vendors, such as Microsoft, Google, and Amazon, requires observability. If observability isn't available on your instance, for example in regulated markets, ServiceNow is the only integrated vendor available. To track costs for other vendors, add them under Other vendors. For more information, see [Add costs for other vendors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mc-add-and-configure-costs-for-non-integrated-vendors.md).
 
 You can define cost in two ways. Input and output token cost applies a separate rate to every million input tokens and output tokens. Direct cost applies a total cost that you enter, without a unit consumption.
 

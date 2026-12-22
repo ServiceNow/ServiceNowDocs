@@ -11,6 +11,8 @@ last_updated: "2026-11-17"
 reading_time_minutes: 4
 keywords: [VMware vCenter, Discovery VMware vCenter]
 breadcrumb: [Operating systems discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery for VMware vCenter

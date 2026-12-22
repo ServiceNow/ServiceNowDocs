@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [activate SIR application, activate plugin dependencies, SIR license activation]
 breadcrumb: [Download an application from the ServiceNow Store for the first time, Security Operations and the ServiceNow Store, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate a ServiceNow Store application

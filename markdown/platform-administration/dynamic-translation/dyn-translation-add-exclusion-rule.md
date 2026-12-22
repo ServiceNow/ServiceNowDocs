@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Exclusion Framework in Dynamic Translation, Configuring Dynamic Translation, Dynamic Translation, Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add new rules to Exclusion Framework
@@ -52,15 +54,15 @@ Exclusion rules must be unique within a domain. An attempted duplicate submissio
 
 3.  On the **Add Row** form, configure the fields according to the following guidance.
 
-<table id="choicetable_kb3_lpm_ddc"><thead><tr><th align="left" id="d349686e190">
+<table id="choicetable_kb3_lpm_ddc"><thead><tr><th align="left" id="d359432e192">
 
 Rule type
 
-</th><th align="left" id="d349686e193">
+</th><th align="left" id="d359432e195">
 
 Fields
 
-</th></tr></thead><tbody><tr><td id="d349686e199">
+</th></tr></thead><tbody><tr><td id="d359432e201">
 
 **Exact Match**
 
@@ -71,7 +73,7 @@ Fields
 -   **Order**: Optional. See the previous explanation.
 
 
-</td></tr><tr><td id="d349686e225">
+</td></tr><tr><td id="d359432e227">
 
 **Pattern Match**
 

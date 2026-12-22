@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Playbooks in Customer Service Management, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Playbook pages
@@ -186,7 +188,7 @@ Opening a case takes the agent to the first open assigned activity. An agent can
 
 </td></tr><tr><td>
 
-[Add an activity to a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-add-optional-activity.md)
+[Add an optional activity to a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-add-optional-activity.md)
 
 </td><td>
 

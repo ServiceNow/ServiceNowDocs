@@ -9,7 +9,9 @@ classification: operational-technology-incident-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Operational Technology Incident Management, Operational Technology]
+breadcrumb: [Managing OT incidents, Use, Operational Technology Incident Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Compose an email from an OT incident record
@@ -80,5 +82,5 @@ Updates that you want to send to a user or users that are related to the OT inci
 
 The email is sent to the user or users that you specified in the email template.
 
-**Parent Topic:**[Using Operational Technology Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-incident-management/using-operational-technology-incident-mgt.md)
+**Parent Topic:**[Managing OT incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-incident-management/managing-ot-incidents.md)
 

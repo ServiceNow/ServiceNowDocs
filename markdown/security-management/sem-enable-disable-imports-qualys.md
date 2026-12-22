@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Enable or disable the import of test results for a Qualys test group in the Vulnerability Manager Workspace]
 breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Enable or disable the import of test results for a Qualys test group

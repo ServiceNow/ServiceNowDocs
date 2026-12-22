@@ -9,6 +9,8 @@ last_updated: "2026-08-04"
 reading_time_minutes: 1
 keywords: [submit metric data tasks, bulk submission, metric data entry]
 breadcrumb: [Using GRC: Metrics to provide data, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Submit metric data tasks for a campaign
@@ -25,7 +27,7 @@ Use the filter on the **Metric data entry** tab to select a campaign or campaign
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Operational Sustainability Workspace**.
+1.  Navigate to **All** &gt; **Operational Sustainability Management** &gt; **Operational Sustainability Workspace**.
 
 2.  Select the **Metric tasks** icon.
 

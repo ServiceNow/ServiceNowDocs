@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quality issue management form
@@ -42,8 +44,8 @@ The Product non-conformance case task form enables you to add the case task deta
 The PQI form enables you to add the investigation details.
 -   **[Product quality investigation task form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-product-quality-investigation-task-form.md)**  
 Product quality investigation task form enables you to add the investigation case task details.
--   **[Remediation action plan form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plan-form.md)**  
-The Remediation action plan form enables you to add the remediation details.
+-   **[Correction plan form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plan-form.md)**  
+The Correction plan form enables you to add the correction plan details.
 -   **[Root cause analysis task form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-root-cause-analysis-task-form.md)**  
 Root cause analysis task form enables you to enter the root cause of the product non-conformance.
 -   **[Stakeholder form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-stakeholders-form.md)**  

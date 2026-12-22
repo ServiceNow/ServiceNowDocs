@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Insurance claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use the insurance claims workflow, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Process an Insurance claims case
@@ -30,15 +32,15 @@ This procedure references service definitions and products that are used in the 
 
 2.  Open the claim case and task in one of the following ways.
 
-<table id="choicetable_qdb_ln1_vcc"><thead><tr><th align="left" id="d31762e91">
+<table id="choicetable_qdb_ln1_vcc"><thead><tr><th align="left" id="d32407e93">
 
 Option
 
-</th><th align="left" id="d31762e94">
+</th><th align="left" id="d32407e96">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d31762e100">
+</th></tr></thead><tbody><tr><td id="d32407e102">
 
 **From the landing page**
 
@@ -46,7 +48,7 @@ Steps
 
 Select an active case from the My pending tasks or My open claims list.
 
-</td></tr><tr><td id="d31762e109">
+</td></tr><tr><td id="d32407e111">
 
 **From the case playbook**
 
@@ -60,7 +62,7 @@ Select an active case from the My pending tasks or My open claims list.
 -   Under one of the following stages, select the task activity to work on.
 
 
-</td></tr><tr><td id="d31762e158">
+</td></tr><tr><td id="d32407e160">
 
 **From an insurance claim case**
 
@@ -73,7 +75,7 @@ Select an active case from the My pending tasks or My open claims list.
 -   In the case, select the **Tasks** tab and select the claim task.
 
 
-</td></tr><tr><td id="d31762e206">
+</td></tr><tr><td id="d32407e208">
 
 **From the Insurance claim case tasks list**
 

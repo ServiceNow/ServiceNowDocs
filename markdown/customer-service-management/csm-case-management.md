@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Explore, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Case management for Customer Service Management
@@ -47,7 +49,9 @@ To learn more about case types, see [Customer Service Case Types](https://raw.gi
 
 A service definition refers to a specific type of service request that your agents can offer to customers for a case type. Service definitions establish a connection between the products, services, and case types so agents and customers can quickly access the relevant case types by the customer or product.
 
-To learn more about the service definitions, see [Service definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-service-definitions.md).
+To learn more about service definitions, see [Service definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-service-definitions.md).
+
+To configure service definitions, see [Configuring service definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-service-definitions-configure.md).
 
 ## Playbooks
 

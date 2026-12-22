@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aict-guided-setup.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-07"
+reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Guided setup
@@ -17,28 +19,30 @@ Configure Super Intelligence Control Tower in a logical sequence and track your 
 
 ## Key benefits
 
--   Track setup progress across all four configuration areas from a single summary page, so you know what's done and what's left.
--   Move between setup items in any order and complete them as your organization is ready, since each item's status is tracked independently rather than in a fixed sequence.
--   Start from default configuration where it's provided, and confirm or adjust it to fit your organization instead of configuring every item from scratch.
+-   Track setup progress across all configuration areas from a single summary page, so you can see which items are complete and which remain.
+-   Move between setup items in any order and complete them as your organization is ready, because each item's status is tracked independently rather than in a fixed sequence.
+-   Start from default configuration where it's provided, and confirm or adjust it to fit your organization instead of configuring every item manually.
 -   Review every configuration change made during setup, including the update set that captured it and who made it, from the Configuration activity list on the summary page.
 
 ## Setup areas
 
-Guided setup organizes configuration into four areas. [Guided setup areas](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-guided-setup-modules.md) lists every setup item within each area and the topic to reference for more detail.
+Guided setup organizes configuration into areas. Some areas contain smaller groups of setup items. For a list of every setup item and the topic to reference for more detail, see [Guided setup areas](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-guided-setup-modules.md).
 
--   **Users and roles.** Assign users to the AI Stewards, AI Product Owners, and AI Risk and Compliance Managers groups.
--   **AI asset inventory.** Bring ServiceNow and external AI assets into your inventory, and decide which assets to manage.
--   **Value and cost configuration.** Configure the templates and cost inputs used to calculate the value your AI assets deliver.
--   **ServiceNow AI settings.** Configure data sharing, deployment approval, and AI model provider settings that apply across your instance.
--   **Connectors.** Connectors integrate with Control Tower to create AI connections to discover AI agents from external AI platforms such as AWS, Azure, Copilot, Snowflake, Google Cloud Platform \(GCP\) Vertex AI and so on for centralized governance.
+-   Users and roles: Assign users to the AI Stewards, AI Product Owners, and AI Risk and Compliance Managers groups.
+-   AI asset inventory: Bring ServiceNow and external AI assets into your inventory, and decide which assets to manage.
+    -   Discover external AI assets: Create connectors to discover AI agents from external AI platforms such as AWS, Azure, Copilot, Snowflake, and Google Cloud Platform \(GCP\) Vertex AI, for centralized governance. Set up traces, or add assets manually if a connector can't reach them.
 
-    **Note:** The Connectors page is available only when the com.sn\_ai\_disc and sn\_sgc\_central plugins are installed.
+        **Note:** The connectors item is available only when the com.sn\_ai\_disc and sn\_sgc\_central plugins are installed.
 
--   AI Enterprise Foundation installs all the plugins so this guided page will also be visible.
+    -   Mark AI assets as Managed: Mark assets as managed manually, or set rules that mark discovered assets as managed automatically.
+-   Value &amp; cost configuration: Configure the templates and cost inputs used to calculate the value your AI assets deliver.
+-   ServiceNow AI settings: Configure data sharing, deployment approval, and AI model provider settings that apply across your instance.
 
-## Required roles
+Guided setup is visible only when the required plugins are installed.
 
-The AI Steward \[sn\_ai\_governance.ai\_steward\] and sn\_ia\_config.ia\_user roles are required to access guided setup. For information about opening guided setup, see [Access guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-access-guided-setup.md).
+## ServiceNow Otto for Setup
+
+Guided setup opens in a configuration console in ServiceNow Otto for Setup. When you open a page from a setup step, such as creating a template or adding a user, the page opens inside the step. You can also ask the console to help with setup, such as updating data controls, builder controls, and managed-asset rules, and assigning users and roles.
 
 -   **[Access guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-access-guided-setup.md)**  
 Configure Super Intelligence Control Tower in a logical sequence and track your progress toward a complete setup.

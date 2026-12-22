@@ -8,7 +8,7 @@ product: Document Management Services
 classification: document-management-services
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 4
 breadcrumb: [Use, Document Management, Document Services, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
@@ -38,15 +38,27 @@ Digital signing for documents is configured with a document template. You must d
 To configure digital signing for CAC or PIV smart cards, the following must be done:
 
 -   Use [Document Templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/document-templates-overview.md) to create and upload a PDF document
--   Set up certificates in the sys\_ca\_certificate table
--   Set up a map certificate in the sys\_user\_certificate table
+-   [Set up CA certificates and map user certificates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/set-up-certificates-cac-piv-signing.md)
 -   [Review the **com.snc.pdfsigning.validation.method** property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/property-value-cac-piv-signing.md)
 -   Sign and review the PDF document
+
+## Setup checklist
+
+Complete the following steps in order to set up digital signing with CAC or PIV smart cards.
+
+1.  **PKI team:** Provide the root and intermediate CA certificates, in PEM format, that issued the signers' CAC or PIV certificates. To verify, confirm that you have every certificate in the chain.
+2.  **Admin:** [Set up CA certificates and map user certificates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/set-up-certificates-cac-piv-signing.md).
+3.  **Admin:** [Specify the validation method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/property-value-cac-piv-signing.md).
+4.  **Admin:** [Set up and publish a document template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/create-document-template.md). To verify, confirm that the template is in the Published state.
+5.  **User:** Install Adobe Acrobat Reader and configure your browser to open downloaded PDFs in it. To verify, download a PDF and confirm that it opens in Adobe Acrobat Reader.
+6.  **User:** [Sign and send the PDF document](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/sign-pdf-documents-cac-piv.md).
 
 -   **[Install Document Template integration with digital signatures using a smart card](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/install-document-template-digital-signatures.md)**  
 You can install the Document Template integration with Digital Signatures using Smart Cards application \(com.sn.dt-digital-signature-smart-card-integration\) if you have the admin role.
 -   **[Set up a document template for signing documents using a CAC or PIV smart card](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/create-document-template.md)**  
 Set up a document template for PDF using a Common Access Card \(CAC\) or Personal Identification Verification \(PIV\) card. Set up certificates to automate and simplify the process of filling, reviewing, and signing a document online.
+-   **[Set up certificates for digital signing with CAC or PIV smart cards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/set-up-certificates-cac-piv-signing.md)**  
+Upload the certificate authority \(CA\) certificates that issued your signers' smart card certificates, and map each signer's certificate to a user record.
 -   **[Sign document templates for PDF documents using CAC or PIV smart card](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/sign-pdf-documents-cac-piv.md)**  
 Use the PDF document template to initiate digital signing, review, and generate a filled PDF document using a Common Access Card \(CAC\) or Personal Identification Verification \(PIV\) card.
 -   **[Review the digitally signed document](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/review-signed-documents.md)**  

@@ -10,6 +10,10 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Select your adoption blueprint, Adoption blueprints, Discovering adoption blueprints, Admin Center, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Modernize your change management process blueprint
@@ -52,7 +56,7 @@ Simplify, automate, and accelerate complex change processes using built-in AI, w
 
 </td><td>
 
-[Components installed with ITSM Roles - Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/installed-with-cm-itsm-roles.md)
+[Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/installed-with-cm-itsm-roles.md)
 
 </td><td>
 
@@ -72,7 +76,7 @@ Use change success scores for insight into change team and model historical perf
 
 </td><td>
 
-[Components installed with ITSM Roles - Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/installed-with-cm-itsm-roles.md)
+[Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/installed-with-cm-itsm-roles.md)
 
 </td><td>
 
@@ -135,7 +139,7 @@ Leverage ML for data-driven evaluation of historical change data to predict chan
 
 </td><td>
 
-[Components installed with ITSM Roles - Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/installed-with-cm-itsm-roles.md)
+[Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/installed-with-cm-itsm-roles.md)
 
 </td><td>
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace]
 breadcrumb: [Manage portfolio plans, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Collaborate on portfolio plans
@@ -39,15 +41,15 @@ The attachments and comments that you add from the portfolio plan's header, they
 
 4.  Add comments or attachments to the portfolio plan.
 
-<table id="choicetable_yrk_wkj_gvb"><thead><tr><th align="left" id="d238112e142">
+<table id="choicetable_yrk_wkj_gvb"><thead><tr><th align="left" id="d244192e144">
 
 Choice
 
-</th><th align="left" id="d238112e145">
+</th><th align="left" id="d244192e147">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d238112e151">
+</th></tr></thead><tbody><tr><td id="d244192e153">
 
 **Attachments**
 
@@ -55,7 +57,7 @@ Action
 
 In the Attachments tab, select **Browse** and upload a file.
 
-</td></tr><tr><td id="d238112e166">
+</td></tr><tr><td id="d244192e168">
 
 **Comments**
 

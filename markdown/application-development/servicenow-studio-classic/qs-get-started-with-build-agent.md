@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 3
 keywords: [Build Agent]
 breadcrumb: [ServiceNow Studio quick start, Explore, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Getting started with Build Agent in ServiceNow Studio
@@ -28,7 +30,7 @@ To get started, open ServiceNow Studio and enter a prompt into the main Build Ag
 Access Build Agent from several places.
 
 -   The home page of ServiceNow Studio contains the main chat panel for Build Agent.
--   The ServiceNow Otto icon \[Omitted image "sn-studio-conversations-icon.png"\] Alt text: in the activity bar opens the list of all current and past conversations with Build Agent.
+-   The ServiceNow Otto icon \[Omitted image "sn-studio-conversations-icon.png"\] Alt text: in the activity bar opens the list of all current and past chats with Build Agent.
 -   From the ServiceNow AI Platform, from the right-click **Configure** menu where you might edit business rules or client scripts, ServiceNow Studio opens with the Build Agent activated with your request.
 
 \[Omitted image "sn-studio-ba-chat.png"\] Alt text: Access Build Agent from the ServiceNow Studio home page.
@@ -50,7 +52,7 @@ Key Build Agent benefits include:
 Key capabilities of Build Agent include:
 
 -   Creating and updating applications in source code or metadata records.
--   Conversational interface.
+-   Chat interface.
 -   Support for file uploads.
 -   Code-related tasks such as rewriting tables, explaining code, validating and enhancing existing applications, and fixing application errors.
 

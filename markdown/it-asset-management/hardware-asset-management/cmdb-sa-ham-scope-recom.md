@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [model category recommendations, HAM scope selection logic, asset count ranking, ham\_scope\_recommendation\_criteria system property, HAM Pro resource categories]
 breadcrumb: [Use HAM advisor, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # HAM model category recommendations

@@ -9,7 +9,9 @@ classification: financial-services-payment-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Managing payment claims and debit approvals, Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Managing payment claims and debit approvals, Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a claim with an external refund
@@ -58,7 +60,7 @@ For an internal claim, the refund type can be external or internal.
         -   Claim bank
         -   Transaction ID
         -   Refund bank
-        For information on the Claim form field descriptions, see [Field descriptions for a claim case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/claim-form-fields.md).
+        For information on the Claim form field descriptions, see [Field descriptions for a claim case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/claim-form-fields.md).
 
     2.  In the **State** field, change the state of the case to **Awaiting Refund** and click **Update**.
 

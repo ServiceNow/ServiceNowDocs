@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/approving-approval-requests.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-14"
 reading_time_minutes: 5
 breadcrumb: [Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Working with approval requests as an approver
@@ -21,7 +23,7 @@ If your advanced approval admin has defined you as an approver or a member of an
 -   Approve or reject approval requests.
 -   Approve or reject escalated approval requests if your advanced approval admin has configured the escalation feature. An escalated approver handles requests that have been reassigned when the original approver hasn't acted on requests.
 -   Add other approvers, called ad-hoc approvers, if they are qualified to review approval requests for an approval rule and should be included in the approval process.
--   If your organization uses granular delegation as part of the HR Service Delivery application, delegate your approval responsibilities when you're not available.
+-   If your organization uses granular delegation as part of the Employee Service Management application, delegate your approval responsibilities when you're not available.
 
 ## Approval workflow
 
@@ -31,7 +33,7 @@ You evaluate requests based on business policies, financial rules, legal rules, 
 
 -   Details of the approval entity, such as quotes and their related pricing
 -   The approval reason or condition that triggered the request
--   Any comments provided by the requester
+-   Any message from the requester, which is saved as the request reason on the approval request
 
 You can approve or reject requests from different channels, depending on how the approval process is configured and your notification preferences for various channels.
 
@@ -56,27 +58,25 @@ When you reject an approval request, the advanced approval engine updates the ap
 When you reject an approval request, you specify the reason for the rejection. You can reject an approval request from:
 
 -   An email notification: An Approval Request Rejected notification is generated and sent to the requester. The notification indicates the request was rejected and the reason for rejection. The requester can modify the business item, such as a quote, and resubmit the request for approval.
--   From the step card in the approval workflow interface: Use the More options menu in the card to select the Reject option. You are prompted to enter the rejection reason.
-
-If you reject the request from an email notification, an Approval Request Rejected notification is generated and sent to the requester. The notification indicates the request was rejected and the reason for rejection. The requester can modify the business item, such as a quote, and resubmit the request for approval.
+-   From the step card in the approval workflow interface: Use the More options menu in the card to select the Reject option. You must enter a rejection reason to reject the request.
 
 In the approval workflow interface for a request that has been rejected, the Approvals tab shows the rejection reason for the request and the approver who rejected it. The approval step card shows the approval request state as Rejected. The requester can edit the quote as needed, then preview and resubmit the quote for approval.
 
 ## Escalation workflow
 
-When an approver doesn't act on an approval request within a certain time period, your advanced approval admin can designate an escalation assignee to handle the request. As an escalation assignee, you receive notifications for approval requests that are reassigned to you.The original approver also receives a notification indicating the approval request has been escalated.
+When an approver doesn't act on an approval request within a certain time period, your advanced approval admin can designate an escalation assignee to handle the request. As an escalation assignee, you receive notifications for approval requests that are reassigned to you. The original approver also receives a notification indicating the approval request has been escalated.
 
 As an escalated assignee, you can approve or reject requests from different channels, as in the basic approval workflow.
 
 ## Adding ad-hoc approvers
 
-You can add one or more ad-hoc approvers or approval groups when others outside the original approver list must review the request. For example, an approval request may require approval by others who are familiar with the rules or business guidelines relevant to the request. For more information on adding an ad-hoc approver, see [Add ad-hoc approvers to an approval request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/add-approver.md).
+You can add one or more ad-hoc approvers or approval groups when others outside the original approver list must review the request. For example, an approval request may require approval by others who are familiar with the rules or business guidelines relevant to the request. You can add ad-hoc approvers to the General chain or to a chain that's already in the approval request. For more information on adding an ad-hoc approver, see [Add ad-hoc approvers to an approval request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/add-approver.md).
 
 If you've been added as an ad hoc approver, you can accept or reject the approval request from the approval request notification. You can also approve or reject the request from a step card in an approval chain or from the General Chain of the approval workflow interface.
 
 ## Delegating approvals
 
-If you need to be away from work for a specific time period and can't take action on your approval requests, you can delegate your approval responsibilities to another coworker if the granular delegation feature in Employee Service Managementhas been configured by your admin.
+If you need to be away from work for a specific time period and can't take action on your approval requests, you can delegate your approval responsibilities to another coworker if the granular delegation feature in Employee Service Management has been configured by your admin.
 
 For more information on delegation, see [Configure granular delegation rules for an approver](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-approval-delegation.md) and [Granular Delegation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/granular-delegation.md).
 

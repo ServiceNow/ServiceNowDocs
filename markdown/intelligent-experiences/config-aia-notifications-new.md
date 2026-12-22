@@ -16,7 +16,7 @@ Add or change recipients to email notifications triggered by unexpected or undes
 
 ## Before you begin
 
-Set your application scope to Now Assist AI Agents.
+Set your application scope to ServiceNow Otto Agents.
 
 Role required: admin
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Request a loaner asset in Enterprise Asset Workspace, Create and manage enterprise asset inventory, Managing enterprise asset inventory and contracts, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Prepare, deploy, and reclaim loaner assets in Enterprise Asset Workspace
@@ -22,7 +24,9 @@ To use an asset as a loaner asset or consumable, go to the asset record and set 
 
 The Loaner asset orders tab in the **Inventory** view shows all the loaner orders the asset has served in the past and at present. In case of consumables, if the consumable is not in a stockroom, it shows only the current loaner asset order that it's serving at present.
 
-Role required: inventory\_user
+Role required: sn\_eam.asset\_technician
+
+\`
 
 ## Procedure
 

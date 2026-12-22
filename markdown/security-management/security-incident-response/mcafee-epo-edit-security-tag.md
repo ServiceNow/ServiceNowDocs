@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [McAfee ePO, security tags, security incident response]
 breadcrumb: [McAfee ePO integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Edit the start and completion tag names and colors
@@ -36,15 +41,15 @@ As a user with the sn\_si.admin role, you may prefer to edit the colors and name
 
     In the record that is displayed, edit the fields.
 
-<table id="choicetable_ohy_xpv_bgb"><thead><tr><th align="left" id="d95504e123">
+<table id="choicetable_ohy_xpv_bgb"><thead><tr><th align="left" id="d97108e133">
 
 Field
 
-</th><th align="left" id="d95504e126">
+</th><th align="left" id="d97108e136">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d95504e132">
+</th></tr></thead><tbody><tr><td id="d97108e142">
 
 **Name**
 
@@ -52,7 +57,7 @@ Description
 
 Enter a name for the security tag.
 
-</td></tr><tr><td id="d95504e141">
+</td></tr><tr><td id="d97108e151">
 
 **Color**
 
@@ -60,7 +65,7 @@ Enter a name for the security tag.
 
 Security tag color. Select a color from the choice list.
 
-</td></tr><tr><td id="d95504e150">
+</td></tr><tr><td id="d97108e160">
 
 **Security Tag Group**
 
@@ -68,7 +73,7 @@ Security tag color. Select a color from the choice list.
 
 Enter a name of the security tag group. Click the information icon to view the available groups. Default is Metatag group.
 
-</td></tr><tr><td id="d95504e159">
+</td></tr><tr><td id="d97108e169">
 
 **Enforce restricted access**
 
@@ -76,7 +81,7 @@ Enter a name of the security tag group. Click the information icon to view the a
 
 Select this check box to assign read and write roles needed by users to read or write to records that have this security tag. Default is cleared.
 
-</td></tr><tr><td id="d95504e169">
+</td></tr><tr><td id="d97108e179">
 
 **Order**
 
@@ -84,7 +89,7 @@ Select this check box to assign read and write roles needed by users to read or 
 
 Specify the order the tag appears on forms or within a list. Default is 100.To set the order on the list, enter a value. For example, 100, 200, 300, 400. The tag with the lowest the number is displayed first on the list. The profile with the highest number is displayed last.
 
-</td></tr><tr><td id="d95504e181">
+</td></tr><tr><td id="d97108e191">
 
 **Active**
 
@@ -92,7 +97,7 @@ Specify the order the tag appears on forms or within a list. Default is 100.To s
 
 Turn the tag on or off.
 
-</td></tr><tr><td id="d95504e190">
+</td></tr><tr><td id="d97108e200">
 
 **Description**
 

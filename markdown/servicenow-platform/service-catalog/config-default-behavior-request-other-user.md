@@ -1,6 +1,6 @@
 ---
 title: Configure the default behavior to request items for other users
-description: Define the default behavior when no roles are specified in the glide.sc.req\_for.roles property.
+description: Set whether any user or no user can request items for other users when no roles are specified to allow it.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/service-catalog/config-default-behavior-request-other-user.html
 release: brazil
@@ -14,7 +14,7 @@ breadcrumb: [Delegated request experience, Configuring Service Catalog, Service 
 
 # Configure the default behavior to request items for other users
 
-Define the default behavior when no roles are specified in the **glide.sc.req\_for.roles** property.
+Set whether any user or no user can request items for other users when no roles are specified to allow it.
 
 ## Before you begin
 
@@ -24,7 +24,7 @@ Role required: admin
 
 The **glide.sc.req\_for.roles** property specifies the list of roles who can request items for other users. When no roles are specified, then the default behavior is defined by the **glide.sc.req\_for.roles.default** property. For information about the **glide.sc.req\_for.roles** property, see [Service Catalog properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/r_ServiceCatalogProperties.md).
 
-Following are the possible values for the **glide.sc.req\_for.roles.default** property.
+The following are the possible values for the **glide.sc.req\_for.roles.default** property.
 
 -   When the property is set to `allow`, then any user can request items for other users.
 -   When the property is set to `deny`, then no user can request items for other users.
@@ -47,7 +47,7 @@ For zBoot customers, the **glide.sc.req\_for.roles.default** property is availab
 
 3.  On the System Property form, in the **Value** field, specify the value.
 
-4.  Click **Update**.
+4.  Select **Update**.
 
 
 **Parent Topic:**[Delegated request experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/delegated-request-exp.md)

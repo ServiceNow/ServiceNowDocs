@@ -8,8 +8,10 @@ product: Problem Management
 classification: problem-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Problem Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Reference section for Problem Management
@@ -26,6 +28,12 @@ Description of the field values for the problem task model form.
 Description of the field values for the problem task model form.
 -   **[Problem Management model state transition condition form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/problem-model-state-transition-condition.md)**  
 Description of the field values for the model state transition condition form.
+-   **[General problem model states and transitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/problem-general-model-states-and-transitions.md)**  
+States, transitions, and transition conditions of the default General problem model.
+-   **[Problem state form buttons and their conditions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/problem-state-ui-action-conditions.md)**  
+When each state-related button appears on the problem form, and which source states are hard-coded in the helper methods.
+-   **[Considerations for problem state customization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/problem-state-customization-considerations.md)**  
+Business rules, properties, access control lists \(ACLs\), notifications, integrations, and known pitfalls to review after you add a problem state.
 -   **[Legacy Problem form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/legacy-problem-form.md)**  
 Description of the field values for the legacy problem form.
 -   **[Known error article form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/known-error-article-form.md)**  
@@ -44,6 +52,8 @@ The quick resolution of problems requires gathering as much information as possi
 Change in a Problem record impacts related Incident records. Notification is sent to the user for each such update.
 -   **[Working with contextual search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/problem-with-contextual-search.md)**  
 Contextual search display results on forms and record producers based on the text that you provide in a field.
+-   **[Problem Management glossary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/glossary-landing-prb.md)**  
+Learn about the terms and concepts in Problem Management.
 
 **Parent Topic:**[Problem Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/c_ProblemManagement.md)
 

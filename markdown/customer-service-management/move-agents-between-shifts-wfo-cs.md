@@ -9,6 +9,8 @@ last_updated: "2026-10-05"
 reading_time_minutes: 3
 keywords: [move agents, shift planning, team calendar, schedule]
 breadcrumb: [Schedule, Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Move agents to another shift or schedule

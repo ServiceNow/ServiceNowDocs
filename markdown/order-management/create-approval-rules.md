@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/create-approval-rules.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-14"
 reading_time_minutes: 1
 breadcrumb: [Create an approval configuration, Advanced Approval Management, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create approval rules
@@ -16,15 +18,15 @@ Define rules for approval workflows. An approval rule identifies the functional 
 
 ## Before you begin
 
-Role required: sn\_adv\_appr\_mgmt.approval\_rule\_admin or sn\_adv\_appr\_mgmt.approval\_rule\_writer
+If the rule belongs to an approval chain, create the chain first. The **Approval chain** field lists only existing chains. For more information, see [Create approval chains](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-approval-chain.md).
 
-**Note:** To use the **Advanced rule** option to define the functional approver using a script, you must have the admin role.
+Role required: sn\_adv\_appr\_mgmt.approval\_rule\_admin or sn\_adv\_appr\_mgmt.approval\_rule\_writer
 
 ## About this task
 
 Approval rules define the approvers for the rule, associate the trigger conditions to the rule, and provide escalation rules for the rule if escalations are enabled in your configuration. The escalation feature enables you to reassign an approval request to another approver when the original approver does not approve or reject a request within a timeframe that you define.
 
-**Note:** If you have the admin role, you can use a script to identify the functional approver for the rule. For details, see the [Create Approval Rule form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-approval-rule-form.md).
+**Note:** If you have the approval rule admin role, you can use a script to identify the functional approver for the rule. For details, see the [Create Approval Rule form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-approval-rule-form.md).
 
 ## Procedure
 

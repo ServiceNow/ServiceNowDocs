@@ -1,6 +1,6 @@
 ---
 title: Problem task form
-description: Description of the field values for the problem task form in Service Operations Workspace.
+description: The problem task form in Service Operations Workspace contains fields for describing, assigning, and tracking a problem task.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/problem-task-form-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Problem Management in Service Operations Workspace reference, Problem Management in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Problem task form
 
-Description of the field values for the problem task form in Service Operations Workspace.
+The problem task form in Service Operations Workspace contains fields for describing, assigning, and tracking a problem task.
 
 <table id="table_un2_dyl_n3b"><thead><tr><th>
 

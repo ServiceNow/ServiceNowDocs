@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/set-encrypted-field-config.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-11-18"
+reading_time_minutes: 4
 breadcrumb: [Encrypting fields and attachments, Using Field Encryption, Field Encryption, Encryption]
 ---
 
@@ -21,6 +21,8 @@ Role required: sn\_kmf.cryptographic\_manager or sn\_kmf.admin and security\_adm
 ## About this task
 
 Make sure you are in the correct application scope so you can see the tables in that scope.
+
+**Warning:** Don't create encrypted field configurations on fields of the `sys_user` table without first contacting Customer Support. Many platform processes read this table directly and can't handle encrypted values. Encrypting these fields can cause login failures. It can also break workflows and email notifications. Users might see empty or encrypted values in the user interface. Never create an encrypted field configuration on the `sys_user_role` table. It breaks module access policy evaluation on the platform.
 
 Only users with access to the cryptographic module used in this configuration can read the data in the encrypted table column or access the attachment.
 

@@ -7,9 +7,13 @@ release: brazil
 product: Product Support for Technology
 classification: product-support-for-technology
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Install, Proactive Triggers, Manage people and work, Conversational Interfaces]
+category: translation-type:source
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Application scopes

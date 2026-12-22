@@ -8,8 +8,10 @@ product: Workplace Core
 classification: workplace-core
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Configure Workplace entities and entity types, Manage, Workplace Core, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add workplace entities to an entity type
@@ -34,15 +36,70 @@ Create and associate a workplace entity with an entity type so that it can be ea
 
 3.  On the form, fill in the fields.
 
-    |Field|Description|
-    |-----|-----------|
-    |Name|Name of the workplace entity.|
-    |Entity type|Entity type to which the workplace entity belongs.|
-    |Active|Option to activate the workplace entity. Select the checkbox so that the entity appears in Workplace Central.|
-    |Managed by group|Group that manages the workplace entity. Users of the selected group receive a notification when an allocation for the entity is going to expire.|
-    |Managed by|User that manages the workplace entity. The selected user receives a notification when an allocation for the entity is going to expire.|
+<table id="table_lzk_n24_tyb"><thead><tr><th>
 
-4.  Select **Submit** to save the record to establish the parent-child relationship for an entity.
+Field
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Name
+
+</td><td>
+
+Name of the workplace entity.
+
+</td></tr><tr><td>
+
+Parent
+
+</td><td>
+
+Locate the Parent field or hierarchy configuration option on the entity form.If this entity sits beneath another custom entity, select the parent record to build your tree structure.
+
+**Note:** Deactivating a parent entity will automatically deactivate all child entities.
+
+Select the higher-level entity in the structural chain. For example, select a Building as the parent for a Floor, or a Floor as the parent for a Room.
+
+The order of parent workplace entity should be less than current workplace entity order.
+
+</td></tr><tr><td>
+
+Entity type
+
+</td><td>
+
+Entity type to which the workplace entity belongs.
+
+</td></tr><tr><td>
+
+Active
+
+</td><td>
+
+Option to activate the workplace entity. Select the checkbox so that the entity appears in Workplace Central.
+
+</td></tr><tr><td>
+
+Managed by group
+
+</td><td>
+
+Group that manages the workplace entity. Users of the selected group receive a notification when an allocation for the entity is going to expire.
+
+</td></tr><tr><td>
+
+Managed by
+
+</td><td>
+
+User that manages the workplace entity. The selected user receives a notification when an allocation for the entity is going to expire.
+
+</td></tr></tbody>
+</table>4.  Select **Submit** to save the record to establish the parent-child relationship for an entity.
 
 
 ## Result
@@ -51,7 +108,7 @@ The workplace entity is created and assigned to the selected parent and entity t
 
 ## What to do next
 
-For more information about how workplace entities and other allocations work, refer to [Allocation - types, setting, and impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
+For more information about how workplace entities and other allocations work, refer to [Allocation types and their impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
 
 To populate the Entity-mapping column for existing workplace entities, the application provides you with the following flows:
 

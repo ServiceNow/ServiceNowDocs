@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/it-service-management/configuri
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 7
-breadcrumb: [Configuring the fulfiller experience in Simplified IT Service Management, Configure integrations and ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+reading_time_minutes: 6
+breadcrumb: [Configuring the fulfiller experience in Simplified IT Service Management, Configure ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring Simplified Change Management
@@ -94,13 +96,13 @@ You must have the Change Management Setup Administrator \(sn\_itsm\_chg\_admin.a
 **Note:** The parent role \(sn\_itsm\_chg\_admin.admin\) uses the dotted suffix pattern, while child roles follow a underscore suffix pattern \(for example, sn\_itsm\_chg\_admin.team\_roles\_config\). This is an intentional naming convention, not a typo.
 
 -   **[Configure forms for Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-forms-change-management.md)**  
-Review and configure the change forms that IT fulfiller staff use to create and manage changes. Use the Form Builder to customize form layouts, fields, and sections to match your organization's change processes.
+Customize the change forms that IT fulfiller staff use to create and manage changes, using Form Builder to adjust layouts, fields, and sections.
 -   **[Configure lists for Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-lists-change-management.md)**  
 Configure which columns appear in the change lists for your IT fulfiller staff.
 -   **[Configure team roles for Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-team-roles-for-change-management.md)**  
-Assign the right people to the right roles in Change Management so your team can approve, implement, and manage changes with the correct access. Team roles control who can approve, build, or review a change.
+Assign people to roles in Change Management so your team can approve, implement, and manage changes with the correct access.
 -   **[Configure risk for Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-risk-change-mgmt.md)**  
-Set up risk assessment questions, scoring thresholds, and risk levels so that the system can automatically evaluate the risk of a proposed change and route it to the appropriate approval workflow. Configuring risk helps your organization make consistent, data-driven decisions about change requests without requiring ITIL expertise.
+Set up risk assessment questions, scoring thresholds, and risk levels so the system automatically evaluates change risk and routes changes for approval.
 -   **[Configure Change Advisory Board for Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-cab-change-management.md)**  
 Set up your Change Advisory Board \(CAB\) in the setup wizard to define who reviews and approves significant changes before they are implemented.
 -   **[Configure change models for Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-change-models-scm.md)**  
@@ -108,7 +110,7 @@ Configure the change models that control how Normal, Standard, Emergency, and Ch
 -   **[Configure schedules for Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-schedules-for-simplified-change-management.md)**  
 Create and manage blackout and maintenance schedules for Change Management to control when changes are permitted or blocked across your organization.
 -   **[Configure notifications for Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-notifications-for-simplified-change-management.md)**  
-Add and manage notifications for Change Management to keep users informed about approvals, status updates, and task assignments at key steps in the change process.
+Add and manage notifications to keep users informed about approvals, status updates, and task assignments in the change process.
 
 **Parent Topic:**[Configuring the fulfiller experience in Simplified IT Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configuring-fulfiller-experience-ai-native-itsm.md)
 

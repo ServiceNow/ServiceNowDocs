@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 10
 breadcrumb: [Use, Maintaining Digital resilience third-party registers, Manage, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create Microsoft Excel download and upload request
@@ -66,15 +68,15 @@ To become familiar with the process before handling more complex operations, you
 
     When you apply a filter to the list and then select All, the download includes only the records that match the filter.
 
-<table id="choicetable_agc_y2k_fdc"><thead><tr><th align="left" id="d41597e257">
+<table id="choicetable_agc_y2k_fdc"><thead><tr><th align="left" id="d41533e259">
 
 Step
 
-</th><th align="left" id="d41597e260">
+</th><th align="left" id="d41533e262">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d41597e266">
+</th></tr></thead><tbody><tr><td id="d41533e268">
 
 **Export to excel**
 
@@ -82,7 +84,7 @@ Description
 
 To download records related to Assessments, Branches, Contracts, Functions, Legal Entities, Supply Chains, Third Parties, or Third-Party Engagements, select **Export to Info Excel**.
 
-</td></tr><tr><td id="d41597e281">
+</td></tr><tr><td id="d41533e283">
 
 **Export to info register**
 
@@ -158,15 +160,15 @@ When making a download request for a Third-Party Information Register record, se
 
 13. To export Excel download/upload requests, select the requests you want and then **Export**.
 
-<table id="choicetable_zpm_dmr_xcc"><thead><tr><th align="left" id="d41597e561">
+<table id="choicetable_zpm_dmr_xcc"><thead><tr><th align="left" id="d41533e563">
 
 Step
 
-</th><th align="left" id="d41597e564">
+</th><th align="left" id="d41533e566">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d41597e570">
+</th></tr></thead><tbody><tr><td id="d41533e572">
 
 **Select __File Type__.**
 
@@ -178,7 +180,7 @@ File type selected for the export. Available choices are:-   **Excel**
 -   **PDF**
 
 
-</td></tr><tr><td id="d41597e600">
+</td></tr><tr><td id="d41533e602">
 
 **Select __Delivery Type__.**
 
@@ -188,7 +190,7 @@ Delivery type selected for the export. Available choices are:-   **Download**
 -   **Email**
 
 
-</td></tr><tr><td id="d41597e622">
+</td></tr><tr><td id="d41533e624">
 
 **Select __Export.__**
 

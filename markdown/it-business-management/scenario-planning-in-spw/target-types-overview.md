@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-30"
 reading_time_minutes: 8
 breadcrumb: [Goals in Strategic Planning, Explore, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Target types and achievement strategies

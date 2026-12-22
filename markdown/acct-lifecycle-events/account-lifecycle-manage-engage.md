@@ -5,9 +5,11 @@ locale: en-us
 canonical_url: https://www.servicenow.com/docs/r/acct-lifecycle-events/account-lifecycle-manage-engage.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage engagements
@@ -44,7 +46,7 @@ Measure and track the effectiveness and completion of success objectives and out
 The success initiative roadmap displays success initiatives and their outcomes over time in a visual timeline. Use it to track initiative progress, filter by status, and adjust the view by timescale or grouping.
 -   **[Create an implementation record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/account-lifecycle-create-imp-record.md)**  
 Track the progress of a partner or customer implementing a product or a service.
--   **[ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\) Support renewals and expansion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/now-assist-tmt-renewal-analyzer.md)**  
+-   **[Support renewals and expansion agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/now-assist-tmt-renewal-analyzer.md)**  
 Assess engagements and contracts due for renewal, analyze trends, and recommend renewal strategies.
 -   **[Renewal insight engine skill in ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/renewal-insight.md)**  
 Analyzes the renewal likelihood and expansion potential of an engagement or contract and generates recommended actions.

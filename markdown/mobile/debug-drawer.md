@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Mobile app settings, Using the mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Display mobile screen performance data
@@ -49,15 +51,15 @@ Debug drawer displayed with screen data
 
 3.  Choose from the following option to either enable or disable the debug drawer option.
 
-<table id="choicetable_oh3_m3c_z4b"><thead><tr><th align="left" id="d117119e124">
+<table id="choicetable_oh3_m3c_z4b"><thead><tr><th align="left" id="d119409e126">
 
 Option
 
-</th><th align="left" id="d117119e127">
+</th><th align="left" id="d119409e129">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d117119e133">
+</th></tr></thead><tbody><tr><td id="d119409e135">
 
 **Enable debug drawer**
 
@@ -70,7 +72,7 @@ The **Debug Drawer** option displays in the settings page.
 2.  Enable **Debug Drawer**, to display the debug drawer on each screen.
 
 
-</td></tr><tr><td id="d117119e162">
+</td></tr><tr><td id="d119409e164">
 
 **Disable debug drawer**
 

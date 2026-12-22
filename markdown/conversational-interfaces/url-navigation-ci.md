@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [URL, navigation, settings, Conversational Interfaces]
 breadcrumb: [General chat settings, Conversational Interfaces Home for NLU, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) URL navigation in NLU

@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-09-09"
 reading_time_minutes: 2
 breadcrumb: [Palo Alto Prisma AIRS Integration for AI Security Exposure Management, Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install the Vulnerability Response integration with Palo Alto Prisma AIRS

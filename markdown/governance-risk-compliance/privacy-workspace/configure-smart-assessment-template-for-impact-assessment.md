@@ -1,6 +1,6 @@
 ---
 title: Configure smart assessment templates for impact assessments
-description: Create privacy assessment templates using the Smart Assessment Engine as a base for sending privacy impact assessments and using them to detect the privacy risks and mitigate those risks.
+description: Create an assessment template configuration to define how a published impact template is classified and presented to responders. Privacy analysts can send impact assessments only after this configuration exists.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/privacy-workspace/configure-smart-assessment-template-for-impact-assessment.html
 release: brazil
@@ -8,27 +8,37 @@ product: Privacy Workspace
 classification: privacy-workspace
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Configure, Privacy Management, Governance, Risk, and Compliance]
+reading_time_minutes: 3
+breadcrumb: [Configure smart assessments, Configure, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure smart assessment templates for impact assessments
 
-Create privacy assessment templates using the Smart Assessment Engine as a base for sending privacy impact assessments and using them to detect the privacy risks and mitigate those risks.
+Create an assessment template configuration to define how a published impact template is classified and presented to responders. Privacy analysts can send impact assessments only after this configuration exists.
 
 ## Before you begin
+
+A smart assessment template in the Privacy category must be published in the Assessment Workspace, must not be retired, and must not already have an active configuration record. The **Smart assessment template** field lists only templates that meet all of these conditions.
+
+For an impact assessment, the template's assessment targets must be a privacy task and a processing activity.
 
 Role required: sn\_privacy.admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Privacy Management** &gt; **Privacy Workspace** &gt; **Lists** &gt; **Configure privacy management** &gt; **Assessment template configuration**.
+1.  Navigate to **Workspaces** &gt; **Privacy Workspace**.
 
-2.  Select **New**.
+2.  Select the List icon \[Omitted image "ListsIcon.jpg"\] Alt text:.
 
-3.  On the form, fill in the fields.
+3.  In the **Lists** tab, select **Configure privacy management** &gt; **Assessment template configuration**.
 
-<table id="table_a3j_zhx_ydc"><thead><tr><th>
+4.  Select **New**.
+
+5.  On the form, fill in the fields.
+
+<table id="table_impact_config_form"><thead><tr><th>
 
 Field
 
@@ -42,7 +52,7 @@ Name
 
 </td><td>
 
-Name of the configuration. For example, `Privacy Screening Assessment Configuration`.
+Name of the configuration. For example, `Privacy Impact Assessment Configuration`.
 
 </td></tr><tr><td>
 
@@ -50,7 +60,7 @@ Smart assessment template
 
 </td><td>
 
-Smart assessment template for which you're adding the configurations.**Note:** A template can be mapped to only one classification.
+Published smart assessment template that this configuration applies to. You can select only a template that no active configuration already points to.
 
 </td></tr><tr><td>
 
@@ -58,9 +68,17 @@ Classification
 
 </td><td>
 
-Logical grouping of the template. The choices are as follows.-   **Initial Assessment**
+Type of assessment that the template is used for. The choices are as follows.-   **Privacy Screening Assessment**
 -   **Privacy Impact Assessment**
 Select **Privacy Impact Assessment**.
+
+</td></tr><tr><td>
+
+Version
+
+</td><td>
+
+Version of the selected template. This field is read-only and is automatically set to the latest published version of the template.
 
 </td></tr><tr><td>
 
@@ -68,15 +86,15 @@ Description
 
 </td><td>
 
-Description of the assessment. This description is displayed to the responder during the assessment.
+Description of the assessment. Responders read this description when they open the assessment.
 
 </td></tr><tr><td>
 
-All information object categories
+Display all personal information object categories
 
 </td><td>
 
-Option to display either all the information object categories or a subset of the information object categories.**Note:** This option is useful only when you have configured the **Data elements** subsection under the **Personal data section**.
+Option to display all personal information object categories during the assessment.**Note:** This option applies only to the **Data elements** subsection of the **Personal data** section.
 
 </td></tr><tr><td>
 
@@ -84,7 +102,7 @@ State model
 
 </td><td>
 
-State model of the assessment. This field is automatically set to **Privacy assessment task model**.
+Option to select how the assessment task progresses through its states. This field is automatically set to **Privacy assessment task model**.
 
 </td></tr><tr><td>
 
@@ -92,7 +110,7 @@ Information object categories
 
 </td><td>
 
-Information object categories to display during the assessment. **Note:** This field only appears when the **All information object categories** option is not selected.
+Information object categories to display during the assessment. This field appears when the **Display all personal information object categories** option is not selected.
 
 </td></tr><tr><td>
 
@@ -100,7 +118,7 @@ Active
 
 </td><td>
 
-Option to indicate if the configuration is active.
+Option to indicate that the configuration is in use. Privacy analysts can send an impact assessment only while this option is selected.
 
 </td></tr><tr><td>
 
@@ -108,14 +126,14 @@ Functional domain
 
 </td><td>
 
-Domain of the configuration. When accessed from the Privacy Workspace, this field is automatically set.
+Domain of the configuration. When you create the configuration in the Privacy Workspace, this field is automatically set to Privacy.
 
 </td></tr></tbody>
-</table>4.  Select **Save**.
+</table>6.  Select **Save**.
 
-    A new tab titled **Sections** appears that contains the questionnaire that is fetched from the Smart Assessment Engine.
+    A new tab titled **Sections** appears that contains the questionnaire fetched from the published template created in the Assessment Workspace. The **Privacy Impact Assessment \[V4\]** template ships an additional **Personal data** section along with the questionnaire. Such additional sections can be added to this tab.
 
-5.  Select **Add**.
+7.  In the Sections tab, select **Add**.
 
     1.  Select **Personal data**.
 
@@ -123,9 +141,9 @@ Domain of the configuration. When accessed from the Privacy Workspace, this fiel
 
     The Sections tab now displays two sections: Personal data and Questionnaire. You can modify the label and the description of the personal data section and these will be visible to the responder on the assessment page.
 
-6.  Select **Save**.
+8.  Select **Save**.
 
-7.  To add subsections to a section, open the section for which you want to add subsections.
+9.  To add subsections to a section, open the section for which you want to add subsections.
 
     1.  Select **Subsections**.
 
@@ -135,7 +153,7 @@ Domain of the configuration. When accessed from the Privacy Workspace, this fiel
 
     4.  Select **Add**.
 
-    For example, for the Personal data section, you can add Data elements, Data subject types, Hierarchy, and Legal basis. The details in the **Guidance** field of the subsections appear during the assessment to help the responder understand the questions in the assessment.
+    For example, for the Personal data section, you can add Data elements, Data subject types, Hierarchy, and Legal basis as subsections. The details in the **Guidance** field of the subsections appear during the assessment to help the responder understand the questions in the assessment.
 
 
 ## What to do next
@@ -148,5 +166,5 @@ The Smart Assessment Engine uses one published version of a template at a time. 
 
 To create a version of an existing template, see [Update a privacy assessment template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/create-new-smart-asmt-version.md).
 
-**Parent Topic:**[Configuring Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/configure-privacy-mgmt.md)
+**Parent Topic:**[Configuring smart assessments for Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/configure-smart-assessments-prm.md)
 

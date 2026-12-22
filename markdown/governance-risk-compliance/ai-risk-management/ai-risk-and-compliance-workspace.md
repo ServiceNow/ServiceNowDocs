@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AI Risk and Compliance workspace, workspace dashboard, AI risk overview]
 breadcrumb: [Explore, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # AI Risk and Compliance workspace

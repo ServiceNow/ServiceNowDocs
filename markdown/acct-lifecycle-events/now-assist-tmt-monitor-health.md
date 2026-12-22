@@ -1,5 +1,5 @@
 ---
-title: ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\) monitor engagement health agentic workflow
+title: Monitor engagement health agentic workflow
 description: Monitor engagement health scores and metric trends. The workflow generates risk signals when a decline is detected.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/acct-lifecycle-events/now-assist-tmt-monitor-health.html
@@ -8,9 +8,11 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Dashboards, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\) monitor engagement health agentic workflow
+# Monitor engagement health agentic workflow
 
 Monitor engagement health scores and metric trends. The workflow generates risk signals when a decline is detected.
 

@@ -8,6 +8,14 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Credential Management, Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a credential group in RPA Hub
@@ -181,15 +189,15 @@ You can't edit the **Shared** option and add or remove the users in the **Author
 
 6.  Provide access to users.
 
-<table id="choicetable_uvn_mw3_wbc"><thead><tr><th align="left" id="d385093e911">
+<table id="choicetable_uvn_mw3_wbc"><thead><tr><th align="left" id="d384475e919">
 
 Option
 
-</th><th align="left" id="d385093e914">
+</th><th align="left" id="d384475e922">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d385093e920">
+</th></tr></thead><tbody><tr><td id="d384475e928">
 
 **Provide access to all users in the Managed by group**
 
@@ -197,7 +205,7 @@ Action
 
 Select the **Shared** option.
 
-</td></tr><tr><td id="d385093e932">
+</td></tr><tr><td id="d384475e940">
 
 **Provide access to the selected users in the Managed by group**
 

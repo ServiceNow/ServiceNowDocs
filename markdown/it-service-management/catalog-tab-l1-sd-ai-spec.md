@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/it-service-management/catalog-t
 release: brazil
 topic_type: concept
 last_updated: "2026-09-29"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [L1 Service Desk AI Specialist, performance analytics, catalog, catalog requests, catalog items]
 breadcrumb: [View the performance, Use, L1 IT Service Desk AI Specialist, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Catalog tab
@@ -35,7 +37,15 @@ See how many catalog requests the AI specialist drafted, and how many of those w
 -   Requests drafted: Catalog requests that the AI specialist drafted. A draft holds the matched catalog item and the values that the AI specialist filled in. If all mandatory variables are filled, the AI specialist submits the draft. If any are missing, the draft waits for the employee to complete and submit it.
 -   Requests submitted: Drafts that were submitted and became request records. The chart splits them by who submitted them: By AI specialist, when the AI specialist submitted the draft without the employee having to act, and By Requester, when the employee reviewed, completed, and submitted the draft.
 
+Clicking the Requests submitted chart, or the total in its center, opens a list of all submitted requests. The list includes requests submitted by the AI specialist and by the requester, so it matches the total shown on the chart.
+
+The list of requests opened from the Catalog tab shows each request's status, who submitted it, its turn count, and when it was created.
+
+When you set only a From date or only a To date, the list covers only that bound, so it matches the count on the card. The date window is the same regardless of the time zone in the viewer's session.
+
 ## Catalog request completion outcomes
+
+The Catalog tab appears only when the Catalog AI Core plugin `sn_catalog_ai_core` is active.
 
 See where the AI specialist auto-filled and submitted requests, where it could not finish collecting variables, where employees backed out, and where the incident was reassigned.
 
@@ -59,4 +69,14 @@ For each catalog item, the table shows the following columns:
 -   Requester submitted: Number of submitted requests that the employee submitted.
 -   Abandonment rate: Percentage of drafts for the item that the employee never submitted.
 -   Cancellation rate: Percentage of submitted requests for the item that were later cancelled or set to Closed Incomplete.
+
+The Drafted, Submitted, AI specialist submitted, and Requester submitted columns are links. Selecting a count opens a list of the requests behind that count.
+
+The list matches the count you selected. It uses the same catalog item, AI specialist, and date range as the row, plus the condition for that column.
+
+A count of zero appears as plain 0 and isn't a link, because a list would have no records to show.
+
+In Service Operations Workspace, the list opens in the workspace. Otherwise, the list opens in a new browser tab.
+
+To open a drilled list, you need the sn\_itsm\_l1\_ais.l1\_worker role. Users without it see a "Security constraints prevent access" message instead of the list.
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [edit, demand, My Demands widget, Employee Work]
 breadcrumb: [Work with demands in Employee Slate, Use, Demand Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit a draft demand in Employee Slate
@@ -29,15 +31,15 @@ Role required: snc\_internal
 
 2.  Open a demand from **My Demands** or **Requests**.
 
-<table id="choicetable_dx3_nxp_jkc"><thead><tr><th align="left" id="d63832e110">
+<table id="choicetable_dx3_nxp_jkc"><thead><tr><th align="left" id="d64507e112">
 
 Goal
 
-</th><th align="left" id="d63832e113">
+</th><th align="left" id="d64507e115">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d63832e119">
+</th></tr></thead><tbody><tr><td id="d64507e121">
 
 **From My Demands**
 
@@ -49,7 +51,7 @@ Action
     2.  Select a demand from the list.
 
 
-</td></tr><tr><td id="d63832e145">
+</td></tr><tr><td id="d64507e147">
 
 **From Requests**
 

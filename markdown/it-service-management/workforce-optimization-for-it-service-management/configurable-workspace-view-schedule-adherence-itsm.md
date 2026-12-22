@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Schedule Adherence, Scheduling, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Monitor schedule adherence of your agents
@@ -42,15 +44,15 @@ Role required: sn\_shift\_planning.admin
 
 3.  Monitor the schedule adherence of your agents.
 
-<table id="choicetable_c54_ns5_hrb"><thead><tr><th align="left" id="d193500e146">
+<table id="choicetable_c54_ns5_hrb"><thead><tr><th align="left" id="d335001e148">
 
 To
 
-</th><th align="left" id="d193500e149">
+</th><th align="left" id="d335001e151">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d193500e155">
+</th></tr></thead><tbody><tr><td id="d335001e157">
 
 **View schedule adherence at organization or team level**
 
@@ -58,7 +60,7 @@ Do this
 
 Click the **Schedule Adherence** tab.The bar displays the schedule adherence and conformance in percentage for your teams. Click on the bar chart to drill down and view more analytics.
 
-</td></tr><tr><td id="d193500e170">
+</td></tr><tr><td id="d335001e172">
 
 **Analyze planned vs actual scheduling for your team members**
 

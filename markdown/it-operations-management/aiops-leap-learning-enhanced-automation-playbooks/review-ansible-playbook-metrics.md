@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Ansible playbooks, Ansible metrics, LEAP dashboard, agent-hours saved, cost savings via Ansible]
 breadcrumb: [Monitor dashboard, Use, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Review Ansible playbook metrics

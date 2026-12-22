@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-18"
 reading_time_minutes: 5
-breadcrumb: [Components installed, Reference, Visa, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Components installed with Financial Services Operations Integration with Visa, Visa disputes reference, Dispute Management, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Financial Services Operations Integration with Visa subflows
@@ -57,9 +59,6 @@ Four of the following batch queue subflows are dispatched by the Batch Queues Fl
 |Process Incoming Arbitration Batch Queue|The acquirer initiates an arbitration request, or the issuer submits an arbitration and receives an acknowledgment or decision from Visa, which places the case in this queue.|`INCOMING_BQ_ARBITRATIONS`|`/rsrv_rolsi/api/SIGetBatchQueue`|
 |Processes Incoming Recall Batch Queue|The acquirer processes recalls at various stages, including dispute response, pre-arbitration, and pre-arbitration response, which places the Visa case in this queue. Processing this batch queue alerts the FSO case with the received response.|`INCOMING_BQ_RECALLS`|`/rsrv_rolsi/api/SIGetBatchQueue`|
 |Process Incoming Acceptance Batch Queue|The acquirer accepts full liability on an issuer's chargeback \(at the Initiate Chargeback task\) or on a pre-arbitration filed by the issuer \(at the Pre-Arbitration Response task\). These scenarios place the Visa case in this queue. Processing this batch queue plugs the acceptance into the corresponding task. This subflow is not orchestrated by the Batch Queues Flows Adapter; it is polled as a separate subflow.|`INCOMING_BQ_ACCEPTANCES_RECEIVED`|`/rsrv_rolsi/api/SIGetBatchQueue`|
-
--   **[Visa batch queue processing and scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/visa-batch-queue-processing-and-scheduling.md)**  
-Financial Services Operations Integration with Visa subflows use VROL RTSI batch queue APIs to process incoming dispute data on a scheduled basis. Unlike real-time subflows that execute in response to user actions, batch queue processing runs on a predefined schedule to poll VROL for new incoming items across the dispute lifecycle.
 
 **Parent Topic:**[Components installed with Financial Services Operations Integration with Visa](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-operations-integration-with-visa-reference.md)
 

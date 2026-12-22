@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Issue assignment using the Governance, Risk, and Compliance Predictive Intelligence plugin, Manually create issues, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Train and use the similarity solution definition for issue assignment prediction

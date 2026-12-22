@@ -9,8 +9,10 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-keywords: [SAP WSDL, service definition, SOA Manager, SAP integration]
-breadcrumb: [Set up SAP integration to establish a connection with SAP, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+keywords: [SAP WSDL, service definition, SOA Manager, SAP integration, Web Services Description Language, WSDL URL, service binding, SOAMANAGER, SE80 Object Navigator, SICF, ICF services, SAP Basis administrator]
+breadcrumb: [SAP integration setup, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a WSDL for the SAP service definition
@@ -37,9 +39,9 @@ After importing the transport files into your SAP system, configure the service 
 
 3.  After verification, navigate to the **SOAMANAGER** transaction code.
 
-4.  On the Service Administration tab of the SOA Management page, select **Web service configuration**.
+4.  On the **Service Administration** tab of the **SOA Management** page, select **Web service configuration**.
 
-5.  On the Web Service Configuration page, in the **Search Criteria** section of the Object Search tab, fill in the fields.
+5.  On the **Web Service Configuration** page, in the **Search Criteria** section of the **Object Search** tab, fill in the fields.
 
     |Field|Value|
     |-----|-----|
@@ -52,7 +54,7 @@ After importing the transport files into your SAP system, configure the service 
 
 8.  On the **Configurations** tab of the service definition details, select **Create Service**.
 
-9.  In step 1, on the Configuration of New Binding for Service Definition '/NOW/SAMP' page, fill in the fields.
+9.  In step 1, on the **Configuration of New Binding for Service Definition '/NOW/SAMP'** page, fill in the fields.
 
     |Field|Value|
     |-----|-----|
@@ -60,11 +62,11 @@ After importing the transport files into your SAP system, configure the service 
     |Service Description Text|A brief description of the service.|
     |New Binding Name|`NOW_SAMP`|
 
-    \[Omitted image "wsdl-binding-info.png"\] Alt text: Configuration of New Binding for Service Definition page showing
+    \[Omitted image "wsdl-binding-info.png"\] Alt text: Configuration of New Binding for Service Definition page showing the Service Name, Service Description Text, and New Binding Name fields
 
 10. Select **Next**.
 
-11. In step 2, set the **Transport Channel Authentication** method to **User ID/Password** in the Authentication Settings section.
+11. In step 2, set the **Transport Channel Authentication** method to **User ID/Password** in the **Authentication Settings** section.
 
 12. Select **Finish** to complete the service configuration.
 
@@ -85,5 +87,5 @@ After importing the transport files into your SAP system, configure the service 
 
 Create SAP users, roles, and authorizations that can be used with the Software Asset Management integration. For details, see [Create SAP users, roles, and authorizations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/create-sap-users-roles-auth.md).
 
-**Parent Topic:**[Set up SAP integration to establish a connection with SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setup-sap-integration.md)
+**Parent Topic:**[SAP integration setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setup-sap-integration.md)
 

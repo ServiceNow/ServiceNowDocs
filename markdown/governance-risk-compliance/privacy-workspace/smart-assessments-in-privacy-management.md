@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Explore, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Smart assessments in Privacy Management
@@ -68,7 +70,7 @@ Starting with the Zurich release, two assessment templates, **Privacy Screening 
     \[Omitted image "privacy-impact-assessment.png"\] Alt text: Privacy impact assessment landing page.
 
 
-**Note:** Only published templates are available for assessments.
+**Note:** Only published templates are available for assessments. By default, only **Privacy Impact Assessment \[V4\]** is published when Privacy Management is installed. Publish any other template that you want to use before you send assessments from it.
 
 You can publish a new version of a smart assessment template when its questionnaire, response options, or automations must change. Each version keeps a complete change history. Only one version is published at a time, so new assessments stay consistent. New assessments use the latest published version, while in-progress assessments finish against the version they were created with. For more information, see [Update a privacy assessment template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/create-new-smart-asmt-version.md).
 
@@ -78,7 +80,7 @@ When privacy analysts receive an assessment, they review the assessment. During 
 
 -   **Information objects**: The information objects tab displays the information objects identified as part of the screening assessment.
 -   **Hierarchy**: The hierarchy of where data comes from and where it goes.
--   **Outcomes**: The outcomes tab displays the risk statement and the control objectives associated with the assessment.
+-   **Applicable scope**: It displays the risk statement and the control objectives associated with the assessment.
 
 **Parent Topic:**[Exploring Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/explore-privacy-management.md)
 

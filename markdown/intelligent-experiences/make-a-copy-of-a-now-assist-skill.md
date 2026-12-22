@@ -9,6 +9,8 @@ last_updated: "2026-10-06"
 reading_time_minutes: 2
 keywords: [Copy, Now Assist, skill, admin, features]
 breadcrumb: [Using AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Make a copy of an AI skill

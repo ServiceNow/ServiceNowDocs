@@ -1,0 +1,49 @@
+---
+title: Configure Agent chat for Accounts Payable Operations
+description: Configure agent chat settings to interact with an Accounts Payable Operations agent.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/source-to-pay-operations/accounts-payable-operations/configure-agent-chat-for-accounts-payable-operations.html
+release: brazil
+product: Accounts Payable Operations
+classification: accounts-payable-operations
+topic_type: task
+last_updated: "2026-09-10"
+reading_time_minutes: 1
+breadcrumb: [Configure Advanced Work Assignment for Accounts Payable Operations, Advanced Work Assignment in Accounts Payable Operations, Use, Accounts Payable Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
+solution_area_id: SOLU041
+---
+
+# Configure Agent chat for Accounts Payable Operations
+
+Configure agent chat settings to interact with an Accounts Payable Operations agent.
+
+## Before you begin
+
+Role required: admin
+
+## Procedure
+
+1.  Navigate to **Source-to-Pay workspace** &gt; **All** &gt; **Conversational Interfaces** &gt; **Settings** &gt; **Agent control**.
+
+    \[Omitted image "apo-agent-chat.png"\] Alt text: Toggle agent names and avatars
+
+2.  In the User Experience section, swipe the **Agent names and avatars** toggle switch to the right to enable this option.
+
+3.  In the Configurable Toolbar Controls section, select **View All**.
+
+    The Quick Action Toolbar Controls is displayed.
+
+    \[Omitted image "apo-quick-action-toolbar.png"\] Alt text: View the quick action configurations
+
+    Add or update the quick action shortcuts for live agents in Agent Chat. For more information about configuring the toolbar controls, see .
+
+4.  Select **Save**.
+
+
+## Result
+
+The agent chat settings are configured to interact with an Accounts Payable Operations agent.
+
+**Parent Topic:**[Configure Advanced Work Assignment for Accounts Payable Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/accounts-payable-operations/configure-advanced-work-assignment-for-apo.md)
+

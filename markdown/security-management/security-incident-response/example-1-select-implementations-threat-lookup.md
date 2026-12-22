@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Examples, Unified experience framework, SIR Workspace Orchestration, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Example 1: Select implementations: Threat Lookup
@@ -25,7 +29,7 @@ You can perform **Run Threat Lookup** related integration capabilities action us
 
 \[Omitted image "investation-tab-related-list.png"\] Alt text: Investigation tab related records list
 
-**Note:** You can also navigate to the **Related Records** tab on the workspace to perform the integrations capabilities action.
+**Note:** You can also navigate to the **Related Records** tab on the workspace to perform the integration capabilities action.
 
 **Threat Look Up** is one of the example which is described in detail on how to perform the integrations.
 

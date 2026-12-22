@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Link additional records to Major Security Incident
@@ -26,11 +30,11 @@ Role required: sn\_msi.workspace\_manager and sn\_msi.workspace\_responder
 
 2.  Navigate to the **Lists** view, which is displayed in the left pane of the workspace.
 
-3.  Click **Accepted** to select the promoted major security incident records.
+3.  Select **Accepted** to select the promoted major security incident records.
 
 4.  Select the incident record that is required to be linked which is not in the Closed state from the list of promoted records.
 
-5.  Click **Linked Records** tab.
+5.  Select **Linked Records** tab.
 
     A drop-down list is provided to select other linked record tables.
 
@@ -44,7 +48,7 @@ Role required: sn\_msi.workspace\_manager and sn\_msi.workspace\_responder
 
     **Note:** You can't link an incident record to an MSI record if it's in the **Closed** state.
 
-8.  Select the record to be linked and click **Link**.
+8.  Select the record to be linked and select **Link**.
 
     A confirmation message displays that the record is linked successfully and the rollup of related records will be processed in the background.
 

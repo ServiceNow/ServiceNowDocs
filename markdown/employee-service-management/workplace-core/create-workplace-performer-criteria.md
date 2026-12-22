@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Manage, Workplace Core, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a workplace performer criteria
@@ -108,7 +110,7 @@ Add approvers to an approval definition. The assigned approvers receive the appr
 
 [Import your workspaces data from an Excel spreadsheet]()
 
-[]()
+[Add a space type configuration]()
 
 [Configure a workplace card]()
 

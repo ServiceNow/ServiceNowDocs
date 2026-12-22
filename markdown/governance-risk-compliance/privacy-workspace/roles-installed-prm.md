@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Reference, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Roles installed with Privacy Management
@@ -125,6 +127,7 @@ Privacy administrators administer the privacy policy and compliance management. 
 
 -   sn\_privacy.manager
 -   sn\_risk\_advanced.ara\_admin
+-   sn\_risk.implementation\_admin
 -   sn\_privacy\_case.privacy\_case\_admin
 -   sn\_compliance.control\_framework\_admin
 -   sn\_compliance.library\_admin

@@ -11,6 +11,9 @@ last_updated: "2026-10-04"
 reading_time_minutes: 2
 keywords: [Exploring, Now Assist, Virtual Agent, LLM, NLU, Natural Language Understanding, Large language model]
 breadcrumb: [Explore, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Assistant Designer

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create Report Subsection Element template, Configure Major Security Incident status reports, Manage MSIM status reports, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a Free Form Type Element
@@ -44,15 +48,15 @@ Role required: sn\_msi.workspace\_manager
 
 9.  On the Free Form tab, fill in the fields.
 
-<table id="choicetable_dyq_gmn_ysb"><thead><tr><th align="left" id="d447498e146">
+<table id="choicetable_dyq_gmn_ysb"><thead><tr><th align="left" id="d464579e150">
 
 Field
 
-</th><th align="left" id="d447498e149">
+</th><th align="left" id="d464579e153">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d447498e155">
+</th></tr></thead><tbody><tr><td id="d464579e159">
 
 **Field title**
 
@@ -60,13 +64,13 @@ Description
 
 Name of the field title. For example, Overview.
 
-</td></tr><tr><td id="d447498e164">
+</td></tr><tr><td id="d464579e168">
 
 **Field value \(Placeholder\)**
 
 </td><td>
 
-Enter the description of the field value. For example, Here’s a sample Overview text.`We made good progress containing affected assets. However, we just discovered attackers are still penetrating systems – Including Windows. Containing Linus assets is progressing, but taking longer than expected. The new estimated resolution day is 5 days from today.`
+Enter the description of the field value. For example, Here’s a sample Overview text.`We made good progress containing affected assets. However, we just discovered attackers are still penetrating systems – Including Windows. Containing Linux assets is progressing, but taking longer than expected. The new estimated resolution day is 5 days from today.`
 
 </td></tr></tbody>
 </table>

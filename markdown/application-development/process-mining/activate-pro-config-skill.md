@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, ServiceNow Otto for Process Mining, Use, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Generate process configuration using AI skill
@@ -19,6 +21,8 @@ Use AI to generate a suggestion for the process configuration fields for a table
 ## Before you begin
 
 Role required: admin
+
+**Note:** This skill is turned ON by default if the subscription is available.
 
 ## About this task
 

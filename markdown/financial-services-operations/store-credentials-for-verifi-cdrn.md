@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure the Authentication Profile, Configure, Verifi, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Configure the Authentication Profile, Configure Financial Services Operations Integration with Verifi, Pre-dispute resolution configuration, Dispute Management, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Storing credentials for Verifi CDRN
@@ -20,6 +22,4 @@ Credential storage information for securely managing Issuer ID and Shared Secret
 |UAT Shared Secret|verifi.cdrn.uat.secret|32-character string; keep separate from Production.|
 |Production Issuer ID|verifi.cdrn.prod.issuer\_id|Different value from UAT.|
 |Production Shared Secret|verifi.cdrn.prod.secret|Different value from UAT.|
-
-**Parent Topic:**[Configure the Authentication Profile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-the-authentication-profile.md)
 

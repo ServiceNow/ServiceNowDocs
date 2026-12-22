@@ -9,6 +9,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 2
 keywords: [convert next step, meeting next step, action item, meeting applicable records]
 breadcrumb: [Meeting agenda items and next steps, Touchpoints, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Convert a next step to an associated record

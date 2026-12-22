@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [Generate audit report in audit Word template, Audit report template, Word report template for audit, Generate audit report, Audit report in Word template for an engagement record]
 breadcrumb: [Audit Workspace overview, Audit Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Generate an audit report for an engagement using Microsoft Word template

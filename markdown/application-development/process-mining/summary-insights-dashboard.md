@@ -8,8 +8,10 @@ product: Process Mining
 classification: process-mining
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Details page, Workspace, Explore, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Summary and insights page
@@ -20,6 +22,23 @@ You can view the Process overview dashboard where you see some initial informati
 
 -   Time series graph: Trendline to show the average time taken for completion of records over time.
 -   Histogram: Distribution of records by the time taken to reach the process end.
+
+\[Omitted image "proj-metrics.png"\] Alt text: Process overview
+
+**Average time to completion of records over time**: This chart shows how many records finished in each period and how long they took on average. It uses the same project data as the rest of the Summary and insights page, so it needs no extra configuration.
+
+**How to read the chart**
+
+-   Blue bars: The number of records. Read them against the vertical axis on the right.
+-   Purple line: The average time taken to reach process end. Read it against the vertical axis on the left.
+-   Horizontal axis: The process end date. Each point reflects only the records that completed in that period.
+
+**What to look for**
+
+-   Sharp rises in the line: The line shows an average, so a few long-running records can raise it sharply in the month they close, even when few records completed that month.
+-   Broad slowdown or a few outliers: Compare the line with the bars, and with the Distribution of records by time to completion chart, to tell the two apart.
+
+**Note:** The most recent period is usually incomplete, so its values may not be representative until more records close.
 
 ## Improvement opportunities overview
 

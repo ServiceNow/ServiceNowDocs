@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/impact/initiate-registration.ht
 release: brazil
 topic_type: task
 last_updated: "2026-10-19"
-reading_time_minutes: 2
-breadcrumb: [Configuring Impact, Impact]
+reading_time_minutes: 1
+breadcrumb: [Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Register and connect to the data provider
@@ -54,9 +54,5 @@ During Impact Guided Setup automated registration, a status is provided to indic
 -   **[Initiate data migration from IDI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/initiate-migration-idi.md)**  
 After the connection is established between your Impact Store Application and the Impact Delivery Instance, next migrate your data.
 
-**Parent Topic:**[Configuring Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configuring-impact-platform.md)
-
-**Previous topic:**[Configure other integration options](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-other-integration-options.md)
-
-**Next topic:**[Verify Impact data connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/verify-impact-data-connection.md)
+**Parent Topic:**[Impact Guided Setup \(Legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/guided-setup-impact-in-app.md)
 

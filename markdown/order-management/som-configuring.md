@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/som-configurin
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring Sales Customer Relationship Management applications
@@ -42,7 +44,7 @@ As a user with the admin role, complete the following main configuration tasks t
 
 </td></tr><tr><td>
 
-[Partner Relationship Management\[Omitted image "bus-partnering.svg"\] Alt text:Set up tools to onboard partners, manage relationships, and enable collaboration.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-partner-relationship-management.md)
+[Partner Relationship Management\[Omitted image "bus-partnering.svg"\] Alt text:Set up tools to onboard partners, manage relationships, and enable collaboration.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-prm.md)
 
 </td><td>
 
@@ -53,7 +55,9 @@ As a user with the admin role, complete the following main configuration tasks t
  
 
 </td></tr></tbody>
-</table>-   **[Configuring the lead-to-cash foundation applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-lead-to-cash-foundation.md)**  
+</table>-   **[Installing Sales CRM applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/installing-sales-crm-applications.md)**  
+Install the Sales CRM applications to enable sales and order management capabilities in your instance. Each application is installed separately from the ServiceNow Store and may require additional configuration after installation.
+-   **[Configuring the lead-to-cash foundation applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-lead-to-cash-foundation.md)**  
 Learn how to configure lead-to-cash foundation applications to establish a unified platform for Sales Customer Relationship Management entities such as managing leads, opportunities, quotes, and orders efficiently.
 -   **[Configuring the sales automation applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-lead-opportunity-mgt.md)**  
 Learn how to install and configure the sales automation applications to support pre-sales workflows.
@@ -65,8 +69,8 @@ Learn how to configure the features and components that you need for customer an
 Learn how to configure the order operations applications to help sales and support teams to monitor the sales processes, and manage post-sale support and returns respectively.
 -   **[Post-sales engagement](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-post-sales-engagement.md)**  
 Learn how to configure the Customer Life Cycle Management Workflows application to manage post-sale workflows on sold products.
--   **[Configure Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-partner-relationship-management.md)**  
-Install the PRM \(com.snc.partner\_relationship\_management\) application from ServiceNow® Store to enable enterprises to hire partners and improve their sales cycles.
+-   **[Configuring Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-prm.md)**  
+Set up Partner Relationship Management by installing it and completing the configuration tasks that enable enterprises and channel partners to manage the complete partner sales life cycle.
 -   **[Configuring the Business Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-management-configure-business-portal.md)**  
 Enable B2B customers to self-serve key processes such as order creation, order case management, invoice management, request for quote \(RFQ\) creation by configuring the Business Portal \(sn\_b2b\_portal\).
 -   **[Configuring agent tools in Sales Customer Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-agent-tools.md)**  

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Internal review overview, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on internal review task
@@ -24,15 +26,15 @@ Role required: sn\_cm\_core.contract\_reviewer
 
 1.  Open the review task.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d714725e57">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d731007e59">
 
 Method
 
-</th><th align="left" id="d714725e60">
+</th><th align="left" id="d731007e62">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d714725e66">
+</th></tr></thead><tbody><tr><td id="d731007e68">
 
 **My Work listing**
 
@@ -44,7 +46,7 @@ Steps
 4.  Open the review task from the list
 
 
-</td></tr><tr><td id="d714725e113">
+</td></tr><tr><td id="d731007e115">
 
 **Delegated to me listing**
 
@@ -56,7 +58,7 @@ Steps
 4.  Open the review task from the list
 
 
-</td></tr><tr><td id="d714725e160">
+</td></tr><tr><td id="d731007e162">
 
 **Contract Review Tasks listing**
 
@@ -68,7 +70,7 @@ Steps
 4.  Open the review task from the list
 
 
-</td></tr><tr><td id="d714725e207">
+</td></tr><tr><td id="d731007e209">
 
 **Contract Request Reviews tab**
 
@@ -107,15 +109,15 @@ Steps
 
     The reviewer can make edits to the document, suggest changes through comments, and approve or reject any redlines.
 
-<table id="choicetable_qqw_xjr_5bc"><thead><tr><th align="left" id="d714725e358">
+<table id="choicetable_qqw_xjr_5bc"><thead><tr><th align="left" id="d731007e360">
 
 Type of storage
 
-</th><th align="left" id="d714725e361">
+</th><th align="left" id="d731007e363">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d714725e367">
+</th></tr></thead><tbody><tr><td id="d731007e369">
 
 **Internal storage**
 
@@ -131,7 +133,7 @@ Steps
 5.  Select **Submit**.
 
 
-</td></tr><tr><td id="d714725e411">
+</td></tr><tr><td id="d731007e413">
 
 **External storage**
 

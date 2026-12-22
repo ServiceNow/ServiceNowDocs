@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure sorting capabilities, Mobile list screen filters, List screen, Mobile screen types, Mobile screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure sorting display options for mobile filters
@@ -30,15 +32,15 @@ Role required: admin
 
 4.  Define attributes to configure for the selected item sorting.
 
-<table id="choicetable_cl5_cp2_1qb"><thead><tr><th align="left" id="d37115e93">
+<table id="choicetable_cl5_cp2_1qb"><thead><tr><th align="left" id="d37377e95">
 
 Attribute option
 
-</th><th align="left" id="d37115e96">
+</th><th align="left" id="d37377e98">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d37115e102">
+</th></tr></thead><tbody><tr><td id="d37377e104">
 
 **Define the ascending label**
 
@@ -49,7 +51,7 @@ Action
 3.  Right-click in the header and select **Save**.
 
 
-</td></tr><tr><td id="d37115e138">
+</td></tr><tr><td id="d37377e140">
 
 **Define the descending label**
 
@@ -60,7 +62,7 @@ Action
 3.  Right-click in the header and select **Save**.
 
 
-</td></tr><tr><td id="d37115e174">
+</td></tr><tr><td id="d37377e176">
 
 **Hide the ascending/descending suffix**
 
@@ -73,7 +75,7 @@ Action
 3.  Right-click in the header and select **Save**.
 
 
-</td></tr><tr><td id="d37115e219">
+</td></tr><tr><td id="d37377e221">
 
 **Display either ascending/descending option**
 

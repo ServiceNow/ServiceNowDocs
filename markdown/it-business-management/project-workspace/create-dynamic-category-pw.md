@@ -11,6 +11,8 @@ last_updated: "2026-09-28"
 reading_time_minutes: 2
 keywords: [dynamic category, dynamic attribute, custom fields, project type, enterprise-wide deployment, EWD]
 breadcrumb: [Configuring project types in Project Workspace, Configuring Project Workspace, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a dynamic category for a project type

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Manage, Workplace Core, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure a workplace card
@@ -63,7 +65,7 @@ Configure a space card in the Location Directory, Kiosk Indoor Mapping, or Reser
 
 [Import your workspaces data from an Excel spreadsheet]()
 
-[]()
+[Add a space type configuration]()
 
 [Block a workplace location]()
 

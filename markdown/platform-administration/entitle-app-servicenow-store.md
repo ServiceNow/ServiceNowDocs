@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [application entitlements, entitle instance, msp, managed service provider]
 breadcrumb: [Configure, ServiceNow Store, Administering applications, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Block application entitlements from the ServiceNow Store

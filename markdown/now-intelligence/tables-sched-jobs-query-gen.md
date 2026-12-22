@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [Query Generation, roles, tables, scheduled jobs]
 breadcrumb: [Reference, Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Roles, tables, and scheduled jobs included with Query Generation
@@ -210,7 +213,7 @@ Semantic column configurations\[sn\_query\_gen\_column\_config\]
 
 </td><td>
 
-Records for setting the domain, active status, and custom semantic descriptions and usage instructions for table columns. Must reference a table in sn\_query\_gen\_table\_config. For more information, see [Customize column descriptions and usage instructions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/customize-column-descriptions.md).
+Records for setting the domain, active status, and custom semantic descriptions and usage instructions for table columns. Must reference a table in sn\_query\_gen\_table\_config. For more information, see [Customize column descriptions and usage instructions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/customize-semantic-metadata.md).
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Query Generation reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/query-generation-reference.md)

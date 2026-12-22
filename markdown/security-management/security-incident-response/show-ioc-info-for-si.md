@@ -7,9 +7,13 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 1
+last_updated: "2026-12-22"
+reading_time_minutes: 2
 breadcrumb: [Manage observables, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Show IoC information for a security incident
@@ -24,9 +28,9 @@ Role required: sn\_si.basic
 
 1.  If it is not already open, open the security incident for which you want to view IoC-related information.
 
-2.  Click the **Show IoC** related link.
+2.  Select the **Show IoC** related link.
 
-3.  Click any of the related lists to view or add information for the security incident.
+3.  Select any of the related lists to view or add information for the security incident.
 
     |Tab|Description|
     |---|-----------|
@@ -46,6 +50,6 @@ Role required: sn\_si.basic
     -   [Show Related Items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/show-related-items-for-si.md)
     -   [Show Enrichment Data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/show-enrich-data-for-si.md)
     -   [Show Response Tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/show-response-tasks-for-si.md)
-5.  When you have completed your entries, click **Submit**.
+5.  When you have completed your entries, select **Submit**.
 
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Disconnect SSO apps
@@ -45,8 +47,6 @@ When an app is disconnected, all SSO subscriptions for the app are deleted and a
 [Request SaaS License Management]()
 
 [SaaS License Management setup for large companies]()
-
-[]()
 
 [Integrate with SaaS applications]()
 

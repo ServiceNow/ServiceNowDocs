@@ -9,6 +9,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 1
 keywords: [quick filter, extension point, script include]
 breadcrumb: [Dispatcher Workspace, CRM Workspace, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure quick filters using an extension point

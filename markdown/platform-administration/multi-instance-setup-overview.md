@@ -9,6 +9,8 @@ last_updated: "2026-09-18"
 reading_time_minutes: 2
 keywords: [Multi-Instance Setup, controller, non-production instance, AMF Core, Multi-Instance Framework]
 breadcrumb: [Multi-Instance Management, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Multi-Instance Setup

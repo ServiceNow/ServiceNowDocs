@@ -43,7 +43,7 @@ AI Agent Studio has multiple settings for your agentic AI assets and how they fu
 
     MCP servers can connect ServiceNow AI agents with external tools to perform additional tasks.
 
-6.  [Select your large language model \(LLM\) provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/select-aia-llm-new.md).
+6.  Select your large language model \(LLM\) provider.
 
     Choose which LLM model provider to use for all agentic AI assets on your instance.
 

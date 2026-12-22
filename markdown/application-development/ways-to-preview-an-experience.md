@@ -109,3 +109,5 @@ For deeper inspection of a running page, widget properties, re-render causes, ne
 
 Confirming that server-rendered output arrives is also an item on the ship checklist in [Deploy to an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/deploy-to-an-instance.md).
 
+**Parent Topic:**[Test and deploy a Lux app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/test-and-deploy.md)
+

@@ -7,9 +7,11 @@ release: brazil
 product: Platform Performance
 classification: platform-performance
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Resolving slow queries, Resolve issues, Platform performance, Maintain and monitor, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Export a slow-query index suggestion to a non-production instance

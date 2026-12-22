@@ -9,6 +9,10 @@ last_updated: "2026-03-31"
 reading_time_minutes: 4
 keywords: [dashboard, URL parameters, UIB, delegation, dashboard, URL parameters, UIB, configuration]
 breadcrumb: [Creating Platform Analytics pages, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Dashboard URL parameter delegation

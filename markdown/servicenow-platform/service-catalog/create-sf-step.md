@@ -7,7 +7,7 @@ release: brazil
 product: Service Catalog
 classification: service-catalog
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [Create a catalog item using a template, Creating or editing catalog item template, Catalog Builder, Service Catalog, Manage service capabilities, Extend ServiceNow AI Platform capabilities]
 ---
@@ -25,8 +25,6 @@ Role required: catalog\_builder\_editor or catalog\_admin or admin
 To configure fulfillment steps while creating a catalog item, associate it with a Workflow Studio flow that supports service fulfillment steps.
 
 Fulfillment process can contain multiple steps. These steps can run sequentially or can be grouped to run in parallel.
-
-The following video demonstrates how business owners can define the fulfillment process of catalog items using service fulfillment steps.
 
 \[Omitted video\] Description: Demonstrates how business owners can define the fulfillment process of catalog items using service fulfillment steps.
 

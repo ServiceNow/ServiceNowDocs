@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-11-11"
 reading_time_minutes: 3
 breadcrumb: [Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Monitoring and analyzing safety risk metrics
@@ -23,6 +25,7 @@ For any selected period and location, you can drill down into detailed data for 
 ## Prerequisites
 
 -   Confirm that Health and Safety Risk Management and Health and Safety Incident Management applications are installed. For more information, see [Install Health and Safety Risk Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-risk-management/install-hs-risk-mgmt.md).
+-   Confirm that the **\[Health &amp; Safety\] Daily Data Collection Job** scheduled job has run. The job runs daily by default and collects the data for the **Upcoming inspections**, **Inspection findings**, **Completed JSAs**, and **Open risk assessments** cards. These cards show data only after the job has run. To run the job on demand, follow the steps in [Configure scheduled jobs to generate frequency rates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-incident-management/configure-job-generate-frequency-rates.md).
 
 ## Required roles
 

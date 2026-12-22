@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Now Assist, generative AI]
 breadcrumb: [Build, RPA Desktop Design Studio, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an activity with AI
@@ -77,15 +79,15 @@ To create an activity manually, see [Create an activity manually in RPA Desktop 
 
     \[Omitted image "new-activity-options.png"\] Alt text: New activity window displays the options to regenerate a preview, clear a workflow, cancel an automation, or add an activity.
 
-<table id="choicetable_tkm_2nn_4dc"><thead><tr><th align="left" id="d366227e354">
+<table id="choicetable_tkm_2nn_4dc"><thead><tr><th align="left" id="d365640e356">
 
 Option
 
-</th><th align="left" id="d366227e357">
+</th><th align="left" id="d365640e359">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d366227e363">
+</th></tr></thead><tbody><tr><td id="d365640e365">
 
 **Regenerate preview**
 
@@ -93,7 +95,7 @@ Procedure
 
 If the generated automation preview doesn’t meet your needs, you can update the AI instructions, and select **Regenerate preview**.Each time you build or rebuild an automation, the operation counts as an assist tracked by your AI subscription. To track your AI usage, see [Monitoring Now Assist usage in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/monitoring-now-assist-usage.md).
 
-</td></tr><tr><td id="d366227e381">
+</td></tr><tr><td id="d365640e383">
 
 **Clear**
 
@@ -101,7 +103,7 @@ If the generated automation preview doesn’t meet your needs, you can update th
 
 If you want to clear the workflow that was created by the AI instructions, select **Clear** and then select **Yes** in the Confirm clear automation window.
 
-</td></tr><tr><td id="d366227e396">
+</td></tr><tr><td id="d365640e398">
 
 **Cancel**
 
@@ -109,7 +111,7 @@ If you want to clear the workflow that was created by the AI instructions, selec
 
 If you want to stop creating an automation and return to the design surface, select **Cancel**. In the Confirm cancel window, select **Yes** to return to the previous screen.The added content isn’t saved.
 
-</td></tr><tr><td id="d366227e413">
+</td></tr><tr><td id="d365640e415">
 
 **Add activity**
 

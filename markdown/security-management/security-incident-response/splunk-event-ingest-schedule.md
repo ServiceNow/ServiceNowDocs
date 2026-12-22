@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
+keywords: [Splunk Enterprise, scheduled retrieval, event ingestion]
 breadcrumb: [Create an event profile, Splunk Enterprise Event Ingestion integration for Security Operations by ServiceNow, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Schedule and retrieve alerts for the Splunk Enterprise Event Ingestion integration
@@ -40,15 +45,15 @@ In the Splunk Enterprise console, you set an alert to trigger that is based on i
 
 2.  Choose one to schedule how and when alerts are pulled from the Splunk Enterprise console.
 
-<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d204602e130">
+<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d209783e140">
 
 Option
 
-</th><th align="left" id="d204602e133">
+</th><th align="left" id="d209783e143">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d204602e139">
+</th></tr></thead><tbody><tr><td id="d209783e149">
 
 **-   On-going Alert field selected
 -   One-Time Retrieval field cleared
@@ -58,7 +63,7 @@ Description
 
 On-going AlertBased on the default setting, the ServiceNow AI Platform instance pulls from the Splunk Enterprise server for new alerts every five minutes. Security incidents are created if triggered alerts are found and filtering criteria are matched. To balance alert ingestion against server load, and to pull the most current data, five minutes is the setting you may prefer. However, this value can be modified as needed.
 
-</td></tr><tr><td id="d204602e166">
+</td></tr><tr><td id="d209783e176">
 
 **-   On-going alert field cleared
 -   One-Time Retrieval field selected

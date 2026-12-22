@@ -19,7 +19,7 @@ The **State** field of a test group run and of a test run is read-only on the fo
 
 ## Test group run states and transitions
 
-A test group run has seven states. The default state is Draft.
+A test group run has seven states. The default state is **Draft**. The result of a test group run is a separate field with the values Pass, Fail, Inconclusive, and Timed out.
 
 |State|Meaning|
 |-----|-------|

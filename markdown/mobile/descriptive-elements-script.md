@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Data sources, Configure an input form screen, Input form screen, Mobile screen types, Mobile screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure descriptive elements for input form screens
@@ -187,7 +189,7 @@ Select **Fit** to ensure that the frame fits the image, maintaining its aspect r
 
 10. In the **Descriptive elements attributes** field, select **New** and do the following:
 
-    1.  Select **DataSourceID** in the **Name** field.
+    1.  Select **DataSourceId** in the **Name** field.
     2.  In the **Value** field, select a value as listed in the data source script.
     3.  Select **Save**.
     4.  Select **ElementIdentifier** in the **Name** field.

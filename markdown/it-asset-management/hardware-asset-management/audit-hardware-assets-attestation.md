@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Asset attestation, Attestation playbook, Attestation schedule]
 breadcrumb: [Attestation and conformance, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Audit your hardware assets by using Asset Attestation

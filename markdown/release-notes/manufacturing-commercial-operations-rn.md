@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Manufacturing Commercial Operations release notes
@@ -46,5 +46,5 @@ The ServiceNow® Manufacturing Commercial Operations application updates warrant
     Generate a summary on demand, automatically at stage transitions, or permanently at closure — without reviewing every note and activity. This AI-generated summary may contain inaccuracies, so review it before making decisions based on its content.
 
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure resources, Territory Planning, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add crews to a territory
@@ -31,7 +33,7 @@ The following are the two ways to create crews:
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Field Service** &gt; **Territories**.
+1.  Navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territory**.
 
 2.  From the territories list, open the territory for which you want to assign crews.
 

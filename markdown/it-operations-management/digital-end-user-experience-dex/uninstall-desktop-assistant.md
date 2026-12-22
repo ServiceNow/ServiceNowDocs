@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setting up Desktop Assistant, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Uninstall DEX Desktop Assistant
@@ -26,7 +28,7 @@ Role required: sn\_dex\_desktop.admin
 
 1.  Navigate to **All** &gt; **Desktop Assistant** &gt; **Deployment** &gt; **Installer and Uninstaller**.
 
-2.  In the Single-line Uninstall Commands table, select the Copy single line install command icon \[Omitted image "icon-installer-blue.png"\] Alt text: for your operating system.
+2.  In the Single-line Uninstaller Commands table, select the Copy single line install command icon \[Omitted image "icon-installer-blue.png"\] Alt text: for your operating system.
 
 3.  On your computer, open Terminal.app \(macOS\) or run PowerShell \(Windows\) as administrator.
 

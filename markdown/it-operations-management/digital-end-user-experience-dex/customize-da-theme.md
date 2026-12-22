@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [desktop assistant theme, customize theme, apply theme, theme css variables, desktop assistant branding, employee center theme, change theme colors]
 breadcrumb: [Setting up Desktop Assistant, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize themes for Desktop Assistant
@@ -31,15 +33,15 @@ Role required: sn\_dex\_desktop.admin
 
     **Note:** Employee Center \(EC\) Theme is the default theme applied for Desktop Assistant.
 
-<table id="choicetable_eqs_cbd_phc"><thead><tr><th align="left" id="d316377e166">
+<table id="choicetable_eqs_cbd_phc"><thead><tr><th align="left" id="d325347e168">
 
 Method
 
-</th><th align="left" id="d316377e169">
+</th><th align="left" id="d325347e171">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d316377e175">
+</th></tr></thead><tbody><tr><td id="d325347e177">
 
 **Apply another available theme**
 
@@ -53,7 +55,7 @@ The selected theme is updated in the **Theme** field of the Desktop Assistant fo
 3.  Select **Update**.
 
 
-</td></tr><tr><td id="d316377e218">
+</td></tr><tr><td id="d325347e220">
 
 **Customize the default theme by modifying specific CSS variables**
 
@@ -68,7 +70,7 @@ The selected theme is updated in the **Theme** field of the Desktop Assistant fo
 4.  Select **Update**.
 
 
-</td></tr><tr><td id="d316377e286">
+</td></tr><tr><td id="d325347e288">
 
 **Customize a theme other than the default theme**
 

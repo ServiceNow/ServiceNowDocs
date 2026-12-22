@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 12
 breadcrumb: [Change Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a change request in Service Operations Workspace
@@ -20,21 +22,21 @@ Track modifications to a supported configuration item \(CI\) by using a change r
 
 Role required: itil or admin
 
-**Note:** You must have the sn\_devops.viewer role to view or add DevOps data to a change request.
+**Note:** You must have the sn\_devops.viewer role to view DevOps data in a change request. To add or associate DevOps data, you must have the sn\_devops.admin or sn\_devops.app\_owner role.
 
 ## Procedure
 
 1.  Create a new change request.
 
-<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d307286e59">
+<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d175859e66">
 
 Source
 
-</th><th align="left" id="d307286e62">
+</th><th align="left" id="d175859e69">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d307286e68">
+</th></tr></thead><tbody><tr><td id="d175859e75">
 
 **Change list**
 
@@ -50,7 +52,7 @@ Description
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d307286e104">
+</td></tr><tr><td id="d175859e111">
 
 **From a change template**
 
@@ -71,7 +73,7 @@ Description
 
 For more information on change templates, see [Create and propose a change template in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-change-template-sow.md).
 
-</td></tr><tr><td id="d307286e169">
+</td></tr><tr><td id="d175859e176">
 
 **Incident**
 
@@ -81,7 +83,7 @@ For more information on change templates, see [Create and propose a change templ
 2.  In the incident record form, select **Create change request**.
 
 
-</td></tr><tr><td id="d307286e191">
+</td></tr><tr><td id="d175859e198">
 
 **Interaction**
 
@@ -91,7 +93,7 @@ For more information on change templates, see [Create and propose a change templ
 2.  In the interaction record form, from the **Create incident** drop-down list, select **Create change**.
 
 
-</td></tr><tr><td id="d307286e215">
+</td></tr><tr><td id="d175859e222">
 
 **Problem**
 
@@ -398,7 +400,7 @@ Date when the conflict detection process was last run.
 
 8.  Select **Add data** in the **DevOps data** section to add DevOps data to the change request.
 
-    **Note:** You must have the sn\_devops.viewer role to add DevOps data to a change request or view DevOps data in an already created change record.
+    **Note:** You must have the sn\_devops.viewer role to view DevOps data in an already created change request. To add or associate DevOps data, you must have the sn\_devops.admin or sn\_devops.app\_owner role.
 
     1.  Specify the following values on the **Select associations** step: \[Omitted image "select-assoc-sow.png"\] Alt text: Select DevOps data type and its associations step
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [iOS, shared device mode, Microsoft Intune, device-level configuration, enrollment, Authenticator, SSO, bundle ID, configuration profile, iPadOS, enrollment policy, Device Type Restrictions, Enrollment Restrictions, SSO app extension, factory reset, Company Portal, Invalid Profile, filter rule, dynamic group]
 breadcrumb: [iOS device-level configuration, Device-level configuration, Multiple users on a shared device, Mobile instances, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Troubleshoot iOS device-level configuration

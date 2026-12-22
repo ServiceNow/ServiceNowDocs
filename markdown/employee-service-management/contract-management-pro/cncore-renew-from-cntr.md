@@ -11,6 +11,8 @@ last_updated: "2026-10-04"
 reading_time_minutes: 3
 keywords: [Renewal from contract, Contract record, Renew contract]
 breadcrumb: [Parent-linked contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Initiate a renewal from a contract record
@@ -61,15 +63,15 @@ Role required: sn\_cm\_core.contract\_fulfiller
 
     -   For own paper renewals: Adding documents is optional. Attached documents are classified as supporting documents.
     -   For third-party paper renewals: Adding documents is required. You must classify the attached document as either a supporting document or the contract type selected.
-<table><thead><tr><th align="left" id="d263545e229">
+<table><thead><tr><th align="left" id="d268976e231">
 
 Method
 
-</th><th align="left" id="d263545e232">
+</th><th align="left" id="d268976e234">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d263545e238">
+</th></tr></thead><tbody><tr><td id="d268976e240">
 
 **Choose a file**
 
@@ -79,7 +81,7 @@ Actions
 2.  Select the files to attach and select **Open**.
 
 
-</td></tr><tr><td id="d263545e262">
+</td></tr><tr><td id="d268976e264">
 
 **Drag and drop**
 

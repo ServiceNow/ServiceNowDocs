@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Completing a recall order for your enterprise assets, Managing recalled enterprise assets, Create and manage enterprise asset inventory, Managing enterprise asset inventory and contracts, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Complete the recall process for an enterprise asset through an on-site repair
@@ -75,7 +77,7 @@ Role required: sn\_eam.enterprise\_asset\_manager or enterprise\_asset\_technici
 
 ## Result
 
-The recalled asset record moves to the Completed stage. In addition, the state and substate fields change to In stock and Available in the corresponding asset record.
+The recalled asset record moves to the Completed stage. In addition, the state and substate fields in the corresponding asset record revert to their pre-recall values.
 
 ## What to do next
 

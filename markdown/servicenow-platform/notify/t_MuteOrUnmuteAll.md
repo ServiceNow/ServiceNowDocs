@@ -28,25 +28,25 @@ Before starting this procedure, ensure there is an active conference call with o
 
 2.  Select the incident that you are trying to resolve.
 
-3.  On the incident, click **View Workbench**
+3.  On the incident, select **View Workbench**
 
 4.  In the **Conferences** tab, select a conference
 
-<table id="choicetable_hbr_r4f_xfb"><tbody><tr><td id="d408564e92">
+<table id="choicetable_hbr_r4f_xfb"><tbody><tr><td id="d414271e92">
 
 **__Mute All__**
 
 </td><td>
 
-Click this button to mute all the participants in the conference
+Select this button to mute all the participants in the conference
 
-</td></tr><tr><td id="d408564e104">
+</td></tr><tr><td id="d414271e104">
 
 **__Unmute All__**
 
 </td><td>
 
-Click this button to unmute all the participants in the conference
+Select this button to unmute all the participants in the conference
 
 </td></tr></tbody>
 </table>

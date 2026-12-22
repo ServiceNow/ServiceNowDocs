@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Docs spoke v1.3.0 is the latest version. For version history of the spoke, see [Google Docs spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-docs.html).
+Google Docs spoke v1.3.1 is the latest version. For version history of the spoke, see [Google Docs spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-docs.html).
 
 ## Supported versions
 

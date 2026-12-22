@@ -9,7 +9,7 @@ classification: team-development
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure, Team Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Configure, Team Development, Application planning, Classic app development, Building applications]
 ---
 
 # Set up an instance hierarchy
@@ -24,10 +24,10 @@ Role required: none
 
 This example demonstrates how to set up an instance hierarchy where several peer sub-development instances have the same parent development instance, but a more complex configuration may be required to handle multiple project teams or other customer requirements.
 
-Do not use Team Development with production or test instances.
+Don't use Team Development with production or test instances.
 
--   Do not use a test or production instance as the parent instance in Team Development.
--   Do not make any instance the parent of a production instance.
+-   Don't use a test or production instance as the parent instance in Team Development.
+-   Don't make any instance the parent of a production instance.
 -   Production instances should never have a parent.
 
 When you back out a change on a Team Development instance, it backs out the change all the way back down the chain, including undoing the work on the source instance. This behavior can cause major problems on test and production instances.
@@ -38,7 +38,7 @@ When you back out a change on a Team Development instance, it backs out the chan
 
 2.  Clone the production instance to the parent development instance.
 
-    This step is a recommended best practice.
+    This step is a recommended general guideline.
 
 3.  Provision sub-development instances on the same software version as the parent development instance.
 

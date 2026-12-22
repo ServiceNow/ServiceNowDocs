@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [SPM Retail]
 breadcrumb: [Configure, Retail Strategic Portfolio Management Suite, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install Retail Strategic Portfolio Management Suite
@@ -31,7 +33,7 @@ Install Retail Strategic Portfolio Management Suite from the ServiceNow to add r
 
     Alternatively, you can:
 
-    -   Use the link to download the application, [https://store.servicenow.com/sn\_appstore\_store.do\#!/store/application/edaa84c493faf2107f0914cbe9373cfe/2.0.0](https://store.servicenow.com/sn_appstore_store.do#!/store/application/edaa84c493faf2107f0914cbe9373cfe/2.0.0)
+    -   Use the link to download the application, [https://store.servicenow.com/sn\_appstore\_store.do\#!/store/application/edaa84c493faf2107f0914cbe9373cfe/2.1.8](https://store.servicenow.com/sn_appstore_store.do#!/store/application/edaa84c493faf2107f0914cbe9373cfe/2.1.8)
     -   Search for the application by its name or ID \(sn\_spm\_retail\). If you can't find an application, you may have to request it from ServiceNow store.
 3.  In the Application installation dialog box, review the application dependencies.
 

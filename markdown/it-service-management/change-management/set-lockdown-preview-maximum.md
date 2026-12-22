@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [change lockdown, preview maximum, system property]
 breadcrumb: [Change lockdown, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set the lockdown preview maximum

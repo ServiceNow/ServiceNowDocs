@@ -31,7 +31,7 @@ The **Manage Conference Calls** UI action is available for any table that extend
 
 2.  Open the record on which the conference all is active.
 
-3.  In the related links, click **Manage Conference Calls**.
+3.  In the related links, select **Manage Conference Calls**.
 
 4.  In the Manage Conferences window, you can perform the following activities:
 
@@ -41,7 +41,7 @@ The **Manage Conference Calls** UI action is available for any table that extend
     |Add Participants|Add participants to the conference who can contribute to the discussion.|
     |End Conference Call|End the conference when the discussion is over.|
 
-5.  In the Manage Conferences window, click the conference call number to know the details of the conference.
+5.  In the Manage Conferences window, select the conference call number to know the details of the conference.
 
 
 **Parent Topic:**[Using Notify with tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/notify/c_NotifyOnTask.md)

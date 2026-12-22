@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/config-csm-config-ws-form-header.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-07"
+last_updated: "2026-11-18"
 reading_time_minutes: 2
 breadcrumb: [Set up CRM Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up a form header in CRM Workspace
@@ -23,6 +25,8 @@ Role required: workspace\_admin, ui\_builder\_admin, admin
 Form headers in CRM Workspace provide a quick glance of case, account, or contact information. They include a primary value and several secondary values. You can configure the information that appears in the form header for the Case, Account, and Contact forms. You can also configure the placement of the secondary values.
 
 After creating a form header, you must link it to a form header configuration if you want it to appear in CRM Workspace.
+
+Each table needs its own linked form header. Child tables don't inherit a form header from their parent table. If a table doesn't have a linked form header and a corresponding mapping entry in the `sys_ux_m2m_workspace_header_ux_header_config` table, its record header is read-only. For example, the Case Task \[sn\_customerservice\_task\] table is a child of the Task \[task\] table, but it doesn't use the Task form header. Its header stays read-only until you set up a form header for Case Task.
 
 One form header configuration, CRM Workspace Header Config, is included with CRM Workspace. You can use this configuration without completing any additional configuration steps.
 
@@ -135,8 +139,8 @@ Workspace that is associated with this form header.
 
     3.  Enter the location of the secondary values in the **Value** field.
 
-        -   **sidebar**: The secondary values appear in the contextual side panel.
-        -   **header**: The secondary values appear in the header along with the primary value.
+        -   `sidebar`: The secondary values appear in the contextual side panel.
+        -   `header`: The secondary values appear in the header along with the primary value.
     4.  Select **Save**.
 
 

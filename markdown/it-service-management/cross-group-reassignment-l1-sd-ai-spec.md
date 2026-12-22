@@ -9,6 +9,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 3
 keywords: [cross-group reassignment, reassignment, reassign, routing recommendation, assignment group, autonomous]
 breadcrumb: [Explore, L1 IT Service Desk AI Specialist, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cross-group reassignment for the L1 IT Service Desk AI Specialist

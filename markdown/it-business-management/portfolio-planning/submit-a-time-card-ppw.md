@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create demand tasks, Manage demands, Use, Next Experience for Demand Management in Portfolio Planning, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Submit a time card for a demand task
@@ -26,15 +28,15 @@ Role required: timecard\_user
 
 2.  Create a time card.
 
-<table id="choicetable_jfv_4xf_2hb"><thead><tr><th align="left" id="d114815e76">
+<table id="choicetable_jfv_4xf_2hb"><thead><tr><th align="left" id="d116788e78">
 
 Assignment type
 
-</th><th align="left" id="d114815e79">
+</th><th align="left" id="d116788e81">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d114815e85">
+</th></tr></thead><tbody><tr><td id="d116788e87">
 
 **Demand task assigned to you**
 
@@ -44,7 +46,7 @@ Actions
 2.  Select the **Add to Time Sheet** link.
 
 
-</td></tr><tr><td id="d114815e109">
+</td></tr><tr><td id="d116788e111">
 
 **Demand task assigned to you as an additional assignee**
 

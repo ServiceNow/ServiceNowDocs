@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/consumer-form.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
 breadcrumb: [Customer Service forms, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Consumer form
@@ -57,14 +59,50 @@ The Consumer form includes the following fields.
 
 ## Login Details
 
-|Field|Definition|
-|-----|----------|
-|User|The user record associated with the consumer for signing in to the self-service portal.|
-|Active|Indicates whether the associated user account is active and can sign in.|
-|Last login time|The date and time when the consumer last signed in. This field is read-only.|
-|Failed login attempts|The number of consecutive failed sign-in attempts for the associated user account.|
+<table id="table_consumer_login_details"><thead><tr><th>
 
-## Notes
+Field
+
+</th><th>
+
+Definition
+
+</th></tr></thead><tbody><tr><td>
+
+User
+
+</td><td>
+
+The user record associated with the consumer for signing in to the self-service portal.**Note:** Only administrators can associate a user with a consumer, and each user can be associated with only one consumer. If the selected user is already linked to another consumer, the change isn’t saved and the message ‘Select a different user; the selected user is already linked to another consumer.’ appears. The check runs on create or when the User field changes, regardless of user type.
+
+**Note:** When you delete a consumer, its linked consumer user \(csm\_consumer\_user\) is made inactive. Users of other types, such as employees or contacts, aren’t changed.
+
+</td></tr><tr><td>
+
+Active
+
+</td><td>
+
+Indicates whether the associated user account is active and can sign in.
+
+</td></tr><tr><td>
+
+Last login time
+
+</td><td>
+
+The date and time when the consumer last signed in. This field is read-only.
+
+</td></tr><tr><td>
+
+Failed login attempts
+
+</td><td>
+
+The number of consecutive failed sign-in attempts for the associated user account.
+
+</td></tr></tbody>
+</table>## Notes
 
 |Field|Definition|
 |-----|----------|

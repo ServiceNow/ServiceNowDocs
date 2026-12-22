@@ -9,6 +9,10 @@ last_updated: "2026-10-22"
 reading_time_minutes: 2
 keywords: [Wiz, AI-SEM, AI Security Exposure Management, posture findings, Configuration Compliance, AI resources, AI assets]
 breadcrumb: [Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Wiz AI Security Exposure Management integration

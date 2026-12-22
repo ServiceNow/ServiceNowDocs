@@ -9,7 +9,9 @@ classification: event-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Rotate event and alert table for cleanup, Manage and monitor alerts, Configure, Event Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Event table rotation and alert table cleanup, Manage and monitor alerts, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Alert table clean up
@@ -22,7 +24,7 @@ Role required: evt\_mgmt\_admin
 
 ## About this task
 
-When the Event Management plugin is activated, a scheduled job runs the `Event Management - auto close alerts` script to close alerts in the alerts table that meet the specified conditions. The default retention policy for closed alerts is that the system deletes closed alerts if it is not updated for 90 days. For more information on the scheduled job, see .
+When the Event Management plugin is activated, a scheduled job runs the `Event Management - auto close alerts` script to close alerts in the alerts table that meet the specified conditions. The default retention policy for closed alerts is that the system deletes closed alerts if it is not updated for 90 days. For more information on the scheduled job, see [Table cleaner](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/table-cleaner.md).
 
 Due to the high level of traffic to the table, you cannot audit the Alert table \[em\_alert\] as a whole. Instead, audit selected fields of interest on the table.
 
@@ -39,12 +41,12 @@ Due to the high level of traffic to the table, you cannot audit the Alert table 
 
 The `Event Management - auto close alerts` script runs automatically and repeatedly at the scheduled time and closes alerts that meet the specified conditions.
 
-**Parent Topic:**[Rotate event and alert table for cleanup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/rotate-tables-purge-data.md)
+**Parent Topic:**[Event table rotation and alert table cleanup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/rotate-tables-purge-data.md)
 
 **Related topics**  
 
 
-[Rotate event and alert table for cleanup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/rotate-tables-purge-data.md)
+[Event table rotation and alert table cleanup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/rotate-tables-purge-data.md)
 
 [Modify event table rotation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/event-table-rotation.md)
 

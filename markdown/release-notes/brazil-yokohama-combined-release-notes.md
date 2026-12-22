@@ -1,16 +1,16 @@
 ---
-title: Combined product release notes for upgrades from Yokohama to Brazil
+title: Upgrade from Yokohama
 description: To help you upgrade from Yokohama to Brazil, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/brazil-yokohama-combined-release-notes.html
 release: brazil
 topic_type: reference
 last_updated: "2020-06-26"
-reading_time_minutes: 9
-breadcrumb: [Release notes for upgrading from Yokohama, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 10
+breadcrumb: [Combined release notes]
 ---
 
-# Combined product release notes for upgrades from Yokohama to Brazil
+# Upgrade from Yokohama
 
 To help you upgrade from Yokohama to Brazil, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 
@@ -27,6 +27,14 @@ Product
 Combined release notes
 
 </th></tr></thead><tbody><tr><td>
+
+Access Analyzer
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-accessanalyzer-release-notes.html)
+
+</td></tr><tr><td>
 
 Access Management
 
@@ -196,11 +204,11 @@ AI Analytics
 
 </td></tr><tr><td>
 
-AI Control Tower
+AI Cost Management
 
 </td><td>
 
-[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-aicontroltower-release-notes.html)
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-aicostmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -209,6 +217,14 @@ AI Desktop Actions
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-aidesktopactions-release-notes.html)
+
+</td></tr><tr><td>
+
+AIOps AI Specialist
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-aiopsaispecialist-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -244,6 +260,14 @@ AI Skill Kit
 
 </td></tr><tr><td>
 
+AI Workflow Factory Prime
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-aiworkflowfactoryprime-release-notes.html)
+
+</td></tr><tr><td>
+
 Alumni Center
 
 </td><td>
@@ -257,14 +281,6 @@ API
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-api-release-notes.html)
-
-</td></tr><tr><td>
-
-App Engine ERP Rapid Deployment Packs
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-appengineerprapiddeploymentpacks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -297,6 +313,14 @@ Application Manager
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-applicationmanager-release-notes.html)
+
+</td></tr><tr><td>
+
+Application Runtime Policy
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-applicationruntimepolicy-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -337,6 +361,14 @@ Automated Test Framework
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-automatedtestframework-release-notes.html)
+
+</td></tr><tr><td>
+
+Automation Center
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-automationcenter-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -668,6 +700,14 @@ Contract Management Pro MCP Server
 
 </td></tr><tr><td>
 
+Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-controltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Conversation Improvement Themes
 
 </td><td>
@@ -689,14 +729,6 @@ Core Business Suite
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-corebusinesssuite-release-notes.html)
-
-</td></tr><tr><td>
-
-CPQ
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-cpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -828,6 +860,14 @@ Data Privacy
 
 </td></tr><tr><td>
 
+Data Privacy and Discovery
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-dataprivacyanddiscovery-release-notes.html)
+
+</td></tr><tr><td>
+
 Data products
 
 </td><td>
@@ -849,6 +889,14 @@ Decision Builder in Workflow Studio
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-decisionbuilderinworkflowstudio-release-notes.html)
+
+</td></tr><tr><td>
+
+Decision tables
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-decisiontables-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -889,6 +937,14 @@ Digital Portfolio Management \(DPM\)
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-digitalportfoliomanagementdpm-release-notes.html)
+
+</td></tr><tr><td>
+
+Digital Product Release
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-digitalproductrelease-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1076,6 +1132,14 @@ Event Management
 
 </td></tr><tr><td>
 
+Export to PowerPoint
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-exporttopowerpoint-release-notes.html)
+
+</td></tr><tr><td>
+
 Extended Security for Enterprise-Wide Deployment
 
 </td><td>
@@ -1212,6 +1276,14 @@ Healthcare and Life Sciences Service Management Core
 
 </td></tr><tr><td>
 
+Healthcare Operations
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-healthcareoperations-release-notes.html)
+
+</td></tr><tr><td>
+
 Healthcare Operations Core
 
 </td><td>
@@ -1321,6 +1393,22 @@ Incident Management
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-incidentmanagement-release-notes.html)
+
+</td></tr><tr><td>
+
+Industrial Analytics and Reporting
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-industrialanalyticsandreporting-release-notes.html)
+
+</td></tr><tr><td>
+
+Industrial Centerlines
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-industrialcenterlines-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1457,14 +1545,6 @@ ITOM Visibility
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-itomvisibility-release-notes.html)
-
-</td></tr><tr><td>
-
-ITSM Employee Slate for Moveworks
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-itsmemployeeslateformoveworks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1636,6 +1716,14 @@ Legal Request Management
 
 </td></tr><tr><td>
 
+Legal Virtual Agent Conversations
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-legalvirtualagentconversations-release-notes.html)
+
+</td></tr><tr><td>
+
 Lifecycle Events
 
 </td><td>
@@ -1665,6 +1753,30 @@ Localization Workspace
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-localizationworkspace-release-notes.html)
+
+</td></tr><tr><td>
+
+Log Export Service
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-logexportservice-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-lux-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux Lab
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-luxlab-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1884,6 +1996,14 @@ Now Mobile
 
 </td></tr><tr><td>
 
+On-Call Onboarding
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-oncallonboarding-release-notes.html)
+
+</td></tr><tr><td>
+
 On-Call Scheduling
 
 </td><td>
@@ -1996,6 +2116,14 @@ Order Management
 
 </td></tr><tr><td>
 
+Partner Passport Portal
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-partnerpassportportal-release-notes.html)
+
+</td></tr><tr><td>
+
 Partner Relationship Management
 
 </td><td>
@@ -2052,6 +2180,14 @@ Playbook
 
 </td></tr><tr><td>
 
+Playbooks
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-playbooks-release-notes.html)
+
+</td></tr><tr><td>
+
 Playbooks in Workflow Studio
 
 </td><td>
@@ -2089,6 +2225,14 @@ Predictive Intelligence
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-predictiveintelligence-release-notes.html)
+
+</td></tr><tr><td>
+
+Predictive intelligence for Legal Service Delivery
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-predictiveintelligenceforlegalservicedelivery-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2508,11 +2652,27 @@ ServiceNow AI Platform core feature
 
 </td></tr><tr><td>
 
+ServiceNow Arc
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-servicenowarc-release-notes.html)
+
+</td></tr><tr><td>
+
 ServiceNow CLI
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-servicenowcli-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow CPQ
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-servicenowcpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2553,6 +2713,14 @@ ServiceNow Otto for Care Team Operations
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-servicenowottoforcareteamoperations-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Cloud Cost Management \(CCM\)
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-servicenowottoforcloudcostmanagementccm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2908,6 +3076,14 @@ Service Observability
 
 </td></tr><tr><td>
 
+Service Operations Workspace
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-serviceoperationsworkspace-release-notes.html)
+
+</td></tr><tr><td>
+
 Service Operations Workspace for ITSM
 
 </td><td>
@@ -2937,6 +3113,14 @@ Service Reliability Management
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-servicereliabilitymanagement-release-notes.html)
+
+</td></tr><tr><td>
+
+Service Test Management
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-servicetestmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -3060,6 +3244,14 @@ Subscription Management
 
 </td></tr><tr><td>
 
+Super Intelligence Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-superintelligencecontroltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Supplier Lifecycle Operations
 
 </td><td>
@@ -3068,7 +3260,7 @@ Supplier Lifecycle Operations
 
 </td></tr><tr><td>
 
-Synthetic monitoring
+Synthetic Monitoring
 
 </td><td>
 
@@ -3355,4 +3547,5 @@ Zing text indexing and search engine
 [Link](https://www.servicenow.com/docs/r/delta-yokohama-brazil/brazil-yokohama-zingtextindexingandsearchengine-release-notes.html)
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Combined release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/combined-rn-landing-page.md)
+

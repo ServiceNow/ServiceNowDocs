@@ -7,7 +7,7 @@ release: brazil
 product: Now Assist Data Kit
 classification: now-assist-data-kit
 topic_type: task
-last_updated: "2026-10-09"
+last_updated: "2026-12-04"
 reading_time_minutes: 5
 keywords: [synthetic data, data generator, AI Data Kit]
 breadcrumb: [Using AI Data Kit, AI Data Kit, Managing data for AI, Enable AI Experiences]
@@ -20,6 +20,8 @@ Generate synthetic records for evaluating AI skills and agents when you don't ha
 ## Before you begin
 
 The Generative AI Controller plugin \(sn\_generative\_ai\) must be installed. Synthetic data generation uses a large language model \(LLM\) through this plugin.
+
+The AI Data Kit skills that synthetic data generation uses must be active. For details, see [Activate AI Data Kit skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/activate-data-kit-skills.md).
 
 Role required: sn\_data\_kit.admin
 
@@ -40,6 +42,8 @@ Only users with the sn\_data\_kit.admin role can view data generation jobs. Data
 3.  In the Select a generator type dialog box, select **Standard data generator**.
 
     The standard data generator creates flat records from the fields that you define. The **Multi-table data generator \(beta\)** option creates data for several related tables, and this topic doesn't cover it.
+
+    If a message lists skills that need to be activated, activate them before you continue. For details, see [Activate AI Data Kit skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/activate-data-kit-skills.md).
 
 4.  In the Define dataset stage, fill in the fields.
 

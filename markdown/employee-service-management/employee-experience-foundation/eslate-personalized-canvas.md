@@ -7,7 +7,7 @@ release: brazil
 product: Employee Experience Foundation
 classification: employee-experience-foundation
 topic_type: concept
-last_updated: "2026-04-24"
+last_updated: "2026-12-11"
 reading_time_minutes: 2
 keywords: [personalized canvas, widgets, widget library, layout]
 breadcrumb: [Working with EmployeeWorks capabilities, Configure, ServiceNow EmployeeWorks Web App, EmployeeWorks, Employee Service Management]
@@ -18,6 +18,8 @@ breadcrumb: [Working with EmployeeWorks capabilities, Configure, ServiceNow Empl
 Build a personal canvas that brings together AI-generated widgets, role-specific content, and curated tools in a single layout. Administrators govern the canvas through configurations and a widget library.
 
 Each employee has a personal canvas. Employees configure the canvas within the bounds of the widget library and the canvas defaults that the administrator sets. Administrators shape the default experience and control what employees access. Employees personalize their own canvas within those limits.
+
+**Note:** Microsites for EmployeeWorks support content creation in dark theme. To switch, select your profile avatar at the bottom left of the page, then turn on the Dark theme toggle.
 
 \[Omitted image "es-canvas.png"\] Alt text: Canvas module showing Inbox widget with to-do items, Featured apps section, Kudos and recognition widget, and Smart mood check-in widget
 
@@ -56,7 +58,7 @@ Administrators manage the canvas experience through three configuration layers:
 Administrators have controls over the canvas environment at the organizational level:
 
 -   Define mandatory widgets that appear on all employee canvases and that employees can't remove. Use mandatory widgets for compliance requirements, critical announcements, or high-priority organizational initiatives.
--   Define priority widgets that EmployeeWorks Web App prepopulates on employee canvases but that employees can remove or reposition. Use priority widgets for targeted campaigns or role-specific tooling.
+-   Define priority widgets that EmployeeWorks Web App populates on employee canvases that employees can remove or reposition. Use priority widgets for targeted campaigns or role-specific tooling.
 
 ## Widget ecosystem
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Preferences in Next Experience, Notification Preferences, Notifications, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Set notification preferences
@@ -28,15 +30,15 @@ Role required: none
 
 3.  Set global notification preferences.
 
-<table id="choicetable_rgl_1dh_vvb"><thead><tr><th align="left" id="d134096e93">
+<table id="choicetable_rgl_1dh_vvb"><thead><tr><th align="left" id="d137038e95">
 
 Option
 
-</th><th align="left" id="d134096e96">
+</th><th align="left" id="d137038e98">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d134096e102">
+</th></tr></thead><tbody><tr><td id="d137038e104">
 
 **Allow Notifications**
 
@@ -44,7 +46,7 @@ Description
 
 Enable or disable all notifications.
 
-</td></tr><tr><td id="d134096e111">
+</td></tr><tr><td id="d137038e113">
 
 **Advanced Preferences**
 
@@ -52,7 +54,7 @@ Enable or disable all notifications.
 
 Customize notification preferences for system notifications, custom notifications, and delivery channels.
 
-</td></tr><tr><td id="d134096e120">
+</td></tr><tr><td id="d137038e122">
 
 **System notifications**
 
@@ -60,7 +62,7 @@ Customize notification preferences for system notifications, custom notification
 
 Enable or disable system notification categories, for example, Approval or Connect notifications.
 
-</td></tr><tr><td id="d134096e132">
+</td></tr><tr><td id="d137038e134">
 
 **Custom notifications**
 
@@ -68,7 +70,7 @@ Enable or disable system notification categories, for example, Approval or Conne
 
 Enable or disable custom notifications.
 
-</td></tr><tr><td id="d134096e142">
+</td></tr><tr><td id="d137038e144">
 
 **Delivery Channels**
 

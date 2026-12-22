@@ -1,6 +1,6 @@
 ---
-title: Map application services using tags with classic Service Mapping
-description: Use tags that help categorize and organize configuration items \(CIs\) in your organization to map application services. Tag-based mapping doesn't require configuring credentials or providing users with elevated rights.
+title: Map service instances using tags with classic Service Mapping
+description: Use tags that help categorize and organize configuration items \(CIs\) in your organization to map service instances. Tag-based mapping doesn't require configuring credentials or providing users with elevated rights.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/map-service-tag.html
 release: brazil
@@ -9,26 +9,30 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
-breadcrumb: [Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Map application services using tags with classic Service Mapping
+# Map service instances using tags with classic Service Mapping
 
-Use tags that help categorize and organize configuration items \(CIs\) in your organization to map application services. Tag-based mapping doesn't require configuring credentials or providing users with elevated rights.
+Use tags that help categorize and organize configuration items \(CIs\) in your organization to map service instances. Tag-based mapping doesn't require configuring credentials or providing users with elevated rights.
 
 ## Before you begin
 
-Analyse, review, and define tags as covered in [Prepare for mapping application services based on tags](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/prepare-map-service-tag.md).
+Analyse, review, and define tags as covered in [Prepare for tag-based mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/prepare-map-service-tag.md).
+
+The Service Mapping plugin must be activated. For activation steps, see [Request Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_ActivateServiceMappingPlugin.md).
 
 Role required: service\_mapping\_admin
 
 ## About this task
 
-A tag is a label that consists of a key-value pair. Your organization may use tags to categorize its assets, to enhance query and reporting capabilities. Discovery and Cloud Provisioning and Governance can discover tags used by all major cloud providers and container ecosystems. Once the tags are discovered, Service Mapping can create service instances based on these tags. For example, you can use tags to map all application services your organization uses in the production environment in the EMEA region. You can effectively use tags to map multiple service instances.
+A tag is a label that consists of a key-value pair. Your organization may use tags to categorize its assets, to enhance query and reporting capabilities. Discovery and Cloud Provisioning and Governance can discover tags used by all major cloud providers and container ecosystems. Once the tags are discovered, Service Mapping can create service instances based on these tags. For example, you can use tags to map all service instances your organization uses in the production environment in the EMEA region. You can effectively use tags to map multiple service instances.
 
 **Note:** Starting with Service Mapping Plus version 1.16.3, take advantage of the Tag-based Service Mapping workspace to efficiently map you application services. For more information, see [Tag-based mapping in the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/tag-based-mapping-dashboard.md) and [Tag-based discovery for the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/tag-discovery-service-mapping-workspace.md).
 
-The result of the tag-based mapping is a hierarchical service map that may be less precise than the application service created using the patterns.
+The result of the tag-based mapping is a hierarchical service map that may be less precise than the service instance created using the patterns.
 
 \[Omitted image "pattern-vs-tags-maps-comparison.png"\] Alt text: Comparison of pattern-based and tag-based mapping results
 
@@ -38,7 +42,7 @@ Service Mapping creates names for tag-based services using tag values discovered
 
 In domain-separated deployments, Service Mapping populates tag-based services based on this service family only with CIs belonging to the leaf domain to which the service family belongs.
 
-To map a single application service using tags without preliminary configuration, use the flow based on Common Service Data Model. For more information, see [Populate application services using tags](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/populate-app-service-tags.md).
+To map a single service instance using tags without preliminary configuration, use the flow based on Common Service Data Model. For more information, see [Populate application services using tags](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/populate-app-service-tags.md).
 
 **Note:** Starting with version 1.15.2, there is a limit of 200 application service candidates per family.
 
@@ -114,7 +118,7 @@ All tag-based service instances have their respective service instance CIs as th
 1.  After the scheduled job maps all new tag-based services, navigate to the relevant tag-based service family and review the newly mapped services listed under **Mapped services**.
 2.  Make sure that the service instances aren't too large: The following discovery message is displayed in a tag-based service instance: **This tag-based service instance reached the maximum number of CIs. For more information, refer to the product documentation.**
 
-    If some application services are too large, resolve the service size issue:
+    If some service instances are too large, resolve the service size issue:
 
     -   [Modify tag definitions used for mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/modify-tag-category-family.md) to make sure Service Mapping includes only relevant CIs in the service instance.
     -   If necessary, [Tag-based discovery configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/tag_discovery_configuration.md) to change which CIs Service Mapping includes in tag-based service instances.
@@ -123,31 +127,31 @@ All tag-based service instances have their respective service instance CIs as th
     **Important:** The map window displays maps for tag-based and dynamic services in the View mode only. You cannot fine-tune or edit tag-based and dynamic services from the map.
 
 
--   **[Prepare for mapping application services based on tags](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/prepare-map-service-tag.md)**  
+-   **[Prepare for tag-based mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/prepare-map-service-tag.md)**  
 Analyze, review, and define tags in your organization for successful mapping.
 
-**Parent Topic:**[Application service mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
+**Parent Topic:**[Service instance mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
 
 **Related topics**  
 
 
-[Map multiple application services suggested by classic Service Mapping]()
+[Map multiple service instances suggested by classic Service Mapping]()
 
-[Map multiple application services from a CSV file using classic Service Mapping]()
+[Map multiple service instances from a CSV file using classic Service Mapping]()
 
-[Map a single application service using classic Service Mapping]()
+[Map a single service instance using classic Service Mapping]()
 
-[Fix application service errors in bulk]()
+[Fix service instance errors in bulk]()
 
-[Fix errors in individual application service maps]()
+[Fix errors in individual service maps]()
 
-[Review and approval of application service maps]()
+[Review and approval of service maps]()
 
-[Fine-tune application services to implement owner requests]()
+[Fine-tune service instances]()
 
-[Application service completion]()
+[Service instance completion]()
 
-[Application service analysis and maintenance using classic Service Mapping]()
+[Service instance analysis and maintenance using classic Service Mapping]()
 
 [Choose the right method for discovering and mapping services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/choose-mapping-method.md)
 

@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-10-05"
 reading_time_minutes: 2
-breadcrumb: [Configuring Impact, Impact]
+breadcrumb: [Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Assign roles
@@ -46,9 +46,5 @@ In addition to assigning Impact users to groups, Platform Health users must also
 -   **[Create a development team](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/create-development-team.md)**  
 Each record represents a team and a development team lead. Scan Engine findings are reported for this team in the Analytics Dashboard.
 
-**Parent Topic:**[Configuring Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configuring-impact-platform.md)
-
-**Previous topic:**[Use the Impact Setup Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/use-impact-setup-hub.md)
-
-**Next topic:**[Assign users to Platform Health groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/assign-users-scan-engine-groups.md)
+**Parent Topic:**[Impact Guided Setup \(Legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/guided-setup-impact-in-app.md)
 

@@ -12,11 +12,16 @@ reading_time_minutes: 2
 keywords: [Insights and Opportunities, incident, dashboard, ITSM, Service Operations Workspace, analytics, SLA, sentiment, incident trends, reassignment]
 audience: user
 breadcrumb: [ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+category: concept
 ---
 
 # Insights and Opportunities for Incident dashboard
 
 The Insights and Opportunities for Incident dashboard in Service Operations Workspace gives service desk managers and incident managers a unified view of incident trends, SLA compliance, sentiment, and operational patterns to support data-driven decisions.
+
+**Note:** This dashboard uses the ServiceNow Otto skills for clustering and generating summaries. For information on how to turn them on or off, see [Turn on ServiceNow Otto skills for the Insights dashboards](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237893).
 
 The Insights and Opportunities for Incident dashboard aggregates incident data across multiple dimensions, giving service desk managers and incident managers the context to identify patterns, address recurring issues, and improve service delivery. The dashboard is available in Service Operations Workspace and updates based on the selected date range. Select any visualization to drill down into the underlying incident records.
 

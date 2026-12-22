@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [configure metric rule rate limit, set alert rate limit, event rule rate limit, system properties, alert volume, throttle alerts]
 breadcrumb: [Metric rule rate limiting, Managing alert rules, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure rate limits for metric rules
@@ -35,7 +37,7 @@ The per-rule limit and the total limit are enforced independently. Either limit 
 
 3.  In the **Value** field, enter the maximum number of alerts a single rule can raise in one window.
 
-    The default limit is 300000 every 5 minutes, which is the maximum for the total number of metric rule alerts.
+    The default per-rule limit is 3000000 alerts every 5 minutes.
 
 4.  Select **Update**.
 
@@ -48,5 +50,5 @@ The per-rule limit and the total limit are enforced independently. Either limit 
 
 The new limits take effect in the current 5-minute window.
 
-**Note:** The value of **sn\_dex.per\_alert\_rule\_rate\_limit** for all metric or event rules doesn't exceed the total rate limit defined in **sn\_dex.per\_alert\_rule\_rate\_limit**.
+**Note:** The value of **sn\_dex.per\_alert\_rule\_rate\_limit** for all metric or event rules doesn't exceed the total rate limit defined in **sn\_dex.alert.rate\_limit**.
 

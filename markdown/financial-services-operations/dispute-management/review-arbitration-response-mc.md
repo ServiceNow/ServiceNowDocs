@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Chargeback, Processing a Mastercard dispute, Resolving disputes with Mastercard, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Chargeback, Mastercard transaction processing, Mastercard disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review arbitration response
@@ -63,15 +65,15 @@ If Card Data Security is installed and configured, **Attachments** in the contex
 
 11. In the **Response outcome** field, select one of the following options.
 
-<table id="choicetable_p21_t5l_wfc"><thead><tr><th align="left" id="d43453e291">
+<table id="choicetable_p21_t5l_wfc"><thead><tr><th align="left" id="d44872e293">
 
 Selection
 
-</th><th align="left" id="d43453e294">
+</th><th align="left" id="d44872e296">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d43453e300">
+</th></tr></thead><tbody><tr><td id="d44872e302">
 
 **Unresolved**
 
@@ -81,7 +83,7 @@ Select this option if you are not happy with the arbitration response from Maste
 
 For more information about Financial adjustments, see [About Financial adjustments in Mastercard disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/financial-adjustments.md).
 
-</td></tr><tr><td id="d43453e325">
+</td></tr><tr><td id="d44872e327">
 
 **Resolved**
 

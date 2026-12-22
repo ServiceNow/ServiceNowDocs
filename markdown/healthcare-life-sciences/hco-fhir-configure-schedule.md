@@ -9,6 +9,8 @@ last_updated: "2026-11-16"
 reading_time_minutes: 1
 keywords: [schedule, scheduled job, sync cadence]
 breadcrumb: [Prerequisites for the FHIR integration, EMR Provider Directory Sync, Healthcare Integrations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Change the sync schedule

@@ -9,6 +9,8 @@ last_updated: "2026-11-17"
 reading_time_minutes: 9
 keywords: [Now Assist Guardian, Llama, Generative AI, GenAI, SLM, Large language model, Guardrails, Safety categories]
 breadcrumb: [AI Admin Hub Settings, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # AI Guardian
@@ -341,8 +343,8 @@ Technology
 
 </td><td>
 
--   [Configuration item \(CI\) summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/na-cmdb-agent-ci-summarizer.md)
--   [Manage duplicate CIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-cmdb-mng-dupe-cis-skill.md)
+-   [Configuration item \(CI\) summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/otto-cmdb-agt-ci-summarization.md)
+-   [Manage duplicate CIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/otto-cmdb-skill-manage-duplicate-cis.md)
 -   [Service Graph Connector diagnosis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-sgc-diagnose.md)
 
 </td></tr><tr><td>
@@ -440,7 +442,7 @@ Customer
 
 -   [KB generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/na-fsm-generate-kb-article.md)
 -   [Sidebar summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/na-fsm-summarize-sidebar-platform.md)
--   [Work order task summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/close-wo-wot-mobile.md)
+-   [Work order task summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/summarizing-wot-record.md)
 
 </td></tr><tr><td>
 

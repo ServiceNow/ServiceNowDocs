@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Multi-instance, Configuring integrations, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Request a Manager instance
@@ -18,7 +20,7 @@ Request a Manager instance from the Multi-instance page to configure multi-insta
 
 **Note:** This feature isn’t supported on Government Community Cloud \(GCC\), on-premises, and Domain Separated instances.
 
-Role required: sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_governance.workspace\_admin
 
 ## About this task
 
@@ -28,7 +30,7 @@ This task can be performed if you're logged in from a sub-prod \(managed\) insta
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Multi-instance**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Multi-instance**.
 
 2.  Under Request a Manager instance, select **Select a Manager instance** drop-down and select the manager instance.
 

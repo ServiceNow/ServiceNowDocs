@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [Microsoft Graph Security API, integration profile, security incident response]
 breadcrumb: [Create a profile, Microsoft Graph Security API alert ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Preview the security incident for the Microsoft Graph Security API integration
@@ -30,7 +35,7 @@ As a user with the sn\_si.admin role, preview a security incident and edit the m
 
     All the ingested alerts and the field mappings defined in the Mapping page are displayed.
 
-2.  Select on an Alert ID to see a preview of the security incident.
+2.  Select an Alert ID to see a preview of the security incident.
 
     This view is a read-only view, and a record of this security incident is not saved.
 

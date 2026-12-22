@@ -7,9 +7,11 @@ release: brazil
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-12"
 reading_time_minutes: 2
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Google Cloud SQL Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Cloud SQL spoke v1.0.1 is the latest version. For version history of the spoke, see [Google Cloud SQL spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-sql.html).
+Google Cloud SQL spoke v1.0.3 is the latest version. For version history of the spoke, see [Google Cloud SQL spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-sql.html).
 
 ## Supported versions
 
@@ -41,7 +43,7 @@ This spoke was built for Google Cloud SQL v1beta4, but may be compatible with la
 
 If you’re having trouble installing the app, ensure that these dependent plugins are installed:
 
--   • ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+-   • Google Cloud Identity and Access spoke \(sn\_gcp\_id\_acc\_spk\) \(v1.1.1\)
 -   • ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
 -   • ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
 -   • ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)

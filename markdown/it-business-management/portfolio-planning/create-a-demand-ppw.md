@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage demands, Use, Next Experience for Demand Management in Portfolio Planning, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a demand
@@ -18,7 +20,7 @@ Create demands to capture the strategic and operational requirements and central
 
 ## Before you begin
 
-Role required: it\_demand\_manager, it\_demand\_user
+Role required: it\_demand\_manager, it\_demand\_user, or sn\_ppm\_read
 
 ## About this task
 
@@ -48,7 +50,7 @@ Name
 
 </td><td>
 
-Name of the demand.
+Name of the demand. This field is required.
 
 </td></tr><tr><td>
 
@@ -76,7 +78,7 @@ Type
 
 </td><td>
 
-The **Category** field selection determines the selections available in the **Type** field.-   The following demand types are available if the demand category is Strategic:
+The **Category** field selection determines the selections available in the **Type** field. If you change the category, the **Type** field is cleared, and you must select a type again.-   The following demand types are available if the demand category is Strategic:
     -   Enhancement
     -   Project
     -   Epic
@@ -121,6 +123,10 @@ The preliminary or estimated date when the planned work is expected to be comple
     The created demand opens in the **Details** page.
 
     \[Omitted image "demand-details-landing.png"\] Alt text: Demand opens in the Details page.
+
+6.  Select **Governed** field using the Governed change list to set a risk regime for the project which is converted from this demand.
+
+    Marking a demand as **Governed** triggers a risk assessment when converted to a planning item or a project. This helps the managers to weigh in the risks for project execution. For more information on governance, see [Enterprise Change Governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/spm-enterprise-change-governance-landing-page.md)
 
 
 ## What to do next

@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Reference, Indoor Mapping, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Map components installed with Indoor Mapping
@@ -523,9 +525,9 @@ Clean old Indoor Mapping tiles \(old versions &gt; 3 days\)
 
 </td><td>
 
-A schedule job is running every days to purge data that are not relevant anymore in the tiles table. The tiles tables stores data generated from PNG file import process.
+A schedule job is running every days to purge data that aren't relevant anymore in the tiles table. The tiles tables stores data generated from PNG file import process.
 
- When a new PNG is upload to retrieve an existing one, previous generated tiles are not used anymore and therefore, will be purge by the scheduled job.
+ When a new PNG is upload to retrieve an existing one, previous generated tiles aren't used and are purged by the scheduled job.
 
 </td></tr><tr><td>
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Using proxy agents in ACC, ACC deployment - servers, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assign a proxy agent cluster to a policy
@@ -36,24 +38,19 @@ Only one app should be run on a given proxy agent because running multiple apps 
 
 4.  Select **Edit in Sandbox** to enable modifying fields on the form.
 
-5.  Indicate whether you are assigning a single proxy agent or a proxy agent cluster to monitor the policy CIs. Choose one of the following:
+5.  Indicate whether you are assigning a single proxy agent or a proxy agent cluster to monitor the policy CIs.
+
+    Choose one of the following:
 
     -   Assign a single proxy agent by selecting **Single proxy agent** and selecting an agent in the search window.
     -   Enable a proxy agent cluster by selecting **Multi-proxy agents by cluster**. Provide the name of the cluster in the field that appears.
-6.  Determine whether to select multiple proxy agents from the agents list through a filter or a script.
+6.  Select agents through a script to assign services to different proxy agents as a form of load balancing.
 
-    -   To select agents through a filter, configure a filter or retain or modify an existing filter when the **Multi-proxy agents by filter** option is selected.
-
-        **Note:**
-
-        -   This field appears only when the **Hide Multi Proxy Agent by filter, if its not selected** property \(**sys\_ui\_policy**\) has been set to **active=false**.
-        -   If you remove the filter in an existing policy, the option disappears.
-    -   To select agents through a script:
-        1.  Select **Edit in Sandbox**.
-        2.  Clear any selected proxy options in the **Proxy Settings** tab.
-        3.  Select **Multi-proxy agents by script**.
-        4.  In the **Proxy script** field that appears, enter a script to assign services to different proxy agents as a form of load balancing.
-7.  Determine whether to load-balance the selected multi-proxy agents that monitor the matching CIs in the policy's **Monitored CIs** tab or have each agent monitor the matching CIs.
+    1.  Select **Edit in Sandbox**.
+    2.  Clear any selected proxy options in the **Proxy Settings** tab.
+    3.  Select **Multi-proxy agents by script**.
+    4.  In the **Proxy script** field that appears, enter a script to assign services to different proxy agents as a form of load balancing.
+7.  Determine whether to load-balance the selected multi-proxy agents that monitor the matching CIs in the policy's **Proxy Settings** tab or have each agent monitor the matching CIs.
 
     -   To load balance the selected multi-proxy agents that monitor the matching CIs, clear the **Run checks on all proxy agents \(No load balancing\)** option.
 

@@ -7,7 +7,7 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
-breadcrumb: [AI agents best practices, Explore, AI Agent Studio \(legacy\), AI agents and agentic workflows, Enable AI Experiences]
+breadcrumb: [AI agents guidelines, Explore, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
 # General guidelines for writing prompts for agentic AI

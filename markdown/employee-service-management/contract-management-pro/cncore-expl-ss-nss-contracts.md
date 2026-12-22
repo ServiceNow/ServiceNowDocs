@@ -11,6 +11,8 @@ last_updated: "2026-10-06"
 reading_time_minutes: 3
 keywords: [Own paper contract, Third party paper contract, Self-served contract, Non-self served contract, Contract templates]
 breadcrumb: [Explore, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Contract, amendment and renewal requests

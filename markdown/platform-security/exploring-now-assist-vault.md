@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Exploring ServiceNow Vault, ServiceNow Vault]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # AI in ServiceNow Vault

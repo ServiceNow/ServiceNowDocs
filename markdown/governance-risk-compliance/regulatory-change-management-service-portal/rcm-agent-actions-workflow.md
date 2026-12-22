@@ -11,6 +11,8 @@ last_updated: "2025-11-10"
 reading_time_minutes: 5
 keywords: [Now Assist, regulatory action plan, agentic workflow, Integrated Risk Management]
 breadcrumb: [AI in Regulatory Change Management, Regulatory Change Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Generate regulatory action plan agentic workflow
@@ -45,7 +47,7 @@ You can get started by selecting **Generate action plan** from the **Ask Service
 
 Integrated within the ServiceNow Otto panel, this workflow provides a seamless experience for users, helping to reduce manual effort and improve accuracy while supporting multiple regulatory domains and task types.
 
-For more information, see [Use agentic AI in ServiceNow Otto for Integrated Risk Management \(IRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/use-agentic-ai-in-risk-sustainability.md), [Activate the Generate regulatory action plan agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/activate-rcm-agent-actions-workflow.md), and [Generate regulatory action plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/generate_regulatory_action_plans.md).
+For more information, see [Use agentic AI in ServiceNow Otto for Integrated Risk Management \(IRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/using-agentic-ai-workflows.md), [Activate the Generate regulatory action plan agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/activate-rcm-agent-actions-workflow.md), and [Generate regulatory action plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/generate_regulatory_action_plans.md).
 
 ## Benefits of the workflow
 

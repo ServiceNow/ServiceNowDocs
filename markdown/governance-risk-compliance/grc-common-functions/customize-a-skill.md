@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Configure, ServiceNow Otto for Integrated Risk Management \(IRM\), Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Customize a ServiceNow Otto for Integrated Risk Management \(IRM\) skill
@@ -27,37 +29,31 @@ From the AI Admin Hub console, you can select the input tables, related lists, a
 
 ## Procedure
 
-1.  Navigate to **Admin** &gt; **Now Assist Admin**.
+1.  Navigate to **All** &gt; **Admin Center** &gt; **AI Admin Hub**.
 
-2.  Select the **Now Assist Skills** tab.
+2.  On the **AI Skills** tab, under the **Technology** workflow dropdown, select **Risk &amp; Sustainability**.
 
-3.  In the **Technology** feature group, select **Risk &amp; Sustainability** from the product list.
+3.  On the feature card that is associated with the skill that you would like to activate, select **View details**.
 
-4.  Activate and copy the ServiceNow Otto for IRM feature skill for customization.
+    1.  To create a copy of the skill that you can customize without changing existing configuration, select **Make a copy** from the Edit configuration dropdown.
 
-    1.  On the feature card that is associated with the skill that you would like to activate, select **View details**.
+    2.  Select **Make a copy** in the confirmation dialog.
 
-    2.  In the All available skills section, locate the skill that you would like to activate and select **Activate skill**.
-
-        You can choose to make a copy of the skill before activating it.
-
-    3.  Select the more actions icon for the skill in the Active skills section, and create a copy that you can customize by selecting **Make a copy**.
-
-        The copy that you make is listed in the Active skills section.
+        The copy that you make is listed in the AI skills for Risk &amp; Sustainability page.
 
         **Note:** You can only duplicate a summarization skill or the Change risk explanation skill. The fields for the skills that you can’t duplicate have read-only values.
 
-    4.  Select the copied skill from the Active skills section to open it.
+    3.  Select **Activate skill**.
 
         A guided setup leads you through the configuration of the general details, input, availability, display, review, and activation of the customized skill.
 
-5.  In the General details step, fill in the fields.
+4.  In the General details step, fill in the fields.
 
     1.  Enter a name and description for the skill.
 
     2.  Select **Save and continue** to go to the next step.
 
-6.  Choose input data.
+5.  Choose input data.
 
     Configure the base input table fields and related lists for the different input templates \(New, WIP, Resolved, and Closed states\) for the skill.
 
@@ -167,11 +163,11 @@ Summarizes attachments of type PNG or JPEG in the Incident summarization skill r
 </td></tr></tbody>
 </table>    4.  Select **Save and continue** to go to the next step.
 
-7.  Trigger frequency
+6.  Trigger frequency
 
     Refreshes the sentiments for all updated incidents. You can set the trigger frequency for the refresh using the **Sentiment Analysis Scheduled Job \(Incident\)** scheduled job.
 
-8.  Customize the prompt.
+7.  Customize the prompt.
 
     Review and test the prompt for each input template configuration. You can edit the prompt by adding new predefined sections and ordering the sections as needed.
 
@@ -247,11 +243,11 @@ Closed
 
         The prompt response is shown. You can make changes to the incident state selections and retest as needed.
 
-    4.  Select **Edit prompt in Now Assist Skill Kit** to make necessary changes to the prompt in the Now Assist Skill Kit.
+    4.  Select **Edit prompt in Now Assist Skill Kit** to make necessary changes to the prompt in the ServiceNow Otto Skill Kit.
 
     5.  Select **Save and continue** to go to the next step.
 
-9.  Define availability.
+8.  Define availability.
 
     Define how the skill will be available to users.
 
@@ -274,7 +270,7 @@ Closed
 
     2.  Select **Save and continue** to go to the next step.
 
-10. Select display.
+9.  Select display.
 
     Configure where to display the incident summarization.
 
@@ -292,7 +288,7 @@ Closed
 
     2.  Select **Save and continue** to go to the next step.
 
-11. Review and activate.
+10. Review and activate.
 
     Review your choices and select **Activate** to complete the skill customization.
 

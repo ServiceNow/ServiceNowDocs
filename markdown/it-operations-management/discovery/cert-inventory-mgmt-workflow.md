@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Certificate alerts and notifications
@@ -23,7 +25,7 @@ In Version 1.2.0 of Certificate Inventory and Management, set up Slack notificat
 -   **[Receive certificate notifications via email](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/receive-email-certificate-notifications.md)**  
 Configure certificate notifications to be delivered via email to relevant recipients.
 -   **[Renew certificates via email](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/renew-cert-ms-outlook-email.md)**  
-Certificate renewal notifications are sent to users configured in the **Certificate notification policy** table via email 60 days before a certificate expires or after a certificate expires.
+Certificate renewal notifications are sent to users configured in the **Certificate notification policy** table via email or Microsoft Teams before a certificate expires or after a certificate expires.
 -   **[Receive certificate notifications via Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/configure-ms-teams-cert-notifications.md)**  
 Configure certificate notifications to be delivered to a Microsoft Teams channel so that you can receive alerts and initiate certificate renewal workflows directly from Microsoft Teams.
 

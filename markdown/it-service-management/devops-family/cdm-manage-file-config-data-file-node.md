@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [File nodes in CDM, File attachments in config data, Attach files in CDM application, collection, deployable]
 breadcrumb: [Viewing and editing config data, Using DevOps Config, DevOps Config, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage files using file nodes
@@ -38,15 +40,15 @@ App developers and members of the authoring group of the app can access the file
 
 2.  Open a DevOps Config app or a component library to add a file node to its config data model.
 
-<table id="choicetable_mr1_r1p_1yb"><thead><tr><th align="left" id="d154848e116">
+<table id="choicetable_mr1_r1p_1yb"><thead><tr><th align="left" id="d99683e118">
 
 Option
 
-</th><th align="left" id="d154848e119">
+</th><th align="left" id="d99683e121">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d154848e125">
+</th></tr></thead><tbody><tr><td id="d99683e127">
 
 **Adding a file node in an app**
 
@@ -57,7 +59,7 @@ Steps
 3.  Select **Edit config data** to [open a changeset.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/devops-family/cdm-changeset-cr-u.md)
 
 
-</td></tr><tr><td id="d154848e164">
+</td></tr><tr><td id="d99683e166">
 
 **Adding a file node in a component library**
 
@@ -97,15 +99,15 @@ Steps
 
     **Note:** All actions on the file node or its file attachment can only be done via the More actions menu on the file node.
 
-<table id="choicetable_o2f_b2n_1yb"><thead><tr><th align="left" id="d154848e308">
+<table id="choicetable_o2f_b2n_1yb"><thead><tr><th align="left" id="d99683e310">
 
 Action
 
-</th><th align="left" id="d154848e311">
+</th><th align="left" id="d99683e313">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d154848e317">
+</th></tr></thead><tbody><tr><td id="d99683e319">
 
 **Rename the file node**
 
@@ -115,7 +117,7 @@ Steps
 2.  In the Rename dialog box, enter a new name of the file node in the **Node name** field.
  If the file node is included in the collection, it’s renamed there as well.
 
-</td></tr><tr><td id="d154848e344">
+</td></tr><tr><td id="d99683e346">
 
 **Extract variables**
 
@@ -127,7 +129,7 @@ Steps
 
  You can then resolve all the extracted variables. Define the extracted variables and then select **Apply variables** from the form context menu. This action replaces all extracted variables in the file content with the defined variable values.
 
-</td></tr><tr><td id="d154848e374">
+</td></tr><tr><td id="d99683e376">
 
 **Delete the file node**
 
@@ -142,7 +144,7 @@ Steps
 -   If the file node was created in a previously committed changeset and is deleted in the currently opened changeset, then the file node is deleted from the config data but the file attachment remains in the system.
 
 
-</td></tr><tr><td id="d154848e412">
+</td></tr><tr><td id="d99683e414">
 
 **Download the file attachment**
 
@@ -150,7 +152,7 @@ Steps
 
 Select the more actions icon next to the file node, and then select **Download file** from the menu.Alternatively, you can download the file by selecting the file node and then selecting **Download** on the File information pane.
 
-</td></tr><tr><td id="d154848e430">
+</td></tr><tr><td id="d99683e432">
 
 **Replace the file attachment**
 
@@ -160,7 +162,7 @@ Select the more actions icon next to the file node, and then select **Download f
 2.  In the Replace file dialog box, attach a file from your system, and select **Replace file**.
 
 
-</td></tr><tr><td id="d154848e454">
+</td></tr><tr><td id="d99683e456">
 
 **Override an included file node**
 

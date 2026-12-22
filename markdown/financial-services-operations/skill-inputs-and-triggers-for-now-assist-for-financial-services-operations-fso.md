@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [generative AI for financial services operations skill inputs, generative AI for FSO skill inputs]
 breadcrumb: [Enable AI capabilities, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Skill inputs for ServiceNow Otto for Financial Services Operations \(FSO\)

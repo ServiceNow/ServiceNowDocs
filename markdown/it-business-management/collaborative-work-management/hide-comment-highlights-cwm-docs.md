@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [CWM, collaborative work management, docs, comments, hide, highlights, view]
-breadcrumb: [Collaborate with Docs, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Collaborate with Docs, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Hide or show comment highlights in Docs
@@ -35,7 +37,7 @@ Hiding comment highlights switches the Doc to a clean reading view without marku
 
     \[Omitted image "cwm-spaces-navigation-doc.png"\] Alt text: Spaces menu in CWM.
 
-3.  From the Doc header, select the More actions icon \[Omitted image "cwm-icon-more-actions-dots.png"\] Alt text: More actions icon..
+3.  From the Doc header, select the More actions icon \[Omitted image "cwm-icon-more-actions-dots.png"\] Alt text: More actions icon.
 
 4.  Select **Hide comment highlights** to hide the comment highlights from the text.
 

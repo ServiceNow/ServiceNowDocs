@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configuring communities, Communities, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create community Terms and Conditions
@@ -42,15 +44,15 @@ You can disable Terms and Conditions using the **sn\_communities.disable\_terms\
 
 2.  Complete one of the following actions to save the Terms and Conditions.
 
-<table id="choicetable_dq1_gnp_t1b"><thead><tr><th align="left" id="d71712e175">
+<table id="choicetable_dq1_gnp_t1b"><thead><tr><th align="left" id="d73231e177">
 
 To
 
-</th><th align="left" id="d71712e178">
+</th><th align="left" id="d73231e180">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d71712e184">
+</th></tr></thead><tbody><tr><td id="d73231e186">
 
 **Submit**
 
@@ -58,7 +60,7 @@ Do this
 
 Click **Submit** to save your Terms and Conditions.
 
-</td></tr><tr><td id="d71712e196">
+</td></tr><tr><td id="d73231e198">
 
 **Activate**
 

@@ -10,6 +10,7 @@ reading_time_minutes: 6
 keywords: [supported metadata, app file types, autonomous engineer, business rules, client scripts, script includes, tables, flows, UI policies, ACLs, scripted REST APIs, scheduled jobs, UI actions, workspaces, service catalog, playbooks, data import pipeline, custom AI agents, ServiceNow Fluent]
 audience: developer
 breadcrumb: [Reference, Autonomous Engineer, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: Application development
 ---
 
 # Supported metadata in Autonomous Engineer
@@ -36,7 +37,7 @@ Automated Test Framework \(ATF\) tests
 
 </td><td>
 
-Automated test cases for validating application behavior.
+Automated test cases for validating application behavior.Includes reusable tests that other tests can call.
 
 </td></tr><tr><td>
 
@@ -116,7 +117,7 @@ Configuration
 
 </td><td>
 
-System and application configuration settings.
+System and application configuration settings.Build Agent and Autonomous Engineer can update system properties in the global scope that belong to a different package.
 
 </td></tr><tr><td>
 

@@ -72,6 +72,10 @@ Connect your Genesys Cloud contact center to a ServiceNow voice assistant using 
 
     Use the **ServiceNow SIP Trunk information** and the **x-snc-param** token generated in the previous step. For SIP trunk configuration details, see [SIP trunk configuration \[KB3023612\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3023612).
 
+10. Configure context passing to send the caller's language, call reason, and other details from Genesys Cloud to the voice assistant.
+
+    See [Configure context passing for Genesys Cloud \(SIP\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-context-passing-genesys-sip.md).
+
 
 ## Result
 
@@ -80,6 +84,9 @@ Genesys Cloud service is connected to your ServiceNow voice assistant. Incoming 
 ## What to do next
 
 For live agent transfer configuration and advanced SIP trunk settings, refer to your Genesys Cloud documentation or contact Genesys support.
+
+-   **[Configure context passing for Genesys Cloud \(SIP\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-context-passing-genesys-sip.md)**  
+Send the caller's language, call reason, and custom variables from Genesys Cloud to a ServiceNow voice assistant over SIP.
 
 **Parent Topic:**[Integrating voice assistant with CCaaS provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/integrating-voice-service-with-ccaas-providers.md)
 

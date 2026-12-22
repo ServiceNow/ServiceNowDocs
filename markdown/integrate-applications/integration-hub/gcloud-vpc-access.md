@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Google Cloud VPC Access Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-The current Google Cloud VPC Access spoke version is 1.0.1. For version history of the spoke, see [Google Cloud VPC Access spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-vpc-access.html).
+The current Google Cloud VPC Access spoke version is 1.0.2. For version history of the spoke, see [Google Cloud VPC Access spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-vpc-access.html).
 
 ## Supported versions
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-12"
 reading_time_minutes: 2
 breadcrumb: [Health and Safety Incident Management OSHA Content Pack, Health and Safety injury and illness reports, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Generate an OSHA 301 form
@@ -35,15 +37,15 @@ Role required: sn\_ohs\_im.compliance\_manager
 
 3.  Open the injury an illness report from a safety incident or from the injury and illness list.
 
-<table id="choicetable_smc_dfc_3bc"><thead><tr><th align="left" id="d730213e116">
+<table id="choicetable_smc_dfc_3bc"><thead><tr><th align="left" id="d746713e118">
 
 Option
 
-</th><th align="left" id="d730213e119">
+</th><th align="left" id="d746713e121">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d730213e125">
+</th></tr></thead><tbody><tr><td id="d746713e127">
 
 **From a safety incident**
 
@@ -55,7 +57,7 @@ Steps
 4.  In the **Add injury and illness** activity, select the injury and illness report to generate the OSHA 301 form for.
 
 
-</td></tr><tr><td id="d730213e161">
+</td></tr><tr><td id="d746713e163">
 
 **From an injury and illness list**
 
@@ -83,6 +85,7 @@ Steps
 
 -   The OSHA 301 form is generated using the saved template for OSHA 301 form and is available in the **Attachments** section of the incident.
 -   The OSHA 301 template is automatically filled with the information available in the injury and illness report.
+-   The **Date of birth** and **Date hired** fields are filled from the injured person's Health and Safety profile. If the person doesn't have a Health and Safety profile, these fields are empty on the report.
 
 **Parent Topic:**[Health and Safety Incident Management OSHA Content Pack](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/generating-osha-forms.md)
 

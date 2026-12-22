@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Sync context variables to CPQ
@@ -26,15 +28,17 @@ Administrators can sync context variables to CPQ, if not already. Context variab
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Context Rule Management** &gt; **Context Variables**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  In the Context Variables list, select the context variables that you want to sync to CPQ.
+3.  Navigate to **Context Rule Management** &gt; **Context Variables**.
+
+4.  In the Context Variables list, select the context variables that you want to sync to CPQ.
 
     **Note:** You can sync only the context variables that are not synced. The **Synced to CPQ** field in the Context Variables list is set to true if the context variable is synced.
 
-4.  Select **Sync To CPQ**.
+5.  Select **Sync To CPQ**.
 
     If you don't see the **Sync To CPQ** field, personalize the form and add this field.
 

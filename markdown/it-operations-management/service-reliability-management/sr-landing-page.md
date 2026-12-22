@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Reliability Management
@@ -32,7 +34,7 @@ Service Reliability Management \(SRM\) helps your organization respond, collabor
 
 </td></tr><tr><td>
 
-[Use\[Omitted image "bus-investor-relations-2.svg"\] Alt text:Work with services, teams, and reliability tasks in SRM.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-reliability-management/using-service-reliability-management.md)
+[Use\[Omitted image "bus-investor-relations-2.svg"\] Alt text:Work with services, teams, and reliability activity in SRM.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-reliability-management/using-service-reliability-management.md)
 
 </td><td>
 

@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Investigate, Processing a Mastercard dispute, Resolving disputes with Mastercard, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Investigate, Mastercard transaction processing, Mastercard disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Make a decision on chargeback, write off, or transaction denial
@@ -50,7 +52,7 @@ Recovery option task to choose whether to pursue chargeback for a transaction wh
 
 9.  In the **Pursue recovery** drop-down, select one of the following.
 
-<table id="choicetable_gwh_bjs_3fcc"><tbody><tr><td id="d102229e219">
+<table id="choicetable_gwh_bjs_3fcc"><tbody><tr><td id="d105024e221">
 
 **Yes**
 
@@ -58,7 +60,7 @@ Recovery option task to choose whether to pursue chargeback for a transaction wh
 
 The relevant tasks for the transaction trigger for the **Chargeback** stage.
 
-</td></tr><tr><td id="d102229e231">
+</td></tr><tr><td id="d105024e233">
 
 **No**
 
@@ -80,5 +82,5 @@ The **Deny dispute** drop-down is displayed. Select one of the following options
 
 If the decision is to deny the dispute, the transaction task state updates to **Closed complete**.
 
-**Parent Topic:**[Processing a Mastercard dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/processing-mastercard-dispute-case.md)
+**Parent Topic:**[Managing disputes integrated with Mastercard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-on-disputes-integrated-with-mc.md)
 

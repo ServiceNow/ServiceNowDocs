@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Testing using Test Management 2.0, Test Management 2.0, Test Management applications, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Run your test assignments in Test Management 2.0
@@ -41,15 +43,15 @@ Role required: sn\_test\_management.tester
 
 4.  In the Test Execution pop-up, mark a step as passed, failed, or blocked using the following icons.
 
-<table id="choicetable_p33_dsw_dcb"><thead><tr><th align="left" id="d322776e125">
+<table id="choicetable_p33_dsw_dcb"><thead><tr><th align="left" id="d332135e127">
 
 Icon
 
-</th><th align="left" id="d322776e128">
+</th><th align="left" id="d332135e130">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d322776e134">
+</th></tr></thead><tbody><tr><td id="d332135e136">
 
 **\[Omitted image "passedtest.png"\] Alt text: Icon to indicate a step as passed**
 
@@ -57,7 +59,7 @@ Description
 
 Passed.
 
-</td></tr><tr><td id="d322776e149">
+</td></tr><tr><td id="d332135e151">
 
 **\[Omitted image "failedtest.png"\] Alt text: Icon to indicate a step as failed**
 
@@ -67,7 +69,7 @@ Failed. In this state, options to add comments and attachments are available. **
 
 To log a defect in Test Management 2.0, create a defect record manually and include the test name and step number in the defect description.
 
-</td></tr><tr><td id="d322776e173">
+</td></tr><tr><td id="d332135e175">
 
 **\[Omitted image "blockedtest.png"\] Alt text: Icon to indicate a step as blocked**
 

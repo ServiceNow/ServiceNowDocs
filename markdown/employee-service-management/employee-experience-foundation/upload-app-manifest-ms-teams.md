@@ -9,7 +9,7 @@ classification: employee-experience-foundation
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Integrate Meeting Extensions self-configured app with Microsoft Teams, Integration for Agent Experience, Setup for integrating self-configured apps, Setup the Servicenow instance, Integrating ServiceNow with Microsoft Teams and Microsoft 365, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
+breadcrumb: [Integrate Meeting Extensions self-configured app with Microsoft Teams, Meeting Extensions for Microsoft Teams, Employee Center \(Pro\), Employee Service Management]
 ---
 
 # Upload the app manifest in Microsoft Teams
@@ -32,6 +32,4 @@ Role required: Microsoft Teams admin
 
     This App ID is used for Meeting Extensions and so, this App ID must be updated in System Properties in ServiceNow® instance.
 
-
-**Parent Topic:**[Integrate Meeting Extensions self-configured app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/setup-meeting-extensibility-single-tenant.md)
 

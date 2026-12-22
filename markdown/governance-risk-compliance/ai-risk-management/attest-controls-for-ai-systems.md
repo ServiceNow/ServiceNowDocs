@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [control attestation, AI asset, attest controls, governance controls, AI Risk and Compliance, build and test, control compliance]
 breadcrumb: [Manage controls, Use, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create control attestations for an AI asset
@@ -19,13 +21,15 @@ Create control attestations for AI assets to document the existence, implementat
 
 ## Before you begin
 
-Role required: sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_analyst \(AI Risk and Compliance Workspace\), sn\_ai\_asset\_mgmt.ai\_asset\_owner \(Control Tower workspace\)
+Role required: sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_analyst \(AI Risk and Compliance Workspace\), sn\_ai\_asset\_mgmt.ai\_asset\_owner \(Super Intelligence Control Tower workspace\)
 
 ## About this task
 
 Creating a control attestation is the first step in a two-role process. The AI Risk and Compliance Analyst creates the attestation record and assigns it to the AI asset owner. The AI asset owner then performs the attestation to confirm that the control is implemented and operating as intended.
 
 Controls available for attestation are mapped to the AI asset during the assessment phase. Each control represents a governance requirement that must be verified before the AI system can advance to pre-deployment review. If a control is not yet implemented or only partially implemented, the AI asset owner documents the gap during attestation, which may generate an issue requiring remediation.
+
+**Note:** If you have the Analyst role and open a Create control attestation lifecycle task from an AI asset's Lifecycle tab or from the Activity Center in the Control Tower, the task opens in the legacy workspace. Create the attestations there, and then close the task.
 
 ## Procedure
 
@@ -37,19 +41,19 @@ Controls available for attestation are mapped to the AI asset during the assessm
 
     In the Control Tower workspace:
 
-    **All** &gt; **AI Control Tower** &gt; **AI Control Tower Workspace**
+    **All** &gt; **Super Intelligence Control Tower** &gt; **Home \(Legacy\)**
 
 2.  Select the AI asset for which you need to create control attestations using one of the following options.
 
-<table id="choicetable_ftl_1bl_hjc"><thead><tr><th align="left" id="d369247e146">
+<table id="choicetable_ftl_1bl_hjc"><thead><tr><th align="left" id="d373268e154">
 
 Option
 
-</th><th align="left" id="d369247e149">
+</th><th align="left" id="d373268e157">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d369247e155">
+</th></tr></thead><tbody><tr><td id="d373268e163">
 
 **Create a control attestation using AI Risk and Compliance Workspace**
 
@@ -57,7 +61,7 @@ Description
 
 Select the list icon \[Omitted image "list-icon-airc-ws.png"\] Alt text: and select the AI asset for which you need to create control attestations.
 
-</td></tr><tr><td id="d369247e171">
+</td></tr><tr><td id="d373268e179">
 
 **Create a control attestation using Control Tower**
 

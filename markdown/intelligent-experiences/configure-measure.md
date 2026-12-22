@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/configure-measure.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configuring Measure
@@ -16,11 +18,14 @@ Set up default template rules, the value job user, AI cost, and usage tracking s
 
 ## Recommended order
 
-Configuration falls into two independent tracks that meet on the dashboard. Complete the Value track first, because cost figures are only meaningful once value is being calculated.
+Configuration falls into two independent tracks that meet on the dashboard. Complete the Value track first, because cost figures are only meaningful after value is being calculated.
 
 1.  Value: Configure default template rules, then assign the value job user. Publish at least one value template and map your AI systems to it.
 2.  Cost: Configure the average hourly rate, add integrated vendor costs, add other vendor costs if you use any, and then review and submit. These four tasks are steps in one flow, so complete them in order.
 3.  Dashboard: Set up usage tracking by user and department so that usage and cost can be attributed correctly.
+
+    Optionally, configure how user identities appear in usage data.
+
 
 **Important:**
 
@@ -71,5 +76,9 @@ The following topics describe how to configure value management:
 9.  Set up usage tracking by user and department.
 
     For more information, see [Set up usage tracking by user and department](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/md-set-up-usage-tracking-by-user-and-department.md).
+
+10. Configure user identity display for usage data.
+
+    For more information, see [Configure user identity display for usage data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/md-configure-user-identity-display.md).
 
 

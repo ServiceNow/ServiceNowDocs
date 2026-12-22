@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-28"
 reading_time_minutes: 2
 breadcrumb: [Quote Experience configuration for subscriptions, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Transaction line-level system fields for subscriptions

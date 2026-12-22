@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using SLO Management, Service Level Objective Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a notification destination in SRM
@@ -41,15 +43,15 @@ Create a notification destination to deliver messages to a specific Microsoft Te
 
 4.  Select the **SLO Notification destinations** tab, select **Create a destination**, and then fill out the form.
 
-<table id="choicetable_q13_wwy_vfc"><thead><tr><th align="left" id="d103949e145">
+<table id="choicetable_q13_wwy_vfc"><thead><tr><th align="left" id="d106565e147">
 
 Field
 
-</th><th align="left" id="d103949e148">
+</th><th align="left" id="d106565e150">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d103949e154">
+</th></tr></thead><tbody><tr><td id="d106565e156">
 
 **Channel URL**
 
@@ -57,7 +59,7 @@ Description
 
 Deep link to the relevant Microsoft Teams channel. You can find deep links to channels in Microsoft Teams. They follow this general format: `https://teams.microsoft.com/l/channel/19%abcdef`.
 
-</td></tr><tr><td id="d103949e174">
+</td></tr><tr><td id="d106565e176">
 
 **Destination name**
 

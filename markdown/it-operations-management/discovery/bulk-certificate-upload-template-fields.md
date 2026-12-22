@@ -11,6 +11,8 @@ last_updated: "2026-09-09"
 reading_time_minutes: 2
 keywords: [bulk certificate upload, SSL certificates, certificate template]
 breadcrumb: [Reference, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Bulk certificate upload template fields

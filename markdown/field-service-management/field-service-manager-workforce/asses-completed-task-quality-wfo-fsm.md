@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Coaching, Workforce Optimization, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assess the quality of completed tasks
@@ -42,15 +44,15 @@ The Coaching Overview screen displays the average quality of the tasks that were
 
 3.  Perform assessments.
 
-<table id="choicetable_k5z_rpq_pnb"><thead><tr><th align="left" id="d112145e116">
+<table id="choicetable_k5z_rpq_pnb"><thead><tr><th align="left" id="d116108e118">
 
 To
 
-</th><th align="left" id="d112145e119">
+</th><th align="left" id="d116108e121">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d112145e125">
+</th></tr></thead><tbody><tr><td id="d116108e127">
 
 **Perform adhoc assessments**
 
@@ -65,7 +67,7 @@ The assessment screen appears in the right panel.
 4.  Click the plus \(+\) icon.
 
 
-</td></tr><tr><td id="d112145e165">
+</td></tr><tr><td id="d116108e167">
 
 **Use assessments triggered by coaching opportunities**
 

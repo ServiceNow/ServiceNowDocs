@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use Business Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Search for information using Business Portal
@@ -63,7 +67,7 @@ The business portal includes a link to the knowledge base that you can use to se
     -   Most viewed
 3.  Do one of the following,
 
-<table id="choicetable_fs5_krt_vr"><tbody><tr><td id="d326758e238">
+<table id="choicetable_fs5_krt_vr"><tbody><tr><td id="d339716e242">
 
 **Click a product to display more specific information**
 
@@ -71,7 +75,7 @@ The business portal includes a link to the knowledge base that you can use to se
 
 Displays a list of categories on the left and articles on the right. Select a category to drill down even further.
 
-</td></tr><tr><td id="d326758e247">
+</td></tr><tr><td id="d339716e251">
 
 **Click a link from one of the lists**
 
@@ -79,7 +83,7 @@ Displays a list of categories on the left and articles on the right. Select a ca
 
 Displays the article.
 
-</td></tr><tr><td id="d326758e256">
+</td></tr><tr><td id="d339716e260">
 
 **Type a topic in the __Search__ field and press the Enter key**
 

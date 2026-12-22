@@ -9,8 +9,10 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-keywords: [indicator, breakdown, data snapshots, KPI, performance analytics]
+keywords: [indicator, breakdown, date-derived fields, KPI, performance analytics]
 breadcrumb: [Data snapshots and multiple breakdowns, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Bucket groups and calculated fields in Data Snapshots

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Agent Workspace, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Customize fields in a form in Agent Workspace for HR Case Management
@@ -34,15 +36,15 @@ Role required: sn\_hr\_agent\_ws.admin
 
 6.  Customize the fields by performing one of the following actions.
 
-<table id="choicetable_p52_lhs_5zb"><thead><tr><th align="left" id="d540196e122">
+<table id="choicetable_p52_lhs_5zb"><thead><tr><th align="left" id="d550981e124">
 
 Option
 
-</th><th align="left" id="d540196e125">
+</th><th align="left" id="d550981e127">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d540196e131">
+</th></tr></thead><tbody><tr><td id="d550981e133">
 
 **Add an existing field to a form**
 
@@ -53,7 +55,7 @@ Action
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d540196e158">
+</td></tr><tr><td id="d550981e160">
 
 **add field to a form**
 
@@ -74,7 +76,7 @@ A confirmation dialog displays. You can select **Done** to close it or select **
 7.  Select **Save**.
 
 
-</td></tr><tr><td id="d540196e223">
+</td></tr><tr><td id="d550981e225">
 
 **Delete a field in the form**
 

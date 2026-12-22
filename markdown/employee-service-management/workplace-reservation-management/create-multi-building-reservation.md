@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Reserve workplace items, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create multi-building reservations
@@ -58,7 +60,7 @@ The **Allow multiple building reservations** option should be configured by your
 
     The bottom pane will show the number of items that you've selected from the search results.
 
-6.  If your organization has uploaded floor maps, view the **Floor maps** using Mappedin or Indoor Mapping map providers.
+6.  If your organization has uploaded floor maps, view the **Floor maps** using the Indoor Mapping map provider.
 
 7.  To revisit and update the search criteria, click **Edit search**.
 

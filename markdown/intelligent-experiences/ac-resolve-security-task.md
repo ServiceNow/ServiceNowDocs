@@ -1,19 +1,21 @@
 ---
 title: Resolve a security task
-description: Investigate a security concern that Control Tower has detected on a managed AI asset, take the appropriate remediation action, and document the resolution.
+description: Investigate a security concern that Super Intelligence Control Tower has detected on a managed AI asset, take the appropriate remediation action, and document the resolution.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ac-resolve-security-task.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Security tasks, Managing tasks and approvals, Address action items, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Resolve a security task
 
-Investigate a security concern that Control Tower has detected on a managed AI asset, take the appropriate remediation action, and document the resolution.
+Investigate a security concern that Super Intelligence Control Tower has detected on a managed AI asset, take the appropriate remediation action, and document the resolution.
 
 ## Before you begin
 
@@ -21,7 +23,7 @@ Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_st
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
 
 2.  Select the **Security tasks** sub-tab.
 

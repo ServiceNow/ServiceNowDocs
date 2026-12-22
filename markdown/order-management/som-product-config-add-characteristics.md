@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
-breadcrumb: [Defining product characteristics and characteristic options, Create product offerings, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Defining product characteristics, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create product characteristics and characteristic options
@@ -56,7 +58,7 @@ Code
 
 </td><td>
 
-System-generated alphanumeric value based on the product characteristic name. Although system generated, you can edit the code to represent a SKU or any other industry specific product codes.**Note:** If you enter a product characteristic name that has non-English characters, special symbols, or both, the **Code** value may be a hash of alphanumeric characters that uniquely identifies the characteristic, if your admin has set the **sn\_prd\_pm.use\_hash\_to\_generate\_characteristic\_code** system property to false. If this property is set to true, the system can't generate an alphanumeric **Code** value that includes non-English characters, special symbols, or both.
+System-generated alphanumeric value based on the product characteristic name. Although system generated, you can edit the code to represent a SKU or any other industry specific product codes.**Note:** The system generates the code from the name. Letters are changed to uppercase, and each character other than A to Z, 0 to 9, underscore \(\_\), or dollar sign \($\) is replaced with an underscore. Digits at the start of the name are removed. Repeated underscores become one underscore, and underscores at the start or end are removed.
 
 </td></tr><tr><td>
 
@@ -145,10 +147,12 @@ Continue working on other areas related to the product offering or specification
 -   [Create product offering relationship groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-relationship-groups.md)
 -   If you're creating technical products such as telecommunications products, you can create the product, service, and resource specification categories and associate them to model categories.
 
+**Parent Topic:**[Defining product characteristics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/defining-prod-characteristics.md)
+
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

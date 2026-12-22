@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-06-24"
 reading_time_minutes: 7
 breadcrumb: [Third-Party paper contract request, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on a non-self-served contract review request
@@ -30,15 +32,15 @@ As a collaborator added to a request, you can access and work on the request jus
 
 2.  On the **Lists** tab, navigate to **Contract Requests** and open a contract.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d654401e84">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d668963e86">
 
 Option
 
-</th><th align="left" id="d654401e87">
+</th><th align="left" id="d668963e89">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d654401e93">
+</th></tr></thead><tbody><tr><td id="d668963e95">
 
 **As an assignee**
 
@@ -50,7 +52,7 @@ Steps
 
 The state and the Contract status of the contract request is Work in progress.
 
-</td></tr><tr><td id="d654401e122">
+</td></tr><tr><td id="d668963e124">
 
 **As a collaborator**
 
@@ -105,15 +107,15 @@ The state and the Contract status of the contract request is Work in progress.
 
 12. Add the internal or external signatories for the contract signatures.
 
-<table id="choicetable_hm4_3vk_byb"><thead><tr><th align="left" id="d654401e352">
+<table id="choicetable_hm4_3vk_byb"><thead><tr><th align="left" id="d668963e354">
 
 Option
 
-</th><th align="left" id="d654401e355">
+</th><th align="left" id="d668963e357">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d654401e361">
+</th></tr></thead><tbody><tr><td id="d668963e363">
 
 **Internal**
 
@@ -132,7 +134,7 @@ The **Signatory Role** field is visible only when the **sn\_cm\_core.enable\_doc
 
 To enable this property, see [Enable signatory roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-enable-signatory-roles.md). For more information about signatory roles, see [Signatory roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-signatory-roles.md).
 
-</td></tr><tr><td id="d654401e443">
+</td></tr><tr><td id="d668963e445">
 
 **External**
 
@@ -158,15 +160,15 @@ To enable this property, see [Enable signatory roles](https://raw.githubusercont
 
     The action you take depends on the signature type.
 
-<table id="choicetable_ymt_4dx_hjc"><thead><tr><th align="left" id="d654401e540">
+<table id="choicetable_ymt_4dx_hjc"><thead><tr><th align="left" id="d668963e542">
 
 Signature type
 
-</th><th align="left" id="d654401e543">
+</th><th align="left" id="d668963e545">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d654401e549">
+</th></tr></thead><tbody><tr><td id="d668963e551">
 
 **Electronic signature**
 
@@ -181,7 +183,7 @@ The document opens on the configured e-signature portal.
 2.  In the e-signature portal, complete the document by adding the required fields, including the **Signature** field, and then select **Send**.
  An e-signature envelope is created and sent to all signatories. If the system receives a success notification from the e-signature provider, the state and contract status update to **Awaiting signature**.
 
-</td></tr><tr><td id="d654401e586">
+</td></tr><tr><td id="d668963e588">
 
 **Wet signature**
 
@@ -189,7 +191,7 @@ The document opens on the configured e-signature portal.
 
 Select **Send for signature**. A signature request email is sent to the first signatory. The state and contract status update to **Awaiting signature**.
 
-</td></tr><tr><td id="d654401e601">
+</td></tr><tr><td id="d668963e603">
 
 **Offline signature**
 

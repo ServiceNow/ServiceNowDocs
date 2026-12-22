@@ -11,6 +11,8 @@ last_updated: "2026-09-21"
 reading_time_minutes: 1
 keywords: [MCP, playbooks, compatibility, tools]
 breadcrumb: [Playbooks as an MCP tool, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Check the compatibility of playbooks

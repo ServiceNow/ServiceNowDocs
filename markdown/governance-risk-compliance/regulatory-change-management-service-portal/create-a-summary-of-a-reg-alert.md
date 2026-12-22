@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Now Assist, generative AI]
 breadcrumb: [Regulatory alert summarization skill, AI in Regulatory Change Management, Regulatory Change Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Generate a regulatory alert summary
@@ -27,7 +29,7 @@ For more information on related roles and regulatory alerts, see [Types of alert
 
 Install the ServiceNow Otto for IRM application to generate regulatory alert summaries. For more information, see [ServiceNow Otto for Integrated Risk Management \(IRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/now-assist-for-irm.md).
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 The summary for a regulatory alert is generated based on the prompts set during the configuration of the summarization skill. For example, if you select important dates, regulatory authority, summary of changes, penalties, and fines as key details to capture, the summary includes that information. After the summary is generated, you can directly use the summary and save it in the activity stream of the regulatory alert.
 
@@ -51,15 +53,15 @@ By default, all skills exist in the global domain. When you use AI in a domain-s
 
 4.  Review the summary and complete any of the following options.
 
-<table id="choicetable_szp_rjg_d2c"><thead><tr><th align="left" id="d162859e208">
+<table id="choicetable_szp_rjg_d2c"><thead><tr><th align="left" id="d165094e206">
 
 Option
 
-</th><th align="left" id="d162859e211">
+</th><th align="left" id="d165094e209">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d162859e217">
+</th></tr></thead><tbody><tr><td id="d165094e215">
 
 **Share to alert summary**
 
@@ -67,7 +69,7 @@ Description
 
 Select the **Share to alert summary** button to launch the Summarized result in an editor window. You can edit the summary, then select **Save to alert summary** to save your changes on the Overview tab of the regulatory alert.
 
-</td></tr><tr><td id="d162859e235">
+</td></tr><tr><td id="d165094e233">
 
 **View more**
 
@@ -75,7 +77,7 @@ Select the **Share to alert summary** button to launch the Summarized result in 
 
 Select this link to expand the summary.
 
-</td></tr><tr><td id="d162859e244">
+</td></tr><tr><td id="d165094e242">
 
 **View less**
 
@@ -83,7 +85,7 @@ Select this link to expand the summary.
 
 Select this link to collapse the summary.
 
-</td></tr><tr><td id="d162859e253">
+</td></tr><tr><td id="d165094e251">
 
 **Provide feedback**
 
@@ -93,7 +95,7 @@ Select the helpful icon \[Omitted image "eb84c9cf841a8106fbaa476934d4c49d0a57ba6
 
  **Note:** Feedback improves the generative AI model and can help to improve future versions of this skill.
 
-</td></tr><tr><td id="d162859e279">
+</td></tr><tr><td id="d165094e277">
 
 **Copy the summary**
 
@@ -101,7 +103,7 @@ Select the helpful icon \[Omitted image "eb84c9cf841a8106fbaa476934d4c49d0a57ba6
 
 Select the copy icon \[Omitted image "1f1a125241db9fd10a9e3c4a3ac5f93293f2fa74.png"\] Alt text: to copy the summary to the clipboard.
 
-</td></tr><tr><td id="d162859e296">
+</td></tr><tr><td id="d165094e294">
 
 **Regenerate the summary**
 

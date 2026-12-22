@@ -11,6 +11,8 @@ last_updated: "2026-09-24"
 reading_time_minutes: 9
 keywords: [smart assessments, demand assessment, demand workspace]
 breadcrumb: [Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assess demands with smart assessments

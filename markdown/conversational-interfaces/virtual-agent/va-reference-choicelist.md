@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 9
 keywords: [Assistant, Designer, Asset, Library, LLM, Now Assist, GenAI, Generative AI, Dynamic Choice, User input control]
 breadcrumb: [Assistant Designer user input controls, Assistant Designer interface reference, Reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Dynamic Choice user input control

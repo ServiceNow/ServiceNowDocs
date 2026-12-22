@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Playbook for Spoofed Emails \(using the same Display name\), Flow-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use the Spoofed Emails \(using the same Display name\) playbook
@@ -27,11 +31,11 @@ Role required:
 
 1.  When the playbook is triggered and starts executing, in Action 1, you need to check if there are any continuous spoofed emails in Proofpoint.
 
-2.  In Action 2, if there are continuous emails in Proofpoint, then check whether this an internal spoofed email or not.
+2.  In Action 2, if there are continuous emails in Proofpoint, then check whether this is an internal spoofed email or not.
 
 3.  In Action 3, if this is an internal spoofed email, perform the following actions:
 
-    1.  In Action 5, you need to perform URL analysis using any sources like Virus Total, Anomali Threat stream Sandbox, urlquery.net, PhishTank \(For example, check PhiskTank and Anomali\).
+    1.  In Action 5, you need to perform URL analysis using any sources like Virus Total, Anomali Threat stream Sandbox, urlquery.net, PhishTank \(For example, check PhishTank and Anomali\).
 
     2.  In Action 6, you need to investigate the URL on a Linux VM \(For example, Ubuntu\).
 

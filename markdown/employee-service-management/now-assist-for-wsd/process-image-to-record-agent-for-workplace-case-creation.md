@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Using AI agent workflows in ServiceNow Otto for WSD, ServiceNow Otto for Workplace Service Delivery \(WSD\), Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Process image to record agent for workplace case creation
@@ -50,7 +52,7 @@ The Image Processor Agent reads a skill configuration to determine which task ta
 -   Set the variables for the configuration type.
 -   Save the Var Set.
 
-\[Omitted image "nowassist-skill-config.png"\] Alt text:
+\[Omitted image "nowassist-skill-config.png"\] Alt text: NowAssist Skill Configuration Var Set.
 
 ## Define security controls
 

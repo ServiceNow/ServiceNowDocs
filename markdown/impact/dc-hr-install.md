@@ -25,7 +25,7 @@ The HR Success Metric Definitions in this application are also dependent on the 
 -   [Offboarding - Involuntary Separation](https://store.servicenow.com/sn_appstore_store.do#!/store/application/ef6f9001db21a81034ac581adc9619ac)
 -   [Employee Transfers](https://store.servicenow.com/sn_appstore_store.do#!/store/application/6e755ee4db0e6c108fc25e77dc961950)
 
-Role required: Impact users
+Role required: admin or pa\_admin
 
 ## Procedure
 

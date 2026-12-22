@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [alert remediation, log analytics alert, overview tab, health log analytics, alert resolution, service operations workspace, alert investigation, remediation process, alert troubleshooting, log analytics operator, alert management, playbook remediation, alert response, anomaly remediation, operator workflow]
 breadcrumb: [Analyzing and resolving alerts, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Start remediation of a Log Analytics alert from the Overview tab

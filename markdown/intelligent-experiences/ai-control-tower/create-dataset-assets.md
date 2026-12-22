@@ -1,6 +1,6 @@
 ---
 title: Create dataset assets
-description: Create AI assets to track and manage the life cycles of your datasets.
+description: Create AI assets in Super Intelligence Control Tower to track and manage the life cycles of your datasets.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/create-dataset-assets.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, generative AI]
-breadcrumb: [Creating AI assets, Using Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Creating AI assets, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Create dataset assets
 
-Create AI assets to track and manage the life cycles of your datasets.
+Create AI assets in Super Intelligence Control Tower to track and manage the life cycles of your datasets.
 
 ## Before you begin
 
@@ -27,7 +27,7 @@ A dataset is a collection of structured or unstructured data that you can use to
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From Control Tower, open the AI assets view.
 

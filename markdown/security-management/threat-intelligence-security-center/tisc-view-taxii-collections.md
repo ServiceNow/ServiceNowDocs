@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [TAXII collections, TAXII outbound server, TAXII collection records, remove records]
 breadcrumb: [Viewing Threat Intelligence External Sharing, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Viewing TAXII Collections

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Appointment Booking, Configuring Appointment Booking, Additional scheduling configuration options, Setting up a Field Service scheduling method, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable or disable appointment booking
@@ -19,6 +21,8 @@ Turn the Appointment Booking feature on or off for an application and its indivi
 ## Before you begin
 
 Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
+
+[Activate Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/activate-plugins-for-appointment-booking.md)
 
 ## Procedure
 
@@ -36,9 +40,13 @@ Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
 
     -   Clear the **Active** check box to disable appointment booking for the application.
 
-4.  To enable or disable booking for specific services, click the name of a service in the **Appointment Booking Service Configuration** related list and set the **Active** check box to enable \(select\) or disable \(clear\) booking for that individual service.
+4.  Enable or disable bookings for specific services in the **Appointment Booking Service Configuration** related list.
 
-5.  Click **Update**.
+    1.  Select the name of a service.
+
+    2.  Select the **Active** check box to enable booking, or clear it to disable booking for that service.
+
+5.  Select **Update**.
 
 
 ## Result
@@ -48,4 +56,9 @@ Appointment booking is enabled or disabled based on your configuration settings.
 ## What to do next
 
 [Create or modify an application configuration for Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/appt-booking-create-app-config.md)
+
+**Related topics**  
+
+
+[Domain Separation and Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/domain-separation-appt-booking.md)
 

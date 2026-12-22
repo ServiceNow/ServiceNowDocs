@@ -10,6 +10,38 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Major Security Incident Management administration
@@ -91,11 +123,11 @@ You can select or deselect the labels using the labels icon that is available on
 
 1.  Navigate to **All** &gt; **Major Security Incident Management** &gt; **MSI Administration** &gt; **MSI Labels**.
 
-2.  Click **New** to create a new label.
+2.  Select **New** to create a new label.
 
 3.  Fill the form with **Label Name** and **Label Color**.
 
-4.  Click **Create Label**.
+4.  Select **Create Label**.
 
 5.  As a part of the base system, the following are the configured labels for each incident state and you can't modify the label name or color:
 
@@ -158,7 +190,7 @@ The notifications are triggered only when a security incident is proposed and se
 
 Who will receive:
 
--   By default, **MSI Reviewers** group name is created and any user who is added to this group will be privileged to be a **MSIM Manager** and the users who are under that group will receive the notification emails.
+-   By default, **MSI Reviewers** group name is created and any user added to this group will be privileged to be an **MSIM Manager** and the users who are under that group will receive the notification emails.
 -   Any specific user who is added to the **Users** list will also receive the notification emails.
 
 What will it contain:
@@ -171,7 +203,7 @@ This notification is triggered when a security incident is promoted and when the
 
 **Who will receive**
 
--   By default, a **Group** by name **MSI Responder** is created and any user who is added to this group will be privileged to have **MSIM Responder** role and all the users who are under that group will receive the notification email.
+-   By default, a **Group** by name **MSI Responder** is created and any user added to this group will be privileged to have **MSIM Responder** role and all the users who are under that group will receive the notification email.
 -   Any specific user who is added to the **Users** list will also receive the notification emails.
 
 **What will it contain**

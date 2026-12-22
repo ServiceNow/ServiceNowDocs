@@ -10,7 +10,9 @@ topic_type: concept
 last_updated: "2024-12-19"
 reading_time_minutes: 1
 keywords: [Event Management, deployment, production, update sets]
-breadcrumb: [Configure Event Management using ServiceNow Otto for Setup, Configure, Event Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Configure Event Management using ITOM Configuration Console, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Learn how to deploy Event Management to production

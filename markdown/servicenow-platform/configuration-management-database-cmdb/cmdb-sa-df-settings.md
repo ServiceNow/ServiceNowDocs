@@ -11,6 +11,8 @@ last_updated: "2026-09-28"
 reading_time_minutes: 2
 keywords: [Data Foundations settings assessment, CMDB Data Manager policies review, reconciliation rules review, CI creation from assets using IRE, CI classes missing managed by group, Sync managed by group business rule]
 breadcrumb: [Analyze CMDB settings, Use Data Foundations advisor, CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # CMDB and Data Foundations settings assessed in the CMDB success advisor

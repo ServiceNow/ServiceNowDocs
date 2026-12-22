@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Interview Management, Hiring Experiences, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Manage interviews
@@ -36,15 +38,15 @@ You must activate the Interview Management plugin to have access to this functio
 
 6.  From the interview record page, perform any of the following actions.
 
-<table id="choicetable_j1m_phc_bdc"><thead><tr><th align="left" id="d531400e106">
+<table id="choicetable_j1m_phc_bdc"><thead><tr><th align="left" id="d542179e108">
 
 Option
 
-</th><th align="left" id="d531400e109">
+</th><th align="left" id="d542179e111">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d531400e115">
+</th></tr></thead><tbody><tr><td id="d542179e117">
 
 **Update the state**
 
@@ -52,7 +54,7 @@ Action
 
 On the **Details** tab, update the **State** field.
 
-</td></tr><tr><td id="d531400e130">
+</td></tr><tr><td id="d542179e132">
 
 **View the attendee details**
 
@@ -60,7 +62,7 @@ On the **Details** tab, update the **State** field.
 
 On the **Attendees** tab, view the attendee details such as name, role, acceptance status, job title, and type.
 
-</td></tr><tr><td id="d531400e142">
+</td></tr><tr><td id="d542179e144">
 
 **View the interview feedback details**
 
@@ -68,7 +70,7 @@ On the **Attendees** tab, view the attendee details such as name, role, acceptan
 
 On the **Feedback** tab, view the feedback details such as number, state, rating, review comments, interviewer, and interview type.
 
-</td></tr><tr><td id="d531400e154">
+</td></tr><tr><td id="d542179e156">
 
 **Add a feedback record manually, when an interview has happened off the system**
 
@@ -80,7 +82,7 @@ On the **Feedback** tab, select **Add feedback** and then select the **Interview
 -   The due date on the feedback record created is set as seven days from the interview start date by default. An admin can update the **sn\_ta\_hiring\_core.due\_date\_for\_interview\_feedback** property to change the default value.
 
 
-</td></tr><tr><td id="d531400e187">
+</td></tr><tr><td id="d542179e189">
 
 **Send reminder to interviewer to submit feedback**
 
@@ -88,7 +90,7 @@ On the **Feedback** tab, select **Add feedback** and then select the **Interview
 
 From the **Feedback** tab, open the feedback record and select **Send reminder**.**Note:** Feedback reminders are also configured to be sent automatically for one week \(on alternate days\) from the feedback creation date, by default. This default value can be updated using the **sn\_ta\_hiring\_core.due\_date\_for\_interview\_feedback** property.
 
-</td></tr><tr><td id="d531400e207">
+</td></tr><tr><td id="d542179e209">
 
 **Provide interview feedback**
 
@@ -99,7 +101,7 @@ From the **Feedback** tab:-   To provide interview feedback, open the feedback r
 -   To indicate that an interview assigned to you didn't happen, open the feedback record and select **Interview incomplete** to enter the corresponding reason and comments.
 
 
-</td></tr><tr><td id="d531400e246">
+</td></tr><tr><td id="d542179e248">
 
 **Reschedule an interview**
 
@@ -117,7 +119,7 @@ For a description of the field values, see [Schedule interview form](https://raw
 
  **Note:** The reschedule count of an interview, and the reason and notes entered during rescheduling are saved in the activity stream of the interview record.
 
-</td></tr><tr><td id="d531400e299">
+</td></tr><tr><td id="d542179e301">
 
 **Complete an interview**
 
@@ -125,7 +127,7 @@ For a description of the field values, see [Schedule interview form](https://raw
 
 Select **Mark as complete**.
 
-</td></tr><tr><td id="d531400e311">
+</td></tr><tr><td id="d542179e313">
 
 **Mark an interview as no show**
 
@@ -133,7 +135,7 @@ Select **Mark as complete**.
 
 From the Mark as complete list, select **No show**.
 
-</td></tr><tr><td id="d531400e323">
+</td></tr><tr><td id="d542179e325">
 
 **Cancel an interview**
 

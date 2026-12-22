@@ -28,7 +28,7 @@ Role required: admin
 
 ### Procedure
 
-1.  Navigate to **All** &gt; **Service Graph Connectors** &gt; **Tanium Endpoints** &gt; **Connections**.
+1.  Navigate to **All** &gt; **Service Graph Connectors** &gt; **Tanium Atlas Endpoints** &gt; **Connections**.
 
 2.  From the **Name** column of the Service Graph Connections list, select a connection.
 

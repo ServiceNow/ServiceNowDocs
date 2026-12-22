@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-11-05"
 reading_time_minutes: 3
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Microsoft 365

@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [enrichment data map, map JSON or XML to records, transform enrichment data, enrichment data records]
 breadcrumb: [Security Operations enrichment data mapping, Security Operations common functionality, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a Security Operations enrichment data map

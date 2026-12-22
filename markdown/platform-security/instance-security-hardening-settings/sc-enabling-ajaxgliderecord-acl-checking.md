@@ -20,7 +20,7 @@ The **glide.script.secure.ajaxgliderecord** systm property toggles ACL validatio
 
 Ensure that the property **glide.script.secure.ajaxgliderecord** is set to **true**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

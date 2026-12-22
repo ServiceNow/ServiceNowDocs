@@ -1,6 +1,6 @@
 ---
 title: Quote creation via Self-Service fields
-description: Store the main details related to a quote submitted and track the life cycle of the quote through its stages on the self-service quote \(sn\_quote\_mgmt\_core\_quote\) table. Use the fields to manage and store information related to quote creation.
+description: Fields on the self-service quote \(sn\_quote\_mgmt\_core\_quote\) table store the main details about a quote and track the quote through its stages.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/quote-creation-fields-self-service.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quote creation via Self-Service fields
 
-Store the main details related to a quote submitted and track the life cycle of the quote through its stages on the self-service quote \(sn\_quote\_mgmt\_core\_quote\) table. Use the fields to manage and store information related to quote creation.
+Fields on the self-service quote \(sn\_quote\_mgmt\_core\_quote\) table store the main details about a quote and track the quote through its stages.
 
 **Note:**
 
@@ -21,7 +23,7 @@ The fields displayed on this form are pre-defined. You can configure the form to
 |Field|Description|
 |-----|-----------|
 |Account|The customer account for which the quote is created.|
-|Consumer|Reference to consumer \(csm\_consumer\).|
+|Consumer|The consumer for which the quote is created.|
 |Contact|Primary customer contact associated with the quote.|
 |Short description|A brief description that summarizes the quote.|
 
@@ -39,7 +41,7 @@ The fields displayed on this form are pre-defined. You can configure the form to
 |Payment Terms|Specifies the payment conditions agreed for the quote, such as when payment is due after invoicing. Payment terms are applied to the quote document and downstream orders.|
 |Term \(months\)|Duration of the contract or subscription in months. When a start and end date are provided, the system automatically calculates the term value.|
 |Auto-renew contract|Indicates whether the contract is enabled for automatic renewal. When selected, the system automatically generates renewal opportunities and renewal quotes based on configurable rules before the contract end date.|
-|Shipping/Billing location|Reference to the shipping/billing location associated with the quote. This location identifies where products or services are delivered.|
+|Shipping/Billing location|The shipping/billing location associated with the quote. This location identifies where products or services are delivered.|
 |Shipping/Billing street|Street address of the shipping location.|
 |Shipping/Billing city|The city of the shipping address.|
 |Shipping/Billing state / Province|The state or province of the shipping address.|
@@ -48,11 +50,11 @@ The fields displayed on this form are pre-defined. You can configure the form to
 
 ## Product offerings catalog
 
-Enter the products that the customer is interested in the **Select a catalog** field.
+The **Select a catalog** field specifies the catalog from which the products that the customer is interested in are added to the quote.
 
 ## Line items
 
-Apply a header discount across all line items, or delete line items in the **Apply header discount**.
+The **Apply header discount** field specifies a discount that applies across all line items. Line items can also be deleted from this tab.
 
 **Parent Topic:**[Configure, price, quote reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/reference-cpq.md)
 

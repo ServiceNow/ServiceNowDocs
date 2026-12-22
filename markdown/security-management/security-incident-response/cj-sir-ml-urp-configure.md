@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure Predictive Intelligence for User Reported Phishing
@@ -47,7 +51,7 @@ Role required: ml\_admin
 
     You can then either import more training data or continue with the next step.
 
-5.  In Step 3, verify if the number of records available for training meet the minimum threshold requirements.
+5.  In Step 3, verify if the number of records available for training meets the minimum threshold requirements.
 
     **Note:** The default values for maximum and minimum number of training records are displayed. These thresholds can be modified in the Platform Machine Learning Properties page. Contact Customer Support for assistance.
 

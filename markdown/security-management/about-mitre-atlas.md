@@ -7,8 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-keywords: [MITRE ATLAS, AI security, machine learning threats]
+keywords: [MITRE ATLAS, AI security, machine learning threats, AI threat framework, adversarial tactics against AI, ATLAS techniques ML]
 breadcrumb: [Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # MITRE ATLAS framework
@@ -43,5 +45,5 @@ Unlike MITRE-ATT&amp;CK, which exposes three TAXII collections \(Enterprise, Mob
 
 MITRE ATLAS techniques and tactics are ingested using the same STIX object types as MITRE-ATT&amp;CK \(for example, Attack Pattern for techniques and Course of Action for mitigations\).
 
-The Data Source and Detection fields available for MITRE-ATT&amp;CK techniques are not populated for MITRE ATLAS techniques.
+The Data Source and Detection fields available for MITRE-ATT&amp;CK techniques aren't populated for MITRE ATLAS techniques.
 

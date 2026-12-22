@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Voice, Routing work items, Channels, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Analyze transcripts and sentiments for the Amazon Connect phone channel
@@ -32,15 +34,15 @@ When an agent interacts with an external caller, the call gets recorded and tran
 
 2.  Select an interaction record for analysis.
 
-<table id="choicetable_icf_qv5_1nb"><thead><tr><th align="left" id="d85707e99">
+<table id="choicetable_icf_qv5_1nb"><thead><tr><th align="left" id="d66204e101">
 
 To analyze call transcripts and sentiments
 
-</th><th align="left" id="d85707e102">
+</th><th align="left" id="d66204e104">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d85707e108">
+</th></tr></thead><tbody><tr><td id="d66204e110">
 
 **From Channels**
 
@@ -52,7 +54,7 @@ Do this
 2.  From the **All Interaction** tab, select an interaction record.
 
 
-</td></tr><tr><td id="d85707e135">
+</td></tr><tr><td id="d66204e137">
 
 **From Teams**
 
@@ -64,7 +66,7 @@ Do this
 4.  Select an interaction record.
 
 
-</td></tr><tr><td id="d85707e162">
+</td></tr><tr><td id="d66204e164">
 
 **From Coaching**
 

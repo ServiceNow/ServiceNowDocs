@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Otto for Health and Safety, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring ServiceNow Otto for Health and Safety
@@ -19,7 +21,7 @@ Configure the ServiceNow Otto for Health and Safety application.
 ## Configuration overview
 
 -   **[Install ServiceNow Otto for Health and Safety](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-health-and-safety/now-assist-hs-install.md)**  
-If you have the admin role, you can install the ServiceNow Otto for Health and Safety application \(sn\_hs\_gen\_ai\) to enable generative AI capabilities for summarizing safety incidents on your instance.
+If you have the admin role, you can install the ServiceNow Otto for Health and Safety application \(sn\_hs\_gen\_ai\) to enable generative AI capabilities for Health and Safety on your instance.
 -   **[Activate a ServiceNow Otto for Health and Safety skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-health-and-safety/now-assist-hs-activate-skill.md)**  
 Activate a ServiceNow Otto for Health and Safety skill to enable the safety team to use the generative AI skills from Health and Safety Workspace and the Core UI.
 -   **[Skill inputs for ServiceNow Otto for Health and Safety](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-health-and-safety/now-assist-hs-skill-inputs.md)**  

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-08"
 reading_time_minutes: 2
 breadcrumb: [Defining On-Call Scheduling escalation process, On-Call Scheduling, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assigning On-Call Scheduling roles

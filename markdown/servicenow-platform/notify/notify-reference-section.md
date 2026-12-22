@@ -32,6 +32,8 @@ Use Notify flows to manage the calls and SMS messages.
 Notify workflow activities manage calls and SMS messages in Notify.
 -   **[Components installed with Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/notify/installed-with-notify2.md)**  
 Several types of components are installed with the Notify application.
+-   **[Notify glossary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/notify/glossary-landing-notify2.md)**  
+Learn about the terms and concepts in Notify.
 
 **Parent Topic:**[Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/notify/notify-landing-page.md)
 

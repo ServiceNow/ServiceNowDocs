@@ -1,5 +1,5 @@
 ---
-title: Disable Voice Chat Guest Impersonation
+title: Disable voice chat guest impersonation
 description: Use a system property to ensure that voice interactions/conversations are recorded under the appropriate internal integration user.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-disable-voice-chat-guest-impersonation.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Disable Voice Chat Guest Impersonation
+# Disable voice chat guest impersonation
 
 Use a system property to ensure that voice interactions/conversations are recorded under the appropriate internal integration user.
 

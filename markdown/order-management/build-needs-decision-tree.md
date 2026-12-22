@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Configuring needs analysis, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Configuring needs analysis, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Build a needs decision tree
@@ -16,7 +18,7 @@ Define the decision tree question nodes, decision paths, and guidance for each d
 
 ## Before you begin
 
-Role required: sn\_prd\_pm.product\_catalog\_manager, sn\_prd\_pm.product\_catalog\_admin
+Role required: sn\_prd\_pm.product\_catalog\_admin
 
 ## About this task
 
@@ -52,15 +54,15 @@ As you build your decision tree, for example after adding a decision node or a p
 
 5.  Continue building your decision tree in Decision Tree Builder.
 
-<table id="choicetable_rw4_m3w_s4b"><thead><tr><th align="left" id="d127419e175">
+<table id="choicetable_rw4_m3w_s4b"><thead><tr><th align="left" id="d146337e177">
 
 Option
 
-</th><th align="left" id="d127419e178">
+</th><th align="left" id="d146337e180">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d127419e184">
+</th></tr></thead><tbody><tr><td id="d146337e186">
 
 **[Determine the next node displayed in a decision tree](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configure-path-in-gdb.md)**
 
@@ -68,7 +70,7 @@ Steps
 
 Configure a path to set the conditions for when the next question is displayed in a decision tree.
 
-</td></tr><tr><td id="d127419e195">
+</td></tr><tr><td id="d146337e197">
 
 **[Add a follow-up set of questions or instructions in a decision tree](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configure-decision-node-in-gdb.md)**
 
@@ -76,7 +78,7 @@ Configure a path to set the conditions for when the next question is displayed i
 
 Configure a question node to add follow-up questions or instructions. An answer to these questions either leads to a guidance or a further set of questions.
 
-</td></tr><tr><td id="d127419e206">
+</td></tr><tr><td id="d146337e208">
 
 **Add a guidance node for the product recommendation questionnaire**
 
@@ -91,7 +93,7 @@ Configure a guidance node, which identifies the product recommendation displayed
 7.  Select **Save and close**.
 
 
-</td></tr><tr><td id="d127419e257">
+</td></tr><tr><td id="d146337e259">
 
 **[Activate a decision tree](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-guided-decision-tree.md)**
 
@@ -105,10 +107,12 @@ When your decision tree is complete, select **Activate** in Decision Tree Builde
 
 [Create a needs template and set the catalog relationship](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-publish-needs-template.md).
 
+**Parent Topic:**[Configuring needs analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-needs-analysis.md)
+
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

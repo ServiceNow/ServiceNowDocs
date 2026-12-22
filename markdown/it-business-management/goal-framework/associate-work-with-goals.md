@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Manage goals, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Associate a work or planning item with goals or targets
@@ -42,15 +44,15 @@ You can associate a goal or target with only one of the work items \(Project, De
 
 3.  Create a goal or target relationship with a work or planning item using the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d335625e141">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d345210e143">
 
 Option
 
-</th><th align="left" id="d335625e144">
+</th><th align="left" id="d345210e146">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d335625e150">
+</th></tr></thead><tbody><tr><td id="d345210e152">
 
 **To create a relationship with a project**
 
@@ -65,7 +67,7 @@ Steps
     2.  In the **Planning item** field, enter the required project.
 
 
-</td></tr><tr><td id="d335625e212">
+</td></tr><tr><td id="d345210e214">
 
 **To create a relationship with a demand**
 
@@ -80,7 +82,7 @@ Steps
     2.  In the **Planning item** field, enter the required demand.
 
 
-</td></tr><tr><td id="d335625e274">
+</td></tr><tr><td id="d345210e276">
 
 **To create a relationship with a program**
 
@@ -92,7 +94,7 @@ Steps
 4.  \(For PPM users\) On the Goal/Target Relationship form, enter the required program in the **Program** field.
 
 
-</td></tr><tr><td id="d335625e313">
+</td></tr><tr><td id="d345210e315">
 
 **To create a relationship with a scrum feature**
 
@@ -103,7 +105,7 @@ For Agile Development 2.0 users only.1.  Click the Features related list.
 3.  On the Goal/Target Relationship form, enter the required scrum feature in the **Feature** field.
 
 
-</td></tr><tr><td id="d335625e344">
+</td></tr><tr><td id="d345210e346">
 
 **To create a relationship with a scrum or SAFe epic**
 
@@ -118,7 +120,7 @@ For Agile Development 2.0 users only.1.  Click the Features related list.
     2.  In the **Planning item** field, enter the required epic.
 
 
-</td></tr><tr><td id="d335625e415">
+</td></tr><tr><td id="d345210e417">
 
 **To create a relationship with a SAFe Feature**
 
@@ -130,7 +132,7 @@ For Agile Development 2.0 users only.1.  Click the Features related list.
 4.  \(For Agile Development 2.0 and SAFe users\) On the Goal/Target Relationship form, enter the required scrum or SAFe feature in the **Feature** field.
 
 
-</td></tr><tr><td id="d335625e463">
+</td></tr><tr><td id="d345210e465">
 
 **To create a relationship with any item other than work, planning, or strategic item**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up integration user account in DevOps Change Velocity
@@ -34,15 +36,15 @@ The default integration user credential will be applicable for all the tools. If
 
 1.  Set the integration user password in one of the following ways.
 
-<table id="choicetable_g4v_f5r_gwb"><thead><tr><th align="left" id="d417382e90">
+<table id="choicetable_g4v_f5r_gwb"><thead><tr><th align="left" id="d234268e92">
 
 Option
 
-</th><th align="left" id="d417382e93">
+</th><th align="left" id="d234268e95">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d417382e99">
+</th></tr></thead><tbody><tr><td id="d234268e101">
 
 **Using workspace**
 
@@ -64,7 +66,7 @@ Steps
 
 \[Omitted image "setupsystemaccount-3.png"\] Alt text: Selecting Set password for DevOps integration user account through workspace.
 
-</td></tr><tr><td id="d417382e179">
+</td></tr><tr><td id="d234268e181">
 
 **Using Classic UI**
 

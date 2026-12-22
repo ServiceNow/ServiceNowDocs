@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [system features, health alerts, core components, service map, configuration items, feature settings, system health monitoring, component model, feature activation, health status]
 breadcrumb: [Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Viewing system features and system health alerts in Health Log Analytics

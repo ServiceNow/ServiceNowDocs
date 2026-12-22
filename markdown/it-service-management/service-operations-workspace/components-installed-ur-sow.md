@@ -1,6 +1,6 @@
 ---
 title: Universal Request in Service Operations Workspace reference
-description: Universal Request is activated in Service Operations Workspace when you enable the Universal Request plugin \(com.snc.universal\_request\). This topic provides information about components installed with Universal Request in Service Operations Workspace.
+description: Universal Request is activated in Service Operations Workspace when you enable the Universal Request plugin \(com.snc.universal\_request\). Components installed with Universal Request in Service Operations Workspace include user roles.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/components-installed-ur-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Universal Request in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Universal Request in Service Operations Workspace reference
 
-Universal Request is activated in Service Operations Workspace when you enable the Universal Request plugin \(com.snc.universal\_request\). This topic provides information about components installed with Universal Request in Service Operations Workspace.
+Universal Request is activated in Service Operations Workspace when you enable the Universal Request plugin \(com.snc.universal\_request\). Components installed with Universal Request in Service Operations Workspace include user roles.
 
 ## Roles installed
 

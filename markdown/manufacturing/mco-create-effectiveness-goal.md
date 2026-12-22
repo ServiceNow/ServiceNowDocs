@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [create, effectiveness goal, remediation action, supporting goal, target]
 breadcrumb: [Create a product quality investigation, Product quality investigation, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an effectiveness goal
@@ -53,7 +55,7 @@ You can create an effectiveness goal from a remediation action, such as a contai
 
 8.  Select **Save**.
 
-    The effectiveness goal can be linked to additional remediation actions. Multiple actions can share a single effectiveness goal through the many-to-many relationship between actions and effectiveness goals.
+    You can link the effectiveness goal to additional remediation actions within the same product quality investigation. Multiple actions in an investigation can share a single effectiveness goal.T
 
 
 -   **[Create a qualitative target](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-qualitative-targets.md)**  
@@ -61,7 +63,7 @@ Create a qualitative target for an effectiveness record to define and track non-
 -   **[Create a quantitative target](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-quantitative-targets.md)**  
 Create a quantitative target to define measurable numeric criteria for an effectiveness goal in a product quality investigation.
 -   **[Supporting goals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-supporting-goals.md)**  
-
+Add supporting goals to an effectiveness record to track qualitative targets for a Product Quality Investigation.
 
 **Parent Topic:**[Create a product quality investigation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-create-product-quality-investigation.md)
 

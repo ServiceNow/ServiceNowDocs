@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configure outbound FDS as providers, Configure for providers, Service Exchange for Providers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create and publish an FDS offering definition
@@ -92,33 +94,44 @@ Clear the**Auto publish FDS subscriptions** check box.
 
     4.  In the **Outbound fields**, select the table fields you want to share by selecting the lock icon and moving them from the **Available** to the **Selected** column.
 
-    5.  If it isn't already selected, select the **AccountSecure** check box to ensure data security.
+    5.  In the Strategy field, select how records sync on each scheduled run.
+
+        |Option|Description|
+        |------|-----------|
+        |All|Syncs all records that match the condition on every run.|
+        |Delta|Syncs only records created or updated since the last successful sync.|
+
+        **Note:** By default, it is set to **Delta**. It reduces payload size and sync time for large tables.
+
+    6.  If it isn't already selected, select the **AccountSecure** check box to ensure data security.
 
         When enabled, only records where the company field matches the connection company are synchronized. Clear this option to synchronize all records regardless of company.
 
         **AccountSecure** option is selected by default.
 
-    6.  If it isn't already selected, select **Send attachments** check box to Send attachments.
+    7.  If it isn't already selected, select **Send attachments** check box to Send attachments.
 
         When enabled, file attachments linked to records are included in the synchronization.
 
         **Send attachments** option is selected by default.
 
-    7.  If you selected a non-CMDB table, unlock the **Coalesce fields**, select the table fields you want to share, and move them from the **Available** to the**Selected** column.
+    8.  If you selected a non-CMDB table, unlock the **Coalesce fields**, select the table fields you want to share, and move them from the **Available** to the**Selected** column.
 
-    8.  If it isn't already selected, select the **Maintain SysID** check box to preserve referential integrity.
+    9.  If it isn't already selected, select the **Maintain SysID** check box to preserve referential integrity.
 
         When enabled, new records created in the destination instance maintain their original sys\_id. However, if an existing record is updated, the sys\_id may not be preserved.
 
-        **Maintain SysID** option is selected by default for non-CMDB tables and not available for CMDB tables.
+        **Maintain SysID** option is selected by default for non-CMDB tables and not available for CMDB tables. The Maintain SysID setting on a dependent offering item must match the setting on its parent offering item. If the settings don't match, the system doesn't save the dependent item and displays an error message.
 
         **Note:** Beginning with Service Exchange version 2.3.18, **Maintain SysID** is supported for both CMDB and non-CMDB tables.
 
-    9.  Select **Save**.
+    10. Select **Save**.
 
 8.  Create a dependent relationship for the offering item.
 
-    If the table you're offering depends on another table, you must create a dependent table offering to share the related table. You can create multiple dependent offerings.
+    If the table you're offering depends on another table, you must create a dependent table offering to share the related table. You can create multiple dependent offerings. Use the same Maintain SysID setting on each dependent offering item as on its parent offering item. You can't publish the offering if any setting doesn't match.
+
+    .
 
     1.  Select **Create Dependent Offering Item**.
 
@@ -135,6 +148,8 @@ Clear the**Auto publish FDS subscriptions** check box.
     For information on consumer criteria, see [Create a consumer criteria](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-create-consumer-criteria.md) topic.
 
 11. Select **Publish**.
+
+    If the Maintain SysID setting on any dependent offering item doesn't match its parent offering item, the offering isn't published and an error message lists the affected items. Update the setting on the listed items, then select Publish again.
 
 
 ## Result

@@ -7,9 +7,11 @@ release: brazil
 product: Critical Event Management
 classification: critical-event-management
 topic_type: task
-last_updated: "2026-11-06"
+last_updated: "2026-11-29"
 reading_time_minutes: 1
 breadcrumb: [Configure, Critical Event Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Critical Event Management groups
@@ -59,6 +61,10 @@ After you configure group-to-location mapping, the responder groups are automati
 
 5.  Open the new group and add members and roles for the members.
 
+    **Note:** Assign the following roles to agent groups to enable them to create Health and Safety incidents through Critical Event Management:
+
+    -   sn\_ohs\_im.incident\_reader
+    -   sn\_ohs\_im.incident\_writer
 
 -   **[Add members to the group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/critical-event-management/add-members-group.md)**  
 Add members to the group mapped to a location.

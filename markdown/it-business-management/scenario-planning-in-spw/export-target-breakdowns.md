@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-17"
 reading_time_minutes: 1
 breadcrumb: [Setting a goal calendar, Configuring goals in Strategic Planning, Configure, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Export target breakdowns

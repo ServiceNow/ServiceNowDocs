@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Card Disputes, Data Models, Explore, Financial Services Operations \(FSO\)]
+breadcrumb: [Card Disputes data model, Dispute Management, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Dispute decision tables
@@ -160,9 +162,7 @@ Dispute Document Rules
 Determines whether an ACH dispute requires a Written Statement of Unauthorized Debit \(WSUD\).
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Card Disputes data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-data-model.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Decision Tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/decision-table.md)

@@ -9,7 +9,24 @@ classification: security-incident-response
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 9
+keywords: [assign security analyst, security incident assignment, assign incident to analyst, auto or manual assignment, manual analyst assignment, manually assign security incident, automatic analyst assignment, auto-assign security incident, auto assignment configuration, assign security incidents automatically]
 breadcrumb: [Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Assigning security analysts
@@ -20,7 +37,7 @@ Depending on your settings in the SIR Administration Configuration screen, you c
 
 You can configure the Security Incident Response Administration Configuration screen to require that security analysts be assigned manually whenever someone or the SIR application creates a security incident or generates a security response task.
 
-If a security incident or response task cannot be auto-assigned, you can set the SIR Administration Configuration screen to require the manual assignment of security analysts. This is a good choice if you have a limited number of security analysts for completing requests or if you simply do not want to auto-assign them.
+If a security incident or response task can't be auto-assigned, you can set the SIR Administration Configuration screen to require the manual assignment of security analysts. This is a good choice if you have a limited number of security analysts for completing requests or if you don't want to auto-assign them.
 
 ## Workflow-based security analyst assignment
 
@@ -52,7 +69,7 @@ For an example of how the weighting properties affect agent ratings, see [Agent 
 
 ### On-call scheduling
 
-The On-Call Scheduling application helps you to ensure that dedicated support team members are available to resolve issues as they arise. You can set up on-call schedules, roster rotations, and escalation policies, escalate notifications for a group, and determine the current contact for an escalation. The application identifies the assigned and available member of a support group, for example, when assigning an incident. See [On-Call Scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/c_OnCallScheduling.md) for more information. On-call scheduling for Security Incident Response works the same way.
+The On-Call Scheduling application helps you to verify that dedicated support team members are available to resolve issues as they arise. You can set up on-call schedules, roster rotations, and escalation policies, escalate notifications for a group, and determine the current contact for an escalation. The application identifies the assigned and available member of a support group, for example, when assigning an incident. See [On-Call Scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/c_OnCallScheduling.md) for more information. On-call scheduling for Security Incident Response works the same way.
 
 ### Agent auto assignment using location
 
@@ -110,7 +127,7 @@ If the **Auto-selection of agents will consider time zone for the task** configu
 
 When a task is created, agents in the time zone closest to the task time zone are considered for the task. If the application is configured so that only time zone is considered, only an agent in the same time zone can be auto-assigned the task.
 
-**Note:** It is important that the time zones for the agent and the task set correctly.
+**Note:** It is important that the time zones for the agent and the task are set correctly.
 
 When a task is created, agents are rated based on the time zone of the task and the time zone of the agent using the following formula:
 
@@ -161,8 +178,8 @@ This example calculates agent auto-assignment based on location and skills. The 
 -   The **Skills Weight** property is set to 10 for the application.
 -   The **Location Weight** property is set to 5 for the application.
 -   Agents A and B are available to perform a task, and the task requires four specific skills.
--   Agent A location is 5 miles from the site of the task and possesses three of the four required skills.
--   Agent B' location is one-quarter mile from the site, and possesses two of the required skills.
+-   Agent A's location is 5 miles from the site of the task and possesses three of the four required skills.
+-   Agent B's location is one-quarter mile from the site, and possesses two of the required skills.
 
 Auto-assignment for the agents uses this calculation: `[(Location rating x Location weight) + (Skills rating x Skills weight)]/ 2`
 
@@ -173,5 +190,7 @@ In this example, Agent A is auto-assigned the task.
 
 ### Agent assignment using Advanced Work Assignment \(AWA\)
 
-You can configure [Advanced Work Assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-application-landing-page.md) to automatically assigns security incidents to your security analysts, based on their availability, capacity, and optionally, skills. AWA pushes work to qualified security analysts using work item queues, routing conditions, and assignment criteria that you define.
+You can configure [Advanced Work Assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-application-landing-page.md) toassign security incidents to your security analysts, based on their availability, capacity, and optionally, skills. AWA pushes work to qualified security analysts using work item queues, routing conditions, and assignment criteria that you define.
+
+To use AWA, set incident and task assignment in SIR to Manual. Admins must also add an eligibility pool of analyst groups to the Security Incident queue. For setup steps, see [Configure Advanced Work Assignment for SIR Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/configure-awa-for-sir.md).
 

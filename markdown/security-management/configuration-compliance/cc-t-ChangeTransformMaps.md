@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Resolving Qualys Vulnerability Integration issues, Qualys, Integrate, Configuration Compliance, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Modify transform maps
@@ -18,7 +22,7 @@ Transform maps are provided with base configurations and are sufficient usually.
 
 ## Before you begin
 
-Role required: sn\_vul\_qualys.admin + import\_admin
+Roles required: sn\_vul\_qualys.admin and import\_transformer \(import\_admin is also permitted\)
 
 ## Procedure
 

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/real-time-prevention-monitoring.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 4
+last_updated: "2026-12-22"
+reading_time_minutes: 3
 keywords: [real-time prevention, AI code fix, Otto, Scan Engine, technical debt prevention]
 breadcrumb: [Platform Health, Using Impact, Impact]
 ---
@@ -156,6 +156,4 @@ Make additional changes
 ## Result
 
 Your code violation is fixed and the change is saved in your active update set. The finding no longer displays when you save the record again.
-
-**Note:** Understanding AI Finding Details: If you want a less technical explanation of why the violation was flagged and how the fix resolves it, select **View AI Finding Details** in the findings panel. This opens the AI panel with an explanation of the guideline, why your code violates it, what changed in the fix, and why the fix is correct.
 

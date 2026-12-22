@@ -9,6 +9,8 @@ last_updated: "2026-09-23"
 reading_time_minutes: 6
 keywords: [MCP tool parameters, EA MCP server]
 breadcrumb: [Reference, MCP for Enterprise Architecture, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # MCP for Enterprise Architecture tool parameters

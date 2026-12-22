@@ -9,7 +9,10 @@ classification: spotlight
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [admin components, lower-level settings, admin access]
 breadcrumb: [Ranking records with Spotlight, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Administering Spotlight

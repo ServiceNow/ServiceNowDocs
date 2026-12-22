@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Colorado AI Act, Senate Bill 24-205, SB 205, activate framework, citations, control objectives, risk statements]
 breadcrumb: [Content pack, Configure, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate or update the Colorado Artificial Intelligence Act

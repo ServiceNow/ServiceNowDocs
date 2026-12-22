@@ -5,16 +5,18 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/c\_AccountHierarchy.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 breadcrumb: [Create customer relationships, Configure accounts and contacts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Account hierarchy
 
 Use the account hierarchy feature to create and view a parent-child relationship between accounts.
 
-An account hierarchy The account hierarchy uses a tree structure to show the parent, child, and sibling accounts. This structure represents the legal entity structure of the accounts and their relationships.
+The account hierarchy uses a tree structure to show the parent, child, and sibling accounts. This structure represents the legal entity structure of the accounts and their relationships.
 
 Agents can do the following from the account hierarchy:
 
@@ -42,7 +44,7 @@ In the Core UI, the account hierarchy is available in the Account Hierarchy sect
 
 ## Configuring the account hierarchy
 
-Users with the system administrator role can define the hierarchy between accounts on the Account form by using the **Parent Account** field.
+Users with the sn\_crm\_account\_data\_manager, sn\_crm\_account\_relationship\_data\_manager, sn\_crm\_foundation\_data\_manager, sn\_crm\_foundation\_admin, or admin role can define the hierarchy between accounts on the Account form by using the **Parent Account** field. For more information, see [Create an account hierarchy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/t_CreateAnAccountHierarchy.md).
 
 -   From the Account form for the child account, select the parent in the **Parent Account** field.
 -   For top-level accounts, don't fill in the **Parent Account** field.

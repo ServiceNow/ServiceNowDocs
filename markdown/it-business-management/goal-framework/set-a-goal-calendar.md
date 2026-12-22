@@ -11,6 +11,8 @@ last_updated: "2026-11-02"
 reading_time_minutes: 1
 audience: admin
 breadcrumb: [Configure, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Setting a goal calendar

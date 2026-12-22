@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/wdf.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-20"
 reading_time_minutes: 1
 breadcrumb: [Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Workflow Data Fabric Home
@@ -34,7 +36,7 @@ Unify data from different systems into one consistent, governed layer. Package t
 
 </td><td>
 
-
+Build data assets\[Omitted image "bus-case-and-knowledge-management.svg"\] Alt text:Learn about data products and data interfaces
 
 </td><td>
 

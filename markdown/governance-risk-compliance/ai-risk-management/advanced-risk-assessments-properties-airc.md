@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Advanced Risk Assessments, migrate to advanced risk, risk score roll-up, AI Risk and Compliance]
 breadcrumb: [Configure, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up Advanced Risk assessments properties
@@ -19,7 +21,7 @@ Enable Advanced Risk Assessments \(ARA\) to confirm that risk‑based assessment
 
 ## Before you begin
 
-Make sure that the Advanced Risk application is installed. You don't need to install the Advanced Risk application separately if you're using Control Tower.
+Make sure that the Advanced Risk application is installed. You don't need to install the Advanced Risk application separately if you're using Super Intelligence Control Tower.
 
 If the **Migrate to Advanced Risk Assessments** property is already enabled, Control Tower uses the same configuration, and no further setup is required.
 

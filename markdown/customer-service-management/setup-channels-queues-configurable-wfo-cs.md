@@ -8,6 +8,28 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 15
 breadcrumb: [Optimize workforce operations, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Setting up service channels and queues
@@ -199,15 +221,15 @@ Role required: sn\_channel\_mgmt.admin
 
 1.  To add KPIs to a queue, do one of the following.
 
-<table id="choicetable_tmd_vh5_tlb"><thead><tr><th align="left" id="d247326e852">
+<table id="choicetable_tmd_vh5_tlb"><thead><tr><th align="left" id="d255480e862">
 
 To
 
-</th><th align="left" id="d247326e855">
+</th><th align="left" id="d255480e865">
 
 Do This
 
-</th></tr></thead><tbody><tr><td id="d247326e861">
+</th></tr></thead><tbody><tr><td id="d255480e871">
 
 **Add from a service channel**
 
@@ -219,7 +241,7 @@ Do This
 4.  Select a queue.
 
 
-</td></tr><tr><td id="d247326e903">
+</td></tr><tr><td id="d255480e913">
 
 **Add from a queue**
 

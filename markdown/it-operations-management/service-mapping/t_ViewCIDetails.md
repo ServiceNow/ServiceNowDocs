@@ -1,6 +1,6 @@
 ---
-title: View CI attributes in an application service map in classic Service Mapping
-description: An application service map displays attributes for each configuration item \(CI\) that is part of the application service, as well as for the application service itself. The attributes come from the CMDB.
+title: View CI attributes in classic Service Mapping
+description: A service map displays attributes for each configuration item \(CI\) that is part of the service instance, as well as for the service instance itself. The attributes come from the CMDB.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/t\_ViewCIDetails.html
 release: brazil
@@ -9,12 +9,14 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Application service analysis and maintenance using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance analysis and maintenance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# View CI attributes in an application service map in classic Service Mapping
+# View CI attributes in classic Service Mapping
 
-An application service map displays attributes for each configuration item \(CI\) that is part of the application service, as well as for the application service itself. The attributes come from the CMDB.
+A service map displays attributes for each configuration item \(CI\) that is part of the service instance, as well as for the service instance itself. The attributes come from the CMDB.
 
 ## Before you begin
 
@@ -72,5 +74,5 @@ If Service Mapping is deployed, the way CIs appear on the map depends on the [vi
     -   Review the list of files under **Tracked Files** in the **Properties** pane. Click the file name to open the actual file.
     -   Click the **Affected CIs** tab and view the list of configuration files. Click the file name to open the actual file.
 
-**Parent Topic:**[Application service analysis and maintenance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/c_SvcPlanningAndAnalysisUsingMaps.md)
+**Parent Topic:**[Service instance analysis and maintenance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/c_SvcPlanningAndAnalysisUsingMaps.md)
 

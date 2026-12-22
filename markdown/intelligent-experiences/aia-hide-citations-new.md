@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-10-15"
 reading_time_minutes: 1
 keywords: [AI Agents, Agentic AI]
-breadcrumb: [Citations in Now Assist AI agents, Configure AI Agent Studio, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
+breadcrumb: [Citations in AI agents, Configure AI Agent Studio, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
 # Disable citations in AI Agent Studio
@@ -39,7 +39,7 @@ By default, the citations are enabled for all agentic workflows and AI agents. T
     |Value|Provide **false** as the value to hide the citations.|
     |Target table|The table where the target agentic workflow or AI agent resides.|
     |Target record|The record of the target agentic workflow or AI agent.|
-    |Application|The application scope for the agent property record: Now Assist AI agents.|
+    |Application|The application scope for the agent property record: ServiceNow Otto AI agents.|
 
 4.  Select **Submit**.
 

@@ -8,8 +8,10 @@ product: ITOM Visibility
 classification: itom-visibility
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Operating systems discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # HP-UX discovery
@@ -25,6 +27,14 @@ Discovery identifies and classifies information about HP-UX computers.
 -   **Verify privileged commands**
 
     For a list of privileged commands that you need for Discovery and Service Mapping, see [Service Mapping commands requiring a privileged user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/r_CommandsnCredentials.md). This list includes commands that require elevated rights to discover and map Unix-based hosts in your organization.
+
+-   **Set the operating system value from uname**
+
+    Starting with Visibility Content version 6.36.0, you can set the Operating System field of discovered HP-UX servers to **HP-UX** by setting the **glide.discovery.hpux.use\_uname\_os\_name** property to true. By default, the field keeps the **HP/UX** value set by the Unix classifier. For more information, see [Set the HP-UX operating system value from uname](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/set-hpux-os-name-from-uname.md).
+
+-   **Reference the main CI on discovered IP addresses**
+
+    Starting with Discovery and Service Mapping Patterns version 1.37.0, you can populate the **Owned By Configuration Item** field on discovered IP address records with a reference to the main CI by setting the **add.owned.by.attribute** property to true. For more information, see [Reference the main CI on discovered IP addresses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/populate-owned-by-field-ip-address.md).
 
 
 **Note:** For information on Probe to Pattern migration see the knowledge article [KB0694477](https://support.servicenow.com/kb_view.do?sysparm_article=KB0694477).
@@ -106,6 +116,9 @@ To use patterns, verify that the correct pattern is specified in the horizontal 
 |IP address|cmdb\_ci\_network\_adapter|ip\_address|hifconfig|
 |MAC address|cmdb\_ci\_network\_adapter|mac\_address|hifconfig|
 |Netmask|cmdb\_ci\_network\_adapter|netmask|hifconfig|
+
+-   **[Set the HP-UX operating system value from uname](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/set-hpux-os-name-from-uname.md)**  
+Use a system property to control whether discovered HP-UX servers report the operating system name returned by uname rather than the value set by the Unix classifier.
 
 **Parent Topic:**[Operating systems discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/c_Computers.md)
 

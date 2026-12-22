@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a monetary benefit plan for an epic, Create an epic in Agile Development 2.0, Managing your product development using Agile Development 2.0, Agile Development 2.0, Agile Development, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update a monetary benefit plan breakdown for an epic
@@ -38,15 +40,15 @@ Role required: scrum\_master, scrum\_product\_owner, or scrum\_admin
 
 8.  On the Monetary Benefit Plan Breakdown form, view and update the enabled fields.
 
-<table id="choicetable_os3_4p1_dcb"><thead><tr><th align="left" id="d252466e133">
+<table id="choicetable_os3_4p1_dcb"><thead><tr><th align="left" id="d259230e135">
 
 Field
 
-</th><th align="left" id="d252466e136">
+</th><th align="left" id="d259230e138">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d252466e142">
+</th></tr></thead><tbody><tr><td id="d259230e144">
 
 **Task**
 
@@ -54,7 +56,7 @@ Description
 
 Task to which the benefit plan breakdown belongs.
 
-</td></tr><tr><td id="d252466e151">
+</td></tr><tr><td id="d259230e153">
 
 **Portfolio**
 
@@ -62,7 +64,7 @@ Task to which the benefit plan breakdown belongs.
 
 Portfolio to which the benefit plan breakdown belongs.
 
-</td></tr><tr><td id="d252466e160">
+</td></tr><tr><td id="d259230e162">
 
 **Entered currency**
 
@@ -70,7 +72,7 @@ Portfolio to which the benefit plan breakdown belongs.
 
 Currency specified in the benefit plan.
 
-</td></tr><tr><td id="d252466e169">
+</td></tr><tr><td id="d259230e171">
 
 **Exchange rate**
 
@@ -78,7 +80,7 @@ Currency specified in the benefit plan.
 
 Rate in effect for the period corresponding to the benefit plan breakdown. When the period corresponding to the benefit plan break down has multiple rates, the rate in effect on the first date of that period is used. Exchange rate is used to convert the entered benefit into the functional benefit. It is obtained from the itfm\_fx\_rate \[budget\_reference\_rates\] table.
 
-</td></tr><tr><td id="d252466e182">
+</td></tr><tr><td id="d259230e184">
 
 **Actual benefit**
 
@@ -86,7 +88,7 @@ Rate in effect for the period corresponding to the benefit plan breakdown. When 
 
 Actual benefit that is incurred from the epic.
 
-</td></tr><tr><td id="d252466e191">
+</td></tr><tr><td id="d259230e193">
 
 **Benefit plan**
 
@@ -94,7 +96,7 @@ Actual benefit that is incurred from the epic.
 
 Benefit plan to which the benefit plan breakdown belongs.
 
-</td></tr><tr><td id="d252466e200">
+</td></tr><tr><td id="d259230e202">
 
 **Fiscal period**
 
@@ -102,7 +104,7 @@ Benefit plan to which the benefit plan breakdown belongs.
 
 Fiscals generated at the period level. For information on periods, see [fiscal calendars](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_FiscalCalendar.md).
 
-</td></tr><tr><td id="d252466e213">
+</td></tr><tr><td id="d259230e215">
 
 **Entered benefit**
 
@@ -110,7 +112,7 @@ Fiscals generated at the period level. For information on periods, see [fiscal c
 
 Benefit in entered currency.
 
-</td></tr><tr><td id="d252466e222">
+</td></tr><tr><td id="d259230e224">
 
 **Functional benefit**
 
@@ -118,7 +120,7 @@ Benefit in entered currency.
 
 Functional benefit obtained by multiplying the exchange rate with the entered benefit.
 
-</td></tr><tr><td id="d252466e231">
+</td></tr><tr><td id="d259230e233">
 
 **Exchange rate date**
 

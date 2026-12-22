@@ -12,6 +12,8 @@ reading_time_minutes: 1
 keywords: [Expert review, Manual review, Internal review, Contract review workflow, Subject matter expert review]
 audience: [sn\_cm\_core.contract\_fulfiller, sn\_cm\_core.contract\_reviewer]
 breadcrumb: [Review contract documents, Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Manual internal review

@@ -8,8 +8,10 @@ product: Enterprise Asset Management
 classification: enterprise-asset-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [Managing enterprise models and assets, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create and manage enterprise assets
@@ -66,8 +68,6 @@ Use indoor maps to locate and track the enterprise assets, consumable assets, an
 Use Advanced Shipment Notification \(ASN\) to automate and create enterprise asset records for when your assets are in transit.
 -   **[View and add enterprise asset shipments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/view-enterprise-asset-shipments.md)**  
 Use the Shipments list to view all active enterprise asset shipments from a central location. If an existing shipment doesn’t appear on the list, you can add it manually.
--   **[Zebra MotionWorks RFID integration for Enterprise Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/eam-zebra-rfid-integration.md)**  
-You can integrate your ServiceNow instance with third-party Zebra MotionWorks location solutions to import and view real-time radio-frequency identification \(RFID\) location data for your enterprise assets.
 -   **[View the asset hierarchy in the Enterprise Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/view-asset-hierarchy-eam.md)**  
 View the hierarchy details of a multi-component asset in a tree-like format in the Enterprise Asset Workspace.
 -   **[View the total time worked on all tasks related to an enterprise asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/view-total-time-spent-on-asset-eam.md)**  

@@ -1,6 +1,6 @@
 ---
 title: Resizable Panes component setup
-description: The Resizable Panes component enables users to expand and reduce the size of panes in Workspace, both horizontally and vertically.Properties in the Resizable Panes component have preset configuration values. You can accept these values or override them manually.If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
+description: The component enables users to expand and reduce the size of panes in Workspace, both horizontally and vertically.Properties in the component have preset configuration values. You can accept these values or override them manually.If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/resizable-panes-component-uib-setup.html
 release: brazil
@@ -8,47 +8,45 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 13
+reading_time_minutes: 12
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Resizable Panes component setup
 
-The Resizable Panes component enables users to expand and reduce the size of panes in Workspace, both horizontally and vertically.
+The  component enables users to expand and reduce the size of panes in Workspace, both horizontally and vertically.
 
 ## Before you begin
-
-This component contains a preset configuration. Presets automatically configure properties and event handlers for a component, making the component ready to work when you add it to a page. You can apply one preset to a single instance of a component on a page. For more information, see [Automatically configure components using presets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-A preset connects to a controller, which acts as a data resource for the component. Controllers provide the configuration data and event binding the component needs to function in your experience. For more information see [Bind data to UI pages using controllers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/controllers.md).
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Resizable Panes that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
     A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Work with pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
 
-    \[Omitted image "resizable-panes-content-tree.png"\] Alt text: Shows the Resizable Panes component and its panes listed in the content tree.
+    \[Omitted image "image.resizable-panes-content-tree"\] Alt text: Shows the component and its panes listed in the content tree.
 
-2.  Select the Resizable Panes component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Resizable Panes label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The preset selection panel appears in the pane on the right.
 
-    \[Omitted image "resizable-panes-presets.png"\] Alt text: Shows the list of presets in UI Builder for the Resizable Panes component
+    \[Omitted image "image.resizable-panes-presets"\] Alt text: Shows the list of presets in UI Builder for the component
 
 3.  Select either **None** to configure the component properties manually, or select one of the available presets to use pre-configured properties and events for the component.
 
     When you select the first preset on a page, a configuration panel appears with instructions for configuring the required controller for that preset. For more information, see [Select a preset for a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md)
 
-    \[Omitted image "resizable-panes-preset-config.png"\] Alt text: Shows the configuration panel for connecting the preset to it required controller
+    \[Omitted image "image.resizable-panes-preset-config"\] Alt text: Shows the configuration panel for connecting the preset to it required controller
 
 4.  Supply the data that connects a preset to its controller and select **Use**.
 
@@ -59,7 +57,7 @@ Role required: admin or ui\_builder\_admin
 
 ## Resizable Panes component properties
 
-Properties in the Resizable Panes component have preset configuration values. You can accept these values or override them manually.
+Properties in the  component have preset configuration values. You can accept these values or override them manually.
 
 Presets are designed to suit a specific use case. However, you can override a property that has a preset value with a custom configuration, if you find it necessary for your design. For details on overriding and resetting presets, see [Override a preset for a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
 
@@ -512,17 +510,17 @@ To configure properties manually, enter either static or dynamic input. Enter dy
 
 If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
 
-The Events tab shows the events used by the Resizable Panes component. Events with presets are marked with the **Preset** badge. To show events that don't have preset configurations, select **+ Add event mapping**. If the component has only one event, and that event doesn't have a preset, the event is displayed, ready for configuration.
+The Events tab shows the events used by the  component. Events with presets are marked with the **Preset** badge. To show events that don't have preset configurations, select **+ Add event mapping**. If the component has only one event, and that event doesn't have a preset, the event is displayed, ready for configuration.
 
-\[Omitted image "resizable-panes-event-handler.png"\] Alt text: Shows the events available with Resizable Panes. No preset events are included
+\[Omitted image "image.resizable-panes-event-handler"\] Alt text: Shows the events available with . No preset events are included
 
 ### Event handlers
 
-Event handlers work with data resources to link the Resizable Panes actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 For instruction on how to add and delete event handlers with presets and how to disable an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md) and [Disable preset event mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/disable-preset-event-mappings.md).
 
-\[Omitted image "resizable-panes-mapped-events.png"\] Alt text: Shows the events for Resizable Panes that have event handlers defined
+\[Omitted image "image.resizable-panes-mapped-events"\] Alt text: Shows the events for that have event handlers defined
 
 ### Preset events
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [configuring fso agentic workflows, configuring fso ai agents]
 breadcrumb: [Enable AI capabilities, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure agentic workflows in Financial Services Operations
@@ -74,7 +76,7 @@ You can choose which service provider to use for AI agents and agentic workflows
 **Related topics**  
 
 
-[Help resolve friendly fraud disputes agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/friendly-fraud-agentic-ai-workflow.md)
+[Help resolve friendly fraud disputes agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/friendly-fraud-agentic-ai-workflow.md)
 
 [Detect friendly fraud](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/resolve-friendly-fraud.md)
 

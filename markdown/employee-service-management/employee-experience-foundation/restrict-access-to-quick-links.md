@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a quick link, Quick links, Setup Employee Center browse experience features, Configuring Employee Center, Employee Center, Employee Center \(Pro\), Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Restrict access to a quick link
@@ -32,15 +34,15 @@ Role required: sp\_admin, taxonomy\_manager or taxonomy\_admin and user\_criteri
 
 3.  Click the **Available For** tab.
 
-<table id="choicetable_ght_h1l_mqb"><thead><tr><th align="left" id="d388995e100">
+<table id="choicetable_ght_h1l_mqb"><thead><tr><th align="left" id="d396378e102">
 
 To
 
-</th><th align="left" id="d388995e103">
+</th><th align="left" id="d396378e105">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d388995e109">
+</th></tr></thead><tbody><tr><td id="d396378e111">
 
 **Add a new user criteria**
 
@@ -51,7 +53,7 @@ Do this
 3.  Click **Submit**.
 
 
-</td></tr><tr><td id="d388995e143">
+</td></tr><tr><td id="d396378e145">
 
 **Edit an existing user criteria**
 

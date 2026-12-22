@@ -7,10 +7,13 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-10-24"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
 keywords: [Create, Virtual agent, custom control definition, Conversational Interfaces]
 breadcrumb: [Use custom controls, Other Virtual Agent features, Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a custom control definition
@@ -33,7 +36,7 @@ For a given custom control, create a separate control definition for each channe
 
 2.  Select **New**.
 
-3.  On the form, fill in the fields.
+3.  In the form, fill in the fields.
 
 <table id="table_yfl_rhc_bpb"><thead><tr><th>
 
@@ -76,7 +79,7 @@ Domain in which this control is used.
 
 6.  In the Custom Control Definitions related list, select **New**.
 
-7.  On the form, fill in the fields.
+7.  In the form, fill in the fields.
 
 <table id="table_p2p_shq_cmb"><thead><tr><th>
 

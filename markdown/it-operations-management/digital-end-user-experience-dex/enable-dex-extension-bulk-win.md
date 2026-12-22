@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [deploy browser extension windows, microsoft intune extension, bulk extension windows, force installed extension, settings catalog]
 breadcrumb: [Deploying DEX to employees, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable the DEX browser extension on multiple Windows devices
@@ -51,7 +53,7 @@ Your organization might have a different method to accomplish this task.
 
 8.  For each browser, enter the extension ID and the update URL.
 
-    For example, for the Google browser extension it’s `egjklpkeefoaknigleepliepdbonpbehchttp://clients2.google.com/service/update2/crx%22`.
+    For example, for the Google browser extension it’s `egjklpkeefoaknigleepliepdbonpbec;https://clients2.google.com/service/update2/crx`.
 
 9.  Select **Next**.
 

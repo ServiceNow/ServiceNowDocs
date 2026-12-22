@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Risk appetite setup, Configure, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Change a risk appetite status
@@ -29,6 +31,8 @@ The risk appetite statuses that are shipped by default are as follows:
 -   **Outside appetite**
 -   **Outside tolerance**
 -   **Within appetite**
+
+A status is computed for the qualitative and quantitative risk values. Each is compared with the risk appetite and, for a two-point scale, the risk tolerance. The overall status is the most severe of the two: Outside tolerance, then Outside appetite, then Within appetite.
 
 **Note:** A risk appetite status can't be deleted but can be retired or created. When you create a risk appetite status, customization of the application is required to enable it for status computation.
 

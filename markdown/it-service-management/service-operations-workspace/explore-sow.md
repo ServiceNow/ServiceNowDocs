@@ -8,8 +8,10 @@ product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 6
 breadcrumb: [Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring Service Operations Workspace for ITSM
@@ -126,7 +128,7 @@ You can navigate through the Service Operations Workspace to get an overview of 
 -   **[Service Operations Workspace for ITSM landing page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/sow-ui-landing-page.md)**  
 An agent can get quick visibility into the work assigned, view announcements, and view upcoming tasks.
 -   **[Exploring Recommended Actions for ITSM in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/exploring-recommended-actions-for-itsm-in-service-operations-workspace.md)**  
-Recommended Actions for ITSM lets you set up and apply real-time actionable recommendations for speeding up the triaging process. You can resolve issues quickly across various records in the Service Operations Workspace, including incidents, incident tasks, problems, problem tasks, change requests, change tasks, interactions, and requests.
+Recommended Actions for ITSM provides real-time recommendations that speed up triage for incidents, problems, change requests, and requests in Service Operations Workspace.
 -   **[Exploring On-call Scheduling in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/on-call-scheduling-in-service-operations-workspace.md)**  
 On-Call Scheduling helps make dedicated support team members available to resolve issues as they arise. You can set up on-call schedules, roster rotations, and escalation policies, escalate notifications for a group, and determine the current contact for an escalation.
 

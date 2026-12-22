@@ -9,7 +9,9 @@ classification: financial-services-payment-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Investigate an inquiry case, Managing payment inquiries, Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Investigate an inquiry case, Managing payment inquiries, Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a claim for a payment inquiry case

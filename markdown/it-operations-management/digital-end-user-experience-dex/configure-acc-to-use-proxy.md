@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [configure acc proxy, acc proxy settings, proxy traffic, route acc through proxy, agent client collector proxy, proxy authentication]
 breadcrumb: [DEX advanced configuration, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure ACC to use a proxy for all traffic
@@ -40,15 +42,15 @@ Proxy setup is needed in the following use cases:
 
 1.  Run diagnostics to verify that the endpoint can reach ServiceNow before making changes.
 
-<table id="choicetable_onx_ylc_1fc"><thead><tr><th align="left" id="d629338e136">
+<table id="choicetable_onx_ylc_1fc"><thead><tr><th align="left" id="d649571e138">
 
 Option
 
-</th><th align="left" id="d629338e139">
+</th><th align="left" id="d649571e141">
 
 Command
 
-</th></tr></thead><tbody><tr><td id="d629338e145">
+</th></tr></thead><tbody><tr><td id="d649571e147">
 
 **Windows**
 
@@ -56,7 +58,7 @@ Command
 
 PowerShell: `.\servicenow-net-check.ps1`
 
-</td></tr><tr><td id="d629338e157">
+</td></tr><tr><td id="d649571e159">
 
 **macOS**
 

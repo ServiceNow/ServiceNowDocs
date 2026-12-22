@@ -8,8 +8,10 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Software Asset Management publisher pack for IBM, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # IBM License Metric Tool \(ILMT\) and BigFix Inventory integrations
@@ -26,6 +28,8 @@ You can use version 2 of the IBM License Metric Tool \(ILMT\) and BigFix Invento
 You can use version 1 of the IBM License Metric Tool \(ILMT\) and BigFix Inventory integration APIs to create a connection between your IBM servers and the ServiceNow AI Platform.
 -   **[Setting up an IBM License Metric Tool \(ILMT\) or BigFix Inventory integration using HTTPS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setting-up-ibm-ilmt.md)**  
 You can set up an IBM License Metric Tool \(ILMT\) or BigFix Inventory integration for IBM compliance reporting.
+-   **[Migrate from v1 to v2 APIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/migrateILMTV1ToV2.md)**  
+Update your IBM License Metric Tool \(ILMT\) or BigFix Inventory connection from version 1 to version 2 APIs so that IBM license data continues to import into Software Asset Management.
 -   **[Create a connection to ILMT or BigFix Inventory](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/set-up-ibm-platform.md)**  
 If you're using an HTTP connection or you've finished the initial configuration for HTTPS, establish a connection between your IBM server and the ServiceNow AI Platform.
 -   **[Validate your ILMT connection health](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/validate-ilmt-connection-health.md)**  

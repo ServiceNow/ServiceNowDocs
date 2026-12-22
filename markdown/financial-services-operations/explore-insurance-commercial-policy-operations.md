@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Commercial Lines Servicing, Property and Casualty Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Insurance servicing, Insurance, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Commercial Lines Servicing
@@ -88,5 +90,4 @@ Processors in the middle or back office of financial institutions who work with 
 -   Insurance underwriters
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Commercial Lines Servicing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-ins-commercial-policy-ops-landing-page.md)
-
+</table>

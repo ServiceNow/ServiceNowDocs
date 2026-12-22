@@ -8,6 +8,10 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Data Management, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Data Management roles
@@ -18,7 +22,7 @@ To learn more about managing subscriptions, see [Managing per-user subscriptions
 
 **Parent Topic:**[Data Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/data-management-reference.md)
 
-## Data Management tools admin \[data\_mgt\_tools\_admin\]
+## Data Management tools admin \[data\_mgmt\_tools\_admin\]
 
 The data\_mgmt\_tools\_admin role is a granular admin role designed to provide more targeted permissions for data management tasks, reducing the need to grant full admin access.
 

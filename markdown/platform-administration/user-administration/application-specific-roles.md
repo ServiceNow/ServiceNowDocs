@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Base system roles, Managing roles, User administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Application specific roles
@@ -482,7 +484,7 @@ Event Management
 
 </td><td>
 
-[Components installed with Event Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/r_InstalledWithEventManagement.md)
+
 
 </td></tr><tr><td>
 
@@ -530,7 +532,7 @@ Automation Center
 
 </td><td>
 
-[Components installed with Automation Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/components-installed-with-automation-center.md)
+
 
 </td></tr><tr><td>
 
@@ -734,7 +736,7 @@ Process Mining
 
 </td><td>
 
-[Components installed with Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/components-installed.md)
+[Components installed with Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/components-installed.md)
 
 </td></tr><tr><td>
 
@@ -782,7 +784,7 @@ Change Management
 
 </td><td>
 
-[Components installed with ITSM Roles - Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/installed-with-cm-itsm-roles.md)
+[Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/installed-with-cm-itsm-roles.md)
 
 </td></tr><tr><td>
 
@@ -1106,7 +1108,7 @@ Workforce Optimization
 
 </td><td>
 
-[Components installed with Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/components-installed.md)
+[Components installed with Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/components-installed.md)
 
 </td></tr><tr><td>
 

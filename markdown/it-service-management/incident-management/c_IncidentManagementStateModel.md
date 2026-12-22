@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Incident life cycle
@@ -61,7 +63,7 @@ The responsibility for the incident shifts temporarily to another entity to prov
 
 If the **On hold reason** is **Awaiting Caller**, the **Additional comments** field becomes required.
 
-**Note:** If the caller updates the incident, the **On hold reason** field is cleared and the state of the incident is changed to **In Progress**. An email notification is sent to the user whose name is mentioned in the **Assigned to** field and to the users in the **Watch list**. An incident can be placed in the **On Hold** state one or more times before being closed.
+**Note:** If the caller updates the incident, the **On hold reason** field is hidden and the state of the incident is changed to from **On Hold** to **In Progress**. An email notification is sent to the user whose name is mentioned in the **Assigned to** field and to the users in the **Watch list**. An incident can be placed in the **On Hold** state multiple times before it is closed.
 
 </td></tr><tr><td>
 

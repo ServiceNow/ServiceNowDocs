@@ -1,37 +1,39 @@
 ---
 title: Use case: Configuration line item to quote line flow
-description: By making a few adjustments to a flow template includes with the CPQ Extension package version 1.8 or later, you can parse the extended information from a configuration and map it to custom fields without using a QCP script.
+description: Adjust the flow template included with CPQ Extension package version 1.8 or later to parse extended configuration information and map it to custom fields without a QCP script.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/use-case-configuration-line-item-to-quote-line-flow.html
 release: brazil
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Use cases, Using ServiceNow CPQ, ServiceNow CPQ Configurator, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+breadcrumb: [Use cases, Using ServiceNow CPQ, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use case: Configuration line item to quote line flow
 
-By making a few adjustments to a flow template includes with the CPQ Extension package version 1.8 or later, you can parse the extended information from a configuration and map it to custom fields without using a QCP script.
+Adjust the flow template included with CPQ Extension package version 1.8 or later to parse extended configuration information and map it to custom fields without a QCP script.
 
-**Note:** This article applies to the ServiceNow CPQ Extension for Salesforce CPQ package version 1.8 or later. If your ServiceNow CPQ CPQ package is version 1.7 or earlier, see [Integrate configuration data with Quote Calculator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/integrate_config_data_from_productlist_extended_to_salesforce_quote_and_quote_lines_using_quote_calculator_pluginqcp.md).
+**Note:** This article applies to the ServiceNow CPQ Extension for Salesforce CPQ package version 1.8 or later. If your ServiceNow CPQ CPQ package is version 1.7 or earlier, see [ServiceNow CPQ integration with Salesforce B2B Commerce](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/logik_io_integration_with_salesforce_b2b_commerce.md).
 
-By default, if you add any extended info to a line item \(using ProductList.extended\), it will be added as a JSON to the corresponding configuration line item object created as the following:
+By default, extended info added to a line item using `ProductList.extended` is stored as JSON in the corresponding configuration line item object:
 
 \[Omitted image "cpq-config-to-quote-line-flow-1.png"\] Alt text: configuration line item objects
 
-Before this flow was created, the only way to parse the individual keys and map them to custom fields on the configuration line items or their corresponding Quote Lines was to write a QCP script to do so. This guide will show you how to achieve the same result by making a few adjustments to a flow template included with our CPQ Extension package starting versions 1.8 or later.
+Without this flow, parsing individual keys and mapping them to custom fields on configuration line items or their corresponding Quote Lines required a QCP script. You can achieve the same result by adjusting a flow template included with the CPQ Extension package version 1.8 or later.
 
-Letʼs take the case of the first custom field in the screenshot above. A product is added using an advanced product rule and the freight information is entered as extended info, for this example we will be using SG\_Freight so adjust as necessary for your extended info name:
+The following example uses the first custom field in the preceding screenshot. A product is added using an advanced product rule, and the freight information is entered as extended info. This example uses `SG_Freight` — adjust as necessary for your extended info name:
 
 ```
 ProductList.extended = {};
 ProductList.extended.SG_Freight = cfg.sRFreight;  
 ```
 
-You must create a `SG_Freight_c` field on the configuration line item and Quote Line objects \(if you just enter “SG\_Freight,” SFDC will automatically add the \_c\). It is recommended to do so with the Schema Builder since itʼs much faster. If you do choose to add them through the Object Manager, make sure to check the Field Accessibility settings for the created fields so that the flows are able to modify them. Be sure to set the field-level security on the custom field to be visible for any profile that will be using them.
+Create a `SG_Freight_c` field on the configuration line item and Quote Line objects \(if you enter "SG\_Freight," SFDC automatically adds the \_c\). Use the Schema Builder for speed. If you add the fields through the Object Manager, check the Field Accessibility settings for the created fields so that the flows can modify them. Set the field-level security on the custom field to be visible for any profile that uses them.
 
-Next, in SFDC, go to Setup &gt; Process Automation &gt; Flows. Look for the “Configuration Line Item to Quote Line” flow and click it. It should look like this:
+Next, in SFDC, go to Setup &gt; Process Automation &gt; Flows. Look for the "Configuration Line Item to Quote Line" flow and click it. It should look like this:
 
 \[Omitted image "cpq-config-to-quote-line-flow-2.png"\] Alt text: Workflow
 
@@ -47,7 +49,7 @@ If the data is entered correctly, you should see the value for the created field
 
 \[Omitted image "cpq-config-to-quote-line-flow-5.png"\] Alt text: Set filter conditions
 
-Save the flow and activate. Itʼs recommended to save the flow as a a new flow instead of as a new version, so that youʼll always have the original template to go back to if needed.
+Save the flow and activate. Save the flow as a new flow instead of as a new version to retain the original template.
 
 Add your fields to the configuration line item and quote line layouts in order to see these values where they belong:
 

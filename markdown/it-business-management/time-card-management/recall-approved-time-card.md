@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Time cards, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Recall a processed time card
@@ -28,19 +30,19 @@ The recall option is available only if the **Allow recall** option is selected o
 
 1.  Navigate to **All** &gt; **Time Sheets** &gt; **Time Sheet Portal**.
 
-2.  Click the **My Time Sheet** list and select a user under **My Resources**.
+2.  Select the **My Time Sheet** list and select a user under **My Resources**.
 
 3.  Navigate through the **Calendar** widget to select the time sheet.
 
     The time sheet must be within the recall period specified in the time sheet policy.
 
-4.  To recall a time card, click the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text: More actions icon\) and select **Recall**.
+4.  To recall a time card, select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text: More actions icon\) and select **Recall**.
 
     If the cost type for a cost plan is updated before recalling a time card, the expense line of the recalled time card will have the new expense type. For example:
 
     1.  A Time card is processed with Cost Plan=Labor Opex, an expense line is generated for $500 with Expense type=Labor Opex.
     2.  If the cost type of cost plan is updated to Cost type=Labor Capex.
-    3.  If a time card is recalled, the recalled expense linewill have Expense type=Labor Capex.
+    3.  If a time card is recalled, the recalled expense line will have Expense type=Labor Capex.
 
 ## Result
 

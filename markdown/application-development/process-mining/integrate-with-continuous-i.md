@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Integration, Activate, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Integration with Continual Improvement Management
@@ -53,15 +59,15 @@ Activate the Continual Improvement Management plugin \(com.sn\_cim\) and the Pro
 
 1.  Navigate to the **Process Mining** workbench in any one of the following ways.
 
-<table id="choicetable_ywf_lnh_nlb"><thead><tr><th align="left" id="d172290e227">
+<table id="choicetable_ywf_lnh_nlb"><thead><tr><th align="left" id="d147364e231">
 
 From where
 
-</th><th align="left" id="d172290e230">
+</th><th align="left" id="d147364e234">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d172290e236">
+</th></tr></thead><tbody><tr><td id="d147364e240">
 
 **Continual Improvement Workbench**
 
@@ -73,7 +79,7 @@ Steps
 
 **Note:** For more information, refer to [Create a project or template using Project Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining/define-workflow-model.md).
 
-</td></tr><tr><td id="d172290e287">
+</td></tr><tr><td id="d147364e291">
 
 **Improvement Initiative**
 

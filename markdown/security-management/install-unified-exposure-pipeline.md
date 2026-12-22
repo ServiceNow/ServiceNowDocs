@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-11-03"
 reading_time_minutes: 1
 breadcrumb: [Install Unified Security Exposure Management, Installing Unified Security Exposure Management applications, Implement, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install Unified Exposure Pipeline

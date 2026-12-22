@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Customer Contracts and Entitlements, Customer management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a sold product or install base item to a customer contract
@@ -32,15 +34,15 @@ A sold product or an install base item can be added to a Customer Contracts and 
 
 1.  Navigate to the ServiceNow AI Platform interface or the CRM Workspace.
 
-<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d179266e90">
+<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d185134e92">
 
 Interface
 
-</th><th align="left" id="d179266e93">
+</th><th align="left" id="d185134e95">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d179266e99">
+</th></tr></thead><tbody><tr><td id="d185134e101">
 
 **ServiceNow AI Platform interface**
 
@@ -48,7 +50,7 @@ Action
 
 Navigate to **All** &gt; **Customer Service** &gt; **Contracts and Entitlements**.
 
-</td></tr><tr><td id="d179266e122">
+</td></tr><tr><td id="d185134e124">
 
 **CRM Workspace**
 
@@ -61,15 +63,15 @@ Navigate to **All** &gt; **Customer Service** &gt; **Contracts and Entitlements*
 </td></tr></tbody>
 </table>2.  Add the sold product or install base item covered to customer contracts, contract lines, or entitlements.
 
-<table id="choicetable_zqd_tnc_pzb1"><thead><tr><th align="left" id="d179266e173">
+<table id="choicetable_zqd_tnc_pzb1"><thead><tr><th align="left" id="d185134e175">
 
 Add to
 
-</th><th align="left" id="d179266e176">
+</th><th align="left" id="d185134e178">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d179266e182">
+</th></tr></thead><tbody><tr><td id="d185134e184">
 
 **Customer Contracts**
 
@@ -83,7 +85,7 @@ Procedure
 3.  From the Products Covered or Install Base Items Covered related list, select **New**.
 
 
-</td></tr><tr><td id="d179266e223">
+</td></tr><tr><td id="d185134e225">
 
 **Customer Contract Lines**
 
@@ -98,7 +100,7 @@ Procedure
 4.  From the Sold Product Covered or Install Base Items Covered related list, select **New**.
  **Note:** When a sold product or an install base item covered is added to a contract line, it is not added to the related entitlements.
 
-</td></tr><tr><td id="d179266e270">
+</td></tr><tr><td id="d185134e272">
 
 **Entitlements**
 

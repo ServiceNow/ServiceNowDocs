@@ -1,18 +1,20 @@
 ---
 title: Manage architectural artifacts of a business process
-description: You can create new, add, or remove the artifacts that are associated with a business process.
+description: You can create, add, or remove the artifacts that are associated with a business process.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/eaw-assoicate-artifact-bp.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Manage business processes, Using business architecture, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Manage business processes, Using business architecture, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage architectural artifacts of a business process
 
-You can create new, add, or remove the artifacts that are associated with a business process.
+You can create, add, or remove the artifacts that are associated with a business process.
 
 ## Before you begin
 
@@ -30,7 +32,7 @@ Role required: sn\_apm.apm\_user
 
 5.  Select the name of a business process to view the associated artifacts.
 
-6.  Select the **Architectural Artifacts** tab.
+6.  Select the tab.
 
     A list of artifacts associated with the business process is displayed.
 

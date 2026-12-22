@@ -9,6 +9,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 1
 keywords: [Otto panel, Customer Success Management, conversational interface]
 breadcrumb: [Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Request ServiceNow Otto capabilities for Customer Success Management

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2023-02-02"
 reading_time_minutes: 3
 breadcrumb: [Legacy: Change Management Platform Analytics Solutions, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Legacy: Change Premium dashboard

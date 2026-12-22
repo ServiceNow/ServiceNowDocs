@@ -71,6 +71,14 @@ Output:
 50.59.164.97
 ```
 
+To check whether a call comes from a public or reserved IP address, pass the client IP to the IPAddress methods. isPublic\(\) returns true for a public address. isReserved\(\) returns true for a reserved address.
+
+```
+var ip = gs.getSession().getClientIP().toString();
+gs.info("Is public: " + new SNC.IPAddress(ip).isPublic());
+gs.info("Is reserved: " + new SNC.IPAddress(ip).isReserved());
+```
+
 ## Scoped GlideSession - getCurrentApplicationId\(\)
 
 Returns the application currently selected in the application picker.

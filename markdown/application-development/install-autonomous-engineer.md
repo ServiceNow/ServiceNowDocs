@@ -5,11 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/install-autonomous-engineer.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-09"
-reading_time_minutes: 1
+last_updated: "2026-11-23"
+reading_time_minutes: 2
 keywords: [Autonomous Engineer, install, setup, ServiceNow Studio, Build Agent, agent packs]
 audience: programmer
 breadcrumb: [Configure, Autonomous Engineer, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: AI-assisted application development
 ---
 
 # Install Autonomous Engineer
@@ -28,6 +29,8 @@ Role required: admin
 
 ## About this task
 
+The Autonomous Engineer skills and the Build Agent and Build Agent Preprocessor skills are turned off by default when you install Autonomous Engineer. An admin must turn on the skills in AI Admin Hub before anyone can use Autonomous Engineer. Autonomous Engineer doesn't run while any of its three skills is off, and it displays a message that directs you to turn them on. If the skills are on before you upgrade to the Brazil Patch 4 release, they stay on after the upgrade.
+
 For instructions on installing ServiceNow products from the ServiceNow Store, see [Install an application or plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/installing-applications-in-application-manager.md).
 
 ## Procedure
@@ -42,15 +45,21 @@ For instructions on installing ServiceNow products from the ServiceNow Store, se
 
     Autonomous Engineer and Build Agent are installed on your instance.
 
-5.  Enable the Autonomous Engineer skills:
+5.  Turn on the Autonomous Engineer skills and the Build Agent skills:
 
-    1.  Navigate to **All** &gt; **AI Admin Hub****Skills**.
+    1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Skills**.
 
-    2.  Select the **Creator** tab.
+    2.  Select the workflow that contains the skills.
 
-    3.  Locate Autonomous Engineer prompt, Autonomous Engineer work item creation, and Autonomous Engineer work item execution in the skills list and select **Turn on** for each of them.
+    3.  Locate the Autonomous Engineer prompt, Autonomous Engineer work item creation, and Autonomous Engineer work item execution skills, as well as the Build Agent and Build Agent Preprocessor skills.
 
-    The skills are enabled for all admin users.
+    4.  On the feature card for each skill, select **View details**, and then select **Activate Skill**.
+
+    5.  Define access by adding the required user roles, choose where to display the skill, and then select **Activate**.
+
+        For more information, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md).
+
+    The skills are active.
 
 
 ## What to do next

@@ -11,6 +11,8 @@ last_updated: "2026-10-01"
 reading_time_minutes: 1
 keywords: [automatic mitigation, known error, automatic fix]
 breadcrumb: [Reference, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Automatic mitigations for known errors
@@ -99,6 +101,8 @@ The issue stays open.
 
 </td></tr></tbody>
 </table>Every fix is recorded in the work notes of the related issue. For details on when fixes run, see [Automatic mitigation for connection issues](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/se-auto-mitigation.md).
+
+**Parent Topic:**[Service Exchange reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-reference.md)
 
 **Related topics**  
 

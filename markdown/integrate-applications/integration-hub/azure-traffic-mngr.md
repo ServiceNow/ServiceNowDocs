@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Microsoft Azure Traffic Manager Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Azure Traffic Manager spoke v2.0.0 is the latest version. For version history of the spoke, see [Microsoft Azure Traffic Manager spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-azure-traffic-manager.html).
+Azure Traffic Manager spoke v2.0.1 is the latest version. For version history of the spoke, see [Microsoft Azure Traffic Manager spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-azure-traffic-manager.html).
 
 ## Supported versions
 
@@ -44,8 +46,7 @@ If you’re having trouble installing the app, confirm that these dependent plug
 -   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
 -   Complex Object \(com.glide.cobject\)
 -   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
--   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
--   Azure Resource Management spoke \(sn\_azure\_rm\_spoke\) v 2.0.0 is installed and a connection alias is created on your instance.
+-   Microsoft Azure Resource Management spoke \(sn\_azure\_rm\_spoke\) v 2.0.0 is installed and a connection alias is created on your instance.
 
 **Note:** Some of these plugins are licensable features and require appropriate licenses, if used outside the spoke implementation. For more information on the licenses, contact your account manager.
 

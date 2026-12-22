@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure EA Workspace using the Setup page, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure information data domains
@@ -15,11 +17,6 @@ breadcrumb: [Configure EA Workspace using the Setup page, Configuring Enterprise
 A data domain is a structured grouping of information objects that are categorized to support business applications and processes. The data domain helps define how business application data is captured and describes how the data is exchanged between applications and databases.
 
 You can add a new information data domain or edit an existing one.
-
--   **[Add or edit an information data domain](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-add-edit-info-data-domain.md)**  
-Create or edit an information data domain to logically group related information objects and govern how information is organized and linked to underlying data sources across business applications.
-
-**Parent Topic:**[Configure EA Workspace using the Setup page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-config-eaw-using-setup-page.md)
 
 **Related topics**  
 

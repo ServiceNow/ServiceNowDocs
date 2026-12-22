@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AI agents, agentic AI]
 breadcrumb: [ServiceNow Otto for Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using agentic workflows

@@ -8,8 +8,10 @@ product: Workflow Studio
 classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Creating and managing Playbooks, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+reading_time_minutes: 3
+breadcrumb: [Create playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Test a playbook
@@ -18,14 +20,16 @@ Verify that your playbook works as expected by running the playbook with test tr
 
 ## Before you begin
 
--   [Create a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-process-definition.md)
--   Role required: the admin, playbook.admin, or pd\_operator roles grant users access to test playbooks and to view process execution records.
+-   [Create a playbook manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-process-definition.md)
+-   Role required: the admin, playbook.admin, or pd\_operator roles grant users access to test playbooks and to view process execution records. You must also have write access to the playbook you're testing.
 -   The Playbook Experience plugin is required to preview a playbook in runtime.
 -   Plugin required: the Playbook Experience \(sn\_playbook\_exp\) plugin grants users access to test playbooks and to preview playbooks in runtime. Users need a role to view process execution records.
 
 ## About this task
 
-Testing a playbook bypasses the normal playbook trigger to run it with the sample data you provide. Every test you run creates or changes records on your instance. To avoid unwanted record changes, test playbooks on a non-production instance that contains relevant demonstration data.
+Testing a playbook bypasses the normal playbook trigger to run it with the sample data you provide. The test runs only against records that you can read. It also respects domain separation.
+
+Every test you run creates or changes records on your instance. To avoid unwanted record changes, test playbooks on a non-production instance that contains relevant demonstration data.
 
 ## Procedure
 
@@ -98,5 +102,5 @@ Testing a playbook bypasses the normal playbook trigger to run it with the sampl
 
 Publish your playbook to a production instance and activate it.
 
-**Parent Topic:**[Creating and managing Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/creating-managing-playbooks.md)
+**Parent Topic:**[Creating playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/creating-playbooks.md)
 

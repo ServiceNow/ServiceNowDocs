@@ -1,34 +1,32 @@
 ---
-title: Configure templates for a contract requests
-description: Create contract templates to easily generate Microsoft Word contract documents based on request types in Contract Management Pro.
+title: Contract templates
+description: Contract templates let you generate Microsoft Word contract documents based on own-paper templates in Contract Management Pro.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/employee-service-management/contract-management-pro/cncore-document-templates.html
 release: brazil
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: concept
-last_updated: "2026-10-29"
-reading_time_minutes: 2
-keywords: [Own paper contract template, Contract template, Word document templates, Generate contract, Content controls, Signature tag, Contracts metadata, Configure metadata]
+last_updated: "2026-12-07"
+reading_time_minutes: 1
+keywords: [Own paper contract template, Contract template, Word document templates, Generate contract, Content controls, Signature tag, Contracts metadata, Configure metadata, setup method, Word add-in]
 breadcrumb: [Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
-# Configure templates for a contract requests
+# Contract templates
 
-Create contract templates to easily generate Microsoft Word contract documents based on request types in Contract Management Pro.
+Contract templates let you generate Microsoft Word contract documents based on own-paper templates in Contract Management Pro.
 
-The contract template in Contract Management Pro takes a Microsoft Word document that contains content controls as an input. The content marked by the content controls are parsed and used to create clauses and clause variations.
+## Setup methods
 
-You can set up a contract template in more than one way. Choose the method that fits your setup:
+You can set up a contract template in one of three ways. You can use different methods for different templates in the same instance.
 
--   Manual content controls: Add content controls in Microsoft Word on Windows, then create the template in the platform. See [Create contract template by manually adding content controls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-setup-ct-manual.md).
--   Word add-in: Create the template in the platform, then add content controls with the Microsoft Word add-in for ServiceNow Contracts. See [Create contract template using Word add-in](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-setup-ct-add-in.md).
-
-Use one method for each contract template. You can use different methods for different templates in the same instance.
-
-**Note:**
-
-The manual method enables you to add content controls only on Windows systems. The Microsoft Word add-in works on both macOS and Windows systems.
+|Method|Where you start|Word platforms|AI help|
+|------|---------------|--------------|-------|
+|[Create contract template by manually adding content controls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-setup-ct-manual.md)|Platform: Contract Templates|Windows|None|
+|[Create contract template using Word add-in](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-setup-ct-add-in.md)|Platform form, then the Microsoft Word add-in|Windows and macOS|None|
 
 -   **[Create contract template using Word add-in](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-setup-ct-add-in.md)**  
 Create a contract template in the platform, then use the Microsoft Word add-in for Contracts to add content controls to the document and upload it. This method works in Word on Windows and Mac.

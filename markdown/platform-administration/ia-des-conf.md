@@ -1,18 +1,20 @@
 ---
 title: General guidelines
-description: Practice the following general guidelines for an enhanced ServiceNow Otto for Setup experience.
+description: Practice the following general guidelines for an enhanced Setup Agent experience.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/ia-des-conf.html
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Reference, ServiceNow Otto for Setup, Get started, ServiceNow AI Platform]
+breadcrumb: [Reference, Setup Agent, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # General guidelines
 
-Practice the following general guidelines for an enhanced ServiceNow Otto for Setup experience.
+Practice the following general guidelines for an enhanced Setup Agent experience.
 
 ## Instance specific configurations
 
@@ -107,5 +109,5 @@ Shows the local update of the update set version available on the production ins
 Select this option to view the update made to the current update set version on the production instance.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[ServiceNow Otto for Setup references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-reference.md)
+</table>**Parent Topic:**[Setup Agent references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-reference.md)
 

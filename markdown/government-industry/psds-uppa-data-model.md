@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-10-02"
 reading_time_minutes: 1
 breadcrumb: [Data Model, Reference, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Urban Planning &amp; Permitting Administration Data Model

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage team backlog, Use, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create stories for work items in EAP
@@ -38,15 +40,15 @@ This task details the procedure of creating stories for work items such as Epic,
 
 5.  From the work item details page, create stories manually or with Now Assist.
 
-<table id="choicetable_bq5_qnc_tcc"><thead><tr><th align="left" id="d203771e133">
+<table id="choicetable_bq5_qnc_tcc"><thead><tr><th align="left" id="d208695e135">
 
 Choice
 
-</th><th align="left" id="d203771e136">
+</th><th align="left" id="d208695e138">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d203771e142">
+</th></tr></thead><tbody><tr><td id="d208695e144">
 
 **Creating manually**
 
@@ -59,7 +61,7 @@ Action
 
 The full details page of the created story is displayed.
 
-</td></tr><tr><td id="d203771e174">
+</td></tr><tr><td id="d208695e176">
 
 **Using Now Assist**
 

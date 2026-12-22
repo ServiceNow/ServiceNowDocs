@@ -1,16 +1,16 @@
 ---
-title: Accessibility information for all Brazil features and products
+title: Accessibility information
 description: Cumulative release notes summary on accessibility information for Brazil features and products. Some products have specific accessibility information or exceptions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-accessibility.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 6
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 7
+breadcrumb: [Release summaries]
 ---
 
-# Accessibility information for all Brazil features and products
+# Accessibility information
 
 Cumulative release notes summary on accessibility information for Brazil features and products. Some products have specific accessibility information or exceptions.
 
@@ -261,5 +261,5 @@ Super Intelligence Control Tower
     -   AI asset security score details, AI agent containment, and configuration pages on the Security tab are fully navigable by keyboard and compatible with screen readers.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

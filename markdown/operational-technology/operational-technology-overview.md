@@ -7,6 +7,8 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Operational Technology
@@ -98,7 +100,7 @@ See the [solution brief](https://www.servicenow.com/content/dam/servicenow-asset
 
     Allows you to set up and apply real-time actionable recommendations for speeding up the triaging process and resolving issues quickly across various records in the Industrial Workspace.
 
--   [AI Enhanced Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/ai-enhanced-ra-otsm-landing.md)
+-   [AI Enhanced Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/recommended-actions-for-otsm/exploring-ai-enhanced-ra-otsm.md)
 
     Accesses external sources related to an OT incident, and contextualizes how the document is relevant to the incident.
 
@@ -128,7 +130,7 @@ See the [solution brief](https://www.servicenow.com/content/dam/servicenow-asset
     -   [Configuring Operational Technology Knowledge Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-knowledge-management/configuring-operational-technology-knowledge-management.md)
     -   [Configuring Operational Technology Request Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-request-management/configuring-operational-technology-request-management.md)
     -   [Configuring Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/recommended-actions-for-otsm/configuring-recommended-actions-otsm.md)
-    -   [Configure AI Enhanced Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/configure-ai-enhanced-ra-otsm.md)
+    -   [Set up AI Enhanced Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/recommended-actions-for-otsm/set-up-ai-enhanced-ra-otsm.md)
     -   [Configuring the Employee Center for OT](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/configuring-ot-employee-portal.md)
     -   [Configuring the Industrial Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/configuring-industrial-workspace.md)
 -   For more information about how Operational Technology manages and uses Common Service Data Model tables, see [Operational Technology and CSDM tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/ot-use-case.md).

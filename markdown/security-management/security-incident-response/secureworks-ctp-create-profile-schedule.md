@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [Secureworks, scheduled retrieval, integration profile]
 breadcrumb: [Create a profile, Secureworks CTP Ticket Ingestion Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define schedule for the Secureworks CTP Ticket ingestion
@@ -30,15 +35,15 @@ You also choose how often you will poll for future tickets that match the ticket
 
 2.  Choose one to schedule how and when tickets are pulled from the Secureworks CTP portal.
 
-<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d492687e72">
+<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d511139e82">
 
 Option
 
-</th><th align="left" id="d492687e75">
+</th><th align="left" id="d511139e85">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d492687e81">
+</th></tr></thead><tbody><tr><td id="d511139e91">
 
 **Ongoing ticket ingestion selected**
 
@@ -46,7 +51,7 @@ Description
 
 Based on the default setting, the ServiceNow AI Platform instance pulls from the Secureworks CTP portal for new tickets every five minutes. Security incidents are created if tickets are found and incident generation filtering criteria are matched. To balance ticket ingestion against server load, and to pull the most current data, five minutes is the setting you may prefer. However, this value can be modified as needed.
 
-</td></tr><tr><td id="d492687e99">
+</td></tr><tr><td id="d511139e109">
 
 **-   Ongoing ticket ingestion selected
 -   Set initial ticket ingestion time

@@ -6,10 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/ae-usin
 release: brazil
 topic_type: concept
 last_updated: "2026-11-06"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [Autonomous Engineer, Build Agent, use, implementation plan, work items, plan dashboard, background agents, update set, ServiceNow Studio, requirements]
 audience: programmer
 breadcrumb: [Autonomous Engineer, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: AI-assisted application development
 ---
 
 # Using Autonomous Engineer
@@ -37,6 +38,8 @@ As work items reach a ready-for-review state, open each one to review the genera
 
 Work items that can't be resolved automatically through retry cycles appear in the plan dashboard and the chat panel for your review.
 
+By default, dependent work items wait for a parent work item to reach the completed state before they advance. To enable dependent work items to advance to the pending review state without waiting, see [Enable auto-advance for work item execution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/enable-auto-advance.md).
+
 For more information on using Test Agent, see [Test Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/test-agent-landing-page.md).
 
 ## Using the chat panel during a plan
@@ -51,6 +54,8 @@ Use Autonomous Engineer \(powered by Build Agent\) to generate a plan from your 
 Access all Autonomous Engineer plans from the **Plans** view in the Build Agent panel. The **Plans** view shows the plans you created and all plans available on the instance.
 -   **[Manage work items during execution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/manage-autonomous-engineer-work-items.md)**  
 Monitor Autonomous Engineer work items as they build. You can review generated artifacts and test results, resolve work items that require attention, and export the update set when all work items are complete.
+-   **[Edit a work item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/edit-autonomous-engineer-work-item.md)**  
+Correct or adjust the details of a work item in an Autonomous Engineer plan before the plan runs.
 -   **[View changes in the change log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ae-ccl-preview-tab.md)**  
 When Autonomous Engineer completes a turn, it updates the change log.
 -   **[Update sets and Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ae-update-sets.md)**  

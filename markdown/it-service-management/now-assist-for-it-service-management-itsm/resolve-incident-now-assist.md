@@ -8,9 +8,11 @@ product: Now Assist for IT Service Management \(ITSM\)
 classification: now-assist-for-it-service-management-itsm
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate the resolution notes for an incident by using ServiceNow Otto for IT Service Management \(ITSM\)
@@ -23,7 +25,7 @@ Role required: itil, sn\_service\_desk\_agent
 
 ## About this task
 
-The Generating resolution notes skill is turned on by default. The skill will be automatically available to appropriate role users for the application.When new customers install a ServiceNow Otto product, designated skills are turned on automatically. For existing users who upgrade, there will be no change to the skill activation. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 You can do these actions by using ServiceNow Otto icon:
 
@@ -117,15 +119,15 @@ If you want to check some details about the resolution notes, select the more in
 
 5.  In Core UI or Service Operations Workspace for ITSM, resolve the incident by changing its state.
 
-<table id="choicetable_uh4_l1f_xyb"><thead><tr><th align="left" id="d335666e405">
+<table id="choicetable_uh4_l1f_xyb"><thead><tr><th align="left" id="d190280e403">
 
 Interface
 
-</th><th align="left" id="d335666e408">
+</th><th align="left" id="d190280e406">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d335666e414">
+</th></tr></thead><tbody><tr><td id="d190280e412">
 
 **Core UI**
 
@@ -135,7 +137,7 @@ Procedure
 2.  Update the resolution code and select **Resolve**. The resolution summary is displayed in the **Resolution Information** tab on the Incident form.
 
 
-</td></tr><tr><td id="d335666e439">
+</td></tr><tr><td id="d190280e437">
 
 **Service Operations Workspace for ITSM**
 

@@ -1,6 +1,6 @@
 ---
 title: Reviewing AI risk posture
-description: Aggregated risk posture displays inherent risk, residual risk, and control effectiveness for AI assets.
+description: Aggregated risk posture displays inherent risk, residual risk, and control effectiveness for AI assets in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-airc-risk-posture.html
 release: brazil
@@ -9,15 +9,17 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [use]
 breadcrumb: [Reviewing AI governance posture and compliance status, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Reviewing AI risk posture
 
-Aggregated risk posture displays inherent risk, residual risk, and control effectiveness for AI assets.
+Aggregated risk posture displays inherent risk, residual risk, and control effectiveness for AI assets in Super Intelligence Control Tower.
 
 ## Overview of AI risk posture
 
-Risk posture views in Control Tower help you understand the level of risk associated with AI assets and how that risk changes when control effectiveness is considered.
+Risk posture views in Control Tower help see the level of risk associated with AI assets and how that risk changes when control effectiveness is considered.
 
 At the portfolio level, risk posture views summarize how AI assets are distributed by risk level and highlight concentrations of higher-risk assets. At the AI system level, aggregated risk rating views show the relationship between inherent risk, control effectiveness, and resulting residual risk for a specific AI system.
 

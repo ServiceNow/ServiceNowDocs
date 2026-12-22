@@ -1,6 +1,6 @@
 ---
 title: Container component setup
-description: The Container component is an empty box into which you can put other components. You can apply an optional layout to a container to split it into multiple parts.The Container component doesn't have any properties that can be configured.The Containercomponent doesn't have any events that can be configured.The Container component has inner and outer layers that work together to keep the components it contains proportioned correctly. The inner layer wraps the contents of the container and isolates their behavior and appearance from the page. The outer layer anchors the component to the rest of the framework and to the page. The CSS properties listed here are used by default with the inner layer to control the children within the container. The remaining CSS properties are used with the outer layer only. This configuration provides the best outcome for most use cases.
+description: The component is an empty box into which you can put other components. You can apply an optional layout to a container to split it into multiple parts.The component doesn't have any properties that can be configured.The component doesn't have any events that can be configured.The Container component has inner and outer layers that work together to keep the components it contains proportioned correctly. The inner layer wraps the contents of the container and isolates their behavior and appearance from the page. The outer layer anchors the component to the rest of the framework and to the page. The CSS properties listed here are used by default with the inner layer to control the children within the container. The remaining CSS properties are used with the outer layer only. This configuration provides the best outcome for most use cases.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/container-component-uib-setup.html
 release: brazil
@@ -8,34 +8,38 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 2
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Container component setup
 
-The Container component is an empty box into which you can put other components. You can apply an optional layout to a container to split it into multiple parts.
+The  component is an empty box into which you can put other components. You can apply an optional layout to a container to split it into multiple parts.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Container that differentiates it from other components in the [content tree](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-tutorial.md).
+1.  Define a label for your  that differentiates it from other components in the [content tree](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-tutorial.md).
 
     A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Work with pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
 
-    \[Omitted image "container-config-content-tree.png"\] Alt text: Shows the container component in the content tree
+    \[Omitted image "image.container-config-content-tree"\] Alt text: Shows the container component in the content tree
 
-2.  Select the Containercomponent, using one of these methods:
+2.  Select the component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Container label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,11 +47,11 @@ Role required: admin or ui\_builder\_admin
 
 ## Container component properties
 
-The Container component doesn't have any properties that can be configured.
+The  component doesn't have any properties that can be configured.
 
 ## Container component events
 
-The Containercomponent doesn't have any events that can be configured.
+The component doesn't have any events that can be configured.
 
 ## Container component styles
 
@@ -60,13 +64,13 @@ The Container component has inner and outer layers that work together to keep th
 
     The controls for editing the internal and external layers of Container appear.
 
-    \[Omitted image "container-css-editing.png"\] Alt text: Shows the Styles tab of the container component with controls for editing the CSS of the internal and external layers of the component
+    \[Omitted image "image.container-css-editing"\] Alt text: Shows the Styles tab of the container component with controls for editing the CSS of the internal and external layers of the component
 
 3.  Select the layer whose CSS styles you want to edit.
 
     The CSS editor for that layer appears.
 
-    \[Omitted image "container-css-editor.png"\] Alt text: Shows the CSS editor for the internal container
+    \[Omitted image "image.container-css-editor"\] Alt text: Shows the CSS editor for the internal container
 
 4.  Make any changes to the CSS you need for your use case and then select **Apply**.
 

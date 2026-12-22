@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [enable, activate, skill, authorization package summarization, Now Assist Admin, CAM]
 breadcrumb: [Generate an authorization package summary, Continuous authorization and monitoring tasks in the CAM Workspace, Use, Continuous Authorization and Monitoring, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Reactivate Authorization package summarization skill

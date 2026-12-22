@@ -1,26 +1,26 @@
 ---
 title: Configuring Delegated Development
-description: Configure Delegated Development to assign, delete, display or hide permissions.
+description: Delegated Development enables you to assign, delete, display, or hide permissions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/delegated-development-and-deployment/configuring-delegated-development.html
 release: brazil
 product: Delegated Development and Deployment
 classification: delegated-development-and-deployment
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-02"
 reading_time_minutes: 1
-breadcrumb: [Delegated Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Delegated Development, Application planning, Classic app development, Building applications]
 ---
 
 # Configuring Delegated Development
 
-Configure Delegated Development to assign, delete, display or hide permissions.
+Delegated Development enables you to assign, delete, display, or hide permissions.
 
 ## Configuration overview
 
 -   [Assign source control permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/delegated-development-and-deployment/delegated-dev-source-control.md)
 
-    Ability to assign full access to source control for a particular scope to a delegated developer. The Source Control menu is only visible if you have the correct permissions for the application that you are working in. Before you begin.
+    Assign full access to source control for a particular scope to a delegated developer. The Source Control menu is only visible if you have the correct permissions for the application that you are working in.
 
 -   [Assign delete permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/delegated-development-and-deployment/assign-delete-permissions.md)
 
@@ -32,6 +32,6 @@ Configure Delegated Development to assign, delete, display or hide permissions.
 
 -   [Instance-specific deployment user roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/delegated-development-and-deployment/delegated_deployment_user_roles.md)
 
-    Assign roles that enable non-admin users install or upgrade all applications in specific instances. You delegate these tasks by manually assigning specific user roles per instance.
+    Assign roles that enable non-admin users to install or upgrade all applications in specific instances. You delegate these tasks by manually assigning specific user roles per instance.
 
 

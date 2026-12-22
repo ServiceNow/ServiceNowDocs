@@ -9,7 +9,10 @@ classification: spotlight
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [criteria contributions, weight contributions, ranking rationale]
 breadcrumb: [Ranking records with Spotlight, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # See Spotlight score details

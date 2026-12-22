@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Hermes, messaging service, real-time messaging, Hermes, messaging, usage tracking, reporting, Application ID, topic retention]
-breadcrumb: [ServiceNow AI Platform capabilities release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform capabilities release notes, Product release notes]
 ---
 
 # Hermes Messaging Service release notes
@@ -22,7 +22,7 @@ The ServiceNow® Hermes application delivers asynchronous event streaming and me
 -   Provides comprehensive usage tracking and reporting for messaging operations.
 -   Supports integration with applications such as Instance Data Replication and Log Export Service.
 
-See [Hermes Messaging Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/hermes-messaging-service.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -47,7 +47,7 @@ The ServiceNow® Hermes application delivers asynchronous event streaming and me
 
     Streamline the administrative user interface with renamed and simplified topic options during topic setup and management.
 
-    See [Monitoring data usage in Hermes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/monitoring-data-usage-hermes.md).
+    See .
 
 -   **Enhanced Application ID filtering**
 

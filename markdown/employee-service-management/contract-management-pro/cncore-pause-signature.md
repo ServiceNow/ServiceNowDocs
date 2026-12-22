@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Signature workflow for a contract request, Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Modify signatories
@@ -49,15 +51,15 @@ Use the **Modify signatories** option to pause the signature process when you wa
 
 6.  Modify signatories.
 
-<table id="choicetable_pq3_jkd_wfc"><thead><tr><th align="left" id="d182956e162">
+<table id="choicetable_pq3_jkd_wfc"><thead><tr><th align="left" id="d186422e164">
 
 Action
 
-</th><th align="left" id="d182956e165">
+</th><th align="left" id="d186422e167">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d182956e171">
+</th></tr></thead><tbody><tr><td id="d186422e173">
 
 **Add signatories**
 
@@ -69,7 +71,7 @@ Steps
 4.  Select **Add**.
  **Note:** The **Add** option is not available for self-served contract requests using contract templates with participant-based signatories.
 
-</td></tr><tr><td id="d182956e213">
+</td></tr><tr><td id="d186422e215">
 
 **Edit signatory**
 
@@ -83,7 +85,7 @@ Signatory details page is displayed.
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d182956e239">
+</td></tr><tr><td id="d186422e241">
 
 **Reorder signatories**
 
@@ -97,7 +99,7 @@ To group two or more signatories to sign at the same time, assign them the same 
 3.  Select outside the field, or select **Save**.
 
 
-</td></tr><tr><td id="d182956e268">
+</td></tr><tr><td id="d186422e270">
 
 **Remove signatories**
 

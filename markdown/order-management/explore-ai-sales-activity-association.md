@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Activity Management, Sales automation, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # AI sales activity association
@@ -17,7 +19,7 @@ AI sales activity association automatically connects incoming and outgoing email
 
 ## AI sales activity association overview
 
-Using semantic search and AI-powered matching, the AI sales activity association application helps identify relationships between email content and existing accounts, leads, opportunities, and contacts. It automatically captures important communication history without requiring manual association. This automation helps ensure that all relevant customer communications are tracked and visible in your CRM records, even when those conversations begin outside of your organization and later connect to known entities in your system.
+Using semantic search and AI-powered matching, the AI sales activity association application helps identify relationships between email content and existing accounts, leads, opportunities, and contacts. It automatically captures important communication history without requiring manual association. This automation helps confirm that all relevant customer communications are tracked and visible in your CRM records. Conversations that begin outside your organization are captured when they connect to known entities in your system.
 
 The following workflow illustration shows how the system processes and associates an inbound inquiry using the AI sales activity association app.
 
@@ -34,7 +36,7 @@ The following workflow illustration shows how the system processes and associate
     -   Keywords and context from the message
     -   Mentioned product details or business context
 8.  If the system identifies a matching entity with sufficient confidence, it auto-associates the email to that CRM entity and the sales representative is notified. Otherwise, the email is ignored.
-9.  If an email was ignored but the sales representative expected it to have been associated with a record, they can use the ServiceNow CRM for Outlook add-in to manually associate the email. For more information, see [CRM Outlook Add-in](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-crm-outlook-add-in.md).
+9.  If an email was ignored but the sales representative expected it to be associated with a record, they can manually associate it. For more information, see [CRM Outlook Add-in](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-crm-outlook-add-in.md).
 
 ## AI sales activity association benefits
 
@@ -74,6 +76,6 @@ The following workflow illustration shows how the system processes and associate
 
 To learn more about configuring AI sales activity association, see:
 
--   [Configuring Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-activity-management.md)
+-   [Configure Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-activity-management.md)
 -   [Install AI sales activity association](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/install-ai-sales-activity-association.md)
 

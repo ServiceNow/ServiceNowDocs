@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure Technology Lifecycle Management, Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Tables installed with TLM in the EA Workspace
@@ -32,7 +34,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-TPM Discovered Technology \[sn\_apm\_tpm\_discovered\_technology\]
+TPM discovered technology \[sn\_apm\_tpm\_discovered\_technology\]
 
 </td><td>
 
@@ -40,7 +42,7 @@ Stores hardware and software elements in your enterprise.**Note:** To view the s
 
 </td></tr><tr><td>
 
-TPM Discovered Technology Run Log \[sn\_apm\_tpm\_discovered\_technology\_run\_log\]
+TPM discovered technology run log \[sn\_apm\_tpm\_discovered\_technology\_run\_log\]
 
 </td><td>
 
@@ -48,7 +50,7 @@ Stores when Technology Portfolio Management \(TPM\) refreshed its contents again
 
 </td></tr><tr><td>
 
-TPM Technology Lifecycle \[sn\_apm\_tpm\_technology\_lifecycle\]
+TPM technology lifecycle \[sn\_apm\_tpm\_technology\_lifecycle\]
 
 </td><td>
 
@@ -56,7 +58,7 @@ Stores the technology life cycles associated with the discovered technologies.**
 
 </td></tr><tr><td>
 
-TPM Technology Lifecycle Exception \[sn\_apm\_tpm\_technology\_lifecycle\_exception\]
+TPM technology lifecycle exception \[sn\_apm\_tpm\_technology\_lifecycle\_exception\]
 
 </td><td>
 
@@ -64,14 +66,14 @@ Stores the lifecycles that were approximated or couldn’t be found from Softwar
 
 </td></tr><tr><td>
 
-TPM Technology Risk \[sn\_apm\_tpm\_technology\_risk\]
+TPM technology risk \[sn\_apm\_tpm\_technology\_risk\]
 
 </td><td>
 
 Stores the TPM technology risk information.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-reference.md)
+</table>**Parent Topic:**[Configure Technology Lifecycle Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-config-tech-portfolio-mgmt.md)
 
 **Related topics**  
 

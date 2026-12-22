@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
-keywords: [create boxplot visualization, create box report]
+keywords: [boxplot visualization creation, box report creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a box plot data visualization

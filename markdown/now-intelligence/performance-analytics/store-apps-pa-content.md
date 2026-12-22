@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Platform Analytics solutions, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # ServiceNow Store applications with Performance Analytics content
@@ -29,7 +31,7 @@ A Performance Analytics administrator may need to reschedule the [data collectio
 ## Customer Service applications
 
 -   
--   [Workforce Optimization for Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configurable-wfo-cs.md)
+-   Workforce Optimization for Customer Service Management
 
 ## DevOps applications
 
@@ -37,7 +39,7 @@ A Performance Analytics administrator may need to reschedule the [data collectio
 
 ## Employee Service Management
 
-[Safe Workplace dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/safe-workplace-dashboard.md)
+Safe Workplace dashboard
 
 ## IT Asset Management applications
 

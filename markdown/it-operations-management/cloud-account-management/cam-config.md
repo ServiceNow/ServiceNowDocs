@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Configure Cloud Workspace, Configure CW, Setup Cloud Workspace, Create Cloud Workspace, Suspend Cloud Workspace, Scan Cloud Workspace]
 breadcrumb: [Configure, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Creating configurations

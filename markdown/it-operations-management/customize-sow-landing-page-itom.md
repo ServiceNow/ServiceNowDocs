@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Modify greeting text, Modify cards, Create a copy of the landing page, Configure your workspace using UI Builder]
 breadcrumb: [Configure, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize the Service Operations Workspace for ITOM home page

@@ -9,7 +9,9 @@ classification: journey-designer
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Generate onboarding ramp-up plan agentic workflow, AI in Journey designer, Use, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+breadcrumb: [Generate onboarding ramp-up plan agentic workflow, AI in Journey designer, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Activate the associated AI skills
@@ -33,6 +35,4 @@ Role required: sn\_hr\_gen\_ai.admin
     -   Skill keyword extractor
     -   Resume skill extraction
     -   JNY Relevant Catalog Items
-
-**Parent Topic:**[Generate onboarding ramp-up plan agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/journey-designer/onboarding-ramp-up-plan-agentic-wf.md)
 

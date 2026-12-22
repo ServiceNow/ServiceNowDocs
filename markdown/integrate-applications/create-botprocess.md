@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [bot process rpa hub, configuring bot process rpa hub, configuring bot process configuration rpa hub, configuring attended bot process rpa hub, configuring unattended bot process rpa hub]
 breadcrumb: [Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configuring a bot process record in RPA Hub

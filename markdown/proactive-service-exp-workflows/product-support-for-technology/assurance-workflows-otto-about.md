@@ -24,7 +24,7 @@ Skills are individual generative AI capabilities that act on Technology Account 
 -   Executive Insight Generator: Generates an AI brief that summarizes recent risk, adoption, and market signals on the engagement record page. For more information, see [Activate the Executive Insight Generator skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/proactive-service-exp-workflows/product-support-for-technology/now-assist-tmt-exec-insight-gen.md).
 -   Event-Context Candidate Recommender: Recommends success plays in Technology Account 360 and engagement records based on account context. For more information, see [Activate the Event-Context Candidate Recommender](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/proactive-service-exp-workflows/product-support-for-technology/now-assist-tmt-reco-actions-skill.md).
 
-These skills are inactive by default. To activate a skill in the AI Admin Hub, follow the general procedure in [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md), selecting the **TMT** workflow group. To customize a skill's prompt directly in AI Skill Kit, see [Clone and edit a ServiceNow skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/clone-and-edit-servicenow-skill.md).
+These skills are inactive by default. To activate a skill in the AI Admin Hub, follow the general procedure in [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md), selecting the **TMT** workflow group. To customize a skill's prompt directly in AI Skill Kit, see .
 
 **Parent Topic:**[Exploring the Proactive Service Experience Workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/proactive-service-exp-workflows/product-support-for-technology/explore-assurance-workflows.md)
 
@@ -37,5 +37,5 @@ These skills are inactive by default. To activate a skill in the AI Admin Hub, f
 
 [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md)
 
-[Clone and edit a ServiceNow skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/clone-and-edit-servicenow-skill.md)
+[bundle-platai.clone-and-edit-servicenow-skill]
 

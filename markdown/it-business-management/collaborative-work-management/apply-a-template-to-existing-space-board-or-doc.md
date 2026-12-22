@@ -9,7 +9,9 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use templates for Boards and Docs, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Use templates for Boards and Docs, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Apply a template to existing Board or Doc in CWM
@@ -31,15 +33,15 @@ Role required: sn\_cwm.cwm\_user
 
 3.  You can apply template to a Board, Doc, or a single page in a Doc.
 
-<table id="choicetable_mfv_yn1_ddc"><thead><tr><th align="left" id="d271318e112">
+<table id="choicetable_mfv_yn1_ddc"><thead><tr><th align="left" id="d278692e114">
 
 Choice
 
-</th><th align="left" id="d271318e115">
+</th><th align="left" id="d278692e117">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d271318e121">
+</th></tr></thead><tbody><tr><td id="d278692e123">
 
 **Apply template to Board**
 
@@ -49,7 +51,7 @@ From the Board header, select the More options icon \(\[Omitted image "cwm-icon-
 
 The Template Center shows only the Board templates.
 
-</td></tr><tr><td id="d271318e147">
+</td></tr><tr><td id="d278692e149">
 
 **Apply template to Doc**
 
@@ -59,7 +61,7 @@ From the Doc header, select the More actions icon \(\[Omitted image "cwm-icon-do
 
 The Template Center shows only the Doc templates.
 
-</td></tr><tr><td id="d271318e173">
+</td></tr><tr><td id="d278692e175">
 
 **Apply template to a Doc page**
 

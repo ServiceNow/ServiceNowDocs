@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, RPA Desktop Design Studio, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Set a breakpoint to pause a component in RPA Desktop Design Studio
@@ -36,15 +38,15 @@ Role required: none
 
 2.  Choose an option and complete the action.
 
-<table id="choicetable_otx_hcg_wrb"><thead><tr><th align="left" id="d656774e124">
+<table id="choicetable_otx_hcg_wrb"><thead><tr><th align="left" id="d653683e126">
 
 Option
 
-</th><th align="left" id="d656774e127">
+</th><th align="left" id="d653683e129">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d656774e133">
+</th></tr></thead><tbody><tr><td id="d653683e135">
 
 **To execute the component where the breakpoint is set**
 
@@ -52,7 +54,7 @@ Action
 
 Click **Move next** under the **Design** tab or press the **Ctrl+F8** keys.For a step-by-step execution of the workflow, continue clicking the **Move next** button.
 
-</td></tr><tr><td id="d656774e157">
+</td></tr><tr><td id="d653683e159">
 
 **To continue the execution of the remaining components**
 
@@ -60,7 +62,7 @@ Click **Move next** under the **Design** tab or press the **Ctrl+F8** keys.For a
 
 Click **Run** under the **Design** tab.
 
-</td></tr><tr><td id="d656774e172">
+</td></tr><tr><td id="d653683e174">
 
 **To find all the breakpoints in the automation**
 
@@ -68,7 +70,7 @@ Click **Run** under the **Design** tab.
 
 Click the down arrow button next to the **Clear Breakpoints** button under the **Design** tab and select **Find all**.A list of breakpoints appears in the Find All References section.
 
-</td></tr><tr><td id="d656774e193">
+</td></tr><tr><td id="d653683e195">
 
 **To remove a breakpoint**
 
@@ -76,7 +78,7 @@ Click the down arrow button next to the **Clear Breakpoints** button under the *
 
 Right-click a desired component and select **Breakpoint**.
 
-</td></tr><tr><td id="d656774e206">
+</td></tr><tr><td id="d653683e208">
 
 **To remove all the breakpoints**
 

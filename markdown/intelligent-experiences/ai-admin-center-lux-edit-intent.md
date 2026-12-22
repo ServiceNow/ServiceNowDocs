@@ -6,9 +6,9 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-admi
 release: brazil
 topic_type: task
 last_updated: "2026-10-02"
-reading_time_minutes: 3
+reading_time_minutes: 2
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup, intent]
-breadcrumb: [Managing AI assets, Setting up AI capabilities and configurations, AI Admin Center, Getting started with AI, Enable AI Experiences]
+breadcrumb: [Managing intents in AI Admin Center \(Lux UI\), Managing AI assets, Setting up AI capabilities and configurations, AI Admin Center, Getting started with AI, Enable AI Experiences]
 ---
 
 # Edit an intent in AI Admin Center \(Lux UI\)
@@ -78,20 +78,5 @@ Intents are discovered and captured by AI Agent Advisor through scheduled analys
 7.  Select **Save**.
 
 
-**Parent Topic:**[Managing AI assets in AI Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-center-using-asset-inventory.md)
-
-**Related topics**  
-
-
-[View your AI assets in the asset inventory \(Next Experience UI\)]()
-
-[View your AI assets in the asset library \(Lux UI\)]()
-
-[Create an asset in the AI asset inventory \(Next Experience UI\)]()
-
-[Create an asset in AI Admin Center \(Lux UI\)]()
-
-[Create an intent in AI Admin Center \(Lux UI\)]()
-
-[Create a data asset in AI Admin Center \(Lux UI\)]()
+**Parent Topic:**[Managing intents in AI Admin Center \(Lux UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-admin-center-lux-managing-intents.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Explain the risk of a change request by using ServiceNow Otto for IT Service Management \(ITSM\)
@@ -64,15 +66,15 @@ You can generate the explanation of the calculated risk rating for a change requ
     -   To shorten the generated response, select **Refine** &gt; **Shorten**.
 4.  When you're finished generating the explanation for a change request risk rating, you can provide feedback, copy it, or view information about it.
 
-<table id="choicetable_c2n_fsz_xbc"><thead><tr><th align="left" id="d69426e247">
+<table id="choicetable_c2n_fsz_xbc"><thead><tr><th align="left" id="d269659e249">
 
 Option
 
-</th><th align="left" id="d69426e250">
+</th><th align="left" id="d269659e252">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d69426e256">
+</th></tr></thead><tbody><tr><td id="d269659e258">
 
 **Provide feedback for the change request risk explanation**
 
@@ -80,7 +82,7 @@ Procedure
 
 If you think that the change request risk explanation was helpful, select the helpful icon \(\[Omitted image "icon-helpful.png"\] Alt text: Helpful icon.\). If you think that the change request risk explanation wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text: Not helpful icon.\).**Note:** This feedback improves the generative AI model and can help to improve future versions of this skill.
 
-</td></tr><tr><td id="d69426e279">
+</td></tr><tr><td id="d269659e281">
 
 **Copy the change request risk explanation**
 
@@ -88,7 +90,7 @@ If you think that the change request risk explanation was helpful, select the he
 
 If you want to reuse the change request risk explanation, select the copy to clipboard icon \(\[Omitted image "icon-copy.png"\] Alt text: Copy to clipboard icon.\).
 
-</td></tr><tr><td id="d69426e294">
+</td></tr><tr><td id="d269659e296">
 
 **View the information about the change request risk explanation**
 

@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [IBM QRadar, integration profile, event ingestion]
 breadcrumb: [Map offense fields, Setup IBM QRadar profile, Set up instance, IBM QRadar Offense Ingestion Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Ingesting the sample IBM QRadar offenses
@@ -86,5 +91,5 @@ Role required: sn\_si.admin
 
 ## What to do next
 
-After you have fetched the sample data, the next step is map the offense fields to the security incident.
+After you have fetched the sample data, the next step is to map the offense fields to the security incident.
 

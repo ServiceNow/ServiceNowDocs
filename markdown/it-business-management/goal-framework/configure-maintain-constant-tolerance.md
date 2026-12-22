@@ -11,6 +11,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 1
 keywords: [Maintain constant, tolerance, sn\_gf.maintain\_constant\_tolerance\_percent]
 breadcrumb: [Configure, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure the tolerance for Maintain constant targets

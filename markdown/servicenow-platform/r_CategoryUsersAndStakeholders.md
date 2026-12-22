@@ -30,12 +30,9 @@ A stakeholder is a category user with specific product or service knowledge, who
 
 There are multiple ways to create stakeholders:
 
--   Configure the system to create stakeholders automatically.
 -   [Associate multiple category users to multiple assessable records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_AssocMultCatUsrsToMultAssessRecs.md).
 -   [Associate multiple category users to one assessable record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_AssocMultCatUsrsToOneAssessRec.md).
 -   [Associate one category user to one assessable record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_AssocOneCatUsrToOneAssessRec.md).
-
-**Note:** Ensure you establish the desired user and assessable record associations to categories before attempting to creating stakeholders.
 
 -   **[Create a category user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_CreateACategoryUser.md)**  
 Create category users by associating users in the system to metric categories.

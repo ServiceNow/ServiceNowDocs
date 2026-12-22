@@ -9,7 +9,9 @@ classification: financial-services-card-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Increasing the credit limit, Use, Card Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Increasing the credit limit, Manage credit card service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Reset the credit limit for a customer
@@ -28,7 +30,7 @@ This credit card service case is automatically created for a credit card service
 
 If the request is for a temporary increase in the credit limit, the case remains in the Work in Progress state even after increasing the credit limit. The system automatically creates a new credit card service case on the specified end date to reset the credit limit.
 
-The **sn\_bom\_credit\_card.reserverd\_hours\_to\_update\_credit\_limit** [card property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-card-operations/properties-installed-card-ops.md) defines the number of hours before the end date when the system creates a credit card service case to revert the credit limit.
+The **sn\_bom\_credit\_card.reserverd\_hours\_to\_update\_credit\_limit** [card property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/properties-installed-card-ops.md) defines the number of hours before the end date when the system creates a credit card service case to revert the credit limit.
 
 ## Procedure
 

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/create-aia-new.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-15"
+last_updated: "2026-12-04"
 reading_time_minutes: 5
 breadcrumb: [AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
@@ -57,6 +57,8 @@ The third way to build an AI agent is through an automation opportunity. When yo
 6.  [Review or draft the content in the **Expected behavior** section](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/define-aia-new.md).
 
     You can edit any content that the LLM generates.
+
+    Select **Text-based**, **Voice-based**, or both to set the modality of the AI agent. If you select both, the AI agent works as both a text-based chat agent and a voice agent, and you can tag the instructions for each modality.
 
     The Orchestrator uses the description, role, and instructions when the AI agent is invoked, either alone or as part of an agentic workflow. This content gives the Orchestrator the context it requires to use the AI agent for its intended purpose.
 

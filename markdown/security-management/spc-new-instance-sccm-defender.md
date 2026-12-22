@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Install Microsoft integrations, Policies for Exploit Protection \(EDR\), Use mitigation controls, Security Posture Control, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create multiple instances for the Microsoft Defender Mitigation Control Integration

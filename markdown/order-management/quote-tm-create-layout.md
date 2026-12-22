@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-05-07"
 reading_time_minutes: 4
 breadcrumb: [Layouts, ServiceNow Quote Experience, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a quote transaction layout
@@ -56,7 +58,7 @@ A layout's variable name determines which stage it is associated with. The varia
 
 9.  In the line level buttons section, add buttons to appear on each individual line in the grid.
 
-    To add an icon to a line-level button, define the `icon` property in YAML using a value from the SLDS Utility library. For available icon values, see [Quote transaction layouts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-tm-layouts.md).
+    To add an icon to a line-level button, define the `icon` property in YAML using a value from the SLDS Utility library. For available icon values, see [Quote transaction layouts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-tm-layouts.md). To display a line-level button at the start of the line, instead of the end, see [Set the location of a line-level button](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-tm-set-line-button-position.md).
 
 10. To enable line numbering, switch to YAML view and add the `showLineNumbers: true` property to the line item grid definition.
 

@@ -20,6 +20,8 @@ This property determines whether a delegated developer can give assign roles to 
 
 Ensure that the property **com.glide.sys.security.delegateddev.block\_grant\_roles** is set to **true**.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>

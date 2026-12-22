@@ -99,3 +99,5 @@ For colors, shape, or fonts that a tenant theme should be able to change, use `t
 -   [Configure app-level theming](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configure-app-level-theming.md) — configure rebrandable colors, shape, and fonts.
 -   [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/design-tokens.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/design-tokens.md) — available tokens and their default values.
 
+**Parent Topic:**[Theming with Lux](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/theming.md)
+

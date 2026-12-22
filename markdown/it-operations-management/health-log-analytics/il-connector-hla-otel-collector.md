@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Health Log Analytics, HLA, OpenTelemetry, OTel, integration, data input, MID-less log streaming, ITOM Gateway, JSON Web Token \(JWT\)]
 breadcrumb: [MID-less integrations, Set up integrations from Integrations Launchpad, Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up an OpenTelemetry Collector integration for Health Log Analytics

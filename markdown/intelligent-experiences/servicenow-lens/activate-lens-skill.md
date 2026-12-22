@@ -1,6 +1,6 @@
 ---
 title: Activate the ServiceNow AI Lens skill
-description: Activate the ServiceNow AI Lens skill to start using generative AI to scan and analyze visual data such as scan artifacts such as images, scanned handwritten notes, Excel sheets, web pages and optimize your workflows.
+description: Activate the ServiceNow AI Lens skill to start using generative AI to scan and analyze visual data such as scan artifacts such as images, scanned handwritten notes, Excel sheets, web pages and optimize your workflows. The skill is turned off by default.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/servicenow-lens/activate-lens-skill.html
 release: brazil
@@ -14,7 +14,7 @@ breadcrumb: [Configure, ServiceNow AI Lens, Generative AI skills, Enable AI Expe
 
 # Activate the ServiceNow AI Lens skill
 
-Activate the ServiceNow AI Lens skill to start using generative AI to scan and analyze visual data such as scan artifacts such as images, scanned handwritten notes, Excel sheets, web pages and optimize your workflows.
+Activate the ServiceNow AI Lens skill to start using generative AI to scan and analyze visual data such as scan artifacts such as images, scanned handwritten notes, Excel sheets, web pages and optimize your workflows. The skill is turned off by default.
 
 ## Before you begin
 
@@ -40,4 +40,17 @@ Activate the ServiceNow AI Lens skill to start using generative AI to scan and a
 
     \[Omitted image "sn-lens-skill-activated.png"\] Alt text: ServiceNow AI Lens skill is active.
 
+
+**Related topics**  
+
+
+[Download ServiceNow AI Lens and set launch preference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/download-sn-lens-msi.md)
+
+[Set up auto-login for ServiceNow AI Lens](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/configure-instance-url-and-auto-login.md)
+
+[Define default instructions for ServiceNow AI Lens](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/default-prompt-system-property-lens.md)
+
+[Define ServiceNow AI Lens behavior with Lens actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/servicenow-lens-actions.md)
+
+[Enabling ServiceNow AI Lens in Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/enabling-lens-for-virtual-agent.md)
 

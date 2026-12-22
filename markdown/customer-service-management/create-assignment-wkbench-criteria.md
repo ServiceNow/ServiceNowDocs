@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure assignment workbench, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create assignment workbench matching criteria
@@ -32,7 +34,7 @@ The assignment workbench uses configurable matching criteria, such as skills and
 
 4.  Select the **Type** of matching criterion.
 
-<table id="choicetable_at3_1ch_cw"><tbody><tr><td id="d242616e117">
+<table id="choicetable_at3_1ch_cw"><tbody><tr><td id="d250547e119">
 
 **Simple Match**
 
@@ -40,7 +42,7 @@ The assignment workbench uses configurable matching criteria, such as skills and
 
 Creates a one-to-one match. For example, match the time zone of an agent with the time zone of a task location.
 
-</td></tr><tr><td id="d242616e126">
+</td></tr><tr><td id="d250547e128">
 
 **Aggregate**
 
@@ -48,7 +50,7 @@ Creates a one-to-one match. For example, match the time zone of an agent with th
 
 Takes a simple query as an input and provides aggregate results. The query returns a set of users.
 
-</td></tr><tr><td id="d242616e135">
+</td></tr><tr><td id="d250547e137">
 
 **Scripted**
 

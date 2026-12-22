@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # ServiceNow Otto for Unified Security Exposure Management
@@ -36,7 +38,7 @@ ServiceNow Otto introduced AI on the platform. As that experience has evolved, t
 
 </td><td>
 
-\[Omitted image "bus-ai-otto.svg"\] Alt text:Get supporting information about the AI agents and agentic workflows
+[\[Omitted image "bus-ai-otto.svg"\] Alt text:Get supporting information about the AI agents and agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/now-assist-vulnerability-response-reference.md)
 
 </td><td>
 

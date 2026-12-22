@@ -7,9 +7,13 @@ release: brazil
 product: AI Search
 classification: ai-search
 topic_type: reference
-last_updated: "2026-11-16"
+last_updated: "2026-11-17"
 reading_time_minutes: 1
 breadcrumb: [Reference, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Indexed Source History form

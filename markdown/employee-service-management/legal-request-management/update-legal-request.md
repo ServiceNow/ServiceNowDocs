@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Update a submitted legal request
@@ -32,15 +34,15 @@ Role required: sn\_lg\_ops.legal\_user
 
 4.  On the Standard Ticket page, review and edit the request details, manage attachments, or cancel the request.
 
-<table id="choicetable_pdc_mqj_znb"><thead><tr><th align="left" id="d758746e104">
+<table id="choicetable_pdc_mqj_znb"><thead><tr><th align="left" id="d776406e106">
 
 Action
 
-</th><th align="left" id="d758746e107">
+</th><th align="left" id="d776406e109">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d758746e113">
+</th></tr></thead><tbody><tr><td id="d776406e115">
 
 **Modify the request details**
 
@@ -54,7 +56,7 @@ Steps
 4.  Click **Back** to return to the Standard Ticket page.
 The legal request is updated with the new information. The changes appear as comments in the Additional Comments section of the request.
 
-</td></tr><tr><td id="d758746e149">
+</td></tr><tr><td id="d776406e151">
 
 **Cancel the request**
 
@@ -72,15 +74,15 @@ Any associated active flows are terminated. Any pending approval record is also 
 
 6.  Manage documents supporting your request.
 
-<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d758746e200">
+<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d776406e202">
 
 Option
 
-</th><th align="left" id="d758746e203">
+</th><th align="left" id="d776406e205">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d758746e209">
+</th></tr></thead><tbody><tr><td id="d776406e211">
 
 **If the Attachments tab is visible**
 
@@ -91,7 +93,7 @@ Steps
 -   To remove an attached file, select the delete icon \(\[Omitted image "delete-icon.png"\] Alt text: Delete icon.\).
 
 
-</td></tr><tr><td id="d758746e248">
+</td></tr><tr><td id="d776406e250">
 
 **If the Documents tab is visible**
 

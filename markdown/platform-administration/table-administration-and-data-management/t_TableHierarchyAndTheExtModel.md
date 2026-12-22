@@ -8,8 +8,10 @@ product: Table Administration and Data Management
 classification: table-administration-and-data-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Table flattening, Managing tables and indexes, Table admin, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # View a table hierarchy and the extension model

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Patterns, Amazon Web Services \(AWS\), Cloud, Discovery, Visibility, CMDB, IAM]
 breadcrumb: [Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery for AWS
@@ -71,7 +73,7 @@ For more information, see [Access to cloud environments for ITOM products](https
 
 In the ServiceNow AI Platform side, there are user configurations needed if you choose to use Discovery.
 
--   You must configure the discovery\_admin role for a user, to be able to run the discovery. For more information, see 
+-   You must configure the discovery\_admin role for a user, to be able to run the discovery. For more information, see [Managing roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ua-creating-roles.md)
 -   Discovery runs commands and API queries to access and discover your AWS infrastructure. Before starting to configure Discovery roles and permissions, review the Cloud discovery spreadsheet and verify the REST API permissions.
 
 

@@ -11,6 +11,8 @@ last_updated: "2026-08-26"
 reading_time_minutes: 1
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, system, health, monitor, connection, heartbeat, retrieve, test connection]
 breadcrumb: [Working with ERP systems, Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # View a list of Zero Copy Connector for ERP systems

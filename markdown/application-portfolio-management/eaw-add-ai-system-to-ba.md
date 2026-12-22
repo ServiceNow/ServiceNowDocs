@@ -1,19 +1,21 @@
 ---
 title: Add an existing AI system to a business application
-description: Associate an existing AI Control Tower AI system with a business application from the Enterprise Architecture Workspace.
+description: Associate an existing Super Intelligence Control Tower AI system with a business application from the Enterprise Architecture Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/eaw-add-ai-system-to-ba.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-keywords: [AI system, business application, associate, AI Control Tower, enterprise architecture workspace, portfolio management, governance]
-breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+keywords: [AI system, business application, associate, Super Intelligence Control Tower, enterprise architecture workspace, portfolio management, governance]
+breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add an existing AI system to a business application
 
-Associate an existing AI Control Tower AI system with a business application from the Enterprise Architecture Workspace.
+Associate an existing Super Intelligence Control Tower AI system with a business application from the Enterprise Architecture Workspace.
 
 ## Before you begin
 
@@ -22,13 +24,13 @@ Associate an existing AI Control Tower AI system with a business application fro
 Role required:
 
 -   To add an existing AI system to a business application: sn\_apm.apm\_user
--   To view the AI system details in the AI Control Tower: sn\_aig.ai\_steward or sn\_aig.ai\_asset\_owner
+-   To view the AI system details in the Super Intelligence Control Tower: sn\_aig.ai\_steward or sn\_aig.ai\_asset\_owner
 
 ## About this task
 
-This task adds an existing AI system from AI Control Tower to a business application record.
+This task adds an existing AI system from Super Intelligence Control Tower to a business application record.
 
-You can also add a business application to a new AI System. For information, see [Request an AI use case form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/request-ai-system-form.md).
+You can also add a business application to a new AI System. For information, see .
 
 ## Procedure
 
@@ -50,8 +52,8 @@ You can also add a business application to a new AI System. For information, see
 
     **Note:**
 
-    -   **Managed** AI systems are AI systems that an AI Steward has reviewed or is under review. Managed systems are actively governed and tracked through their lifecycle in AI Control Tower.
-    -   **Unmanaged** AI systems are AI systems created in AI Control Tower that have not yet been submitted for AI Steward review and have not entered the governance lifecycle.
+    -   **Managed** AI systems are AI systems that an AI Steward has reviewed or is under review. Managed systems are actively governed and tracked through their lifecycle in Super Intelligence Control Tower.
+    -   **Unmanaged** AI systems are AI systems created in Super Intelligence Control Tower that have not yet been submitted for AI Steward review and have not entered the governance lifecycle.
 8.  In the search field, type the name of the AI system and select it from the results.
 
     AI systems already associated with this business application do not appear in the search results.
@@ -62,7 +64,7 @@ You can also add a business application to a new AI System. For information, see
 
     \[Omitted image "ai-system-ba.png"\] Alt text: AI systems tab highlighted in the business applications related list.
 
-    The association also appears under **Workspaces** &gt; **AI Control Tower** &gt; **AI Assets** &gt; **AI systems** &gt; **Select an AI system** &gt; **Details** &gt; **Business applications**.
+    The association also appears under **Workspaces** &gt; **Super Intelligence Control Tower** &gt; **AI Assets** &gt; **AI systems** &gt; **Select an AI system** &gt; **Details** &gt; **Business applications**.
 
 
 **Parent Topic:**[Working with an application portfolio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-work-with-application-portfolio.md)
@@ -70,7 +72,7 @@ You can also add a business application to a new AI System. For information, see
 **Related topics**  
 
 
-[AI Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
+[Super Intelligence Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
 
-[AI Control Tower Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower-home-page.md)
+[bundle-platai.ai-control-tower-home-page]
 

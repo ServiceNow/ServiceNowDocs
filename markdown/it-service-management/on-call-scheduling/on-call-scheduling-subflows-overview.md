@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-10-08"
 reading_time_minutes: 1
 breadcrumb: [Reference for on-call scheduling, On-Call Scheduling, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # On-Call Scheduling subflows

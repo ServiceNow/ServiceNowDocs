@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/create-glossary-term.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 2
 keywords: [glossary term, business glossary, data catalog]
 breadcrumb: [Managing glossary terms, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a glossary term
@@ -34,7 +36,16 @@ Role required: Data Steward \(df\_data\_steward\)
     -   **Description**: A clear explanation of what the term means. Use the rich text editor tools to format the content and add images, links, tables, and other elements.
 5.  Complete the governance details:
 
-    -   **Lifecycle status**: Current state of the glossary term. Possible values are: **Approved**, **Deprecated**, **Draft**, **In review**, **Rejected**.
+    -   **Lifecycle status**: Current state of the glossary term.
+
+        |Value|Meaning|
+        |-----|-------|
+        |**Draft**|In progress; not yet submitted for review.|
+        |**In review**|Submitted for review; not yet approved.|
+        |**Approved**|Approved for use.|
+        |**Rejected**|Reviewed but not approved.|
+        |**Deprecated**|No longer in use; kept for reference.|
+
     -   **Version**: Version number or label for the term.
     -   **Status message**: Description of why the glossary term is in its status. Use the rich text editor tools to format the content and add images, links, tables, and other elements.
     -   **Owner**: Person responsible for the term definition.

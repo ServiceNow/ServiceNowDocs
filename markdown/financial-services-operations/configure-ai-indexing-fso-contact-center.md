@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [configure ai indexing agentic contact center, ai search index agentic contact center, indexed sources agentic contact center, activate indexed sources agentic contact center, financial accounts indexed source, fso contact center search]
-breadcrumb: [Configure, Agentic Contact Center for Banking, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Agentic Contact Center for Banking, Banking, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure AI indexing for Agentic Contact Center for Banking
@@ -45,8 +47,6 @@ Role required: admin
 ## Result
 
 AI indexing is configured for Agentic Contact Center for Banking.
-
-**Parent Topic:**[Configuring Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configuring-agentic-contact-center-for-banking.md)
 
 **Related topics**  
 

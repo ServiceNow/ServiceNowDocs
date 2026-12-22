@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Group issues, Manage issues, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Group issues, Issues, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Remove a child issue
@@ -20,7 +22,7 @@ Remove a child issue from its group so it becomes a standalone issue.
 
 The issue must be a child in a group.
 
-Role required: risk\_admin, risk\_manager, or sn\_risk.user
+Role required: sn\_grc.user, sn\_grc.manager and sn\_grc.admin
 
 ## Procedure
 
@@ -39,5 +41,5 @@ Role required: risk\_admin, risk\_manager, or sn\_risk.user
 
 The issue is removed from the group and becomes standalone.
 
-**Parent Topic:**[Group issues in the Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/issue-grouping-in-workspaces.md)
+**Parent Topic:**[Group issues in the workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/issue-grouping-in-workspaces.md)
 

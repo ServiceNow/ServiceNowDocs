@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Engage with outside counsel, Work on a legal matter, Use, Legal Matter Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit outside counsel engagement request for approval
@@ -24,15 +26,15 @@ Role required: sn\_lg\_matter.matter\_fulfiller, sn\_lg\_ops.legal\_fulfiller
 
 1.  Open a legal matter.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d799961e53">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d818366e55">
 
 Method
 
-</th><th align="left" id="d799961e56">
+</th><th align="left" id="d818366e58">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d799961e62">
+</th></tr></thead><tbody><tr><td id="d818366e64">
 
 **Using Legal Counsel Center homepage**
 
@@ -43,7 +45,7 @@ Action
 3.  Select the **Outside Counsels** tab.
 
 
-</td></tr><tr><td id="d799961e103">
+</td></tr><tr><td id="d818366e105">
 
 **Using Legal Counsel Center lists**
 
@@ -55,7 +57,7 @@ Action
 4.  Select the **Outside Counsels** tab.
 
 
-</td></tr><tr><td id="d799961e159">
+</td></tr><tr><td id="d818366e161">
 
 **Using platform view**
 

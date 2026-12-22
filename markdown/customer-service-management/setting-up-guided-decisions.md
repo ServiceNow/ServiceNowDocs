@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Agent tools, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring Guided Decisions
@@ -50,7 +52,7 @@ As an admin, set up the Guided Decisions Experience application to enable users 
 
 -   [Install the Guided Decisions Experience application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/install-guided-decisions-exp-app-new.md).
 -   [Assign roles to Guided Decisions users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/components-installed-with-guided-decisions.md) - Use roles to control access to Guided Decisions features and information.
--   [Install the Recommended Actions application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/install-recommended-actions-cs-app.md) - Enables decision trees to be run as recommended actions.
+-   [Install Recommended Actions - Advanced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/install-recommended-actions-cs-app.md) - Enables decision trees to be run as recommended actions.
 
 ## Creating and using decision trees
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [CSM MCP Server, activate, GenAI, AI-driven case management, OAuth]
 breadcrumb: [CSM MCP Server, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up the CSM MCP Server

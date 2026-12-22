@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Incident Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Incident Management in Service Operations Workspace reference
@@ -27,7 +29,7 @@ Several types of components are installed with activation of the Metrics and CI 
 -   **[Features of the Investigation tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/features-of-investigation-tab.md)**  
 The **Investigation** tab displays CI metrics information along with various options. Use the options and the metrics information to view the data that helps to resolve the CI-related issues.
 -   **[Extension points for batch processing in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/mra-extension-points-batch-processing-sow.md)**  
-Use the implementation extension point to create implementations and execute batch processing to update multiple records, which improves the performance of the system.
+Use the implementation extension point to create implementations and execute batch processing to update multiple records.
 -   **[Quick start tests for Incident Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/quick-start-tests-im-sow.md)**  
 Validate that Incident Management in Service Operations Workspace still works after you make any configuration change such as apply an upgrade or develop an application. Copy and customize these quick start tests to pass when using your instance-specific data.
 

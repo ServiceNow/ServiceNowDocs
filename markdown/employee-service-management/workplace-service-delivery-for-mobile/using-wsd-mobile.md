@@ -10,13 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Workplace Service Delivery for Mobile, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Workplace Service Delivery for Mobile
 
 Use the Workplace Service Delivery for Mobile for making reservations using the Now Mobile app. Edit or update reservations, sharing reservation details with workplace users, for wayfinding.
 
-Use workplace floor maps to find and reserve a space within Workplace Core. To view the maps, use Mappedin and Indoor Mapping.
+Use workplace floor maps to find and reserve a space within Workplace Core. To view the maps, use Indoor Mapping.
 
 Employees who are part of a waitlist are notified. They receive email notifications and push notifications. For more information, see [Manage and configure reservation waitlist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-reservation-management/subscribe-waitlist-overview.md).
 

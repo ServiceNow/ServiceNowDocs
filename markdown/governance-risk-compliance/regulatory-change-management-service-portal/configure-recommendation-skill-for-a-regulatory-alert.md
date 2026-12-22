@@ -7,10 +7,12 @@ release: brazil
 product: Regulatory Change Management Service Portal
 classification: regulatory-change-management-service-portal
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-24"
 reading_time_minutes: 4
 keywords: [Now Assist, generative AI, GenAI, ServiceNow AI Platform]
 breadcrumb: [AI-generated recommendations for a regulatory alert skill, AI in Regulatory Change Management, Regulatory Change Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate Regulatory alert recommendation skill
@@ -26,6 +28,8 @@ Role required: admin or sn\_nowassist\_admin.nsa\_admin
 ## About this task
 
 **Important:** After installing ServiceNow Otto for IRM, all ServiceNow Otto for IRM skills and agentic workflows are activated by default.
+
+**Important:** Starting with IRM Compliance GenAI application version 12.0.0, the regulatory change management skills are inactive by default on new installations of ServiceNow Otto for IRM. An administrator must activate each skill before users can use it. On instances upgraded from an earlier release, the skills keep their existing activation state.
 
 Recommendation skills help regulatory analysts quickly identify impacted areas by generating AI-driven suggestions based on the content of a regulatory alert. These skills can be configured to be available at all times or conditionally triggered depending on the alert’s status. They’re typically accessible when the alert is in any state except Closed or Cancelled. To generate meaningful recommendations, the LLM analyzes defined data sources and input fields. After recommendations are generated, you can accept or dismiss them individually, with accepted recommendations helping to streamline impact analysis and improve compliance accuracy. For more information, see [Recommendation contexts and templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/recommendation-contexts.md).
 
@@ -120,15 +124,15 @@ Template used for this skill.
 </td></tr></tbody>
 </table>5.  Define the user roles that can access the skill by selecting **Define access** and specifying a User access option.
 
-<table id="choicetable_mvq_4wl_tgc"><thead><tr><th align="left" id="d234191e344">
+<table id="choicetable_mvq_4wl_tgc"><thead><tr><th align="left" id="d236765e352">
 
 Option
 
-</th><th align="left" id="d234191e347">
+</th><th align="left" id="d236765e355">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d234191e353">
+</th></tr></thead><tbody><tr><td id="d236765e361">
 
 **Any authenticated user**
 
@@ -136,7 +140,7 @@ Description
 
 Any user that has successfully logged in can access this skill.
 
-</td></tr><tr><td id="d234191e362">
+</td></tr><tr><td id="d236765e370">
 
 **Select Roles**
 

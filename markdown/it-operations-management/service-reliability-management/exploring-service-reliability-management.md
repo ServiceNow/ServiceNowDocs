@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring Service Reliability Management
@@ -150,7 +152,7 @@ Inherits 17 roles including the following:
 |Prebuilt integrations|[Working with integrations in SRM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-reliability-management/sr-work-integrations.md)|SRM administrators, managers, and responders|
 |Measure service health|[Reliability metrics in SLO Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-level-objective-management/sr-work-SLI-SLO.md)|SRM administrators, managers, and responders|
 |On-call coverage|[Create an SRM on-call schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-reliability-management/sr-create-on-call-schedule.md)|SRM administrators, managers, and responders|
-|Remediate high severity alerts and incidents|[Working with SRM reliability tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-reliability-management/sr-work-reliability-tasks.md)|SRM administrators, managers, and responders|
+|Remediate high severity alerts and incidents|[Working with SRM reliability activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-reliability-management/sr-work-reliability-tasks.md)|SRM administrators, managers, and responders|
 
 ## What to explore next
 

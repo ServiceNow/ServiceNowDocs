@@ -11,6 +11,8 @@ last_updated: "2026-11-11"
 reading_time_minutes: 1
 keywords: [Health Log Analytics, HLA, severity words, severity values, log severity]
 breadcrumb: [Health Log Analytics reference, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Health Log Analytics severity mapping

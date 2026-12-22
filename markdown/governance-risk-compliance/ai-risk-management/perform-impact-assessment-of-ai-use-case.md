@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [impact assessment, FRIA, use and purpose, pre-populated]
 breadcrumb: [Use, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Perform impact assessment on an AI use case
@@ -33,9 +35,9 @@ ServiceNow aims to provide software updates for new or updated major regulations
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **AI Control Tower**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower**.
 
-2.  On the Control Tower dashboard, navigate to the Tasks section and select the assigned impact assessment task.
+2.  On the Super Intelligence Control Tower dashboard, navigate to the Tasks section and select the assigned impact assessment task.
 
 3.  Select **Take assessment**.
 

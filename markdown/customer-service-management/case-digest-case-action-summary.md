@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/case-digest-case-action-summary.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-14"
 reading_time_minutes: 1
 breadcrumb: [Customer Service case digests, Configure case digests, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Case action summaries
@@ -37,7 +39,7 @@ When publishing a case action summary, agents have two options.
     **Note:** The **Publish to Case &amp; Notify** UI action is available when a list has been selected in the **Additional internal recipients** field.
 
 
-Closing a case automatically closes the corresponding case action summary.
+Closing or canceling a case automatically closes the corresponding case action summary. A closed case action summary is read-only, and the **Publish to Case** and **Publish to Case &amp; Notify** actions are no longer available.
 
 **Related topics**  
 

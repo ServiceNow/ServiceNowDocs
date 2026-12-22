@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing your AI asset inventory, Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Managed and unmanaged AI assets
@@ -21,5 +23,7 @@ You can set or change the management status of any asset directly from the inven
 
 Initiating a steward review for an unmanaged asset transitions it to managed status automatically. Automation rules can also set or change management status based on conditions you define. See [Managing AI assets in bulk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-ai-bulk-managing-assets.md).
 
-**Note:** The **Move to Managed** and **Move to Unmanaged** actions are now restricted to the AI Steward role. A Product Owner can't perform these actions on any asset, whether owned or not.
+**Note:** Only users with the sn\_ai\_governance.ai\_steward role can use the **Move to Managed** and **Move to Unmanaged** actions, including on assets that an AI product owner manages.
+
+You can also change whether an asset is managed or unmanaged from the asset record itself. See [Move an AI asset to managed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-move-asset-to-managed-from-record.md) or [Move an AI asset to unmanaged](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-move-asset-to-unmanaged-from-record.md).
 

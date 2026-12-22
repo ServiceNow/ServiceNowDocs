@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/manufacturing/install-manufacturing-commercial-operations-core.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
 breadcrumb: [Configure, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Manufacturing Commercial Operations
@@ -32,6 +34,8 @@ The following items are installed with Manufacturing Commercial Operations:
 For details about the plugins, see [Plugins installed with Manufacturing Commercial Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/manufacturing-commercial-operations-plugins.md).
 
 **Note:** Installing a plugin from the store also installs its dependent hidden store applications automatically. The MCO Integrations plugin is an exception: it doesn't install with the core apps. You must search for and install it separately.
+
+To use ServiceNow Otto skills for MCO, also install the application plugin that each skill requires. For details, see [ServiceNow Otto skills for Manufacturing Commercial Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-otto-skills.md).
 
 ## Procedure
 
@@ -60,4 +64,6 @@ For details about the plugins, see [Plugins installed with Manufacturing Commerc
 
 
 [Assigning roles in Manufacturing Commercial Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/assign-mco-roles.md)
+
+[mco-install-activate-otto]
 

@@ -9,6 +9,9 @@ last_updated: "2026-10-23"
 reading_time_minutes: 3
 keywords: [NLU to LLM, LLM migration, Virtual Agent NLU]
 breadcrumb: [Explore NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # NLU to LLM topic migration

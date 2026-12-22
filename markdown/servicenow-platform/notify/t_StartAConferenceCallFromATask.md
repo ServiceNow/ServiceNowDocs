@@ -28,11 +28,11 @@ Use **glide.enable.notify\_on\_task** property to enable Notify integration for 
 
 1.  Navigate to any task record, such as an incident or change request.
 
-2.  Click the **Start conference call** related link.
+2.  Select the **Start conference call** related link.
 
 3.  Select one or more **Recipients** to participate in the conference call.
 
-4.  Click **Start**.
+4.  Select **Start**.
 
     Any conference call records created from a task are associated with that task. You can view associated conference calls from the task record in the **Conference calls** related list. You may need to configure the form to add the related list.
 

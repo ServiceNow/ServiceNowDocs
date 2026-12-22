@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-media-technology/tpsm-about.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Telecommunications, Media, and Technology \(TMT\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Technology Provider Service Management \(TPSM\)
@@ -50,5 +52,5 @@ TPSM combines purpose-built applications for technology providers with Customer 
 **Related topics**  
 
 
-[Telecommunications, Media, and Technology \(TMT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/telecom-media-tech-landing.md)
+[customer dispute managementCDMdispute resolution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/telecom-media-tech-landing.md)
 

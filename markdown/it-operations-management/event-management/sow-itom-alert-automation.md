@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Alert automation, Alert automation, servicenow, Alert automation, ITOM]
 breadcrumb: [Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Alert automation in Service Operations Workspace for ITOM

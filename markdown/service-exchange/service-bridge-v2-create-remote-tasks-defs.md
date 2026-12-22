@@ -8,8 +8,10 @@ product: Service Exchange
 classification: service-exchange
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 10
+reading_time_minutes: 12
 breadcrumb: [Remote task definition, Configure for providers, Service Exchange for Providers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a remote task definition in Service Exchange for Providers
@@ -133,8 +135,10 @@ More detailed information about this remote task definition.
 
     Inbound fields receive data from the consumer instance when a remote task is created or updated.
 
-    **Note:** If the inbound field values are updated, the updated information is shown in a work note on the parent record.
+    **Note:**
 
+    -   If the inbound field values are updated, the updated information is shown in a work note on the parent record.
+    -   Mapping a non-journal field \(source\) to a journal field \(target\) isn't supported and creates empty journal entries. Consumers who want to send a non-journal value as a journal entry need a journal to journal inbound mapping, such as Work notes to Work notes. Add the mappings your consumers need.
 <table id="table_lkx_vzd_25b"><thead><tr><th>
 
 Field
@@ -173,10 +177,18 @@ Sync when
 
 </td><td>
 
-Enables you to specify when a target field on the remote task's parent record is directly updated. You can select:-   **Insert:** Updates the target field on the remote task's parent record only when the remote task is initially inserted.
+Option that specifies when a target field on the remote task's parent record is directly updated. To view a description of each option on the form, point to the Sync when field label. You can select. You can select:-   **Insert:** Updates the target field on the remote task's parent record only when the remote task is initially inserted. Later updates to the field don't update the target field.
 -   **Insert or Update**: Updates the target field on the remote task's parent record every time the remote task is updated.
 -   **Never**: The inbound field never updates a target field on the remote task's parent record directly. For example, you can use this field for state mapping where a flow is used to convert the incoming value before updating the target field.
-**Note:** Irrespective of the option you select here, whenever an inbound field is updated, the changes are reflected in a worknote on parent record.
+The default value is Never.**Note:** Irrespective of the option you select here, whenever an inbound field is updated, the changes are reflected in a worknote on parent record.
+
+</td></tr><tr><td>
+
+Conflict owner
+
+</td><td>
+
+Read-only field. Instance whose value is kept when the same field is mapped inbound and outbound and is updated to different values on both instances before the updates sync. The value comes from the matching outbound field mapping.To change it, update the Conflict owner field on the outbound field.
 
 </td></tr><tr><td>
 
@@ -307,14 +319,24 @@ Maximum length of the field name.
 
 </td></tr><tr><td>
 
-Sync when suggestion
+Sync when
 
 </td><td>
 
-Enables you \(the provider\) to suggest to the consumer when a target field on the remote task's parent record should be directly updated. The consumer can change this setting before activating the definition-   **Insert**: Updates the target field on the remote task's parent record only when the remote task is initially inserted.
+Option that suggests to the consumer when a target field on the remote task's parent record should be directly updated. The consumer can change this setting before activating the definition. To view a description of each option on the form, point to the Sync when suggestion field label.-   **Insert**: Updates the target field on the remote task's parent record only when the remote task is initially inserted. Later updates to the field don't update the target field.
 -   **Insert or Update**: Updates the target field on the remote task's parent record every time the remote task is updated.
 -   **Never**: The inbound field never updates a target field on the remote task's parent record directly. For example, you can use this field for state mapping where a flow is used to convert the incoming value before updating the target field.
+The default value is Never.
 
+</td></tr><tr><td>
+
+Conflict owner
+
+</td><td>
+
+Side whose value is kept when the same field is updated on both the provider and consumer instances before the updates sync.-   Provider: Keeps the provider instance value.
+-   Consumer: Keeps the consumer instance value.
+The default value is Provider.
 
 </td></tr><tr><td>
 
@@ -412,8 +434,30 @@ Target field
 
 Field from the target table that is sent to another ServiceNow instance.**Note:** If you're defining a virtual field mapping, the field you select in the target table is not present in the source table.
 
+</td></tr><tr><td>
+
+Active
+
+</td><td>
+
+This field is enabled by default.
+
+</td></tr><tr><td>
+
+Virtual
+
+</td><td>
+
+Select this check box to enable virtual inbound field mapping. A virtual field is a field that is present in the target table but does not exist in the source table.
+
+ When a source table doesn’t contain a field that exists on a target table, the field is configured as a virtual field. The values specified for the virtual field are passed from the source instance to the target instance.
+
+ The target field can be updated either by using the Virtual Outbound option described in the [Create a transform in Service Exchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-create-transform.md) or by using the `updateVirtualField API`.
+
 </td></tr></tbody>
-</table>11. Select **Submit**.
+</table>    **Note:** Mapping a non-journal field \(source\) to a journal field \(target\) isn't supported and creates empty journal entries. To send a non-journal value as a journal entry, write the value to a journal field on your instance and map journal to journal.
+
+11. Select **Submit**.
 
 12. On the **Consumer criteria** related list, select **New**.
 
@@ -459,4 +503,6 @@ You can create multiple configuration revisions of this published remote task de
 
 
 [Remote tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-remote-task-overview.md)
+
+[Journal field frameworks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-expolre-journal-field-framework.md)
 

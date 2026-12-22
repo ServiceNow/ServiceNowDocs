@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Roles required for B2B2C data models
@@ -26,7 +28,7 @@ Tasks
 
 </th></tr></thead><tbody><tr><td>
 
-sn\_customerservice\_agent \(customer service agent\)
+sn\_acct\_consumer.agent \(account consumer agent\)
 
 </td><td>
 
@@ -34,7 +36,7 @@ Create a case for an account consumer from platform or Customer Service Manageme
 
 </td></tr><tr><td>
 
-awa\_agent and sn\_customerservice\_agent
+awa\_agent and sn\_acct\_consumer.agent
 
 </td><td>
 

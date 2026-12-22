@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Alert metrics in SOW ITOM, Metric trends in SOW ITOM]
 breadcrumb: [Service Operations Workspace, Configure, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View alert metric trends in Service Operations Workspace

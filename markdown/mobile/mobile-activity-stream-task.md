@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using the mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Accessing and posting to the mobile activity stream
@@ -32,15 +34,15 @@ An activity stream enables you to communicate with other users about the work do
 
 2.  Tap an icon displayed within the ribbon in the record title bar to post items to the activity stream.
 
-<table id="choicetable_l4z_wt4_bpb"><thead><tr><th align="left" id="d129885e88">
+<table id="choicetable_l4z_wt4_bpb"><thead><tr><th align="left" id="d132337e90">
 
 Activity stream item
 
-</th><th align="left" id="d129885e91">
+</th><th align="left" id="d132337e93">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d129885e97">
+</th></tr></thead><tbody><tr><td id="d132337e99">
 
 **Text**
 
@@ -52,7 +54,7 @@ Procedure
 4.  Tap **Post** to save your message in the activity stream.
 
 
-</td></tr><tr><td id="d129885e130">
+</td></tr><tr><td id="d132337e132">
 
 **Files**
 
@@ -64,7 +66,7 @@ Procedure
 
 An upload screen opens, detailing the upload progress of the files you selected. In cases where files fail to upload, you are presented with information detailing the reason for the unsuccessful post.
 
-</td></tr><tr><td id="d129885e162">
+</td></tr><tr><td id="d132337e164">
 
 **Multimedia files**
 
@@ -76,7 +78,7 @@ An upload screen opens, detailing the upload progress of the files you selected.
 
 An upload screen opens, detailing the upload progress of the multimedia files you selected. In cases where files fail to upload, you are presented with information detailing the reason for the unsuccessful post.
 
-</td></tr><tr><td id="d129885e194">
+</td></tr><tr><td id="d132337e196">
 
 **Captured photo or video**
 

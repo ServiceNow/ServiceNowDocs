@@ -7,8 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-keywords: [What's the difference between old and new dashboards]
+keywords: [Core UI dashboards, Platform Analytics dashboards, unified analytics]
 breadcrumb: [Explore, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Differences between Core UI and Platform Analytics dashboards

@@ -11,6 +11,8 @@ last_updated: "2026-11-10"
 reading_time_minutes: 5
 keywords: [Alibaba, cloud, Discovery, Service Mapping, Patterns, CMDB]
 breadcrumb: [Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery for Alibaba Cloud
@@ -151,7 +153,7 @@ Assign users with discovery\_admin roles and give them permission for discovery
 
 </td><td>
 
-
+[Managing roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ua-creating-roles.md)
 
 </td></tr><tr><td>
 

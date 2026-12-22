@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 12
-keywords: [Create pivot table report, Create pivot table visualization]
+keywords: [pivot table report creation, pivot table visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a pivot table data visualization in the Visualization Designer

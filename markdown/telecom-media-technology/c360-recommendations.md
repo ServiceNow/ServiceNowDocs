@@ -60,7 +60,7 @@ Launch agentic workflow guidance is a configuration record that determines which
 **Related topics**  
 
 
-[now-assist-spmc]
+[AI in Telecommunications Customer 360](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/ai-customer-360.md)
 
 [Telecommunications Customer 360 home page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/c360-home-page.md)
 

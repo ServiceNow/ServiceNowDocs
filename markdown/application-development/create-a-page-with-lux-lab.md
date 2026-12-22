@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/create-
 release: brazil
 topic_type: task
 last_updated: "2026-09-30"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [Create a page]
 breadcrumb: [Using Lux Lab, Lux Lab, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
@@ -28,11 +28,25 @@ Create a page in a new experience so that you can add elements to it, preview it
 -   In your experience, create a page using one of the following methods.
 -   Create a page from the Explorer panel context menu
 
+    1.  Select and hold \(or right-click\) the `/pages` folder, or a file or folder within your project.
+
+    2.  Select **Add Page**.
+
+    This Lux-specific action scaffolds a new Lux page directly into your project.
+
+-   Create a page by cloning an existing page
+
+    Your project must use an updated version of the `@servicenow/aiux` package that supports cloning.
+
     1.  Right-click the `/pages` folder, or a file or folder within your project.
 
     2.  Select **Add Page…**.
 
-    This Lux-specific action scaffolds a new Lux page directly into your project.
+    3.  Enter a route name.
+
+    4.  Select **Clone an existing page…**.
+
+    The Clone Page dialog opens with your route name filled in as the new route. For the remaining steps, see [Clone a page or widget](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/clone-a-page-or-widget.md).
 
 -   Create a page manually
 
@@ -63,4 +77,7 @@ Your new page is created. You can add elements to the page and preview it as nee
 
 -   [Preview a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/preview-a-page.md)
 -   [Deploy changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/deploy-changes.md)
+-   [Create a page variant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-a-page-variant.md)
+
+**Parent Topic:**[Using Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/using-lux-lab.md)
 

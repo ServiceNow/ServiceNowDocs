@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/md-value-dashboards-enterprise.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 6
 breadcrumb: [Dashboards, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Value dashboards
@@ -16,7 +18,7 @@ The Value dashboard provides real-time visibility into the productivity gains an
 
 The Value dashboard aggregates metrics across all deployed AI agents and systems, enabling you to understand the business impact of your Control Tower implementation. Use this dashboard to track productivity improvements, monitor financial returns, compare agent performance, and communicate value to stakeholders.
 
-To view the Value dashboard on Control Tower, navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Value**.\[Omitted image "aict-value-dashboard.png"\] Alt text: View the Value dashboard and the different value metrics.
+To view the Value dashboard on Control Tower, navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Value**.\[Omitted image "aict-value-dashboard.png"\] Alt text: View the Value dashboard and the different value metrics.
 
 **Note:** All metrics on the Value dashboard default to the last 30 days. Use the time period selector in the top-right corner to adjust the date range and view metrics for different time periods \(for example, last 7 days, last 90 days, or a custom range\).
 
@@ -35,7 +37,9 @@ The Productivity gains section displays the total hours and the money saved acro
 
 Both these metrics include trend lines showing daily fluctuations and a percentage comparison badge indicating whether productivity is increasing or decreasing relative to the previous period.
 
-You can view the AI systems and edit the set the time period for productivity gains. On the AI system productivity gains page, you will see the AI systems listed along with the Productivity gains in hours and Productivity gains in currency. To change the time period, select the calendar drop-down, choose the time period, and select **Apply**.
+In the Productivity Gains section, select the right navigation arrow to access the AI System Productivity Gains page. Here, you will find a list of AI systems along with their productivity gains displayed in both hours and currency.
+
+To change the time period, select the calendar drop-down menu, select the desired time period, and then select **Apply**.
 
 ## Value breakdown by AI system
 
@@ -97,6 +101,8 @@ The dashboard displays:
 -   **Breakdown tables**
 
     The By department tab lists each department with these columns: usage, assists consumed, tokens consumed, cost, and total users. The By user tab shows the same breakdown for individual users. In both tabs, you can search, filter, and sort the table.
+
+    The By user tab shows per-user usage and cost with anonymous IDs by default. Your administrator can show real user details instead, or hide the tab, to match your organization's privacy requirements. For more information, see [User identity display in usage reporting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mv-user-identity-display.md).
 
 
 ## Total AI cost

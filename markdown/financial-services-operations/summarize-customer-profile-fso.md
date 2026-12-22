@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Agentic Contact Center for Banking, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use Agentic Contact Center for Banking, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Summarize a banking customer profile with AI
@@ -36,15 +38,15 @@ The Customer profile summarization skill provides a concise, comprehensive summa
 
 3.  After the summary is generated, you can perform additional actions.
 
-<table id="choicetable_ybr_pjr_mbc"><thead><tr><th align="left" id="d44387e116">
+<table id="choicetable_ybr_pjr_mbc"><thead><tr><th align="left" id="d45816e118">
 
 Option
 
-</th><th align="left" id="d44387e119">
+</th><th align="left" id="d45816e121">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d44387e125">
+</th></tr></thead><tbody><tr><td id="d45816e127">
 
 **Refresh the customer summary**
 
@@ -52,7 +54,7 @@ Procedure
 
 Select the refresh icon \(\[Omitted image "icon-refresh.png"\] Alt text: Refresh icon.\) to generate another customer summary.
 
-</td></tr><tr><td id="d44387e140">
+</td></tr><tr><td id="d45816e142">
 
 **Provide feedback for the summary**
 
@@ -60,7 +62,7 @@ Select the refresh icon \(\[Omitted image "icon-refresh.png"\] Alt text: Refresh
 
 If you think that the summary was helpful, select the helpful icon \(\[Omitted image "icon-helpful.png"\] Alt text: Helpful icon.\). If you think that the summary wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text: Not helpful icon.\).This feedback improves the generative AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated summary and stores it in the generative AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d44387e163">
+</td></tr><tr><td id="d45816e165">
 
 **View the information about the case summary**
 
@@ -68,7 +70,7 @@ If you think that the summary was helpful, select the helpful icon \(\[Omitted i
 
 If you want to review details about the summary, select the more info icon \(\[Omitted image "icon-more-info.png"\] Alt text: More info icon.\).
 
-</td></tr><tr><td id="d44387e178">
+</td></tr><tr><td id="d45816e180">
 
 **Expand or collapse the summary**
 
@@ -82,7 +84,7 @@ Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text: Expa
 
 Use an AI agent to engage in Q&amp;A, anticipate customer needs, and surface insights. For more information, see [Generate customer insights in the Customer 360 page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/generate-customer-insights-customer-360-workspace.md).
 
-**Parent Topic:**[Using Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-agentic-contact-center-for-banking.md)
+**Parent Topic:**[Using Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-fso-applications.md)
 
 **Related topics**  
 

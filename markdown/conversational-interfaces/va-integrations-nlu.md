@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Virtual Agent, Designer, topic, block, channel, Slack, Workplace, Microsoft, Teams, MSTeams, channel, chat, custom]
 breadcrumb: [Exploring other Virtual Agent NLU features, Build and deploy NLU conversations, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Deploying Virtual Agent NLU topics in other channels
@@ -50,7 +53,7 @@ When you're designing your conversation, built-in guardrails identify the Virtua
 
 ## Finding the channels available in your instance
 
-To see a list of the available channels in your instance, use the filter icon \(\[Omitted image "filter-icon.png"\] Alt text:\) in Virtual Agent Designer \(**Conversational Interfaces** &gt; **Virtual Agent** &gt; **Designer**\). The Messaging Channels \[sys\_cs\_channel\] table also shows the available channels.
+To see a list of the available channels in your instance, use the filter icon \[Omitted image "filter-icon.png"\] Alt text: in Virtual Agent Designer \(**Conversational Interfaces** &gt; **Virtual Agent** &gt; **Designer**\). The Messaging Channels \[sys\_cs\_channel\] table also shows the available channels.
 
 \[Omitted image "va-custom-channels.png"\] Alt text: Use the filter icon to find topics based on channel support on the Virtual Agent Designer topics home page.
 

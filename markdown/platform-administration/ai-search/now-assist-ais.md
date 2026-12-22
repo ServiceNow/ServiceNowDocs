@@ -11,6 +11,10 @@ last_updated: "2026-11-10"
 reading_time_minutes: 6
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [ServiceNow Store applications and integrations, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # ServiceNow Otto for AI Search
@@ -38,7 +42,7 @@ In Service Portal, Virtual Agent, Employee Center, and global searches, ServiceN
     Actions Genius Results use the Now LLM Service to select, filter, and display the most relevant Catalog Item and Virtual Agent topic results as answers.
 
 
-If a search is broad or unclear, ServiceNow Otto for AI Search may ask follow‑up questions before answering. This disambiguation step helps clarify what the user is looking for and is configurable. For configuration details, see .
+If a search is broad or unclear, ServiceNow Otto for AI Search may ask follow‑up questions before answering. This disambiguation step helps clarify what the user is looking for and is configurable. For configuration details, see [Configure disambiguation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/nava-configure-disambiguation-manually.md).
 
 AI Genius Result answers enhance search results with actionable answer cards. Each answer card includes links to its source records or external documents.
 

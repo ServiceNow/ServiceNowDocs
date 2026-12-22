@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace]
 breadcrumb: [Personalizing views for prioritization, Prioritize portfolio plan work, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Personalize Kanban view
@@ -39,15 +41,15 @@ Kanban preferences are saved in the portfolio plan level. So, these settings are
 
 4.  Select the Personalize icon \(\[Omitted image "icon-settings.png"\] Alt text: Personalize icon.\) to update the view, based on your preferences.
 
-<table id="choicetable_x5r_jqv_yxb"><thead><tr><th align="left" id="d225221e178">
+<table id="choicetable_x5r_jqv_yxb"><thead><tr><th align="left" id="d230800e180">
 
 Choice
 
-</th><th align="left" id="d225221e181">
+</th><th align="left" id="d230800e183">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d225221e187">
+</th></tr></thead><tbody><tr><td id="d230800e189">
 
 **Update Vertical lane and Horizontal lane values**
 
@@ -55,7 +57,7 @@ Action
 
 Choose your desired values from the vertical lane and horizontal lane fields, using the drop-down. You may choose not to have any **Horizontal lane** value, by selecting **None** from the drop-down list.\[Omitted image "lanes.gif"\] Alt text: Update the Vertical and Horizontal lane values.**Note:** If the portfolio plan contains planning items of the same type, you will be able to select more columns related to the planning type. For example, if all the planning items are 'Demands', then the column will also have values like 'Investment class', 'Investment type', and more. By default, the Vertical lane value is 'Planning state' and the Horizontal lane value is 'Priority' for the Kanban tab.
 
-</td></tr><tr><td id="d225221e209">
+</td></tr><tr><td id="d230800e211">
 
 **Edit the items to show on card**
 

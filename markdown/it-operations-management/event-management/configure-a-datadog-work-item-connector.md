@@ -7,9 +7,11 @@ release: brazil
 product: Event Management
 classification: event-management
 topic_type: task
-last_updated: "2026-09-30"
+last_updated: "2026-11-25"
 reading_time_minutes: 3
 breadcrumb: [Configure a pull connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure a Datadog work item connector instance
@@ -23,7 +25,9 @@ Configure a Datadog work item to aggregate related alerts and signals from Datad
 
 ## About this task
 
-ServiceNow represents a work item as an alert. Each related alert is retained individually, enabling grouping and correlation across multiple resources and monitoring systems. Alerts aren't limited to those Datadog grouped. As a result, ServiceNow identifies broader incidents, reduces duplicate alerts, and provides a more comprehensive operational view.
+ServiceNow represents a Datadog Case as a single alert. Each work item that Datadog grouped into the Case is retained as an individual related alert, enabling grouping and correlation across multiple resources and monitoring systems. Alerts aren't limited to those Datadog grouped. As a result, ServiceNow identifies broader incidents, reduces duplicate alerts, and provides a more comprehensive operational view.
+
+View the related alerts in the **Related Records** tab from the Express List preview panel or the alert record in Service Operations Workspace.
 
 Note the following before you start:
 
@@ -44,15 +48,15 @@ Note the following before you start:
 
 4.  Fill in the fields.
 
-<table><thead><tr><th align="left" id="d704256e161">
+<table><thead><tr><th align="left" id="d726992e181">
 
 Field
 
-</th><th align="left" id="d704256e164">
+</th><th align="left" id="d726992e184">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d704256e170">
+</th></tr></thead><tbody><tr><td id="d726992e190">
 
 **Name**
 
@@ -60,7 +64,7 @@ Description
 
 Name of the connector. The pull connector instance name must match the push connector instance name.
 
-</td></tr><tr><td id="d704256e179">
+</td></tr><tr><td id="d726992e199">
 
 **Description**
 
@@ -68,7 +72,7 @@ Name of the connector. The pull connector instance name must match the push conn
 
 Any optional information that you want to use to identify this record.
 
-</td></tr><tr><td id="d704256e188">
+</td></tr><tr><td id="d726992e208">
 
 **Host IP**
 
@@ -76,7 +80,7 @@ Any optional information that you want to use to identify this record.
 
 Use your Datadog site's API host. For example, `api.datadoghq.eu`
 
-</td></tr><tr><td id="d704256e202">
+</td></tr><tr><td id="d726992e222">
 
 **Credential**
 
@@ -84,7 +88,7 @@ Use your Datadog site's API host. For example, `api.datadoghq.eu`
 
 The ServiceNow credential record that stores your Datadog API key or access token. The authentication method is controlled by the `useAccessToken` connector instance value. For more information, see the Connector instance value parameters table.
 
-</td></tr><tr><td id="d704256e221">
+</td></tr><tr><td id="d726992e241">
 
 **Active**
 
@@ -92,7 +96,7 @@ The ServiceNow credential record that stores your Datadog API key or access toke
 
 This option appears only after the form is saved.
 
-</td></tr><tr><td id="d704256e230">
+</td></tr><tr><td id="d726992e250">
 
 **Bi-directional**
 
@@ -100,7 +104,7 @@ This option appears only after the form is saved.
 
 Select to enable bi-directional exchange of values to and from the external event source. This option is available only when the connector definition has bi-directional values configured. After a work item alert is closed in ServiceNow, the corresponding case is automatically closed in Datadog.
 
-</td></tr><tr><td id="d704256e248">
+</td></tr><tr><td id="d726992e268">
 
 **Last bi-directional status**
 
@@ -124,7 +128,7 @@ The value of this field is automatically populated. This option appears only whe
     |**caseApiPath**|Set as `/api/v2/cases/`.|
     |**eventApiPath**|Set as `/api/v2/events/`.|
 
-5.  Right-select the form header and select **Save**.
+5.  Select and hold \(or right-click\) the form header and select **Save**.
 
 6.  Select **Test connector** to verify the connection.
 

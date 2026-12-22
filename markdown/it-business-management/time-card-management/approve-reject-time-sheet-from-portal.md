@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Time Sheet Portal, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Approve or reject a time sheet through Time Sheet Portal
@@ -38,15 +40,15 @@ During out-of-office time, the user manager can [delegate another user](https://
 
 4.  Click **Approve** or **Reject**.
 
-<table id="choicetable_z2p_nk2_zfb"><thead><tr><th align="left" id="d354827e118">
+<table id="choicetable_z2p_nk2_zfb"><thead><tr><th align="left" id="d364907e120">
 
 Action
 
-</th><th align="left" id="d354827e121">
+</th><th align="left" id="d364907e123">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d354827e127">
+</th></tr></thead><tbody><tr><td id="d364907e129">
 
 **Approve**
 
@@ -57,7 +59,7 @@ Result
 -   A Time Card Daily record is created for each time card to record the time logged.
 
 
-</td></tr><tr><td id="d354827e164">
+</td></tr><tr><td id="d364907e166">
 
 **Reject**
 

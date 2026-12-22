@@ -1,6 +1,6 @@
 ---
 title: Extension points for batch processing in Service Operations Workspace
-description: Use the implementation extension point to create implementations and execute batch processing to update multiple records, which improves the performance of the system.
+description: Use the implementation extension point to create implementations and execute batch processing to update multiple records.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/mra-extension-points-batch-processing-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Incident Management in Service Operations Workspace reference, Incident Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Extension points for batch processing in Service Operations Workspace
 
-Use the implementation extension point to create implementations and execute batch processing to update multiple records, which improves the performance of the system.
+Use the implementation extension point to create implementations and execute batch processing to update multiple records.
 
 The Multiple Record Associator \(MRA\) component enables you to create implementation extension points for batch processing of multiple records.
 
@@ -24,9 +26,9 @@ When you have multiple records to update, a business rule executes and updates o
 
 You can use the `RelatedListIncidentItemUpdateHandler` script include to update multiple records with batch processing. For example, you could use this script include when associating and updating multiple child incidents with a parent incident.
 
-The **RelatedListIncidentItemUpdateHandler** script include contains the `global.RelatedListItemUpdateHandler` implementation extension point and is used when batch processing multiple records on a related list.
+The `RelatedListIncidentItemUpdateHandler` script include contains the `global.RelatedListItemUpdateHandler` implementation extension point and is used when batch processing multiple records on a related list.
 
-The extension point used in the **related\_list\_edit\_helper** script include uses API to facilitate invoking custom code. This extension point overrides the execution of the business rule to ensure that the implementation extension point is executed when updating multiple records instead of the business rule. You can also add a business rule that must be overridden. When multiple records are updated, this script include is triggered, and batch processing occurs that bypasses that business rule.
+The extension point used in the `related_list_edit_helper` script include uses API to facilitate invoking custom code. This extension point overrides the execution of the business rule to ensure that the implementation extension point is executed when updating multiple records instead of the business rule. You can also add a business rule that must be overridden. When multiple records are updated, this script include is triggered, and batch processing occurs that bypasses that business rule.
 
 The `RelatedListIncidentItemUpdateHandler` script include contains the following functions:
 

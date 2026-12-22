@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Employee self-service, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Acknowledge receipt of assets on the Employee Center portal
@@ -69,15 +71,15 @@ Select **My Assets** in the global header navigation bar of the Employee Center 
 
 2.  Acknowledge after you receive the asset.
 
-<table id="choicetable_rv3_cx5_jfc"><thead><tr><th align="left" id="d70955e216">
+<table id="choicetable_rv3_cx5_jfc"><thead><tr><th align="left" id="d72486e218">
 
 Asset
 
-</th><th align="left" id="d70955e219">
+</th><th align="left" id="d72486e221">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d70955e225">
+</th></tr></thead><tbody><tr><td id="d72486e227">
 
 **Hardware**
 
@@ -97,7 +99,7 @@ Action
     -   Any receive task associated with that asset is automatically closed.
  **Note:** If the details of the asset that you received don't match the information shown in the Receive Asset dialog box, you can raise an issue by selecting the **Raise issue** option. For more details, see [Raise issue related to your asset on the Employee Center portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/report-asset-issue-attestation.md).
 
-</td></tr><tr><td id="d70955e338">
+</td></tr><tr><td id="d72486e340">
 
 **Consumables**
 

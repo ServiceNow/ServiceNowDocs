@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configuring Express List views for users and user groups, Manage and monitor alerts, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a predefined Express List view for users
@@ -149,15 +151,15 @@ Add an alert tag filter condition
 
 5.  Assign users and groups to the Express List view.
 
-<table id="choicetable_lyp_4hp_k1c"><thead><tr><th align="left" id="d784391e379">
+<table id="choicetable_lyp_4hp_k1c"><thead><tr><th align="left" id="d809760e381">
 
 Task
 
-</th><th align="left" id="d784391e382">
+</th><th align="left" id="d809760e384">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d784391e388">
+</th></tr></thead><tbody><tr><td id="d809760e390">
 
 **Assign a user to the selected Express List view**
 
@@ -169,7 +171,7 @@ Procedure
 4.  Select the save icon \[Omitted image "save-icon.png"\].
 
 
-</td></tr><tr><td id="d784391e428">
+</td></tr><tr><td id="d809760e430">
 
 **Assign a user group to the selected Express List view**
 

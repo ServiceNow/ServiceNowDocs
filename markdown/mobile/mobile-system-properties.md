@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/mobile/mobile-system-properties
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 8
 breadcrumb: [Offline mode, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # System properties in offline mode
@@ -159,9 +161,11 @@ Security
 
 </td><td>
 
-Defines how long offline cached data remains valid on the device before expiring and being automatically deleted in accordance with security policies. Defaults to 48 hours \(2 days\).
+Defines how long downloaded offline data remains valid on a device. Each full cache download sets an expiration date based on this property, and the app deletes the cached data from the device when that time is reached. This limits how long records remain on a lost or stolen device. Only local data is deleted, and the instance isn't affected.
 
- Default value: 172800 \(The property value is in seconds\).
+ The countdown starts at the full download and applies whether or not the user is online. It doesn't extend automatically. Downloading the full cache again resets it, but incremental updates don't. When the app is in the foreground, users receive warnings 60, 30, 15, and 5 minutes before expiry. This allows users to reconnect, refresh the cache, or sync pending Outbox work. Offline data is also deleted on sign-out, when the cache is cleared manually, or when the user switches instances, regardless of this setting.
+
+ Default value: 172800 \(48 hours\). There is no enforced maximum. Longer periods let users stay offline longer, but locally stored data can become outdated and remain readable on a lost device for longer. Set the value to cover the longest expected period without connectivity, typically one or two work shifts.
 
 </td></tr><tr><td>
 
@@ -314,14 +318,13 @@ Scheduled jobs
 
 </td><td>
 
-Defines the number of minutes before the user's scheduled time that offline payload generation begins. This value offsets the start of generation ahead of the agent's schedule.Example: If the agent schedule is set to 10:00 and `glide.sg.offline.scheduled_download.cachesync_offset` is configured to 30 minutes, offline cache generation starts at 09:30.
+Defines the time window, in minutes, that the Scheduled Download of Offline Payload job uses to find upcoming shifts and prepare offline data for field users. Each run prepares data for shifts starting between the run time and the offset, so preparation time depends on how often the job runs.Default value: 60 minutes
 
-Configuration:
+Examples
 
--   Property Type: Integer
--   Default value: 60
-
-**Note:** This property should not be set to start earlier than the mobile offline scheduling job run time. Setting it earlier than the job execution prevents offline payloads from being generated.
+-   Default \(job interval 60 minutes, offset 60 minutes\): The job runs at 9:00 AM and covers shifts starting from 9:00 to 10:00 AM. Each shift is prepared once, up to 60 minutes before it starts.
+-   Offset shorter than the job interval \(job interval 60 minutes, offset 15 minutes\): The job runs at 9:00 AM and covers only shifts starting from 9:00 to 9:15 AM. A 9:30 AM shift falls outside the window, and it has started by the next run at 10:00 AM. The offline data is never prepared in advance.
+-   Offset longer than the job interval \(job interval 10 minutes, offset 15 minutes\): The job runs at 9:20 and 9:30 AM. A 9:32 AM shift falls in both windows, so its data may be prepared twice and trigger duplicate notifications.
 
 </td></tr><tr><td>
 
@@ -337,7 +340,7 @@ Scheduled jobs
 
 </td><td>
 
-Define how many minutes before the user's scheduled time the download reminder is sent. The reminder appears only when no cache exists or the existing cache has expired.The following two properties work together. This property \(default: 15 minutes\) defines how early the mobile app prompts the agent to download, while glide.sg.offline.scheduled\_download.cachesync\_offset \(default: 60 minutes\) defines how early the server pre-builds the cache.
+Sets how many minutes before a user's shift the mobile app reminds them to download offline data. The reminder appears only if background download is enabled and the user doesn't have a valid offline cache. To spread out downloads, the platform randomizes each reminder between this value and just under double it. With the default of 15, reminders arrive 15 to 29 minutes before the shift. The value must be 1 or higher. This setting is independent of the cache sync offset, which controls when the server prepares offline data, not when the reminder is sent.
 
 Configuration:
 

@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [add widget, dashboard widget, chart widget, dial widget, CWM]
-breadcrumb: [Monitor and track work using dashboards in CWM, Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Monitor and track work using dashboards in CWM, Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add widgets to a dashboard in Collaborative Work Management
@@ -53,15 +55,15 @@ For custom widgets, the columns common to CWM task types and other work item typ
 
 7.  Add a predefined widget or create a custom one.
 
-<table id="choicetable_at1_rhy_hkc"><thead><tr><th align="left" id="d356832e196">
+<table id="choicetable_at1_rhy_hkc"><thead><tr><th align="left" id="d366926e198">
 
 Goal
 
-</th><th align="left" id="d356832e199">
+</th><th align="left" id="d366926e201">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d356832e205">
+</th></tr></thead><tbody><tr><td id="d366926e207">
 
 **Add a predefined widget**
 
@@ -69,7 +71,7 @@ Action
 
 Select **Add** next to a predefined widget to add it to the dashboard as-is.\[Omitted image "cwm-widget-add-option.png"\] Alt text: Add option for predefined widgets next to the widget name.
 
-</td></tr><tr><td id="d356832e223">
+</td></tr><tr><td id="d366926e225">
 
 **Create a custom widget**
 

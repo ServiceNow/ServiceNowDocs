@@ -10,19 +10,23 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Explore, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # State progression for normal, standard, and emergency changes
 
 Each change request model progresses through a number of state values in a specific order.
 
-To enable state transitions, you can attach a process with defined conditions to the change model states. For more information, see [Attach a process for Change model states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/attach-process-change-model.md).
+To configure the states that your change moves through, see, [Configure change model states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/configure-change-model-states.md).
 
-## Change type progression
+To enable state transitions, you can attach a process with defined conditions to the change model states. For more information, see [Attach a process for Change model states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/attach-process-change-model.md).'
 
-Each change type progresses through the same states in a different sequence:
+## Change model state progression
 
--   Normal changes progress through all states: **New**, **Assess**, **Authorize**, **Scheduled**, **Implement**, **Review**, and **Closed**.
+Each change model progresses through the same states in a different sequence:
+
+-   Normal changes progress through all states: **New**, **Assess**, **Authorize**,**Scheduled**, **Implement**, **Review**, and **Closed**.
 -   Standard changes are pre-authorized, so they bypass the **Assess** and **Authorize** states and move from New to Scheduled.
 -   Emergency changes bypass the **Assess** state but still require the **Authorize** state before scheduling.
 
@@ -30,11 +34,11 @@ For the state values and descriptions, see [State model and transitions](https:/
 
 ## State transition triggers
 
-A change request moves between states based on defined conditions, user actions, and approval outcomes and not on elapsed time. A change manager attaches a process with the change model states using Workflow Studio or business rules. When the conditions for a state are met, the change request progresses to the next state. For example, the change request progresses when a required approval is granted or when a user submits the change. For more information on configuration details, see [Attach a process for Change model states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/attach-process-change-model.md).
+A change request moves between states based on defined conditions, user actions, and approval outcomes and not on elapsed time. A change manager attaches a process with the change model states using Workflow Studio or business rules. When the conditions for a state are met, the change request progresses to the next state. For example, when a required approval is granted, or a user submits the change. For more information on configuration details, see [Attach a process for Change model states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/attach-process-change-model.md).
 
 <table id="table_bls_cnj_11b"><thead><tr><th>
 
-Step
+ 
 
 </th><th>
 
@@ -62,7 +66,7 @@ Yes
 
 </td><td rowspan="7" align="center">
 
-\[Omitted image "NormalChangeStateModel2.png"\] Alt text: Normal change state model
+\[Omitted image "normal\_change\_state\_model.svg"\] Alt text: Normal change state model
 
 </td></tr><tr><td>
 
@@ -139,7 +143,7 @@ No
 </td></tr></tbody>
 </table><table id="table_zfv_rfl_b1b"><thead><tr><th>
 
-Step
+ 
 
 </th><th>
 
@@ -167,7 +171,7 @@ Yes
 
 </td><td rowspan="5" align="center">
 
-\[Omitted image "StandardChangeStateModel2.png"\] Alt text: Standard change state model
+\[Omitted image "Standard\_change\_state\_model.svg"\] Alt text: Standard change state model
 
 </td></tr><tr><td>
 
@@ -220,7 +224,7 @@ No
 </td></tr></tbody>
 </table><table id="table_imz_sgl_b1b"><thead><tr><th>
 
-Step
+ 
 
 </th><th>
 
@@ -248,7 +252,7 @@ Yes
 
 </td><td rowspan="6" align="center">
 
-\[Omitted image "EmergencyChangeStateModel2.png"\] Alt text: Emergency change state model
+\[Omitted image "Emergency\_change\_state\_model.svg"\] Alt text: Emergency change state model
 
 </td></tr><tr><td>
 

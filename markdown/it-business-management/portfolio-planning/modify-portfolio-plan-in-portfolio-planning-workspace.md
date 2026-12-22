@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace]
 breadcrumb: [Manage portfolio plans, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Modify a portfolio plan
@@ -39,15 +41,15 @@ Role required: sn\_align\_core.apw\_user or business\_stakeholder
 
 4.  Update the details of the portfolio plan or delete it using the Portfolio plan actions menu.
 
-<table id="choicetable_hjj_wbj_gvb"><thead><tr><th align="left" id="d130858e143">
+<table id="choicetable_hjj_wbj_gvb"><thead><tr><th align="left" id="d133109e145">
 
 Choice
 
-</th><th align="left" id="d130858e146">
+</th><th align="left" id="d133109e148">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d130858e152">
+</th></tr></thead><tbody><tr><td id="d133109e154">
 
 **Update portfolio plan**
 
@@ -61,7 +63,7 @@ For more information on using this wizard, see [Create a portfolio plan](https:/
 3.  Select **Update**.
 
 
-</td></tr><tr><td id="d130858e192">
+</td></tr><tr><td id="d133109e194">
 
 **Delete portfolio plan**
 

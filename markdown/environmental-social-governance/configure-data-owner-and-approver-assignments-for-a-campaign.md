@@ -9,6 +9,8 @@ last_updated: "2026-08-04"
 reading_time_minutes: 1
 keywords: [data owner, approvers, approval levels, campaign owners]
 breadcrumb: [Configuring GRC: Metrics, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure data owner and approver assignments for a campaign
@@ -28,45 +30,39 @@ The approval levels you configure apply regardless of the campaign's approval mo
 
 1.  Navigate to **All** &gt; **Operational Sustainability Management** &gt; **Operational Sustainability Workspace**.
 
-2.  From the left panel, select the **List** icon.
+2.  Select the List icon \[Omitted image "image.ListsIcon"\] Alt text:.
 
-3.  Select **Metrics** &gt; **Campaigns**.
+3.  In the Default lists tabs, navigate to **Metrics** &gt; **Campaigns**.
 
 4.  Open the campaign.
 
-5.  Select **Owners**.
+5.  To add a data owner, navigate to **Assignment** &gt; **Owners**.
 
-6.  On the form, fill in the fields.
+    1.  On the form, fill in the fields.
 
-    |Field|Description|
-    |-----|-----------|
-    |Owner type|Type of data owner assigned to the campaign.|
-    |Data owner|User or group that receives all metric data tasks for the campaign.|
+        |Field|Description|
+        |-----|-----------|
+        |Owner type|Type of data owner assigned to the campaign.|
+        |Data owner|User or group that receives all metric data tasks for the campaign.|
 
-7.  Select **Save**.
+    2.  Select **Save owner**.
 
-8.  Select **Approvers**.
+6.  To add an approver, navigate to **Assignment** &gt; **Approvers**.
 
     **Note:** For more information, select **Approver configuration** from the **Approvers** tab.
 
-9.  In the **Users** or **User groups** field for **Level 1**, select one or more approvers.
+    1.  To set the first approval level, in the **Users** or **User groups** field for **Level 1**, select one or more approvers.
 
-10. Add another approval level.
+    2.  To add another approval level, select **Add level**, then select the approvers for that level.
 
-    Select **Add level**, and select approvers for that level.
+    3.  To sync the approvers with a matching approver configuration, select **Sync from approver configuration**.
 
-11. Sync the approvers with a matching approver configuration.
-
-    Select **Sync from approver configuration**.
-
-12. If the campaign is already published, confirm the change when prompted.
-
-13. Select **Confirm approvers**.
+    4.  Select **Confirm approvers**.
 
 
 ## Result
 
-The data owner receives all metric data tasks for the campaign. Approvers approve each level in sequence before the campaign cycle can move to the next stage.
+The data owner receives all metric data tasks for the campaign cycles that the system generates after you save the change. A cycle that already exists keeps its owner and approvers. Approvers approve each level in sequence before the campaign cycle can move to the next stage.
 
 **Parent Topic:**[Configuring GRC: Metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/configuring-grc-metrics.md)
 

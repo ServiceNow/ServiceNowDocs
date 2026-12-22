@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/update-pdf-format-for-bia-bcp-event.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-12"
 reading_time_minutes: 4
 breadcrumb: [Configure, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Format PDF templates for BIAs, BCPs, and Events
@@ -73,7 +75,7 @@ Beginning with the Xanadu release, the content in PDFs of Business Impact Analys
 
 5.  To add blocks for advanced search, select **Add Blocks**.
 
-<table id="choicetable_ib1_wzc_tcc"><tbody><tr><td id="d232492e249">
+<table id="choicetable_ib1_wzc_tcc"><tbody><tr><td id="d235046e251">
 
 **To add an existing document block to the template**
 
@@ -81,7 +83,7 @@ Beginning with the Xanadu release, the content in PDFs of Business Impact Analys
 
 In Search blocks, type in the name of an existing document block, select the document block, and select **Insert**.
 
-</td></tr><tr><td id="d232492e261">
+</td></tr><tr><td id="d235046e263">
 
 **To add a new document block to the template**
 
@@ -96,13 +98,7 @@ Select **Create New Block**.
 
     For more information on Document Templates, see [Configure a PDF document template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/configure-editable-pdf.md).
 
-7.  To copy an existing template, select it from the list and select **Copy**.
-
-8.  To update an existing template, select it from the list and select **Preview**.
-
-9.  To update an existing template, select it from the list and select **Update**.
-
-10. To update the BCP template, select it from the list view and select **Edit**.
+7.  To update the BCP template, select it from the list view and select **Edit**.
 
     The BCP template is shown in the example.
 
@@ -112,7 +108,7 @@ Select **Create New Block**.
 
         You can update the title of the PDF and the fonts according to your organizational templates.
 
-11. To update the Events template, select it from the list view and select **Edit**.
+8.  To update the Events template, select it from the list view and select **Edit**.
 
     The Events template is shown in the example.
 
@@ -123,6 +119,12 @@ Select **Create New Block**.
     1.  Select the desired UI action, update the template, and save the changes.
 
         You can save the PDF for future reference.
+
+9.  To copy an existing template, select it from the list and select **Copy**.
+
+10. To preview an existing template, select it from the list and select **Preview**.
+
+11. To update an existing template, select it from the list and select **Update**.
 
 12. To add a company logo to the PDF, use a PDF editor or insert it into the source document before exporting it as a PDF.
 

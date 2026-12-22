@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-21"
 reading_time_minutes: 1
 breadcrumb: [F5 BIG-IP, Load balancers, Network device discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a serverless schedule for F5 BIG-IP REST OAuth 2.0 authentication-based discovery

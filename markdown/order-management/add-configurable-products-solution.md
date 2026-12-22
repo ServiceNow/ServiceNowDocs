@@ -1,54 +1,61 @@
 ---
 title: Add configurable products to a solution
-description: Trigger a configurable product action in a session to add a child configuration to the solution.
+description: Add child configurations to a solution by triggering a configurable product action rule. When a rule's condition is met, a new child configuration is created automatically.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/add-configurable-products-solution.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-05"
+reading_time_minutes: 2
 keywords: [add configurable product, child configuration, solution, buyer]
-breadcrumb: [Using ServiceNow CPQ, ServiceNow CPQ Configurator, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+breadcrumb: [Using solutions: the buyer workflow, Using ServiceNow CPQ, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add configurable products to a solution
 
-Trigger a configurable product action in a session to add a child configuration to the solution.
+Add child configurations to a solution by triggering a configurable product action rule. When a rule's condition is met, a new child configuration is created automatically.
 
 ## Before you begin
 
-You are in an active configuration session for a solution-enabled product. For more information, see [Launch a solution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/launch-solution.md).
+You have an active configuration session with a launched solution. For more information, see [Launch a solution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/launch-solution.md).
 
-Role required: none
+Role required: config
 
 ## Procedure
 
-1.  In the active configuration session, interact with the fields or selections that trigger a configurable product action rule.
+1.  In the active configuration session, interact with the fields or selections that correspond to your configured rules.
 
-2.  Verify that the solution navigation sidebar updates to include the new child configuration.
+    For example, if an action rule triggers when a specific field equals a certain value, select or enter that value in the configuration form.
+
+2.  Verify that the new child configuration appears in the solution navigation sidebar.
+
+    If this is the first child configuration in the solution, the sidebar appears at this point.
+
+    The child configuration appears as a new node in the sidebar, with the same name as the configurable product defined in the triggered action. Any field mappings defined for that action are applied immediately to the new configuration.
 
 
 ## Result
 
-A child configuration is created for the configurable product defined in the triggered action. The child configuration uses the blueprint specified in that action. Any field mappings defined for the action are applied when the child configuration is created.
-
-If the child configuration does not appear in the solution navigation sidebar, verify that the configurable product has a deployed blueprint associated with it.
+A new child configuration is created with the blueprint and field mappings specified in the triggered action rule. The child configuration is now available for further editing in the solution.
 
 ## What to do next
 
 After adding a configurable product:
 
--   To move to the new child configuration and complete its configuration, see [Navigate within a solution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/navigate-solution.md).
+-   To navigate to the new child configuration and complete its setup, see [Navigate within a solution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/navigate-solution.md).
 -   To remove a child configuration that is no longer needed, see [Remove a configurable product from a solution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/remove-child-configuration.md).
+-   To review all products added across the solution, see [View the solution bill of materials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/view-solution-bom.md).
 
-**Parent Topic:**[Using ServiceNow CPQ](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/cpq-using.md)
+**Parent Topic:**[Using solutions: the buyer workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/solution-configuration-using.md)
 
 **Related topics**  
 
 
-[Create a configurable product action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-configurable-product-action.md)
+[Node cloning for solution configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/node-cloning-for-solution-configuration.md)
 
-[Define field mappings for a solution configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/define-field-mappings-sol-config.md)
+[Solution configuration limits for buyers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/cpq-solution-configuration-limits.md)
 
-[Solution configuration limits](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
+[Solution configuration terminology](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/cpq-solution-configuration-terminology.md)
 

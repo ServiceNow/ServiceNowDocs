@@ -18,7 +18,7 @@ Use the **glide.security.url.whitelist** system property to add extra layer of v
 
 If the **glide.security.url.whitelist.strict\_check** system property isn't set to the recommended value of **true** then all external URLs are allowed for redirection when **glide.security.url.whitelist** is empty. If **glide.security.url.whitelist** is not empty, then only external URLs in the list are allowed. Either setting **glide.security.url.whitelist.strict\_check** to **true** or ensuring **glide.security.url.whitelist** is set to a non-empty value with the allowed external URLs leaves the instance in a secure state.
 
-Ensure that the property **glide.security.url.whitelist.strict\_check** is set to **true** or the property **glide.security.url.whitelist.strict\_check** is set to a value.
+Ensure that the property **glide.security.url.whitelist.strict\_check** is set to **true** or the property **glide.security.url.whitelist** is set to a value.
 
 ## More information
 

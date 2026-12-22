@@ -134,3 +134,5 @@ For the same task through the ServiceNow Lux Lab for VS Code instead of the CLI,
 
 Scaffolding a second extending application that overrides the same host route is a supported scenario, though the tooling doesn't resolve it for you. For the ordering rules, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ownership-and-maintenance-considerations.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ownership-and-maintenance-considerations.md).
 
+**Parent Topic:**[Extend experiences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/extend-experiences.md)
+

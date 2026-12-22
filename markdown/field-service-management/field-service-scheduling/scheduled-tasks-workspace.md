@@ -10,11 +10,17 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Working on scheduled tasks, Using Dispatcher Workspace, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage scheduled tasks in Dispatcher Workspace
 
 As a dispatcher, you can move scheduled tasks to the Assigned state or move them back to the Pending dispatch state in Dispatcher Workspace.
+
+## About this task
+
+**Note:** Resizing a multi-day task on the calendar in Dispatcher Workspace updates its **Scheduled start** and **Estimated end**. To change the work duration of a multi-day task, update **Estimated work duration** in the work order task record.
 
 ## Before you begin
 
@@ -28,15 +34,15 @@ Role required: wm\_dispatcher or wm\_crew\_moderator
 
 3.  Assign or update a scheduled task.
 
-<table id="choicetable_qhx_zpy_3sb"><thead><tr><th align="left" id="d47631e100">
+<table id="choicetable_qhx_zpy_3sb"><thead><tr><th align="left" id="d48387e120">
 
 Option
 
-</th><th align="left" id="d47631e103">
+</th><th align="left" id="d48387e123">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d47631e109">
+</th></tr></thead><tbody><tr><td id="d48387e129">
 
 **Assign a scheduled task**
 
@@ -48,7 +54,7 @@ Steps
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d47631e139">
+</td></tr><tr><td id="d48387e159">
 
 **Unassign a scheduled task**
 
@@ -59,7 +65,7 @@ Steps
 3.  Move a scheduled task to the Pending dispatch state by selecting **Unassign task**.
 
 
-</td></tr><tr><td id="d47631e163">
+</td></tr><tr><td id="d48387e183">
 
 **Reschedule a scheduled task**
 
@@ -70,7 +76,7 @@ Steps
 
 **Note:** This option appears only if the scheduled task starts beyond the 12-hour threshold.
 
-</td></tr><tr><td id="d47631e186">
+</td></tr><tr><td id="d48387e206">
 
 **Edit the duration of a scheduled task**
 
@@ -81,7 +87,7 @@ Steps
 
 **Note:** The travel duration won’t be affected.
 
-</td></tr><tr><td id="d47631e207">
+</td></tr><tr><td id="d48387e227">
 
 **Remove time gaps between tasks**
 

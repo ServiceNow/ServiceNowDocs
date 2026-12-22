@@ -53,7 +53,7 @@ Platform Health Score
 -   Each category is scored separately and unaffected by changes in other categories, giving you a stable indicator of true platform health without false shifts.
 -   The score displays as a whole number, rounded to the nearest integer.
 
- For the complete calculation model and category weights, see [Platform Health score calculation model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-health-score-calculation.md).
+ For the complete calculation model and category weights, see [Instance Health score calculation model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-health-score-calculation.md).
 
 </td></tr><tr><td>
 

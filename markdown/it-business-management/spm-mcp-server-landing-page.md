@@ -1,6 +1,6 @@
 ---
 title: MCP for Strategic Portfolio Management
-description: MCP for Strategic Portfolio Management \(SPM\) connects any MCP-compatible AI assistant to your ServiceNow instance, giving strategy and PMO leaders, portfolio managers, and project managers direct access to live SPM data through natural language prompts. Instead of navigating multiple workspace views, users can ask for at-risk goals, portfolio plan insights, project insights, and project risks — and get results instantly, from whichever AI client they already work in.
+description: MCP for Strategic Portfolio Management \(SPM\) connects any MCP-compatible AI assistant to your ServiceNow instance, giving strategy and PMO leaders, portfolio managers, and project managers direct access to live SPM data through natural language prompts. Instead of navigating multiple workspace views, users can create demands, ask for at-risk goals, similar demands, portfolio plan insights, project insights, and project risks — and get results instantly, from whichever AI client they already work in.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-business-management/spm-mcp-server-landing-page.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # MCP for Strategic Portfolio Management
 
-MCP for Strategic Portfolio Management \(SPM\) connects any MCP-compatible AI assistant to your ServiceNow instance, giving strategy and PMO leaders, portfolio managers, and project managers direct access to live SPM data through natural language prompts. Instead of navigating multiple workspace views, users can ask for at-risk goals, portfolio plan insights, project insights, and project risks — and get results instantly, from whichever AI client they already work in.
+MCP for Strategic Portfolio Management \(SPM\) connects any MCP-compatible AI assistant to your ServiceNow instance, giving strategy and PMO leaders, portfolio managers, and project managers direct access to live SPM data through natural language prompts. Instead of navigating multiple workspace views, users can create demands, ask for at-risk goals, similar demands, portfolio plan insights, project insights, and project risks — and get results instantly, from whichever AI client they already work in.
 
 ## Get started
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-09"
 reading_time_minutes: 1
 breadcrumb: [Data Catalog Analytics, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # View catalog adoption and collector health data

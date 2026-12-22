@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure scoring profiles, Configure EA Workspace using the Setup page, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure scoring profiles, Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Regenerate scoring profile indicator scores on-demand in Enterprise Architecture Workspace
@@ -38,14 +40,8 @@ On-demand generation of the indicator scores is more efficient than running sche
 
     The **Regenerate scores** pop-up window appears.
 
-7.  In the **Fiscal Period** box, enter the fiscal period that you want to generate the indicator score for.
-
-    You can also select the lookup using list icon \[Omitted image "lookup-using-list-icon.png"\] Alt text: Lookup using list icon. to view the list of available fiscal periods.
-
-8.  Select **OK**.
+7.  Select **OK**.
 
     This action doesn’t update the existing capability indicator scores but deletes them and generates new scores.
 
-
-**Parent Topic:**[Configure scoring profiles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-setup-scroring-prof.md)
 

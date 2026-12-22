@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Create a manual metric definition, Configuring GRC: Metrics, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Manual metric definition fields
@@ -59,7 +61,7 @@ Category
 Category of the metrics data. The choices are as follows:-   **Qualitative**: Qualitative data is intangible and non-numerical in nature. It’s defined by the characteristics of a process or business activity.
 -   **Quantitative**: Quantitative data is tangible and numerical in nature. It’s defined by the numbers or key performance indicators.
 
-**Note:** This fields **Nature**, **Direction**, **Precision**, and **Unit** are only displayed only when the category of the manual metric definition is **Quantitative**.
+**Note:** These fields **Nature**, **Direction**, **Precision**, and **Unit** are displayed only when the category of the manual metric definition is **Quantitative**.
 
 </td></tr><tr><td>
 
@@ -137,7 +139,7 @@ The system assigns the specified Data owner or Data owner group to the Metric.
 
 -   **Advanced**
 
-The system assigns a Data owner based on the assignment configuration. ESG admins \[sn\_esg.admin\] or Risk admins \[sn\_risk.admin\] can set assignment configurations to dynamically assign data owners. For more information on creating assignment configurations see, [Create an assignment configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/create-assign-config-mmd.md) and [Assignment Configuration New Record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/assignment-configuration-new-record.md).
+The system assigns a Data owner based on the assignment configuration. ESG admins \[sn\_esg.admin\] or Risk admins \[sn\_risk.admin\] can set assignment configurations to dynamically assign data owners. For more information on creating assignment configurations see, [Create an assignment configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/create-assign-config-mmd.md) and [Create assignment configuration form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/assignment-configuration-new-record.md).
 
 **Note:** This is available if you have the GRC: Approver Configurator application installed. For more information see, [Using Approver Configurator for setting up approvals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/approval-configuration.md).
 
@@ -157,7 +159,7 @@ Data owner
 
 </td><td>
 
-Data owner responsible for the manual metric definition. Select a data owner from the list.**Note:** If you selected the advanced option for **Data owner assignment type**, this will be the assigned data owner if the assignment configuration doesn’t return any results.
+User who provides the metric data for the metric definition. The data owner receives the metric data task for each period. Select a data owner from the list.**Note:** If you selected the advanced option for **Data owner assignment type**, this will be the assigned data owner if the assignment configuration doesn’t return any results.
 
 </td></tr><tr><td>
 
@@ -209,7 +211,7 @@ Approval required
 
 </td><td>
 
-Option to indicate if an approval is required for the manual metric definition.**Note:** When the **Approval required** option is enabled, the **Approver type** and **Approver** fields are displayed.
+Option to indicate if an approval is required for the manual metric definition.**Note:** When you select the **Approval required** option and the Metric approval property is set to **Simple**, the **Approver type** and **Approver** fields are displayed in the same section. If the property is set to **Advanced**, approvals are routed through the approver configuration.
 
 </td></tr><tr><td>
 
@@ -229,7 +231,7 @@ Approver
 </td><td>
 
 Approver user or approver group that is responsible to approve the metric definition. The choices are as follows:-   **Approver**: Displayed when the User option is selected.
--   **Approver group**: Displayed when the User option is selected.
+-   **Approver group**: Displayed when the User group option is selected.
 
 **Note:** This field appears only when the Metric approval property is set to **Simple**. For more information see, [Components installed with Operational Sustainability Management \(formerly ESG Management\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/components-installed-with-esg.md).
 
@@ -263,12 +265,10 @@ Direction
 
 </td><td>
 
-Direction that you want to see the metric in. The choices are as follows:-   **None**: If you don’t want any change in the metric direction, select this option.
--   **Minimize**: If the desired metric direction is downward, select this option.
--   **Maximize**: If the desired metric direction is upward, select this option.
+Direction in which you want the metric value to move over time. The choices are as follows:-   **None**: If you don’t want any change in the metric direction, select this option.
+-   **Minimize**: If the desired metric direction is downward, such as for energy use, select this option.
+-   **Maximize**: If the desired metric direction is upward, such as for a recycling rate, select this option.
 -   **Milestone**: When the metric direction isn’t applicable, but the metric is tracked against a milestone, select this option.
-
-**Note:** Thresholds can be set for all directions excluding **Milestone**. For more information on creating thresholds, see [Create a threshold for a metric](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/create-a-threshold-for-a-metric.md)
 
 </td></tr><tr><td>
 
@@ -300,7 +300,7 @@ Enterprise owner
 
 </td><td>
 
-Enterprise owner of the manual metric definition.
+User who is responsible for the manual metric definition itself, as opposed to the data owner, who provides the metric data. The enterprise owner receives alerts about the definition, such as when a threshold is breached. You can select only users who have the sn\_grc\_metric.manager role.
 
 </td></tr><tr><td>
 
@@ -308,7 +308,7 @@ Nature
 
 </td><td>
 
-Nature of the manual metric definition. The choices are as follows:-   **None**: If you don’t want any change in the metric direction, select this option.
+Nature of the manual metric definition. The choices are as follows:-   **None**: Applies when a metric can’t be classified as leading, lagging, or current.
 -   **Leading** \(Predictive\) Metric: Is predictive and helps anticipate future outcomes. In this case, the company may use a leading metric related to GHG emissions, such as the amount of energy consumed per production unit. By tracking energy consumption, the company can predict its future GHG emissions based on the energy sources used and the efficiency of its production processes. This leading metric enables the company to proactively identify areas for improvement and make informed decisions to reduce emissions.
 -   **Lagging** \(Measures Impact\) Metric: Measures the impact of past actions or events. In the example, a lagging metric related to GHG emissions could be the total emissions produced by the company in a given year. This metric provides an assessment of the company's historical sustainability impact. By monitoring this metric over time, the company can evaluate the effectiveness of its emission reduction efforts and identify areas where further improvements are needed. Lagging metrics help measure the outcomes of past actions and inform future strategies.
 -   **Current** metric: Monitors ongoing processes and identifies real-time improvement areas. For GHG emissions, a current metric could be the emissions intensity, which measures the emissions generated per unit of production. By tracking emissions intensity, the company can identify specific areas within its operations that contribute to higher emissions. This metric helps the company identify real-time improvement opportunities, such as optimizing energy usage, implementing energy-efficient technologies, or adopting renewable energy sources.

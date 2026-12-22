@@ -9,6 +9,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 1
 keywords: [Email to case]
 breadcrumb: [Email to case, Configure Email, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure email replies and notifications for cases

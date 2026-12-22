@@ -16,6 +16,8 @@ This AI agent helps users answer questions related to a given incident using inf
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent cannot update, modify, or perform any write operations on any records \(such as adding comments, changing fields, reassigning, resolving, or closing incidents\).
 
 1.  Derive incident number from user context or ask user for the number.

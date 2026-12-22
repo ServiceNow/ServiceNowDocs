@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage financials for planning items, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create and compare financial baselines
@@ -34,15 +36,15 @@ Role required: sn\_align\_ws.spw\_financial\_user
 
 4.  Create or compare baselines.
 
-<table id="choicetable_xd3_bdk_2zb"><thead><tr><th align="left" id="d319429e121">
+<table id="choicetable_xd3_bdk_2zb"><thead><tr><th align="left" id="d328603e123">
 
 Option
 
-</th><th align="left" id="d319429e124">
+</th><th align="left" id="d328603e126">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d319429e130">
+</th></tr></thead><tbody><tr><td id="d328603e132">
 
 **Create a baseline**
 
@@ -59,7 +61,7 @@ Create financial baseline window appears with the Name field is auto-populated w
 
 **Note:** You can [activate a scheduled job](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/scenario-planning-in-spw/baseline-scheduler-job.md) to automatically create financial baselines.
 
-</td></tr><tr><td id="d319429e180">
+</td></tr><tr><td id="d328603e182">
 
 **Compare baselines**
 

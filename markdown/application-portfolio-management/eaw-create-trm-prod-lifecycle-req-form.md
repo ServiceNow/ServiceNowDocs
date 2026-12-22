@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Form field information for Enterprise Architecture Workspace, Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Form field information for Enterprise Architecture Workspace, Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request TRM product lifecycle form
@@ -52,14 +54,6 @@ Short description
 </td><td>
 
 A brief description of the parent lifecycle request.
-
-</td></tr><tr><td>
-
-Business Justification
-
-</td><td>
-
-Business justification for the parent lifecycle request.
 
 </td></tr><tr><td>
 

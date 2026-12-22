@@ -9,7 +9,12 @@ classification: security-incident-response
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [SIR observable enrichment, enrich security incident observables automatically, observable log data enrichment, enrichment integrations]
 breadcrumb: [Manage observables, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Automatic security incident observable log data enrichment

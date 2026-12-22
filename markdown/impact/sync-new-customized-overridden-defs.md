@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Definitions integration, Scan Engine integrations, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Definitions integration, Scan Engine integrations, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Sync definitions
@@ -30,6 +30,8 @@ Role required: Scan Engine Admin \(sn\_se.scan\_engine\_admin\).
 
 6.  Select the appropriate sync action.
 
+    Before the sync writes anything to the target instance, the definition versions on the source and target instances are compared. If the versions match, the sync runs as usual.
+
     |Action|Result|
     |------|------|
     |**Sync Definition**|Syncs the definition with a sync note.|
@@ -40,7 +42,10 @@ Role required: Scan Engine Admin \(sn\_se.scan\_engine\_admin\).
 
 The definition is pushed to the production instance.
 
-To bulk sync multiple definitions, select the checkbox for each definition in the Definitions list view, then select **Sync Definition** or **Delete and Sync** from the actions menu.
+-   To bulk sync multiple definitions, select the checkbox for each definition in the Definitions list view, then select **Sync Definition** or **Delete and Sync** from the actions menu.
+-   If the definition versions on the source and target instances don't match, the sync is before anything is written to the target instance. The error names the source version, the target version, and the incompatible fields.
+-   A sync will not drop a definition field without showing an error.
+-   To resolve a version mismatch, up date your instances to match.
 
 **Parent Topic:**[Definitions integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/definitions-integrations.md)
 

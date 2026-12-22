@@ -9,6 +9,9 @@ last_updated: "2026-07-07"
 reading_time_minutes: 2
 keywords: [create audit plan, publish audit plan, store audit playbook, plan author]
 breadcrumb: [Manage Store Audit, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create and publish an audit plan
@@ -25,6 +28,8 @@ Use the **Store audit** playbook in CRM Workspace to author and publish an audit
 ## About this task
 
 The **Store audit** playbook guides you through configuring the full plan in a single session, ending with a Review activity where you publish.
+
+The Apply template and Share actions aren't available on audit plans.
 
 ## Procedure
 

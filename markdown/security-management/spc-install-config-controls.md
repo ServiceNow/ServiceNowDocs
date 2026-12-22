@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Policies for Exploit Protection \(EDR\), Use mitigation controls, Security Posture Control, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install and configure the CrowdStrike integrations for mitigation controls monitoring

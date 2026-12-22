@@ -1,5 +1,5 @@
 ---
-title: Review extraneous explicit role access control conditions \[Removed in Security Center 1.5\]
+title: Review extraneous explicit role access control conditions
 description: The Explicit Roles plugin is recommended to mandate that all users have either the snc\_internal role to access internal resources, or the snc\_external role to access external resources.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-review-extraneous-explicit-role-access-control-conditions.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Review extraneous explicit role access control conditions \[Removed in Security Center 1.5\]
+# Review extraneous explicit role access control conditions
 
 The Explicit Roles plugin is recommended to mandate that all users have either the snc\_internal role to access internal resources, or the snc\_external role to access external resources.
 

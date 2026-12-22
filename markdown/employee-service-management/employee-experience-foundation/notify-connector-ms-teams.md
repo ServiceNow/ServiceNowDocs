@@ -40,8 +40,3 @@ To use Notify connector for Microsoft Teams in ServiceNow instance, see [Use Not
 
 **Parent Topic:**[Explore Microsoft Teams integration for Agent Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/c_agent_experience.md)
 
-**Related topics**  
-
-
-[Meeting Extensions for Microsoft Teams]()
-

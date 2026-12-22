@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Working with MSI Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Link to Major Security Incident
@@ -26,13 +30,13 @@ Role required: sn\_si.analyst.
 
 2.  Open any security incident.
 
-3.  Click **Link to Major Security Incident**.
+3.  Select **Link to Major Security Incident**.
 
     \[Omitted image "link-si-to-msi.png"\] Alt text: Link incident
 
 4.  Select the incident\(s\) to link to a major security incident.
 
-5.  Click **Link**.
+5.  Select **Link**.
 
 6.  The incident record is linked as a child incident of the major security incident.
 

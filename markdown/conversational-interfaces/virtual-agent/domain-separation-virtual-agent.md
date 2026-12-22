@@ -1,6 +1,6 @@
 ---
 title: Domain separation and Virtual Agent
-description: Domain separation is supported in the Virtual Agent application. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data. Virtual Agent has standard support. ServiceNow Otto for Virtual Agent has basic support.
+description: The Virtual Agent application supports domain separation. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data. All display experiences for ServiceNow Otto for Virtual Agent, including premium chat, have the Standard support level.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/conversational-interfaces/virtual-agent/domain-separation-virtual-agent.html
 release: brazil
@@ -8,14 +8,17 @@ product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 7
 keywords: [Virtual Agent, domain, separation, support]
 breadcrumb: [Explore, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Domain separation and Virtual Agent
 
-Domain separation is supported in the Virtual Agent application. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data. Virtual Agent has standard support. ServiceNow Otto for Virtual Agent has basic support.
+The Virtual Agent application supports domain separation. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data. All display experiences for ServiceNow Otto for Virtual Agent, including premium chat, have the Standard support level.
 
 ## Support level: Standard
 

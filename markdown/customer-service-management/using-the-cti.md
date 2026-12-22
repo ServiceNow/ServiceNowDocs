@@ -6,8 +6,18 @@ canonical_url: https://www.servicenow.com/docs/r/customer-service-management/usi
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [CTI demo implementation, Integrating with Computer Telephony Integration \(CTI\), Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Working with the CTI using the OpenFrame window
@@ -45,7 +55,7 @@ Role required: sn\_customerservice\_agent, sn\_customerservice.consumer\_agent, 
 
 1.  Select one of the following options.
 
-<table id="choicetable_jqk_nzc_bx"><tbody><tr><td id="d173382e175">
+<table id="choicetable_jqk_nzc_bx"><tbody><tr><td id="d179068e181">
 
 **Click the phone icon in the banner frame.**
 
@@ -53,7 +63,7 @@ Role required: sn\_customerservice\_agent, sn\_customerservice.consumer\_agent, 
 
 Enter the phone number in the **Number** field and click **Call**.
 
-</td></tr><tr><td id="d173382e190">
+</td></tr><tr><td id="d179068e196">
 
 **Click the phone icon next to the __Contact__ or __Consumer__ fields on the Case form.**
 
@@ -100,7 +110,7 @@ Role required: sn\_customerservice\_agent, sn\_customerservice.consumer\_agent, 
 
 2.  Select your availability.
 
-<table id="choicetable_dsw_qcw_ht"><tbody><tr><td id="d173382e373">
+<table id="choicetable_dsw_qcw_ht"><tbody><tr><td id="d179068e383">
 
 **Available**
 
@@ -108,7 +118,7 @@ Role required: sn\_customerservice\_agent, sn\_customerservice.consumer\_agent, 
 
 The agent is available to take a call.
 
-</td></tr><tr><td id="d173382e382">
+</td></tr><tr><td id="d179068e392">
 
 **Not Available**
 
@@ -116,7 +126,7 @@ The agent is available to take a call.
 
 The agent is not available to take a call.
 
-</td></tr><tr><td id="d173382e391">
+</td></tr><tr><td id="d179068e401">
 
 **Busy**
 
@@ -124,7 +134,7 @@ The agent is not available to take a call.
 
 The agent is currently on a call with a customer.
 
-</td></tr><tr><td id="d173382e400">
+</td></tr><tr><td id="d179068e410">
 
 **Wrap Up**
 

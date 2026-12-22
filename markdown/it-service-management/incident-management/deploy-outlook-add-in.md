@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring Microsoft Outlook to create incidents and VTB tasks, Configuring Incident Management, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Deploy the ServiceNow Add-in for Microsoft Outlook
@@ -71,7 +73,7 @@ You can add or remove fields directly on the Incident form for users with the it
 
     1.  Navigate to **Service Catalog** &gt; **Record Producers**.
 
-    2.  Select the additional actions icon \[Omitted image "additional-actions.png"\] Alt text: and then select **Copy sys\_id**.
+    2.  Select the additional actions icon \[Omitted image "outlook-context-menu.png"\] Alt text: and then select **Copy sys\_id**.
 
     3.  Paste the copied sys\_id into the **Value** field of the **Provide sys\_id of the record producer for create incident action from Outlook Add-In** \(**sn\_outlook\_addin.create\_incident\_cat\_item**\) system property.
 

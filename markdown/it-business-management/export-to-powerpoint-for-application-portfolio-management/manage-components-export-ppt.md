@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Export to PowerPoint for Strategic Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage Related Tables and Scripted Elements forms
@@ -26,7 +28,7 @@ Role required: sn\_ppt\_export.ppt\_admin
 
 2.  Select a parent table record, for example, Project report `pm_project`.
 
-<table id="choicetable_wws_lkm_t5b"><tbody><tr><td id="d230882e84">
+<table id="choicetable_wws_lkm_t5b"><tbody><tr><td id="d236704e86">
 
 **To manage Related Tables**
 
@@ -47,7 +49,7 @@ On the Related tables form, fill the fields. For a description of the field valu
 4.  Select **Submit**.
 The selected table and its relation to the parent table is displayed in the Related tables section.
 
-</td></tr><tr><td id="d230882e164">
+</td></tr><tr><td id="d236704e166">
 
 **To manage Scripted Elements**
 

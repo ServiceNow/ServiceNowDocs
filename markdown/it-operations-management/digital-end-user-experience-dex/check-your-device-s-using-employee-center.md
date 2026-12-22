@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use DEX Self-Service, Solve issues, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Check device health using Employee Center
@@ -24,15 +26,15 @@ Role required: none
 
 1.  Open Device health check from Employee Center using one of the following options.
 
-<table id="choicetable_lhy_ttn_z2c"><thead><tr><th align="left" id="d817324e83">
+<table id="choicetable_lhy_ttn_z2c"><thead><tr><th align="left" id="d843273e85">
 
 Option
 
-</th><th align="left" id="d817324e86">
+</th><th align="left" id="d843273e88">
 
 Steps to open Device health check
 
-</th></tr></thead><tbody><tr><td id="d817324e92">
+</th></tr></thead><tbody><tr><td id="d843273e94">
 
 **Hardware or Software pages**
 
@@ -48,7 +50,7 @@ The Device health check widget appears, displaying device health categories with
 5.  Select a category to see more details in the Device health check page.
 
 
-</td></tr><tr><td id="d817324e169">
+</td></tr><tr><td id="d843273e171">
 
 **Quick links**
 

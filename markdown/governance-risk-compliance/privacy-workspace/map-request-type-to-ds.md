@@ -7,9 +7,12 @@ release: brazil
 product: Privacy Workspace
 classification: privacy-workspace
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-03"
+reading_time_minutes: 4
+keywords: [PDR request type mapping, map all request types, hide fields privacy request]
 breadcrumb: [Configure the external-facing PDR form, Configure, Personal Data Rights \(PDR\), Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Map request types to data subjects for a jurisdiction
@@ -18,7 +21,7 @@ Configure the request types available to each data subject type within a jurisdi
 
 ## Before you begin
 
-Verify that the data subject types are mapped to their relevant jurisdictions. For steps, see [Configure the data subject types for a jurisdiction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/config-pdr-ds-types.md).
+Verify that the data subject types are mapped to their relevant jurisdictions. For steps, see [Configure the data subject types for a jurisdiction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/config-pdr-ds-types.md). The data subject type mapping remains inactive at this point.
 
 Role required: sn\_grc\_pdr.pdr\_admin
 
@@ -40,15 +43,15 @@ For each mapping, you can hide specific fields from the form and mark others as 
 
 5.  Map request types in one of the following ways.
 
-<table><thead><tr><th align="left" id="d107947e126">
+<table><thead><tr><th align="left" id="d108811e143">
 
 Choice
 
-</th><th align="left" id="d107947e129">
+</th><th align="left" id="d108811e146">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d107947e135">
+</th></tr></thead><tbody><tr><td id="d108811e152">
 
 **Map all active request types at once**
 
@@ -56,12 +59,14 @@ Steps
 
 1.  Select **Map all request types**.
 
-This creates an active mapping for every re quest type currently active in the request types table for your organization.
+This creates an active mapping for every request type currently active in the request types table for your organization.
+
+If every active request type is already mapped, no duplicate mappings are created.
 
 2.  Verify that the activated mappings appear in the PDR external facing form request type maps related list.
  To customize an individual mapping afterward, open the record from the PDR external facing form request type maps related list, and update it.
 
-</td></tr><tr><td id="d107947e161">
+</td></tr><tr><td id="d108811e184">
 
 **Map one request type at a time**
 
@@ -75,6 +80,9 @@ This creates an active mapping for every re quest type currently active in the r
 3.  Select the **Active** option.
 4.  \(Optional\) In **Fields to hide**, add the fields that you want to hide from the external-facing form for the selected request type\(s\). For example, to prevent an authorized agent from submitting a request in a particular jurisdiction, hide the agent's first name, last name, and phone number fields.
 5.  \(Optional\) In **Mandatory fields**, specify the fields that the requester must fill to submit the form.
+
+**Note:** A field can't be both hidden and mandatory in the same mapping. If you add the same field to **Fields to hide** and **Mandatory fields**, the mapping isn't saved and an error message names the field.
+
 6.  Select **Submit**.
 
 
@@ -85,6 +93,10 @@ This creates an active mapping for every re quest type currently active in the r
 The mapped request types appear in the PDR external facing form request type maps related list of the corresponding data subject type mapping.
 
 Requesters who choose the corresponding location and data subject type can select these request types on the external-facing form.
+
+## What to do next
+
+Activate the data subject type mapping, and then activate the jurisdiction. For steps, see [Configure the data subject types for a jurisdiction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/config-pdr-ds-types.md) and [Configure jurisdictions for the external-facing Personal Data Rights form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/config-pdr-location.md).
 
 **Parent Topic:**[External-facing Personal Data Rights form configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/configure-pdr-ext-form.md)
 

@@ -7,7 +7,7 @@ release: brazil
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 11
 breadcrumb: [Reference, GCP, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -16,7 +16,7 @@ breadcrumb: [Reference, GCP, Service Graph Connectors, Integrating third-party d
 
 Service Graph Connector for GCP properties control the behavior of the connector.
 
-## Connection properties
+## Default connection properties
 
 These connection properties are available for the Service Graph Connector for GCP.
 
@@ -87,14 +87,17 @@ Use Record Removal
 
 </td><td>
 
-This property is used for soft deletion and life cycle handling using the Integration Commons record removal API. The value is automatically updated to `true` after the initial run.**Note:** Do not modify this property.
+This property is used for soft deletion and life cycle handling using the Integration Commons record removal API.The initial value of the property is `false`. After the initial run, the default value is reset to `true`.
+
+**Note:** Do not modify this property.
 
 -   Type: true \| false
--   Default value: true
+-   Initial value: false
+-   Default value \(after initial run\): `true`
 
 For more information about soft deletion for the Service Graph Connector for GCP, see [Soft deletion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-cmdb-gcp-removal.md).
 
-</td></tr><tr><td>
+</td></tr><tr id="row_q4k_fsd_llc"><td>
 
 lookback\_time\_in\_days
 
@@ -189,6 +192,28 @@ Enter the folder path provided in the `.sh` and `.ps1` files where the output is
 
 -   Type: string
 -   Default value: empty
+
+</td></tr></tbody>
+</table>## Custom connection property
+
+You can create the `use_lookback_time_for_service_accounts` custom connection property for the Service Graph Connector for GCP. This property must be created in the Service Graph Connector for GCP application scope.
+
+<table id="table_lxy_4rd_llc"><thead><tr><th>
+
+Property
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+use\_lookback\_time\_for\_service\_accounts
+
+</td><td>
+
+This property is used for the soft deletion of the Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] data. The lookback time for deleting records is derived from the value that is set for the `lookback_time_in_days` connection property \(see [lookback\_time\_in\_days](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/cmdb-sgc-gcp-props.md)\).-   Type: true \| false
+-   Default value: `true`
 
 </td></tr></tbody>
 </table>## Default system properties

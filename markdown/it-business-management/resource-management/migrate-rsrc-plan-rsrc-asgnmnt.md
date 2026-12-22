@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 6
 breadcrumb: [Migration of resource plans and cost plans, Resource Management classic, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Migrate resource plans and cost plans

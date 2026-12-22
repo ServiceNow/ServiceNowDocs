@@ -8,6 +8,14 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Model Context Protocol connectors, Build integrations with connectors, Connect, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Client registration using custom connector
@@ -44,13 +52,13 @@ OAuth 2.1 provides the most secure and flexible authentication for MCP connector
 
 1.  Navigate to **All** &gt; **Workflow Data Fabric** &gt; **Connect Hub**.
 
-2.  Click **Create** and select **Model Context Protocol**.
+2.  Select **Create** and select **Model Context Protocol**.
 
     The list of all available MCP connectors is displayed.
 
     \[Omitted image "custom-connector.jpg"\] Alt text:
 
-3.  Click **Create a custom connector**.
+3.  Select **Create a custom connector**.
 
 4.  On the form, fill in the fields.
 
@@ -84,7 +92,7 @@ Add system \(Optional\)
 
 </td><td>
 
-Click the \[Omitted image "icon-plus.png"\] Alt text: Plus icon. icon to add an external system. For more information, see [Create external systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/connecthub-create-external-systems.md).**Note:** If you already have an existing system, you can use that system for the MCP connector.
+Select the \[Omitted image "icon-plus.png"\] Alt text: Plus icon. icon to add an external system. For more information, see [Create external systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/connecthub-create-external-systems.md).**Note:** If you already have an existing system, you can use that system for the MCP connector.
 
 </td></tr><tr><td>
 
@@ -255,18 +263,16 @@ Value
 
 </td><td>
 
-Token for dynamic client registration. Leave this value blank if the server supports unauthenticated registration.
+Token for dynamic client registration. Leave this value empty if the server supports unauthenticated registration.
 
 </td></tr></tbody>
-</table>5.  Click **Save**.
-
-    For example:
+</table>5.  Select **Save**.
 
     \[Omitted image "connect-hub-mcp-connector.png"\] Alt text: Example authorization request for Linear MCP connector
 
     You are redirected to the third-party page requesting authorization for the MCP client.
 
-6.  Click **Approve**.
+6.  Select **Approve**.
 
     The MCP client for your application is created and appears in the **Model Context Protocol** list.
 

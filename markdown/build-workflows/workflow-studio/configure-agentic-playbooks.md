@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Agentic Playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configuring Agentic Playbooks
@@ -18,6 +20,8 @@ breadcrumb: [Agentic Playbooks, Playbooks, Workflow Studio, Build workflows]
 As a playbook author in Workflow Studio, configure AI Agents to perform a playbook activity.
 
 ## Before you begin
+
+Make sure that the **Playbook Activity Assist** workflow and the AI agents used in the workflow are active. For more information, see [Activate agentic workflow and AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/enable-agentic-workflow.md)
 
 Role required: admin, playbook.admin, pd\_author, or playbook.write
 

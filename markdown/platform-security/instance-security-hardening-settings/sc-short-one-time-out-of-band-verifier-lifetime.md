@@ -1,5 +1,5 @@
 ---
-title: Minimize one-time out of band verifier lifetime duration \[Updated in Security Center 1.3\]
+title: Minimize one-time out of band verifier lifetime duration
 description: Manage the time duration for out-of-band verifiers.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-short-one-time-out-of-band-verifier-lifetime.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Authentication, Hardening settings, Platform Security]
 ---
 
-# Minimize one-time out of band verifier lifetime duration \[Updated in Security Center 1.3\]
+# Minimize one-time out of band verifier lifetime duration
 
 Manage the time duration for out-of-band verifiers.
 

@@ -9,7 +9,9 @@ classification: financial-services-loan-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Submitting a loan service request, Use, Loan Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Submitting a loan service request, Manage loan service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a loan service request as a loan contributor or agent connector

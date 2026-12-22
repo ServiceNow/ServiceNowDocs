@@ -47,7 +47,7 @@ Every finding traces back to a definition, and every definition belongs to one o
 |Upgradeability|Configurations that can block or delay ServiceNow release upgrades.|
 |User experience|Adoption and satisfaction factors with lower overall urgency.|
 
-These five categories roll up into a single Instance Health Score, a 0–100 metric weighted by how much risk each category represents. For the full calculation model, see [Platform Health score calculation model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-health-score-calculation.md).
+These five categories roll up into a single Instance Health Score, a 0–100 metric weighted by how much risk each category represents. For the full calculation model, see [Instance Health score calculation model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-health-score-calculation.md).
 
 ## Working with findings
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-13"
 reading_time_minutes: 4
 breadcrumb: [Configure, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Check data readiness
@@ -112,9 +114,4 @@ Execute with the **Run Readiness Check** menu option
 
     Some metrics, such as misrouting rate, also support a drill-down view that lists every affected HR service in detail.\[Omitted image "hr-dashboard-more.png"\] Alt text: Misrouting Rate dashboard card showing 3% rate with detailed metrics: 3,011 total cases, 97 group changed, 0 agent changed, and 0 service reclassified, with “View by HR service” link highlighted.
 
-
--   **[Scope KB readiness checks to HR knowledge](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/scope-kb-readiness-checks.md)**  
-Limit the Knowledge Base and Content Readiness checks to HR knowledge articles so the results are faster to generate and more relevant.
-
-**Parent Topic:**[Configure ServiceNow Otto for HR Service Delivery \(HRSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/configure-now-assist-hr.md)
 

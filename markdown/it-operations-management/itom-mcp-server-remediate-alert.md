@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [alert remediation, ITOM MCP Server, AI agent]
 breadcrumb: [Alert remediation, Use the ITOM MCP Server Console, AI in ITOM, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Remediate alerts with an MCP Client

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Summarize content with project doc generation skill
@@ -34,15 +36,15 @@ Minimize the time that you spend reading documents, meeting notes, project repor
 
 2.  From the Docs, perform one of these action according to your requirements.
 
-<table id="choicetable_oq5_fqw_1dc"><thead><tr><th align="left" id="d357534e103">
+<table id="choicetable_oq5_fqw_1dc"><thead><tr><th align="left" id="d367644e105">
 
 Gen AI actions
 
-</th><th align="left" id="d357534e106">
+</th><th align="left" id="d367644e108">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d357534e112">
+</th></tr></thead><tbody><tr><td id="d367644e114">
 
 **Summarize**
 
@@ -58,7 +60,7 @@ Summarize the entire page or complete content from the **Docs** tab:
 2.  Select **Summarize**.
 
 
-</td></tr><tr><td id="d357534e163">
+</td></tr><tr><td id="d367644e165">
 
 **Elaborate**
 
@@ -66,7 +68,7 @@ Summarize the entire page or complete content from the **Docs** tab:
 
 Elaborate the selected text by selecting **Elaborate**.
 
-</td></tr><tr><td id="d357534e175">
+</td></tr><tr><td id="d367644e177">
 
 **Shorten**
 
@@ -74,7 +76,7 @@ Elaborate the selected text by selecting **Elaborate**.
 
 Shorten the selected text by selecting **Shorten**.
 
-</td></tr><tr><td id="d357534e187">
+</td></tr><tr><td id="d367644e189">
 
 **Insert below**
 
@@ -87,15 +89,15 @@ Add the generated summary after the selected content by selecting **Insert below
 
 3.  When you're finished summarizing the page in Docs, you can provide feedback, copy, or view information about it.
 
-<table id="choicetable_nly_n5h_1dc"><thead><tr><th align="left" id="d357534e214">
+<table id="choicetable_nly_n5h_1dc"><thead><tr><th align="left" id="d367644e216">
 
 Option
 
-</th><th align="left" id="d357534e217">
+</th><th align="left" id="d367644e219">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d357534e223">
+</th></tr></thead><tbody><tr><td id="d367644e225">
 
 **Provide feedback for the summary**
 
@@ -103,7 +105,7 @@ Procedure
 
 If you think that the summary was helpful, select the helpful icon \(\[Omitted image "icon-helpful-feedback.png"\] Alt text: Helpful icon.\). If you think that the summary wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-nt-helpful.png"\] Alt text: Not helpful icon.\).This feedback improves the generative AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated summary and stores it in the generative AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d357534e246">
+</td></tr><tr><td id="d367644e248">
 
 **More information on summary**
 
@@ -111,7 +113,7 @@ If you think that the summary was helpful, select the helpful icon \(\[Omitted i
 
 If you want to check some details about the summary, select the more info icon \(\[Omitted image "icon-more-information-spm.png"\] Alt text: More information icon.\).
 
-</td></tr><tr><td id="d357534e261">
+</td></tr><tr><td id="d367644e263">
 
 **Copy the Docs summary**
 

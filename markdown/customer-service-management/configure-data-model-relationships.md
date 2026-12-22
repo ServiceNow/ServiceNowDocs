@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create relationships
@@ -110,7 +112,7 @@ Use the Authorized Representative responsibility to create a relationship betwee
 
 2.  Select the desired relationship.
 
-<table id="choicetable_emj_jjz_2mb"><tbody><tr><td id="d121348e277">
+<table id="choicetable_emj_jjz_2mb"><tbody><tr><td id="d124914e279">
 
 **Account Team Members**
 
@@ -118,7 +120,7 @@ Use the Authorized Representative responsibility to create a relationship betwee
 
 Create a relationship between an internal user and an account.
 
-</td></tr><tr><td id="d121348e286">
+</td></tr><tr><td id="d124914e288">
 
 **Consumer Team Members**
 
@@ -126,7 +128,7 @@ Create a relationship between an internal user and an account.
 
 Create a relationship between an internal user and a consumer.
 
-</td></tr><tr><td id="d121348e295">
+</td></tr><tr><td id="d124914e297">
 
 **Household Team Members**
 
@@ -134,7 +136,7 @@ Create a relationship between an internal user and a consumer.
 
 Create a relationship between an internal user and a household.
 
-</td></tr><tr><td id="d121348e304">
+</td></tr><tr><td id="d124914e306">
 
 **Consumer Relationships**
 
@@ -142,7 +144,7 @@ Create a relationship between an internal user and a household.
 
 Create a relationship between two consumers, regardless of household.
 
-</td></tr><tr><td id="d121348e313">
+</td></tr><tr><td id="d124914e315">
 
 **Household Relationships**
 

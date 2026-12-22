@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Safety risk assessment, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Perform risk analysis for a safety risk assessment
@@ -36,15 +38,15 @@ A risk analysis can be associated with job steps in a job and have their inheren
 
 5.  In the **Risk analyses** tab, add risk analysis records.
 
-<table id="choicetable_b2k_l3c_4hc"><thead><tr><th align="left" id="d391873e116">
+<table id="choicetable_b2k_l3c_4hc"><thead><tr><th align="left" id="d399287e118">
 
 Option
 
-</th><th align="left" id="d391873e119">
+</th><th align="left" id="d399287e121">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d391873e125">
+</th></tr></thead><tbody><tr><td id="d399287e127">
 
 **Import from predefined job**
 
@@ -52,7 +54,7 @@ Steps
 
 To create risk analyses by importing hazards and controls from a predefined job, see [Create a risk analysis from a job](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-risk-management/import-hazards-and-controls.md).
 
-</td></tr><tr><td id="d391873e141">
+</td></tr><tr><td id="d399287e143">
 
 **Create in Risk analyses tab**
 

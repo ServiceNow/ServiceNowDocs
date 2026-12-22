@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-05-07"
 reading_time_minutes: 12
 breadcrumb: [Fields, ServiceNow Quote Experience, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Transaction line-level system fields

@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 2
 keywords: [oracle, ebs, e-business suite, isg, zero copy connector for erp, oracle e-business suite, oracle ebs, connect to oracle ebs, oracle ebs erp system, oracle ebs rest services, integrated soa gateway, oracle ebs mid server]
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Oracle E-Business Suite support in Zero Copy Connector for ERP

@@ -1,6 +1,6 @@
 ---
 title: Latest Accelerators by release
-description: A list of new Impact Accelerators introduced in each Impact store releases.Technical Accelerators introduced in the v12.2.0 Impact release.List of new Accelerators in the v12.0.0 Impact release.List of new Accelerators in the v11.0.0 Impact release.List of new Accelerators in the v8.0.0 Impact release.List of new Impact Accelerators in the v7.0.0 release.
+description: A list of new Impact Accelerators introduced in each Impact store releases.Technical Accelerators introduced in the v13.0.0 Impact release.Technical Accelerators introduced in the v12.2.0 Impact release.List of new Accelerators in the v12.0.0 Impact release.List of new Accelerators in the v11.0.0 Impact release.List of new Accelerators in the v8.0.0 Impact release.List of new Impact Accelerators in the v7.0.0 release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/accelerator-and-initiative-list/new-accelerators-australia-release.html
 release: brazil
@@ -21,6 +21,22 @@ A list of new Impact Accelerators introduced in each Impact store releases.
 -   [Accelerators introduced in v11.0.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/new-accelerators-australia-release.md)
 -   [Accelerators introduced in v8.0.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/new-accelerators-australia-release.md)
 -   [Accelerators introduced in v7.0.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/new-accelerators-australia-release.md)
+
+## Accelerators introduced in v13.0.2
+
+Technical Accelerators introduced in the v13.0.0 Impact release.
+
+### Technical Accelerators
+
+The following Impact Technical Accelerators was introduced in v13.0.0:
+
+[Setup Your Impact App](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/setup-your-impact-app.md): Setup Your Impact App: Guides users through an expert-led, screen-shared session to configure Service Exchange on the Impact App. By the end of the session, the app connects to the Impact platform.
+
+### Architecture Accelerators
+
+The following Impact Architecture Accelerators was introduced in v13.0.0:
+
+[Product Activation Demo](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/product-activation-demo.md): Helps Impact customers adopt their ServiceNow products faster through persona-based demos tied to their business goals and achieve desired business outcomes.
 
 ## Accelerators introduced in v12.2.0
 
@@ -80,7 +96,7 @@ List of new Accelerators in the v8.0.0 Impact release.
 The following Impact Technical Accelerators were introduced in v8.0.0:
 
 -   [Jumpstart Your AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-data-explorer.md): Helps you get started with ServiceNow’s AI Data Explorer through coaching, applied demonstrations, and leading practices, for faster, confident data-driven decisions.
--   [Jumpstart your AI Control Tower: Foundations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-control-tower.md): AI Life cycle: Provides guided coaching and an applied demonstration to help you better understand your organization’s AI governance.
+-   [Jumpstart your Super Intelligence Control Tower: Foundations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-control-tower.md): AI Life cycle: Provides guided coaching and an applied demonstration to help you better understand your organization’s AI governance.
 -   [TuneUp Your ServiceNow Otto for Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/tuneup-now-assist-virtual-agent.md): Provides prescriptive guidance on fine-tuning your Now Assist in Virtual Agent.
 -   [Introduction to ServiceNow Vault](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/introduction-to-servicenow-vault.md): Provides an overview of the possibilities and capabilities of ServiceNow Vault.
 -   [Jumpstart Your HR Case and Knowledge](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-hr-case-knowledge.md): Provides a demonstration of the possibilities and capabilities of HR Case and Knowledge.

@@ -66,4 +66,5 @@ Identity and Access Audit's modules include:
 |Group Trails|Displays audits of groups.|
 |Role Trails|Displays audits of roles.|
 |ACL Trails|Displays audits of ACLs.|
+|User Role Histories|Displays the history of role assignments for users. The table has the following columns: User, Role, Assigned On, and Removed On.|
 

@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [DEX Content Playbook reference, Reference, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DEX policies for macOS
@@ -26,26 +28,13 @@ For macOS systems, to retrieve the entire data, include the subsequent content t
 Cmnd_Alias SN_ALLOWED = /usr/bin/powermetrics, \
                         /usr/bin/mdls, \
                         /usr/bin/log, \
-                        /usr/bin/log show *, \
-                        /bin/kill, \
                         /usr/bin/defaults, \
                         /usr/local/bin/jamf, \
-                        /bin/rm, \
-                        /bin/ls, \
-                        /usr/bin/pgrep, \
-                        /usr/bin/find, \
                         /usr/bin/pmset, \
                         /usr/bin/open, \
                         /usr/sbin/networksetup, \
-                        /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/app_freeze.sh, \
-                        /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/zscaler_zpa_reconnect.sh, \
-                        /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/clear_google_chrome_browsing_data.sh, \
-                        /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/services.sh, \
-                        /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/restart_service.sh *, \
                         /Applications/Zscaler/Zscaler.app/Contents/PlugIns/zscli, \
-                        /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/elevate_temporary_admin.sh, \
-                        /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/flush_dns_mac.sh, \
-                        /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/disk_cleanup.sh *
+                        /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/*
 
 # ServiceNow user permissions
 # _servicenow user can run osqueryi and all SN_ALLOWED commands without password
@@ -57,18 +46,9 @@ _servicenow ALL=NOPASSWD: SETENV: /Library/Application\ Support/servicenow/agent
 Defaults:_servicenow !requiretty
 ```
 
-```
-Cmnd_Alias SN_ALLOWED = /usr/bin/powermetrics, /usr/bin/mdls, /usr/bin/log, /bin/kill, /usr/bin/defaults, /usr/local/bin/jamf, /bin/rm, /bin/ls, /usr/bin/pgrep, /usr/bin/find, /usr/bin/pmset, /usr/bin/open, /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/app_freeze.sh, /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/zscaler_zpa_reconnect.sh, /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/clear_google_chrome_browsing_data.sh, /bin/sh /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/services.sh, /bin/sh /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/restart_service.sh *, /Applications/Zscaler/Zscaler.app/Contents/PlugIns/zscli, /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/elevate_temporary_admin.sh
-_servicenow ALL=NOPASSWD: SETENV: /Library/Application\ Support/servicenow/agent-client-collector/cache/osquery/bin/osqueryi *, SN_ALLOWED
-
-Defaults:_servicenow !requiretty
-Defaults timestamp_timeout=0
-Defaults log_allowed
-```
-
 **Note:** The historical data for an application or device is the information that is kept in the MetricBase database for the past 7 days, while the latest data pertains to the most recent information available.
 
-## Policies for Mac — Application
+## Application policies
 
 DEX provides the following policies for applications.
 
@@ -76,7 +56,7 @@ DEX provides the following policies for applications.
 |-----------|-----------|---------------|---------|--------------------|-------------------------|
 |DEX Mac Apps Metrics|Collects the application metrics on the macOS device and sends metric data to MetricBase.|os.mac.check-app-historical|5 minutes|Historical|cpu\_usage, memory\_usage, uptime, io\_usage\_read, io\_usage\_write, is\_running, last\_access\_time, crashes|
 
-## Policies for Mac — Device
+## Device policies
 
 DEX provides the following policies for devices.
 
@@ -276,43 +256,19 @@ vpn\_details
 
 </td></tr><tr><td>
 
-DEX Get online macOS user on change
-
-</td><td>
-
-Gets a logged-in user's data on a macOS device whenever there’s a change.
-
-</td><td>
-
-os.mac.check-system-custom-query-on-chan
-
-</td><td>
-
-60 seconds
-
-</td><td>
-
-Latest
-
-</td><td>
-
-query,query\_sys\_id, query\_type
-
-</td></tr><tr><td>
-
 DEX Get device configuration on change
 
 </td><td>
 
-Gets a logged-in user's device configuration whenever there’s a change.
+Gets the device configuration whenever there’s a change. For example, sudo configured, agent user, and so on.
 
 </td><td>
 
-os.all.check.internal.get-device-configu
+os.all.check.internal.get-device-configuration-on-change
 
 </td><td>
 
-60 seconds
+24 hours
 
 </td><td>
 

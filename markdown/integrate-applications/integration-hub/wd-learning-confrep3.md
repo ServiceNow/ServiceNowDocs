@@ -1,20 +1,22 @@
 ---
 title: Configure the Track Approval report
-description: Configure the Learning Assignment report in Workday to retrieve worker's inbox items like to-dos, action items, approval, and so on.
+description: Configure the Track Approval report in Workday to retrieve worker's inbox items like to-dos, action items, approval, and so on.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/integration-hub/wd-learning-confrep3.html
 release: brazil
 product: Integration Hub
 classification: integration-hub
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Workday Learning Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure the Track Approval report
 
-Configure the Learning Assignment report in Workday to retrieve worker's inbox items like to-dos, action items, approval, and so on.
+Configure the Track Approval report in Workday to retrieve worker's inbox items like to-dos, action items, approval, and so on.
 
 ## Before you begin
 

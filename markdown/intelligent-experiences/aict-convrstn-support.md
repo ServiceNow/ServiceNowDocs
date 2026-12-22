@@ -9,6 +9,8 @@ last_updated: "2026-09-09"
 reading_time_minutes: 2
 keywords: [generative AI, agentic AI, Control Tower, Otto premium chat, Conversational support, AICT Assistant]
 breadcrumb: [Explore, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # ServiceNow Otto in Super Intelligence Control Tower

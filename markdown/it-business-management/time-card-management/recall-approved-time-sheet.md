@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Time Sheets, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Recall a processed time sheet
@@ -28,29 +30,29 @@ The recall option is available only if the **Allow recall** option is selected o
 
 1.  Navigate to the approved or processed time sheet you want to recall using one of the following options.
 
-<table id="choicetable_s4y_wb4_xgb"><thead><tr><th align="left" id="d288748e80">
+<table id="choicetable_s4y_wb4_xgb"><thead><tr><th align="left" id="d296903e82">
 
 Option
 
-</th><th align="left" id="d288748e83">
+</th><th align="left" id="d296903e85">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d288748e89">
+</th></tr></thead><tbody><tr><td id="d296903e91">
 
 **From the Time Sheet Portal**
 
 </td><td>
 
-1.  Navigate to **Time Sheets** &gt; **Time Sheet Portal**.
+1.  Navigate to **All** &gt; **Time Sheets** &gt; **Time Sheet Portal**.
 
-2.  Click the **My Time Sheet** list and select a user under **My Resources**.
+2.  Select the **All** &gt; **My Time Sheet** list and select a user under **My Resources**.
 
 3.  Navigate through the **Calendar** widget to select the time sheet.
 
 The time sheet must be within the recall period specified in the time sheet policy.
 
-</td></tr><tr><td id="d288748e134">
+</td></tr><tr><td id="d296903e145">
 
 **From the Time Sheet form**
 
@@ -63,7 +65,7 @@ The time sheet must be within the recall period specified in the time sheet poli
 The time sheet must be within the recall period.
 
 </td></tr></tbody>
-</table>2.  Click **Recall**.
+</table>2.  Select **Recall**.
 
 
 ## Result

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Creating a cloud account, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request a cloud account
@@ -38,8 +40,8 @@ Role required: sn\_itom\_cam.cw\_requester
 
     The request is submitted for approval, and the following email notifications are sent:
 
-    -   Request Notification: Sent to the requester.
-    -   SA Request Notification: Sent to the approvers of the request.
+    -   Request Notification: sent to the requester.
+    -   SA Request Notification: sent to the approvers of the request.
 
 **Parent Topic:**[Creating a cloud account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/creating-an-account.md)
 

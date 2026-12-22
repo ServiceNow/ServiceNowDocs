@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure ServiceNow Otto for HRSD – Galileo Inside
@@ -54,8 +56,6 @@ Role required: sn\_hr\_na\_galileo.admin
 ## What to do next
 
 Next, assign the `sn_hr_na_galileo.read` role to users to enable them to interact with ServiceNow Otto for HRSD – Galileo Inside.
-
-**Parent Topic:**[Configure ServiceNow Otto for HR Service Delivery \(HRSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/configure-now-assist-hr.md)
 
 **Related topics**  
 

@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 keywords: [deregister acc agent, remove agent registration, delete agent record, agent registration list, deregister agent client collector]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Deregister an Agent Client Collector agent
@@ -33,7 +35,9 @@ Deregistering an agent deletes its registration record. Deregister an agent only
 
 2.  Note the agent IDs that you want to deregister.
 
-3.  Navigate to **All** &gt; **Agent Client Collector** &gt; **Agent Registration**.
+3.  In the navigation filter, enter `sn_agent_agent_registration.list` and press Enter.
+
+    The Agent Registration \[sn\_agent\_agent\_registration\] table has no menu module. Each record includes an **Agent ID**.
 
 4.  Select the agents that you want to deregister.
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Working with SRM teams, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add an SRM team
@@ -36,15 +38,15 @@ If you have the srm\_admin or admin role, you can set up teams using a different
 
 3.  Create a new team or add an existing one.
 
-<table id="choicetable_m4k_fmf_n1c"><thead><tr><th align="left" id="d469870e120">
+<table id="choicetable_m4k_fmf_n1c"><thead><tr><th align="left" id="d484268e122">
 
 Option
 
-</th><th align="left" id="d469870e123">
+</th><th align="left" id="d484268e125">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d469870e129">
+</th></tr></thead><tbody><tr><td id="d484268e131">
 
 **Add a new team**
 
@@ -58,7 +60,7 @@ For more information on the field descriptions, see [Create team form](https://r
 3.  Select **Add team**.
 
 
-</td></tr><tr><td id="d469870e168">
+</td></tr><tr><td id="d484268e170">
 
 **Register an existing team**
 

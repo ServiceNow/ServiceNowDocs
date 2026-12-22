@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [disable monitoring, stop monitoring, turn off metrics monitoring, disable application monitoring]
 breadcrumb: [Application monitoring setup, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Turn off application monitoring

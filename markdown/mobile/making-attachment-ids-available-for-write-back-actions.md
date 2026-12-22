@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure Lens launcher button, Configuring Otto, ServiceNow Otto for Mobile, Mobile Platform]
+breadcrumb: [Configure a Lens launcher button, Configuring Otto, ServiceNow Otto for Mobile, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Enable attachment IDs for write-back actions
@@ -33,5 +35,5 @@ Role required: admin
 6.  Select **Submit** to save your progress.
 
 
-**Parent Topic:**[Configure Lens launcher button](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/configure-lens-launcher-button.md)
+**Parent Topic:**[Configure a Lens launcher button](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/configure-lens-launcher-button.md)
 

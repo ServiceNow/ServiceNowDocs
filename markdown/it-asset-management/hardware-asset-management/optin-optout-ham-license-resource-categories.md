@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [HAM licensing, Hardware Asset Management licensing]
 breadcrumb: [Hardware Asset Management license exclusion, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Opt-in or opt-out of HAM license resource categories

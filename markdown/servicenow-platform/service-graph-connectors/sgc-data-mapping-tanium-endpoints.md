@@ -1,6 +1,6 @@
 ---
 title: Data mapping for Service Graph Connector for Tanium Atlas Endpoints
-description: Data from the Tanium Atlas data sources is mapped and transformed into the ServiceNow CMDB configuration item \(CI\) class definitions using the Robust Transform Engine \(RTE\). Data is inserted into the ServiceNow CMDB using the Identification and Reconciliation Engine \(IRE\).
+description: Data from the Tanium Atlas Endpoints data sources is mapped and transformed into the ServiceNow CMDB configuration item \(CI\) class definitions using the Robust Transform Engine \(RTE\). Data is inserted into the ServiceNow CMDB using the Identification and Reconciliation Engine \(IRE\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/service-graph-connectors/sgc-data-mapping-tanium-endpoints.html
 release: brazil
@@ -14,11 +14,9 @@ breadcrumb: [Tanium Atlas Endpoints, Service Graph Connectors, Integrating third
 
 # Data mapping for Service Graph Connector for Tanium Atlas Endpoints
 
-Data from the Tanium Atlas data sources is mapped and transformed into the ServiceNow CMDB configuration item \(CI\) class definitions using the Robust Transform Engine \(RTE\). Data is inserted into the ServiceNow CMDB using the Identification and Reconciliation Engine \(IRE\).
+Data from the Tanium Atlas Endpoints data sources is mapped and transformed into the ServiceNow CMDB configuration item \(CI\) class definitions using the Robust Transform Engine \(RTE\). Data is inserted into the ServiceNow CMDB using the Identification and Reconciliation Engine \(IRE\).
 
-When you complete setting up the connection, you can configure the integration to periodically pull data from Tanium Atlas.
-
-**Important:** The Service Graph Connector for Tanium Endpoints populates the Computer class with user-facing endpoints, and doesn't import data from the Server child class. Use this connector if you don't require Server data. If you require Server data, use the Service Graph Connector for Tanium.
+**Important:** The Service Graph Connector for Tanium Atlas Endpoints populates the Computer class with user-facing endpoints, and doesn't import data from the Server child class. Use this connector if you don't require Server data. If you require Server data, use the Service Graph Connector for Tanium.
 
 The following table lists the data sources, the staging tables, and the target tables as CMDB CI classes for the Service Graph Connector for Tanium Atlas Endpoints.
 
@@ -40,11 +38,11 @@ Additional information
 
 </th></tr></thead><tbody><tr><td>
 
-SG-Tanium-Endpoints Hardware-Software
+SG-Tanium-Atlas-Endpoints Hardware-Softw
 
 </td><td>
 
-SG-Tanium-Endpoints Hardware-Software \[sg\_tanium\_endpoints\_hardware\_software\]
+SG-Tanium-Atlas-Endpoints Hardware-Softw \[sg\_tanium\_atlas\_ep\_hardware\_software\]
 
 </td><td>
 
@@ -79,7 +77,7 @@ SG-Tanium-Endpoints Usage
 
 </td><td>
 
-SG-Tanium-Endpoints Usage \[sg\_tanium\_endpoints\_usage\]
+SG-Tanium-Endpoints Usage \[sg\_tanium\_atlas\_ep\_usage\]
 
 </td><td>
 
@@ -87,11 +85,11 @@ Software Usage \[samp\_sw\_usage\]
 
 </td><td>
 
-The SG-Tanium Usage data source is available only when the Software Asset Management Professional plugin \(com.snc.samp\) plugin is activated on your ServiceNow instance. See [Request Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/t_RequSoftwareAssetMgmt.md).
+The SG-Tanium-Endpoints Usage data source is available only when the Software Asset Management Professional plugin \(com.snc.samp\) plugin is activated on your ServiceNow instance. See [Request Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/t_RequSoftwareAssetMgmt.md).
 
 </td></tr><tr><td>
 
-SG-Tanium-Endpoints Remove Software
+SG-Tanium-Endpoints Remove Softwar
 
 </td><td>
 
@@ -103,7 +101,7 @@ None
 
 </td><td>
 
-The SG-Tanium Remove Software data source creates import sets and uses the transform map-based method for removing any target records for software data that weren't updated in the last delta query check. See [Managing CMDB data deletion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/cmdb-integration-commons/cmdb-integ-record-removal.md).
+The SG-Tanium-Endpoints Remove Softwar data source creates import sets and uses the transform map-based method for removing any target records for software data that weren't updated in the last delta query check. See [Managing CMDB data deletion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/cmdb-integration-commons/cmdb-integ-record-removal.md).
 
 </td></tr></tbody>
 </table>You can use the IntegrationHub ETL app to view the data maps. See [IntegrationHub ETL](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/integration-hub-etl/integrationhub-etl.md) for more information.

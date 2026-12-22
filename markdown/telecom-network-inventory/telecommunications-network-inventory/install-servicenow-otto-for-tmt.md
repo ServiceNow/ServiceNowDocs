@@ -1,5 +1,5 @@
 ---
-title: Install ServiceNow Otto for TMT
+title: Install ServiceNow Otto for TNI
 description: Install the ServiceNow Otto for TMT sn\_tmt\_gen\_ai plugin to configure and use agentic workflows and skills in Telecommunications Network Inventory.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-network-inventory/telecommunications-network-inventory/install-servicenow-otto-for-tmt.html
@@ -7,12 +7,12 @@ release: brazil
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Configure ServiceNow Otto for TNI, Configure, Telecommunications Network Inventory]
 ---
 
-# Install ServiceNow Otto for TMT
+# Install ServiceNow Otto for TNI
 
 Install the ServiceNow Otto for TMT `sn_tmt_gen_ai` plugin to configure and use agentic workflows and skills in Telecommunications Network Inventory.
 

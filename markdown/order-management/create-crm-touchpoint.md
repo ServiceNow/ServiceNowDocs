@@ -1,6 +1,6 @@
 ---
 title: Create a CRM touchpoint
-description: Create a CRM touchpoint to log and track customer interactions across the sales cycle. Link touchpoints to accounts, contacts, and associated records to maintain a complete interaction history and support timely follow-ups.
+description: Log and track customer interactions across the sales cycle by creating a CRM touchpoint linked to accounts, contacts, and related records.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/create-crm-touchpoint.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Activity Management, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a CRM touchpoint
 
-Create a CRM touchpoint to log and track customer interactions across the sales cycle. Link touchpoints to accounts, contacts, and associated records to maintain a complete interaction history and support timely follow-ups.
+Log and track customer interactions across the sales cycle by creating a CRM touchpoint linked to accounts, contacts, and related records.
 
 ## Before you begin
 
@@ -34,22 +36,24 @@ Role required: sn\_crm\_touchpoint.touchpoint\_writer
 
 6.  Select **Save**.
 
+    **Note:** When you save the form, if the **Started at** value is later than the **Completed at** value, the system displays an error on the **Started at** field and doesn't save the touchpoint. Update one of the dates, then save again.
+
 
 ## What to do next
 
 After creating a CRM touchpoint, you can plan and track the following pre-engagement activities from the touchpoint record:
 
 -   Schedule a meeting with the customer or internal stakeholders to align on discovery goals or next steps. For more information, see [Schedule a meeting from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/schedule-meeting-touchpoint.md).
--   Schedule a call to follow up on commitments made during a previous interaction or to prepare for upcoming customer engagement. For more information, see [Schedule a call from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/schedule-call-crm-touchpoint.md).
+-   Schedule a call to follow up on commitments made during a previous interaction or to prepare for an upcoming customer engagement. For more information, see [Schedule a call from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/schedule-call-crm-touchpoint.md).
 -   Compose and send an email to share information, confirm meeting details, or follow up after a call. For more information, see [Send an email from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/compose-send-emails-crm-touchpoint.md).
--   Create a related task to capture preparation work such as researching customer background, identifying stakeholders, or tracking commitments before closing the touchpoint. For more information, see [Create a related task from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-touchpoint-related-tasks.md).
+-   Create a related task to capture preparation work, such as researching customer background, identifying stakeholders, or tracking commitments before closing the touchpoint. For more information, see [Create a related task from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-touchpoint-related-tasks.md).
 
 **Parent Topic:**[Using Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-activity-management.md)
 
 **Related topics**  
 
 
-[Configuring Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-activity-management.md)
+[Configure Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-activity-management.md)
 
 [Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-activity-management.md)
 

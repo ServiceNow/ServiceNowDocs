@@ -11,6 +11,8 @@ last_updated: "2025-01-07"
 reading_time_minutes: 2
 keywords: [Ansible execution, incident remediation, automation, Service Operations Workspace]
 breadcrumb: [Use, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Execute Ansible playbooks for incidents
@@ -41,15 +43,15 @@ When an incident arrives in SOW, LEAP predicts the automation opportunity group.
 
 3.  Complete the resolution step.
 
-<table id="choicetable_xyd_2f4_skc"><thead><tr><th align="left" id="d241681e135">
+<table id="choicetable_xyd_2f4_skc"><thead><tr><th align="left" id="d247115e137">
 
 If the step has.
 
-</th><th align="left" id="d241681e138">
+</th><th align="left" id="d247115e140">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d241681e144">
+</th></tr></thead><tbody><tr><td id="d247115e146">
 
 **Manual \(no mapped Ansible jobs\)**
 
@@ -59,7 +61,7 @@ Steps
 2.  Select **Step Completed** after you finish it.
 
 
-</td></tr><tr><td id="d241681e168">
+</td></tr><tr><td id="d247115e170">
 
 **Automated \(mapped Ansible jobs\)**
 

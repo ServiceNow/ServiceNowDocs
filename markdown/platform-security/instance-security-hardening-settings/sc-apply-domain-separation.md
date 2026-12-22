@@ -1,6 +1,6 @@
 ---
 title: Apply domain separation on dot walked fields
-description: The glide.sys.domain.include\_domain\_condition\_on\_join property controls whether join queries are given domain separated conditions or not in order to ensure they apply domain separation functionality for dot walked fields.
+description: When the Domain Separation plugin is active, set the glide.sys.domain.include\_domain\_condition\_on\_join property to true to prevent sensitive information from being disclosed across domain boundaries through dot walked fields.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-apply-domain-separation.html
 release: brazil
@@ -14,13 +14,13 @@ breadcrumb: [Access control, Hardening settings, Platform Security]
 
 # Apply domain separation on dot walked fields
 
-The **glide.sys.domain.include\_domain\_condition\_on\_join** property controls whether join queries are given domain separated conditions or not in order to ensure they apply domain separation functionality for dot walked fields.
+When the Domain Separation plugin is active, set the **glide.sys.domain.include\_domain\_condition\_on\_join** property to **true** to prevent sensitive information from being disclosed across domain boundaries through dot walked fields.
 
 The **glide.sys.domain.include\_domain\_condition\_on\_join** system property controls whether join queries are given domain separated conditions or not, in order to ensure they apply domain separation functionality for dot walked fields.
 
 Ensure that the property **glide.sys.domain.include\_domain\_condition\_on\_join** is set to **true** when the Domain Separation plugin is active.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

@@ -1,6 +1,6 @@
 ---
 title: Create a catalog request from another flow
-description: You can create a catalog request to join the Service Catalog flow from a different flow. For example, from an incident flow, you can create a request, and associate the request with the incident. It helps you in tracking the requests associated with an incident and vice versa.
+description: Create a catalog request from another flow, such as an incident, and associate it with the parent record to track related requests and incidents.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/create-request-from-other-flow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a catalog request from another flow
 
-You can create a catalog request to join the Service Catalog flow from a different flow. For example, from an incident flow, you can create a request, and associate the request with the incident. It helps you in tracking the requests associated with an incident and vice versa.
+Create a catalog request from another flow, such as an incident, and associate it with the parent record to track related requests and incidents.
 
 ## Before you begin
 
@@ -29,7 +31,7 @@ Role required: itil
 
 1.  Navigate to the required table and select a parent record.
 
-2.  Click the additional actions menu icon \[Omitted image "image.AdditinalActions"\] Alt text: Additional actions menu icon. and select **Create Request**.
+2.  Select the additional actions menu icon \[Omitted image "image.AdditinalActions"\] Alt text: Additional actions menu icon. and select **Create Request**.
 
     The Catalogs home page is displayed with all active catalogs that you can access.
 

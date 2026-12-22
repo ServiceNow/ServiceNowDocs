@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Enabling playbook restart, Creating and managing Playbooks, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Enabling playbook restart, Create playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure restart for Playbooks
@@ -56,15 +58,15 @@ Role required: pd\_author
 
         \[Omitted image "playbooks-restart-rules.png"\] Alt text: Activity and stage restart rules in the side panel
 
-<table id="choicetable_kcx_5sn_tzb"><thead><tr><th align="left" id="d119262e204">
+<table id="choicetable_kcx_5sn_tzb"><thead><tr><th align="left" id="d120563e206">
 
 Rule
 
-</th><th align="left" id="d119262e207">
+</th><th align="left" id="d120563e209">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d119262e213">
+</th></tr></thead><tbody><tr><td id="d120563e215">
 
 **Skip on restart**
 
@@ -72,7 +74,7 @@ Description
 
 The stage or activity only runs during a playbook's initial run. It never runs during a restarted run.**Note:** This setting is helpful if you don't want new tasks or records to be created during a restarted run, because the original execution and resulting record is still relevant.
 
-</td></tr><tr><td id="d119262e227">
+</td></tr><tr><td id="d120563e229">
 
 **Run always**
 
@@ -80,7 +82,7 @@ The stage or activity only runs during a playbook's initial run. It never runs d
 
 The stage or activity always runs, whether during an initial or restarted run.
 
-</td></tr><tr><td id="d119262e236">
+</td></tr><tr><td id="d120563e238">
 
 **Skip on first run**
 

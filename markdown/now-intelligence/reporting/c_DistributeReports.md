@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-24"
 reading_time_minutes: 2
 breadcrumb: [Using Core UI reporting, Core UI Reporting, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Distribute Core UI reports

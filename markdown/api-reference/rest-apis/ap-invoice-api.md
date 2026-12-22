@@ -8,7 +8,7 @@ product: REST APIs
 classification: rest-apis
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 51
+reading_time_minutes: 52
 breadcrumb: [REST API reference, API reference, API implementation and reference]
 ---
 
@@ -101,7 +101,7 @@ Description
 
 Identifier for the reseller or supplier that the customer can place orders with.Target field: u\_supplier
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -111,7 +111,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Date on which the customer was invoiced.Target field: u\_invoice\_date
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Format: YYYY-MM-DD
 
@@ -123,7 +123,7 @@ Format: YYYY-MM-DD
 
 Invoice number generated from a third-party application.Target field: u\_external\_invoice\_number
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -133,7 +133,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 External source system from where the invoice is received. For example, supplier.Target field: u\_inbound\_source
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -143,7 +143,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 The city to which the invoice is sent.Target field: u\_bill\_to\_city
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -153,7 +153,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 The country to which the invoice is sent in ISO 3166 format. For example, `US`.Target field: u\_bill\_to\_country
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -163,7 +163,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 The state or province to which the invoice is sent.Target field: u\_bill\_to\_state\_or\_province
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -173,7 +173,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 The street address to which the invoice is sent.Target field: u\_bill\_to\_street
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -225,13 +225,23 @@ The country to which the payment is made in ISO 3166 format. For example, `US`.T
 
 </td></tr><tr><td>
 
+Contact\[@role="remitTo"\]/Name
+
+</td><td>
+
+Name of the remit-to party to which payment is directed. When provided, the name is matched against the provided supplier ID or a related party record in the sn\_fin\_supplier\_third\_party table.Target field: u\_remit\_to\_party\_name
+
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+
+</td></tr><tr><td>
+
 /cXML/Request/InvoiceDetailRequest/InvoiceDetailRequestHeader /InvoiceDetailShipping/Contact\[@role="shipFrom"\]/PostalAddress /Street
 
 </td><td>
 
 Street from which the items on the purchase order are shipped.Target field: u\_ship\_from\_street
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -241,7 +251,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 City from which the items on the purchase order are shipped.Target field: u\_ship\_from\_city
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -251,7 +261,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 State from which the items on the purchase order are shipped.Target field: u\_ship\_from\_state\_or\_province
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -261,7 +271,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Zip code from which the items on the purchase order are shipped.Target field: u\_ship\_from\_zip\_or\_postal\_code
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -271,7 +281,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Country from which the items on the purchase order are shipped.Target field: u\_ship\_from\_country
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -281,7 +291,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Name of the legal entity of the supplier. Located in the Legal Entity \[sn\_fin\_legal\_entity\] table.Target field: u\_legal\_entity
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -289,7 +299,7 @@ Contact\[@role="shipTo"\]/Name
 
 </td><td>
 
-Name of the contact to which the items on the purchase order should be shipped.Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Name of the contact to which the items on the purchase order should be shipped.Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -299,7 +309,7 @@ Contact\[@role="shipTo"\]/PostalAddress /Street
 
 Street to which the items on the purchase order are shipped.Target field: u\_ship\_to\_street
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -309,7 +319,7 @@ Contact\[@role="shipTo"\]/PostalAddress /City
 
 City to which the items on the purchase order are shipped.Target field: u\_ship\_to\_city
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -327,7 +337,7 @@ Contact\[@role="shipTo"\]/PostalAddress /PostalCode
 
 Zip code to which the items on the purchase order are shipped.Target field: u\_ship\_to\_zip\_or\_postal\_code
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -337,7 +347,7 @@ Contact\[@role="shipTo"\]/PostalAddress /Country
 
 Country to which the items on the purchase order are shipped.Target field: u\_ship\_from\_country
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -347,7 +357,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 The agreed upon time and conditions under which a payment to a supplier is made. For example, `Net 30`.Target field: u\_payment\_terms
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -394,7 +404,7 @@ See also:
 
 Total amount of money to be paid to the supplier excluding tax and shipping charges.Target field: u\_subtotal
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -404,7 +414,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Total cost, excluding taxes and shipping, that a customer is being invoiced for a given purchase order line.Target field: u\_line\_amount\_invoiced
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -414,7 +424,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Purchase order number that is provided by the customer for this order. Listed in the Purchase Order \[sn\_shop\_purchase\_order\] table.Target field: u\_purchase\_order
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -424,7 +434,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Base unit of measure \(UOM\) used to count the item in the invoice.Target field: u\_uom
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -434,7 +444,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Unit price of the line item in the invoice.Target field: u\_line\_unit\_price
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -444,7 +454,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Currency for the line item. For example, `USD`.Target field: u\_currency
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -454,7 +464,7 @@ cXML/Request/InvoiceDetailRequest/InvoiceDetailOrder /InvoiceDetailItem /Invoice
 
 Purchase order line ID for the referenced supplier. Listed in the Purchase Order Line \[sn\_shop\_purchase\_order\_line\] table.Target field: u\_purchase\_order\_line
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -464,7 +474,7 @@ cXML/Request/InvoiceDetailRequest/InvoiceDetailOrder /InvoiceDetailItem/InvoiceD
 
 Part number that is generated by a supplier for this invoice line.Target field: u\_supplier\_part\_number
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -474,7 +484,7 @@ cXML/Request/InvoiceDetailRequest/InvoiceDetailOrder /InvoiceDetailItem/InvoiceD
 
 Description of the purchase order line for the invoice.Target field: u\_po\_line\_description
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -484,7 +494,7 @@ cXML/Request/InvoiceDetailRequest/InvoiceDetailOrder /InvoiceDetailItem/Tax/Mone
 
 Total amount of taxes that are billed for the purchase.Target field: u\_tax\_amount
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -494,7 +504,7 @@ cXML/Request/InvoiceDetailRequest/InvoiceDetailOrder /InvoiceDetailItem/Tax/Desc
 
 Unique tax code generated from the ERP source.Target field: u\_tax\_code
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -504,7 +514,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Total amount of money to be paid to the supplier excluding tax and shipping charges.Target field: u\_subtotal
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -514,7 +524,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Total amount of taxes that are billed for the purchase.Target field: u\_tax\_amount
 
-Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
+Table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
 
 </td></tr><tr><td>
 
@@ -524,7 +534,7 @@ Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_lin
 
 Type of tax applicable on the invoice. Listed in the Tax Type \[sn\_fin\_tax\_type\] table.Target field: u\_tax\_type
 
-Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
+Table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
 
 </td></tr><tr><td>
 
@@ -532,11 +542,11 @@ Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_lin
 
 </td><td>
 
-The tax rate charged by the supplier.Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
+The tax rate charged by the supplier.Table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
 
 Target field: u\_supplier\_tax\_rate
 
-Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
+Table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
 
 </td></tr><tr><td>
 
@@ -546,7 +556,7 @@ Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_lin
 
 Other additional charges associated with the invoice. This is an editable field.Target field: u\_other\_charges
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -556,7 +566,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Total shipping cost for the entire purchase.Target field: u\_shipping\_amount
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -566,7 +576,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Required. Currency for subtotal, tax, and shipping. The subtotal, tax, and shipping should be in the same currency.Target field: u\_currency
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -576,7 +586,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Discounts that are applied toward the invoice.Target field: u\_discounts
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -586,7 +596,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Total amount of money to be paid to the supplier including tax and shipping charges.Target field: u\_amount\_invoiced
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr></tbody>
 </table>### Headers
@@ -901,6 +911,13 @@ List containing each invoice to be processed.Data type: Object of nested invoice
     "remit_to_country": "String",
     "remit_to_state_or_province": "String",
     "remit_to_zip_or_postal_code": "String",
+    "remit_to_party_name": "String",
+    "remit_to_erp_code": "String",
+    "account_number": "String",
+    "routing_number": "String",
+    "iban": "String",
+    "bic": "String",
+    "swift_code": "String",
     "ship_from_city": "String",
     "ship_from_country": "String",
     "ship_from_state_or_province": "String",
@@ -929,7 +946,7 @@ invoices.amount\_invoiced
 
 Total amount of money to be paid to the supplier including tax and shipping charges.Target field: u\_amount\_invoiced
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -937,47 +954,47 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-bill\_to\_city
+invoices.bill\_to\_city
 
 </td><td>
 
 The city to which the invoice is sent.Target field: u\_bill\_to\_city
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
-bill\_to\_country
+invoices.bill\_to\_country
 
 </td><td>
 
 The country to which the invoice is sent in ISO 3166 format. For example, `US`.Target field: u\_bill\_to\_country
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
-bill\_to\_state\_or\_province
+invoices.bill\_to\_state\_or\_province
 
 </td><td>
 
 The state or province to which the invoice is sent.Target field: u\_bill\_to\_state\_or\_province
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
-bill\_to\_street
+invoices.bill\_to\_street
 
 </td><td>
 
 The street address to which the invoice is sent.Target field: u\_bill\_to\_street
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
-bill\_to\_zip\_or\_postal\_code
+invoices.bill\_to\_zip\_or\_postal\_code
 
 </td><td>
 
@@ -991,7 +1008,7 @@ invoices.business\_owner
 
 Name of the owner who owns the application from the business side.Target field: u\_business\_owner
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1005,7 +1022,7 @@ invoices.currency
 
 Required. Currency for subtotal, tax, and shipping. The subtotal, tax, and shipping should be in the same currency.Target field: u\_currency
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1019,7 +1036,7 @@ invoices.discounts
 
 Discounts that are applied toward the invoice.Target field: u\_discounts
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1033,7 +1050,7 @@ invoices.erp\_number
 
 Unique number generated within the ERP \(Enterprise Resource Planning\) system for the purchase order. For information, see [Purchase order integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/purchase-order-integration-2.md).Target field: u\_erp\_number
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1041,13 +1058,13 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices. external\_invoice\_number
+invoices.external\_invoice\_number
 
 </td><td>
 
 Required. Invoice number generated from a third-party application.Target field: u\_external\_invoice\_number
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1055,7 +1072,7 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices. invoice\_copy\_attachment
+invoices.invoice\_copy\_attachment
 
 </td><td>
 
@@ -1076,7 +1093,7 @@ Data type: Array of Objects
 
 </td></tr><tr><td>
 
-invoices.invoice\_copy\_attachment. content
+invoices.invoice\_copy\_attachment.content
 
 </td><td>
 
@@ -1084,7 +1101,7 @@ Base64-encoded file content of the attachment.Data type: String
 
 </td></tr><tr><td>
 
-invoices.invoice\_copy\_attachment. encoding
+invoices.invoice\_copy\_attachment.encoding
 
 </td><td>
 
@@ -1092,7 +1109,7 @@ This value is always `base64`.Data type: String
 
 </td></tr><tr><td>
 
-invoices.invoice\_copy\_attachment. mime\_code
+invoices.invoice\_copy\_attachment.mime\_code
 
 </td><td>
 
@@ -1100,7 +1117,7 @@ This value is always `base64`.Data type: String
 
 </td></tr><tr><td>
 
-invoices.invoice\_copy\_attachment. name
+invoices.invoice\_copy\_attachment.name
 
 </td><td>
 
@@ -1116,7 +1133,7 @@ invoices.invoice\_date
 
 Required. Date on which the customer was invoiced.Target field: u\_invoice\_date
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1132,7 +1149,7 @@ invoices.invoice\_line\_count
 
 Number of lines in the invoice.Target field: u\_invoice\_line\_count
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1176,7 +1193,7 @@ List of objects that define the lines that are being invoiced for purchases with
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. attachments
+invoices.invoice\_lines.attachments
 
 </td><td>
 
@@ -1197,7 +1214,7 @@ Data type: Array of Objects
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. attachments.content
+invoices.invoice\_lines.attachments.content
 
 </td><td>
 
@@ -1205,7 +1222,7 @@ Base64-encoded file content of the attachment.Data type: String
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. attachments.encoding
+invoices.invoice\_lines.attachments.encoding
 
 </td><td>
 
@@ -1213,7 +1230,7 @@ This value is always `base64`.Data type: String
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. attachments.mime\_code
+invoices.invoice\_lines.attachments.mime\_code
 
 </td><td>
 
@@ -1221,7 +1238,7 @@ This value is always `base64`.Data type: String
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. attachments.name
+invoices.invoice\_lines.attachments.name
 
 </td><td>
 
@@ -1231,13 +1248,13 @@ Data type: String
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. cost\_center
+invoices.invoice\_lines.cost\_center
 
 </td><td>
 
 Account number of the cost center for which the invoice is generated. Listed in the Cost Center \[cmn\_cost\_center\] table.Target field: u\_cost\_center
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1245,13 +1262,13 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. currency
+invoices.invoice\_lines.currency
 
 </td><td>
 
 Currency for the line item. For example, `USD`.Target field: u\_currency
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1259,13 +1276,13 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. external\_invoice\_number
+invoices.invoice\_lines.external\_invoice\_number
 
 </td><td>
 
 Required. Invoice number generated from a third-party application.Target field: u\_external\_invoice\_number
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1273,13 +1290,13 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. gl\_account
+invoices.invoice\_lines.gl\_account
 
 </td><td>
 
 Account number of the general ledger \(GL\) used to generate the invoice.Target field: u\_gl\_account
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1292,13 +1309,13 @@ See also:
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. line\_amount\_invoiced
+invoices.invoice\_lines.line\_amount\_invoiced
 
 </td><td>
 
 Required. Total cost, excluding taxes and shipping, that a customer is being invoiced for a given purchase order line.Target field: u\_line\_amount\_invoiced
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1306,13 +1323,13 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. line\_description
+invoices.invoice\_lines.line\_description
 
 </td><td>
 
 Required. Description of the invoice line.Target field: u\_line\_description
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1320,13 +1337,13 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. line\_quantity
+invoices.invoice\_lines.line\_quantity
 
 </td><td>
 
 Required. Quantity of goods or services that a customer is being invoiced for.Target field: u\_line\_quantity
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1334,13 +1351,13 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. line\_unit\_price
+invoices.invoice\_lines.line\_unit\_price
 
 </td><td>
 
 Unit price of the line item in the invoice.Target field: u\_line\_unit\_price
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1348,13 +1365,13 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. po\_line\_description
+invoices.invoice\_lines.po\_line\_description
 
 </td><td>
 
 Description of the purchase order line for the invoice.Target field: u\_po\_line\_description
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1362,13 +1379,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. purchase\_order\_line
+invoices.invoice\_lines.purchase\_order\_line
 
 </td><td>
 
 Required. Purchase order line ID for the referenced supplier. Listed in the Purchase Order Line \[sn\_shop\_purchase\_order\_line\] table.Target field: u\_purchase\_order\_line
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1376,13 +1393,13 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. ship\_to\_city
+invoices.invoice\_lines.ship\_to\_city
 
 </td><td>
 
 City to which the items on the purchase order are shipped.Target field: u\_ship\_to\_city
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1390,13 +1407,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. ship\_to\_country
+invoices.invoice\_lines.ship\_to\_country
 
 </td><td>
 
 Country to which the items on the purchase order are shipped.Target field: u\_ship\_to\_country
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1404,13 +1421,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. ship\_to\_state\_or\_province
+invoices.invoice\_lines.ship\_to\_state\_or\_province
 
 </td><td>
 
 State or province to which the items on the purchase order are shipped.Target field: u\_ship\_to\_state\_or\_province
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1418,13 +1435,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. ship\_to\_street
+invoices.invoice\_lines.ship\_to\_street
 
 </td><td>
 
 Street to which the items on the purchase order are shipped.Target field: u\_ship\_to\_street
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1432,13 +1449,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. ship\_to\_zip\_or\_postal\_code
+invoices.invoice\_lines.ship\_to\_zip\_or\_postal\_code
 
 </td><td>
 
 Zip code to which the items on the purchase order are shipped.Target field: u\_ship\_to\_zip\_or\_postal\_code
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Data type: String
 
@@ -1446,13 +1463,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. subtotal
+invoices.invoice\_lines.subtotal
 
 </td><td>
 
 Required. Total amount of money to be paid to the supplier excluding tax and shipping charges.Target field: u\_subtotal
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1460,13 +1477,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. supplier\_part\_number
+invoices.invoice\_lines.supplier\_part\_number
 
 </td><td>
 
 Required. Part number that is generated by a supplier for this invoice line.Target field: u\_supplier\_part\_number
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1474,13 +1491,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. tax\_code
+invoices.invoice\_lines.tax\_code
 
 </td><td>
 
 Unique tax code generated from the ERP source.Target field: u\_tax\_code
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1488,7 +1505,7 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. tax\_details
+invoices.invoice\_lines.tax\_details
 
 </td><td>
 
@@ -1506,13 +1523,13 @@ List of tax lines for purchases associated with the invoice line.Data type: Arra
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. tax\_details.tax\_amount
+invoices.invoice\_lines.tax\_details.tax\_amount
 
 </td><td>
 
 Required. Total amount of taxes that are billed for the purchase.Target field: u\_tax\_amount
 
-Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
+Table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
 
 Data type: String
 
@@ -1520,13 +1537,13 @@ Maximum length: 40
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. tax\_details.tax\_rate
+invoices.invoice\_lines.tax\_details.tax\_rate
 
 </td><td>
 
 The tax rate charged by the supplier.Target field: u\_supplier\_tax\_rate
 
-Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
+Table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
 
 Data type: String
 
@@ -1534,13 +1551,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices.invoice\_lines. tax\_details.tax\_type
+invoices.invoice\_lines.tax\_details.tax\_type
 
 </td><td>
 
 Type of tax applicable on the invoice. Listed in the Tax Type \[sn\_fin\_tax\_type\] table.Target field: u\_tax\_type
 
-Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
+Table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
 
 Data type: String
 
@@ -1554,7 +1571,7 @@ invoices.invoice\_lines.uom
 
 Base unit of measure \(UOM\) used to count the item in the invoice.Target field: u\_uom
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1568,7 +1585,7 @@ invoices.invoice\_type
 
 Type of invoice for processing.Target field: u\_invoice\_type
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1582,7 +1599,7 @@ invoices.legal\_entity
 
 Name of the legal entity of the supplier. Located in the Legal Entity \[sn\_fin\_legal\_entity\] table.Target field: u\_legal\_entity
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1594,11 +1611,11 @@ invoices.original\_invoice
 
 </td><td>
 
-Unique invoice number created by the supplier.Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Unique invoice number created by the supplier.Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Target field: u\_original\_invoice
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1612,7 +1629,7 @@ invoices.other\_charges
 
 Other additional charges associated with the invoice. This is an editable field.Target field: u\_other\_charges
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1624,7 +1641,7 @@ invoices.payment\_terms
 
 </td><td>
 
-The agreed upon time and conditions under which a payment to a supplier is made. For example, `Net 30`.Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+The agreed upon time and conditions under which a payment to a supplier is made. For example, `Net 30`.Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1638,7 +1655,7 @@ invoices.purchase\_order
 
 Required. Purchase order number that is provided by the customer for this order. Listed in the Purchase Order \[sn\_shop\_purchase\_order\] table.Target field: u\_purchase\_order
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1652,7 +1669,7 @@ invoices.remit\_address
 
 Required. The street address to which the payment is made.Target field: u\_remit\_address
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1666,7 +1683,7 @@ invoices.remit\_to\_city
 
 Required. The city to which the payment is made.Target field: u\_remit\_to\_city
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1680,7 +1697,7 @@ invoices.remit\_to\_country
 
 Required. The country to which the payment is made in ISO 3166 format. For example, `US`.Target field: u\_remit\_to\_country
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1688,11 +1705,11 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices. remit\_to\_state\_or\_province
+invoices.remit\_to\_state\_or\_province
 
 </td><td>
 
-Required. The state or province to which the payment is made.Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Required. The state or province to which the payment is made.Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1700,13 +1717,123 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices. remit\_to\_zip\_or\_postal\_code
+invoices.remit\_to\_zip\_or\_postal\_code
 
 </td><td>
 
 Required. The zip or postal code to which the payment is made.Target field: u\_remit\_to\_state\_or\_province
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+
+Data type: String
+
+Maximum length: 100
+
+</td></tr><tr><td>
+
+invoices.remit\_to\_party\_name
+
+</td><td>
+
+Name of the remit-to party to which payment is directed. When provided, the name is matched against the provided supplier ID or a related party record in the sn\_fin\_supplier\_third\_party table.Target field: u\_remit\_to\_party\_name
+
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+
+Data type: String
+
+Maximum length: 100
+
+</td></tr><tr><td>
+
+invoices.remit\_to\_erp\_code
+
+</td><td>
+
+ERP supplier code of the remit-to party, such as the SAP vendor number or organization ID. Used in combination with **remit\_to\_party\_name** to identify the payment recipient.**Note:** This parameter is only available using JSON, not cXML or XML.
+
+Target field: u\_remit\_to\_erp\_code
+
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+
+Data type: String
+
+Maximum length: 100
+
+</td></tr><tr><td>
+
+invoices.account\_number
+
+</td><td>
+
+Bank account number for the remit-to party.**Note:** This parameter is only available using JSON, not cXML or XML.
+
+Target field: u\_account\_number
+
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+
+Data type: String
+
+Maximum length: 100
+
+</td></tr><tr><td>
+
+invoices.routing\_number
+
+</td><td>
+
+Banking routing number for the remit-to party.**Note:** This parameter is only available using JSON, not cXML or XML.
+
+Target field: u\_routing\_number
+
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+
+Data type: String
+
+Maximum length: 100
+
+</td></tr><tr><td>
+
+invoices.iban
+
+</td><td>
+
+International Bank Account Number \(IBAN\) for the remit-to party.**Note:** This parameter is only available using JSON, not cXML or XML.
+
+Target field: u\_iban
+
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+
+Data type: String
+
+Maximum length: 100
+
+</td></tr><tr><td>
+
+invoices.bic
+
+</td><td>
+
+Bank Identifier Code \(BIC\) for the remit-to party. Used in conjunction with IBAN for international payments.**Note:** This parameter is only available using JSON, not cXML or XML.
+
+Target field: u\_bic
+
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+
+Data type: String
+
+Maximum length: 100
+
+</td></tr><tr><td>
+
+invoices.swift\_code
+
+</td><td>
+
+SWIFT code for the remit-to party. Used in conjunction with IBAN for international payments.**Note:** This parameter is only available using JSON, not cXML or XML.
+
+Target field: u\_swift\_code
+
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1738,7 +1865,7 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices. ship\_from\_state\_or\_province
+invoices.ship\_from\_state\_or\_province
 
 </td><td>
 
@@ -1762,7 +1889,7 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices. ship\_from\_zip\_or\_postal\_code
+invoices.ship\_from\_zip\_or\_postal\_code
 
 </td><td>
 
@@ -1780,7 +1907,7 @@ invoices.ship\_to\_city
 
 City to which the items on the purchase order are shipped.Target field: u\_ship\_to\_city
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1794,7 +1921,7 @@ invoices.ship\_to\_country
 
 Country to which the items on the purchase order are shipped.Target field: u\_ship\_to\_country
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1802,13 +1929,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices. ship\_to\_state\_or\_province
+invoices.ship\_to\_state\_or\_province
 
 </td><td>
 
 State to which the items on the purchase order are shipped.Target field: u\_ship\_to\_state\_or\_province
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1822,7 +1949,7 @@ invoices.ship\_to\_street
 
 Street to which the items on the purchase order are shipped.Target field: u\_ship\_to\_street
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1830,13 +1957,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices. ship\_to\_zip\_or\_postal\_code
+invoices.ship\_to\_zip\_or\_postal\_code
 
 </td><td>
 
 Zip code to which the items on the purchase order are shipped.Target field: u\_ship\_to\_zip\_or\_postal\_code
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1850,7 +1977,7 @@ invoices.shipping\_amount
 
 Required. Total shipping cost for the entire purchase.Target field: u\_shipping\_amount
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1862,7 +1989,7 @@ invoices.subtotal
 
 </td><td>
 
-Required. Total amount of money to be paid to the supplier excluding tax and shipping charges.Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Required. Total amount of money to be paid to the supplier excluding tax and shipping charges.Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1876,7 +2003,7 @@ invoices.supplier
 
 Required. Identifier for the reseller or supplier that the customer can place orders with.Target field: u\_supplier
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1884,13 +2011,13 @@ Maximum length: 100
 
 </td></tr><tr><td>
 
-invoices. supplier\_invoice\_number
+invoices.supplier\_invoice\_number
 
 </td><td>
 
 Required. Identification number that is generated by a supplier for this invoice.Target field: u\_supplier\_invoice\_number
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1904,7 +2031,7 @@ invoices.supplier\_tax\_id
 
 Tax identifier that is associated with the third party reseller. This is an editable field.Target field: u\_supplier\_tax\_id
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Data type: String
 
@@ -1920,7 +2047,7 @@ ERP record in which the invoice is posted. Located in the ERP Source \[sn\_fin\_
 
 </td></tr><tr><td>
 
-invoices. supporting\_attachments
+invoices.supporting\_attachments
 
 </td><td>
 
@@ -1941,7 +2068,7 @@ Data type: Array of Objects
 
 </td></tr><tr><td>
 
-invoices. supporting\_attachments.content
+invoices.supporting\_attachments.content
 
 </td><td>
 
@@ -1949,7 +2076,7 @@ Base64-encoded file content of the attachment.Data type: String
 
 </td></tr><tr><td>
 
-invoices. supporting\_attachments.encoding
+invoices.supporting\_attachments.encoding
 
 </td><td>
 
@@ -1957,7 +2084,7 @@ This value is always `base64`.Data type: String
 
 </td></tr><tr><td>
 
-invoices. supporting\_attachments.mime\_code
+invoices.supporting\_attachments.mime\_code
 
 </td><td>
 
@@ -1965,7 +2092,7 @@ This value is always `base64`.Data type: String
 
 </td></tr><tr><td>
 
-invoices. supporting\_attachments.name
+invoices.supporting\_attachments.name
 
 </td><td>
 
@@ -2156,6 +2283,13 @@ curl "https://instance.servicenow.com/api/sn_spend_intg/v1/ap_invoice/json" \
       "remit_to_country": "USA",
       "remit_to_state_or_province": "IL",
       "remit_to_zip_or_postal_code": "60601",
+      "remit_to_party_name": "ABC XYZ",
+      "remit_to_erp_code": "V-30038065",
+      "account_number": "9876543210",
+      "routing_number": "021000021",
+      "iban": "DE89370400440532013000",
+      "bic": "COBADEFF",
+      "swift_code": "COBADEFF",
       "supplier_tax_id": "123456789",
       "invoice_copy_attachment": [
         {
@@ -2970,7 +3104,7 @@ Description
 
 Total amount of money to be paid to the supplier including tax and shipping charges.Target field: u\_amount\_invoiced
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -2980,7 +3114,7 @@ Invoice/BillToCity
 
 The city to which the invoice is sent.Target field: u\_bill\_to\_city
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -2990,7 +3124,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 The country to which the invoice is sent in ISO 3166 format. For example, `US`.Target field: u\_bill\_to\_country
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3000,7 +3134,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 The state or province to which the invoice is sent.Target field: u\_bill\_to\_state\_or\_province
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3010,7 +3144,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 The street address to which the invoice is sent.Target field: u\_bill\_to\_street
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3028,7 +3162,7 @@ The zip or postal code to which the invoice is sent.Target field: u\_bill\_to\_z
 
 Required. Currency for subtotal, tax, and shipping. The subtotal, tax, and shipping should be in the same currency.Target field: u\_currency
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3076,7 +3210,7 @@ Sets the invoice date format from the default YYYY-MM-DD to another supported da
 
 Target field: u\_date\_format
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Default format: YYYY-MM-DD
 
@@ -3088,7 +3222,7 @@ Default format: YYYY-MM-DD
 
 Discounts that are applied toward the invoice.Target field: u\_discounts
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3098,7 +3232,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Invoice number generated from a third-party application.Target field: u\_external\_invoice\_number
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3108,7 +3242,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Date on which the customer was invoiced. Use the **DateFormat** element to add the date in a supported non-default format.Target field: u\_invoice\_date
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Default format: YYYY-MM-DD
 
@@ -3120,7 +3254,7 @@ Default format: YYYY-MM-DD
 
 Name of the legal entity of the supplier. Located in the Legal Entity \[sn\_fin\_legal\_entity\] table.Target field: u\_legal\_entity
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3130,7 +3264,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Other additional charges associated with the invoice. This is an editable field.Target field: u\_other\_charges
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3140,7 +3274,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 The agreed upon time and conditions under which a payment to a supplier is made. For example, `Net 30`.Target field: u\_payment\_terms
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3184,13 +3318,23 @@ The zip or postal code to which the payment is made.Target field: u\_remit\_to\_
 
 </td></tr><tr><td>
 
+/Invoice/RemitToPartyName
+
+</td><td>
+
+Name of the remit-to party to which payment is directed. When provided, the name is matched against the provided supplier ID or a related party record in the sn\_fin\_supplier\_third\_party table.Target field: u\_remit\_to\_party\_name
+
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+
+</td></tr><tr><td>
+
 /Invoice/ShipFromCity
 
 </td><td>
 
 City from which the items on the purchase order are shipped.Target field: u\_ship\_from\_city
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3200,7 +3344,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Country from which the items on the purchase order are shipped.Target field: u\_ship\_from\_country
 
-Related table: Invoice Line \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Line \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3210,7 +3354,7 @@ Related table: Invoice Line \[sn\_spend\_intg\_imp\_invoice\]
 
 State from which the items on the purchase order are shipped.Target field: u\_ship\_from\_state\_or\_province
 
-Related table: Invoice Line \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Line \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3220,7 +3364,7 @@ Related table: Invoice Line \[sn\_spend\_intg\_imp\_invoice\]
 
 Street from which the items on the purchase order are shipped.Target field: u\_ship\_from\_street
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3230,7 +3374,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Zip code from which the items on the purchase order are shipped.Target field: u\_ship\_from\_zip\_or\_postal\_code
 
-Related table: Invoice Line \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Line \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3240,7 +3384,7 @@ Related table: Invoice Line \[sn\_spend\_intg\_imp\_invoice\]
 
 Total shipping cost for the entire purchase.Target field: u\_shipping\_amount
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3250,7 +3394,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Total amount of money to be paid to the supplier excluding tax and shipping charges.Target field: u\_subtotal
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3260,7 +3404,7 @@ Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 Identifier for the reseller or supplier that the customer can place orders with.Target field: u\_supplier
 
-Related table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
+Table: Invoice Import \[sn\_spend\_intg\_imp\_invoice\]
 
 </td></tr><tr><td>
 
@@ -3430,7 +3574,7 @@ Account number of the cost center for which the invoice is generated. Listed in 
 
 Currency for the line item. For example, `USD`.Target field: u\_currency
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3453,7 +3597,7 @@ See also:
 
 Total cost, excluding taxes and shipping, that a customer is being invoiced for a given purchase order line.Target field: u\_line\_amount\_invoiced
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3479,7 +3623,7 @@ Quantity of goods or services that a customer is being invoiced for.Target field
 
 Unit price of the line item in the invoice.Target field: u\_line\_unit\_price
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3489,7 +3633,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Description of the purchase order line for the invoice.Target field: u\_po\_line\_description
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3499,7 +3643,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Purchase order number that is provided by the customer for this order. Listed in the Purchase Order \[sn\_shop\_purchase\_order\] table.Target field: u\_purchase\_order
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3509,7 +3653,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 City to which the items on the purchase order are shipped.Target field: u\_ship\_to\_city
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3519,7 +3663,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Country to which the items on the purchase order are shipped.Target field: u\_ship\_to\_country
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3537,7 +3681,7 @@ State or province to which the items on the purchase order are shipped.Target fi
 
 Street to which the items on the purchase order are shipped.Target field: u\_ship\_to\_street
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3547,7 +3691,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Zip code to which the items on the purchase order are shipped.Target field: u\_ship\_to\_zip\_or\_postal\_code
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3557,7 +3701,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Total amount of money to be paid to the supplier excluding tax and shipping charges.Target field: u\_subtotal
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3567,7 +3711,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Part number that is generated by a supplier for this invoice line.Target field: u\_supplier\_part\_number
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3577,7 +3721,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Unique tax code generated from the ERP source.Target field: u\_tax\_code
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3587,7 +3731,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Base unit of measure \(UOM\) used to count the item in the invoice.Target field: u\_uom
 
-Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
+Table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 </td></tr><tr><td>
 
@@ -3597,7 +3741,7 @@ Related table: Invoice Line Import \[sn\_spend\_intg\_imp\_invoice\_line\]
 
 Type of tax applicable on the invoice. Listed in the Tax Type \[sn\_fin\_tax\_type\] table.Target field: u\_tax\_type
 
-Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
+Table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
 
 </td></tr><tr><td>
 
@@ -3605,11 +3749,11 @@ Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_lin
 
 </td><td>
 
-The tax rate charged by the supplier.Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
+The tax rate charged by the supplier.Table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
 
 Target field: u\_supplier\_tax\_rate
 
-Related table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
+Table: Invoice Tax Line Import \[sn\_spend\_intg\_imp\_invoice\_tax\_line\]
 
 </td></tr></tbody>
 </table>### Headers

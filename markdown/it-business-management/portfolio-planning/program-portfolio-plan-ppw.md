@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-01"
 reading_time_minutes: 3
 breadcrumb: [Portfolio plans in Portfolio Planning, Explore, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Programs enhanced experience with portfolio plan view

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Advanced Risk, risk assessment properties, migrate to advanced risk assessments, risk appetite, AI Risk and Compliance, system properties]
 breadcrumb: [Reference, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Advanced Risk properties reference

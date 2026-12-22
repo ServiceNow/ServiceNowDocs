@@ -1,6 +1,6 @@
 ---
 title: Traversal rules in Service Mapping
-description: Traversal rules identify and map relationships between configuration items to create comprehensive application service maps. They connect relevant configuration items based on predefined relationships, promoting accurate service mapping and visualization.
+description: Traversal rules identify and map relationships between configuration items to create comprehensive service maps. They connect relevant configuration items based on predefined relationships, promoting accurate service mapping and visualization.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/traversal-rules-service-mapping.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Exploring Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Traversal rules in Service Mapping
 
-Traversal rules identify and map relationships between configuration items to create comprehensive application service maps. They connect relevant configuration items based on predefined relationships, promoting accurate service mapping and visualization.
+Traversal rules identify and map relationships between configuration items to create comprehensive service maps. They connect relevant configuration items based on predefined relationships, promoting accurate service mapping and visualization.
 
 Traversal rules facilitate comprehensive service mapping by identifying related configuration items \(CIs\) through specific relationships that exist in the Configuration Management Database \(CMDB\). These rules support the mapping of related CIs even when they aren’t directly tagged, providing a more accurate service map.
 
@@ -35,7 +37,7 @@ The Service Mapping administrator \(service\_mapping\_admin\) manages traversal 
 
 ## Configuring traversal rules
 
-Service Mapping includes predefined traversal rules, simplifying the initial configuration. These rules provide a starting point for your tag-based service mapping setup. For details on the specific predefined rules, see [Predefined traversal rules for application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/default-traversal-rules.md).
+Service Mapping includes predefined traversal rules, simplifying the initial configuration. These rules provide a starting point for your tag-based service mapping setup. For details on the specific predefined rules, see [Predefined traversal rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/default-traversal-rules.md).
 
 In addition to these predefined traversal rules, you can configure custom traversal rules to meet your organization's specific needs. For detailed instructions on how to configure traversal rules, including information on the required fields and settings, see [Traversal Rules for Application Services form completion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/traversal_rules_form_completion.md).
 

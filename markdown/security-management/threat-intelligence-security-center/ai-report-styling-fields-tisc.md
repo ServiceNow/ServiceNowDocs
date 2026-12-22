@@ -12,6 +12,9 @@ reading_time_minutes: 1
 keywords: [AI Report Styling Configuration, Report styling fields, Report theme configuration, Report appearance settings, TISC report formatting, Threat intelligence reports, Form field reference]
 audience: administrator
 breadcrumb: [Configure report styling, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+category: AI-generated reports
 ---
 
 # AI Report Styling Configuration form fields

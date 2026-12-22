@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [ITSM, IT Service Management applications, ITSM applications]
 breadcrumb: [IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # IT Service Management applications
@@ -27,7 +29,6 @@ ITSM manages access and availability of services, fulfills service requests, and
 |[Continual Improvement Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/continual-improvement-management/cim-landing-page.md)|Request improvement opportunities and implement phases and tasks to meet performance goals.|
 |[DevOps Change Velocity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/devops-change-velocity/devops-landing-page-new.md)|Import data from your DevOps tool chain to the ServiceNow platform and deliver changes faster without sacrificing compliance.|
 |[DevOps Config](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/devops-family/devops-config-landing-page.md)|Validate and manage configuration data of enterprise applications across every stage of the DevOps pipeline.|
-||Monitor applications, networks, and devices to promote optimal performance across all channels.|
 |[Digital Portfolio Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/digital-portfolio-management/dpm-landing.md)|Manage and maintain all your solutions from a single workspace.|
 |[Digital Product Release](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/digital-product-release/dpr-landing-page.md)|Help release managers, product managers, and program managers plan and manage the release process.|
 |[Expense Line](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/expense-line/c_ExpenseLine.md)|Track costs and manage point-in-time expenses incurred for IT assets.|
@@ -49,7 +50,7 @@ ITSM manages access and availability of services, fulfills service requests, and
 |[Simplified IT Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/ai-native-it-service-desk-landing-page.md)|Simplify implementation and deliver a unified experience across ITSM applications.|
 |[ITSM Success Dashboard indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-success-dashboard-indicators/success-dashboard-indicator-landing.md)|Measure the performance of your ITSM implementation using KPIs defined by ServiceNow.|
 |[Task Intelligence for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-intelligence-for-itsm/c-itsm-task-intelligence.md)|Set up, deploy, and track machine learning models to achieve important business outcomes.|
-|[Task Outage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-outage/task-outage.md)|Track configuration item unavailability and manage outage information linked to tasks.|
+|[Task outages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-outage/task-outage.md)|Track configuration item unavailability and manage outage information linked to tasks.|
 |[Walk-up Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/walk-up-experience/walkup-experience-landing-page.md)|Provide in-person and remote assistance to users for their IT-related issues.|
 |[Workforce Optimization for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/workforce-optimization-for-it-service-management/workforce-optimization-itsm-landing-page.md)|Manage team skills, schedules, work assignments, and performance from a single location.|
 

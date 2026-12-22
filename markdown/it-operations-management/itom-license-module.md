@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-18"
 reading_time_minutes: 6
 breadcrumb: [Explore, ITOM/OT SU Licensing and subscriptions, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Subscriptions for IT Operations Management
@@ -90,5 +92,5 @@ ServiceNow® charges for the following IT Operations Management products:
 **Related topics**  
 
 
-[bundle-platadm.subscription-management-landing-page-v2]
+[Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/subscription-management-landing-page-v2.md)
 

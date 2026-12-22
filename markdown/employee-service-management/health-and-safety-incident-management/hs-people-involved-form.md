@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Incident Management
 classification: health-and-safety-incident-management
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-30"
 reading_time_minutes: 2
 breadcrumb: [Reference, Health and Safety Incident Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # People Involved form
@@ -70,7 +72,7 @@ Association
 </td><td>
 
 Type of involvement of the person.-   **Witness**: A person who was present at the safety incident or observation described.
--   **Injured party**: A person who got injured in the incident. This option appears only for the Employee and Visitor person type.
+-   **Injured party**: A person who got injured in the incident.
 -   **Safety team**: A person from safety team handling the investigation of the incident.
 -   **Collaborator**: A person who's collaborating in any in the investigation of this incident or observation.
 -   **Involved**: A person who's involved in any other way with this incident or observation.

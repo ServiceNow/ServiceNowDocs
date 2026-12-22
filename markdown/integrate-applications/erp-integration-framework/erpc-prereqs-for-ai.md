@@ -7,10 +7,12 @@ release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: reference
-last_updated: "2026-11-03"
-reading_time_minutes: 2
+last_updated: "2026-12-04"
+reading_time_minutes: 3
 keywords: [erp, zero, copy, connector, sap, ai, otto, require, prerequisite, license, plugin, role, erp\_ai\_user]
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Requirements for using AI in Zero Copy Connector for ERP
@@ -67,6 +69,8 @@ The Explore ERP models agentic workflow and the OData Service Recommender AI age
 </td></tr></tbody>
 </table>For more information, see [Install the AI plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-install-the-erp-ai-plugin.md).
 
+The skills, agentic workflow, and AI agents in the ServiceNow Otto for Zero Copy Connector plugin are inactive by default. Activate the skills that you want users to use. For more information, see [Activate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md).
+
 ## Roles
 
 |Role|Required to|
@@ -84,6 +88,7 @@ Before you use the Explore ERP models agentic workflow or the OData Service Reco
 -   ServiceNow Otto for Virtual Agent and the ServiceNow Otto panel are on.
 -   The **Otto Q&amp;A**, **Otto Topics**, and **AI agents** conversational skills are activated in ServiceNow Otto for Virtual Agent.
 -   A large language model \(LLM\) provider is set, with at least one active connection.
+-   The Explore ERP models agentic workflow and the AI agents that you want to use are activated.
 
 For the steps, see [Prepare ServiceNow Otto for agentic workflows and AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prepare-otto-for-erp-agentic-workflows.md).
 

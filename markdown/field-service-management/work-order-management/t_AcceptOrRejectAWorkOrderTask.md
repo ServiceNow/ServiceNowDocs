@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Execute work order tasks, Updating task status, Completing work orders on the web interface, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Accept or reject a work order task
@@ -34,15 +36,15 @@ The task must be in **Assigned** state for an agent to accept or reject the task
 
 3.  Accept or reject the task.
 
-<table id="choicetable_mqd_4y5_djb"><thead><tr><th align="left" id="d116923e118">
+<table id="choicetable_mqd_4y5_djb"><thead><tr><th align="left" id="d121199e120">
 
 To
 
-</th><th align="left" id="d116923e121">
+</th><th align="left" id="d121199e123">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d116923e127">
+</th></tr></thead><tbody><tr><td id="d121199e129">
 
 **Accept the task**
 
@@ -50,7 +52,7 @@ Do the following
 
 Click **Accept**. The work order task moves to **Accepted** state.
 
-</td></tr><tr><td id="d116923e142">
+</td></tr><tr><td id="d121199e144">
 
 **Reject the task.**
 

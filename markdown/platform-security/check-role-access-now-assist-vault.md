@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use generative AI skills, ServiceNow Vault]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Check role access for an encrypted column with ServiceNow Otto for Vault

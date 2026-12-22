@@ -51,7 +51,7 @@ Navigate in AI Agent Studio
 </td><td>
 
 1.  Go to **All** &gt; **AI Agent Studio** &gt; **Create and manage** and select the **AI agents** tab.
-2.  In the Add drop-down list, select **Voice** to create an AI voice agent.
+2.  In the **Add** drop-down list, select **Voice** to create an AI voice agent.
  \[Omitted image "voice-agent-select-agent-type-voice.png"\] Alt text: AI agents window showing the drop-down list used to create an AI voice agent.
 
 </td></tr></tbody>
@@ -134,7 +134,7 @@ Necessary steps to be followed by the AI agent while carrying out its role.
 2.  Search for incident records associated with the user.
 3.  Consider the context and relationship between different data points.
 4.  If the user provides an incident number, verify their identity against the caller field before sharing permitted details. Proceed with updates or modifications only after the caller's identity is verified.
-5.  If no incident number is given, search using the short description, list matching incidents with brief summaries, and confirm which one the users wants to explore further.
+5.  If no incident number is given, search using the short description, list matching incidents with brief summaries, and confirm which one the user wants to explore further.
 6.  Only share allowed fields \(for example, incident number, caller, dates, urgency, state, short description, comments\). Summarize comments if there are more than five, and notify the user if a field is empty or restricted.
 7.  If the user is unsatisfied, offer to transfer to a live agent. End the conversation politely if they’re satisfied or after a transfer.
 
@@ -170,7 +170,7 @@ Necessary steps to be followed by the AI agent while carrying out its role.
         -   Include examples:
 
             -   Provide real-world examples to illustrate how the AI agent should function.
-            -   Example: For example, the AI agent can automatically respond to questions about the order status.
+            -   Example: The AI agent can automatically respond to questions about the order status.
         -   Focus on outcomes:
 
             -   Emphasize the benefits and outcomes of using the AI agent.
@@ -179,22 +179,22 @@ Necessary steps to be followed by the AI agent while carrying out its role.
 
     3.  Determine if the AI agent can be accessed by third parties.
 
-        Making your AI agent discoverable allows you to use your ServiceNow AI agent on other platforms. You can still use it on your ServiceNow instances as well.
+        Making your AI agent discoverable enables you to use your ServiceNow AI agent on other platforms. You can still use it on your ServiceNow instances as well.
 
     4.  Select **Save and continue** to move to the next step.
 
-3.  In the **Add tools and information** tab, configure additional tools and data sources that provide capabilities necessary to your AI agent to accomplish its objectives.
+3.  In the **Add tools and information** tab, configure additional tools and data sources that provide capabilities necessary for your AI agent to accomplish its objectives.
 
-    Select **Recommend Tools** for AI to suggest the tools that are required for the AI agent to carry out the tasks that it's built for. AI suggests tools based on the AI agent description and instructions given in the previous section.
+    Select **Recommend Tools** to display AI-generated tool suggestions for the tasks that the AI agent is built to carry out. The suggestions are based on the AI agent description and instructions given in the previous section.
 
-    You can add the tools suggested by AI or manually select the tools from the Add tool drop-down list. You must add at least one tool to continue setting up your AI agent, but you can also add more tools to your AI agent. The data input and output type for tools must be string for optimal voice experience.
+    You can add the tools suggested by AI or manually select the tools from the **Add tool** drop-down list. You must add at least one tool to continue setting up your AI agent, but you can also add more tools to your AI agent. The data input and output type for tools must be string for optimal voice experience.
 
     The following tools are available for AI voice agents:
 
     -   [File upload](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-file-retrieval.md): Different file types such as PDF, DOCX, or TXT formats that you can add to your AI agent.
     -   [Flow action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-flow-action-ai-agent.md): Custom automated processes in your system that you can add to your AI agent. Example for the Incident manager agent: Fetch details of the incident.
-    -   [Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-knowledge-graph.md): Various Knowledge Graph items that you can add to you AI agent.
-    -   [MCP server tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-mcp-server-tool.md): An MCP server tool that you can to your AI agent.
+    -   [Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-knowledge-graph.md): Various Knowledge Graph items that you can add to your AI agent.
+    -   [MCP server tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-mcp-server-tool.md): An MCP server tool that you can add to your AI agent.
     -   [Record operation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-database-op-ai-agent.md): Different record operations that you can add to your AI agent.
     -   [Script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-script-ai-agent.md): Editable scripts and APIs that you can add to your AI agent.
     -   [Search retrieval](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-retriever-ai-agent.md): Information retrieval processes in your system that you can add to your AI agent.
@@ -202,18 +202,18 @@ Necessary steps to be followed by the AI agent while carrying out its role.
         **Note:** Create a dedicated search profile that includes only the KB articles for AI voice agents to reduce the search scope and minimize latency.
 
     -   [Sub flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-sub-flow-ai-agent.md): Automated flows in your system that you can add to your AI agent.
-4.  In the Define security controls tab, define who can access the AI agent and what data the AI agent has access to.
+4.  In the **Define security controls** tab, define who can access the AI agent and what data the AI agent has access to.
 
     1.  Define the users who can access this AI agent \(ACLs\).
 
         Choose from:
 
         -   **Any authenticated user**: A user who is logged in can access the AI agent.
-        -   **Users with specific roles**: Users that are assigned specific roles can access the AI agent. Selecting this option enables you to select the roles in the Role drop-down list.
+        -   **Users with specific roles**: Users that are assigned specific roles can access the AI agent. Selecting this option enables you to select the roles in the **Role** drop-down list.
         -   **Public**: Anyone can access the AI agent, even without logging in.
     2.  If you selected **Public**, select **Require caller identification** to have the AI voice agent identify the caller before the conversation begins.
 
-        When selected, the agent uses the caller identification methods configured in the Caller Identification section of the voice assistant to match the caller to a name. Identification does not authenticate the caller or grant additional access. The session continues with public user permissions.
+        When selected, the agent uses the caller identification methods configured in the Caller Identification section of the voice assistant to match the caller to a name. Identification doesn't authenticate the caller or grant additional access. The session continues with public user permissions.
 
         **Note:** This option is available only for voice agents configured with **Public** access.
 
@@ -227,7 +227,7 @@ Necessary steps to be followed by the AI agent while carrying out its role.
 
         A step-up authentication factor must also be selected in **Caller Verification** for each voice assistant that uses this AI agent, from the following supported factors: Okta Verify push notification, SMS verification code, and authenticator app time-based one-time password \(TOTP\). See [Identify and authenticate the caller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-an-ai-voice-service.md). Without a selected factor, callers are routed to the fallback method configured on the Safeguards screen.
 
-    4.  Define the user identity of the AI agents to determine what data it has access to.
+    4.  Define the user identity of the AI agent to determine what data it has access to.
 
         The default selection is **Dynamic user**. The user passes their roles to the AI agent, and the AI agent runs as the user that invokes it. The user's ACLs determine the data accessible to the AI agent.
 
@@ -248,7 +248,7 @@ Necessary steps to be followed by the AI agent while carrying out its role.
     4.  Select **Test in assistant** to test your AI voice agent in the voice testing experience.
 
         -   If one voice assistant is linked, the voice testing panel opens directly.
-        -   If multiple voice assistants are linked, select the voice assistant you want to use for testing.
+        -   If multiple voice assistants are linked, select the voice assistant to use for testing.
         -   If no voice assistants are linked, **Test in assistant** is disabled. Link a voice assistant first.
 6.  Select **Done** to save the configuration.
 

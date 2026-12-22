@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/common\_salesf
 release: brazil
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 12
+reading_time_minutes: 13
 breadcrumb: [ServiceNow CPQ integration with Salesforce B2B Commerce, ServiceNow CPQ with other apps, Integrate, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Common Salesforce integration issues
@@ -260,4 +262,6 @@ Error saving record: We couldn't convert the configurable product to a static pr
 ```
 
 This error can occur when you try to uncheck the **LGK\_\_IsConfigurable\_\_c** field on a Product2 record. To resolve the issue, from the Salesforce app launcher, visit the ServiceNow CPQ.io Admin Custom Settings page and enable the **Skip Configurable Product Setup Trigger** setting.
+
+**Parent Topic:**[ServiceNow CPQ integration with Salesforce B2B Commerce](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/logik_io_integration_with_salesforce_b2b_commerce.md)
 

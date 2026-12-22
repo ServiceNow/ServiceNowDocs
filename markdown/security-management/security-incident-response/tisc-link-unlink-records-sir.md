@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [link, unlink, TISC Context, security incident, Threat Intelligence Security Center]
 breadcrumb: [Working with TISC Context, TISC integration within SIR Workspace, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Link and unlink TISC records to a security incident

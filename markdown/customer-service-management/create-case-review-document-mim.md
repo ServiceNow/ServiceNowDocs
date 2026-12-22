@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer Service case digests, Configure case digests, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a post case review for a major case
@@ -32,15 +34,15 @@ You can create a post case review document for a resolved major case if the **sn
 
 3.  Select one of the following options.
 
-<table id="choicetable_mg3_nhq_23b"><thead><tr><th align="left" id="d94857e89">
+<table id="choicetable_mg3_nhq_23b"><thead><tr><th align="left" id="d97045e91">
 
 Option
 
-</th><th align="left" id="d94857e92">
+</th><th align="left" id="d97045e94">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d94857e98">
+</th></tr></thead><tbody><tr><td id="d97045e100">
 
 **Publish to Case**
 
@@ -63,7 +65,7 @@ The system performs the following actions:1.  Syncs the child case PCR record wi
 3.  Adds a link to the PCR document to the **Additional Comments** field on the child case form.
 
 
-</td></tr><tr><td id="d94857e162">
+</td></tr><tr><td id="d97045e164">
 
 **Copy to Child Cases**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create planning scenarios, Scenario Planning for PPM, Portfolio Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Rank demands and projects
@@ -28,15 +30,15 @@ By default, the Rank By Score list ranks demands and projects based on system-ge
 
 1.  Navigate to Portfolio Planning Workbench from either of two starting points.
 
-<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d213275e60">
+<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d218345e62">
 
 Location
 
-</th><th align="left" id="d213275e63">
+</th><th align="left" id="d218345e65">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d213275e69">
+</th></tr></thead><tbody><tr><td id="d218345e71">
 
 **From application navigator**
 
@@ -46,7 +48,7 @@ Steps
 2.  From the **Portfolio** list, select the portfolio that you want to perform the planning for.
 
 
-</td></tr><tr><td id="d213275e102">
+</td></tr><tr><td id="d218345e104">
 
 **From the portfolio list**
 
@@ -60,15 +62,15 @@ Steps
 </td></tr></tbody>
 </table>2.  Adjust the rank automatically or manually.
 
-<table id="choicetable_zyz_csk_nlb"><thead><tr><th align="left" id="d213275e147">
+<table id="choicetable_zyz_csk_nlb"><thead><tr><th align="left" id="d218345e149">
 
 Action
 
-</th><th align="left" id="d213275e150">
+</th><th align="left" id="d218345e152">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d213275e156">
+</th></tr></thead><tbody><tr><td id="d218345e158">
 
 **Adjust the rank automatically**
 
@@ -83,7 +85,7 @@ For example, if the ranks after moving or canceling some projects are 1, 2, and 
 4.  Click **Rank By Visual Sort** to rank projects and demands based on the attribute you chose.
 
 
-</td></tr><tr><td id="d213275e194">
+</td></tr><tr><td id="d218345e196">
 
 **Adjust the ranks manually**
 

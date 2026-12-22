@@ -29,7 +29,7 @@ Plan implementation, install Moveworks or Now Assist Chat, and configure brandin
 
 |Action|Responsibility|
 |------|--------------|
-|Plan|Review deployment architecture and sizing for the rollout.|
+|Plan|Review deployment architecture and sizing for the roll-out.|
 |Install|Install Moveworks or enable Now Assist Chat as the conversational assistant.|
 |Configure|Set branding, data sources, and assistant behavior in the admin console.|
 |Extend|Build custom and AI-generated widgets on the canvas with the widget builder.|
@@ -40,7 +40,7 @@ For more information on configuration, see [Get started with EmployeeWorks Web A
 
 ## Employee key use cases
 
-From the moment you log in to the moment the task is done, everything runs from one AI front door. This tier provides a conversation-first interface for everyday tasks such as service requests, knowledge search, research, and integration-powered actions.
+From the moment you log in, to the moment the task is done, everything runs from one AI front door. This tier provides a conversation-first interface for everyday tasks such as service requests, knowledge search, research, and integration-powered actions.
 
 \[Omitted image "image.employee-journey-es"\] Alt text: Diagram showing everyday employee use cases for Employee Slate
 

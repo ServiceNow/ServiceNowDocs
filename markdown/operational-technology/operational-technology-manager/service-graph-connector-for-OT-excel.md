@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Operational Technology Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Service Graph Connector for Microsoft Excel
@@ -28,7 +30,7 @@ With the Service Graph Connector for Microsoft Excel, you can create import task
 **Related topics**  
 
 
-[IntegrationHub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integrationhub.md)
+[bundle-crint.integrationhub]
 
 [IntegrationHub ETL](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/integrationhub-etl.md)
 

@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Investigation Canvas, SIR Workspace Orchestration, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Explore Investigation Canvas
@@ -32,7 +36,7 @@ On the **Investigation** tab, the entry point table acts as the parent table. Al
 
 For example, for **Associated Observables** entry point, **Associate Observables** table is the parent table, and other tables such as Threat Lookup Results, Sandbox submission results are the children tables.
 
-The security analyst can perform all the orchestration actions on the Associated Observables table, and is able to view all the associated information within the same page, without the need to navigate across multiple places.
+The security analyst can perform all the orchestration actions on the Associated Observables table. Security analysts can view all the associated information within the same page, without navigating across multiple places.
 
 **Note:** Select the interactable charts on the **Overview** page, such as malicious observables, to see the filtered view of malicious observables within the investigation canvas. Alternatively, you can directly begin the investigation by navigating to the investigation canvas, which has all the data.
 

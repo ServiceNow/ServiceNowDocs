@@ -8,9 +8,13 @@ product: AI Search
 classification: ai-search
 topic_type: concept
 last_updated: "2026-09-21"
-reading_time_minutes: 4
+reading_time_minutes: 5
 keywords: [high-churn field detection, churn audit]
 breadcrumb: [Indexed sources, Configure, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # High-churn field detection
@@ -33,6 +37,16 @@ The audit record's **Admin Decision** field has an initial value of **Pending**.
 When a field is flagged as high-churn, the system continues re-scoring it on each future indexing run as long as its **Admin Decision** field value remains **Pending**. This avoids leaving the field with a stale result when its underlying activity ages out of the churn detection window.
 
 **Note:** The **sys\_class\_name**, **sys\_domain**, **sys\_domain\_path**, **sys\_updated\_on**, **sys\_updated\_by**, and **sys\_mod\_count** system fields are never surfaced as high-churn candidates. Churn for these system fields is expected overhead, not a signal worth reviewing.
+
+## High-churn fields and the indexing event queue
+
+Each update to an indexed field adds an index event to the ais\_index event queue. When fields change faster than AI Search can process these events, the queue backs up and search results for updated records are delayed.
+
+High-churn field detection reviews sustained churn over several days. It scores a short burst of updates lower than a sustained pattern, and ignores churn in the previously listed system fields. Because of these restrictions, the audit might not identify the fields behind a sudden queue backlog, such as one caused by a bulk import or an integration job.
+
+For details on finding the tables and fields that generate the most indexing events, see [Monitor the AI Search indexing event queue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/monitor-indexing-event-queue-ais.md) and [KB2316618](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2316618) on the Now Support site.
+
+To prevent a field from generating indexing events, create a **no\_text\_index** field setting for that field in its indexed source. For details on this field setting, see [List of AI Search indexed source field settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/field-settings-list-ais.md).
 
 ## Scoring model
 

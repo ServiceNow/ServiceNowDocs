@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Appointment Booking, Configuring Appointment Booking, Additional scheduling configuration options, Setting up a Field Service scheduling method, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure an appointment booking record producer
@@ -40,4 +42,8 @@ The variable set **sn\_appointment\_variable\_set** adds Calendar component to t
 
 5.  Click **Save**.
 
+
+## What to do next
+
+[Create a business rule for appointment records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/create-business-rules-to-automatically-create-appointment-record.md)
 

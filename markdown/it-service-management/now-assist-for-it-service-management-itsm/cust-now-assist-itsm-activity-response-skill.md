@@ -1,6 +1,6 @@
 ---
 title: Customize a ServiceNow Otto for IT Service Management \(ITSM\) Incident activity response generation skill
-description: If you have the admin role, you can customize a ServiceNow Otto for IT Service Management \(ITSM\) skill so that agents can use the generative AI skills in Service Operations Workspace for ITSM and in Core UI.
+description: Enhance the efficiency of the incident activity response generation skill by customizing the it with different inputs and prompts using the skill configuration guided setup.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/now-assist-for-it-service-management-itsm/cust-now-assist-itsm-activity-response-skill.html
 release: brazil
@@ -8,20 +8,24 @@ product: Now Assist for IT Service Management \(ITSM\)
 classification: now-assist-for-it-service-management-itsm
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Configure, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize a ServiceNow Otto for IT Service Management \(ITSM\) Incident activity response generation skill
 
-If you have the admin role, you can customize a ServiceNow Otto for IT Service Management \(ITSM\) skill so that agents can use the generative AI skills in Service Operations Workspace for ITSM and in Core UI.
+Enhance the efficiency of the incident activity response generation skill by customizing the it with different inputs and prompts using the skill configuration guided setup.
 
 ## Before you begin
 
 Role required: sn\_nowassist\_admin.nsa\_admin
 
 ## About this task
+
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 ## Procedure
 
@@ -88,13 +92,15 @@ Role required: sn\_nowassist\_admin.nsa\_admin
         **Note:** In the **General details** screen:
 
         -   The table name is **Incident** by default and is read-only.
-        -   You can configure the skill to generate a response for any of these options shown in the table below in the work notes and comments in the incident's activity stream.
+        -   Configure the skill to generate a response for work notes and comments in the incident's activity stream using the following options.
         |Options|Description|
         |-------|-----------|
         |Acknowledge task|Acknowledge the receipt of the task record.|
         |Post response|Generate a reply for specific questions from the user.|
         |Summarize actions taken|Generate a summary of all actions taken.|
         |Follow up|Ask follow-up questions.|
+
+        Beginning with the December 2026 release, Incident activity response in NACM is turned OFF by default.
 
     2.  Select **Save and Continue**.
 
@@ -126,4 +132,8 @@ Role required: sn\_nowassist\_admin.nsa\_admin
 
     6.  Select **Done**.
 
+
+## What to do next
+
+After you activate the skill, agents can generate responses in the incident activity stream. For more information, see [Generate a response in the incident activity stream](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/now-assist-itsm-activities-response-generation.md)
 

@@ -1,6 +1,6 @@
 ---
 title: Domain separation in Request Management
-description: This is an overview of domain separation in Request Management. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
+description: Separate requests, requested items, and catalog tasks into domains so fulfillers see only the records in domains they can access.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/domain-sep-req-management.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Domain separation in Request Management
 
-This is an overview of domain separation in Request Management. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
+Separate requests, requested items, and catalog tasks into domains so fulfillers see only the records in domains they can access.
 
 ## Support level: Standard
 
@@ -43,7 +45,7 @@ Fulfillers see only requests, requested items, and catalog tasks that have been 
 
 ## Use cases
 
--   A user belonging to “Initech” domain, submits a request. Only those fulfillers belonging to “Initech” domain or global domain can see this request.
+-   A user belonging to “Initech” domain submits a request. Only those fulfillers belonging to “Initech” domain or global domain can see this request.
 -   A fulfiller belonging to a parent domain can see requests, requested items, and catalog tasks of all its child domains as well.
 -   A fulfiller belonging to a specific domain can create requests only on behalf of the domains that they have access to.
 -   If a user has access to multiple domains, the domain specified on the current record drives the functionality of that record and reference fields.

@@ -9,6 +9,8 @@ last_updated: "2026-08-19"
 reading_time_minutes: 2
 keywords: [metadata collectors, deployment models, MID Server, cloud collectors, on-premises]
 breadcrumb: [Configuring metadata collectors, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Metadata collector deployment models

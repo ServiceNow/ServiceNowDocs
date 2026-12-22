@@ -10,6 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use generative AI skills, Using AI in Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate troubleshooting guidance for SaaS and SSO integrations by using ServiceNow Otto for Software Asset Management \(SAM\)
@@ -99,15 +105,15 @@ The skill correlates each error with knowledge base articles, historical solutio
 
 3.  Generate troubleshooting guidance.
 
-<table id="choicetable_azy_b5f_g3c"><thead><tr><th align="left" id="d359635e286">
+<table id="choicetable_azy_b5f_g3c"><thead><tr><th align="left" id="d368515e288">
 
 Integration
 
-</th><th align="left" id="d359635e289">
+</th><th align="left" id="d368515e291">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d359635e295">
+</th></tr></thead><tbody><tr><td id="d368515e297">
 
 **Existing**
 
@@ -121,7 +127,7 @@ An error message is displayed on the Integration Profile form indicating that th
 
 The ServiceNow Otto for SAM application generates the troubleshooting details that contain the error summary and suggested resolutions. Each error that's listed in the Error Summary section has a corresponding troubleshooting guidance in the Suggested Resolutions section.
 
-</td></tr><tr><td id="d359635e323">
+</td></tr><tr><td id="d368515e325">
 
 **New**
 

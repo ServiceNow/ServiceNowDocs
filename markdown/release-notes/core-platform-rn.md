@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # ServiceNow AI Platform core feature release notes
@@ -22,7 +22,7 @@ The ServiceNow AI Platform® core features provide configurations for global Ser
 -   Maintain and monitor the ServiceNow AI Platform to identify issues or enhance performance.
 -   Plan and manage ServiceNow AI Platform upgrades to patches and new releases.
 
-See [Administer the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/intro-now-platform-landing.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -30,7 +30,7 @@ See [Administer the ServiceNow AI Platform](https://raw.githubusercontent.com/Se
 
     The ServiceNow AI Platform core features are active by default.
 
-    To use Multi-Instance Setup, you must install it from the ServiceNow Store and activate the AMF Core plugin. For more information, see [Install Multi-Instance Setup and AMF Core](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/install-multi-instance-setup.md).
+    To use Multi-Instance Setup, you must install it from the ServiceNow Store and activate the AMF Core plugin. For more information, see .
 
 
 **Parent Topic:**[ServiceNow AI Platform administration release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/now-platform-admin-rn-landing.md)
@@ -45,7 +45,7 @@ Cross-scope access security enforcement for the getRefRecord\(\) JavaScript API 
 
     The cross-scope security mechanism has been strengthened, supporting consistent application of authorization rules. For more information, see [KB3142985: Cross-Scope Access Security Enhancement \(Glide Element API: getRefRecord\(\)\)](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3142985).
 
--   **[Default value of glide.sys.fencing.restricted\_caller\_access.invalidation\_mode is SCRIPT\_ENGINE](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/r_AvailableSystemProperties.md)**
+-   **Default value of glide.sys.fencing.restricted\_caller\_access.invalidation\_mode is SCRIPT\_ENGINE**
 
     The default value of the glide.sys.fencing.restricted\_caller\_access.invalidation\_mode system property changed from DB\_LISTENER to SCRIPT\_ENGINE. When the property is set to SCRIPT\_ENGINE, and an update set contains a script with changes, the script engine doesn't invalidate associated RCA records. To enable a database listener that monitors update set commits on source code tables and invalidates RCA records at the time of the commits, set the value to DB\_LISTENER.
 
@@ -56,7 +56,7 @@ Troubleshoot MCP server connections and tool calls from the system logs.
 
 ### What's new
 
--   **[MCP server logging](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/view-mcp-server-logs.md)**
+-   **MCP server logging**
 
     Troubleshoot MCP server connections and tool calls by enabling logging for MCP servers and reviewing the system logs.
 
@@ -67,7 +67,7 @@ Enhancements to AI indicators, HTML editor upgrade to TinyMCE 8.3.0, improved Ja
 
 ### What's new
 
--   **[Set up cross-instance communication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/multi-instance-setup-overview.md)**
+-   **Set up cross-instance communication**
 
     Run a scan to discover non-production instances related to a production instance and connect instances using the Multi-Instance Setup application \(sn-app-amf\). Multi-Instance Setup supports cross-instance communication with other ServiceNow applications and provides a single interface to view and monitor connections.
 
@@ -79,7 +79,7 @@ Enhancements to AI indicators, HTML editor upgrade to TinyMCE 8.3.0, improved Ja
 
     The platform caches repeated metadata queries to optimize processing of metadata requests.
 
--   **[Monitor daily slow-pattern trends](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/daily_slow_patterns.md)**
+-   **Monitor daily slow-pattern trends**
 
     Track day-over-day trends in slow-pattern data with daily snapshots that automatically identify new or worsening patterns. High-significance changes are highlighted in list views, helping you quickly spot meaningful changes and prioritize investigation efforts. Built-in data retention and filtering keep historical comparisons accurate and relevant for up to 33 days.
 
@@ -94,29 +94,29 @@ Enhancements to AI indicators, HTML editor upgrade to TinyMCE 8.3.0, improved Ja
 
     The HTML editor in Core UI and configurable workspaces is upgraded from TinyMCE version 6.8.2 to version 8.3.0.
 
--   **[Text pattern configuration in the HTML editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/configuring-the.md-system-properties-in-tinymce.md)**
+-   **Text pattern configuration in the HTML editor**
 
     Text patterns in the HTML editor can now be turned on or off using the **glide.ui.html.editor.textpatterns** system property.
 
--   **[Configurable choice field empty option labels](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/r_AvailableSystemProperties.md)**
+-   **Configurable choice field empty option labels**
 
     Configure choice fields to display either None or --None-- for empty options using the **glide.ui.choice.display\_none** system property.
 
--   **[Base cross-scope access on the latest source code updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/r_AvailableSystemProperties.md)**
+-   **Base cross-scope access on the latest source code updates**
 
     Control how the system invalidates Restricted Caller Access records when a source code record, such as a script include, in a cross-scope access table is committed in an update set with the glide.sys.fencing.restricted\_caller\_access.invalidation\_mode system property.
 
     **Note:** In the Brazil Early Availability and Brazil Patch 1 releases, the default value is DB\_LISTENER. Beginning with the Brazil Patch 2 release, the default value is SCRIPT\_ENGINE.
 
--   **[ECMAScript 2021 \(ES12\) JavaScript mode supports additional scripting features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/scripts/javascript-engine-feature-support.md)**
+-   **ECMAScript 2021 \(ES12\) JavaScript mode supports additional scripting features**
 
     Use additional scripting features in applications or scripts that use the ECMAScript 2021 \(ES12\) JavaScript mode.
 
--   **[JavaScript engine updated with changes from the Rhino engine](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/scripts/updates-javascript-engine.md)**
+-   **JavaScript engine updated with changes from the Rhino engine**
 
     The JavaScript engine on the ServiceNow AI Platform was updated to incorporate changes from the open-source Rhino JavaScript engine.
 
--   **[Configure row threshold for exports to Excel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_ExportLimits.md)**
+-   **Configure row threshold for exports to Excel**
 
     Configure the row limit for exports to Excel using the properties **glide.export.xls.max.rows.per.sheet** and **glide.export.xlsx.max.rows.per.sheet**.
 

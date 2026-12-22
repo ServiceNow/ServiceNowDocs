@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage refresh of assets using Zero Touch Refresh, Asset lifecycle and disposal, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Fulfill a Zero Touch Refresh Fulfillment Request

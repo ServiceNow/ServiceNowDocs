@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Report critical events, Critical Event Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Self-report your status
@@ -24,15 +26,15 @@ Role required: sn\_critical.user
 
 1.  Open the email or SMS notification and respond.
 
-<table id="choicetable_iwx_5bh_ndc"><thead><tr><th align="left" id="d761738e59">
+<table id="choicetable_iwx_5bh_ndc"><thead><tr><th align="left" id="d779459e61">
 
 Notification
 
-</th><th align="left" id="d761738e62">
+</th><th align="left" id="d779459e64">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d761738e68">
+</th></tr></thead><tbody><tr><td id="d779459e70">
 
 **Email**
 
@@ -42,7 +44,7 @@ Steps
 2.  Select **Send**.
 
 
-</td></tr><tr><td id="d761738e92">
+</td></tr><tr><td id="d779459e94">
 
 **SMS**
 

@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Software Asset Management references, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software subscription fields
@@ -209,6 +211,22 @@ No \(Automatically created by ServiceNow\)
 </td><td>
 
 All SaaS integrations
+
+</td></tr><tr><td>
+
+Subscription assigned
+
+</td><td>
+
+Time at which the user was created in an external vendor system.
+
+</td><td>
+
+Yes
+
+</td><td>
+
+Not all, depends on which vendor provides the details.
 
 </td></tr><tr><td>
 

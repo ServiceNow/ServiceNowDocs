@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [View technology portfolio audit risk details, Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [View technology portfolio audit risk details, Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update verification status of TLM audit details
@@ -38,7 +40,7 @@ You can acknowledge a heuristic lifecycle match of a product by changing its sta
 
 4.  Open a product type \(Software or Hardware\) by selecting it.
 
-5.  In the TLM Technology Lifecycle Exception form, set the **Verification Status** to either **Verified** or **Rejected**.
+5.  In the TLM technology lifecycle exception form, set the **Verification status** to either **Verified** or **Rejected**.
 
     If the lifecycle phase is set to **Verified**, then the exception count is reduced in the Technology Lifecycle table. If the lifecycle phase is set to **Rejected**, then the exception count is reduced and dates for that lifecycle phase will not appear in the Technology Lifecycle table.
 

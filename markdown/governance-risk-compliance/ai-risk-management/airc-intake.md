@@ -8,9 +8,11 @@ product: AI Risk Management
 classification: ai-risk-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 8
+reading_time_minutes: 9
 keywords: [AI intake, AI governance, AI risk classification, AI system, AI model, AI dataset]
 breadcrumb: [AI governance life cycle, Explore, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Intake requests
@@ -21,7 +23,7 @@ Intake requests capture information about proposed AI systems, models, and datas
 
 Intake requests are used to capture AI-related needs and concerns in a structured way. They help organizations determine what AI is being proposed, how it's intended to be used, and what risk or compliance considerations may apply.
 
-Submitting an intake request supports the creation of AI asset records that can be tracked in the Control Tower and evaluated using AI Risk and Compliance workflows as part of the AI governance life cycle. Intake can support early screening and initial risk-based classification, but doesn't automatically approve or govern an AI asset. After you submit a request, you land on the confirmation page in Employee Center. The **here** link in the confirmation message and the **Open in AI Control Tower** link on the post-submission page open the corresponding record in Control Tower instead of the legacy Control Tower workspace. The record header also displays the corresponding AI system, AI model, or dataset name and identifier.
+Submitting an intake request supports the creation of AI asset records that can be tracked in the Super Intelligence Control Tower and evaluated using AI Risk and Compliance workflows as part of the AI governance life cycle. Intake can support early screening and initial risk-based classification, but doesn't automatically approve or govern an AI asset. After you submit a request, you land on the confirmation page in Employee Center. The **here** link in the confirmation message and the **Open in Super Intelligence Control Tower workspace** link on the post-submission page open the corresponding record in Control Tower instead of the legacy Control Tower workspace. The record header also displays the corresponding AI system, AI model, or dataset name and identifier.
 
 ## Request an AI use case
 

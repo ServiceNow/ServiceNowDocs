@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Service Operations Workspace for ITSM reference, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Additional roles for SOW admin
@@ -77,7 +79,7 @@ personalize
 
 </td><td>
 
-Provides configuration access to following sections of the incident record page in SOW Admin Center:-   Overview - Summary
+Provides configuration access to the following sections of the incident record page in SOW Admin Center:-   Overview - Summary
 -   Overview - Impact
 -   Overview - Cause
 -   Overview - Resolution
@@ -94,7 +96,7 @@ form\_admin
 
 </td><td>
 
-Provides configuration access to following pages in SOW Admin Center:-   Overview - Summary section in the Incident record page
+Provides configuration access to the following pages in SOW Admin Center:-   Overview - Summary section in the Incident record page
 -   Overview - Impact section in the Incident record page
 -   Overview - Cause section in the Incident record page
 -   Overview - Resolution section in the Incident record page
@@ -193,7 +195,7 @@ problem\_manager
 
 </td><td>
 
-Responsible for the overall Problem Management process and can configure Problem Management settings in the SOW Admin Center. Also, act as a problem coordinator.
+Responsible for the overall Problem Management process and can configure Problem Management settings in the SOW Admin Center. Also, acts as a problem coordinator.
 
 </td><td>
 

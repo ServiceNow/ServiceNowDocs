@@ -30,13 +30,13 @@ Role required: itil, notify\_view
 
 1.  Navigate to any task record, such as an incident, problem, or change request.
 
-2.  Click the **Start conference call** related link.
+2.  Select the **Start conference call** related link.
 
 3.  In the dialog box, select the participants for the conference.
 
     All users from the User Contacts list in the task record are in the recommended section by default. The user who initiates the conference call is added to the selected list of participants.
 
-4.  After you finalize the participant list, click **Start**.
+4.  After you finalize the participant list, select **Start**.
 
     A notification is sent to all the users in Microsoft Teams that a call has been initiated. Each user can accept the call to join the conference call.
 
@@ -46,7 +46,7 @@ Role required: itil, notify\_view
 
     |Option|Action|
     |------|------|
-    |**Add participants**|Click the **Manage Conference Calls** related link, and select **Add Participants**.|
-    |**End the conference call**|Click the **Manage Conference Calls** related link, and selecting **End Conference Call**|
+    |**Add participants**|Select the **Manage Conference Calls** related link, and select **Add Participants**.|
+    |**End the conference call**|Select the **Manage Conference Calls** related link, and selecting **End Conference Call**|
 
 

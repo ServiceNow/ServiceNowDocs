@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Safety risk assessment, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add an action for a safety risk
@@ -32,15 +34,15 @@ You can add actions from the Actions tab on a Health and Safety record or by usi
 
 3.  Create an action from a risk assessment record or the Risk actions list.
 
-<table id="choicetable_nd5_sdp_c1c"><thead><tr><th align="left" id="d772751e99">
+<table id="choicetable_nd5_sdp_c1c"><thead><tr><th align="left" id="d790580e101">
 
 Option
 
-</th><th align="left" id="d772751e102">
+</th><th align="left" id="d790580e104">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d772751e108">
+</th></tr></thead><tbody><tr><td id="d790580e110">
 
 **From a Risk assessment record \(Scheduled actions\)**
 
@@ -54,7 +56,7 @@ For more information, see [Create a Health and Safety action schedule](https://r
 
  The action schedule creates actions in the **Risk actions** tab and auto-assigns them to individuals using the condition builder.
 
-</td></tr><tr><td id="d772751e153">
+</td></tr><tr><td id="d790580e155">
 
 **From the Risk actions list**
 

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customize Dispatcher Workspace with UI Builder, Dispatcher Workspace, CRM Workspace, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customizing the contextual side panel in Dispatcher Workspace with UI Builder

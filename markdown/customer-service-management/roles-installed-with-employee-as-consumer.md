@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/roles-installed-with-employee-as-consumer.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
 breadcrumb: [Configuring a user as a Unified Consumer, Configuring a Unified User, User management, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Roles installed with Employee as a Consumer
@@ -16,7 +18,7 @@ Use different roles to establish the relationships between your users and entiti
 
 ## Overview of Employee as a Consumer
 
-The Unified Consumer \(sn\_customerservice.unified\_consumer\) role enables a user to have both the snc\_internal and snc\_external roles, which means that roles have greater control over consumer behavior, whether it's internal or external.
+The Unified Consumer \(sn\_customerservice.unified\_consumer\) role works with either the snc\_internal or the snc\_external role. It contains only the Requester \(sn\_customerservice.requester\) role and doesn't grant snc\_external.
 
 Earlier, the Consumer \(sn\_customerservice.consumer\) role automatically included the snc\_external role, which created a limitation. This limitation helped to prevent an organization from assigning the snc\_internal role to a user and restricted the simultaneous use of both the snc\_internal and snc\_external roles. To address these limitations, a new role, independent of the snc\_external role, was introduced to complement the sn\_customerservice.consumer role. This additional role can be associated with both the snc\_internal and snc\_external roles, which means that your organization now has increased flexibility in managing a user's behavior.
 

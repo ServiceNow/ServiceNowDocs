@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage, Instance Clone, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Handling a large amount of in-progress update sets
@@ -36,7 +38,7 @@ Role required: clone\_admin
 
 8.  On your source instance, retrieve the update set.
 
-    **Important:** Don’t commit!
+    **Warning:** Don’t commit!
 
     The parent update set is added to the retrieved update sets on your source instance.
 

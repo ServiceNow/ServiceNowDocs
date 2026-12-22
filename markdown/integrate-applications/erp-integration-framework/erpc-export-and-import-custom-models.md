@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 3
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, export, import, move, model, instance, update, set]
 breadcrumb: [ERP models, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Export and import custom models in Zero Copy Connector for ERP
@@ -38,7 +40,6 @@ The XML file contains:
 
 Note the following rules when exporting and importing custom ERP models:
 
--   Internal models can't be exported and imported.
 -   The system value isn't imported.
 -   Only one model can be exported at a time.
 

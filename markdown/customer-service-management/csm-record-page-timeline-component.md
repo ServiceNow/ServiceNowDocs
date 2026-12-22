@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Components, Record pages and page templates, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Task activity timeline preset and controller
@@ -26,7 +28,7 @@ For more information about the timeline features, see [CRM Workspace form ribbon
 
 The Timeline component displays activities for task-based records such as cases or incidents in a timeline view. This component uses the resolution shaper configuration to automatically fetch and organize your data. For more information, see the following topics:
 
--   Timeline component setup
+-   [Timeline component setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/timeline-component-uib-setup.md)
 -   [Timeline component](https://horizon.servicenow.com/workspace/components/sn-component-timeline?release=zurich)
 
 To add the Timeline component to a record page as a standalone component, the admin can select the **Task activity timeline preset and controller** and complete the component configuration. For more information, see the following topics:

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-29"
 reading_time_minutes: 2
 breadcrumb: [Explore, Healthcare Operations Core, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Care Team Operations AI Chat Assistant
@@ -18,7 +20,7 @@ Care Team Operations ships a dedicated ServiceNow Otto assistant, pre-configured
 
 The **Care Team Operations AI Chat Assistant** is a dedicated ServiceNow Otto assistant built specifically for Care Team Operations. Unlike the shared default Virtual Agent assistant, it surfaces only Care Team Operations agents and search results, so care team members aren't shown unrelated catalogs, topics, or general enterprise content.
 
-The assistant, its AI agents, and its voice agent all ship inactive. An administrator must activate each one before care team members can use them. See [Activate the Care Team Operations AI Chat Assistant and agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/healthcare-life-sciences/healthcare-operations-core/hco-now-assist-activate-cto-assistant.md).
+The assistant, its AI agents, and its voice agent all ship inactive. An administrator must activate each one before care team members can use them. See [Configure agentic workflows for Care Team Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/healthcare-life-sciences/healthcare-operations-core/hco-otto-workflows-config.md).
 
 ## Agents in the assistant
 

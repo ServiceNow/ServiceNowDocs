@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Time sheets, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a time card to log your work time
@@ -30,15 +32,15 @@ Role required: wm\_agent
 
 4.  Add task-related or non-task related time cards.
 
-<table id="choicetable_yfs_nxg_qmb"><thead><tr><th align="left" id="d121875e87">
+<table id="choicetable_yfs_nxg_qmb"><thead><tr><th align="left" id="d126267e89">
 
 Time card type
 
-</th><th align="left" id="d121875e90">
+</th><th align="left" id="d126267e92">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d121875e96">
+</th></tr></thead><tbody><tr><td id="d126267e98">
 
 **Copy from previous time sheet**
 
@@ -46,7 +48,7 @@ Action
 
 Tap **Copy** from a previous time sheet.
 
-</td></tr><tr><td id="d121875e111">
+</td></tr><tr><td id="d126267e113">
 
 **Add assigned task**
 
@@ -57,7 +59,7 @@ Tap **Copy** from a previous time sheet.
 3.  Tap **Add**.
 
 
-</td></tr><tr><td id="d121875e138">
+</td></tr><tr><td id="d126267e140">
 
 **Add unassigned task**
 
@@ -67,7 +69,7 @@ Tap **Copy** from a previous time sheet.
 2.  Tap **Add**.
 
 
-</td></tr><tr><td id="d121875e159">
+</td></tr><tr><td id="d126267e161">
 
 **Add from category**
 

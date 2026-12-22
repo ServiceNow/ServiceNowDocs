@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Workplace Service Delivery for Mobile, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Mobile Wayfinding Administration
@@ -30,7 +32,7 @@ Mobile wayfinding functionality is available for mobile users.
 
 -   Indoor Navigation User profile: Use an employee's workplace profile for wayfinding. The Get directions option appears based on these conditions.
 
-    -   Employee must have a floor map configured Indoor Mapping or Mappedin.
+    -   Employee must have a floor map configured Indoor Mapping.
     -   Indoor wayfinding-My Reservation: Get directions to a location from the reservation details page. The specified location must have a floor map defined to view the **Get Directions** option. For more information, see [Get directions to a workplace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-service-delivery-for-mobile/get-directions-to-a-workplace.md).
     Employees must have an ongoing reservation. If there is no reservation, the location specified in the employee's workplace profile is used.
 

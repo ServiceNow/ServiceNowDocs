@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Integrating with Docusign, Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate with Docusign at Account level
@@ -108,15 +114,15 @@ If you’re using Software Asset Workspace, the option to create the Docusign in
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d55431e556">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d56427e562">
 
 Interface
 
-</th><th align="left" id="d55431e559">
+</th><th align="left" id="d56427e565">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d55431e565">
+</th></tr></thead><tbody><tr><td id="d56427e571">
 
 **Core UI**
 
@@ -127,7 +133,7 @@ Action
 3.  Select **DocuSign Integration Profile**.
 
 
-</td></tr><tr><td id="d55431e607">
+</td></tr><tr><td id="d56427e613">
 
 **Software Asset Workspace**
 

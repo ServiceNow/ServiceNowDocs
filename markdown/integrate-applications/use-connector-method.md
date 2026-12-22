@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use a connector, Use, RPA Desktop Design Studio, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Use connector method
@@ -32,15 +34,15 @@ Role required: None
 
     Some connectors expose the methods at the connector level while the others expose the methods at multiple levels. For the latter, you must first configure the connector. To find a connector that needs configuration first, right-click the connector and see if the context-menu displays the **Configure** option.
 
-<table id="choicetable_vy3_55j_tsb"><thead><tr><th align="left" id="d590296e91">
+<table id="choicetable_vy3_55j_tsb"><thead><tr><th align="left" id="d588448e93">
 
 Number of levels
 
-</th><th align="left" id="d590296e94">
+</th><th align="left" id="d588448e96">
 
 Step
 
-</th></tr></thead><tbody><tr><td id="d590296e100">
+</th></tr></thead><tbody><tr><td id="d588448e102">
 
 **Connector**
 
@@ -48,7 +50,7 @@ Step
 
 Double-click the connector.
 
-</td></tr><tr><td id="d590296e109">
+</td></tr><tr><td id="d588448e111">
 
 **Multiple**
 

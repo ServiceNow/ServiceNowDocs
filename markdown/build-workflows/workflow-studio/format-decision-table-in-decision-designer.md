@@ -10,6 +10,20 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use, Decision tables, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Modify decision table structure in Workflow Studio
@@ -65,15 +79,15 @@ Role required: admin or decision\_table\_admin
 
 4.  Create a filter for an input or result.
 
-<table id="choicetable_mgh_hb1_cyb"><thead><tr><th align="left" id="d51025e277">
+<table id="choicetable_mgh_hb1_cyb"><thead><tr><th align="left" id="d51260e283">
 
 Action
 
-</th><th align="left" id="d51025e280">
+</th><th align="left" id="d51260e286">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d51025e286">
+</th></tr></thead><tbody><tr><td id="d51260e292">
 
 **Create a filter for a Reference type input**
 
@@ -88,7 +102,7 @@ The **Reference** column appears and displays the Reference table.
 4.  In the **Table** field, select the table you want to reference. For example, `sys_user`.
 
 
-</td></tr><tr><td id="d51025e336">
+</td></tr><tr><td id="d51260e342">
 
 **Create a filter for a Reference type result**
 

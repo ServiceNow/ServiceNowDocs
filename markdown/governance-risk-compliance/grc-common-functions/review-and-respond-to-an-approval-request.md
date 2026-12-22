@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-16"
 reading_time_minutes: 2
 breadcrumb: [Issue approval flows, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Review and respond to an approval request
@@ -36,15 +38,15 @@ Approval requests assigned to you appear in the **Approvals** widget on your **H
 
     On the issue or remediation task, the available options depend on how many approval requests on that record are awaiting your decision.
 
-<table id="choicetable_approval_response_options"><thead><tr><th align="left" id="d387121e95">
+<table id="choicetable_approval_response_options"><thead><tr><th align="left" id="d391406e97">
 
 Approval requests awaiting your decision
 
-</th><th align="left" id="d387121e98">
+</th><th align="left" id="d391406e100">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d387121e104">
+</th></tr></thead><tbody><tr><td id="d391406e106">
 
 **One __State Change__ approval request**
 
@@ -52,7 +54,7 @@ Action
 
 Select **Approve** or **Reject**.
 
-</td></tr><tr><td id="d387121e125">
+</td></tr><tr><td id="d391406e127">
 
 **One __Due Date Extension__ approval request**
 
@@ -60,7 +62,7 @@ Select **Approve** or **Reject**.
 
 Select **Approve Extension** or **Reject Extension**.
 
-</td></tr><tr><td id="d387121e146">
+</td></tr><tr><td id="d391406e148">
 
 **More than one approval request**
 

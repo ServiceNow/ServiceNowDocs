@@ -9,6 +9,12 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist Analytics, roles, dashboard functionality, Generative AI, Gen AI, Now Assist Analytics, admin, roles, groups, special considerations, sn\_na\_analytics\_viewer, Now Assist Analytics, admin, roles, groups, special considerations, sn\_na\_analytics\_viewer]
 breadcrumb: [AI Analytics reference, Analyzing AI performance, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # AI Analytics roles

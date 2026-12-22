@@ -9,6 +9,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, sandbox rule, filesystem rule, binary rule, syscall rule, arc policies]
 breadcrumb: [Working with Arc policy rules, Managing Arc policies, Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Create a sandbox rule for an Arc policy
@@ -25,19 +27,17 @@ Arc runs agent commands in an isolated sandbox on the user's device. Sandbox rul
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies** &gt; **Arc policies**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies** &gt; **Arc policies**.
 
 2.  Select the policy you want to update.
 
-3.  Select **More**.
+3.  Select the **Sandbox rules** tab.
 
-4.  Select **Sandbox rules**.
-
-5.  Select **Create sandbox rules**.
+4.  Select **Create sandbox rules**.
 
     If the policy already has sandbox rules, select **+ Add rule** instead.
 
-6.  On the form, fill in the fields.
+5.  On the form, fill in the fields.
 
 <table id="table_sandbox_rule_fields"><thead><tr><th>
 
@@ -126,7 +126,7 @@ Option to enforce the rule. Selected by default. An inactive rule is left out of
 Compliance reason for the rule, kept for your audit trail.
 
 </td></tr></tbody>
-</table>7.  Select **Create**.
+</table>6.  Select **Create**.
 
 
 ## Result

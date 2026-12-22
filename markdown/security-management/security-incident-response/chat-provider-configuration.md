@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Microsoft Teams, Configure, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate MS Teams as a chat provider
@@ -28,9 +32,9 @@ Once the connection is activated and validated, an information message is displa
 
 2.  Select **Microsoft Teams record**.
 
-3.  Click **Validate Connection**.
+3.  Select **Validate Connection**.
 
-    A confirmation message displays that, Provider connection is validated successfully.
+    A confirmation message displays that Provider connection is validated successfully.
 
 4.  Select **Active** check box to activate the provider record.
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configurable pricing plans, Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add or change a pricing plan step
@@ -33,17 +35,19 @@ You can add or change a pricing plan step only when the configurable pricing pla
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Pricing** &gt; **Pricing Plans**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select the configurable pricing plan to which steps are being added or changed.
+3.  Navigate to **Pricing** &gt; **Pricing Plans**.
 
-4.  In the pricing plan, select the Pricing Plan Steps tab.
+4.  Select the configurable pricing plan to which steps are being added or changed.
+
+5.  In the pricing plan, select the Pricing Plan Steps tab.
 
     -   To add a step, select **New**.
     -   To change a step, select the step number to be updated. If you need to delete a pricing adjustment step, see [Delete a pricing plan step](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/delete-pricing-plan-step.md).
-5.  Fill in or change certain fields in the form.
+6.  Fill in or change certain fields in the form.
 
 <table><thead><tr><th>
 
@@ -150,7 +154,7 @@ Extension point
 Option that displays the PricingAdjustmentsExtensionPoint if you selected the Apply Custom Adjustments action.
 
 </td></tr></tbody>
-</table>6.  Specify certain conditions for running the step, if applicable.
+</table>7.  Specify certain conditions for running the step, if applicable.
 
     **Note:** Any conditions that aren't met, are ignored.
 
@@ -159,13 +163,13 @@ Option that displays the PricingAdjustmentsExtensionPoint if you selected the Ap
     |**Header condition**|Use the condition builder to add or change conditions that control when the step is run, based on the transaction header \(for example the header for an opportunity, quote, or order\). Specify the condition fields to be used, for example a context variable for transaction headers, product characteristics, or other objects such as account or product offering.|
     |**Line condition**|Use the condition filter to add or change conditions that control when the step is run, based on the transaction line \(for example an opportunity, quote, or order line\). Specify the condition fields to be use, such as a context variable for transaction lines, product characteristics, or other objects, such as account or product offering.|
 
-7.  Select **Save**.
+8.  Select **Save**.
 
-8.  To continue adding or changing steps, repeat steps 4 through 7.
+9.  To continue adding or changing steps, repeat steps 4 through 7.
 
     If you need to remove a step, see [Delete a pricing plan step](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/delete-pricing-plan-step.md).
 
-9.  When you're finished adding or changing steps, select **Publish**.
+10. When you're finished adding or changing steps, select **Publish**.
 
     The configurable plan becomes the active pricing plan, and the former active plan is retired.
 

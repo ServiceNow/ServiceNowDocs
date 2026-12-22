@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Collaborate with Docs, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create pages and subpages in demand Docs
@@ -39,15 +41,15 @@ Role required:
 
 5.  Create a blank page, start with a predefined template, or duplicate a page.
 
-<table id="choicetable_yrn_2mf_zjc"><thead><tr><th align="left" id="d359230e134">
+<table id="choicetable_yrn_2mf_zjc"><thead><tr><th align="left" id="d369362e136">
 
 Goal
 
-</th><th align="left" id="d359230e137">
+</th><th align="left" id="d369362e139">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d359230e143">
+</th></tr></thead><tbody><tr><td id="d369362e145">
 
 **Create a blank page**
 
@@ -55,7 +57,7 @@ Actions
 
 Select **Create page**.
 
-</td></tr><tr><td id="d359230e155">
+</td></tr><tr><td id="d369362e157">
 
 **Create a page from a template**
 
@@ -65,7 +67,7 @@ Select **Create page**.
 2.  In the card for the template that you want to use, select **Use**.
 
 
-</td></tr><tr><td id="d359230e182">
+</td></tr><tr><td id="d369362e184">
 
 **Duplicate a page**
 

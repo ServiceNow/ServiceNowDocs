@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Classic assessments, Configure, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up and maintain a question bank
@@ -34,15 +36,15 @@ The steps below describe the question bank feature for the classic assessment en
 
 4.  Add an assessment metric \(a question\) to the category using one of the following methods.
 
-<table id="choicetable_rkc_13z_hcc"><thead><tr><th align="left" id="d61080e116">
+<table id="choicetable_rkc_13z_hcc"><thead><tr><th align="left" id="d61328e118">
 
 Option
 
-</th><th align="left" id="d61080e119">
+</th><th align="left" id="d61328e121">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d61080e125">
+</th></tr></thead><tbody><tr><td id="d61328e127">
 
 **Create a question**
 
@@ -50,7 +52,7 @@ Description
 
 Select **New** and fill out the form. For more information, see [Define a question](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/third-party-risk-management/tprm-questions-create.md).
 
-</td></tr><tr><td id="d61080e148">
+</td></tr><tr><td id="d61328e150">
 
 **Add a question**
 

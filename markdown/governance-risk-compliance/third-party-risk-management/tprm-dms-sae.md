@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [document management, smart assessment engine, vendor risk, third-party risk assessments, AI-assisted questionnaire pre-fill, draft responses]
 breadcrumb: [Explore, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # AI-assisted questionnaire pre-fill using the Document Management System

@@ -7,9 +7,11 @@ release: brazil
 product: HR Service Delivery
 classification: hr-service-delivery
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-03-12"
 reading_time_minutes: 9
 breadcrumb: [HR service configuration, HR services, HR Administration, Configure, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure an HR service
@@ -70,7 +72,7 @@ Badge
 
 Badge to use with the HR service. Badges display on the portal to indicate to the employee which department is fulfilling that activity. See  for more information.
 
-</td></tr><tr><td rowspan="7">
+</td></tr><tr><td rowspan="8">
 
 Fulfillment type
 
@@ -127,6 +129,14 @@ Flow
 A flow fulfills the HR service. Select a flow in the **Flow** field to automate fulfillment of this HR service. **Note:** This assignment alone will not trigger the flow. The flow requires a trigger condition that references the HR service. For example, set the condition to `HR Service.flow = <current flow> AND State = Ready`.
 
 A flow is an automated process that executes a sequence of reusable actions in order. For more information, see .
+
+</td></tr><tr><td>
+
+Journey
+
+</td><td>
+
+A journey fulfills the HR service. In the **Lifecycle Event Type** field, select the lifecycle event associated with the journey.
 
 </td></tr><tr><td>
 

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/compone
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Reference, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
@@ -381,6 +381,19 @@ Roles and permissions
 
 -   admin: Read and Write
 -   sn\_aia.admin and now\_assist\_panel\_user: Read
+
+</td></tr><tr><td>
+
+sn\_naa.adaptive\_learning.enabled
+
+</td><td>
+
+Controls recording and replay for adaptive desktop actions for web. When the property is off, the agent doesn't replay recorded steps and doesn't record new steps from completed runs. The agent keeps existing blocks and uses them again when you turn the property back on.-   Type: true \| false
+-   Default: false
+
+Roles and permissions
+
+sn\_naa.admin: Read and Write
 
 </td></tr></tbody>
 </table>**Parent Topic:**[AI Desktop Actions reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/agentic-desktop-reference.md)

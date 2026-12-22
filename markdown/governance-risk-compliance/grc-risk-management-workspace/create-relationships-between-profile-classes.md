@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use entity and risk dependencies using the GRC: Workbench, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create relationships between entity classes using the GRC: Workbench
@@ -34,7 +36,7 @@ Entity classes can roll up to each other, leading to the development of the depe
 
 4.  Do one of the following actions.
 
-<table id="choicetable_klb_sq3_4w"><tbody><tr><td id="d91624e100">
+<table id="choicetable_klb_sq3_4w"><tbody><tr><td id="d92042e102">
 
 **If there are no relationships between entity classes**
 
@@ -42,7 +44,7 @@ Entity classes can roll up to each other, leading to the development of the depe
 
 Drag an entity class from the left to the center and drop it.
 
-</td></tr><tr><td id="d91624e109">
+</td></tr><tr><td id="d92042e111">
 
 **If there are relationships between entity classes**
 

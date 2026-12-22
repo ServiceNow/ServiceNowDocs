@@ -1,18 +1,18 @@
 ---
 title: AI voice agent reference
-description: Reference information for AI voice agents.
+description: Roles, attributes, system properties, and tables that you use to configure and monitor AI voice agents.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/voice-agent-reference.html
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 15
+reading_time_minutes: 16
 breadcrumb: [Deploy AI voice agents, AI Agent Studio \(legacy\), AI agents and agentic workflows, Enable AI Experiences]
 ---
 
 # AI voice agent reference
 
-Reference information for AI voice agents.
+Roles, attributes, system properties, and tables that you use to configure and monitor AI voice agents.
 
 ## AI voice agent roles
 
@@ -20,13 +20,13 @@ The following table lists the roles installed with the ServiceNow Otto for Voice
 
 |Roles|Description|
 |-----|-----------|
-|sn\_voice\_aia.admin|Provides access to agents configuration flow|
+|sn\_voice\_aia.admin|Provides access to the agent configuration flow|
 |sn\_voice\_aia.guest|Enables employees to use AI voice agents without authentication|
 |sn\_voice\_aia.integration|Enables access to integrations such as Oracle|
 
 ## AI voice agent attributes
 
-The AI voice agent attributes enable you to configure the authentication functionality for AI voice agents. Navigate to **All** &gt; **System Definition** &gt; **Tables** and search for Now Assist Deployment Config Attributes table to view the attributes.
+The AI voice agent attributes enable you to configure the authentication functionality for AI voice agents. Navigate to **All** &gt; **System Definition** &gt; **Tables** and search for the Now Assist Deployment Config Attributes table to view the attributes.
 
 The following table lists the attributes related to AI voice agent configuration.
 
@@ -43,7 +43,7 @@ When the `persist_context_data` attribute is enabled, the voice assistant saves 
 |Field|Value|
 |-----|-----|
 |name|`bot_context_data`|
-|interaction|sys\_id of the related interaction record.|
+|interaction|The sys\_id value of the related interaction record.|
 |value|JSON string containing the session context. See the following tables for field descriptions.|
 
 The `value` field is a JSON string that contains the following base fields.
@@ -51,7 +51,7 @@ The `value` field is a JSON string that contains the following base fields.
 |Field|Type|Description|
 |-----|----|-----------|
 |conversationId|string|Conversation identifier.|
-|interactionId|string|sys\_id of the related interaction record.|
+|interactionId|string|The sys\_id value of the related interaction record.|
 |completed|boolean|Set to `true` when the bot session completed normally.|
 |sessionVariables|object|Key-value pairs describing the session state. See the following table for details.|
 
@@ -59,8 +59,8 @@ The `value` field is a JSON string that contains the following base fields.
 |---|-----------|
 |snStatusCode|HTTP status code from the voice session.|
 |snTransferReason|Reason for the conversation end state. Set to `user_requested` when a live agent transfer is required.|
-|snConversationId|sys\_id of the conversation record for the call.|
-|snInteractionId|sys\_id of the interaction record for the call.|
+|snConversationId|The sys\_id value of the conversation record for the call.|
+|snInteractionId|The sys\_id value of the interaction record for the call.|
 |snIsAuthenticated|Indicates whether the caller was successfully authenticated.|
 |snFirstName, snLastName|First and last name of the caller. Present only when the interaction is authenticated and the caller is verified.|
 
@@ -87,12 +87,12 @@ The following example shows the JSON stored in the `value` field of a `bot_conte
 
 ## AI voice agent system properties
 
-The following table consists of system properties to set up AI voice agents.
+The following table lists the system properties for setting up AI voice agents.
 
 |Property|Description|
 |--------|-----------|
-|sn\_aia.enable\_voice\_agent\_setup|The system property to enable AI voice agents. Set the value of the property to true to enable AI voice agents on the instance.|
-|glide.voice.authenticate.mfa\_mandatory|Controls whether multi-factor authentication is required for caller verification. Set to `false` to enable single factor authentication. Default value is `true`.|
+|sn\_aia.enable\_voice\_agent\_setup|The system property to enable AI voice agents. Set the value of the property to `true` to enable AI voice agents on the instance.|
+|glide.voice.authenticate.mfa\_mandatory|Controls whether multi-factor authentication is required for caller verification. Set to `false` to enable single-factor authentication. The default value is `true`.|
 
 ## Configuration for custom AI voice agent provider
 
@@ -167,7 +167,7 @@ sys\_cs\_conversation
 
 </td><td>
 
-The sys\_cs\_conversation table stores the conversation record created at the start of a voice call. Its creation timestamp marks the beginning of the call. This table contains metadata and transcripts associated with the conversation, like state, device type, and transcripts from the call.**Note:** Personally Identifiable Information \(PII\) data is redacted from transcripts before it is stored.
+The sys\_cs\_conversation table stores the conversation record created at the start of a voice call. Its creation timestamp marks the beginning of the call. This table contains metadata and transcripts associated with the conversation, such as state and device type.**Note:** Personally identifiable information \(PII\) is redacted from transcripts before it is stored.
 
 </td></tr><tr><td>
 
@@ -179,11 +179,19 @@ The Interactions table is similar to sys\_cs\_conversation and is created at the
 
 </td></tr><tr><td>
 
+interaction\_context
+
+</td><td>
+
+The interaction\_context table stores context records related to an interaction. When **Custom variables** is turned on in the **Context passing** panel, the custom variables that the contact center passes are saved as one record named `custom_context_data`. The **Value** field holds the variables as JSON, for example `{"details":"laptop screen is flickering"}`. Variable names and values aren't written to the system log. For more information, see [Context passing for ServiceNow voice assistants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/voice-context-passing.md).
+
+</td></tr><tr><td>
+
 sys\_generative\_ai\_log
 
 </td><td>
 
-The sys\_generative\_ai\_log table stores general-purpose logs for generative AI interactions during a voice call. If an agent uses an LLM \(Large Language Model\) during the call, this table records the relevant details such as prompt, response, and errors.
+The sys\_generative\_ai\_log table stores general-purpose logs for generative AI interactions during a voice call. If an agent uses a large language model \(LLM\) during the call, this table records the relevant details such as prompt, response, and errors.
 
 </td></tr></tbody>
 </table>## Amazon Connect Lambda function code

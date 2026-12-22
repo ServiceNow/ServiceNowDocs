@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Contract Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Components installed with Contract Management
@@ -41,6 +43,8 @@ Business rules are added with Contract Management.
 [Contract Management use]()
 
 [Condition check definitions]()
+
+[Contract model types]()
 
 [Domain separation and Contract Management]()
 

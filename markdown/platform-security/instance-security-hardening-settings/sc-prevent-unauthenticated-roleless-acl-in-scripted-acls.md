@@ -21,6 +21,8 @@ When set to `true`, ACLs containing script may grant access to unauthenticated u
 
 Confirm that the property **glide.security.allow\_unauth\_roleless\_acl** is set to `false`.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_property_details-prevent-unauth-roleless-acl"><thead><tr><th>

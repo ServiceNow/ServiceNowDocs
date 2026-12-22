@@ -1,6 +1,6 @@
 ---
 title: AI Gateway Policies tab
-description: Use the Policies tab of the AI Gateway settings page to activate the Data Sensitivity Check, which helps filter personally identifiable information in MCP traffic.
+description: Use the Policies tab of the AI Gateway settings page in Super Intelligence Control Tower to activate the Data Sensitivity Check, which helps filter personally identifiable information in MCP traffic.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-policies-tab.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-22"
 reading_time_minutes: 2
 keywords: [AI Gateway, Data Sensitivity Check, sensitive data]
 breadcrumb: [Explore, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # AI Gateway Policies tab
 
-Use the Policies tab of the AI Gateway settings page to activate the Data Sensitivity Check, which helps filter personally identifiable information in MCP traffic.
+Use the Policies tab of the AI Gateway settings page in Super Intelligence Control Tower to activate the Data Sensitivity Check, which helps filter personally identifiable information in MCP traffic.
 
 When you select the **Policies** tab, the page heading changes to **Data Sensitivity Check**, the policy that the tab manages.
 

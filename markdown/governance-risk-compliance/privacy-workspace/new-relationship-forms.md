@@ -10,7 +10,9 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [hierarchy relationships, privacy management, processing activities, data transfers]
-breadcrumb: [Create a hierarchy relationship, Use, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [Respond to an impact assessment, Use smart assessments, Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Hierarchy relationship forms in Privacy Management
@@ -159,5 +161,5 @@ Details of the data subject types whose personal data is involved.For each data 
 By default, this field appears only when the selected relationship type is **Sends data to** or **Received data from**. However, a privacy admin can extend this behavior to a custom relationship type. For steps, see [Configure data subject selection in hierarchy relationships](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/config-ds-sys-property-hierarchy.md).
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Add relationships to a hierarchy for a processing activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/create-a-data-lineage-for-a-processing-activity.md)
+</table>**Parent Topic:**[Respond to privacy impact assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/respond-to-a-privacy-smart-assessment.md)
 

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/billing-account-tables-and-plugins.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-11"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 breadcrumb: [Configuring billing accounts, Billing accounts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Billing account tables and plugins
@@ -32,6 +34,17 @@ Lists the tables that the Billing Account Core application adds or reuses, and t
 |-----------|---|-------|
 |Billing Account Core|`sn_billing_account`|Adds the billing account data model. Required.|
 |Customer Service Management|`com.sn_customerservice`, `com.snc.cs_base`|Enables the CSM dependent capabilities: the account, contact, and consumer relationships, related parties, and the Address Type field.|
+
+## Script includes
+
+|Script include|Description|
+|--------------|-----------|
+|`BillingAccountUtils`||
+|`BillingAccountConstants`||
+|`BillingAccountCoreAccessUtils`||
+|`BillingAccountTypeConfig_Core`|Base implementation of the billing account type extension point \(`sn_billing_account.BillingAccountTypeConfigEP`\). Provides the Company and User types.|
+|`BillingAccountScheduleAjax`||
+|`BillingAccountHierarchyAjax`||
 
 ## Activation
 

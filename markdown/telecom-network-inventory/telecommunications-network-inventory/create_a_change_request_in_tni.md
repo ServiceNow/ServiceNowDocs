@@ -45,6 +45,7 @@ You can create, review, update, or close a change request task in the Telecommun
     -   Create Rack/Cabinet
     -   Add equipment to Rack/Cabinet
     -   Remove Equipment/Shelf from Rack/Cabinet
+    -   Add/Remove Multiple Equipment to Rack Slot Along with Shelf
     -   IP Address Allocation
     -   Phone Number Allocation
     **Note:** For design assign link aggregation group and GPON broadband service, see [Create a Link Aggregation Group using design and assign function](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/create_a_change_request_by_using_the_design_assign_link_aggregation_group.md) and [Design your GPON Broadband Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/gpon-broadband-change-model.md).

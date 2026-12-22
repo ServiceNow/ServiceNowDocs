@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring Smart Assessment from new templates, Set up Smart Assessment questionnaires, Questionnaires, Work order tasks, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create Smart Assessment questionnaires from new templates

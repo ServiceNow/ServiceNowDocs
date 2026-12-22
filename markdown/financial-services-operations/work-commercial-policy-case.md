@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Commercial Lines Servicing, Property and Casualty Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Commercial Lines Servicing, Insurance servicing, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a policy service case
@@ -61,14 +63,7 @@ The case workflow triggers next tasks for underwriter and document agent and the
 
 Work on the tasks associated with the case to resolve it.
 
--   [Work on an insurance underwriting task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/work-insurance-underwriting-task.md).
--   [Work on a document task to verify documents for a policy service case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/work-document-task-ins-policy-ops.md).
+-   [Work on an insurance underwriting task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/work-commercial-insurance-underwriting-task.md).
+-   [Work on a document task to verify documents for a policy service case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/work-document-task-commercial-policy.md).
 -   Work on a policy service task.
-
--   **[Work on an insurance underwriting task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/work-commercial-insurance-underwriting-task.md)**  
-Work on a commercial insurance underwriting task to evaluate the policy request and analyze risks for an insurance policy customer.
--   **[Work on a document task to verify documents for a policy service case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/work-document-task-commercial-policy.md)**  
-Work on a document task to manage and track documents \(inbound and outbound\) that are needed for a policy service case.
-
-**Parent Topic:**[Using Commercial Lines Servicing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-financial-services-commercial-lines-servicing.md)
 

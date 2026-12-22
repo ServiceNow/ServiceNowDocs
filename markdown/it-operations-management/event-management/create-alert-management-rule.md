@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-16"
 reading_time_minutes: 9
 breadcrumb: [Alert management rules for resolving alerts, Manage and monitor alerts, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an alert management rule
@@ -293,7 +295,7 @@ Conditions
 
 </td><td>
 
-Conditions that, if fulfilled, cause the filter to be applied. For more information about building conditions, see Using the condition builder.To add another condition, select **New Criteria**.
+Conditions that, if fulfilled, cause the filter to be applied. For more information about building conditions, see [Using the condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/create-cond-state-using-cond-build.md).To add another condition, select **New Criteria**.
 
 **Note:** The **Created on** condition is not invoked when running the **Event Management - Evaluate Alert Management Rules** job. Instead, use the **Updated on** condition, because the job detects alerts based on the time they were updated and not on the time they were created.
 

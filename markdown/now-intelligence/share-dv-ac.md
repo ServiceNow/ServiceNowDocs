@@ -7,8 +7,14 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-keywords: [Share a visualization, Share a report]
+keywords: [visualization sharing, report sharing, visualization access, visualization sharing rights, access rights, visualization sharing, reference qualifiers, par\_visualization\_permission]
 breadcrumb: [Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Share a data visualization in the Visualization Designer
@@ -49,7 +55,7 @@ Edit rights granted by sharing a data visualization do not apply to that visuali
 
 6.  Select one of the following options.
 
-<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d75133e167">
+<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d76622e169">
 
 **Add as viewer**
 
@@ -57,7 +63,7 @@ Edit rights granted by sharing a data visualization do not apply to that visuali
 
 Grant only viewing rights to the users, groups, or roles you share the visualization with. Users who only have viewing rights can make changes to the visualization, but aren't able to save those changes.
 
-</td></tr><tr><td id="d75133e176">
+</td></tr><tr><td id="d76622e178">
 
 **Add as editor**
 

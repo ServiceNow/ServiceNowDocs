@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Creating your own API connector, Use the workspace, Security Posture Control, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Select a connector template
@@ -26,15 +28,15 @@ Role required: sn\_sec\_spc\_core.developer
 
 1.  Select one to continue.
 
-<table id="choicetable_pbd_cny_2hc"><thead><tr><th align="left" id="d141671e91">
+<table id="choicetable_pbd_cny_2hc"><thead><tr><th align="left" id="d144275e93">
 
 Option
 
-</th><th align="left" id="d141671e94">
+</th><th align="left" id="d144275e96">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d141671e100">
+</th></tr></thead><tbody><tr><td id="d144275e102">
 
 **Select Use ServiceNow Otto®**
 
@@ -42,7 +44,7 @@ Description
 
 See [Create an API connector with generative AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/select-api-template.md) for the steps for using ServiceNow Otto®.
 
-</td></tr><tr><td id="d141671e126">
+</td></tr><tr><td id="d144275e128">
 
 **Select one option from a list and __Apply__ to view the template cards that match your selections.**
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Amazon EC2 Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Set up the Amazon EC2 spoke
@@ -44,15 +48,15 @@ Role required: admin
 
 5.  On the form, fill these values.
 
-<table id="choicetable_v11_rdx_glb"><thead><tr><th align="left" id="d365360e196">
+<table id="choicetable_v11_rdx_glb"><thead><tr><th align="left" id="d364765e200">
 
 Field
 
-</th><th align="left" id="d365360e199">
+</th><th align="left" id="d364765e203">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d365360e205">
+</th></tr></thead><tbody><tr><td id="d364765e209">
 
 **Name**
 
@@ -60,7 +64,7 @@ Description
 
 Name to uniquely identify the connection record. For example, enter `AWS Credentials`.
 
-</td></tr><tr><td id="d365360e217">
+</td></tr><tr><td id="d364765e221">
 
 **Active**
 
@@ -68,7 +72,7 @@ Name to uniquely identify the connection record. For example, enter `AWS Credent
 
 Option to actively use the credential record.
 
-</td></tr><tr><td id="d365360e226">
+</td></tr><tr><td id="d364765e230">
 
 **Access Key ID**
 
@@ -76,7 +80,7 @@ Option to actively use the credential record.
 
 Access Key ID of the user with full access to EC2.
 
-</td></tr><tr><td id="d365360e235">
+</td></tr><tr><td id="d364765e239">
 
 **Secret Access Key**
 
@@ -84,7 +88,7 @@ Access Key ID of the user with full access to EC2.
 
 Secret Access Key of the user with full access to EC2.
 
-</td></tr><tr><td id="d365360e245">
+</td></tr><tr><td id="d364765e249">
 
 **Credential alias**
 
@@ -92,7 +96,7 @@ Secret Access Key of the user with full access to EC2.
 
 Associated credential record.
 
-</td></tr><tr><td id="d365360e254">
+</td></tr><tr><td id="d364765e258">
 
 **Authentication Algorithm**
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Structured workflows for crisis events, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add or create an issue from a crisis event
@@ -26,15 +28,15 @@ The **Issues** related list appears on a crisis event record when GRC: Profiles 
 
 2.  Complete the following steps to create or manage an issue from a crisis event.
 
-<table id="choicetable_p55_b3s_jkc"><thead><tr><th align="left" id="d401827e99">
+<table id="choicetable_p55_b3s_jkc"><thead><tr><th align="left" id="d406805e101">
 
 Step
 
-</th><th align="left" id="d401827e102">
+</th><th align="left" id="d406805e104">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d401827e108">
+</th></tr></thead><tbody><tr><td id="d406805e110">
 
 **Create or add an issue from the event record**
 
@@ -67,7 +69,7 @@ Use this option when you want to associate an existing issue with the crisis eve
 
 The issue association is removed from the event; the issue record isn't deleted from the instance.
 
-</td></tr><tr><td id="d401827e183">
+</td></tr><tr><td id="d406805e185">
 
 **Link a crisis event from the issue record**
 

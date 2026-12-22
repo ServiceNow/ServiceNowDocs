@@ -9,7 +9,9 @@ classification: operational-technology-manager
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configuring the Service Graph Connector for Microsoft Excel, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
+breadcrumb: [Customizing the device import process, Configuring the Service Graph Connector for Microsoft Excel, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add a custom implementation for device classification
@@ -22,7 +24,7 @@ The base system for the **sn\_otsm\_sgc.SGOTAssetImportExtensionPoint** extensio
 
 **Note:** User must have only one implementation of the extension point. If you implement and activate a custom extension point rather than the default one, you must deactivate the default implementation.
 
-Role required: admin
+Role required: script\_include\_admin
 
 ## Procedure
 
@@ -38,7 +40,7 @@ Role required: admin
 
     Make sure that the result returned from the **getAssetCMDBSysClassNameWithOtEntityTypeSysId** extension point follows the format mentioned in the comments. Any change in the result string format results in import failure or irregularities. The format should be &lt;cmdb class name&gt;:::&lt;ot entity type sys id&gt;.
 
-<table id="choicetable_thp_13x_drb"><tbody><tr><td id="d85018e123">
+<table id="choicetable_thp_13x_drb"><tbody><tr><td id="d86412e125">
 
 **getAssetCMDBSysClassNameWithOtEntityTypeSysId\(/\*string\*/ type, /\*string\*/ osVersion, /\*string\*/ firmwareVersion\)**
 
@@ -46,7 +48,7 @@ Role required: admin
 
 Implement this method to return the CMDB sys class name that the device belongs to, along with the OT Entity type sys\_id concatenated with “:::”.For unclassified devices, the OT device type is set to ot\_base.
 
-</td></tr><tr><td id="d85018e137">
+</td></tr><tr><td id="d86412e139">
 
 **getComputerType\(\(/\*string\*/ operatingSystem\)**
 
@@ -64,5 +66,5 @@ Returns the CMDB sys class name based on the operating system passed.
 
 From the related lists Implementations tab, open the base system extension point implementation to inactivate it.
 
-**Parent Topic:**[Configuring the Service Graph Connector for Microsoft Excel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/configuring-service-graph-connector-for-excel.md)
+**Parent Topic:**[Customizing the device import process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/customizing-device-import-proces-sgc-excels.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-17"
 reading_time_minutes: 2
 breadcrumb: [Predict service and transfer HR cases AI agent, Use agentic workflows, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Activate the Predict service and transfer HR Cases AI agent
@@ -18,9 +20,15 @@ Use the guided setup in AI Agent Studio to review and activate the Predict servi
 
 ## Before you begin
 
+Role required: `admin`
+
+Install the SR - HR - Now Assist for HR Service Delivery plugin. You must have AI Agents for HR Service Delivery app \(plugin ID com.sn\_hr\_ai\_agents, scope sn\_hr\_ai\_agents\).
+
+**Note:** Both AI agent and deprecated agentic workflow are available in the app. Disable the deprecated agentic workflow and its trigger and switch on the AI agent and its trigger.
+
 Complete the prerequisites described in [Predict service and transfer HR cases AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/predict-service-transfer-hr-cases-ai-agent.md).
 
-Role required: `admin`
+\[Omitted image "predict-and-transfer-config.png"\] Alt text: AI Agent Studio guided setup showing the Predict service and transfer HR Cases AI agent configuration with prerequisite plugins installed.
 
 ## Procedure
 

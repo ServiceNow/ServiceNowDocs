@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure Slack chat connector for major security incidents, Configure, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate Slack as a channel provider
@@ -105,7 +109,7 @@ Once the connection is activated and validated, an information message is displa
 
     A confirmation message displays that the Provider connection is validated successfully.
 
-8.  Right-click the record and select **Save**.
+8.  Select and hold \(or right-click\) the record and select **Save**.
 
     After that the connection between Slack and ServiceNow AI Platform instance is successfully established.
 

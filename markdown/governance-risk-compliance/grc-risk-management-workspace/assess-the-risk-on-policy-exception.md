@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Assess risks, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Assess risk for a policy exception
@@ -92,15 +94,15 @@ Value calculated after you select a residual likelihood and residual impact rati
 </td></tr></tbody>
 </table>5.  Perform one of the following actions.
 
-<table id="choicetable_qjq_2vw_x1b"><thead><tr><th align="left" id="d335573e241">
+<table id="choicetable_qjq_2vw_x1b"><thead><tr><th align="left" id="d338908e243">
 
 Option
 
-</th><th align="left" id="d335573e244">
+</th><th align="left" id="d338908e246">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d335573e250">
+</th></tr></thead><tbody><tr><td id="d338908e252">
 
 **To view or add impacted controls to the policy exception**
 
@@ -111,7 +113,7 @@ Action
 3.  Choose the controls to associate to the policy exception.
 
 
-</td></tr><tr><td id="d335573e277">
+</td></tr><tr><td id="d338908e279">
 
 **To view mitigating controls on the policy exception**
 
@@ -119,7 +121,7 @@ Action
 
 Click the Mitigating Controls tab.
 
-</td></tr><tr><td id="d335573e289">
+</td></tr><tr><td id="d338908e291">
 
 **To view or add risks to the policy exception**
 
@@ -129,7 +131,7 @@ Click the Risks tab.
 
  **Note:** This option is available when Governance, Risk, and Compliance is also activated.
 
-</td></tr><tr><td id="d335573e307">
+</td></tr><tr><td id="d338908e309">
 
 **To view or add approvers to the policy exception**
 
@@ -137,7 +139,7 @@ Click the Risks tab.
 
 Click the Approvers tab.
 
-</td></tr><tr><td id="d335573e323">
+</td></tr><tr><td id="d338908e325">
 
 **To view or add task service level agreements to the policy exception**
 

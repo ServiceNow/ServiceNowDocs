@@ -9,7 +9,9 @@ classification: localization-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Creating email notifications for Localization Workspace, Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, ServiceNow AI Platform]
+breadcrumb: [Creating email notifications for Language Governance Center, Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create email notifications for translation request due dates
@@ -18,17 +20,17 @@ As an admin, you can create email notifications triggered by translation request
 
 ## Before you begin
 
-Create your own notification category to identify and group your notifications related to Localization Workspace translation projects. For instructions see [Create notification categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/create-notification-categories.md).
+Create your own notification category to identify and group your notifications related to Language Governance Center translation projects. For instructions see [Create notification categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/create-notification-categories.md).
 
 Role required: admin
 
 ## About this task
 
-From version 2.0.2, your users may set a due date when requesting translations in Localization Workspace. You can reference these due dates to send email notifications.
+From version 2.0.2, your users may set a due date when requesting translations in Language Governance Center. You can reference these due dates to send email notifications.
 
-For more information see [Request translations in Localization Workspace: Estimate and Due Date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-estimate.md). For background information about configuring email notifications, see [Create an email notification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_CreateANotification.md).
+For more information see [Request translations in Language Governance Center: Estimate and Due Date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-estimate.md). For background information about configuring email notifications, see [Create an email notification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_CreateANotification.md).
 
-The following procedure is specific to notifications for Localization Workspace translation request due dates. In the example scenario, a notification is sent when a translation request is past due \(the request is still in progress after its due date\).
+The following procedure is specific to notifications for Language Governance Center translation request due dates. In the example scenario, a notification is sent when a translation request is past due \(the request is still in progress after its due date\).
 
 ## Procedure
 
@@ -48,15 +50,15 @@ The following procedure is specific to notifications for Localization Workspace 
 
 4.  On the **When to send** tab, fill in the fields.
 
-<table id="choicetable_fpy_zx4_nhc"><thead><tr><th align="left" id="d249242e193">
+<table id="choicetable_fpy_zx4_nhc"><thead><tr><th align="left" id="d254784e195">
 
 Field
 
-</th><th align="left" id="d249242e196">
+</th><th align="left" id="d254784e198">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d249242e202">
+</th></tr></thead><tbody><tr><td id="d254784e204">
 
 **Send when**
 
@@ -64,7 +66,7 @@ Description
 
 Select `Record inserted or updated`.
 
-</td></tr><tr><td id="d249242e214">
+</td></tr><tr><td id="d254784e216">
 
 **Updated**
 
@@ -72,7 +74,7 @@ Select `Record inserted or updated`.
 
 Select this check box.
 
-</td></tr><tr><td id="d249242e223">
+</td></tr><tr><td id="d254784e225">
 
 **Inserted**
 
@@ -80,7 +82,7 @@ Select this check box.
 
 Clear this check box.
 
-</td></tr><tr><td id="d249242e232">
+</td></tr><tr><td id="d254784e234">
 
 **Conditions**
 
@@ -95,15 +97,15 @@ In the example, two conditions are set:1.  `State is In Progress`
 
 5.  On the **Who will receive** tab, fill in the fields according to your organizational requirements.
 
-<table id="choicetable_kyt_4th_nhc"><thead><tr><th align="left" id="d249242e270">
+<table id="choicetable_kyt_4th_nhc"><thead><tr><th align="left" id="d254784e272">
 
 Field
 
-</th><th align="left" id="d249242e273">
+</th><th align="left" id="d254784e275">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d249242e279">
+</th></tr></thead><tbody><tr><td id="d254784e281">
 
 **Users**
 
@@ -111,7 +113,7 @@ Description
 
 Select the lock icon \[Omitted image "LockIconNE.png"\] to add an individual user from the User \[sys\_user\] table.
 
-</td></tr><tr><td id="d249242e290">
+</td></tr><tr><td id="d254784e292">
 
 **Users/Groups in Fields**
 
@@ -119,7 +121,7 @@ Select the lock icon \[Omitted image "LockIconNE.png"\] to add an individual use
 
 Select the lock icon to add recipients from fields in the Localization Project \[sn\_lf\_project\] table.
 
-</td></tr><tr><td id="d249242e299">
+</td></tr><tr><td id="d254784e301">
 
 **Groups**
 
@@ -127,7 +129,7 @@ Select the lock icon to add recipients from fields in the Localization Project \
 
 Select the lock icon to add a group of users, such as Localization Requestor, from the Group \[sys\_user\_group\] table.
 
-</td></tr><tr><td id="d249242e308">
+</td></tr><tr><td id="d254784e310">
 
 **Subscribable**
 
@@ -138,15 +140,15 @@ Option to enable all users to subscribe to the notification.**Note:** Recipients
 </td></tr></tbody>
 </table>6.  On the **What it will contain** tab, fill in the fields according to your organizational requirements.
 
-<table id="choicetable_bxw_f1p_nhc"><thead><tr><th align="left" id="d249242e332">
+<table id="choicetable_bxw_f1p_nhc"><thead><tr><th align="left" id="d254784e334">
 
 Field
 
-</th><th align="left" id="d249242e335">
+</th><th align="left" id="d254784e337">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d249242e341">
+</th></tr></thead><tbody><tr><td id="d254784e343">
 
 **Email template**
 
@@ -154,7 +156,7 @@ Description
 
 You can search for an existing template.
 
-</td></tr><tr><td id="d249242e350">
+</td></tr><tr><td id="d254784e352">
 
 **Subject**
 
@@ -162,7 +164,7 @@ You can search for an existing template.
 
 You can use variables from the Localization Project \[sn\_lf\_project\] table, available under **Select variables**.
 
-</td></tr><tr><td id="d249242e362">
+</td></tr><tr><td id="d254784e364">
 
 **Message HTML**
 
@@ -185,5 +187,5 @@ After creating or updating a notification, review its record in the Notification
 
 For more information, see [Preview email notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_PreviewingNotifications.md).
 
-**Parent Topic:**[Creating email notifications for Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-email-notifications.md)
+**Parent Topic:**[Creating email notifications for Language Governance Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-email-notifications.md)
 

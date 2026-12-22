@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Learning, Training your teams, Coaching, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assign a course item to agents
@@ -49,15 +51,15 @@ You can analyze the course items that were most taken by your team members. You 
 
 6.  In the **Assign learning course** screen, assign the learning course to groups or team members.
 
-<table id="choicetable_byw_mnk_rvb"><thead><tr><th align="left" id="d108077e192">
+<table id="choicetable_byw_mnk_rvb"><thead><tr><th align="left" id="d288178e194">
 
 To
 
-</th><th align="left" id="d108077e195">
+</th><th align="left" id="d288178e197">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d108077e201">
+</th></tr></thead><tbody><tr><td id="d288178e203">
 
 **Assign the course to all groups that you directly and additionally manage**
 
@@ -65,7 +67,7 @@ Do this
 
 Select **To my groups**.
 
-</td></tr><tr><td id="d108077e213">
+</td></tr><tr><td id="d288178e215">
 
 **Assign the course to specific groups or team members**
 

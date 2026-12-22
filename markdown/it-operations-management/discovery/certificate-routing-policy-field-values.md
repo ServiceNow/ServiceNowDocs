@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Certificate Routing Policy form for ACME
@@ -38,12 +40,14 @@ Certificate Authority
 
 </td><td>
 
-Certificate Authority \(CA\) used to create, renew, or revoke certificates. The available options are:-   DigiCert
--   Entrust
--   Let's Encrypt
--   EJBCA
--   Sectigo Public ACME
--   Sectigo Universal ACME
+Certificate Authority \(CA\) used to create, renew, or revoke certificates. The available options are:-   DigiCert \(ACME\)
+-   Entrust \(ACME\)
+-   Let's Encrypt \(ACME\)
+-   EJBCA \(ACME\)
+-   Sectigo Public ACME \(ACME\)
+-   Sectigo Universal ACME \(ACME\)
+-   Microsoft CA
+-   CyberArk Certificate Manager SaaS
 
 **Note:** If you added an ACME-compatible CA, it is listed here as a CA type. For more information, see [Add ACME-compatible certificate authorities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/add-acme-compatible-certificate-authorities.md).
 

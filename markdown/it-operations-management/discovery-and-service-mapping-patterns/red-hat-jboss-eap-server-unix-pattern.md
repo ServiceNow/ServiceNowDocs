@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [JBoss, Red Hat, JBoss Enterprise Application Platform, application pattern]
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Red Hat JBoss EAP Server pattern-based discovery on UNIX
@@ -24,6 +26,10 @@ Discovery and Service Mapping Patterns uses the Red Hat - JBoss Enterprise App P
     -   Visibility Content
     -   CMDB CI Class Models
     -   ITOM Content Service
+-   **Activate the ITOM Content Service classifier**
+
+    The classifier for this pattern is inactive by default. Activate it only if you want to discover this product. For more information, see [Enable discovery with ITOM Content Service]().
+
 -   **Create SSH credentials**
 
     For more information, see [SSH credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/r_SSHCredentialsForm.md).

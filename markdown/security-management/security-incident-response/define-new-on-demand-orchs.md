@@ -1,5 +1,5 @@
 ---
-title: Define new on-demand orchestrations
+title: Define on-demand orchestrations
 description: In the base system, you can select on-demand orchestrations that execute predefined workflows. You can define new on-demand orchestrations to customize how workflows are invoked from the Run Orchestration choice lists.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/security-incident-response/define-new-on-demand-orchs.html
@@ -10,15 +10,19 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Define new on-demand orchestrations
+# Define on-demand orchestrations
 
 In the base system, you can select on-demand orchestrations that execute predefined workflows. You can define new on-demand orchestrations to customize how workflows are invoked from the **Run Orchestration** choice lists.
 
 ## Before you begin
 
-Role required: sn\_si.write
+Role required: sn\_si.admin
 
 ## Procedure
 
@@ -26,7 +30,7 @@ Role required: sn\_si.write
 
 2.  Select **New**.
 
-    \[Omitted image "on-demand-orch.png"\] Alt text: Add a new on-demand orchestration
+    \[Omitted image "on-demand-orch.png"\] Alt text: Add a on-demand orchestration
 
 3.  Fill in the fields, as appropriate.
 

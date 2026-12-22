@@ -105,6 +105,8 @@ The following example shows how an AI agent instruction can reference stored par
 
 Verify that you use the exact names of the Parameter records. Parameter record names are case sensitive. For example, "UserName" and "username" are treated as different values.
 
+**Parent Topic:**[Configuring AI Desktop Actions for defined path desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-defined-path-da.md)
+
 **Related topics**  
 
 

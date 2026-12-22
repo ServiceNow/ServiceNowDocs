@@ -42,7 +42,7 @@ Because this agentic workflow relies on survey data, you must have Assessment re
 
 ## Role filtering
 
-Required role: sn\_uxc\_gen\_ai.platform\_ai\_improve\_services.
+Role required: sn\_uxc\_gen\_ai.platform\_ai\_improve\_services
 
 Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aia-role-masking.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/define-sec-controls-aw.md).
 
@@ -50,11 +50,17 @@ In the data access settings, add the necessary roles to enable reading of the As
 
 ## Additional configuration
 
-You can change agentic workflow settings by changing values for the Now Assist Skill Config Var Set. To access the variable set and make changes, do the following while in the Platform AI Agents and Skills scope:
+The Now Assist Skill Config \[sn\_nowassist\_skill\_config\] record for **Identify ways to improve service** contains three Now Assist Skill Config Var Sets \[sn\_nowassist\_skill\_config\_var\_set\]:
+
+-   **Survey analysis input config**: Settings for the agentic workflow in general, such as the maximum number of records analyzed, the analysis time frame, and the follow-up actions available. These settings apply across all tables.
+-   **Survey Filter configuration**: Settings for the survey table and the fields that users can include when invoking the agentic workflow.
+-   **Task Filter configuration**: Settings for a specific task table and the fields that users can include when invoking the agentic workflow. The default Var Set is for the Task table.
+
+To change the settings in an existing Var Set, do the following while in the Platform AI Agents and Skills scope:
 
 -   Go to the Now Assist Skill Config \[sn\_nowassist\_skill\_config\] table.
 -   Open the record named **Identify ways to improve service**.
--   In the Now Assist Skill Config Var Set related list, select **Survey analysis input config**.
+-   In the Now Assist Skill Config Var Set related list, select the Var Set you want to edit.
 -   Edit the variable values.
 -   Save or update the record.
 
@@ -201,11 +207,11 @@ The first step of the guided setup includes a complete list of included AI agent
 
 ## In-product agentic AI and UI actions
 
-You can access agentic workflows in the Core UI and in workspaces in the AI Activity panel. From there, you can track their progress, provide or review input, and see the results of the work performed. For more information, see [In-product agentic AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/in-product-agentic-ai.md) for more details about the AI Activity panel.
+By default, after the agentic workflow is activated, it is accessible in the ServiceNow Otto panel.
 
-To enable users to access agentic workflows with UI actions, open the agentic workflow in AI Agent Studio and navigate to the **Select channels and access** step. You can select a UI action as a possible way to access the workflow
+To enable users to access agentic workflows with UI actions, you can open the agentic workflow in AI Agent Studio and navigate to the **Select channels and access** step. You can select a UI action as a possible way to access the workflow.
 
-If you don't see your UI actions after configuring it in AI Agent Studio, verify that the property **com.glide.agentic\_processes\_view.enabled** is set to `true`. See [Enable the in-product experience for agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/enable-inproduct-aia.md).
+If you don't see your UI actions after configuring it in AI Agent Studio, ensure that the property **com.glide.agentic\_processes\_view.enabled** is set to `true`. See [Enable the in-product experience for agentic AI processes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/enable-inproduct-aia.md).
 
 ## Testing the Identify ways to improve service agentic workflow
 

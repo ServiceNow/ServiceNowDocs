@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Set Employee Presence, Workplace Concierge, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set in-office days
@@ -24,15 +26,15 @@ Role required: sn\_wsd\_core.workplace\_user
 
 1.  Navigate to the employee presence dashboard from one of the following locations.
 
-<table id="choicetable_presence_dashboard"><thead><tr><th align="left" id="d785954e59">
+<table id="choicetable_presence_dashboard"><thead><tr><th align="left" id="d804069e61">
 
 Location
 
-</th><th align="left" id="d785954e62">
+</th><th align="left" id="d804069e64">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d785954e68">
+</th></tr></thead><tbody><tr><td id="d804069e70">
 
 **Workplace Service Portal**
 
@@ -52,7 +54,7 @@ The portal homepage opens.
 3.  Select **Employee Presence**.
 
 
-</td></tr><tr><td id="d785954e138">
+</td></tr><tr><td id="d804069e140">
 
 **Employee Center**
 

@@ -16,6 +16,8 @@ This AI voice agent helps users unlock accounts by invoking a tool call to submi
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 1.  Make sure you have the name of the account that needs to be unlocked. If not provided, ask the user to provide it.
 2.  Confirm the correct account with the user and inform user that you will proceed to submit the unlock catalog request.
 3.  On confirmation, call the tool to create the unlock catalog request.

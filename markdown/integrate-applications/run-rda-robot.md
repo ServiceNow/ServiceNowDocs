@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use, Attended Robot, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Run an automation using Attended Robot
@@ -69,15 +71,15 @@ You can run an automation using an attended robot in two ways. Do these tasks af
 
 2.  To run an attended robot, do any one of the following actions.
 
-<table id="choicetable_ag1_lyx_jrb"><thead><tr><th align="left" id="d120703e322">
+<table id="choicetable_ag1_lyx_jrb"><thead><tr><th align="left" id="d119643e324">
 
 Option
 
-</th><th align="left" id="d120703e325">
+</th><th align="left" id="d119643e327">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d120703e331">
+</th></tr></thead><tbody><tr><td id="d119643e333">
 
 **From the Run option**
 
@@ -85,7 +87,7 @@ Action
 
 Select the Run icon \(\[Omitted image "rda-runtime-icon-run.png"\] Alt text: Run icon.\).The Attended Robot runs the automation.
 
-</td></tr><tr><td id="d120703e352">
+</td></tr><tr><td id="d119643e354">
 
 **From the Desktop In Desktop option**
 

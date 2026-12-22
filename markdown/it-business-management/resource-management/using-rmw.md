@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 15
 keywords: [resource assignments, resource management, resource allocation]
 breadcrumb: [Use, Resource Management Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Using Resource Management Workspace
@@ -251,9 +253,7 @@ Assign resource using the AI suggestions which match the skill-set and primary a
 Filter the unassigned work to view priority requests and assign them to resources. Quickly connect with the requester via Microsoft Teams to get additional insights and approve the assigned work using the inline editing feature.
 -   **[Extend or reduce duration of an assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/resource-management/extend-reduce-assignment-time-rmw.md)**  
 Extend or reduce the duration of an assignment from the grid view in the Resource Management Workspace when the work duration shifts. The system updates the assignment dates and recalculates the allocated effort across the new date range based on the effort redistribution property.
--   **[End a resource assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/resource-management/end-resource-assignment-rmw.md)**  
-End a resource assignment at a specific date to release a resource from a task before the planned end date. Future effort is removed and the heatmap updates to reflect the resource's availability.
--   **[Edit allocated efforts for tasks with actual hours](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/resource-management/edit-actual-effrots-ra-rmw.md)**  
+-   **[Edit allocated efforts for tasks with actual hours](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/resource-management/edit-allocated-efforts-ra-rmw.md)**  
 Edit allocated efforts for tasks which have partial actual efforts logged directly from the grid view. This keeps reported time accurate without rolling back time entries through other channels.
 -   **[Move a resource assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/resource-management/move-ra-rmw.md)**  
 Move a resource assignment to a different start and end dates depending on the availability of the resource.

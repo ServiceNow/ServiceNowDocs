@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [ICC for contact center integration, ICC for CCaaS, NVC for CCaaS integration]
 breadcrumb: [Configure voice, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Implement the Interaction Controls Component \(ICC\) for contact center voice call and callback integrations

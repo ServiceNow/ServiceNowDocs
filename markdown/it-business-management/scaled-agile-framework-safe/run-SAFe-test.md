@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Track your SAFe team work from the list view, SAFe Board — Team level, Essential SAFe, Scaled Agile Framework \(SAFe\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Run a test for a SAFe story
@@ -40,15 +42,15 @@ Role required: safe\_scrum\_user or safe\_admin
 
 8.  In the Test Execution pop-up, mark a step as passed, failed, or blocked using the following icons.
 
-<table id="choicetable_p33_dsw_dcb"><thead><tr><th align="left" id="d219504e127">
+<table id="choicetable_p33_dsw_dcb"><thead><tr><th align="left" id="d224966e129">
 
 Icon
 
-</th><th align="left" id="d219504e130">
+</th><th align="left" id="d224966e132">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d219504e136">
+</th></tr></thead><tbody><tr><td id="d224966e138">
 
 **\[Omitted image "passed.png"\] Alt text: Icon to indicate a step as passed**
 
@@ -56,7 +58,7 @@ Description
 
 Passed.
 
-</td></tr><tr><td id="d219504e151">
+</td></tr><tr><td id="d224966e153">
 
 **\[Omitted image "failed.png"\] Alt text: Icon to indicate a step as failed**
 
@@ -64,7 +66,7 @@ Passed.
 
 Failed. In this state, options to add comments and attachments are available. Option to delete attachments is also available.
 
-</td></tr><tr><td id="d219504e166">
+</td></tr><tr><td id="d224966e168">
 
 **\[Omitted image "blocked.png"\] Alt text: Icon to indicate a step as blocked**
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Adoption blueprints, Discovering adoption blueprints, Admin Center, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Select your adoption blueprint
@@ -24,15 +28,15 @@ Role required: admin
 
 1.  Access Adoption blueprint in one of the following ways.
 
-<table id="choicetable_rvp_hgn_sdb"><thead><tr><th align="left" id="d39712e54">
+<table id="choicetable_rvp_hgn_sdb"><thead><tr><th align="left" id="d39959e58">
 
 Option
 
-</th><th align="left" id="d39712e57">
+</th><th align="left" id="d39959e61">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d39712e63">
+</th></tr></thead><tbody><tr><td id="d39959e67">
 
 **Using left navigation**
 
@@ -42,7 +46,7 @@ Steps
 2.  Select one of the Adoption Blueprints that can be implemented to work towards your organizational business goal.
 
 
-</td></tr><tr><td id="d39712e93">
+</td></tr><tr><td id="d39959e97">
 
 **Using Admin tab option**
 

@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 11
 keywords: [Virtual Agent, designer, design, topic, control, node, Now Assist, NLU, LLM, conversation]
 breadcrumb: [Build and deploy NLU conversations, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Designing a Virtual Agent NLU topic

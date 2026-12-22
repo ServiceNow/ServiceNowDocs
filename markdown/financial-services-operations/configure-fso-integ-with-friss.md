@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [FRISS, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [FRISS, Integrations, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Financial Services Operations Integration with FRISS
@@ -32,15 +34,15 @@ In this procedure, you can select either the **Look up Claim Fraud Score via Spo
 
 3.  Depending on which subflow option you select, complete the following actions.
 
-<table id="choicetable_ldc_fz3_zwb"><thead><tr><th align="left" id="d127265e110">
+<table id="choicetable_ldc_fz3_zwb"><thead><tr><th align="left" id="d130629e112">
 
 Option
 
-</th><th align="left" id="d127265e113">
+</th><th align="left" id="d130629e115">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d127265e119">
+</th></tr></thead><tbody><tr><td id="d130629e121">
 
 **Look up Claim Fraud Score**
 
@@ -50,7 +52,7 @@ Description
 2.  From the list of saved subflows, look for the **Look up Claim Fraud Score** option and open it.
 
 
-</td></tr><tr><td id="d127265e146">
+</td></tr><tr><td id="d130629e148">
 
 **Look up Claim Fraud Score via Spoke selector**
 
@@ -75,6 +77,4 @@ Description
 
     The Execution Details open.
 
-
-**Parent Topic:**[Financial Services Operations Integration with FRISS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integration-with-friss-overview.md)
 

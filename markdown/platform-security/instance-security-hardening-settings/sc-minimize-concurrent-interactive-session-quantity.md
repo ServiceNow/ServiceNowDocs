@@ -1,5 +1,5 @@
 ---
-title: Minimize concurrent interactive session quantity \[Updated in Security Center 1.3\]
+title: Minimize concurrent interactive session quantity
 description: Use this property with the Limit Concurrent Sessions plugin to control the number of active sessions that can be opened by a user.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-minimize-concurrent-interactive-session-quantity.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Session management, Hardening settings, Platform Security]
 ---
 
-# Minimize concurrent interactive session quantity \[Updated in Security Center 1.3\]
+# Minimize concurrent interactive session quantity
 
 Use this property with the Limit Concurrent Sessions plugin to control the number of active sessions that can be opened by a user.
 

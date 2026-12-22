@@ -9,6 +9,10 @@ last_updated: "2026-09-30"
 reading_time_minutes: 1
 keywords: [Modify risk, Request risk modification]
 breadcrumb: [Modify the risk rating for a finding or remediation task, Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Modify risk and Request risk modification form fields

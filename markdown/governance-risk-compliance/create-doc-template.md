@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setting up the Operational vulnerability module, Completing general administrative tasks, Configure, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up the Document Template
@@ -38,7 +40,7 @@ Role required: sn\_oper\_res.admin
 
 7.  To add blocks for advanced search, select **Add Blocks**.
 
-<table id="choicetable_ib1_wzc_tcc"><tbody><tr><td id="d225117e151">
+<table id="choicetable_ib1_wzc_tcc"><tbody><tr><td id="d227953e153">
 
 **To add an existing document block to the template**
 
@@ -46,7 +48,7 @@ Role required: sn\_oper\_res.admin
 
 In Search blocks, type in the name of an existing document block, select the document block, and select **Insert**.
 
-</td></tr><tr><td id="d225117e163">
+</td></tr><tr><td id="d227953e165">
 
 **To add a new document block to the template**
 

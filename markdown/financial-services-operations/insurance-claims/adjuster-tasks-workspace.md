@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Commercial Lines Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage commerical lines claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Adjuster tasks
@@ -32,4 +34,9 @@ From the claim workspace, an adjuster can also access tabs to view the Fraud sco
 ## Adjuster claim workspace - Commercial auto claim review
 
 \[Omitted image "claim-workspace-commercial-claim-review.png"\] Alt text: Adjuster claim workspace for commercial auto claim that shows the Claim details, Claim properties list, Claim participants list, Task details, and Task work list.
+
+**Related topics**  
+
+
+[Work on commercial claim adjuster tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-claims/work-commercial-adjuster-tasks.md)
 

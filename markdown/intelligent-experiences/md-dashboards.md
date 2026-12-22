@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/md-dashboards.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
-reading_time_minutes: 1
+last_updated: "2026-12-22"
+reading_time_minutes: 2
 breadcrumb: [Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Dashboards
@@ -59,4 +61,15 @@ Dashboards use multiple sources within the Measure pillar to provide insights.
 
 
 The AI system usage widget provides a summary of usage by vendor and reports the total value generated for each vendor. By selecting a vendor, you can access a detailed list view that reports on each individual AI system.
+
+## Understand dashboard metrics
+
+In-app help on each dashboard widget explains what each metric represents and how its values are calculated.
+
+Each widget includes an information icon. When selected, the icon opens a popover with the following details:
+
+-   Widget description: a brief explanation of what the widget displays.
+-   Key terms: definitions of important terms related to the metrics.
+-   Calculations: formulas used to derive the values presented in the widget.
+-   Data sources: the tables and datasets from which the data is sourced.
 

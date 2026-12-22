@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 8
 keywords: [configure threat intelligence feed, new data source, feed configuration]
 breadcrumb: [Threat Intelligence Feeds, Integrate, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure a new threat intelligence feed

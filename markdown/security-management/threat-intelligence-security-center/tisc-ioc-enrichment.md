@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [IOC enrichment, automated flows, observable enrichment, threat lookup, sighting search]
 breadcrumb: [Working with automated flows, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Automated IOC Enrichment

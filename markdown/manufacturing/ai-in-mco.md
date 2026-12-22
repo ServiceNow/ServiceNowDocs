@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-02"
 reading_time_minutes: 1
 breadcrumb: [Explore, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # AI in Manufacturing Commercial Operations
@@ -21,7 +23,7 @@ Within MCO, ServiceNow Otto capabilities fall into the following categories:
 -   Skills
 -   Agentic workflows
 
-Most skills and workflows are available directly on the relevant record page, and you can also start them conversationally from the ServiceNow Otto panel. For more information about the panel, see . To activate the panel, see .
+Most skills and workflows are available directly on the relevant record page, and you can also start them conversationally from the ServiceNow Otto panel. For more information about the panel, see [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-panel-overview.md). To activate the panel, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-now-assist-panel.md).
 
 ## AI plugins for MCO
 
@@ -33,11 +35,7 @@ These plugins are included in the existing MCO products, bringing AI-powered aut
 -   Advanced: Agentic workflows and multi-step automation.
 -   Prime: Custom AI agent development.
 
-To activate a skill, follow the general procedure in , and select the **MCO** workflow group.
+Each ServiceNow Otto plugin packages the individual AI plugins and required dependencies.
 
-To edit a skill's prompt, duplicate the skill and edit the copy in AI Skill Kit. See .
-
-## ServiceNow Otto for MCO AI agents
-
-To view a list of all the available agents for ServiceNow Otto for TMT, see .
+**Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md).
 

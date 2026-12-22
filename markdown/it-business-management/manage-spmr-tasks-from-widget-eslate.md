@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-05"
 reading_time_minutes: 1
 breadcrumb: [Work with retail project tasks in Employee Slate, Use, Retail Strategic Portfolio Management Suite, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage a customer project task in Employee Slate

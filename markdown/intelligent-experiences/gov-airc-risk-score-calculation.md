@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-air
 release: brazil
 topic_type: concept
 last_updated: "2026-10-05"
-reading_time_minutes: 5
+reading_time_minutes: 6
 keywords: [inherent risk, control effectiveness, residual risk, risk aggregation, primary RAM, AI Risk and Compliance]
 breadcrumb: [Reviewing AI risk posture, Reviewing AI governance posture and compliance status, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Risk rating calculation

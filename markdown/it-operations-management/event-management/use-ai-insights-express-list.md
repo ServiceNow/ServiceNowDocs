@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Manage alerts autonomously agentic workflow, Responding to and working with alerts in Express List, Express List, Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Review AI-generated alert insights in Express List
@@ -54,15 +56,15 @@ For information about configuring this workflow, see [Configure the manage alert
 
 3.  Review the AI insights through the following options.
 
-<table id="choicetable_qzt_n1y_thc"><thead><tr><th align="left" id="d148551e218">
+<table id="choicetable_qzt_n1y_thc"><thead><tr><th align="left" id="d152393e220">
 
 Review AI insights
 
-</th><th align="left" id="d148551e221">
+</th><th align="left" id="d152393e223">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d148551e227">
+</th></tr></thead><tbody><tr><td id="d152393e229">
 
 **Check for the AI Insights badge for alert status**
 
@@ -72,7 +74,7 @@ Procedure
 -   If insights aren't available for an alert, you can initiate the process manually. Details for generating insights are in the following options.
 
 
-</td></tr><tr><td id="d148551e250">
+</td></tr><tr><td id="d152393e252">
 
 **Search for alerts with AI Insights information and key words**
 
@@ -80,7 +82,7 @@ Procedure
 
 Search for content with the free text search. For more information, see [Find alert records in Express List using text search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/el-free-text-search.md).
 
-</td></tr><tr><td id="d148551e266">
+</td></tr><tr><td id="d152393e268">
 
 **Filter using AI Insights filter attribute**
 
@@ -88,7 +90,7 @@ Search for content with the free text search. For more information, see [Find al
 
 Filter using the **Insights** attribute with a minimum string of two characters. For more information, see [Filtering the alert display in the Express List pane](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/filter-express-list.md).
 
-</td></tr><tr><td id="d148551e285">
+</td></tr><tr><td id="d152393e287">
 
 **Review AI insights in the preview panel**
 
@@ -100,7 +102,7 @@ Filter using the **Insights** attribute with a minimum string of two characters.
 -   If the AI Specialist is in the active state, you can see the processing steps of the agentic workflow. After processing completes, the **View AI activity** link appears. Select the link to go to the **AI activity** tab on the alert details page. In the **AI activity** tab, view the detailed report of the alert along with the workflow steps.
 
 
-</td></tr><tr><td id="d148551e340">
+</td></tr><tr><td id="d152393e342">
 
 **Review AI Insights in the alert record overview**
 

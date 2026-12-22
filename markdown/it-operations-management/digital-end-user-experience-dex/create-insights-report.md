@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [create insights report, insights report, dex insights, custom report, performance metrics report]
 breadcrumb: [Monitor application performance, Manage employee experience, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an insights report
@@ -37,6 +39,6 @@ Role required: sn\_dex.admin, sn\_dex.engineer
 
     **Note:** You can save up to 10 custom reports. Delete an existing report that is no longer needed to make space for a new custom report. Select **More actions** &gt; **Delete report**.
 
-    For more details on the report fields, see [Custom insights report form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/custom-report-form.md). To reopen a saved report later, see .
+    For more details on the report fields, see [Custom insights report form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/custom-report-form.md). .
 
 

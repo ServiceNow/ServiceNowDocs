@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage contractors, Health and Safety Contractor Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a contractor from the Health and Safety Workspace
@@ -32,15 +34,15 @@ Role required: sn\_hs\_crm.contractor\_coordinator
 
 2.  Add a contractor.
 
-<table id="choicetable_v4f_5dw_bdc"><thead><tr><th align="left" id="d569623e105">
+<table id="choicetable_v4f_5dw_bdc"><thead><tr><th align="left" id="d581127e107">
 
 Option
 
-</th><th align="left" id="d569623e108">
+</th><th align="left" id="d581127e110">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d569623e114">
+</th></tr></thead><tbody><tr><td id="d581127e116">
 
 **From a contractor company record**
 
@@ -56,7 +58,7 @@ Steps
 5.  Select the check box for one or more contractors to add to the contractor company and select **Add**.
 
 
-</td></tr><tr><td id="d569623e173">
+</td></tr><tr><td id="d581127e175">
 
 **From Health and Safety user profile list**
 

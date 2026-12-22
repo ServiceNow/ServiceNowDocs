@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Integration Hub release notes
@@ -18,9 +18,9 @@ The Confluent Kafka REST Proxy Spoke integrates your ServiceNow instances with t
 
 -   **Plugins planned for deprecation**
 
-    Confluent Kafka REST Proxy Spoke \(sn\_kafkacon\_spoke\): Planned for deprecation in January 2030. For new implementations, evaluate Stream Connect for Apache Kafka and review the [product documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/stream-connect-apache-kafka.md) for additional guidance.
+    Confluent Kafka REST Proxy Spoke \(sn\_kafkacon\_spoke\): Planned for deprecation in January 2030. For new implementations, evaluate Stream Connect for Apache Kafka and review the product documentation for additional guidance.
 
-    ServiceNow Kafka Consumer \(sn\_kconsumer\_spoke\): Planned for deprecation in January 2030. For new implementations, evaluate Stream Connect for Apache Kafka and review the [product documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/stream-connect-apache-kafka.md) for additional guidance.
+    ServiceNow Kafka Consumer \(sn\_kconsumer\_spoke\): Planned for deprecation in January 2030. For new implementations, evaluate Stream Connect for Apache Kafka and review the product documentation for additional guidance.
 
 
 **Parent Topic:**[App development and low-code release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/build-automate-rn-landing.md)

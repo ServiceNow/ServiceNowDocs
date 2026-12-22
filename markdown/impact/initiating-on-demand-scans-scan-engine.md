@@ -51,7 +51,5 @@ View application health scores in the Application Health dashboard by navigating
 **Related topics**  
 
 
-[configure-application-scanning-properties]
-
-[Customize Scan Engine definition suites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/create-scan-engine-definition-suites.md)
+[Scan Engine definition suites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/create-scan-engine-definition-suites.md)
 

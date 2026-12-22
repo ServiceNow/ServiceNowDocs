@@ -8,8 +8,10 @@ product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Reference, Collaborative Work Management, Strategic Portfolio Management]
+reading_time_minutes: 3
+breadcrumb: [Reference, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Properties installed with Collaborative Work Management
@@ -34,10 +36,7 @@ sn\_cwm.request\_role\_access
 
 </td><td>
 
-Property to show or hide the **Request Access** button for non-CWM users in the workspace.By default, the button is hidden. When this property is set to true, an event **sn\_cwm.REQUEST\_ROLE\_ACCESS** is raised. Admins can configure this event to trigger one of the following workflows, allowing the non-CWM user to request access to the workspace.
-
--   Raising a Service Catalog request.
--   Sending an email.
+Property to show or hide the **Request Access** button for non-CWM users in the workspace.By default, the button is hidden. When this property is set to true, an event **sn\_cwm.REQUEST\_ROLE\_ACCESS** is raised.
 
 -   Type: true \| false
 -   Default value: false
@@ -118,6 +117,8 @@ sn\_docs.is\_live\_presence\_enabled
 
 Property to enable live presence indicators of users on a Doc page.
 
+ When set to false, the **Hide Live Presence** and **Show Live Presence** options aren't available in the three-dot menu of a Doc page.
+
  -   Type: true \| false
 -   Default value: true
 -   Location: System Property \[sys\_properties\] table
@@ -139,6 +140,28 @@ Property to enforce field-level access control on native CWM tables when data is
 -   Default value: false
 -   Location: System Property \[sys\_properties\] table
 -   Role needed: sn\_cwm.cwm\_user
+
+</td></tr><tr><td>
+
+sn\_cwm.cwm\_board\_batch\_size
+
+</td><td>
+
+Property to determine the number of tasks to be fetched per request when loading a board. This property controls the batch size only.-   Type: string
+-   Default value: 200
+-   Location: System Property \[sys\_properties\] table
+-   Role needed: sn\_cwm.cwm\_admin
+
+</td></tr><tr><td>
+
+sn\_cwm.honorRecordMentionConfig
+
+</td><td>
+
+Property to honor the record mention configuration to determine which records can be mentioned in CWM Docs and doc templates. When set to true, only the tables and fields defined in the `sn_cwm.record_mention_config` property can be mentioned. When set to false, the `sn_cwm.record_mention_config` property is ignored.-   Type: true \| false
+-   Default value: true
+-   Location: System Property \[sys\_properties\] table
+-   Role needed: sn\_cwm.cwm\_admin
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Collaborative Work Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/collaborative-work-management/reference-cwm.md)

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-07"
 reading_time_minutes: 1
 breadcrumb: [Change the planned start date of a project, Starting a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Pre-date a project task
@@ -38,15 +40,15 @@ Before pre-dating a project task, note the following conditions:
 
 3.  On the Project form, update the planned start date for a project task using either of the following options.
 
-<table id="choicetable_h1v_kq4_nlb"><thead><tr><th align="left" id="d147292e98">
+<table id="choicetable_h1v_kq4_nlb"><thead><tr><th align="left" id="d150233e100">
 
 Option
 
-</th><th align="left" id="d147292e101">
+</th><th align="left" id="d150233e103">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d147292e107">
+</th></tr></thead><tbody><tr><td id="d150233e109">
 
 **From the Project Task form**
 
@@ -56,7 +58,7 @@ Steps
 2.  On the Project Task form, select the **Dates** tab and update the **Planned start date** for the task.
 
 
-</td></tr><tr><td id="d147292e131">
+</td></tr><tr><td id="d150233e133">
 
 **From the Planning Console**
 

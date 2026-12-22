@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/now-intelligence/add-custom-dri
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
-keywords: [Add a drilldown event to a data visualization in UI Builder, Add a drilldown event to a report in UI Builder]
+reading_time_minutes: 4
+keywords: [drilldown event addition, UI Builder drilldown events]
 breadcrumb: [Technical dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Add a drilldown event to a data visualization on a technical dashboard

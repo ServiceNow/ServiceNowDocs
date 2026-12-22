@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace, roadmap]
 breadcrumb: [Create planning items, Plan roadmaps, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Modify planning items from the roadmap view
@@ -29,15 +31,15 @@ Edit the details of planning items from a side panel view, or the full details v
 
 1.  Navigate to **Workspaces** &gt; **Strategic Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d342258e107">
+<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d351934e109">
 
 Roadmap type
 
-</th><th align="left" id="d342258e110">
+</th><th align="left" id="d351934e112">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d342258e116">
+</th></tr></thead><tbody><tr><td id="d351934e118">
 
 **Portfolio plan roadmap**
 
@@ -47,7 +49,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d342258e137">
+</td></tr><tr><td id="d351934e139">
 
 **Free-form roadmap**
 

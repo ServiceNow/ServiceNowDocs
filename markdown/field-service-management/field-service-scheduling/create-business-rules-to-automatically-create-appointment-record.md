@@ -1,5 +1,5 @@
 ---
-title: Create a business rule to automatically generate appointment records from catalog item variables
+title: Create a business rule for appointment records
 description: Automatically generate appointment records from catalog item variables using a business rule. Creating this automation ensures the appointment details provided by users through the Service Catalog appear on the appointment calendar.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/field-service-management/field-service-scheduling/create-business-rules-to-automatically-create-appointment-record.html
@@ -10,9 +10,11 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Appointment Booking, Configuring Appointment Booking, Additional scheduling configuration options, Setting up a Field Service scheduling method, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Create a business rule to automatically generate appointment records from catalog item variables
+# Create a business rule for appointment records
 
 Automatically generate appointment records from catalog item variables using a business rule. Creating this automation ensures the appointment details provided by users through the Service Catalog appear on the appointment calendar.
 
@@ -20,7 +22,7 @@ Automatically generate appointment records from catalog item variables using a b
 
 Role required: admin
 
-Ensure you have already created appropriate catalog item variables, such as appointment location or user contact.
+Ensure you have already created appropriate catalog item variables, such as appointment location or user contact. For more information, see [Configure variables in a record producer for appointment booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/create-variable-in-catalog-record-producer-for-appoinment-booking.md).
 
 ## About this task
 
@@ -70,4 +72,13 @@ By creating a business rule, you can:
 ## Result
 
 The business rule is created.Whenever a customer submits a service request with an appointment variable, an appointment record automatically generates and appears in the appointment calendar.
+
+## What to do next
+
+[Create or modify service configuration for Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/appt-booking-create-service-config.md)
+
+**Related topics**  
+
+
+[Managing appointments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/appointment-booking/managing-appointments.md)
 

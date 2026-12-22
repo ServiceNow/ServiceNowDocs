@@ -68,7 +68,7 @@ Default value
 
 </td><td>
 
-TRUE
+true
 
 </td></tr><tr><td>
 

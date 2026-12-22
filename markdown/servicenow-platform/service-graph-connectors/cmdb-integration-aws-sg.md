@@ -7,7 +7,7 @@ release: brazil
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-03"
 reading_time_minutes: 5
 breadcrumb: [Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -80,9 +80,10 @@ Import CI relationships established between virtual private clouds \(VPCs\), sub
 
 ## Additional resources
 
-See the following articles on the ServiceNow Community site for any additional information on the AWS set up:
+See the following articles on the ServiceNow Community site and the Now Support Knowledge Base for additional information on the AWS set up:
 
 -   [Service Graph Connector for AWS - Introduction](https://www.servicenow.com/community/cmdb-articles/service-graph-connector-for-aws-introduction/ta-p/2300757)
+-   [Service Graph connector for AWS - Setup Instructions \[KB1220597\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1220597)
 -   [Service Graph Connector for AWS - Diagnostic Tool &amp; Troubleshooting Issues](https://community.servicenow.com/community?id=community_article&sys_id=668651e71bde4150c465ece6b04bcb23)
 -   [Service Graph Connector for AWS - Functional Spec and CI](https://www.servicenow.com/community/cmdb-articles/service-graph-connector-for-aws-functional-spec-and-ci/ta-p/2301845)
 -   [Cloud Discovery and SG-AWS](https://www.servicenow.com/community/cmdb-articles/cloud-discovery-and-sg-aws/ta-p/2300607)

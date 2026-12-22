@@ -8,8 +8,17 @@ product: Performance Analytics
 classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
+keywords: [plugin activation, hosted instances, automatic entitlement, product line, plugin mapping, self-hosted checks]
 breadcrumb: [Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Activating your Performance Analytics subscription

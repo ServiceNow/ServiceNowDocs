@@ -1,5 +1,5 @@
 ---
-title: Minimize SAML notBefore or notOnOrAfter constraint duration \[Updated in Security Center 1.3 and 1.5\]
+title: Minimize SAML notBefore or notOnOrAfter constraint duration
 description: Configure this property to add a grace period in which SAML requests and responses are considered valid.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-saml-notbefore-or-notonorafter-constraint.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Authentication, Hardening settings, Platform Security]
 ---
 
-# Minimize SAML notBefore or notOnOrAfter constraint duration \[Updated in Security Center 1.3 and 1.5\]
+# Minimize SAML notBefore or notOnOrAfter constraint duration
 
 Configure this property to add a grace period in which SAML requests and responses are considered valid.
 

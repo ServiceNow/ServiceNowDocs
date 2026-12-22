@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-11-12"
 reading_time_minutes: 2
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Snowflake
@@ -47,26 +49,23 @@ The following table lists supported Snowflake data types and the default matchin
 
 **Note:** Snowflake data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
 
-|Snowflake|Data fabric table|
-|---------|-----------------|
-|int|Decimal|
-|byteint|Decimal|
-|char|String|
-|character|String|
-|varchar|String|
-|varchar\_default|String|
-|string|String|
-|text|String|
-|date|Date|
-|timestamp|Basic Date/Time|
-|timestamp\_tz|Date/Time|
+|Source data type|Data fabric table|
+|----------------|-----------------|
+|bigint|Long|
+|binary|String|
 |boolean|True/False|
-|datetime|Date/Time|
+|char|String|
+|date|Date|
+|decimal|Decimal|
+|double|Floating Point Number|
+|longvarbinary|String|
 |numeric|Decimal|
-|integer|Decimal|
-|bigint|Decimal|
-|smallint|Decimal|
-|tinyint|Decimal|
+|real|Floating Point Number|
+|time|Basic Time|
+|timestamp|Basic Date/Time|
+|timestamp\_with\_timezone|Date/Time|
+|varbinary|String|
+|varchar|String|
 
 **Related topics**  
 

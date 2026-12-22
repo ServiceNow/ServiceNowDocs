@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Universal Request for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure Universal Request for legal services
@@ -37,15 +39,15 @@ Legal Request Management version 6.1 installs the service set, service set assig
 
 2.  Review and configure the following settings as per your business needs.
 
-<table id="choicetable_bnc_s4k_c5b"><thead><tr><th align="left" id="d599692e107">
+<table id="choicetable_bnc_s4k_c5b"><thead><tr><th align="left" id="d611406e109">
 
 Setting
 
-</th><th align="left" id="d599692e110">
+</th><th align="left" id="d611406e112">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d599692e116">
+</th></tr></thead><tbody><tr><td id="d611406e118">
 
 **Service set**
 
@@ -55,7 +57,7 @@ A service set represents a department in your organization. The service set conf
 
  For more information, see [Create a service set](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/universal-request-for-hr-service-delivery/ur-create-service-set.md).
 
-</td></tr><tr><td id="d599692e146">
+</td></tr><tr><td id="d611406e148">
 
 **Service for Universal Request**
 
@@ -63,7 +65,7 @@ A service set represents a department in your organization. The service set conf
 
 Register your service name for your service specific table and associate it with a service set \(department\) to use the Universal Request capabilities for a specific service in your organization.For more information, see [Create your service for Universal Request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/universal-request-for-hr-service-delivery/ur-register-service.md)
 
-</td></tr><tr><td id="d599692e171">
+</td></tr><tr><td id="d611406e173">
 
 **Mapping configuration**
 
@@ -73,7 +75,7 @@ The mapping configuration enables you to configure a target table from the servi
 
  You can update the `LegalUniversalRequest` script include to map additional legal request and universal request fields in addition to the default mapped fields.
 
-</td></tr><tr><td id="d599692e196">
+</td></tr><tr><td id="d611406e198">
 
 **Service set assignment group**
 
@@ -83,7 +85,7 @@ A service set must be assigned an assignment group for automatically routing uni
 
  For more information, see [Assign assignment group to your service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/universal-request-for-hr-service-delivery/assign-group-to-service.md).
 
-</td></tr><tr><td id="d599692e221">
+</td></tr><tr><td id="d611406e223">
 
 **State mapping**
 
@@ -93,7 +95,7 @@ The state mapping enables you to map the states of the legal request and the uni
 
  For more information, see [Universal Request state mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/universal-request-for-hr-service-delivery/ur-state-mapping.md).
 
-</td></tr><tr><td id="d599692e243">
+</td></tr><tr><td id="d611406e245">
 
 **Transfer Configuration**
 

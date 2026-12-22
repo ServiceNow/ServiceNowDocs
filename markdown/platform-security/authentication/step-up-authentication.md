@@ -7,8 +7,8 @@ release: brazil
 product: Authentication
 classification: authentication
 topic_type: concept
-last_updated: "2026-11-19"
-reading_time_minutes: 4
+last_updated: "2026-12-22"
+reading_time_minutes: 5
 keywords: [step-up authentication, AI voice agent, AI Voice Assistant Designer, caller verification]
 breadcrumb: [Authentication factor configuration for AI voice agents, Authentication factors, Authentication, Access Management]
 ---
@@ -137,6 +137,8 @@ Step-up authentication is available for AI voice agents when the following condi
 -   The factor you want to use for step-up authentication is configured at the platform level. For more information, see [Authentication factors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/authentication/explore-authentication-factors.md).
 -   The AI voice agent is set to require step-up authentication in the **Access rules** section of AI Agent Studio.
 -   A step-up factor is selected for the voice assistant on the **Caller verification** screen in AI Voice Assistant Designer. To make this selection, you need the `auth_factors_admin` role.
+
+**Note:** If the `glide.conv_ai_voice.step_up.enabled` system property is set to `false`, callers are blocked from AI voice agents that require step-up authentication.
 
 **Related topics**  
 

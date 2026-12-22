@@ -37,7 +37,7 @@ By default, all incoming IP addresses are blocked for Live Connect connections. 
 
 2.  Search for **Live Connect Authentication Policy** and open it.
 
-    **Warning:** In versions prior to Zurich Patch 13 and Australia Patch 6, this policy may be named **SQL API Authentication Policy**. If you can't find **Live Connect Authentication Policy**, search for **SQL API Authentication Policy** instead. Don't create a new policy — a duplicate policy can cause queries to fail.
+    **Warning:** In versions before Zurich Patch 13 and Australia Patch 6, this policy may be named **SQL API Authentication Policy**. If you can't find **Live Connect Authentication Policy**, search for **SQL API Authentication Policy** instead. Don't create a new policy — a duplicate policy can cause queries to fail.
 
 3.  From the **Policy Inputs** tab, select **New**.
 

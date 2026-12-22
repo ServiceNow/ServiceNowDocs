@@ -1,5 +1,5 @@
 ---
-title: Create a privacy assessment
+title: Create classic assessments
 description: Create various types of assessments and send those assessments to the business process or business application owners to collect their responses. The responses help you to understand how personal information \(PI\) is being used or stored in a processing activity.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/privacy-workspace/create-assessment-template.html
@@ -10,9 +10,11 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Create a privacy assessment
+# Create classic assessments
 
 Create various types of assessments and send those assessments to the business process or business application owners to collect their responses. The responses help you to understand how personal information \(PI\) is being used or stored in a processing activity.
 
@@ -300,6 +302,8 @@ Map the \[PI\] Information objects to the responses of the assessment questions 
 Map the risk statements to the responses of the assessment questions to automatically create and apply the respective risks on the processing activity.
 -   **[Map the processing activity fields to a question response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/copy-responses-to-ropa.md)**  
 Map some of the processing activity fields with the responses of the assessment questions to update the processing activity details based on the assessment response.
+-   **[Create and validate an assessment configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/create-an-assessment-configuration.md)**  
+Create your assessment configurations to determine when a processing activity must be automatically created.
 
 **Parent Topic:**[Configuring Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/configure-privacy-mgmt.md)
 

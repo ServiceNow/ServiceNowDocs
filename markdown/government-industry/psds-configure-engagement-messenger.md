@@ -8,17 +8,21 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Enable communication channels, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Engagement Messenger for Playbooks
 
 Configure certain Engagement Messenger settings to enable public sector end users to create and track requests. With Engagement Messenger, public sector users can access self-service and chat features from third-party web applications outside of the ServiceNow environment.
 
--   Create an Engagement Messenger module. For more information on implementing Engagement Messenger, see [Set up Engagement Messenger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/setting-up-engagement-messenger.md).
--   Be familiar with customizing the Engagement Messenger module. For details, see [Customize the feature configuration of Engagement Messenger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configure-features-of-engagement-messenger.md).
--   [Activate the Agent Chat plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ac-configure-agent-chat.md) \(com.glide.interaction.awa\).
--   [Activate the Virtual Agent plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/activate-virtual-agent.md) \(com.glide.cs.chatbot\), which requires a subscription.
--   [Activate the Customer Service Virtual Agent Conversations plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-virtual-agent-csm.md) \(com.sn\_csm.virtualagent\), which requires a subscription.
+-   Create an Engagement Messenger module. For more information on implementing Engagement Messenger, see Set up Engagement Messenger.
+-   Be familiar with customizing the Engagement Messenger module. For details, see Customize the feature configuration of Engagement Messenger.
+-   Activate the Agent Chat plugin \(com.glide.interaction.awa\).
+-   Activate the Virtual Agent plugin \(com.glide.cs.chatbot\), which requires a subscription.
+-   Activate the Customer Service Virtual Agent Conversations plugin \(com.sn\_csm.virtualagent\), which requires a subscription.
 
 ## Configure Engagement Messenger for Service Request Administration
 

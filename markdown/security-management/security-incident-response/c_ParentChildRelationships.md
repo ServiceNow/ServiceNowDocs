@@ -9,7 +9,12 @@ classification: security-incident-response
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [parent child security incident, link related security incidents, child security incident, security incident relationships]
 breadcrumb: [View information in a security incident, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Parent and child security incident relationships
@@ -18,7 +23,9 @@ You can associate and track the impact of any given issue using parent and child
 
 Using the **Related Records** tab, you can add a **Parent security incident** issue to any Security Incident Response form. This feature automatically makes the incident a child that appears in the **Related Lists - Child Security Incidents** tab of the parent issue.
 
-**Note:** You cannot make an existing parent security incident its own child by using the same number for both incidents.
+**Note:**
+
+-   You can't make an existing parent security incident its own child by using the same number for both incidents.
 
 \[Omitted image "SI\_Parent2Child.png"\] Alt text: Adding a Parent security incident
 

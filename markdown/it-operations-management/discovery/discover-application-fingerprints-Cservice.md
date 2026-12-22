@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Discovery, Admin, Workspace]
 breadcrumb: [Discover applications based on fingerprints, Running discoveries in your network, Using Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discover applications using application fingerprints or ITOM Content Service
@@ -34,15 +36,15 @@ Review application suggestions based on application fingerprints or ITOM Content
 
 2.  Select an application suggestion to add to discovery based on either application fingerprints or ITOM Content Service.
 
-<table id="choicetable_r5b_jxr_21c"><thead><tr><th align="left" id="d568072e187">
+<table id="choicetable_r5b_jxr_21c"><thead><tr><th align="left" id="d586864e189">
 
 Suggestion source
 
-</th><th align="left" id="d568072e190">
+</th><th align="left" id="d586864e192">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d568072e196">
+</th></tr></thead><tbody><tr><td id="d586864e198">
 
 **Application fingerprints**
 
@@ -59,7 +61,7 @@ For information about the form fields, see [Application fingerprint suggestion f
     -   If you want to add it, select **Add to discovery**.
 
 
-</td></tr><tr><td id="d568072e249">
+</td></tr><tr><td id="d586864e251">
 
 **ITOM Content Service**
 

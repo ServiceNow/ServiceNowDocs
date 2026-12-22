@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Integration with Virtual Conferencing, Integrating Field Service Management with other applications, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Field Service Management Virtual Conferencing Integration
@@ -28,15 +30,15 @@ This task provides general steps to set up the Field Service Management Virtual 
 
 1.  Configure the conference call bridge.
 
-<table id="choicetable_jgg_bsy_t4b"><thead><tr><th align="left" id="d54876e91">
+<table id="choicetable_jgg_bsy_t4b"><thead><tr><th align="left" id="d56152e93">
 
 To
 
-</th><th align="left" id="d54876e94">
+</th><th align="left" id="d56152e96">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d54876e100">
+</th></tr></thead><tbody><tr><td id="d56152e102">
 
 **Set up the Zoom meeting**
 
@@ -54,7 +56,7 @@ The conference call details of the Zoom meetings are stored in the Notify Confer
 
 For more information, see [Configure a provider in Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configure-providers-for-provider-selectors.md).
 
-</td></tr><tr><td id="d54876e170">
+</td></tr><tr><td id="d56152e172">
 
 **Set up the Microsoft Teams meeting**
 

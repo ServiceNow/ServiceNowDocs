@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [edit break, delete break, contextual side panel, CSP, Manager Workforce]
 breadcrumb: [Using the team calendar, Managing agents and tasks from Workforce, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Edit or delete a break from the CSP in Workforce
@@ -33,15 +35,15 @@ Role required: wm\_manager.
 
 5.  Choose from the following.
 
-<table><thead><tr><th align="left" id="d49568e115">
+<table><thead><tr><th align="left" id="d50425e117">
 
 Option
 
-</th><th align="left" id="d49568e118">
+</th><th align="left" id="d50425e120">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d49568e124">
+</th></tr></thead><tbody><tr><td id="d50425e126">
 
 **__Edit break__**
 
@@ -52,7 +54,7 @@ Change the details of the break.1.  Select **Edit Event**.
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d49568e151">
+</td></tr><tr><td id="d50425e153">
 
 **__Delete break__**
 

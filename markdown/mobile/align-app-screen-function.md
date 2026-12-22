@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/mobile/align-app-screen-functio
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Offline mode setup options, Offline mode, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Set up and align the app, screen, and function hierarchy for offline mode
@@ -30,6 +32,27 @@ ServiceNow mobile apps are structured at three levels: the app type, its screens
 
 
 Together, these elements create a complete and tailored mobile experience for every user role, both online and offline. You can enable or disable offline mode at the application, screen and function configuration level, determining what users can work on without network connectivity.
+
+**Note:** Each screen and action \(button\) must be turned on for offline use individually. Nothing is available offline by default. Offline availability doesn't pass from one item to another.
+
+## Offline availability at screen level
+
+-   **Screens inside a screen**
+
+    Offline availability isn't inherited by child screens. If a parent screen is available offline but a child screen isn't, offline users see the parent screen without the child screen.
+
+-   **Actions on a screen**
+
+    If a screen is available offline but one of its actions is not, users offline see the screen but can't use that action.
+
+-   **Example**
+
+    A record screen contains child screens, such as details and activity stream, and actions, such as update and approve. Turning on offline availability for the Record screen alone makes only that screen available offline. To make the details and activity stream appear offline, turn on offline availability for each one. To make update and approve usable offline, turn it on for each action as well.
+
+-   **General guideline**
+
+    After you make a screen available offline, review its child screens and actions. Turn on offline availability for each item that users need without a connection.
+
 
 -   **[ServiceNow mobile applications for offline mode](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/apps-offline.md)**  
 Consider which native applications are available in offline mode. The available apps are Mobile Agent app, Now Mobile app or a custom branded app created through the Mobile Publishing plugin.

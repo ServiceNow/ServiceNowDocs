@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-10-16"
 reading_time_minutes: 1
-breadcrumb: [ServiceNow AI Platform user interface release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform user interface release notes, Product release notes]
 ---
 
 # Next Experience release notes
@@ -44,7 +44,7 @@ The September release gives you a clearer introduction to AI on the platform wit
 
 ### What's changed
 
--   **[Now Assist &gt; ServiceNow Otto® announcement](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/sn-ai-implementation-landing.md)**
+-   **Now Assist &gt; ServiceNow Otto® announcement**
 
     ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
 

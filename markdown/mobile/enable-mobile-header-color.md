@@ -9,6 +9,8 @@ last_updated: "2026-11-13"
 reading_time_minutes: 2
 keywords: [mobile header color, EnableMobileHeaderColor, mobile property, header]
 breadcrumb: [Mobile properties, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Enable mobile header color

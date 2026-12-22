@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-08-21"
 reading_time_minutes: 2
-breadcrumb: [Ideal path for a playbook, Creating and managing Playbooks, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Ideal path for a playbook, Design playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure the ideal path for a playbook
@@ -23,6 +25,8 @@ The playbook must contain at least one decision activity before you can configur
 For more information about ideal path, see [Ideal path for a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/ideal-path-for-playbook.md).
 
 Role required: admin, playbook.admin, pd\_author, or playbook.write.
+
+\[Omitted video\] Description: Configure and visualize the ideal path of a playbook.
 
 ## Procedure
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Using GRC: Metrics to provide data, GRC: Metrics in Integrated Risk Management, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Provide responses for multiple metrics
@@ -53,15 +55,15 @@ As a data owner, you have to provide data or responses for multiple metric data 
 
 8.  To provide any evidence for the data that you’ve entered, select the **Attachments and links** tab on the Contextual side panel and add the links and attachments as required.
 
-<table id="choicetable_erk_rkh_pdc"><thead><tr><th align="left" id="d38035e196">
+<table id="choicetable_erk_rkh_pdc"><thead><tr><th align="left" id="d38014e198">
 
 Operating system
 
-</th><th align="left" id="d38035e199">
+</th><th align="left" id="d38014e201">
 
 Keys
 
-</th></tr></thead><tbody><tr><td id="d38035e205">
+</th></tr></thead><tbody><tr><td id="d38014e207">
 
 **After selecting the cell, press the Control key and then and then the I key to open the side panel.
 
@@ -75,7 +77,7 @@ After selecting the cell, press the Command key and then the I key to open the s
 
  Press the Escape key to close the side panel.
 
-</td></tr><tr><td id="d38035e226">
+</td></tr><tr><td id="d38014e228">
 
 **If you’re a Windows user**
 
@@ -90,15 +92,15 @@ After selecting the cell, press the Command key and then the I key to open the s
 
 10. Select the check boxes that you want and then select **Submit**.
 
-<table id="choicetable_swd_hjh_pdc"><thead><tr><th align="left" id="d38035e265">
+<table id="choicetable_swd_hjh_pdc"><thead><tr><th align="left" id="d38014e267">
 
 Operating system
 
-</th><th align="left" id="d38035e268">
+</th><th align="left" id="d38014e270">
 
 Keys
 
-</th></tr></thead><tbody><tr><td id="d38035e274">
+</th></tr></thead><tbody><tr><td id="d38014e276">
 
 **If you’re a macOS user**
 
@@ -108,7 +110,7 @@ Press the Tab key to get the focus on to the select all check box. Press the Ent
 
  If you don’t want to use the select all check box, press the Tab key again to get focus on to the table body. After getting focus on to the body, you can use the arrow keys to navigate between the cells. Press enter to select each check box.
 
-</td></tr><tr><td id="d38035e292">
+</td></tr><tr><td id="d38014e294">
 
 **If you’re a Windows user**
 

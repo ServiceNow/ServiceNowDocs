@@ -75,3 +75,5 @@ A widget is a leaf. A widget in a region holds no children. An element inside on
 
 All of this UI is built with Lit and styled with Tailwind and DaisyUI, applied automatically through adopted stylesheets, so you don't import styles manually. Every page and widget renders on both the server, for first paint, and the client, during hydration and on later re-renders. `render()` must be pure: same input, same output, every time. For what drives that server and client split, see [Lux architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/lux-architecture.md).
 
+**Parent Topic:**[Lux architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/lux-architecture.md)
+

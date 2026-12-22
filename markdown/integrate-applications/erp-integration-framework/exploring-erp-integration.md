@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 5
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, benefit, feature]
 breadcrumb: [Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Exploring Zero Copy Connector for ERP

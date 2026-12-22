@@ -9,6 +9,8 @@ last_updated: "2026-09-17"
 reading_time_minutes: 2
 keywords: [AI metadata enrichment, Otto, Data Catalog, bulk enrichment, data steward]
 breadcrumb: [Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Metadata enrichment with ServiceNow Otto

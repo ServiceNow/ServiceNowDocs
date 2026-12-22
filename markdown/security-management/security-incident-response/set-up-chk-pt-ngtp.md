@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [Check Point NGTP, configuration, security incident response]
 breadcrumb: [Check Point NGTP setup, Check Point Next Generation Threat Prevention integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up the Check Point NGTP integration
@@ -28,7 +33,7 @@ Role required: admin
 
     **Note:** The images in this topic are privileged and proprietary and are used with permission from Check Point Software Technologies, Ltd.
 
-    1.  Login to **Smart Console**.
+    1.  Log in to **Smart Console**.
 
     2.  Navigate to **Security Policies** &gt; **Threat Prevention** &gt; **Policy**.
 
@@ -56,7 +61,7 @@ Role required: admin
 
     **Note:** For URL blocking on Check Point NGTP, there are certain settings that needs to be ensured. HTTPS internet traffic uses the SSL \(Secure Sockets Layer\) protocol and is encrypted to give data privacy. However, HTTPS can hide malicious traffic which should have been blocked. For Check Point Gateway to get the visibility into HTTPS traffic, either route the traffic via HTTP Proxy or setup HTTPS Inspection\(recommended\). This section details the steps to follow to setup HTTP Proxy on Check Point Gateway.
 
-    1.  Login to **Smart Console**.
+    1.  Log in to **Smart Console**.
 
     2.  Navigate to **Servers and Gateways**, and double-click on the applicable server.
 
@@ -74,7 +79,7 @@ Role required: admin
 
     When most of the traffic is over SSL, it is recommended to use HTTPS Inspection Blade. This makes the traffic transparent to GW. Enable HTTPS Inspection on Check Point Gateway, as follows.
 
-    1.  Login to **Smart Console**.
+    1.  Log in to **Smart Console**.
 
     2.  Navigate to **Servers and Gateways**, and double-click on the applicable server.
 

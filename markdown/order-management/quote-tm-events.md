@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-05-07"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Quote Experience, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Transaction events
@@ -36,11 +38,15 @@ Transaction-level system events:
 
 -   **Upsert Lines**
 
-    Manages the creation and update of transaction lines after the user browses the catalog to add new lines or reconfigures an existing line. Upsert Lines runs automatically after the user finishes selecting products from the catalog, configuring products, or reconfiguring a line. Although it works on lines, it operates at the transaction level on all lines. When pricing is enabled, this event ships with the **Reprice** action attached so that adding or reconfiguring a product automatically reprices the quote. For more information about UI effects, see [Quote transaction layouts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-tm-layouts.md).
+    Manages the creation and update of transaction lines after the user browses the catalog to add new lines or reconfigures an existing line. Upsert Lines runs automatically after the user finishes selecting products from the catalog, configuring products, or reconfiguring a line. When pricing is enabled, this event ships with the **Reprice** action attached so that adding or reconfiguring a product automatically reprices the quote..
 
 -   **Delete Transaction**
 
     Triggered to delete an existing transaction.
+
+-   **Version Transaction**
+
+    Creates a versioned copy of the transaction, maintaining lineage in the Version Path, Version Parent, and Version Number fields.
 
 
 Transaction line-level system events are represented as buttons on the quote lines grid:

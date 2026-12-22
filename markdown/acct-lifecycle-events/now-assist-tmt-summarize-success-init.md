@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Add a success initiative, Create a success blueprint manually, Create a success blueprint, Manage engagements, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Summarize a success initiative using ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\)

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring denormalized tables in Field Service Management
@@ -48,11 +50,11 @@ Never change any of the data directly in a denormalized table. This can cause Fi
 
 There are three system properties that control table denormalization for Field Service Management. For more information, see the properties listed below on [Properties installed with Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/r_PropInstallWFieldServMgmnt.md).
 
-Denormalized tables are enabled by default. You must disable the property sn\_fsm.wm\_weekly\_resource\_span to turn off denormalized tables.
+Denormalized tables are enabled by default. You must disable the property sn\_fsm.use\_wm\_weekly\_resource\_span to turn off denormalized tables.
 
 **Warning:** Only system administrators should change these values.
 
--   sn\_fsm.wm\_weekly\_resource\_span
--   sn\_fsm.wm\_weekly\_resource\_span.number\_of\_ weeks\_in\_past
--   sn\_fsm.wm\_weekly\_resource\_span.number\_of\_weeks\_in future
+-   sn\_fsm.use\_wm\_weekly\_resource\_span
+-   sn\_fsm.wm\_weekly\_resource\_span.number\_of\_weeks\_in\_past
+-   sn\_fsm.wm\_weekly\_resource\_span.number\_of\_weeks\_in\_future
 

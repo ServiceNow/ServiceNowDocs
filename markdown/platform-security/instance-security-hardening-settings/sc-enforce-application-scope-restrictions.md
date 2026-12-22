@@ -1,5 +1,5 @@
 ---
-title: Enforce application scope restrictions \[New in Security Center 1.3 and removed in 1.5\]
+title: Enforce application scope restrictions
 description: Use the glide.record.legacy\_cross\_scope\_access\_policy\_in\_script property to control the permissions of scoped apps.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-application-scope-restrictions.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Enforce application scope restrictions \[New in Security Center 1.3 and removed in 1.5\]
+# Enforce application scope restrictions
 
 Use the **glide.record.legacy\_cross\_scope\_access\_policy\_in\_script** property to control the permissions of scoped apps.
 

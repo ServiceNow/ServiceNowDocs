@@ -157,3 +157,5 @@ If a value must stay fixed for every deployment of the app, configure it at the 
 
 The `examples/custom-font-theme` app demonstrates a font supplied by the theme.
 
+**Parent Topic:**[Theming with Lux](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/theming.md)
+

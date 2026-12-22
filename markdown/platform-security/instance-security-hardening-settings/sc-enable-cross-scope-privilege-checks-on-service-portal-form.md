@@ -1,5 +1,5 @@
 ---
-title: Enable Cross Scope Privilege Checks on Service Portal Form \[New in Security Center 7.0\]
+title: Enable Cross Scope Privilege Checks on Service Portal Form
 description: Use a system property to enforce cross scope privilege checks on the Service Portal form widget and prevent unauthorized retrieval of forms and table data between scopes.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enable-cross-scope-privilege-checks-on-service-portal-form.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Enable Cross Scope Privilege Checks on Service Portal Form \[New in Security Center 7.0\]
+# Enable Cross Scope Privilege Checks on Service Portal Form
 
 Use a system property to enforce cross scope privilege checks on the Service Portal form widget and prevent unauthorized retrieval of forms and table data between scopes.
 

@@ -7,10 +7,12 @@ release: brazil
 product: Discovery
 classification: discovery
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 keywords: [Agent Client Collector, Kubernetes, Visibility, advanced configuration, settings, Cloud Native Operations for Visibility, CNO for Visibility]
 breadcrumb: [Reference, Kubernetes discovery using Kubernetes Visibility Agent, Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install Kubernetes Visibility Agent \(KVA\) using the Terraform Helm provider

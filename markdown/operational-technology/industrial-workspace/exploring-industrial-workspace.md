@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Industrial Workspace, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Exploring the Industrial Workspace
@@ -95,7 +97,7 @@ The Dashboard Library in the Industrial Workspace contains the Operational Techn
 -   **[Operational Technology Progress Scorecard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/ot-progress-scorecard.md)**  
 The Operational Technology \(OT\) Progress Scorecard lets you compare device and vulnerable item data between your sites.
 -   **[Operational Technology Unified Map experience in the Industrial Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/unified-maps-experience-iw.md)**  
-The Operational Technology \(OT\) Unified Map available in the Industrial Workspace provides a unified experience to view the relationships between devices and other configuration items \(CIs\), and view related items, like OT incidents and change requests.
+The Operational Technology \(OT\) Unified Map available in the Industrial Workspace shows the relationships between devices and other configuration items \(CIs\) and related items, like OT incidents and change requests.
 -   **[Operational Technology Hardware Vulnerability Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/understanding-hwd-vuln-assessment.md)**  
 The Operational Technology \(OT\) Hardware Vulnerability Assessment \(HVA\) application enables you to assess the firmware vulnerabilities of the OT devices in inventory and create vulnerable items \(VIT\) against the impacted OT devices.
 -   **[Operational Technology Network Map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/utilizing-ot-network-map.md)**  

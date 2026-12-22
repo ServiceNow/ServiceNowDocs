@@ -1,6 +1,6 @@
 ---
 title: ServiceNow Quote Experience
-description: The ServiceNow Quote Experience is a single, modern quoting solution that supports both simple and complex quoting needs. It provides a configurable workspace for managing quotes, including products, pricing, approvals, and lifecycle progression.
+description: The ServiceNow Quote Experience is a single quoting solution that supports both simple and complex quoting needs. It provides a configurable workspace for managing quotes, including products, pricing, approvals, and lifecycle progression.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/quoting-experiences-overview.html
 release: brazil
@@ -8,17 +8,19 @@ topic_type: concept
 last_updated: "2026-05-05"
 reading_time_minutes: 1
 breadcrumb: [Configure, price, quote, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Quote Experience
 
-The ServiceNow Quote Experience is a single, modern quoting solution that supports both simple and complex quoting needs. It provides a configurable workspace for managing quotes, including products, pricing, approvals, and lifecycle progression.
+The ServiceNow Quote Experience is a single quoting solution that supports both simple and complex quoting needs. It provides a configurable workspace for managing quotes, including products, pricing, approvals, and lifecycle progression.
 
 ## Key capabilities
 
 -   Create and manage quotes directly from your CRM opportunity workflow.
 -   Add products using the product configurator.
--   Execute defined price strategies to generate accurate and competitive prices.
+-   Execute defined price strategies to generate prices.
 -   Apply flexible pricing, including discounts, markups, and overrides.
 -   Route quotes through configurable approval workflows.
 -   Track the quote lifecycle from creation through completion.
@@ -26,7 +28,7 @@ The ServiceNow Quote Experience is a single, modern quoting solution that suppor
 
 ## Catalog and Configuration experience
 
-The product catalog and product configurator lets users select and configure products directly within the Quote Experience. It supports complex product structures, dependencies, and pricing inputs while remaining embedded in the quoting workflow.
+The product catalog and product configurator let users select and configure products directly within the Quote Experience. It supports complex product structures, dependencies, and pricing inputs while remaining embedded in the quoting workflow.
 
 ## Quote Pricing
 
@@ -44,7 +46,7 @@ The ServiceNow Quote Experience is modular and can be embedded into your existin
 
 ServiceNow CPQ supports a range of deployment models and regulatory requirements:
 
--   Deploy cloud-first implementations for modern, composable quoting experiences.
+-   Deploy cloud-first implementations for composable quoting experiences.
 -   Support tailored implementations for on-premises or federally regulated environments.
 -   Configure the solution to align with organizational controls, compliance requirements, and integration constraints.
 

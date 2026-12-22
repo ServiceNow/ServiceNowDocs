@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Opportunity Management, Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM conversational query
@@ -17,7 +19,8 @@ CRM conversational query is an AI agent in ServiceNow Otto that retrieves, updat
 You can access the agent in the following ways:
 
 -   ServiceNow Otto panel: from the CRM home page.
--   Model Context Protocol \(MCP\) client \(for example, Claude\): through the Sales CRM MCP server. This server is preconfigured and appears as **Sales CRM** in MCP Server Console. It's installed automatically with the Sales Common plugin when you install a Sales CRM application, such as Opportunity Management or Lead Management. You don't have to create a server or add tools. For information about connecting an MCP client to the server, see [Connecting to an MCP server from an MCP client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/connect-mcp-server-client.md). For information about connecting an MCP client to the Sales CRM MCP server, see .
+-   Model Context Protocol \(MCP\) client \(for example, Claude\): through the Sales CRM MCP server. This server is preconfigured and appears as **Sales CRM** in MCP Server Console. It's installed automatically with the Sales Common plugin when you install a Sales CRM application, such as Opportunity Management or Lead Management. You don't have to create a server or add tools. For information about connecting an MCP client to the server, see [Connecting to an MCP server from an MCP client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/connect-mcp-server-client.md). For information about connecting an MCP client to the Sales CRM MCP server, see [Connect a MCP client to the Sales CRM MCP server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/connect-mcp-client-to-sales-crm-mcp-server.md).
+-   For new installs, the AI skills are off by default. To turn on generative AI skills, use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md).
 
 The agent supports the following operations on opportunity records and related entities, including contacts, tasks, touchpoints, meetings, line items, and competitors:
 

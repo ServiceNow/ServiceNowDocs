@@ -10,6 +10,18 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 13
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Microsoft Dynamics 365 and Power Apps
@@ -279,15 +291,15 @@ If you’re using Software Asset Workspace, the option to create the Microsoft D
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d141493e1056">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d144153e1066">
 
 Interface
 
-</th><th align="left" id="d141493e1059">
+</th><th align="left" id="d144153e1069">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d141493e1065">
+</th></tr></thead><tbody><tr><td id="d144153e1075">
 
 **Core UI**
 
@@ -298,7 +310,7 @@ Action
 3.  Select **Microsoft Dynamics 365 and Power Apps Integration Profile**.
 
 
-</td></tr><tr><td id="d141493e1107">
+</td></tr><tr><td id="d144153e1117">
 
 **Software Asset Workspace**
 

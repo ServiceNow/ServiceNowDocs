@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create geographies, Territory Planning, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a composite geography
@@ -32,15 +34,15 @@ Composite Geography combines smaller geographies into a bigger, more impactful o
     -   Navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territory Planning Console**.
 2.  Do either of the following.
 
-<table id="choicetable_jbt_4fz_szb"><thead><tr><th align="left" id="d155275e104">
+<table id="choicetable_jbt_4fz_szb"><thead><tr><th align="left" id="d160642e106">
 
 To create composite geography
 
-</th><th align="left" id="d155275e107">
+</th><th align="left" id="d160642e109">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d155275e113">
+</th></tr></thead><tbody><tr><td id="d160642e115">
 
 **From Platform**
 
@@ -48,7 +50,7 @@ Do this
 
 In the Territory Geographies page, select **New**.
 
-</td></tr><tr><td id="d155275e125">
+</td></tr><tr><td id="d160642e127">
 
 **From Territory Planning console**
 

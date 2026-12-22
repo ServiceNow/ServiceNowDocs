@@ -71,7 +71,7 @@ Create a working page that renders at a URL in your app, optionally fetching dat
 
     -   Extend `AIUXElement`, not `LitElement` directly: it supplies Tailwind/DaisyUI styling, the `loaderData` accessor, and SSR safety.
     -   `@customElement(...)` registers the tag. Prefix it with your app name so it doesn't collide with another app's tags \(`my-app-risk-page`, not `risk-page`\).
-    -   `export default`: the build's page discovery looks for the default export. Any other component you define in the same directory should use a named export instead.
+    -   `export default`: the build page discovery looks for the default export. Any other component you define in the same directory should use a named export instead.
     -   `render()` must be pure and deterministic: it runs during server-side rendering and in the browser, so it can't touch `window`, `document`, or `localStorage`.
 3.  Fetch data with a loader.
 
@@ -131,7 +131,7 @@ Create a working page that renders at a URL in your app, optionally fetching dat
     pnpm build
     ```
 
-    The build walks `pages/` and writes a route manifest mapping each route pattern to its bundle and tag name. Your app's basename \(from `aiux.json`\) is prepended to every route to form the production URL: `/aiux/<basename><route>`. For a basename of `my-app`, `pages/risk/page.js` serves at `/aiux/my-app/risk`.
+    The build walks `pages/` and writes a route manifest mapping each route pattern to its bundle and tag name. Your app basename \(from `aiux.json`\) is prepended to every route to form the production URL: `/aiux/<basename><route>`. For a basename of `my-app`, `pages/risk/page.js` serves at `/aiux/my-app/risk`.
 
 6.  Link to the page.
 
@@ -160,12 +160,14 @@ Create a working page that renders at a URL in your app, optionally fetching dat
 ## Verify
 
 -   `pnpm build` succeeds.
--   Open the route in a browser \(or check the Network tab's response preview during SSR\) and confirm your rendered content and loader data appear.
+-   Open the route in a browser \(or check the Network tab response preview during SSR\) and confirm your rendered content and loader data appear.
 -   If the page uses `navigate()` or a sidebar link, select it and confirm client-side navigation works without a full page reload.
 
 ## What to do next
 
--   [Lux Page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/page-collections.md): serving different page implementations from the same route
+-   [Page collections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/page-collections.md): serving different page implementations from the same route
 -   [Layouts and editable regions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/layouts-and-editable-regions.md): wiring a page into the app's shell and navigation
 -   [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/data-and-apis.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/data-and-apis.md): the full loader contract and `ctx` shape
+
+**Parent Topic:**[Build with Lux](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/build-with-lux.md)
 

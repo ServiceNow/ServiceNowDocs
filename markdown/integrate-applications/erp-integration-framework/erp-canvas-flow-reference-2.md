@@ -7,10 +7,12 @@ release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-12-10"
 reading_time_minutes: 3
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, flow, reference]
 breadcrumb: [Troubleshooting, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Use ERP Data action details for flows
@@ -26,8 +28,6 @@ Available as part of Zero Copy Connector for ERP.
 -   **Role requirements**
 
     Workflow Studio roles are required to run actions in test mode. Having a delegated developer role and the erp\_admin role is not enough to test.
-
-    For example, you may need delegated\_developer, erp\_admin, flow\_designer, flow\_admin, and flow\_operator to test your model's inputs and outputs with the User ERP Data action.
 
     For more information, see [User access to Workflow Studio flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/user-access-flow-designer.md) and [Delegated development and deployment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_DelegatedDevelopment.md).
 
@@ -47,6 +47,8 @@ Provide a value for each input that your action requires. To add dynamic values,
     Data type: **Dynamic Choice**
 
     Whether to **Read** or **Update** the ERP system. The read or update entity must already be defined in Zero Copy Connector for ERP. For more information, see [Adding an entity to a Zero Copy Connector for ERP model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/add-an-entity-to-model.md).
+
+    The list includes every operation on the model, including operations that are restricted by roles or user groups. The roles and user groups are checked when the action runs, not when you select the operation. For more information, see [Operation-level security for models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erp-canvas-set-operation-level-security-on-a-model.md).
 
 -   **Required Fields**
 

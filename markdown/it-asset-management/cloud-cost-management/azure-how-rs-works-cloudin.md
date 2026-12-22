@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Rightsizing resources, Explore, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Rightsizing analysis for Microsoft Azure
@@ -26,7 +28,7 @@ Cloud Cost Management generates recommendations that appear in the Rightsizing r
 
 -   **Cloud provider-sourced recommendations:**
 
-    These recommendations are integrated from Azure Advisor service and are refreshed when the integration job completes.
+    These recommendations are integrated from Azure Advisor service and are refreshed after the billing download job completes.
 
 
 For details on how the values are generated, see the [Azure Advisor documentation](https://learn.microsoft.com/en-us/azure/advisor/advisor-overview).

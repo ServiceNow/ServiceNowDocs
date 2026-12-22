@@ -1,6 +1,6 @@
 ---
 title: Highlighted Value component setup
-description: The Highlighted Value component is a styled label with an optional icon.Define the highlighted text, background color, and the icon of the Highlighted Value component with these properties.The Highlighted Value component has no configurable actions \(events\).
+description: The component is a styled label with an optional icon.Define the highlighted text, background color, and the icon of the component with these properties.The component has no configurable actions \(events\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/highlighted-value-component-uib-setup.html
 release: brazil
@@ -8,34 +8,36 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Highlighted Value component setup
 
-The Highlighted Value component is a styled label with an optional icon.
+The  component is a styled label with an optional icon.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Highlighted Value component that differentiates it from other components in the content tree.
+1.  Define a label for your  component that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "highlighted-value-content-tree.png"\] Alt text: Image showing Highlighted Value content tree
+    \[Omitted image "image.highlighted-value-content-tree"\] Alt text: Image showing Highlighted Value content tree
 
-2.  Select the Highlighted Value component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Highlighted Value label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,12 +45,7 @@ Role required: admin or ui\_builder\_admin
 
 ## Highlighted Value component properties
 
-Define the highlighted text, background color, and the icon of the Highlighted Value component with these properties.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Define the highlighted text, background color, and the icon of the  component with these properties.
 
 <table id="table_pzs_wyg_14b"><thead><tr><th>
 
@@ -145,5 +142,5 @@ Optional icon to display in the highlighted value.
 </td></tr></tbody>
 </table>## Highlighted Value component events
 
-The Highlighted Value component has no configurable actions \(events\).
+The  component has no configurable actions \(events\).
 

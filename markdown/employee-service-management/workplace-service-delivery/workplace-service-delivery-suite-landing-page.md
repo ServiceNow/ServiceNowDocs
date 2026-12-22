@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [WSD, ServiceNow workplace, workspace, workspace service delivery, workspace management, WSD module, Workplace Services, Work Service Delivery, workplace application, workplace requests software, client workplace services, workplace management, wsd landing page, delivery suite]
 breadcrumb: [Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Workplace Service Delivery

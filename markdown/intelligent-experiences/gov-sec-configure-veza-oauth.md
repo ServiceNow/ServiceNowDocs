@@ -1,19 +1,21 @@
 ---
 title: Configure OAuth in Veza
-description: Create an OAuth 2.0 client and an OAuth 2.0 app in your Veza tenant so that Control Tower can authenticate to Veza using OAuth 2.0 instead of an API key.
+description: Create an OAuth 2.0 client and an OAuth 2.0 app in your Veza tenant so that Super Intelligence Control Tower can authenticate to Veza using OAuth 2.0 instead of an API key.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-sec-configure-veza-oauth.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-08"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure Veza access intelligence in the agent map, Configure, Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configure OAuth in Veza
 
-Create an OAuth 2.0 client and an OAuth 2.0 app in your Veza tenant so that Control Tower can authenticate to Veza using OAuth 2.0 instead of an API key.
+Create an OAuth 2.0 client and an OAuth 2.0 app in your Veza tenant so that Super Intelligence Control Tower can authenticate to Veza using OAuth 2.0 instead of an API key.
 
 ## Before you begin
 

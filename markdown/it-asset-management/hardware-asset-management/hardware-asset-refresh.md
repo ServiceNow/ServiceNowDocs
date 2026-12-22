@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 10
 breadcrumb: [Asset lifecycle and disposal, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request a Hardware Asset Refresh
@@ -166,15 +170,15 @@ After sourcing the new assets, the asset refresh is completed through the follow
 
 1.  Select the hardware asset refresh request.
 
-<table id="choicetable_upl_qst_ywb"><thead><tr><th align="left" id="d339831e562">
+<table id="choicetable_upl_qst_ywb"><thead><tr><th align="left" id="d347661e566">
 
 Interface
 
-</th><th align="left" id="d339831e565">
+</th><th align="left" id="d347661e569">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d339831e571">
+</th></tr></thead><tbody><tr><td id="d347661e575">
 
 **Core UI**
 
@@ -184,7 +188,7 @@ Action
 2.  Select the request number of the hardware asset refresh request that you want to fulfill.
 
 
-</td></tr><tr><td id="d339831e604">
+</td></tr><tr><td id="d347661e608">
 
 **Hardware Asset Workspace**
 

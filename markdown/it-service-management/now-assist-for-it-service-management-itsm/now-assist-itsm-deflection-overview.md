@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [deflection, Now Assist for ITSM, user context, sentiment analysis]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # In-form deflection in ServiceNow Otto for IT Service Management \(ITSM\)

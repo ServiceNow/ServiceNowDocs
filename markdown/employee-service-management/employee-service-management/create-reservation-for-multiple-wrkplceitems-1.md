@@ -6,6 +6,8 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create reservation for multiple workplace items
@@ -28,15 +30,15 @@ Before booking a room or desk, check the availability of the selected item using
 
 1.  Navigate to the Make a Reservation page from any of the following starting points.
 
-<table><thead><tr><th align="left" id="d358168e62">
+<table><thead><tr><th align="left" id="d364864e64">
 
 Location
 
-</th><th align="left" id="d358168e65">
+</th><th align="left" id="d364864e67">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d358168e71">
+</th></tr></thead><tbody><tr><td id="d364864e73">
 
 **From application navigator**
 
@@ -44,7 +46,7 @@ Steps
 
 Navigate to **Workplace Reservation Management** &gt; **Portal** &gt; **New Reservation**.
 
-</td></tr><tr><td id="d358168e92">
+</td></tr><tr><td id="d364864e94">
 
 **From Employee Center Portal**
 
@@ -56,7 +58,7 @@ Navigate to **Workplace Reservation Management** &gt; **Portal** &gt; **New Rese
 
 Make a reservation portal page opens for you to make workplace reservations.
 
-</td></tr><tr><td id="d358168e139">
+</td></tr><tr><td id="d364864e141">
 
 **From Workplace Service Portal**
 
@@ -90,7 +92,7 @@ Make a reservation portal page opens for you to make workplace reservations.
 
     **Note:** While browsing near a person, if there are any private spaces, then they are not displayed in the search result.
 
-    **Note:** You can switch between **Card view** tab and **Schedule view** tab to review the availability of workplace items. If your organization uses indoor map providers like Indoor Mapping or Mappedin, use the **Map view** to provide interactive locations and wayfinding to workplaces. Indoor Mapping is inbuilt map provider with WSD while Mappedin is a third-party map provider that is integrated with WSD. DXF maps are not supported.
+    **Note:** You can switch between **Card view** tab and **Schedule view** tab to review the availability of workplace items. If your organization uses Indoor Mapping, use the **Map view** to provide interactive locations and wayfinding to workplaces. Indoor Mapping is inbuilt map provider with WSD. DXF maps are not supported.
 
 4.  Sort the workplace items in alphabetical order or by using a filter with the **Show filter** option.
 

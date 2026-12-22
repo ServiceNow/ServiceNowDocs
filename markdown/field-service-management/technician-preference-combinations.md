@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-11-02"
 reading_time_minutes: 1
 breadcrumb: [Schedule Optimization components, Reference, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Technician preference combinations

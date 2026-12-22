@@ -9,6 +9,8 @@ last_updated: "2026-09-29"
 reading_time_minutes: 2
 keywords: [drilldown, drill down]
 breadcrumb: [Chart interactions in a data visualization, Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure visualization interactions

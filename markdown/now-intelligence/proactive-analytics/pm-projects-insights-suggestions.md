@@ -9,7 +9,12 @@ classification: proactive-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [Process Mining projects, proactive analytics suggestions, Process Mining suggestions, Process Mining project creation, suggestion cards, insights panel]
 breadcrumb: [Insights on dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Creating Process Mining projects from Proactive Analytics suggestions

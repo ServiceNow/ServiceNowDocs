@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 3
 keywords: [bulk deploy acc configuration manager, microsoft configuration manager acc, mcm agent deployment, deploy acc multiple windows devices, sccm acc deployment]
 breadcrumb: [Deploying DEX to employees, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Bulk deploy Agent Client Collector on Windows using Microsoft Configuration Manager
@@ -39,7 +41,7 @@ Your organization might have a different method to accomplish this task.
 
     2.  Download the MSI installer.
 
-    3.  Copy the command from the **Single-line installer commands** section, under **Commands without MID**.
+    3.  Copy the command from the **Single-line Installer Commands** section, under **Commands without MID**.
 
     4.  Create an installable package from your updated `acc.yml` file.
 

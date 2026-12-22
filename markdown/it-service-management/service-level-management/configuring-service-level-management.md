@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring Service Level Management
@@ -17,7 +19,7 @@ breadcrumb: [Service Level Management, IT Service Management]
 You can configure various aspects of Service Level Management based on the specific requirements of your organization.
 
 -   **[Service Level Management plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/sla-plugins.md)**  
-You can activate one or more of the Service Level Management plugins if they are not already active. Some plugins include demo data.
+You can activate one or more of the Service Level Management plugins if they aren't already active. Some plugins include demo data.
 -   **[Configure Service Level Agreement \(SLA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/c_ConfigureSLAs.md)**  
 Configure SLAs to define a time limit for a task to reach a required condition. This helps ensure incidents are closed or resolved within the timeframe expected by customers.
 -   **[Configure SLA retroactive start and pause](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/t_UseSLARetroactiveStartAndPause.md)**  

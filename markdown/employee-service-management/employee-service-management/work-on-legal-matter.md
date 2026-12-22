@@ -37,15 +37,15 @@ As a collaborator added to a legal matter, you can access and work on the legal 
 
 3.  In the **Lists** tab, open a legal matter by selecting an option under **Matters**.
 
-<table id="choicetable_qbl_2bj_gtb"><thead><tr><th align="left" id="d325493e128">
+<table id="choicetable_qbl_2bj_gtb"><thead><tr><th align="left" id="d331828e128">
 
 Option
 
-</th><th align="left" id="d325493e131">
+</th><th align="left" id="d331828e131">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d325493e137">
+</th></tr></thead><tbody><tr><td id="d331828e137">
 
 **As an assignee**
 
@@ -57,7 +57,7 @@ Steps
 
 The state of the legal matter updates to Work in Progress.
 
-</td></tr><tr><td id="d325493e166">
+</td></tr><tr><td id="d331828e166">
 
 **As a collaborator**
 

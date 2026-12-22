@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Working with Space Optimization, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Send a scenario for approval
@@ -47,15 +49,15 @@ After you publish a scenario, send the scenario for approval. The scenario will 
 
     Follow any one of the following paths.
 
-<table id="choicetable_vtv_5nj_3vb"><thead><tr><th align="left" id="d394081e161">
+<table id="choicetable_vtv_5nj_3vb"><thead><tr><th align="left" id="d401528e163">
 
 Path
 
-</th><th align="left" id="d394081e164">
+</th><th align="left" id="d401528e166">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d394081e170">
+</th></tr></thead><tbody><tr><td id="d401528e172">
 
 **From the Scenarios list section**
 
@@ -69,7 +71,7 @@ A list of all the scenarios created in the application are displayed.
 
 You can use the search and filter options on the list.
 
-</td></tr><tr><td id="d394081e195">
+</td></tr><tr><td id="d401528e197">
 
 **From the Buildings list section**
 

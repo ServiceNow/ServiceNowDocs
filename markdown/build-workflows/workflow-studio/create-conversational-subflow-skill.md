@@ -11,6 +11,8 @@ last_updated: "2025-07-04"
 reading_time_minutes: 1
 keywords: [create skill, create conversational skill]
 breadcrumb: [Build subflows, Flows, subflows, and actions, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create conversational subflow skill

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Download and install, Setting up Desktop Assistant, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Download the Desktop Assistant installer on macOS devices
@@ -24,10 +26,10 @@ Role required: sn\_dex\_desktop.admin
 
 1.  Navigate to **All** &gt; **Desktop Assistant** &gt; **Deployment** &gt; **Installer and Uninstaller**.
 
-2.  In the macOS Download section of the Desktop Assistant Downloads page, select the download icon \(\[Omitted image "icon-download-blue.png"\] Alt text:\) for the installer you want to download.
+2.  In the macOS Download section of the Desktop Assistant Installer and Uninstaller page, select the download icon \(\[Omitted image "icon-download-blue.png"\] Alt text:\) for the installer you want to download.
 
     -   For macOS devices with Intel chips: Select the **Intel \[x64 arch\]** installer.
-    -   For macOS devices with Apple Silicon chips: Select the **Apple Silicon \[x64 arch\]** installer.
+    -   For macOS devices with Apple Silicon chips: Select the **Apple Silicon \[arm64 arch\]** installer.
     -   For macOS devices with either Intel or Apple Silicon chips: Select the **Universal Build** installer.
     The installer is downloaded to your computer.
 

@@ -9,7 +9,9 @@ classification: service-reliability-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Working with incidents in SRM, Working with SRM reliability tasks, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Working with incidents in SRM, Working with SRM reliability activity, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Reopen an SRM incident
@@ -28,7 +30,7 @@ Role required: srm\_manager, srm\_responder, or srm\_admin
 
     **Note:** If you use other Service Operations Workspace \(SOW\) applications, you may see the SOW Home page instead of the SRM Home page. The SOW Home page includes SRM alerts and incidents in its metrics.
 
-2.  From the primary navigation, select **Reliability tasks** \(\[Omitted image "icon-sr-reliability-tasks.png"\] Alt text: Reliability tasks icon\).
+2.  From the primary navigation, select **Reliability activity** \(\[Omitted image "icon-sr-reliability-tasks.png"\] Alt text: Reliability activity icon\).
 
 3.  Find and open the incident you want to reopen.
 
@@ -36,15 +38,15 @@ Role required: srm\_manager, srm\_responder, or srm\_admin
 
 4.  You have two options.
 
-<table id="choicetable_llb_1fq_vyb"><thead><tr><th align="left" id="d380109e106">
+<table id="choicetable_llb_1fq_vyb"><thead><tr><th align="left" id="d390730e108">
 
 Option
 
-</th><th align="left" id="d380109e109">
+</th><th align="left" id="d390730e111">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d380109e115">
+</th></tr></thead><tbody><tr><td id="d390730e117">
 
 **In the incident list view**
 
@@ -54,7 +56,7 @@ Steps
 2.  Select **OK**.
  **Tip:** If you have the srm\_admin role, you can update multiple incidents at once. First, select the relevant incidents and select **Edit**. Then use the **State** drop-down to choose the appropriate value and select **Update**.
 
-</td></tr><tr><td id="d380109e151">
+</td></tr><tr><td id="d390730e153">
 
 **In the incident form**
 

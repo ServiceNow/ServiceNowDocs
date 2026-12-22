@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Monitoring assessment data using Operational Sustainability Management dashboards, Configure, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Edit Operational Sustainability Management dashboard details
@@ -28,15 +30,15 @@ Role required: sn\_esg.data\_owner, sn\_esg.metrics\_manager
 
 4.  Edit the fields as necessary.
 
-<table id="choicetable_inw_zcy_5gc"><thead><tr><th align="left" id="d36012e105">
+<table id="choicetable_inw_zcy_5gc"><thead><tr><th align="left" id="d36577e107">
 
 Field
 
-</th><th align="left" id="d36012e108">
+</th><th align="left" id="d36577e110">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d36012e114">
+</th></tr></thead><tbody><tr><td id="d36577e116">
 
 **Name**
 
@@ -44,7 +46,7 @@ Description
 
 Edit the name of the dashboard.
 
-</td></tr><tr><td id="d36012e123">
+</td></tr><tr><td id="d36577e125">
 
 **Description**
 
@@ -52,7 +54,7 @@ Edit the name of the dashboard.
 
 Fill in the description to provide further context about the purpose of the dashboard.
 
-</td></tr><tr><td id="d36012e132">
+</td></tr><tr><td id="d36577e134">
 
 **Mark as certified**
 
@@ -62,7 +64,7 @@ Mark the dashboard as certified to inform the user that the dashboard is for use
 
  **Note:** You must have an admin role to mark a dashboard as certified. For more information, see [Certify a Platform Analytics dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/certify-db-ac.md).
 
-</td></tr><tr><td id="d36012e151">
+</td></tr><tr><td id="d36577e153">
 
 **Dashboard visibility**
 
@@ -70,7 +72,7 @@ Mark the dashboard as certified to inform the user that the dashboard is for use
 
 View, add, or remove workspaces in which the dashboard can be viewed.**Note:** If you have the admin role, you can change the workspaces for any dashboard. Other users can change workspaces only for dashboards they create. For more information, see [Edit Operational Sustainability Management dashboards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/edit-esg-dashboards.md).
 
-</td></tr><tr><td id="d36012e170">
+</td></tr><tr><td id="d36577e172">
 
 **Create new category**
 
@@ -78,7 +80,7 @@ View, add, or remove workspaces in which the dashboard can be viewed.**Note:** I
 
 Specify one or more dashboard categories.**Note:** For more information, see [Platform Analytics experience dashboard categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/db-categories.md).
 
-</td></tr><tr><td id="d36012e185">
+</td></tr><tr><td id="d36577e187">
 
 **Requested by**
 
@@ -86,7 +88,7 @@ Specify one or more dashboard categories.**Note:** For more information, see [Pl
 
 Specify who requested the dashboard.**Note:** This user is considered a responsible user. The data visualization is shared with them, with editing permissions.
 
-</td></tr><tr><td id="d36012e196">
+</td></tr><tr><td id="d36577e198">
 
 **Owner**
 
@@ -94,7 +96,7 @@ Specify who requested the dashboard.**Note:** This user is considered a responsi
 
 Specify the owner of the dashboard.**Note:** By default, the owner is the creator of the dashboard, but the creator or owner can assign ownership to another user.
 
-</td></tr><tr><td id="d36012e207">
+</td></tr><tr><td id="d36577e209">
 
 **Owner Group**
 
@@ -102,7 +104,7 @@ Specify the owner of the dashboard.**Note:** By default, the owner is the creato
 
 Specify an owner group.**Note:** The owner of a dashboard can be an entire group rather than a single person.
 
-</td></tr><tr><td id="d36012e218">
+</td></tr><tr><td id="d36577e220">
 
 **Created by**
 
@@ -110,7 +112,7 @@ Specify an owner group.**Note:** The owner of a dashboard can be an entire group
 
 See who created the dashboard.
 
-</td></tr><tr><td id="d36012e227">
+</td></tr><tr><td id="d36577e229">
 
 **Last updated by**
 
@@ -118,7 +120,7 @@ See who created the dashboard.
 
 See who updated the dashboard along with the date and time details.
 
-</td></tr><tr><td id="d36012e237">
+</td></tr><tr><td id="d36577e239">
 
 **Shared with**
 

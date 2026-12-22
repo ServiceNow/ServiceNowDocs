@@ -1,6 +1,6 @@
 ---
 title: Create check parameters for a check
-description: Create a check parameter to add a configurable input that customizes how an Agent Client Collector check runs, without changing the underlying script or command.
+description: Create a check parameter to add a configurable input that customizes how an Agent Client Collector check runs, without changing the underlying script or command. Configure and test advance check parameters
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/agent-client-collector/create-check-parameters-for-a-check.html
 release: brazil
@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-28"
 reading_time_minutes: 2
 breadcrumb: [Collect data from your system devices, ACC deployment - shared between servers and endpoints, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create check parameters for a check
@@ -40,6 +42,8 @@ A check parameter contains:
 3.  Scroll to the bottom of the page and select the **Check Parameter Definitions** tab.
 
 4.  Select **New**.
+
+    The **New** button is displayed only when the scope is set to Agent Client Collector.
 
     The **Check Parameter Definition New Record** page appears.
 
@@ -74,7 +78,7 @@ A check parameter contains:
     ```
 
     -   `.labels.params_<parameter_name>` refers to the value configured for that parameter.
-    -   `{{if ...}} ... {{end}}` adds the flag and value only when the parameter has a value. If the parameter is empty, its flag is omitted.
+    -   `{{if ...}} ... {{end}}` adds the flag and value only when the parameter has a value.
     -   The flag prefix such as `-v`, `-p`, and so on is picked from the **Flag** field on the check parameter definition.
     This command is assembled automatically from the configured parameter values.
 

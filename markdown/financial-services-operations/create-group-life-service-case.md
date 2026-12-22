@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Group Life Servicing, Life Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Group Life Servicing, Insurance servicing, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a group life service case
@@ -34,15 +36,15 @@ Contributors and processors can submit group policy service requests for custome
 
 3.  Create a case from the group life service case list or an interaction record.
 
-<table><thead><tr><th align="left" id="d45155e127">
+<table><thead><tr><th align="left" id="d46943e129">
 
 Option
 
-</th><th align="left" id="d45155e130">
+</th><th align="left" id="d46943e132">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d45155e136">
+</th></tr></thead><tbody><tr><td id="d46943e138">
 
 **Group life case from the group life case list**
 
@@ -52,7 +54,7 @@ Steps
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d45155e166">
+</td></tr><tr><td id="d46943e168">
 
 **Group life case from an interaction record**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Setting up Contact Tracing, Contact Tracing, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure an Emergency Outreach notification for the exposure notice
@@ -42,15 +44,15 @@ Review the existing **Notify Exposed Contact** outreach notification to familiar
 
 6.  Specify how to send the outreach notification.
 
-<table id="choicetable_frh_152_jmb"><thead><tr><th align="left" id="d755873e167">
+<table id="choicetable_frh_152_jmb"><thead><tr><th align="left" id="d773499e169">
 
 Option
 
-</th><th align="left" id="d755873e170">
+</th><th align="left" id="d773499e172">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d755873e176">
+</th></tr></thead><tbody><tr><td id="d773499e178">
 
 **Send an email notification**
 
@@ -58,7 +60,7 @@ Steps
 
 Select the **Email** check box.
 
-</td></tr><tr><td id="d755873e188">
+</td></tr><tr><td id="d773499e190">
 
 **Select a different notification**
 
@@ -66,7 +68,7 @@ Select the **Email** check box.
 
 Click the lookup icon \(\[Omitted image "icon-lookup.png"\] Alt text: look up icon\) and select an [email notification configured for the exposure notice outreach](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contact-tracing/configure-notify-exp-contact-email.md).
 
-</td></tr><tr><td id="d755873e213">
+</td></tr><tr><td id="d773499e215">
 
 **Send a mobile push notification**
 
@@ -79,7 +81,7 @@ The check box is active if you have the ServiceNow NowMobile App Screens and App
 2.  Modify the text in the **Push message** and **Detailed Push Message** fields.
  Push notifications use the ServiceNow Request Application notification device. When you register the mobile application to an instance, this notification device is automatically created in the user's notification preferences. Make sure that this device is active for the users that you want to receive the push notification.
 
-</td></tr><tr><td id="d755873e248">
+</td></tr><tr><td id="d773499e250">
 
 **Use a custom notification channel**
 

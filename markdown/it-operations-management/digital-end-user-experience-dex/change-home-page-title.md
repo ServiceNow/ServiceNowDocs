@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setting up Desktop Assistant, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize Desktop Assistant home page
@@ -80,7 +82,7 @@ Option to apply a theme to the Desktop Assistant application. The default theme 
 
 </td></tr><tr><td>
 
-Virtual Agent enabled
+Virtual agent enabled
 
 </td><td>
 

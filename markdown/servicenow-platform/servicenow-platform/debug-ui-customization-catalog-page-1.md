@@ -16,8 +16,6 @@ Perform the health check of a Service Catalog page. The UI Page Customization Di
 
 Role required: admin or catalog\_admin.
 
-Watch this seven-minute video to learn more about UI customization debugging, variable action logger, variable watcher, and the Item Diagnostic report.
-
 ## Procedure
 
 1.  Navigate to **All** &gt; **Service Catalog** &gt; **Catalog Administration** &gt; **Debug UI Customization**.

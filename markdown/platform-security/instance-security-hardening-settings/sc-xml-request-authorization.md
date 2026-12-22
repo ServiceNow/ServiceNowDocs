@@ -18,7 +18,7 @@ Use the **glide.basicauth.required.xml** property to designate if incoming XML r
 
 If the **glide.basicauth.required.xml** system property is not set to the recommended value of **true**, then Basic Authentication is disabled for the XML format export processor. This also happens when combined with a wrong role within the **guest\_user** related property \(For example a high privileged user such as Admin\). This leads to unauthenticated access to instance data.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

@@ -1,6 +1,6 @@
 ---
 title: AI Gateway settings
-description: Turn MCP server connections on or off, automatically deactivate vulnerable tools and activate new tools, and activate the Data Sensitivity Check.
+description: Use the AI Gateway settings page in Super Intelligence Control Tower to turn MCP server connections on or off, automatically deactivate vulnerable tools and activate new tools, and activate the Data Sensitivity Check.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gateway.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [AI Gateway, AI Gateway settings]
 breadcrumb: [Configure, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # AI Gateway settings
 
-Turn MCP server connections on or off, automatically deactivate vulnerable tools and activate new tools, and activate the Data Sensitivity Check.
+Use the AI Gateway settings page in Super Intelligence Control Tower to turn MCP server connections on or off, automatically deactivate vulnerable tools and activate new tools, and activate the Data Sensitivity Check.
 
 Role required: sn\_ai\_governance.ai\_steward or admin
 

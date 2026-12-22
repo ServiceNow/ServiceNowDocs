@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-08-07"
 reading_time_minutes: 16
 breadcrumb: [SAP Ariba Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Set up the SAP Ariba spoke

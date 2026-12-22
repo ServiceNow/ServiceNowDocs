@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Live Connect, SQL API, ODBC, JDBC, OAuth, analytics, Live Connect, SQL API, OAuth, ODBC, JDBC, Pyramid Analytics, authentication]
-breadcrumb: [ServiceNow AI Platform capabilities release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform capabilities release notes, Product release notes]
 ---
 
 # Live Connect release notes
@@ -22,7 +22,7 @@ Live Connect \(formerly SQL API\) provides read-only SQL access to your ServiceN
 -   Supports OAuth authentication for secure, FedRamp-compliant connections.
 -   Integrates with enterprise analytics platforms such as Pyramid Analytics, Power BI, and Tableau.
 
-See [Access your ServiceNow data using Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/accessing-your-servicenow-data-using-sql-api.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -52,7 +52,7 @@ Live Connect was enhanced and updated in the Brazil release.
 
 ### What's new
 
--   **[Enable OAuth for Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/enable-oauth-for-live-connect.md)**
+-   ****
 
     Connect third-party ODBC and JDBC clients to ServiceNow using OAuth credentials to meet FedRamp compliance requirements and enable secure multi-factor authentication workflows. OAuth provides modern, encrypted authentication aligned with security standards and reduces credential exposure in transit.
 

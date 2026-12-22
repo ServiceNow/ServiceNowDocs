@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, agentic AI, generative AI, Gen AI]
 breadcrumb: [Use DEX AI capabilities, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DEX issue diagnosis and resolution agentic workflow
@@ -31,18 +33,23 @@ Using the DEX issue diagnosis and resolution agentic workflow:
 
 To access the DEX issue diagnosis and resolution agentic workflow, make sure that you install the following applications:
 
--   ServiceNow Otto for IT Service Management \(ITSM\) \(sn\_itsm\_gen\_ai\) plugin.
+-   Servicenow Otto for DEX \(sn\_dex\_gen\_ai\) plugin.
 -   Digital End-User Experience application. For more information, see [Install Digital End-User Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/install-app-device-health.md) and [Configuring Digital End-User Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/configure-dex-cf.md).
 
 ## Roles required to access the agentic workflow
 
-To use the DEX issue diagnosis and resolution agentic workflow, you must have the `itil` role.
+To use the DEX issue diagnosis and resolution agentic workflow, you must have one of the following role combinations:
+
+-   `sn_dex.service_desk_user and ITIL`
+-   `sn_dex.engineer and ITIL`
+
+role.
 
 ## Additional requirements to access the agentic workflow
 
 The DEX issue diagnosis and resolution agentic workflow provides incident diagnosis and resolution only when the following requirements are met.
 
--   The agentic workflow must be activated. For more information, see .
+-   The agentic workflow must be activated. For more information, see [Activate the DEX issue diagnosis and resolution workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/activate-dex-issue-diagnosis-workflow.md).
 -   The incident number must be valid.
 -   The incident record must be associated with a single, DEX monitored physical endpoint or device. Only one device configuration item \(CI\) must be configured either as the primary CI in the **Configuration item** field or in the **Affected CIs** list.
 -   The device associated with the incident must have a DEX compatible operating system. For more information, see [DEX system requirements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/dex-sys-requirements.md).
@@ -55,8 +62,11 @@ Service desk agents can access the agentic workflow from the Service Operations 
 
 Administrators can access the agentic workflow from the AI Agent Studio.
 
-1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Create and manage**.
-2.  Select **DEX issue diagnosis and resolution workflow**.
+1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Home**.
+2.  Select DEX issue diagnosis and resolution workflow.
+3.  Select Channels.
+4.  Enable the toggle button on the Otto panel.
+5.  Select Save.
 
 ## AI agents used in the DEX issue diagnosis and resolution agentic workflow
 
@@ -92,7 +102,7 @@ Collects DEX resolutions that include remedial actions and self-help instruction
 Service desk agents can use the agentic workflow to generate incident diagnosis and resolution plan from the Service Operations Workspace.
 
 1.  In the Service Operations Workspace, open the incident record from the Incidents list.
-2.  Select the ServiceNow Otto icon \[Omitted image "image.now-assist-sn-otto-icon"\] Alt text: to open the panel.
+2.  Select the ServiceNow Otto icon \[Omitted image "now-assist-icon.png"\] to open the panel.
 3.  Enter a prompt that includes the phrase "diagnose and resolve". For example, Diagnose and resolve this incident.
 
 After the resolution plan is generated, you can execute it directly from the **Investigation** tab of the incident record. For more information, see [Incident investigation with DEX](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/dex-diagnostics-guided-resolutions.md).
@@ -106,7 +116,7 @@ In the agentic workflow record:
 1.  Review the information in the Define key requirements screen, make updates if necessary, and then select **Continue**.
 2.  In the Define user access screen, review or add roles that can access the use case, and then select **Continue**.
 3.  In the Define data access screen, review the user identity for the AI agent, make updates if necessary, and then select **Continue**.
-4.  In the Define trigger screen, make updates if necessary, and then select **Continue**. For more information about defining triggers, see .
+4.  In the Define trigger screen, make updates if necessary, and then select **Continue**. For more information about defining triggers, see [Create an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-use-case-ai-agents.md).
 5.  In the Select display screen, choose where to display the agentic workflow output, and then select **Save and test**.
 6.  In the Test details screen, enter your prompt in the **Task** field, and then select **Continue to Test Chat Response**.
 

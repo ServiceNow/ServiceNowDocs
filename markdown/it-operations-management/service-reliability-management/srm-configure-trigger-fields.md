@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure fields for escalation triggers
@@ -34,15 +36,15 @@ Configure additional fields that teams can use when setting up escalation trigge
 
     **Note:** Selecting fields not listed in the table might cause performance issues.
 
-<table id="choicetable_uxy_qdw_3hc"><thead><tr><th align="left" id="d445936e112">
+<table id="choicetable_uxy_qdw_3hc"><thead><tr><th align="left" id="d457830e114">
 
 Table
 
-</th><th align="left" id="d445936e115">
+</th><th align="left" id="d457830e117">
 
 Supported fields
 
-</th></tr></thead><tbody><tr><td id="d445936e121">
+</th></tr></thead><tbody><tr><td id="d457830e123">
 
 **em\_alert**
 
@@ -57,7 +59,7 @@ Supported fields
 -   Overall Event Count
 
 
-</td></tr><tr><td id="d445936e155">
+</td></tr><tr><td id="d457830e157">
 
 **incident**
 

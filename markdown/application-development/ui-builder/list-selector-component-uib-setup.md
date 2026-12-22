@@ -1,6 +1,6 @@
 ---
 title: List selector component setup
-description: List selector is a visual component used to add, remove, or move multiple items in a form or list.Configure the items to appear in your List selector component.Select event handlers to configure the events provided with the List selector component. Event handlers work with data resources to link the List selector actions to the data you want to display to your users.
+description: is a visual component used to add, remove, or move multiple items in a form or list.Configure the items to appear in your component.Select event handlers to configure the events provided with the component. Event handlers work with data resources to link the actions to the data you want to display to your users.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/list-selector-component-uib-setup.html
 release: brazil
@@ -8,47 +8,49 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 5
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # List selector component setup
 
-List selector is a visual component used to add, remove, or move multiple items in a form or list.
+ is a visual component used to add, remove, or move multiple items in a form or list.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for List selector that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md). \[Omitted image "list-selector-content-tree.png"\] Alt text: List selector displayed in the page content tree.
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see . \[Omitted image "image.list-selector-content-tree"\] Alt text: List selector displayed in the page content tree.
 
-2.  Select the List selector component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component on the page.
     -   Select the label you created for your component in the content tree.
     The configuration options appear in the panel on the right.
 
-    \[Omitted image "list-selector-properties.png"\] Alt text: Shows the available properties for the list selector component in the config panel
+    \[Omitted image "image.list-selector-properties"\] Alt text: Shows the available properties for the list selector component in the config panel
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## List selector component properties
 
-Configure the items to appear in your List selector component.
+Configure the items to appear in your  component.
 
 To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 <table id="table-uib-prop-labels"><thead><tr><th>
 
@@ -233,17 +235,15 @@ When set to **true**, hides reset warning message when list selector data reset 
 </td></tr></tbody>
 </table>## List selector component events
 
-Select event handlers to configure the events provided with the List selector component. Event handlers work with data resources to link the List selector actions to the data you want to display to your users.
+Select event handlers to configure the events provided with the  component. Event handlers work with data resources to link the  actions to the data you want to display to your users.
 
-The Events tab shows the events used by the List selector component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
-\[Omitted image "list-selector-events.png"\] Alt text: Shows the events included with the list selector component
+\[Omitted image "image.list-selector-events"\] Alt text: Shows the events included with the list selector component
 
 ### Event handlers
 
-Event handlers work with data resources to link the List selector actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instruction on how to add and delete event handlers with presets and how to disable an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md) and [Disable preset event mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/disable-preset-event-mappings.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 

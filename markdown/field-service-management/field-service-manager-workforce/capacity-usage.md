@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Capacity, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View Capacity Usages information
@@ -26,64 +28,16 @@ Role required: wm\_admin, wm\_manager, and wm\_internal\_contractor\_manager
 
 2.  The Capacity Usages page provides information about capacity usage.
 
-<table id="table_gg3_5zr_f4b"><thead><tr><th>
+    |Field|Description|
+    |-----|-----------|
+    |Capacity Assignment|The assignment table for which the usage is created.|
+    |Reservation rule|The reservation rules used when assigning the capacity.|
+    |Agent|The name of the technician.|
+    |Capacity used|Total amount of capacity used.|
+    |Start date|Date from which the capacity definition and reservations should be applied.|
+    |End date|Date until which the capacity definition and reservations should applied.|
 
-Field
 
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-Capacity Assignment
-
-</td><td>
-
-The assignment table for which the usage is created.
-
-</td></tr><tr><td>
-
-Reservation rule
-
-</td><td>
-
-The reservation rules used when assigning the capacity.
-
-</td></tr><tr><td>
-
-Agent
-
-</td><td>
-
-The name of the agent. This field is applicable only if **Agent Schedule** is selected in the **Capacity By** field while defining the work load capacity for work order tasks.
-
-</td></tr><tr><td>
-
-Capacity used
-
-</td><td>
-
-Total amount of capacity used.
-
-</td></tr><tr><td>
-
-Start date
-
-</td><td>
-
-Date from which the capacity definition and reservations should be applied.
-
-</td></tr><tr><td>
-
-End date
-
-</td><td>
-
-Date until which the capacity definition and reservations should applied.
-
-</td></tr></tbody>
-</table>
 **Related topics**  
 
 

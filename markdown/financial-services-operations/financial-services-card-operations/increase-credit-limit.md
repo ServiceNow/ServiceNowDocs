@@ -9,7 +9,9 @@ classification: financial-services-card-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Increasing the credit limit, Use, Card Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Increasing the credit limit, Manage credit card service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Increase the credit limit for a customer
@@ -36,15 +38,15 @@ This credit card task is automatically created when the credit assessment task h
 
 3.  Open the task from a credit card service case or from the Credit Card Task list.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d130899e128">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d133843e130">
 
 Option
 
-</th><th align="left" id="d130899e131">
+</th><th align="left" id="d133843e133">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d130899e137">
+</th></tr></thead><tbody><tr><td id="d133843e139">
 
 **From a credit card service case**
 
@@ -55,7 +57,7 @@ Steps
 3.  In the case, click the **Tasks** tab and select the credit card task.
 
 
-</td></tr><tr><td id="d130899e170">
+</td></tr><tr><td id="d133843e172">
 
 **From the Credit Card Task list**
 

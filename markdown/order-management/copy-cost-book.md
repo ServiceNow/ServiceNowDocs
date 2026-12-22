@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Copy a cost book
@@ -20,17 +22,19 @@ Role required: sn\_csm\_pricing.pricelist\_administrator or sn\_csm\_pricing.pri
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Pricing** &gt; **Cost Books**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select the published cost book to be copied and select **Copy**.
+3.  Navigate to **Pricing** &gt; **Cost Books**.
+
+4.  Select the published cost book to be copied and select **Copy**.
 
     The state changes to Copy in Progress and a message indicates that the copy is starting. Each cost book line is copied asynchronously, but you can refresh the page to see the cost book lines copied. When the copy process completes, the following occurs:
 
     -   The copied cost book is available in the Draft state and opens in a new tab.
     -   Any errors that occurred during the copy process, for example a cost book line doesn’t get copied, are displayed in a message in the copied cost book list.
-4.  Select **Save**.
+5.  Select **Save**.
 
     When the cost book is in the Draft state, you can add cost book lines or delete the cost book. When you finish any changes to the copied cost book, you can publish it so that it's available for use and retire the former cost book.
 

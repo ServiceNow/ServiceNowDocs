@@ -1,18 +1,20 @@
 ---
 title: Exploring Measure
-description: Measure helps you determine whether your AI systems deliver more value than they cost. It brings value and cost data together in dashboards so that you can compare productivity gains with AI spend.
+description: Measure helps you determine whether your AI systems deliver more value than they cost in Super Intelligence Control Tower. It brings value and cost data together in dashboards so that you can compare productivity gains with AI spend.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/explore-measure.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Exploring Measure
 
-Measure helps you determine whether your AI systems deliver more value than they cost. It brings value and cost data together in dashboards so that you can compare productivity gains with AI spend.
+Measure helps you determine whether your AI systems deliver more value than they cost in Super Intelligence Control Tower. It brings value and cost data together in dashboards so that you can compare productivity gains with AI spend.
 
 Measure is one of the Control Tower pillars. It helps you quantify the value your AI systems deliver, track what they cost, and monitor the results over time. Measure includes the following components.
 
@@ -47,6 +49,8 @@ Measure uses value templates, hourly rates, and vendor costs to calculate the va
 3.  Add costs for integrated vendors.
 
     Add cost details for ServiceNow and integrated vendors so that Measure can calculate costs from monitored usage and observability data.
+
+    **Note:** If observability isn't available on your instance, for example in regulated markets, ServiceNow is the only integrated vendor. Add costs for other vendors, such as Microsoft, Google, and Amazon, in the next step.
 
 4.  Add costs for non-integrated vendors.
 

@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Plugin installation support, Administer, ServiceNow Otto for Setup, Get started, ServiceNow AI Platform]
+breadcrumb: [Plugin installation support, Administer, Setup Agent, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Install an individual plugin from Product Hub

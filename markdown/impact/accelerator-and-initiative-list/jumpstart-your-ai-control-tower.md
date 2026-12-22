@@ -1,24 +1,24 @@
 ---
-title: Jumpstart your AI Control Tower: Foundations
-description: Jumpstart your AI Control Tower: Foundations provides a demonstration of the possibilities and capabilities of ServiceNow’s AI Control Tower.
+title: Jumpstart your Super Intelligence Control Tower: Foundations
+description: Jumpstart your AI Control Tower: Foundations provides a demonstration of the possibilities and capabilities of ServiceNow’s Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/accelerator-and-initiative-list/jumpstart-your-ai-control-tower.html
 release: brazil
 product: Accelerator and Initiative List
 classification: accelerator-and-initiative-list
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Technical Accelerators, Accelerator catalog, Accelerators and Initiatives, Using Impact, Impact]
 ---
 
-# Jumpstart your AI Control Tower: Foundations
+# Jumpstart your Super Intelligence Control Tower: Foundations
 
-Jumpstart your AI Control Tower: Foundations provides a demonstration of the possibilities and capabilities of ServiceNow’s AI Control Tower.
+Jumpstart your AI Control Tower: Foundations provides a demonstration of the possibilities and capabilities of ServiceNow’s Super Intelligence Control Tower.
 
 ## Accelerator overview
 
-Jumpstart Your AI Control Tower: Foundations introduces Impact customers to AI Control Tower of ServiceNow. Through an applied demonstration, customers gain clarity on how it supports AI governance, helping them improve oversight and closely track their AI investments. This Accelerator includes key resources and leading practice guides, enabling customers to leave feeling confident in their ability to govern AI initiatives effectively.
+Jumpstart Your Super Intelligence Control Tower: Foundations introduces Impact customers to ServiceNow’s Control Tower. Through an applied demonstration, customers gain clarity on how it supports AI governance, helping them improve oversight and closely track their AI investments. This Accelerator includes key resources and leading practice guides, enabling customers to leave feeling confident in their ability to govern AI initiatives effectively.
 
 ## Package Availability
 
@@ -32,21 +32,22 @@ Jumpstart Your AI Control Tower: Foundations introduces Impact customers to AI C
 
     -   Provisions a temporary instance \(if applicable\)
     -   Activates and configures related plug-ins
-    -   Configures AI Control Tower
--   **Customer Coaching Session 1 \(up to 90 min\)​**
+    -   Configures Super Intelligence Control Tower
+-   **Customer Coaching Session 1 \(up to 1.5 hours\)​**
 
     Includes the following:​
 
-    -   Overview of AI Control Tower &amp; Related Roles
+    -   Overview of ServiceNow’s Control Tower &amp; Related Roles
     -   End User demonstration
-    -   Technical Demonstration
-    -   Walk-through of ServiceNow’s AI Control Tower life cycle workflow
-    -   Temporary instance provided with 30 days access
+    -   Walkthrough of ServiceNow’s Super Intelligence Control Tower life cycle workflow
     -   Leading practices guides and resources
--   **Customer Coaching Session 2 \(Optional on Customer requests-up to 60 min\)​**
+-   **Customer Coaching Session 2 \(Optional on Customer requests-up to 1 hour\)​**
 
-    Opportunity for Q&amp;A related to ServiceNow's AI Control Tower
+    Opportunity for Q&amp;A related to ServiceNow’s Super Intelligence Control Tower
 
+-   **Output\(s\)**
+    -   30-day access to the instance copy and Technical Accelerator Consultant with whom you met for any further questions or in-depth explorations.
+    -   Copy of the Coaching Session Deck.
 
 ## Requested customer resources
 
@@ -58,9 +59,11 @@ Jumpstart Your AI Control Tower: Foundations introduces Impact customers to AI C
 |Developer\(s\)|Writes code for the ServiceNow platform.| |✓|
 |Trusted Service Partners|Attends ServiceNow Impact Accelerator coaching session\(s\) to understand leading practices and potentially support customer going forward.| |✓|
 
-## Requested information and access
-
 ## Requested Information/Access
 
 **Note:** Additional details on supplemental legal terms, prerequisites, specifications, requirements, and exclusions can be found in the [Impact Accelerator Terms Matrix](https://www.servicenow.com/legal/servicenow-impact.html).
+
+## Exclusions
+
+ServiceNow is not responsible for implementing recommendations on Customer’s sub-production or production instances.
 

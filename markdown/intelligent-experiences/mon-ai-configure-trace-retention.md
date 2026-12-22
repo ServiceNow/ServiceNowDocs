@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configure trace data retention and access
@@ -23,23 +25,25 @@ Role required: admin
 
 By default, session, trace, and span data is retained for 30 days. If your organization has strict data-minimization requirements, a system administrator can shorten that window or stop retaining trace data altogether. Aggregate quality and safety scores remain available either way; only the underlying trace-level detail is affected.
 
+Trace redaction applies only to traces collected after it's turned on. Traces from external AI systems that were stored earlier keep their original content until the retention period removes them. To remove them sooner, shorten the retention period. For details, see [Configuring data privacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring-data-privacy.md).
+
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
 
 2.  Select the **Trace data retention and access** sub-tab.
 
 3.  Choose a trace retention option.
 
-<table id="choicetable_xh1_qdf_hkc"><thead><tr><th align="left" id="d184618e111">
+<table id="choicetable_xh1_qdf_hkc"><thead><tr><th align="left" id="d196395e134">
 
 Option
 
-</th><th align="left" id="d184618e114">
+</th><th align="left" id="d196395e137">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d184618e120">
+</th></tr></thead><tbody><tr><td id="d196395e143">
 
 **Don't keep traces**
 
@@ -51,7 +55,7 @@ Permanently delete session, trace, and span data after approximately 1 day, once
 -   Actionable insights from AI Skill Kit are turned off.
 
 
-</td></tr><tr><td id="d184618e151">
+</td></tr><tr><td id="d196395e174">
 
 **Keep traces for scoring**
 

@@ -11,6 +11,10 @@ last_updated: "2026-09-28"
 reading_time_minutes: 2
 keywords: [major security incident, promote, MSIM, candidates]
 breadcrumb: [Propose, promote, and link incident records, Use, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Promote to a Major Security Incident

@@ -8,6 +8,10 @@ topic_type: reference
 last_updated: "2026-11-03"
 reading_time_minutes: 1
 breadcrumb: [Reference, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security asset fields for asset types in unified exposure pipeline

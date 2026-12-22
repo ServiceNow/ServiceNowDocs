@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Knowledge Management in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Work on a knowledge article in Service Operations Workspace
@@ -26,15 +28,15 @@ Role required: itil
 
 2.  Perform any of the following actions on the record page.
 
-<table id="choicetable_hvj_ccg_vsb"><thead><tr><th align="left" id="d224980e65">
+<table id="choicetable_hvj_ccg_vsb"><thead><tr><th align="left" id="d132469e67">
 
 Option
 
-</th><th align="left" id="d224980e68">
+</th><th align="left" id="d132469e70">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d224980e74">
+</th></tr></thead><tbody><tr><td id="d132469e76">
 
 **Create a new version of the knowledge article that you can publish**
 
@@ -42,7 +44,7 @@ Description
 
 Select **Checkout**.
 
-</td></tr><tr><td id="d224980e86">
+</td></tr><tr><td id="d132469e88">
 
 **Translate an article after its comparison in its original language and the language it will be translated into**
 
@@ -53,7 +55,7 @@ Select **Checkout**.
 
 **Note:** If Dynamic Translation is enabled, select **Machine Translate** to view machine translations.
 
-</td></tr><tr><td id="d224980e120">
+</td></tr><tr><td id="d132469e122">
 
 **View a knowledge article including the article number, short description, and article content**
 
@@ -61,7 +63,7 @@ Select **Checkout**.
 
 Select **View Article**.
 
-</td></tr><tr><td id="d224980e132">
+</td></tr><tr><td id="d132469e134">
 
 **Initiate the retirement workflow associated with the article**
 
@@ -69,7 +71,7 @@ Select **View Article**.
 
 From the more options drop-down \(\[Omitted image "more-actions-icon.png"\] Alt text:\), select **Retire**. For information about retiring a knowledge article, see [Retire a knowledge article](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_RetiredKnowledgeArticles.md).
 
-</td></tr><tr><td id="d224980e154">
+</td></tr><tr><td id="d132469e156">
 
 **Translate an article into multiple languages**
 
@@ -80,7 +82,7 @@ From the more options drop-down \(\[Omitted image "more-actions-icon.png"\] Alt 
 3.  Select **Submit**.
 
 
-</td></tr><tr><td id="d224980e186">
+</td></tr><tr><td id="d132469e188">
 
 **Copy the record page URL to easily access the record**
 
@@ -88,7 +90,7 @@ From the more options drop-down \(\[Omitted image "more-actions-icon.png"\] Alt 
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Copy URL**.
 
-</td></tr><tr><td id="d224980e203">
+</td></tr><tr><td id="d132469e205">
 
 **Reuse a knowledge block when creating or editing the article**
 
@@ -98,7 +100,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 2.  Select the required knowledge block to add it to the article.
 
 
-</td></tr><tr><td id="d224980e226">
+</td></tr><tr><td id="d132469e228">
 
 **Attach a record that helps in quick resolution of the interaction**
 
@@ -110,7 +112,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
  For information on configuring additional search resources, see [Configure search resources for an interaction in Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/configure-resources-for-an-interaction.md).
 
-</td></tr><tr><td id="d224980e262">
+</td></tr><tr><td id="d132469e264">
 
 **Add attachments**
 
@@ -118,7 +120,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 From the contextual side panel, select the attachments icon \(\[Omitted image "attachment-icon.png"\] Alt text:\). Alternatively, you can drag the attachment into the **Active Chat** window of the interaction.**Note:** The added attachments are displayed in the activity stream in the **Compose** section.
 
-</td></tr><tr><td id="d224980e285">
+</td></tr><tr><td id="d132469e287">
 
 **Create templates for reuse**
 
@@ -126,7 +128,7 @@ From the contextual side panel, select the attachments icon \(\[Omitted image "a
 
 From the contextual side panel, select the templates icon \(\[Omitted image "template-icon.png"\] Alt text:\) and create a template or reuse an existing one.
 
-</td></tr><tr><td id="d224980e300">
+</td></tr><tr><td id="d132469e302">
 
 **Most recent task**
 

@@ -1,5 +1,5 @@
 ---
-title: Check impersonation on ACL evaluation in HR App \[New in Security Center 1.3 and updated in 1.5\]
+title: Check impersonation on ACL evaluation in HR App
 description: Use the sn\_hr\_core.impersonateCheck property to prevent a user from impersonating another user and accessing their HR information.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-check-impersonation-on-acl.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Architecture, design, and threat modeling, Hardening settings, Platform Security]
 ---
 
-# Check impersonation on ACL evaluation in HR App \[New in Security Center 1.3and updated in 1.5\]
+# Check impersonation on ACL evaluation in HR App
 
 Use the **sn\_hr\_core.impersonateCheck** property to prevent a user from impersonating another user and accessing their HR information.
 

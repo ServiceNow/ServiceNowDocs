@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, ServiceNow Otto for Workplace Service Delivery \(WSD\), Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the workplace case summarization skill
@@ -32,15 +34,15 @@ Role required: admin
 
 5.  Edit any of the following sections based on your requirement.
 
-<table id="choicetable_nxz_ynt_33c"><thead><tr><th align="left" id="d537976e107">
+<table id="choicetable_nxz_ynt_33c"><thead><tr><th align="left" id="d548731e109">
 
 Section
 
-</th><th align="left" id="d537976e110">
+</th><th align="left" id="d548731e112">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d537976e116">
+</th></tr></thead><tbody><tr><td id="d548731e118">
 
 **General details**
 
@@ -48,7 +50,7 @@ Description
 
 Edit basic information about the skill like the name, workflow, large language model \(LLM\), and skill template.
 
-</td></tr><tr><td id="d537976e125">
+</td></tr><tr><td id="d548731e127">
 
 **Choose input**
 
@@ -58,7 +60,7 @@ Select the fields to be included as an input for the summarization skill. For ex
 
 For more information about customizing the input fields, see [Configure case or incident summarization in the AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-case-or-incident-summarization-in-the-now-assist-admin-console.md).
 
-</td></tr><tr><td id="d537976e142">
+</td></tr><tr><td id="d548731e144">
 
 **Customize prompt**
 
@@ -66,7 +68,7 @@ For more information about customizing the input fields, see [Configure case or 
 
 Add or remove sections that are included in the generated summary. You can customize the prompts for every state of the case like New, Work in progress, or Resolved.For more information about customizing the prompt output, see [Configure case or incident summarization in the AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-case-or-incident-summarization-in-the-now-assist-admin-console.md).
 
-</td></tr><tr><td id="d537976e157">
+</td></tr><tr><td id="d548731e159">
 
 **Role attribution**
 
@@ -74,7 +76,7 @@ Add or remove sections that are included in the generated summary. You can custo
 
 Select the table, fields for the requester and fulfiller, and fulfiller roles for the skill.
 
-</td></tr><tr><td id="d537976e167">
+</td></tr><tr><td id="d548731e169">
 
 **Define availability**
 
@@ -82,7 +84,7 @@ Select the table, fields for the requester and fulfiller, and fulfiller roles fo
 
 Customize whether the skill is available by default, or only available based on the configured conditions. For more information about the availability, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md).
 
-</td></tr><tr><td id="d537976e180">
+</td></tr><tr><td id="d548731e182">
 
 **Define access**
 
@@ -90,7 +92,7 @@ Customize whether the skill is available by default, or only available based on 
 
 Add roles to provide the access required to summarize a case. For example, `sn_wsd_core.workplace_manager`.
 
-</td></tr><tr><td id="d537976e192">
+</td></tr><tr><td id="d548731e194">
 
 **Select display**
 

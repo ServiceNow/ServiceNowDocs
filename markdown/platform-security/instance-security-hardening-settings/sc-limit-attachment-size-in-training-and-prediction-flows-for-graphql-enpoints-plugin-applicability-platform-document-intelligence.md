@@ -1,5 +1,5 @@
 ---
-title: Limit attachment size in training and prediction flows for GraphQL endpoints \[New in Security Center 1.3 and updated in 1.5\]
+title: Limit attachment size in training and prediction flows for GraphQL endpoints
 description: The glide.platform\_ml\_di.max\_attachment\_size\_graphql property controls the maximum allowed size limit for returning attachments in GraphQL endpoints of training or prediction flows.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-limit-attachment-size-in-training-and-prediction-flows-for-graphql-enpoints-plugin-applicability-platform-document-intelligence.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [File and resources, Hardening settings, Platform Security]
 ---
 
-# Limit attachment size in training and prediction flows for GraphQL endpoints \[New in Security Center 1.3 and updated in 1.5\]
+# Limit attachment size in training and prediction flows for GraphQL endpoints
 
 The **glide.platform\_ml\_di.max\_attachment\_size\_graphql** property controls the maximum allowed size limit for returning attachments in GraphQL endpoints of training or prediction flows.
 

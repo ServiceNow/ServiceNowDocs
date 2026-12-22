@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use certificate for authentication, Establish Microsoft Teams Graph connection on ServiceNow AI Platform, Integrate, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure the JWT provider for MS Teams
@@ -38,7 +42,7 @@ Add a JSON Web Token \(JWT\) provider to your ServiceNow instance.
     |iss|**Application \(client\) ID** of the application you had registered in Azure portal.|
     |sub|**Application \(client\) ID** of the application you had registered in Azure portal.|
 
-4.  Click **Update**.
+4.  Select **Update**.
 
 
 **Parent Topic:**[Use certificate for authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/using-certificates-for-authentication.md)

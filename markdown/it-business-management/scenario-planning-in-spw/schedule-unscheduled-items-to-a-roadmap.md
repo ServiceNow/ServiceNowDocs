@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace, roadmap]
 breadcrumb: [Plan roadmaps, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Plan unscheduled items into a roadmap
@@ -29,15 +31,15 @@ Planning items that meet the criteria of your portfolio plan or free-form roadma
 
 1.  Navigate to **Workspaces** &gt; **Strategic Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d270582e101">
+<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d277942e103">
 
 Roadmap type
 
-</th><th align="left" id="d270582e104">
+</th><th align="left" id="d277942e106">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d270582e110">
+</th></tr></thead><tbody><tr><td id="d277942e112">
 
 **Portfolio plan roadmap**
 
@@ -47,7 +49,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d270582e131">
+</td></tr><tr><td id="d277942e133">
 
 **Free-form roadmap**
 

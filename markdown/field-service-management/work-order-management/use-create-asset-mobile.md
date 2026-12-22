@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Inventory, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Track an asset for a work order task from a mobile device
@@ -54,15 +56,15 @@ When you record the asset usage, the following actions occur:
 
 7.  Record the information about the usage or removal of an asset by tapping one of the following options.
 
-<table id="choicetable_jdq_whz_4fb"><thead><tr><th align="left" id="d30030e211">
+<table id="choicetable_jdq_whz_4fb"><thead><tr><th align="left" id="d30283e213">
 
 Option
 
-</th><th align="left" id="d30030e214">
+</th><th align="left" id="d30283e216">
 
 Details
 
-</th></tr></thead><tbody><tr><td id="d30030e220">
+</th></tr></thead><tbody><tr><td id="d30283e222">
 
 **Record asset usage**
 
@@ -83,7 +85,7 @@ Record the usage of an asset:
     6.  Go back to the Use Part screen by tapping the back icon.
  The asset is added to the Asset Usages related list and the state for the part changes to **In Use**.
 
-</td></tr><tr><td id="d30030e291">
+</td></tr><tr><td id="d30283e293">
 
 **Record asset removal**
 
@@ -113,7 +115,7 @@ Record the removal of an asset:
     9.  Go back to the Remove Part screen by tapping the back icon.
  The asset is removed from the Asset Usages related list and the state for the part changes to **In Stock** and the substate changes to **Defective**.
 
-</td></tr><tr><td id="d30030e419">
+</td></tr><tr><td id="d30283e421">
 
 **Record asset replacement**
 

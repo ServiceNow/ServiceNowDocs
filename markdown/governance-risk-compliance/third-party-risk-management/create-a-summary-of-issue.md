@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Assess third-party risk, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Generate a summary of a TPRM issue
@@ -19,7 +21,7 @@ Generate a summary of a TPRM issue to support efficient triaging, remediation, a
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 Role required: sn\_vdr\_risk\_asmt.vendor\_assessment\_reviewer
 
@@ -45,15 +47,15 @@ The summary for a TPRM issue is generated based on all the information captured 
 
 4.  Review the summary and complete any of the following options.
 
-<table><thead><tr><th align="left" id="d446425e188">
+<table><thead><tr><th align="left" id="d451671e186">
 
 Option
 
-</th><th align="left" id="d446425e191">
+</th><th align="left" id="d451671e189">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d446425e197">
+</th></tr></thead><tbody><tr><td id="d451671e195">
 
 **Share to work notes**
 
@@ -61,7 +63,7 @@ Description
 
 Select the **Share to work notes** button to launch the summarized result in an editor window. You can modify or review the summary and make any necessary corrections to improve its accuracy and completeness.
 
-</td></tr><tr><td id="d446425e212">
+</td></tr><tr><td id="d451671e210">
 
 **View more**
 
@@ -69,7 +71,7 @@ Select the **Share to work notes** button to launch the summarized result in an 
 
 Select this link to expand the summary.
 
-</td></tr><tr><td id="d446425e221">
+</td></tr><tr><td id="d451671e219">
 
 **View less**
 
@@ -77,7 +79,7 @@ Select this link to expand the summary.
 
 Select this link to collapse the summary.
 
-</td></tr><tr><td id="d446425e230">
+</td></tr><tr><td id="d451671e228">
 
 **Provide feedback**
 
@@ -87,7 +89,7 @@ Select the helpful icon \[Omitted image "icon-helpful.png"\] Alt text: for posit
 
  **Note:** Feedback improves the generative AI model and can help to improve future versions of this skill.
 
-</td></tr><tr><td id="d446425e256">
+</td></tr><tr><td id="d451671e254">
 
 **Copy the summary**
 
@@ -95,7 +97,7 @@ Select the helpful icon \[Omitted image "icon-helpful.png"\] Alt text: for posit
 
 Select the copy icon \[Omitted image "icon-copy.png"\] Alt text: to copy the summary to the clipboard.
 
-</td></tr><tr><td id="d446425e273">
+</td></tr><tr><td id="d451671e271">
 
 **Regenerate the summary**
 

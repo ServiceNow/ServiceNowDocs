@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use bubble chart view, Working with application rationalization, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Use bubble chart view, Working with application rationalization, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a demand using the bubble chart
@@ -32,15 +34,15 @@ Use a demand as a step to identify cost-saving opportunities on the business app
 
 4.  Select the bubble for the relevant application that you want to create a demand for perform the following.
 
-<table id="choicetable_ebc_3mq_fhc"><thead><tr><th align="left" id="d36443e94">
+<table id="choicetable_ebc_3mq_fhc"><thead><tr><th align="left" id="d35749e96">
 
 Bubble type
 
-</th><th align="left" id="d36443e97">
+</th><th align="left" id="d35749e99">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d36443e103">
+</th></tr></thead><tbody><tr><td id="d35749e105">
 
 **Single bubble**
 
@@ -51,7 +53,7 @@ Action
 
 \[Omitted image "bubble-chart-menu-create-demand.png"\] Alt text: Create demand button highlighted.
 
-</td></tr><tr><td id="d36443e141">
+</td></tr><tr><td id="d35749e143">
 
 **Grouped bubble**
 

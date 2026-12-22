@@ -5,9 +5,13 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/sem-defining-your-own-sla.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 6
+last_updated: "2026-12-14"
+reading_time_minutes: 9
 breadcrumb: [Automating prioritization and triaging, Security Exposure Management workflow, Explore, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Defining your own service level agreements \(SLAs\) using remediation target rules
@@ -19,11 +23,9 @@ For example, an asset containing PCI \(Payment Card Industry\) data, such as cre
 -   **The remediation target**: The deadline by which the vulnerability must be fixed.
 -   **The reminder target**: The date when reminders should start.
 -   **The reminder and notification recipients**: Who should be notified if the findings exceed the reminder or remediation target dates without being fixed.
--   **The recalculation trigger**: The field or fields that, when changed on a finding, cause the system to recalculate the remediation target \(RT\) date. You can select one or more of the available fields, such as **Risk rating** and **Assignment group**.
--   **The recalculation method**: How the system updates the remediation target \(RT\) date when a selected field changes.
--   **The recalculation method**: How the system updates the remediation target \(RT\) date when a vulnerable item's risk rating changes.
+-   **The recalculation trigger**: The field or fields that, when changed on a finding, cause the system to recalculate the remediation target \(RT\) date. You can select one or more of the available fields, such as **Risk rating**, **Priority rating**, and **Assignment group**.
 
-Vulnerability analysts and managers can view the remediation target date in the findings form and list views, provided the findings aren't in Deferred, Resolved, or Closed states. Remediation target rules are evaluated during import and re-evaluated if a finding is reopened.
+Vulnerability analysts and managers can view the remediation target date in the findings form and list views, provided the findings aren't in Deferred, Resolved, or Closed states. Remediation target rules are evaluated during import and re-evaluated if a finding is reopened.When recalculation is on, a change to a configured trigger field also recalculates the date from the time of that change. For more information, see [Recalculate a remediation target date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vulnerability-response/sem-recalculate-rt-date.md) and [Examples of recalculating a remediation target date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vulnerability-response/sem-recalculate-rt-date-examples.md).
 
 In the findings list view, the remediation target dates are color-coded with dots:
 
@@ -35,40 +37,44 @@ A summary email is sent for each remediation target rule when one or more findin
 
 ## Recalculation of remediation target date
 
-Starting with Unified Security Exposure Management version 30.1.4 and Vulnerability Response version 26.4.4, administrators can configure how the system recalculates the remediation target date when a finding’s risk rating changeswhen a selected field on a finding changes.
+As an administrator you can configure how the system recalculates the remediation target date when a selected field on a finding changes. You can configure the following fields to trigger recalculation:
+
+-   Risk rating
+-   Priority rating
+-   Assignment group
 
 -   Under normal conditions, the system calculates the RT date as:
 
-    **Remediation Target** = **Target from \(date\)** + **Target \(days\)**
+    **Existing RT date** = **Target from \(date\)** + **Target \(days\)**
 
--   When a selected field changesWhen the risk rating changes, the system calculates a new RT date using the following formula. The selected recalculation method determines whether this new date replaces the existing RT date.
+-   When a configured trigger field changes, the system can calculate a new RT date using the following formula. The selected recalculation option determines whether this new date replaces the existing RT date.
 
     **Recalculated RT date** = **Field change time** + **Target \(days\)**
 
-    **Field change time** captures when the selected field last changed. Target \(days\) uses the value from the remediation target rule that currently matches the finding.when the risk rating changed. Target \(days\) uses SLA of new risk rating.
+    **Field change time** is the timestamp when the trigger field last changed. Target \(days\) is based on the remediation target rule that matches the finding's updated values.
 
 
-The following options define how the system applies the recalculated RT date when a selected field changeswhen a risk rating changes:
+The following table describes how each recalculation option applies to the RT date for the supported trigger fields.
 
 <table id="table_ogs_hbs_3hc"><thead><tr><th>
 
-Recalculation method
+Trigger Field
+
+</th><th>
+
+Recalculation option
 
 </th><th>
 
 Description
 
-</th></tr></thead><tbody><tr><td>
+</th></tr></thead><tbody><tr><td rowspan="3">
 
-Default calculation
+Risk rating
 
 </td><td>
 
-Retains the existing RT date. The recalculated date isn’t applied.
-
-</td></tr><tr><td>
-
-Recalculate from trigger field change date
+Apply new target date
 
 </td><td>
 
@@ -76,15 +82,7 @@ Updates the Remediation Target date to: Field change time + Target \(days\) base
 
 </td></tr><tr><td>
 
-Recalculate from risk change date
-
-</td><td>
-
-Updates the Remediation Target date to: Field change time + Target \(days\) based on the new risk rating.
-
-</td></tr><tr><td>
-
-Recalculate from trigger field change date and always set to the earliest target date
+Apply new target date, or keep existing if earlier
 
 </td><td>
 
@@ -92,7 +90,27 @@ Compares the existing RT date with Field change time + Target \(days\) and appli
 
 </td></tr><tr><td>
 
-Recalculate from risk change date and always set to earliest target date
+Apply new target date only if the Risk rating value increased
+
+</td><td>
+
+If the risk increases: Compares the existing RT date with Field change time + Target \(days\) and applies the earlier date. If the risk decreases: Compares the existing RT date with Field change time + Target \(days\) and applies the later date.
+
+</td></tr><tr><td rowspan="3">
+
+Priority rating
+
+</td><td>
+
+Apply new target date
+
+</td><td>
+
+Updates the Remediation Target date to: Field change time + Target \(days\) based on the rule that matches the finding’s updated values.
+
+</td></tr><tr><td>
+
+Apply new target date, or keep existing if earlier
 
 </td><td>
 
@@ -100,22 +118,41 @@ Compares the existing RT date with Field change time + Target \(days\) and appli
 
 </td></tr><tr><td>
 
-Recalculate from risk rating change date and set to the earliest target date only when risk rating increases \(available only when **Risk rating** is selected as a trigger field\)
+Apply new target date only if the Priority rating value increased
 
 </td><td>
 
-If the risk increases: Compares the existing RT date and the recalculated RT date and applies the earliest date. If the risk decreases: Applies Field change time + Target \(days\) without comparison.
+If the priority increases, which means that it becomes more urgent, for example from P3 to P2: Compares the existing RT date with Field change time + Target \(days\) and applies the earlier date.If the priority decreases: Compares the existing RT date with Field change time + Target \(days\) and applies the later date.
+
+</td></tr><tr><td rowspan="2">
+
+Assignment group
+
+</td><td>
+
+Apply new target date
+
+</td><td>
+
+Updates the Remediation Target date to: Field change time + Target \(days\) based on the rule that matches the finding’s updated values.
 
 </td></tr><tr><td>
 
-Recalculate from risk change date and set to earliest target date only when risk rating increases
+Apply new target date, or keep existing if earlier
 
 </td><td>
 
-If the risk increases: Compares the existing RT date and the recalculated RT date and applies the earliest date. If the risk decreases: Applies Field change time + Target \(days\) without comparison.
+Compares the existing RT date with Field change time + Target \(days\) and applies the earlier date.
 
 </td></tr></tbody>
-</table>For configuration steps, see [Recalculate a remediation target date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vulnerability-response/sem-recalculate-rt-date.md).
+</table>You can add more than one trigger field to a remediation target rule and select a separate recalculation option for each field. When trigger fields change, the system applies only one recalculation option:
+
+-   If the fields change at different times, the system uses the option of the field that changed most recently.
+-   If the fields change at the same time, for example in a single update, the system uses the option of the field with the highest precedence. The order of precedence is **Risk rating** &gt; **Priority rating** &gt; **Assignment group**. In the rule form, this is the lowest order number, so **Risk rating** wins.
+
+For examples, see [Examples of recalculating a remediation target date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vulnerability-response/sem-recalculate-rt-date-examples.md).
+
+For configuration steps, see [Recalculate a remediation target date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vulnerability-response/sem-recalculate-rt-date.md).
 
 ## Deactivating or deleting remediation target rules
 
@@ -126,7 +163,7 @@ If the risk increases: Compares the existing RT date and the recalculated RT dat
 
 When multiple remediation target rules apply to the same findings, the most restrictive rule is used.
 
-Remediation targets are calculated from the **Target from \(date\)**. The default value remains **Last opened date**.
+Remediation targets are calculated from the **Target from \(date\)**. The default value remains **Last opened date**. For test results, you can also select date fields such as **First seen**, **Last seen**, and **Last pass**. For more information, see [Remediation target rule fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vulnerability-response/sem-rt-rules-fields.md).
 
 For example, if a finding meets the conditions for two remediation target rules:
 
@@ -135,13 +172,13 @@ Scenario: Finding last opened on 03/01/2018 at 10:00:00.
 -   Rule 1: Last opened on 03/07/2018; remediation target is 15 days since it was last opened; calculated remediation target date is 03/16/2018 10:00:00.
 -   Rule 2: Last opened on 03/10/2018; remediation target is 10 days since it was last opened; calculated remediation target date is 03/11/2018 10:00:00.
 
-In this scenario, Rule 2 applies to the finding because it has the more restrictive date \(10 days since the item was first identified, compared to 15 days\).
+In this scenario, Rule 2 applies to the finding because it has the more restrictive date \(10 days since the finding was last opened, compared to 15 days\).
 
 **Note:** Remediation targets are calculated from the "Last Opened" date plus the specified number of days \(measured in 24-hour increments\).
 
-## About the Evaluate remediation targets scheduled job
+## About the Evaluate and notify remediation targets scheduled job
 
-**Evaluate remediation targets** job runs once daily at 4:00:00.
+**Evaluate and notify remediation targets** job runs once daily at 4:00:00.
 
 It processes all active rules, starting with those that have the earliest remediation target dates. The job evaluates findings that:
 
@@ -153,7 +190,7 @@ If a finding lacks a remediation target date, the job adds one. If a rule result
 
 Once the job runs, any applicable notifications are sent. The job clears the remediation fields on the finding and stops sending notifications.
 
-**Note:** The **sn\_sec\_cmn.evaluate\_targetmissed\_records** property, enabled by default, helps prevent the **Remediation Target Rules** scheduled job from evaluating missed findings.
+**Note:** The **sn\_sec\_wf.evaluate\_targetmissed\_records** property controls whether findings already marked as `Target Missed` are included when remediation target rules are evaluated. The property is true by default, so Target Missed findings are evaluated. To exclude them, set the property to false. Excluding Target Missed findings can improve the performance of the evaluation when you have a large number of them.
 
 ## Reapplying remediation target rules
 
@@ -161,7 +198,7 @@ When you modify a remediation target rule, use the **Reapply** button on the Rem
 
 **Note:**
 
--   If the **Evaluate remediation targets** job is running, you can’t initiate a reapply process. However, if a reapply process is already running and the scheduled job is triggered, they run in parallel.
+-   If the **Evaluate and notify remediation targets** job is running, you can’t initiate a reapply process. However, if a reapply process is already running and the scheduled job is triggered, they run in parallel.
 -   As a vulnerability admin or analyst, you can obtain the latest remediation target date for selected findings in the Security Exposure Management Workspace. This method is more efficient than running the remediation target rules for all findings in the classic UI, which can be time-consuming.
 
 **Parent Topic:**[Automating prioritization and triaging](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-automating-prioritization-triaging.md)

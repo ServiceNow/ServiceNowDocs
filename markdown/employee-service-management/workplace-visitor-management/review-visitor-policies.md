@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Registering a visitor, Workplace Visitor Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review visitor policies
@@ -36,15 +38,15 @@ You can also accept the policies on the Workplace Services Kiosk during the visi
 
 2.  Accept or decline the visitor policies based on your preference.
 
-<table id="choicetable_if1_vtw_tfc"><thead><tr><th align="left" id="d129696e96">
+<table id="choicetable_if1_vtw_tfc"><thead><tr><th align="left" id="d132065e98">
 
 Choice
 
-</th><th align="left" id="d129696e99">
+</th><th align="left" id="d132065e101">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d129696e105">
+</th></tr></thead><tbody><tr><td id="d132065e107">
 
 **Accept the policies**
 
@@ -58,7 +60,7 @@ The Visitor Policies page opens with details about all visitor policies.
 
 Based on the configuration set by the admin, you might have to add a signature to agree to the policies.
 
-</td></tr><tr><td id="d129696e133">
+</td></tr><tr><td id="d132065e135">
 
 **Decline the policies**
 

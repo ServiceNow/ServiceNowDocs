@@ -1,6 +1,6 @@
 ---
 title: Delegate development and deployment permissions to personnel
-description: A system administrator can assign a non-administrator user or group as a developer or deployment resource for a specific application. You can set permissions that designate what specific actions the assigned user can perform in the current instance, or make the user a Delegated Admin to grant access to all permissions at once.
+description: You can assign a non-administrator user or group as a developer or deployment resource for a specific application. Set permissions that designate specific actions the assigned user can perform in the current instance, or make the user a Delegated Admin to grant access to all permissions at once.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/delegated-development-and-deployment/t\_AddADeveloper.html
 release: brazil
@@ -9,12 +9,12 @@ classification: delegated-development-and-deployment
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Administer, Delegated Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Administer, Delegated Development, Application planning, Classic app development, Building applications]
 ---
 
 # Delegate development and deployment permissions to personnel
 
-A system administrator can assign a non-administrator user or group as a developer or deployment resource for a specific application. You can set permissions that designate what specific actions the assigned user can perform in the current instance, or make the user a Delegated Admin to grant access to all permissions at once.
+You can assign a non-administrator user or group as a developer or deployment resource for a specific application. Set permissions that designate specific actions the assigned user can perform in the current instance, or make the user a Delegated Admin to grant access to all permissions at once.
 
 ## Before you begin
 
@@ -31,7 +31,7 @@ A system administrator can assign a non-administrator user or group as a develop
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **My Company Applications**.
 
-2.  Select the name of the application to which you want to add developers.
+2.  Select the name of the application to which you are adding developers.
 
     The system opens the application record.
 
@@ -43,14 +43,14 @@ A system administrator can assign a non-administrator user or group as a develop
 
     **Note:** Developer permissions are available only for scoped apps, not global apps.
 
-4.  Select the type of developer \(or user without system admin roles\) you want to assign.
+4.  Select the type of developer \(or user without system admin roles\) to assign.
 
     |Option|Description|
     |------|-----------|
     |**Developers**|To add individual users as developers or deployers.|
     |**Groups**|To add all members of a group as developers or deployers.|
 
-5.  In **Developer Name** or **Group Name**, enter the name of the user or group you want to grant developer or deployment permissions.
+5.  In **Developer Name** or **Group Name**, enter the name of the user or group to grant developer or deployment permissions to.
 
 6.  Select specific developer and deployment permissions for the application, or select **Delegated Admin** to quickly grant access to all permissions for the application.
 

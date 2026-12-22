@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Discovery, Admin, Workspace]
 breadcrumb: [Discovery for Google Cloud Platform, Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a GCP Discovery schedule in Discovery Admin Workspace
@@ -53,15 +55,15 @@ Role required: discovery\_admin
 
 8.  Select a cloud account.
 
-<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d135720e356">
+<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d139027e358">
 
 Option
 
-</th><th align="left" id="d135720e359">
+</th><th align="left" id="d139027e361">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d135720e365">
+</th></tr></thead><tbody><tr><td id="d139027e367">
 
 **Existing cloud account**
 
@@ -69,7 +71,7 @@ Description
 
 Select an existing cloud account on your instance. Once an account is selected, the **Account name** and **Project ID/Folder ID** fields auto-populate.
 
-</td></tr><tr><td id="d135720e380">
+</td></tr><tr><td id="d139027e382">
 
 **New cloud account**
 

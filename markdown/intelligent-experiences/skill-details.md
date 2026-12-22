@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Now Assist, Analytics, skills details, dashboard, generative AI, Gen AI, sn\_na\_analytics\_viewer]
 breadcrumb: [Skills performance, Using AI Analytics, Analyzing AI performance, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Skill details
@@ -30,7 +32,7 @@ The indicators on the Skill details dashboard page provide the following insight
 
 The indicators on skill details pages might differ based on the skill selected. For example, summarization skills might have different set of indicators compared to generation skills because each skill is mapped to its own dashboard that contains a set of indicators related to the skill.
 
-The AI Analytics dashboard comes with some default skill-to-dashboard mappings to get you started. The default dashboards are visible to users with the AI Analytics Viewer \[sn\_na\_analytics.viewer\] role. You can create your own dashboards and map them to skills. See [Create a dashboard with the in-line editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/create-db-in-ac.md) and [Map a skill to a dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/map-a-skill-to-a-dashboard.md) for more information on creating custom dashboards and mapping them to skills, respectively.
+The AI Analytics dashboard comes with some default skill-to-dashboard mappings to get you started. The default dashboards are visible to users with the AI Analytics Viewer \[sn\_na\_analytics.viewer\] role. You can create your own dashboards and map them to skills. See [Create a Platform Analytics dashboard with the inline editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/create-db-in-ac.md) and [Map a skill to a dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/map-a-skill-to-a-dashboard.md) for more information on creating custom dashboards and mapping them to skills, respectively.
 
 The following indicators are for the Flow Generation skill.
 

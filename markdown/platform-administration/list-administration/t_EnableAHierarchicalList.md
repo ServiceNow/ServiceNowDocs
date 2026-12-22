@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-09"
 reading_time_minutes: 1
 breadcrumb: [Administer, List administration, Forms, fields, and lists, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Enable a hierarchical list

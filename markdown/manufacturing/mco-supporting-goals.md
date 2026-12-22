@@ -1,6 +1,6 @@
 ---
 title: Supporting goals
-description: 
+description: Add supporting goals to an effectiveness record to track qualitative targets for a Product Quality Investigation.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/manufacturing/mco-supporting-goals.html
 release: brazil
@@ -8,9 +8,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create an effectiveness goal, Create a product quality investigation, Product quality investigation, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Supporting goals
+
+Add supporting goals to an effectiveness record to track qualitative targets for a Product Quality Investigation.
 
 ## Before you begin
 
@@ -26,9 +30,9 @@ Role required: admin
 
 4.  Select **New**.
 
-5.  On the Effectiveness Target form, fill in the details.
+5.  On the supporting form, fill in the details.
 
-    For a description of the field values, see [Effectiveness target form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-qualitative-targets-form.md).
+    For a description of the field values, see [Supporting goals form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-supporting-goals-form.md).
 
 6.  Select **Submit**.
 

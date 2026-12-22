@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Co-owners for an investment, Investment Funding, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage co-owners for an investment
@@ -27,15 +29,15 @@ Role required:
 
 1.  Open a top-level investment or My fund.
 
-<table id="choicetable_xqc_kqr_25b"><thead><tr><th align="left" id="d49025e64">
+<table id="choicetable_xqc_kqr_25b"><thead><tr><th align="left" id="d49414e66">
 
 Option
 
-</th><th align="left" id="d49025e67">
+</th><th align="left" id="d49414e69">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d49025e73">
+</th></tr></thead><tbody><tr><td id="d49414e75">
 
 **To open a top-level investment**
 
@@ -45,7 +47,7 @@ Steps
 2.  Click an investment tile.
 
 
-</td></tr><tr><td id="d49025e103">
+</td></tr><tr><td id="d49414e105">
 
 **To open a My fund**
 

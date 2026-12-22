@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/create-
 release: brazil
 topic_type: task
 last_updated: "2026-09-29"
-reading_time_minutes: 4
+reading_time_minutes: 5
 keywords: [Create your first experience, Prerequisites]
 breadcrumb: [Exploring Lux, Lux Development, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
@@ -179,4 +179,6 @@ The starter app ships 2 routes \(Home and Incidents\), an example component, and
 -   [Lux architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/lux-architecture.md) for how these pieces fit together
 -   [Create a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-a-page.md) to add more routes
 -   [Lux widgets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/widgets.md) to build the widget the scaffold generated
+
+**Parent Topic:**[Exploring Lux](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/exploring-lux.md)
 

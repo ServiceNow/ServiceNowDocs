@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Metadata Extraction]
 breadcrumb: [Extract contract metadata, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work with extracted metadata
@@ -31,15 +33,15 @@ Role required: sn\_cm\_gen\_ai.ai\_contract\_fulfiller
 
 1.  Open a contract repository record where you want to review extracted information.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d630287e71">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d643496e73">
 
 Method
 
-</th><th align="left" id="d630287e74">
+</th><th align="left" id="d643496e76">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d630287e80">
+</th></tr></thead><tbody><tr><td id="d643496e82">
 
 **Contract Workspace**
 
@@ -52,7 +54,7 @@ Steps
 5.  Select the contract repository record.
 
 
-</td></tr><tr><td id="d630287e128">
+</td></tr><tr><td id="d643496e130">
 
 **Workspace used by your application**
 

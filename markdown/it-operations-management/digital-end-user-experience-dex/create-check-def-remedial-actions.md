@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-23"
 reading_time_minutes: 2
 breadcrumb: [Creating a PowerShell remedial action, Creating DEX remedial actions, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a check definition for a custom remedial action
@@ -22,11 +24,11 @@ Create a check definition and link it to the Agent Client Collector \(ACC\) plug
 -   [Sign and verify the ACC plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/sign-verify-plugin.md)
 -   The signed ACC plugin `tar.gz` file must be uploaded to the ServiceNow instance. For more information, see [Create and edit Agent Client Collector plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/create-edit-assets.md).
 
-Role required: admin
+Role required: agent\_client\_collector\_admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Agent Client Collector** &gt; **Configurations** &gt; **Check Definitions**.
+1.  Navigate to **All** &gt; **Agent Client Collector** &gt; **Configuration** &gt; **Check Definitions**.
 
 2.  Select **New**.
 
@@ -38,7 +40,7 @@ Role required: admin
 
     1.  In the **Check type** field, select the Lookup using list icon \[Omitted image "icon-magnifying-glass-blue.png"\] Alt text: to navigate to the Check Types page.
 
-    2.  Always select the `DexContentActions` check type from the list.
+    2.  Always select the `DEXContentActions` check type from the list.
 
 5.  In the **Command** field, enter the name of the `.rb` script included in the ACC plugin package.
 

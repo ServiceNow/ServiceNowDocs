@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-29"
 reading_time_minutes: 1
 breadcrumb: [AI-Native HRSD Implementation, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Index AI search

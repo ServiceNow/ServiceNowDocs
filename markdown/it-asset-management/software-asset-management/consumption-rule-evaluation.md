@@ -8,9 +8,11 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
 last_updated: "2026-09-30"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [Consumption rule, software asset management consumption rule, device based metrics, user based metrics]
 breadcrumb: [Exploring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Consumption rule evaluation
@@ -38,12 +40,32 @@ The license metric on the linked entitlement determines which field the system e
 
     If the device's company matches the consumption rule's company, the installation can consume a license from the entitlement. If it doesn't match, the installation can't consume against that entitlement.
 
+    For installations on virtual machines, reconciliation also evaluates the other configuration items \(CIs\) in the licensing hierarchy. See [Evaluation in virtualized environments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/consumption-rule-evaluation.md).
+
 -   **Per User evaluation scenario**
 
     An entitlement uses the Per User license metric and is linked to a consumption rule that specifies a department. When a software installation attempts to consume a license from this entitlement, the system checks the user's department. That user is the one referenced in the **Assigned to** field of the Software Installation record.
 
     If the user's department matches the consumption rule's department, the installation can consume a license from the entitlement. If it doesn't match, the installation can't consume against that entitlement.
 
+
+## Evaluation in virtualized environments
+
+An installation on a virtual machine \(VM\) depends on a chain of CIs. For example, the VM runs on a host, and the host belongs to a cluster in a datacenter.
+
+Reconciliation evaluates the consumption rule against every CI in this licensing hierarchy. It doesn't evaluate only the device in the **Installed on** field.
+
+Make sure that each CI in the hierarchy has the field value that the consumption rule specifies, such as the company or cost center. Reconciliation skips a CI without a matching value. The installations that depend on that CI can't consume a license from the entitlement.
+
+**Important:** Reconciliation also doesn't consider a CI that has missing relationships. Make sure that the CIs in the hierarchy have the required relationships.
+
+## Cluster without a company
+
+An entitlement uses the Per Device license metric and is linked to a consumption rule that specifies a company. A software installation runs on a VM, the VM runs on a host, and the host belongs to a VMware vCenter cluster in a VMware vCenter datacenter.
+
+The VM and the host have the company that the rule specifies. The cluster and the datacenter have no company, so reconciliation skips them and the installations that depend on them.
+
+The entitlement can show **Not Compliant** with the message `Entitlement missing consumption rule`, even though the rule is configured correctly. To resolve this, set the company on the cluster and the datacenter CIs and run reconciliation again.
 
 **Parent Topic:**[Exploring Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/explore-sam-workspace.md)
 
@@ -53,4 +75,6 @@ The license metric on the linked entitlement determines which field the system e
 [Create consumption rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/create-consumption-rule.md)
 
 [Link consumption rules to entitlements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/link-consumption-rules.md)
+
+[Oracle reconciliation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/oracle-recon.md)
 

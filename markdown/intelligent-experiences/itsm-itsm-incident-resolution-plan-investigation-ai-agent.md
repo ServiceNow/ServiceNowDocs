@@ -16,6 +16,8 @@ This AI agent gets incident details, reviews similar incidents and knowledge art
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent generates an incident resolution plan and posts it in the incident work notes.
 
 1.  Get the details of the incident.

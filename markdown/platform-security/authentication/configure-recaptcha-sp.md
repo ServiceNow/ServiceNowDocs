@@ -19,7 +19,7 @@ To use the Google reCAPTCHA service, you must request an API key pair from Googl
 ## Before you begin
 
 -   Request an API key pair \(a site key and a secret\) from Google at [https://www.google.com/recaptcha](https://www.google.com/recaptcha).
--   Role required: external\_user\_self\_registration\_admin
+-   Role required: user\_registration\_admin
 
 ## About this task
 

@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-11-03"
 reading_time_minutes: 4
-breadcrumb: [Configure Scan Engine properties, Scan Engine properties, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Configure Scan Engine properties, Scan Engine properties, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Configure exception reason properties

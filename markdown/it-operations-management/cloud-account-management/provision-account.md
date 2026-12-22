@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Creating a cloud account, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Provision a cloud account
@@ -36,24 +38,24 @@ Role required: sn\_itom\_cam.cw\_admin
 
     |Field|Description|
     |-----|-----------|
-    |Cloud Provider|This field is automatically set to the cloud provider platform in the request.|
+    |Cloud Provider|Cloud provider platform in the request.|
     |CAM configuration|Configuration name of the cloud organization.|
-    |Organizational unit \(appears for AWS\)|Organizational unit \(OU\) are the list of units populated automatically after discovery is run.|
-    |Management group \(appears for Azure\)|Management groups help you manage multiple subscriptions by applying governance settings that automatically apply to all subscriptions within them. This field is automatically set to the management group found after discovery is performed.|
+    |Organizational unit \(appears for AWS\)|List of units populated automatically after discovery is run.|
+    |Management group \(appears for Azure\)|Management group found after discovery is performed. Management groups help you manage multiple subscriptions by applying governance settings that automatically apply to all subscriptions within them.|
     |Target GovCloud organization \(appears only for AWS GovCloud requests\)|GovCloud organization in which the new GovCloud account is placed.|
     |Target GovCloud organizational unit \(appears only for AWS GovCloud requests\)|Organizational unit in the GovCloud organization to which the new GovCloud account is moved.|
 
 5.  If you are provisioning an Azure account, determine whether to use an existing billing account or create and add a new billing account.
 
-<table id="choicetable_ovb_tlr_dfc"><thead><tr><th align="left" id="d158539e243">
+<table id="choicetable_ovb_tlr_dfc"><thead><tr><th align="left" id="d162697e241">
 
 Option
 
-</th><th align="left" id="d158539e246">
+</th><th align="left" id="d162697e244">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d158539e252">
+</th></tr></thead><tbody><tr><td id="d162697e250">
 
 **Add an existing billing account**
 
@@ -61,7 +63,7 @@ Action
 
 Select an existing account from the drop-down list.
 
-</td></tr><tr><td id="d158539e261">
+</td></tr><tr><td id="d162697e259">
 
 **Create and add a new single account**
 
@@ -74,7 +76,7 @@ Select an existing account from the drop-down list.
 5.  Select **Add**.
 
 
-</td></tr><tr><td id="d158539e306">
+</td></tr><tr><td id="d162697e304">
 
 **Create and add new bulk accounts**
 
@@ -95,15 +97,15 @@ Select an existing account from the drop-down list.
 
     An enrollment account is a management unit within a billing account for organizations with an Enterprise Agreement \(EA\). It organizes and controls Azure subscriptions and resources.
 
-<table id="choicetable_x33_4wr_dfc"><thead><tr><th align="left" id="d158539e395">
+<table id="choicetable_x33_4wr_dfc"><thead><tr><th align="left" id="d162697e393">
 
 Option
 
-</th><th align="left" id="d158539e398">
+</th><th align="left" id="d162697e396">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d158539e404">
+</th></tr></thead><tbody><tr><td id="d162697e402">
 
 **Enrollment account**
 
@@ -111,7 +113,7 @@ Action
 
 Select an existing account.
 
-</td></tr><tr><td id="d158539e413">
+</td></tr><tr><td id="d162697e411">
 
 **Create and add a new single account**
 
@@ -125,7 +127,7 @@ Select an existing account.
 6.  Select **Add**.
 
 
-</td></tr><tr><td id="d158539e462">
+</td></tr><tr><td id="d162697e460">
 
 **Create and add new bulk accounts**
 
@@ -154,9 +156,9 @@ Select an existing account.
 
     The following email notifications are sent:
 
-    -   Request Completed Notification: Sent to the requester when the request is completed.
-    -   Request Completed With Errors Notification: Sent to the ITOM CW Admin Group when the request is completed with provisioning errors.
-    -   Request Error Notification: Sent to the ITOM CW Admin Group when the request encounters an error.
+    -   Request Completed Notification: sent to the requester when the request is completed.
+    -   Request Completed With Errors Notification: sent to the ITOM CW Admin Group when the request is completed with provisioning errors.
+    -   Request Error Notification: sent to the ITOM CW Admin Group when the request encounters an error.
 
 ## Result
 

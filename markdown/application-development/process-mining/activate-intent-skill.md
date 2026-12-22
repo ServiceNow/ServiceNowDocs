@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Working with intent and activity analysis, Configure, ServiceNow Otto for Process Mining, Use, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Activate Intent and Activity Analysis skill
@@ -19,6 +21,8 @@ Activate the skill to use AI to understand the intent of the requester and gain 
 ## Before you begin
 
 Role required: admin
+
+**Important:** This generative AI skill is turned OFF by default.
 
 ## Procedure
 

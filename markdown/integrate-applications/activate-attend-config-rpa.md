@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Embedded Task Automation \(ETA\), Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Activate an attended configuration record in RPA Hub
@@ -34,15 +36,15 @@ Role required: sn\_rpa\_fdn.rpa\_release\_manager, sn\_rpa\_fdn.rpa\_developer, 
 
 3.  Navigate to the Attended Configuration record either from the Attended Configuration menu list or from an attended bot process record's related list.
 
-<table id="choicetable_uqv_q52_vzb"><thead><tr><th align="left" id="d708677e141">
+<table id="choicetable_uqv_q52_vzb"><thead><tr><th align="left" id="d705276e143">
 
 Option
 
-</th><th align="left" id="d708677e144">
+</th><th align="left" id="d705276e146">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d708677e150">
+</th></tr></thead><tbody><tr><td id="d705276e152">
 
 **From an Attended Configuration menu list**
 
@@ -52,7 +54,7 @@ Action
 2.  Open an attended configuration record.
 
 
-</td></tr><tr><td id="d708677e177">
+</td></tr><tr><td id="d705276e179">
 
 **From an attended bot process record's related list**
 

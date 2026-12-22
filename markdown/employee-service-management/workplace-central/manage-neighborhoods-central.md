@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Working with Space Planning, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage neighborhoods using Space Planning
@@ -36,15 +38,15 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
 
 4.  Manage the neighborhoods based on your requirement.
 
-<table id="choicetable_zfx_yfn_g3c"><thead><tr><th align="left" id="d729474e103">
+<table id="choicetable_zfx_yfn_g3c"><thead><tr><th align="left" id="d745961e105">
 
 Action
 
-</th><th align="left" id="d729474e106">
+</th><th align="left" id="d745961e108">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d729474e112">
+</th></tr></thead><tbody><tr><td id="d745961e114">
 
 **Filter neighborhoods**
 
@@ -52,7 +54,7 @@ Steps
 
 You can filter, sort, and group the neighborhoods in the list using filters. For more information about filters, see [Filters and breadcrumbs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_UsingFiltersAndBreadcrumbs.md).
 
-</td></tr><tr><td id="d729474e125">
+</td></tr><tr><td id="d745961e127">
 
 **Create a neighborhood**
 
@@ -66,7 +68,7 @@ For a description of the field values, see the Neighborhood Form table in [Creat
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d729474e161">
+</td></tr><tr><td id="d745961e163">
 
 **Edit neighborhood details**
 
@@ -84,6 +86,8 @@ For a description of the field values, see the Neighborhood Form table in [Creat
 </table>
 -   **[Manage a single neighborhood](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/manage-single-neighborhood.md)**  
 Edit the details of a neighborhood like the spaces, workplace profiles, space assignment tasks, and user assignment rules.
+-   **[Restrict a neighborhood to its assigned users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/restrict-a-neighborhood.md)**  
+Restrict a neighborhood so that only the users assigned to it can use its spaces, for example to reserve a business group's spaces for that group.
 
 **Parent Topic:**[Working with Space Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/working-with-space-planning.md)
 

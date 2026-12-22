@@ -11,6 +11,8 @@ last_updated: "2026-10-06"
 reading_time_minutes: 5
 keywords: [Service Mapping, ITOM, CMDB, Configuration item, service map, unified service, Keystone, service instance, service\_mapping\_admin]
 breadcrumb: [Choose the right method for discovering and mapping services, Exploring Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Multi-source service mapping
@@ -42,7 +44,7 @@ Multi-source service mapping can combine data from the following sources:
     -   Traffic-based mapping is based on network traffic connections between devices and applications. This method helps identify communication patterns and dependencies based on actual network behavior.
 -   **Manual service maps**
 
-    Manually selecting specific CIs without automation. By converting manual services to a dynamic application services, you can synchronize the manually created CI relationships into a Service Map view. These maps are maintained by administrators and are best fit for static services. For more information, see: [Convert legacy manual services to dynamic application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/convert-manual-app-ser-to-dynamic.md)
+    Manually selecting specific CIs without automation. By converting manual services to dynamic service instances, you can synchronize the manually created CI relationships into a Service Map view. These maps are maintained by administrators and are best fit for static services. For more information, see: [Convert legacy manual services to dynamic application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/convert-manual-app-ser-to-dynamic.md)
 
 
 ## Key benefits

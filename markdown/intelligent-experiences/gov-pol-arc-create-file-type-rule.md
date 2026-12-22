@@ -9,6 +9,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, file type rule, file extensions, file access, arc policies]
 breadcrumb: [Working with Arc policy rules, Managing Arc policies, Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Create a file type rule for an Arc policy
@@ -25,17 +27,19 @@ Arc checks file type rules before it reads or changes a file. Only the extension
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies** &gt; **Arc policies**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies** &gt; **Arc policies**.
 
 2.  Select the policy you want to update.
 
-3.  Select the **File types** tab.
+3.  Select **More**.
 
-4.  Select **Create file types**.
+4.  Select **File type rules**.
+
+5.  Select **Create file type rules**.
 
     If the policy already has file type rules, select **+ Add rule** instead.
 
-5.  On the form, fill in the fields.
+6.  On the form, fill in the fields.
 
 <table id="table_file_type_fields"><thead><tr><th>
 
@@ -106,12 +110,12 @@ The agent can't read or change the files. This is the default.
 Compliance reason for the rule, kept for your audit trail, for example, Block spreadsheet access to prevent exposure of personal data.
 
 </td></tr></tbody>
-</table>6.  Select **Create**.
+</table>7.  Select **Create**.
 
 
 ## Result
 
-The rule appears on the policy's **File types** tab, and Arc applies it for the users the policy covers at their next policy sync.
+The rule appears on the policy's **File type rules** tab, and Arc applies it for the users the policy covers at their next policy sync.
 
 ## Example: Keep private keys and certificates out of reach
 

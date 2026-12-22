@@ -8,8 +8,10 @@ product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # On-Call Scheduling in Service Operations Workspace
@@ -63,7 +65,7 @@ Select the Experts On-call icon \(\[Omitted image "experts-on-call.png"\] Alt te
 To view the escalation details and dynamic tracking of an on-call escalation, select the on-call escalations icon \(\[Omitted image "on-call-escalation.png"\] Alt text: On-call escalations icon.\) from the Contextual side panel.
 
 -   **[Configuring On-Call Scheduling in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/configuring-oncall-scheduling-sow.md)**  
-Configure On-Call Scheduling in Service Operations Workspace \(SOW\) for your organizational needs by using a suite of features to fulfill the requirements.
+Configure On-Call Scheduling in Service Operations Workspace to schedule and manage work shifts, shift members, and notification preferences.
 -   **[Scheduling in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/scheduling-in-service-operation-workspace.md)**  
 View and manage schedules, shifts and time-off requests.
 -   **[On-call support for an incident in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/on-call-sow.md)**  

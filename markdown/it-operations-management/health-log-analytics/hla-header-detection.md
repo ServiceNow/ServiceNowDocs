@@ -8,9 +8,11 @@ product: Health Log Analytics
 classification: health-log-analytics
 topic_type: concept
 last_updated: "2026-11-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [ServiceNow, Health Log Analytics, HLA, transport header, inner log message, disable header properties detection, automatic header detection, source type structure, shipping information, raw message]
 breadcrumb: [Log data auto-mapping and mapping, Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Header properties detection in Health Log Analytics
@@ -28,6 +30,12 @@ You can disable header properties detection for a data input. In this case, the 
 -   The data input forwards the logs fully parsed.
 
 For the procedure to disable header properties detection, see [Map raw log data manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/health-log-analytics/hla-data-input-mapping.md).
+
+## Nested log format detection
+
+Some logs contain a second log inside the first. For example, a log forwarder such as Fluentd adds an outer layer with its own timestamp, level, logger, and message, and the message itself holds the actual log. Header properties detection extracts the properties of the outer layer. HLA nested log format detection extracts the properties of the inner log, so that alerts and insights can use them.
+
+With nested format detection, HLA examines the inner message while it analyzes your log data. If the timestamps in the inner message have the same format and appear in about the same position across the sampled logs, HLA identifies a nested format. It then sends the inner message to the AI parser, which generates a parser for the inner log. The parser extracts additional properties, such as the service and host, that support alert creation and give more detailed insights into your logs.
 
 **Parent Topic:**[Log data auto-mapping and mapping in Health Log Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/health-log-analytics/hla-data-input-automapping.md)
 

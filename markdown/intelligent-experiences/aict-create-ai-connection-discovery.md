@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring connectors, Configuring integrations, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Create an AI connection for discovery
@@ -22,7 +24,7 @@ Confirm the following are in place:
 -   The com.sn\_ai\_disc and sn\_sgc\_central plugins installed on your instance. Without both plugins, the **Connectors** tab doesn't appear.
 -   The credentials required to authenticate Control Tower to the external platform. Credential requirements vary by connector.
 
-Role required: sn\_ai\_disc.discovery\_admin and sn\_cmdb\_int\_util.sgc\_admin
+Role required: sn\_ai\_governance.workspace\_admin
 
 ## About this task
 
@@ -30,7 +32,7 @@ A connector is the mechanism; an AI connection is the configured instance of a c
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Connectors**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Connectors**.
 
 2.  On the **Available Connectors** tab, select the connector that you want to use.
 

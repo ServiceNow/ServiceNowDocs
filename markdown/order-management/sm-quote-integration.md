@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-28"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Quote Experience, Configure, price, quote, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Subscription Management in Quote Experience

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring proxy actions, Work order tasks, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add resources to take proxy actions
@@ -28,15 +30,15 @@ Role required: sn\_fsm\_proxy\_actn.proxy\_admin
 
 3.  Choose from the following.
 
-<table id="choicetable_add_resources_proxy"><thead><tr><th align="left" id="d45489e95">
+<table id="choicetable_add_resources_proxy"><thead><tr><th align="left" id="d46215e97">
 
 Option
 
-</th><th align="left" id="d45489e98">
+</th><th align="left" id="d46215e100">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d45489e104">
+</th></tr></thead><tbody><tr><td id="d46215e106">
 
 **Add roles to take proxy actions**
 
@@ -48,7 +50,7 @@ Steps
 4.  Select **Submit**.
 
 
-</td></tr><tr><td id="d45489e137">
+</td></tr><tr><td id="d46215e139">
 
 **Add users to take proxy actions**
 

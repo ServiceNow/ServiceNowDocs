@@ -1,79 +1,40 @@
 ---
 title: Data model for Partner Relationship Management
-description: The Partner Relationship Management data model provides a framework to map the relationship between channel partners and programs.
+description: The Partner Relationship Management data model organizes tables for channel partners, partner programs, deal registrations, and segments, and defines how those tables relate to each other.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/data-model-for-partner-relationship-management.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
-breadcrumb: [Configure Partner Relationship Management, Configure, Sales Customer Relationship Management]
+breadcrumb: [Partner Relationship Management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Data model for Partner Relationship Management
 
-The Partner Relationship Management data model provides a framework to map the relationship between channel partners and programs.
+The Partner Relationship Management data model organizes tables for channel partners, partner programs, deal registrations, and segments, and defines how those tables relate to each other.
 
-Add data in the Channel Partner \[sn\_prm\_channel\_partner\] and Partner Program \[sn\_prm\_partner\_program\] tables and create a relationship between the two tables in the Partner Program relationship \[sn\_prm\_partner\_program sn\_prm\_partner\_program\_relationship\] table.
+## Data model areas
 
-<table id="table_rfz_1fw_1fc"><thead><tr><th>
+The Partner Relationship Management data model organizes its tables by area. Each area has its own data model topic with the tables, their relationships, and links to the field reference for each table.
 
-Task
+## Data models by area
 
-</th><th>
+-   : channel partners, partner programs, program membership, and program criteria and segment mapping.
+-   [Data model for Deal Registration Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/data-model-for-deal-registration-management.md): deal registrations, line items, deal types, and the tasks that enterprise teams complete to review a deal.
+-   [Data model for Segment Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/data-model-for-segment-management.md): segments that partner programs map to.
 
-Role
+-   **[Data model for Segment Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/data-model-for-segment-management.md)**  
+The Segment table and related tables map segments to partner programs and track partner progression toward the next tier.
 
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-
-
-</td><td>
-
--   Enterprise admin \(sn\_prm.enterprise\_partner\_admin\)
--   Channel partner writer \(sn\_prm.channel\_partner\_writer\)
-
-</td><td>
-
-Manage information related to channel partners.
-
-</td></tr><tr><td>
-
-
-
-</td><td>
-
--   Enterprise admin \(sn\_prm.enterprise\_partner\_admin\)
--   Partner program writer \(sn\_prm.partner\_program\_writer\)
-
-</td><td>
-
-Enable channel partners to participate in structured programs to build customer relationships.
-
-</td></tr><tr><td>
-
-
-
-</td><td>
-
--   Enterprise admin \(sn\_prm.enterprise\_partner\_admin\)
--   Partner program relationship writer \(sn\_prm.partner\_program\_rel\_writer\)
-
-</td><td>
-
-Establish a relationship between channel partners and partner programs.
-
-</td></tr></tbody>
-</table>**Parent Topic:**[Configure Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-partner-relationship-management.md)
+**Parent Topic:**[Configuring Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-prm.md)
 
 **Related topics**  
 
 
 [Install Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/install-partner-relationship-management.md)
 
-[Roles and components of Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/roles-and-components-of-partner-relationship-management.md)
+[Roles and components installed with Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/roles-and-components-of-partner-relationship-management.md)
 

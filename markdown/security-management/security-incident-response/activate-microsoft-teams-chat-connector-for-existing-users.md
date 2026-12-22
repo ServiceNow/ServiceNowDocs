@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Client Secret value, Establish Microsoft Teams Graph connection on ServiceNow AI Platform, Integrate, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate MS Teams chat connector for MS Teams Graph Spoke user
@@ -28,16 +32,16 @@ Role required: Azure admin \(for the Azure portal permission steps\),admin\(for 
 
     -   Navigate to your registered application on Azure portal which is used by Microsoft Teams Graph Spoke.
     -   Navigate to **API Permissions** section to configure the required API permissions.
-    -   Click **Add a permission**.
+    -   Select **Add a permission**.
     -   Select **Microsoft Graph**.
     -   To use the Microsoft Teams Connector application, you need to add two more delegated permissions to your application from the Azure portal: "ChannelMember.ReadWrite.All" and "TeamMember.ReadWrite.All".
-    -   After adding the above required permissions, click on **Grant admin consent**.
+    -   After adding the above required permissions, select **Grant admin consent**.
     **Configure MS Teams on ServiceNow AI Platform Instance for an existing user:**
 
     -   Navigate to **Connection &amp; Credential Aliases**.
     -   Select **Microsoft Teams Spoke** record.
     -   Select the Credential record associated with Microsoft Teams Spoke.
-    -   Click **Get OAuth Token**. A confirmation message displays that the OAuth Refresh token is available.
+    -   Select **Get OAuth Token**. A confirmation message displays that the OAuth Refresh token is available.
     As an existing user, you have now completed integrating Microsoft Teams chat connector application with Microsoft Teams Graph API.
 
 

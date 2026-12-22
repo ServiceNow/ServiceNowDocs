@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-16"
 reading_time_minutes: 2
 breadcrumb: [Issue workflows, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Reassign an issue's workflow
@@ -46,15 +48,15 @@ Reassignment preserves the issue's attachments and related records, including re
 
     The warning and the confirmation label depend on the issue's grouping status.
 
-<table id="choicetable_reassignment_confirmation"><thead><tr><th align="left" id="d231937e156">
+<table id="choicetable_reassignment_confirmation"><thead><tr><th align="left" id="d234863e158">
 
 Issue grouping status
 
-</th><th align="left" id="d231937e159">
+</th><th align="left" id="d234863e161">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d231937e165">
+</th></tr></thead><tbody><tr><td id="d234863e167">
 
 **Standalone issue, or an issue in a group managed from the child \(__Manage child__\)**
 
@@ -62,7 +64,7 @@ Action
 
 A warning indicates that the issue's current workflow will be replaced. Select **Change workflow**.
 
-</td></tr><tr><td id="d231937e183">
+</td></tr><tr><td id="d234863e185">
 
 **Child issue in a group managed from the parent \(__Manage parent__\)**
 
@@ -70,7 +72,7 @@ A warning indicates that the issue's current workflow will be replaced. Select *
 
 A warning indicates that the issue will be removed from the group and become a standalone issue, because all issues in a **Manage parent** group must use the same workflow. Select **Change workflow and remove from group**.
 
-</td></tr><tr><td id="d231937e204">
+</td></tr><tr><td id="d234863e206">
 
 **Parent issue in a group managed from the parent \(__Manage parent__\)**
 

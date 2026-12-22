@@ -8,8 +8,10 @@ product: Contract Management Pro
 classification: contract-management-pro
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure data permissions for AI skills
@@ -60,15 +62,11 @@ You must configure the necessary roles for your workspace to ensure that skills 
 **Related topics**  
 
 
-[Select large language models for use cases in ServiceNow Otto for Contract Management Pro]()
+[Install the Contract Management Pro - Prime plugin]()
 
-[Configuring contract metadata extraction]()
+[Select large language models for use cases in ServiceNow Otto for Contract Management Pro]()
 
 [Configuring contract analysis]()
 
-[Configuring contract obligation extraction]()
-
 [Configuring agentic workflows in ServiceNow Otto for Contract Management Pro]()
-
-[Post-upgrade steps for ServiceNow Otto for Contract Management Pro]()
 

@@ -9,6 +9,8 @@ last_updated: "2026-11-02"
 reading_time_minutes: 5
 keywords: [Install, ServiceNow Otto, plugins, Admin, console, Journey Checklist]
 breadcrumb: [Configuring plugins and skills in AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Install AI plugins in AI Admin Hub
@@ -88,15 +90,15 @@ AI applications often function interdependently. AI Suites help reduce runtime e
 
 11. Install the application now or schedule installation for a later time.
 
-<table><thead><tr><th align="left" id="d142736e465">
+<table><thead><tr><th align="left" id="d148059e467">
 
 Installation option
 
-</th><th align="left" id="d142736e468">
+</th><th align="left" id="d148059e470">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d142736e474">
+</th></tr></thead><tbody><tr><td id="d148059e476">
 
 **Install now**
 
@@ -106,7 +108,7 @@ Procedure
 2.  Select **Install**.
 
 
-</td></tr><tr><td id="d142736e498">
+</td></tr><tr><td id="d148059e500">
 
 **Install later**
 

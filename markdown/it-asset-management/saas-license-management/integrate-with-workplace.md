@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Workplace from Facebook
@@ -92,15 +96,15 @@ If you’re using Software Asset Workspace, the option to create the Workplace f
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d112492e263">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d114861e267">
 
 Interface
 
-</th><th align="left" id="d112492e266">
+</th><th align="left" id="d114861e270">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d112492e272">
+</th></tr></thead><tbody><tr><td id="d114861e276">
 
 **Core UI**
 
@@ -111,7 +115,7 @@ Action
 3.  Select **Workplace from Facebook Integration Profile**.
 
 
-</td></tr><tr><td id="d112492e314">
+</td></tr><tr><td id="d114861e318">
 
 **Software Asset Workspace**
 

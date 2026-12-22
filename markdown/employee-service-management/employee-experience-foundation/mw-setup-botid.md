@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-01-06"
 reading_time_minutes: 1
 breadcrumb: [Moveworks for Employee Center, Configuring Employee Center, Employee Center, Employee Center \(Pro\), Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure bot ID and AI assistant

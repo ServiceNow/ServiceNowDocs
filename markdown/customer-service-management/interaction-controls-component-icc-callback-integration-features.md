@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Callback, CCaaS callback, ICC Callback, Callback requests]
 breadcrumb: [Integrating with contact centers, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Integrating contact centers with Interaction Controls Component \(ICC\) for callbacks

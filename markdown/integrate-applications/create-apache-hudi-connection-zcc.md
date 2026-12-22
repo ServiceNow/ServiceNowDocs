@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Apache Hudi, Community connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an Apache Hudi connection
@@ -117,15 +119,15 @@ AWS region where your S3 bucket is located.
 </td></tr></tbody>
 </table>4.  Configure the metastore that you want to use with Apache Hudi.
 
-<table id="choicetable_xqf_z3l_rfc"><thead><tr><th align="left" id="d146564e258">
+<table id="choicetable_xqf_z3l_rfc"><thead><tr><th align="left" id="d145874e260">
 
 Option
 
-</th><th align="left" id="d146564e261">
+</th><th align="left" id="d145874e263">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d146564e267">
+</th></tr></thead><tbody><tr><td id="d145874e269">
 
 **Hive Thrift**
 
@@ -141,7 +143,7 @@ Description
 3.  Enter the truststore password.
 
 
-</td></tr><tr><td id="d146564e302">
+</td></tr><tr><td id="d145874e304">
 
 **AWS Glue**
 

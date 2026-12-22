@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-10-28"
 reading_time_minutes: 12
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Oracle GLAS data collection using patterns
@@ -111,8 +113,6 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
     -   CMDB CI Class Models
 -   **Verify operating system privileges**
 
-    Verify that your Windows or UNIX user can write temporary files under `/tmp`.
-
     Verify that you can run the following operating system commands:
 
     -   ls
@@ -129,7 +129,7 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 
 -   **Verify the following Oracle privileges**
 
-    Verify that you have applicative credentials for the Oracle instance \(cmdb\_ci\_db\_ora\_instance\) that have the following privileges:
+    Verify that the Oracle user has the following privileges:
 
     -   Read permissions on the `tnsnames.ora` file.
     -   Permissions to execute the `sqlplus` command.
@@ -455,7 +455,7 @@ DMSYS.DM$MODEL
 
 -   **Use Oracle Wallet authentication instead of applicative credentials**
 
-    For more information, see [Oracle Wallet authentication for database discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/oracle-wallet-authentication.md).
+    Oracle Wallet authentication is an alternative to applicative credentials for Oracle database discovery. The Oracle credentials stay in a wallet that you manage on the database host or the MID Server host, and they aren't stored on the ServiceNow AI Platform. A central wallet on the MID Server host is currently supported only for Oracle databases running on Linux and UNIX based OS systems, and the MID Server must run on Windows. For more information, see [Oracle Wallet authentication for database discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/oracle-wallet-authentication.md).
 
 -   **For virtual machines: Verify virtual machine credentials**
 

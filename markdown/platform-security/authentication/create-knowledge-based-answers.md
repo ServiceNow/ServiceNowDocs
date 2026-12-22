@@ -144,7 +144,7 @@ Custom script that validates the caller's answer against an external system and 
 
     3.  Script Configuration as **Authentication**: Validate against an external system during authentication:
 
-        **Note:** KBA Answers - **Script Configuration**: Works only for users with the `snc_external` role.
+        **Note:** KBA Answers - **Script Configuration**: Works only for users with the `snc_external` role. The snc\_external role is provided by the Explicit Roles plugin \(`com.glide.explicit_roles`\), which is available only with HR Service Delivery and Customer Service Management applications.
 
 <table><thead><tr><th>
 
@@ -194,7 +194,7 @@ Custom script that verifies the caller's answer against an external system and r
 
 ## Result
 
-You're redirected to the Knowledge Based Answers list view. Verify if your answer is successfully added.
+You're redirected to the Knowledge Based Answers list view. Your answer is added to the list alongside the out-of-box answers.
 
 \[Omitted image "kba-answers-3.png"\] Alt text: Knowledge Based Answers - list
 

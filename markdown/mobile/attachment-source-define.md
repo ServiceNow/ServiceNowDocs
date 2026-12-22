@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Working with images and attachments, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Define attachment sources available to users
@@ -42,15 +44,15 @@ This feature is supported for all attachment locations including: activity strea
 
 3.  Select the attachment location for where you want to control the origin of the attachment source.
 
-<table id="choicetable_odj_n5y_zdc"><thead><tr><th align="left" id="d93670e124">
+<table id="choicetable_odj_n5y_zdc"><thead><tr><th align="left" id="d94971e126">
 
 Attachment location
 
-</th><th align="left" id="d93670e127">
+</th><th align="left" id="d94971e129">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d93670e133">
+</th></tr></thead><tbody><tr><td id="d94971e135">
 
 **Function**
 
@@ -68,7 +70,7 @@ Values can be `camera`, `files`, or `gallery`, or any combination separated by c
 7.  Select **Save**.
 
 
-</td></tr><tr><td id="d93670e211">
+</td></tr><tr><td id="d94971e213">
 
 **Activity stream**
 
@@ -83,7 +85,7 @@ Values can be `camera`, `files`, or `gallery`, or any combination separated by c
 7.  Select **Save**.
 
 
-</td></tr><tr><td id="d93670e263">
+</td></tr><tr><td id="d94971e265">
 
 **Input form screen**
 

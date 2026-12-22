@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Form field information for Project Workspace, Project Workspace reference, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Resource assignment form
@@ -53,6 +55,14 @@ Effort
 Effort of the resource assignment.-   If you select **Hours**, the number of allocated hours for a selected resource is displayed.
 -   If you select **FTE**, the number of units for the full-time equivalent value for a selected resource is displayed. By default resource assignment is created with 1 FTE \(1FTE=8 hours\) effort.
 -   If you select **Person days**, the number of days for the selected resource is displayed.
+
+</td></tr><tr><td>
+
+Name
+
+</td><td>
+
+Name of the resource assignment. If you leave this field empty, the system populates it with the resource assignment number and its attributes.
 
 </td></tr><tr><td>
 
@@ -171,6 +181,14 @@ Offset
 </td><td>
 
 Difference between actual or planned start date of project or task and resource assignment start date.
+
+</td></tr><tr><td>
+
+Notes
+
+</td><td>
+
+Additional details about the resource assignment to help the resource manager or project manager.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Form field information for Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/form-field-information-for-project-workspace.md)

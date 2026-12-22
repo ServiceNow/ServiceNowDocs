@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [authorized users, user personas, catalog item access, consumer admin]
 breadcrumb: [Remote catalogs, Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Service Exchange authorized users and personas

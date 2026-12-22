@@ -1,43 +1,40 @@
 ---
-title: Install the Recommended Actions application
-description: You can install the Recommended Actions application \(sn\_cs\_nb\_action\) if you have the admin role.If the application does NOT include demo data or it does NOT install related applications and plugins, delete or revise the following sentence. JW - No demo data per dev team.
+title: Install Recommended Actions - Advanced
+description: Install the Recommended Actions - Advanced application to create recommendations based on Artificial Intelligence and Machine Learning models developed using ServiceNow Predictive Intelligence.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/install-recommended-actions-cs-app.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+breadcrumb: [Setting up Recommended Actions, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Install the Recommended Actions application
+# Install Recommended Actions - Advanced
 
-You can install the Recommended Actions application \(sn\_cs\_nb\_action\) if you have the admin role.
+Install the Recommended Actions - Advanced application to create recommendations based on Artificial Intelligence and Machine Learning models developed using ServiceNow® Predictive Intelligence.
 
 ## Before you begin
 
+-   Verify that the Recommended Actions for Service application is installed.
 -   Ensure that the application and all of its associated ServiceNow Store applications have valid ServiceNow entitlements. For more information, see [Get entitlement for a ServiceNow product or application](https://store.servicenow.com/$appstore.do#!/store/help?article=KB0030186).
--   Review the [Recommended Actions](https://store.servicenow.com/sn_appstore_store.do#!/store/application/427fe83177221010d7159b71a91061e1/28.0.0?referer=%2Fstore%2Fsearch%3Flistingtype%3Dallintegrations%25253Bancillary_app%25253Bcertified_apps%25253Bcontent%25253Bindustry_solution%25253Boem%25253Butility%25253Btemplate%25253Bgenerative_ai%25253Bsnow_solution%26q%3Drecommended%2520actions&sl=sh) application listing in the ServiceNow Store for information on dependencies, licensing or subscription requirements, and release compatibility.
+-   Review the Recommended Actions - Advanced application listing in the ServiceNow Store for information on dependencies, licensing or subscription requirements, and release compatibility.
 
 Role required: admin
 
 ## About this task
 
-The following items are installed with Recommended Actions:
-
--   Store applications: Recommended Actions
--   Roles
--   Tables
-
-For more information, see [Components installed with Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-installed-components.md).
-
-To create recommendations based on Artificial Intelligence and Machine Learning models developed using ServiceNow® Predictive Intelligence, install Recommended Actions - Advanced.
+Recommended Actions - Advanced extends Recommended Actions so that you can create recommendations based on Artificial Intelligence and Machine Learning models that you develop using ServiceNow® Predictive Intelligence.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **All Available Applications** &gt; **All**.
 
-2.  Find the Recommended Actions application \(sn\_nb\_action\) using the filter criteria and search bar.
+2.  Find the Recommended Actions - Advanced application using the filter criteria and search bar.
 
     You can search for the application by its name or ID. If you cannot find the application, you might have to request it from the ServiceNow Store.
 
@@ -55,4 +52,8 @@ To create recommendations based on Artificial Intelligence and Machine Learning 
 
 6.  Select **Install**.
 
+
+## What to do next
+
+After the installation, create contexts, rules, and recommendations that use your Predictive Intelligence models. See [Contexts in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-contexts.md) and [Rules in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-rules.md).
 

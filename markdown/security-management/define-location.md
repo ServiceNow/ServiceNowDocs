@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Locations, IoC Repository, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define Location
@@ -26,15 +28,15 @@ Role required: sn\_ti.admin
 
 3.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d219201e82">
+<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d224872e84">
 
 Field
 
-</th><th align="left" id="d219201e85">
+</th><th align="left" id="d224872e87">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d219201e91">
+</th></tr></thead><tbody><tr><td id="d224872e93">
 
 **Name**
 
@@ -42,7 +44,7 @@ Description
 
 Enter a descriptive name to identify the location.
 
-</td></tr><tr><td id="d219201e100">
+</td></tr><tr><td id="d224872e102">
 
 **Street Address**
 
@@ -50,7 +52,7 @@ Enter a descriptive name to identify the location.
 
 The street address that this location describes. This property includes all aspects or parts of the street address.
 
-</td></tr><tr><td id="d219201e109">
+</td></tr><tr><td id="d224872e111">
 
 **City**
 
@@ -58,7 +60,7 @@ The street address that this location describes. This property includes all aspe
 
 The city that this location is in.
 
-</td></tr><tr><td id="d219201e118">
+</td></tr><tr><td id="d224872e120">
 
 **Postal Code**
 
@@ -66,7 +68,7 @@ The city that this location is in.
 
 The postal code that this location is in.
 
-</td></tr><tr><td id="d219201e128">
+</td></tr><tr><td id="d224872e130">
 
 **Region**
 
@@ -74,7 +76,7 @@ The postal code that this location is in.
 
 The region that this location is in.
 
-</td></tr><tr><td id="d219201e137">
+</td></tr><tr><td id="d224872e139">
 
 **Country**
 
@@ -82,7 +84,7 @@ The region that this location is in.
 
 The country that this location is in.
 
-</td></tr><tr><td id="d219201e146">
+</td></tr><tr><td id="d224872e148">
 
 **Latitude**
 
@@ -90,7 +92,7 @@ The country that this location is in.
 
 The latitude of the Location in decimal degrees. Positive numbers describe latitudes north of the equator, and negative numbers describe latitudes south of the equator. The value of this property must be from -90.0 through 90.0 respectively.
 
-</td></tr><tr><td id="d219201e158">
+</td></tr><tr><td id="d224872e160">
 
 **Longitude**
 
@@ -98,7 +100,7 @@ The latitude of the Location in decimal degrees. Positive numbers describe latit
 
 The longitude of the location in decimal degrees. Positive numbers describe longitudes east of the prime meridian and negative numbers describe longitudes west of the prime meridian. The value of this property must be from -180.0 through 180.0, inclusive.
 
-</td></tr><tr><td id="d219201e170">
+</td></tr><tr><td id="d224872e172">
 
 **Source**
 
@@ -106,7 +108,7 @@ The longitude of the location in decimal degrees. Positive numbers describe long
 
 Specifies the threat source from which this record is created.
 
-</td></tr><tr><td id="d219201e179">
+</td></tr><tr><td id="d224872e181">
 
 **Description**
 
@@ -114,7 +116,7 @@ Specifies the threat source from which this record is created.
 
 A description that provides more details and context about the intrusion set, potentially including its purpose and its key characteristics.
 
-</td></tr><tr><td id="d219201e189">
+</td></tr><tr><td id="d224872e191">
 
 **Source ID**
 
@@ -122,7 +124,7 @@ A description that provides more details and context about the intrusion set, po
 
 Unique identifier for this object in the threat source.
 
-</td></tr><tr><td id="d219201e198">
+</td></tr><tr><td id="d224872e200">
 
 **Created Time in Source**
 
@@ -130,7 +132,7 @@ Unique identifier for this object in the threat source.
 
 Specifies the time the object is created in the source.
 
-</td></tr><tr><td id="d219201e207">
+</td></tr><tr><td id="d224872e209">
 
 **Modified Time in Source**
 

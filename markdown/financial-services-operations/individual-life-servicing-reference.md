@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Individual Life Servicing, Life Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Insurance servicing, Insurance, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Individual Life Servicing reference
@@ -19,5 +21,5 @@ Several types of components are installed with activation of the Individual Life
 -   **[Components installed with Individual Life Underwriting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/components-installed-with-individual-life-underwriting.md)**  
 Several types of components are installed with activation of the Individual Life Underwriting plugin, including tables and user roles.
 
-**Parent Topic:**[Individual Life Servicing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/individual-life-servicing.md)
+**Parent Topic:**[Insurance servicing applications reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-servicing-apps-reference.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure, Operational Technology Incident Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure ServiceNow Otto for Operational Technology \(OT\) Service Management
@@ -24,9 +26,9 @@ Role required: admin
 
 Use the AI Admin Hub console to configure ServiceNow Otto for OT Service Management. The console helps you install plugins and configure generative AI skills. For more information, see [Overview tab in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-now-assist.md).
 
-You can also set up AI Enhanced Recommended Actions for OTSM to use with ServiceNow Otto for OT Service Management. For more information, see [Set up AI Enhanced Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/set-up-ai-enhanced-ra-otsm.md).
+You can also set up AI Enhanced Recommended Actions for OTSM to use with ServiceNow Otto for OT Service Management. For more information, see [Set up AI Enhanced Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/recommended-actions-for-otsm/set-up-ai-enhanced-ra-otsm.md).
 
-**Important:** Some generative AI skills, AI agents, and agentic workflows are turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
 
 The following table lists the features and skills that you can access from the AI Admin Hub console.
 

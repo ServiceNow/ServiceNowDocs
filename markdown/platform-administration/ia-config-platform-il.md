@@ -1,5 +1,5 @@
 ---
-title: Configure the Platform module in ServiceNow Otto for Setup
+title: Configure the Platform module in Setup Agent
 description: Complete the following steps to configure the Platform module.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/ia-config-platform-il.html
@@ -7,10 +7,12 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure, ServiceNow Otto for Setup, Get started, ServiceNow AI Platform]
+breadcrumb: [Configure, Setup Agent, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# Configure the Platform module in ServiceNow Otto for Setup
+# Configure the Platform module in Setup Agent
 
 Complete the following steps to configure the Platform module.
 
@@ -45,5 +47,5 @@ Configure and maintain the AI-Search engine to experience a modern search experi
 -   **[Security Settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-security-settings-il.md)**  
 Configure the security settings to maintain the security of your ServiceNow deployments.
 
-**Parent Topic:**[Configure in ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-config-landing.md)
+**Parent Topic:**[Configure in Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-config-landing.md)
 

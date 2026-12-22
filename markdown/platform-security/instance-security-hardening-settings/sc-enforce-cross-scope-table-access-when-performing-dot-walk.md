@@ -8,7 +8,7 @@ product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [dot-walk, cross-scope, access control, security]
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
@@ -25,6 +25,8 @@ To configure this property:
 
 1.  Navigate to `/sys_properties_list.do` on the instance.
 2.  Set the **glide.script.dot\_walk.enforce\_cross\_scope\_access\_all\_tables** property to `true`.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

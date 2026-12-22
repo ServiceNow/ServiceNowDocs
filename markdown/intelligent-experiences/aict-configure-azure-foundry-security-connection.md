@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aict-configure-azure-foundry-security-connection.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-15"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring security connections, Configuring integrations, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Add an Azure AI Foundry connection
@@ -20,9 +22,9 @@ Connect Azure AI Foundry to Super Intelligence Control Tower so that policies an
 Confirm the following:
 
 -   You have an Azure AI Foundry agent already discovered in Control Tower inventory.
--   You have an Azure AD app registration \(service principal\) with a role assignment that permits disabling and enabling agent applications on the target resource group.
+-   You have an Azure AD app registration \(service principal\) with the Foundry User role on each Azure AI Foundry project whose agents you want to contain.
 
-Role required: sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_governance.workspace\_admin
 
 ## About this task
 
@@ -36,11 +38,13 @@ Adding this connection has two parts: first you create a connection and credenti
 
 3.  In the resulting alias record, create a credential and fill in the fields.
 
+    Set the scope in the credential's OAuth Entity Profile to `https://ai.azure.com/.default`.
+
 4.  Select **Submit**.
 
     The Connection &amp; Credential Alias record now has this credential attached.
 
-5.  Navigate to **Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
+5.  Navigate to **Super Intelligence Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
 
 6.  On the **Available connectors** sub-tab, select **Azure AI Foundry**.
 

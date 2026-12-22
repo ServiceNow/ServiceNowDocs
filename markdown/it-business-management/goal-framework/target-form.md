@@ -8,8 +8,10 @@ product: Goal Framework
 classification: goal-framework
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 10
+reading_time_minutes: 11
 breadcrumb: [Reference, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Target form
@@ -167,7 +169,11 @@ Unit of measure
 
 </td><td>
 
-Measure type for the specified value. Usage of the measure such as cost, time, and rate. The available measure types are stored in the Units \[sn\_gf\_units\] table. Unit of measure defines the type of the target as qualitative or quantitative. The available unit of measures for quantitative target are **\#**, **$**, **%**, and **Days**. The available unit of measure for qualitative target is **Yes/No**.
+Measure type for the specified value. Usage of the measure such as cost, time, and rate. The available measure types are stored in the Units \[sn\_gf\_units\] table. Unit of measure defines the type of the target as qualitative or quantitative. The available unit of measures for quantitative target are **\#**, **$**, **%**, and **Days**. The available unit of measure for qualitative target is **Yes/No**.**Note:**
+
+When you change the **Type** field to **Milestone**, the unit of measure changes to **Yes/No**. When you change the type back to a quantitative type, the unit of measure is restored as follows: for a new target, it's the last quantitative unit that you selected on the form, or **Count \(\#\)** if you didn't select one; for an existing target, it's the unit of measure saved on the record.
+
+The last quantitative unit that you selected is remembered only while the target form is open. It isn't saved as a user preference and doesn't carry over to other targets or sessions. For an existing target, select the unit of measure that you want before you save the target.
 
 </td></tr><tr><td>
 
@@ -182,9 +188,9 @@ Target type that signifies the direction of achievement.-   **Maximize**: The di
 -   **Maintain constant**: The actual value must stay within a tolerance band around the final target value in each period.
 -   **Milestone**: Fixed type. Only the qualitative target values are allowed \(that are set in the **Unit of measure** field for the target\) to capture the achievement of the target. The **Milestone** option is applicable only for qualitative targets.
 
-The **Type** and **Unit of measure** fields stay in sync. When you select **Milestone**, the **Unit of measure** field is set to a qualitative unit of measure, **Yes/No** by default. When you select any other type, the **Unit of measure** field is set to the last quantitative unit of measure used for the target, or to **Count\(\#\)** if none was used.
+You can change the type of a target that already has actual values. A confirmation message appears before the change is applied. When you change between two Maintain types, the actual value is kept. When you change between **Maximize**, **Minimize**, and a Maintain type, the actual value and progress of the target are cleared, and any target breakdowns are regenerated. When you change to **Milestone**, any target breakdowns are deleted.
 
- You can change the type of a target that already has actual values. A confirmation message appears before the change is applied. When you change between two Maintain types, the actual value is kept. When you change between **Maximize**, **Minimize**, and a Maintain type, the actual value and progress of the target are cleared, and any target breakdowns are regenerated. When you change to **Milestone**, any target breakdowns are deleted.
+The **Type** and **Unit of measure** fields stay in sync. When you select **Milestone**, the **Unit of measure** field is set to **Yes/No**. When you change the type back to a quantitative type, the **Unit of measure** field is restored as follows. For a new target, it's set to the last quantitative unit that you selected on the form, or **Count \(\#\)** if you didn't select one. For an existing target, it's set to the unit of measure saved on the record. The last quantitative unit that you selected is remembered only while the target form is open. For details, see [Change the type of a target](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/goal-framework/change-target-type-gf.md).
 
 </td></tr><tr><td>
 

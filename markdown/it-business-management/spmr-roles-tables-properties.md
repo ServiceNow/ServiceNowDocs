@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [roles, permissions, SPM Retail]
 breadcrumb: [Reference, Retail Strategic Portfolio Management Suite, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Roles, tables, and properties

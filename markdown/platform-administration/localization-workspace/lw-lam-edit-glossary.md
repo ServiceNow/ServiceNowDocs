@@ -9,7 +9,9 @@ classification: localization-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Language Asset Management, Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, ServiceNow AI Platform]
+breadcrumb: [Language Asset Management, Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Edit a glossary in Language Asset Management
@@ -34,7 +36,7 @@ The following video demonstrates how to add a translation to a source term.\[Omi
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Localization Workspace** &gt; **Language Asset Management.**.
+1.  Navigate to **All** &gt; **Language Governance Center** &gt; **Language Asset Management.**.
 
 2.  On the Glossaries tab, select your glossary from the values in the **Glossary Name** column.
 
@@ -78,7 +80,7 @@ Term
 
 </td><td>
 
-Enter the source term \(the original word or phrase\). Terms can contain spaces, special characters, and punctuation marks.Source terms can be written in languages other than English. However, translation requests in Localization Workspace must be from English to non-English languages.
+Enter the source term \(the original word or phrase\). Terms can contain spaces, special characters, and punctuation marks.Source terms can be written in languages other than English. However, translation requests in Language Governance Center must be from English to non-English languages.
 
 You can enter the same source term multiple times in a glossary. However, each variation must be assigned to either a different Part of Speech or a different Product/Service category.
 

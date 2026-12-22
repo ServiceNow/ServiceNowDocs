@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Summarize a Sidebar discussion by using ServiceNow Otto for IT Service Management \(ITSM\)
@@ -54,15 +56,15 @@ Summarizing Sidebar chats integrated with Microsoft Teams is supported. For more
 
 5.  Add the summary to the incident work notes, and provide feedback about it.
 
-<table id="choicetable_oz1_rtx_1cc"><thead><tr><th align="left" id="d399633e271">
+<table id="choicetable_oz1_rtx_1cc"><thead><tr><th align="left" id="d444793e273">
 
 Option
 
-</th><th align="left" id="d399633e274">
+</th><th align="left" id="d444793e276">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d399633e280">
+</th></tr></thead><tbody><tr><td id="d444793e282">
 
 **Save the summary information by adding it to the incident work notes**
 
@@ -73,7 +75,7 @@ Procedure
 3.  Select **Save to Work notes**.
 
 
-</td></tr><tr><td id="d399633e307">
+</td></tr><tr><td id="d444793e309">
 
 **Provide feedback for the summary**
 

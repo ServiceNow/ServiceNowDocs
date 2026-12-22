@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Allocation workflow, Initiate chargeback, Processing a Visa dispute, Managing disputes integrated with Visa, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Allocation workflow, Chargeback, Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review incoming case filing and appeal
@@ -63,7 +65,7 @@ If you refuse the acquirer's pre-arbitration request, the acquirer may create an
     -   To appeal the outcome, select **Unresolved**.
 12. If the response is **Unresolved**, select `Yes` in the **Create appeal** drop-down.
 
-    An appeal can be created only if certain conditions are met. For more information, see [Allocation workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/allocation-workflow.md).
+    An appeal can be created only if certain conditions are met. For more information, see [Allocation workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/allocation-workflow.md).
 
 13. Enter the **Appeal amount**.
 

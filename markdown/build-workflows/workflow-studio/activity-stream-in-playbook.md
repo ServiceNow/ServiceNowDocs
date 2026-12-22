@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2026-10-15"
 reading_time_minutes: 1
-breadcrumb: [Running Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Run playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Using the activity stream within a playbook
@@ -42,5 +44,5 @@ View tabs for comments and work notes related to a parent or associated record. 
 
 You can view previous activity by scrolling down to the **Activity** section.
 
-**Parent Topic:**[Running Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
+**Parent Topic:**[Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
 

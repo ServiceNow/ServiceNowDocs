@@ -76,7 +76,7 @@ CBS requester\[sn\_cbs.requestor\]
 
 </td></tr><tr><td>
 
-Leverage an intuitive portal navigation with the Advanced Portal Navigation \(APN\) in CBS. Access all your employee portal request forms under APN.**Note:** Merge your existing APN record with the CBS APN record or use the active and default APN setup provided in CBS. For more information on merging your existing APN record to use it in CBS, see .
+Leverage an intuitive portal navigation with the Advanced Portal Navigation \(APN\) in CBS. Access all your employee portal request forms under APN.**Note:** Merge your existing APN record with the CBS APN record or use the active and default APN setup provided in CBS.
 
 </td><td>
 
@@ -137,7 +137,7 @@ CBS requester\[sn\_cbs.requestor\]
 
 To learn more about configuring and using Core Business Suite, see:
 
--   
+-   [Configure Core Business Suite](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/configure-cbs.md)
 -   [Using Core Business Suite](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/cbs-using-parent.md)
 -   [Core Business Suite reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/cbs-reference-parent.md)
 

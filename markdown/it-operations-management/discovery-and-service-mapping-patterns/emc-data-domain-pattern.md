@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Dell Data Domain storage discovery using Patterns
@@ -441,9 +443,9 @@ Netmask \[netmask\]
 The netmask associated with the IP address, defining the subnet to which the IP address belongs.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-Discovery and Service Mapping Patterns create these relationships to support the Data Domain discovery.
+Discovery and Service Mapping Patterns create these relationships and references to support the Data Domain discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 <table id="table_jtg_dtm_pu832"><thead><tr><th>
 
@@ -495,18 +497,6 @@ cmdb\_ci\_storage\_server
 
 </td></tr><tr><td>
 
-cmdb\_ci\_serial\_number
-
-</td><td>
-
-reference
-
-</td><td>
-
-cmdb\_ci\_storage\_server
-
-</td></tr><tr><td>
-
 cmdb\_ci\_storage\_server
 
 </td><td>
@@ -530,5 +520,9 @@ Owns::Owned by
 cmdb\_ci\_ip \_address
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Available on-premise discovery patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/available-patterns.md)
+</table>|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|cmdb\_ci\_serial\_number|Configuration Item \[cmdb\_ci\]|cmdb\_ci\_storage\_server|
+
+**Parent Topic:**[Available on-premise discovery patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/available-patterns.md)
 

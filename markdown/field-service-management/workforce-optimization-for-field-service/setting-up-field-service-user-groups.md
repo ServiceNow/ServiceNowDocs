@@ -10,6 +10,16 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Users, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Setting up Field Service user groups
@@ -278,7 +288,7 @@ Role required: wm\_admin
 
 5.  Use the following tabs to add additional information to the agent user group.
 
-<table><tbody><tr><td id="d113138e433">
+<table><tbody><tr><td id="d117147e437">
 
 **Roles**
 
@@ -288,7 +298,7 @@ Assign one or more roles from the list of available roles to the user group.
 
  For more information on roles and assigning them to user groups, see [Roles installed with Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/r_UserRoleInstallWFieldSrvMgmnt.md) and [Assign a role to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AssignRoleToGroup.md).
 
-</td></tr><tr><td id="d113138e462">
+</td></tr><tr><td id="d117147e466">
 
 **Group Members**
 
@@ -298,7 +308,7 @@ Assign one or more agents from the list of available agents to the user group.
 
  For more information on assigning group members, see [Add a user to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAUserToAGroup.md).
 
-</td></tr><tr><td id="d113138e481">
+</td></tr><tr><td id="d117147e485">
 
 **Groups**
 
@@ -306,7 +316,7 @@ Assign one or more agents from the list of available agents to the user group.
 
 Create a child user group.
 
-</td></tr><tr><td id="d113138e490">
+</td></tr><tr><td id="d117147e494">
 
 **Skills**
 
@@ -316,7 +326,7 @@ Assign one or more skills from the list of available skills to the user group.
 
  For more information on assigning skills, see [Manage Field Service and Customer Service skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/field-service-manager-agent-skills.md).
 
-</td></tr><tr><td id="d113138e512">
+</td></tr><tr><td id="d117147e516">
 
 **Locations Covered**
 
@@ -326,7 +336,7 @@ Assign one or more locations from the list of locations to the user group.
 
  For more information on assigning locations to a group, see [Assign a location to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/c_TerritoryManagement.md).
 
-</td></tr><tr><td id="d113138e535">
+</td></tr><tr><td id="d117147e539">
 
 **Covered by Dispatch Groups**
 
@@ -336,7 +346,7 @@ Assign one or more dispatch groups to the agent user group.
 
  **Important:** The agent user group must be covered by a dispatch group that covers the same locations. If this relationship is missing, the system can't create work order tasks for the group and displays the message *The agent or group does not satisfy task qualification criteria. You must enable Allow assignment override to proceed further.*
 
-</td></tr><tr><td id="d113138e552">
+</td></tr><tr><td id="d117147e556">
 
 **Product Models**
 
@@ -368,7 +378,7 @@ Role required: wm\_admin
 
 5.  Use the following tabs to add additional information to the agent user group.
 
-<table id="choicetable_d42_kbh_3xb"><tbody><tr><td id="d113138e677">
+<table id="choicetable_d42_kbh_3xb"><tbody><tr><td id="d117147e683">
 
 **Roles**
 
@@ -378,7 +388,7 @@ Assign one or more roles from the list of available roles to the user group.
 
  For more information on roles and assigning them to user groups, see [Roles installed with Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/r_UserRoleInstallWFieldSrvMgmnt.md) and [Assign a role to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AssignRoleToGroup.md).
 
-</td></tr><tr><td id="d113138e706">
+</td></tr><tr><td id="d117147e712">
 
 **Group Members**
 
@@ -388,7 +398,7 @@ Assign one or more qualifiers from the list of available qualifiers to the user 
 
  For more information on assigning group members, see [Add a user to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAUserToAGroup.md).
 
-</td></tr><tr><td id="d113138e725">
+</td></tr><tr><td id="d117147e731">
 
 **Groups**
 
@@ -396,7 +406,7 @@ Assign one or more qualifiers from the list of available qualifiers to the user 
 
 Create a child user group.
 
-</td></tr><tr><td id="d113138e734">
+</td></tr><tr><td id="d117147e740">
 
 **Locations Covered**
 
@@ -432,7 +442,7 @@ Role required: admin
 
     For more information about Field Service Roles, see [Roles installed with Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/r_UserRoleInstallWFieldSrvMgmnt.md).
 
-<table id="choicetable_qrz_byd_hxb"><tbody><tr><td id="d113138e883">
+<table id="choicetable_qrz_byd_hxb"><tbody><tr><td id="d117147e891">
 
 **Roles**
 
@@ -442,7 +452,7 @@ Assign one or more roles from the list of available roles to the user group.
 
  For more information on roles and assigning them to user groups, see [Roles installed with Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/r_UserRoleInstallWFieldSrvMgmnt.md) and [Assign a role to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AssignRoleToGroup.md) .
 
-</td></tr><tr><td id="d113138e912">
+</td></tr><tr><td id="d117147e920">
 
 **Group Members**
 
@@ -452,7 +462,7 @@ Assign one or more dispatchers from the list of available dispatchers to the use
 
  For more information on assigning group members, see [Add a user to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_CreateAGroup.md).
 
-</td></tr><tr><td id="d113138e931">
+</td></tr><tr><td id="d117147e939">
 
 **Groups**
 
@@ -460,7 +470,7 @@ Assign one or more dispatchers from the list of available dispatchers to the use
 
 Create a child user group.
 
-</td></tr><tr><td id="d113138e940">
+</td></tr><tr><td id="d117147e948">
 
 **Locations Covered**
 
@@ -470,7 +480,7 @@ Assign one or more locations from the list of locations to the dispatcher user g
 
  For more information on assigning locations to a group, see [Assign a location to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/c_TerritoryManagement.md).
 
-</td></tr><tr><td id="d113138e959">
+</td></tr><tr><td id="d117147e967">
 
 **Assignment Groups Covered\|**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Container image scanning for software decomposition, Kubernetes discovery using patterns, Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Scan container images
@@ -34,7 +36,7 @@ Verify the following setup:
 -   To collect Docker or Kubernetes container image and environment records, you must first run the Docker or Kubernetes discovery before enabling the Container Image Scan feature. For more information, see [Kubernetes discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/kubernetes-discovery.md) and [Docker virtualization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/c-docker-virtualization.md).
 -   Starting with Discovery and Service Mapping Patterns version 1.18.0, the Container Image Scan feature also supports the following:
     -   Using a proxy MID Server to scan the container images in the following repositories: public, self-hosted private, and Amazon Elastic Container Registry \(Amazon ECR\) repositories. To use a proxy MID Server, ensure the MID Server proxy parameters are correctly configured. For more information on proxy parameters, see [MID Server parameters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-parameters.md). For information on bypassing the proxy MID Server for specific internal or private container registries, see [Configure proxy bypass for container registries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/configure-container-proxy-bypass.md).
-    -   Scanning container images in self-hosted private repositories. To scan these repositories, you must create container image repository credentials. For more information, see [Create and test your credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/t_CreateCredential.md) and .
+    -   Scanning container images in self-hosted private repositories. To scan these repositories, you must create container image repository credentials. For more information, see [Create and test your credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/t_CreateCredential.md) and [Container image repository credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/container-image-repo-credential.md).
     -   Collecting image records from Amazon ECR in both public and private repositories. To collect these Amazon ECR image records, you must first run the Amazon ECS resource discovery before enabling the Container Image Scan. The AWS cloud service account created for the Amazon ECS resource discovery is also used for the container image scan. For more information about Amazon ECS resource discovery, see [Amazon ECS resource discovery with Patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-ecs-fargate-discovery.md).
 -   Starting with version 1.27.0, Discovery and Service Mapping Patterns enables you to control whether to link software packages to containers or only to images. For more information, see [Link software package information to images only](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/link-software-package-only-image.md).
 -   Starting with Discovery and Service Mapping Patterns version 1.30.2, you can map MID Servers to specific repositories. Use this option when network access or datacenter location requires specific MID Servers for certain repositories. For more information, see [Map MID Server to container image repository](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/map-mid-server-container-repository.md).
@@ -45,7 +47,7 @@ Role required: admin
 
 1.  Enable the Discovery and Service Mapping Patterns Container Image Scan by setting the system property.
 
-    1.  In the Navigation filter, enter `sys_properties.list`.
+    1.  Select **All** and then enter `sys_properties.list` in the filter.
     2.  In the **Name** search field, enter `sn_itom_pattern.container_image_scan`.
     3.  Set the value to **true**.
 2.  In the URL bar enter: `<instance>.service-now.com/sn_itom_pattern_container_image_scan_status_list.do` to review the scan status of the images.

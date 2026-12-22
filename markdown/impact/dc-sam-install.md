@@ -18,7 +18,7 @@ To enable the Data Collection Pack, you must install dependent plugins and activ
 
 The IT Asset Management Success Metric Definitions in this application rely on another application. Confirm that the required applications are installed. For more information, see [Install Impact Value Management Data Collection Content Pack Apps dependent plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/dc-install-plugins.md).
 
-Role required: impact\_user
+Role required: admin or pa\_admin
 
 ## Procedure
 

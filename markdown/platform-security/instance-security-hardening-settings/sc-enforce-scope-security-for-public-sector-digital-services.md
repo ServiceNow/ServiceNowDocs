@@ -1,5 +1,5 @@
 ---
-title: Enforce scope security for public sector digital services \[New in Security Center 1.3\]
+title: Enforce scope security for public sector digital services
 description: Use the glide.enforce\_security\_scope.sn\_gsm property to control how the application data from the Public Sector Digital Services application is accessed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-scope-security-for-public-sector-digital-services.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Enforce scope security for public sector digital services \[New in Security Center 1.3\]
+# Enforce scope security for public sector digital services
 
 Use the **glide.enforce\_security\_scope.sn\_gsm** property to control how the application data from the Public Sector Digital Services application is accessed.
 

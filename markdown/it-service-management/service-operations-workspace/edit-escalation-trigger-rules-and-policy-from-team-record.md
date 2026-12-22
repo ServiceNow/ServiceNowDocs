@@ -1,6 +1,6 @@
 ---
 title: Create escalation trigger rules and policy from team record
-description: Create an escalation policy and trigger rules from a team record.
+description: Create an escalation policy and trigger rules from a team record if you have the rota\_manager or rota\_admin role.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/edit-escalation-trigger-rules-and-policy-from-team-record.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure escalation triggers and policies, Configuring On-Call Scheduling in Service Operations Workspace, On-Call Scheduling in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create escalation trigger rules and policy from team record
 
-Create an escalation policy and trigger rules from a team record.
+Create an escalation policy and trigger rules from a team record if you have the rota\_manager or rota\_admin role.
 
 ## Before you begin
 

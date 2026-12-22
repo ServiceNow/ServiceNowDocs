@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use, Configuration Compliance, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Automatically closing stale test results in Configuration Compliance
@@ -63,7 +67,7 @@ As an example, suppose a particular configuration item \(CI\) has multiple asset
 
 ## The Resolution field
 
-To differentiate between the detections that are closed by third-party scanners such as the Qualys and Tenable.io products and the Auto-Close Stale Test Results feature in your instance, a new value for the **Resolution** field, \[Closed-Stale\], has been added. **Closed-Stale** indicates that a TR was closed by the auto-close feature. **Closed** or **Fixed-Closed** indicates that a TR was closed by a scanner.
+To differentiate between the detections that are closed by third-party scanners such as the Qualys and Tenable Vulnerability Management products and the Auto-Close Stale Test Results feature in your instance, a new value for the **Resolution** field, \[Closed-Stale\], has been added. **Closed-Stale** indicates that a TR was closed by the auto-close feature. **Closed** or **Fixed-Closed** indicates that a TR was closed by a scanner.
 
 ## Rollup of TR states to TRGs with the Auto-Close feature
 
@@ -75,5 +79,5 @@ The state progression and precedence for test results is: **Open** &gt; **Closed
 
 ## Supported integrations
 
-For more information on the third-party integrations that support this feature, see [Understanding the Qualys Vulnerability Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vulnerability-response/c_QualysVulnIntegration.md) and [Tenable.io integrations with the Vulnerability Response and Configuration Compliance applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vulnerability-response/tenable-io-integrations-list.md).
+For more information on the third-party integrations that support this feature, see [Understanding the Qualys Vulnerability Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vulnerability-response/c_QualysVulnIntegration.md) and [Tenable Vulnerability Management integrations with the Vulnerability Response and Configuration Compliance applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vulnerability-response/tenable-io-integrations-list.md).
 

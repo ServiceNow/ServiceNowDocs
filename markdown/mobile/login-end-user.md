@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Working with mobile instances, Using the mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add a ServiceNow instance to ServiceNow mobile apps
@@ -36,15 +38,15 @@ If you download the mobile app from an enterprise mobility management \(EMM\) su
 
 2.  In the instance address field, enter the instance address in one of two ways.
 
-<table id="choicetable_dvq_y41_fwb"><thead><tr><th align="left" id="d47560e117">
+<table id="choicetable_dvq_y41_fwb"><thead><tr><th align="left" id="d47958e119">
 
 Option
 
-</th><th align="left" id="d47560e120">
+</th><th align="left" id="d47958e122">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d47560e126">
+</th></tr></thead><tbody><tr><td id="d47958e128">
 
 **Manual entry**
 
@@ -54,7 +56,7 @@ Type the instance address in the instance address field.
 
 **Note:** You don't need to include  `.service-now.com ` at the end of the instance name.
 
-</td></tr><tr><td id="d47560e143">
+</td></tr><tr><td id="d47958e145">
 
 **Scan QR code**
 

@@ -9,6 +9,10 @@ last_updated: "2026-10-16"
 reading_time_minutes: 2
 keywords: [Security assets, Asset inventory, Risk rating, Labels]
 breadcrumb: [Security Exposure Management Workspace, Explore, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security Assets view

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [use]
 breadcrumb: [Configure, AI Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with AI providers
@@ -24,5 +26,7 @@ When you create an integration, the AI Cost Management application retrieves the
 Integrate with AI providers by performing the following tasks:
 
 -   [Add an Anthropic Claude Enterprise integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/add-integration-anthropic.md)
+-   [Add an AWS integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/add-integration-aws.md)
+-   [Add an OpenAI ChatGPT integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/add-integration-openai.md)
 -   [Add a Microsoft Copilot integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/add-a-microsoft-copilot-integration.md)
 

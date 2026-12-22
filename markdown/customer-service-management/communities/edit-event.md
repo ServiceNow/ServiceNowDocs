@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Community events, Post and respond to content in the community, Using communities, Communities, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Edit an event
@@ -225,15 +227,15 @@ No
 </td></tr></tbody>
 </table>4.  Perform one of the following actions.
 
-<table id="choicetable_zfq_bvh_x1b"><thead><tr><th align="left" id="d288827e387">
+<table id="choicetable_zfq_bvh_x1b"><thead><tr><th align="left" id="d299998e389">
 
 To
 
-</th><th align="left" id="d288827e390">
+</th><th align="left" id="d299998e392">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d288827e396">
+</th></tr></thead><tbody><tr><td id="d299998e398">
 
 **Save**
 
@@ -241,7 +243,7 @@ Do this
 
 To save the details, click **Save**.
 
-</td></tr><tr><td id="d288827e408">
+</td></tr><tr><td id="d299998e410">
 
 **Schedule**
 
@@ -249,7 +251,7 @@ To save the details, click **Save**.
 
 To publish an event on the specified date, click **Schedule**. **Note:** This option appears for a draft event that the**Schedule Publish** check box is selected for.
 
-</td></tr><tr><td id="d288827e426">
+</td></tr><tr><td id="d299998e428">
 
 **Publish**
 

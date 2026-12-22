@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [proxy actions, manager mobile, work order task]
 breadcrumb: [Field Service Manager Mobile, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Complete proxy actions on Field Service Manager Mobile

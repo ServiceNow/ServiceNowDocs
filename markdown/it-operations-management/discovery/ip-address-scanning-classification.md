@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-11-01"
 reading_time_minutes: 1
 breadcrumb: [Discovery classifiers, Configuring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Classification for IP address discovery

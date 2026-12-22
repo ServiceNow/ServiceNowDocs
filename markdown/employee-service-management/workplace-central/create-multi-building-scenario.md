@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Working with Space Optimization, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a scenario
@@ -27,8 +29,6 @@ Ensure that the following plugins are installed:
 -   Workplace Case Management
 -   Workplace Space Management
 
-**Important:** You can view spaces based on their workplace entities only for a building. You can’t create or view a scenario based on workplace entities.
-
 Role required: sn\_wsd\_spcmgmt.space\_planner, sn\_wsd\_spcmgmt.scenario\_reader \(read only; to view a scenario\)
 
 ## Procedure
@@ -45,15 +45,15 @@ Role required: sn\_wsd\_spcmgmt.space\_planner, sn\_wsd\_spcmgmt.scenario\_reade
 
 3.  Create a scenario by selecting **Create a scenario** from either of the following options.
 
-<table id="choicetable_fwz_mgg_3vb"><thead><tr><th align="left" id="d583927e159">
+<table id="choicetable_fwz_mgg_3vb"><thead><tr><th align="left" id="d595579e159">
 
 Path
 
-</th><th align="left" id="d583927e162">
+</th><th align="left" id="d595579e162">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d583927e168">
+</th></tr></thead><tbody><tr><td id="d595579e168">
 
 **From the Space Optimization tab**
 
@@ -61,7 +61,7 @@ Action
 
 Select **Create scenario**.
 
-</td></tr><tr><td id="d583927e180">
+</td></tr><tr><td id="d595579e180">
 
 **From a scenarios list section**
 
@@ -69,7 +69,7 @@ Select **Create scenario**.
 
 Select **Create scenario**.
 
-</td></tr><tr><td id="d583927e192">
+</td></tr><tr><td id="d595579e192">
 
 **From the Buildings section**
 

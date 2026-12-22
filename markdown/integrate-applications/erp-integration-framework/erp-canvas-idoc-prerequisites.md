@@ -11,6 +11,8 @@ last_updated: "2026-08-05"
 reading_time_minutes: 1
 keywords: [erp, integration, canvas, data hub, sap, zero, copy, connector, entity, idoc]
 breadcrumb: [IDoc, Connecting Zero Copy Connector for ERP to SAP ECC and SAP S/4HANA, Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Complete IDOC prerequisites

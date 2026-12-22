@@ -8,7 +8,7 @@ product: ServiceNow Lens
 classification: servicenow-lens
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [ServiceNow AI Lens, Generative AI skills, Enable AI Experiences]
 ---
 
@@ -22,10 +22,6 @@ To get started with ServiceNow AI Lens, you must have:
 
 -   A ServiceNow Pro Plus or Enterprise Plus license.
 -   Your ServiceNow® subscription must include access to AI capabilities.
--   ServiceNow AI Lens is supported on the following family releases:
-    -   Australia Patch 1 or later
-    -   Zurich Patch 1 or later
-    -   Yokohama Patch 6 or later
 
 Role required: admin
 
@@ -50,22 +46,18 @@ For more information, see [Components installed with ServiceNow AI Lens](https:/
 
 1.  Navigate to **All** &gt; **System Definition** &gt; **Plugins**.
 
-2.  In the search field, under the heading **Search your licensed applications and plugins**, enter the name of the ServiceNow Otto application that you want to install.
+2.  Search for and select a generative AI application, such as ServiceNow Otto for IT Service Management \(ITSM\) or ServiceNow Otto for Platform.
 
-    For example, you can enter ServiceNow Otto for IT Service Management \(ITSM\).
-
-3.  Press **Enter**.
-
-    The ServiceNow Otto application listing appears.
-
-4.  Select the ServiceNow Otto application card.
-
-5.  Select **Install**.
+3.  Select **Install**.
 
 
 ## Result
 
-The ServiceNow AI Lens and ServiceNow AI Lens Core applications are installed.
+After the generative AI application is successfully installed, the ServiceNow AI Lens application appears in the Filter navigator.
+
+• Verify that plugin status shows as active.
+
+• Verify that dependent plugins are installed.
 
 ## What to do next
 

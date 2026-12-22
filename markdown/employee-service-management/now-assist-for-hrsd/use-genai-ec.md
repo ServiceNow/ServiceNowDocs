@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure Gen AI Virtual Agent for HRSD
@@ -50,6 +52,4 @@ When the generative AI experience is configured for catalog item request submiss
 
     -   Configure the required conditions for the Virtual Agent Skills.
     -   HR Service Delivery Virtual Agent will be replaced with the Gen AI Virtual Agent.
-
-**Parent Topic:**[Configure ServiceNow Otto for HR Service Delivery \(HRSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/configure-now-assist-hr.md)
 

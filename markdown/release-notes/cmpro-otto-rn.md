@@ -1,14 +1,14 @@
 ---
 title: ServiceNow Otto for Contract Management Pro release notes
-description: The ServiceNow Otto for Contract Management Pro uses generative AI capabilities to analyze a contract for missing or non-standard clauses and conversational search to query documents using natural language. It also includes agentic AI capabilities that automatically extract metadata and obligations from signed contracts and calculate reminder dates for contract renewals or terminations. You can integrate external AI-powered negotiation tools with ServiceNow Otto for Contract Management Pro through Model Context Protocol to access contract context during negotiation. ServiceNow Otto for Contract Management Pro was enhanced and updated in the Brazil release. See the following sections for release notes by version.Conversational search now returns all matching results from contract document-based queries with a Show more option to load the rest. You can also run an in-document search once the contract metadata results are available.
+description: The ServiceNow Otto for Contract Management Pro uses generative AI capabilities to analyze a contract for missing or non-standard clauses and conversational search to query documents using natural language. It also includes agentic AI capabilities that automatically extract metadata and obligations from signed contracts and calculate reminder dates for contract renewals or terminations. You can integrate external AI-powered negotiation tools with ServiceNow Otto for Contract Management Pro through Model Context Protocol to access contract context during negotiation. ServiceNow Otto for Contract Management Pro was enhanced and updated in the Brazil release. See the following sections for release notes by version.AI skills, AI agents and agentic workflows are turned off by default starting with this release.Conversational search now returns all matching results from contract document-based queries with a Show more option to load the rest. You can also run an in-document search once the contract metadata results are available.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/cmpro-otto-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [parallel signing order, parallel signature, signing order, sequential order, Wet/Offline signature, Signatories tab, Contract Workspace, DocuSign, AdobeSign]
-breadcrumb: [Contract Management Pro release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Contract Management Pro release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Contract Management Pro release notes
@@ -25,7 +25,7 @@ The ServiceNow Otto for Contract Management Pro uses generative AI capabilities 
 
 See [AI capabilities in Contract Management Pro](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/cncore-exp-now-assist-land.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 ## Activation and other requirements
 
@@ -35,6 +35,19 @@ See [AI capabilities in Contract Management Pro](https://raw.githubusercontent.c
 
 
 **Parent Topic:**[Contract Management Pro release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/cmpro-landing-page.md)
+
+## Version 2.6.5
+
+AI skills, AI agents and agentic workflows are turned off by default starting with this release.
+
+### What's changed
+
+-   **[AI capabilities in Contract Management Pro](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/cncore-exp-now-assist-land.md)**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the AI Admin Hub. To turn on AI agents, agentic workflows, or AI specialists, use .
+
+
+To turn on the AI assets for ServiceNow Otto for Contract Management Pro, see [Configure AI capabilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/confg-na-in-cmpro.md).
 
 ## Version 2.5.2
 

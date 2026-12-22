@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Amazon API Gateways, AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Test patterns for discovering AWS API Gateway and AWS Lambda
@@ -24,7 +26,7 @@ Role required: admin
 
 ## Procedure
 
-1.  Create an application service using the following properties for its entry point.
+1.  Create a service instance using the following properties for its entry point.
 
 <table id="table_mbs_ckb_1db"><thead><tr><th>
 
@@ -65,7 +67,7 @@ The URL for invoking the API Gateway. Typically, the API GW has the following fo
 
     After Service Mapping completes identifying the API Gateway configuration item \(CI\), it runs the **Connection to APIs** connection section and discovers connection to the AWS Lambda. It then runs the Amazon AWS Lambda \[cmdb\_ci\_cloud\_function\] pattern and identifies the AWS Lambda CI.
 
-3.  After Service Mapping finishes to discover this application service, verify that it discovered and identified AWS components correctly.
+3.  After Service Mapping finishes to discover this service instance, verify that it discovered and identified AWS components correctly.
 
     Check that the following actions happen:
 

@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [application logo, add application logo, upload application logo, application image, application branding, customize application]
 breadcrumb: [Application monitoring setup, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add a logo for your application
@@ -37,9 +39,9 @@ You can only add a logo for an existing application.
 
 4.  Select the name of the application for which you'd like to add a logo.
 
-    The Edit Application form appears.
+    The Edit web application or Edit installed application form appears.
 
-5.  Select the **Add/Edit image** link.
+5.  Select the **Add/Edit Image** link.
 
     The Application form opens in a new window.
 

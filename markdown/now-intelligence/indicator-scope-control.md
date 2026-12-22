@@ -7,8 +7,12 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
-keywords: [Indicator Scope Control, Performance Analytics, AI search, ambient search, indicator boost, Query Generation, configure, Indicator Scope Control, Performance Analytics, boost, configuration]
+keywords: [Indicator Scope Control, Performance Analytics, AI search, ambient search, indicator boost, Query Generation, indicator configuration, Indicator Scope Control, Performance Analytics, boost, configuration]
 breadcrumb: [Configure, Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Indicator scope control

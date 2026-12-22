@@ -9,7 +9,9 @@ classification: now-assist-for-configuration-management-database-cmdb
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use generative AI skills, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # View CI attribute descriptions on CI forms
@@ -17,6 +19,14 @@ breadcrumb: [Use generative AI skills, ServiceNow Otto for Configuration Managem
 ServiceNow Otto answers your questions on CI classes and attributes to help you work in CI forms, dashboards, home pages, and other views on the workspace.
 
 ## Before you begin
+
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
+You must activate the skill in **AI Skill Kit**. For instructions, see [Activate a skill in AI Skill Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-activate-skill.md).
+
+The Show contextual CI form help agentic workflow calls the skill. Activating the skill doesn't activate the workflow, so activate the workflow separately in AI Agent Studio. For steps, see [Activate an AI agent or agentic workflow in AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-activate-agent-workflow.md).
+
+After you upgrade, the skills, agents, and workflows that you haven't modified are inactive. Assets that you modified keep their current state.
 
 Role required: cmdb\_inst\_admin
 
@@ -38,15 +48,15 @@ This procedure describes how to dig deeply into the details of CI information on
 
 3.  Provide feedback, copy the response text to the clipboard, or refresh the response.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d329176e147">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d333773e193">
 
 Option
 
-</th><th align="left" id="d329176e150">
+</th><th align="left" id="d333773e196">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d329176e156">
+</th></tr></thead><tbody><tr><td id="d333773e202">
 
 **Provide feedback for the summary**
 
@@ -54,7 +64,7 @@ Procedure
 
 If you think that the response was helpful, select thumbs-up \[Omitted image "icon-thumbs-up.png"\]. If you think that it wasn’t helpful, select thumbs-down \[Omitted image "icon-thumbs-down.png"\].This feedback improves the agentic AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated response and stores it in the agentic AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d329176e171">
+</td></tr><tr><td id="d333773e217">
 
 **Copy the summary**
 
@@ -62,7 +72,7 @@ If you think that the response was helpful, select thumbs-up \[Omitted image "ic
 
 Select the copy to clipboard icon \[Omitted image "icon-clipboard.png"\] to use the response information for another purpose, such as pasting into an email.
 
-</td></tr><tr><td id="d329176e182">
+</td></tr><tr><td id="d333773e228">
 
 **Refresh the summary**
 
@@ -76,6 +86,4 @@ If you think that data might have changed after you viewed the response, select 
 
 
 [View CI details on the Explore CI view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-skill-ci-form-help-explore.md)
-
-[na-cmdb-skill-form-sense-config]
 

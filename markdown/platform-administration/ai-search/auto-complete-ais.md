@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 3
 breadcrumb: [Search application configurations, Configure, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Auto-complete suggestions in AI Search applications
@@ -44,8 +48,6 @@ Modify default settings for display of auto-complete suggestions of a selected t
 Disable the display of auto-complete suggestions of a selected type in your search application's input field.
 -   **[Relink an auto-complete suggestion type to an AI Search application configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/relink-auto-complete-srch-app-ais.md)**  
 Re-enable the display of auto-complete suggestions of a selected type in your search application's input field.
--   **[Display search suggestion links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/display-search-suggestion-links-standard-html-anchors.md)**  
-Increase search flexibility by configuring AI Search to display search suggestion links as standard HTML anchors. You can open these search suggestion links in new browser tabs using your browser's right-click or long-press functionality.
 
 **Parent Topic:**[Search application configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/defining-search-app-cfgs-ais.md)
 

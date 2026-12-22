@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ad hoc obligation task, obligation in software asset workspace]
 breadcrumb: [Manage obligation tasks in the Software Asset Workspace, Using Software Asset Workspace, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an ad hoc obligation task in Software Asset Workspace
@@ -27,15 +29,15 @@ Role required: sn\_cm\_obligation.obligation\_fulfiller
 
 2.  Open an active obligation record either from the **Obligations** tab within the contract record or from the **Obligations** view.
 
-<table id="choicetable_bdx_54g_jhc"><thead><tr><th align="left" id="d159255e83">
+<table id="choicetable_bdx_54g_jhc"><thead><tr><th align="left" id="d162096e85">
 
 Method
 
-</th><th align="left" id="d159255e86">
+</th><th align="left" id="d162096e88">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d159255e92">
+</th></tr></thead><tbody><tr><td id="d162096e94">
 
 **From the contract record**
 
@@ -47,7 +49,7 @@ Steps
 4.  Select an active obligation record.
 
 
-</td></tr><tr><td id="d159255e135">
+</td></tr><tr><td id="d162096e137">
 
 **From the Obligations view**
 

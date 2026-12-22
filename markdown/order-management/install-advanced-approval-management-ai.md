@@ -1,37 +1,39 @@
 ---
-title: Install Advanced Approval Management AI
-description: You can install the Advanced Approval Management AI application \(sn\_adv\_apr\_mgt\_ai\) if you have the admin role.If the application does NOT include demo data or it does NOT install related applications and plugins, delete or revise the following sentence:The application includes demo data and installs related ServiceNow Store applications and plugins if they're not already installed.
+title: Install ServiceNow Otto for Advanced Approval Management
+description: You can install the ServiceNow Otto for Advanced Approval Management application \(sn\_adv\_apr\_mgt\_ai\) if you have the admin role.If the application does NOT include demo data or it does NOT install related applications and plugins, delete or revise the following sentence:The application includes demo data and installs related ServiceNow Store applications and plugins if they're not already installed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/install-advanced-approval-management-ai.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Advanced Approval Management AI, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [ServiceNow Otto for Advanced Approval Management, Advanced Approval Management, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Install Advanced Approval Management AI
+# Install ServiceNow Otto for Advanced Approval Management
 
-You can install the Advanced Approval Management AI application \(sn\_adv\_apr\_mgt\_ai\) if you have the admin role.The application includes demo data and installs related ServiceNow® Store applications and plugins if they're not already installed.
+You can install the ServiceNow Otto for Advanced Approval Management application \(sn\_adv\_apr\_mgt\_ai\) if you have the admin role.The application includes demo data and installs related ServiceNow® Store applications and plugins if they're not already installed.
 
 ## Before you begin
 
 -   Ensure that the application and all of its associated ServiceNow Store applications have valid ServiceNow entitlements. For more information, see [Get entitlement for a ServiceNow product or application](https://store.servicenow.com/$appstore.do#!/store/help?article=KB0030186).
--   Review the Advanced Approval Management AI application listing in the ServiceNow Store for information on dependencies, licensing or subscription requirements, and release compatibility.
+-   Review the ServiceNow Otto for Advanced Approval Management application listing in the ServiceNow Store for information on dependencies, licensing or subscription requirements, and release compatibility.
 
 Role required: admin
 
 ## About this task
 
-The MCP tools for Advanced Approval Management AI are installed with Advanced Approval Management AI:
+The MCP tools for ServiceNow Otto for Advanced Approval Management are installed with ServiceNow Otto for Advanced Approval Management:
 
-For more information on the MCP tools installed, see Components installed with Advanced Approval Management AI.
+For more information on the MCP tools installed, see Components installed with ServiceNow Otto for Advanced Approval Management.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **All Available Applications** &gt; **All**.
 
-2.  Find the Advanced Approval Management AI application \(sn\_adv\_apr\_mgt\_ai\) using the filter criteria and search bar.
+2.  Find the ServiceNow Otto for Advanced Approval Management application \(sn\_adv\_apr\_mgt\_ai\) using the filter criteria and search bar.
 
     You can search for the application by its name or ID. If you can't find the application, you might have to request it from the ServiceNow Store.
 

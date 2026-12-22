@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 10
 keywords: [Now Assist Analytics, indicators, Platform Analytics Administration, GenAI, Generative AI]
 breadcrumb: [AI Analytics reference, Analyzing AI performance, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # AI Analytics dashboard indicator details
@@ -17,7 +19,7 @@ Indicator details help you understand the data and calculations behind an indica
 
 AI Analytics indicators contain the following details: indicator type, data source, calculation, available breakdowns, unit, and so on.
 
-To access these indicators, navigate to **Platform Analytics Administration** &gt; **Indicators**. You must have the Now Assist Analytics Admin \[sn\_na\_analytics\_admin\] role to access the indicators.
+To access these indicators, navigate to **Platform Analytics Administration** &gt; **Indicators**. You must have the Now Assist Analytics Admin \[sn\_na\_analytics.admin\] role to access the indicators.
 
 These indicators collect data at a daily frequency. Data is only available for dates before the current date. If you want to see results from the current day, you must wait until the next day.
 

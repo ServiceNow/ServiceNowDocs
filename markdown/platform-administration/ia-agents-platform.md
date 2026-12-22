@@ -1,18 +1,20 @@
 ---
-title: AI agents in ServiceNow Otto for Setup
-description: Refer to the following information about the Platform AI agents in ServiceNow Otto for Setup.
+title: AI agents in Setup Agent
+description: Refer to the following information about the Platform AI agents in Setup Agent.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/ia-agents-platform.html
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Reference, ServiceNow Otto for Setup, Get started, ServiceNow AI Platform]
+breadcrumb: [Reference, Setup Agent, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# AI agents in ServiceNow Otto for Setup
+# AI agents in Setup Agent
 
-Refer to the following information about the Platform AI agents in ServiceNow Otto for Setup.
+Refer to the following information about the Platform AI agents in Setup Agent.
 
 **Note:** The **Configure with ServiceNow Otto** button appears only for console items that are backed by AI capabilities.
 
@@ -71,5 +73,5 @@ SSO Configuration Agent
 Automates Single Sign-On setup \(OIDC and SAML\) in ServiceNow using identity provider configuration data. Supports Q&amp;A and troubleshooting throughout the setup process.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[ServiceNow Otto for Setup references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-reference.md)
+</table>**Parent Topic:**[Setup Agent references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-reference.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [MCP Server, genAI skills, case summarization, sentiment analysis, resolution notes]
 breadcrumb: [Set up the CSM MCP Server, CSM MCP Server, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage genAI skills using the CSM MCP Server

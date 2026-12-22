@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Dispatcher Workspace, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Show map overlays in Dispatcher Workspace
@@ -19,6 +21,10 @@ View real‑time traffic and other map overlays in Dispatcher Workspace to asses
 ## Before you begin
 
 Role required: wm\_dispatcher
+
+## About this task
+
+**Note:** To show map overlays, use Google Maps as your map provider.
 
 ## Procedure
 
@@ -30,15 +36,15 @@ Role required: wm\_dispatcher
 
 4.  Choose from the following options.
 
-<table id="choicetable_rtg_3ss_mhc"><thead><tr><th align="left" id="d37967e106">
+<table id="choicetable_rtg_3ss_mhc"><thead><tr><th align="left" id="d38159e114">
 
 Option
 
-</th><th align="left" id="d37967e109">
+</th><th align="left" id="d38159e117">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d37967e115">
+</th></tr></thead><tbody><tr><td id="d38159e123">
 
 **Traffic**
 
@@ -46,7 +52,7 @@ Result
 
 Displays real‑time traffic conditions on the map.
 
-</td></tr><tr><td id="d37967e124">
+</td></tr><tr><td id="d38159e132">
 
 **Agent markers**
 
@@ -54,7 +60,7 @@ Displays real‑time traffic conditions on the map.
 
 Displays agent locations on the map.
 
-</td></tr><tr><td id="d37967e133">
+</td></tr><tr><td id="d38159e141">
 
 **Task markers**
 
@@ -62,7 +68,7 @@ Displays agent locations on the map.
 
 Displays task locations on the map.
 
-</td></tr><tr><td id="d37967e142">
+</td></tr><tr><td id="d38159e150">
 
 **Event markers**
 

@@ -1,6 +1,6 @@
 ---
 title: Request Management integration with Universal Request
-description: Integration of Request Management with the Universal Request application extends the capabilities of Universal Request and enables your employees and agents to create a universal request by submitting a request from a catalog item or record producer. This integration provides a consistent ticketing experience and facilitate inter-department request transfers.
+description: Integrate Request Management with Universal Request so employees and agents can create a universal request from a catalog item or record producer.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/request-mgmt-integration-ur.html
 release: brazil
@@ -8,13 +8,15 @@ product: Request Management
 classification: request-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request Management integration with Universal Request
 
-Integration of Request Management with the Universal Request application extends the capabilities of Universal Request and enables your employees and agents to create a universal request by submitting a request from a catalog item or record producer. This integration provides a consistent ticketing experience and facilitate inter-department request transfers.
+Integrate Request Management with Universal Request so employees and agents can create a universal request from a catalog item or record producer.
 
 **Note:** To use this capability, enable the **sn\_uni\_req.com.snc.ur.request\_integration** property under Universal Request properties in the Universal Request application. For more information, see [Universal Request properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/ur-properties.md).
 
@@ -26,7 +28,7 @@ The integration enables you to perform the following actions:
 
 -   Create a request directly from the Universal Request application using the **Create Request** option.
 -   Transfer a request to another department or back to the Universal Request queue by using the **Transfer** option.
--   Configure a catalog item as Universal Request and automatically associate the request as a primary ticked for the universal request. For more information, see [Configure a catalog item or record producer to create a universal request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/create-ur-recordproducer.md).
+-   Configure a catalog item as Universal Request and automatically associate the request as a primary ticket for the universal request. For more information, see [Configure a catalog item or record producer to create a universal request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/create-ur-recordproducer.md).
 -   View all the associated requests and request items as a related list for a universal request.
 -   Employees can view the details related to their Universal Request from Employee Center.
 
@@ -37,9 +39,9 @@ Ensure that you have installed the Universal Request plugin \(com.snc.universal\
 After the plugins are installed, in the Universal Request application properties, set the **sn\_uni\_req.com.snc.ur.request\_integration** to true. For more information, see [Universal Request properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/ur-properties.md).
 
 -   **[Create a request from Universal Request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/create-request-from-ur.md)**  
-As a routing agent, create a request from a universal request and then assign it to the appropriate assignment group. The request manager handles the requested items and takes further actions to fulfill the request.
--   **[Requested item state mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/req-item-state-mapping.md)**  
-Map your requested items states to the universal request \(UR\) states to provide a better user experience during the requested item state transition and to track the progress of the request.
+As a routing agent, create a request from a universal request and assign it to the right assignment group so the request manager can fulfill it.
+-   **[Map requested item states to universal request states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/req-item-state-mapping.md)**  
+Map requested item states to universal request \(UR\) states to track request progress.
 -   **[Transfer a request to another department](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/req-transfer-ur.md)**  
 Transfer a request to another department with or without resolution to fulfill the request.
 

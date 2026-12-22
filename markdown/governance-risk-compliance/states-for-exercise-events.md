@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Structured workflows for exercises, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # States for an exercise and crisis event
@@ -54,27 +56,11 @@ State of the event when an approval is requested. When you select **Submit for A
 
 </td><td>
 
-State of the event when an event is rejected. The state is set to **Returned**. It can be moved to the **Submit for Approval**, **Closed Complete**, or **Closed Incomplete** states. Since this action is related to an event only, you can update the description, results, and work notes in the form.
+State of the event when an event is rejected. The state is set to **Returned**. To move the event out of this state, select **Submit for Approval** to send it for approval again. Since this action is related to an event only, you can update the description, results, and work notes in the form.
 
  When an event is in the **Returned** state, you can edit the state of the event asset.
 
  From the **Returned** state onwards, you can only add your comments and the attachments to the event task.
-
-</td></tr><tr><td>
-
-**Closed Incomplete**
-
-</td><td>
-
-State of the event when an event is incomplete.
-
-</td></tr><tr><td>
-
-**Closed complete**
-
-</td><td>
-
-When all tasks are complete, the event moves from the **Work in progress** to the **Closed complete** state.
 
 </td></tr><tr><td>
 
@@ -114,14 +100,6 @@ Edit an exercise or crisis event.
 
 Save an exercise or crisis event.
 
-
-</td></tr><tr><td>
-
-**Closed**
-
-</td><td>
-
-Closed state of the event.
 
 </td></tr></tbody>
 </table>The state transitions of an event task are described in the table.

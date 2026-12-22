@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using MCO workspace
@@ -22,7 +24,7 @@ The workspace portal or the agent workspace enables the OEM or the manufacturers
 |[Pre-authorization requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-agents-pre-auth-requests.md)|The OEM can create, view, and approve pre-authorization request.|
 |[Product non-conformance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-product-non-conformances.md)|The OEM can create and view product non-conformance cases.|
 |[Product quality investigation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-PQI-use.md)|The OEM can create and view product quality investigation cases.|
-|[Remediation action plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plans.md)|The OEM can create and view remediation action plans.|
+|[Correction plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plans.md)|The OEM can create and view remediation action plans.|
 
 -   **[Repair claim](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-use-repair-claim.md)**  
 The Agents workspace enables the OEMs to create, view, review, and approve the repair claims.
@@ -36,8 +38,8 @@ Dealer Service advisors submit pre-authorization requests to verify warranty or 
 The Agents workspace enables you to create and view product non-conformance cases.
 -   **[Product quality investigation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-PQI-use.md)**  
 The Agents workspace enables you to create and view product quality investigation cases.
--   **[Remediation action plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plans.md)**  
-The Agents workspace enables you to create and view remediation action plans.
+-   **[Correction plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plans.md)**  
+The Agents workspace enables you to create and view correction plans.
 
 **Parent Topic:**[Using Manufacturing Commercial Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/manufacturing-using.md)
 

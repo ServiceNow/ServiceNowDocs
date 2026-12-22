@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-11-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Activate the Platform Multimodal Service plugin

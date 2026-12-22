@@ -9,6 +9,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [purchase logs, Partner Passport Portal, Boomi]
 breadcrumb: [Partner Passport Portal, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # View Partner Passport Portal purchase logs

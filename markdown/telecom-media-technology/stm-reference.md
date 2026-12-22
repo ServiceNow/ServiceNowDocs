@@ -1,6 +1,6 @@
 ---
 title: Service Test Management reference
-description: Find the plugins, roles, tables, form fields, choice values, and error messages that Service Test Management installs.
+description: Find the form fields, choice values, and error messages that Service Test Management installs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-media-technology/stm-reference.html
 release: brazil
@@ -13,7 +13,7 @@ breadcrumb: [Service Test Management, Telecommunications, Media, and Technology 
 
 # Service Test Management reference
 
-Find the plugins, roles, tables, form fields, choice values, and error messages that Service Test Management installs.
+Find the form fields, choice values, and error messages that Service Test Management installs.
 
 These topics list the records and values that the application ships with. Deprecated fields aren't listed.
 

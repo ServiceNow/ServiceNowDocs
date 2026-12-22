@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Contract renewal workflow, Contract Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update terms and conditions
@@ -28,15 +30,15 @@ Role required: contract\_system\_admin, asset, contract\_manager \(core UI and H
     -   If you are using the Enterprise Asset Workspace, navigate to the Contract and lease management view and then select the **All contracts** tab. Open the enterprise asset contract that you want to add terms and conditions to and then select the **Terms and Conditions** tab.
 2.  Update the terms and conditions in the contract.
 
-<table id="choicetable_rxj_w1c_qtb"><thead><tr><th align="left" id="d381574e81">
+<table id="choicetable_rxj_w1c_qtb"><thead><tr><th align="left" id="d433924e83">
 
 Interface
 
-</th><th align="left" id="d381574e84">
+</th><th align="left" id="d433924e86">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d381574e90">
+</th></tr></thead><tbody><tr><td id="d433924e92">
 
 **Core UI**
 
@@ -44,7 +46,7 @@ Action
 
 Indicate the terms and conditions that you want to cover by moving them to the **Terms and Conditions List** or removing them.
 
-</td></tr><tr><td id="d381574e102">
+</td></tr><tr><td id="d433924e104">
 
 **Hardware Asset Workspace**
 
@@ -56,7 +58,7 @@ Add or remove terms and conditions from the draft contract.
 -   To remove a term and condition, select it and select **Remove**.
 
 
-</td></tr><tr><td id="d381574e129">
+</td></tr><tr><td id="d433924e131">
 
 **Enterprise Asset Workspace**
 

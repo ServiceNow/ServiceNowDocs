@@ -1,5 +1,5 @@
 ---
-title: Install ITOM Visibility using ServiceNow Otto for Setup
+title: Install ITOM Visibility using Setup Agent
 description: Install all required ITOM Visibility applications and plugins from the IT Operations Management Product Hub.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/itom-visibility/install-nowassist-setup-itom-visibility.html
@@ -7,12 +7,14 @@ release: brazil
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Install ITOM Visibility using ServiceNow Otto for Setup
+# Install ITOM Visibility using Setup Agent
 
 Install all required ITOM Visibility applications and plugins from the IT Operations Management Product Hub.
 
@@ -25,7 +27,7 @@ Verify the following:
 -   You have installed the Generative AI Controller plugin \(sn\_generative\_ai\).
 -   You have installed the AI Skill Kit plugin \(sn\_skill\_builder\).
 -   You have installed the ServiceNow Otto for IT Operations Management \(ITOM\) plugin. For more information, see [Install the ServiceNow Otto for IT Operations Management \(ITOM\) application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/install-now-assist-itom.md).
--   You have activated the ServiceNow Otto panel. For more information, see .
+-   You have activated the ServiceNow Otto panel. For more information, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-now-assist-panel.md).
 -   You have activated the following assistants:
 
     -   ServiceNow Otto - Platform assistant
@@ -33,13 +35,13 @@ Verify the following:
     For more information, see [Configure assistants overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/configure-now-assist-va.md).
 
 -   You have activated Now LLM Service as a provider. For more information, see [Manage AI models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/manage-large-language-models.md).
--   You have set up AI Search. For more information, see .
--   You have installed the following ServiceNow Otto for Setup applications from the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home):
-    -   ServiceNow Otto for Setup \(sn\_ia\)
-    -   ServiceNow Otto for Setup Common \(sn\_ia\_common\)
-    -   ServiceNow Otto for Setup Content \(sn\_ia\_content\)
-    -   ServiceNow Otto for Setup Core \(sn\_ia\_now\_assist\)
-    -   ServiceNow Otto for Setup Configuration \(sn\_ia\_config\)
+-   You have set up AI Search. For more information, see [AI Search readiness for AI on the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/sn-ai-impl-ai-search.md).
+-   You have installed the following Setup Agent applications from the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home):
+    -   Setup Agent \(sn\_ia\)
+    -   Setup Agent Common \(sn\_ia\_common\)
+    -   Setup Agent Content \(sn\_ia\_content\)
+    -   Setup Agent Core \(sn\_ia\_now\_assist\)
+    -   Setup Agent Configuration \(sn\_ia\_config\)
 
 Role required: admin
 

@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Customize UI Builder pages using components, Working in UI Builder, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create popovers in UI Builder
@@ -74,7 +78,7 @@ Role required: admin
 
     Notice in the content tree that the popovers you create sit above the body of your page structure.
 
-    \[Omitted image "popover-content-tree.png"\] Alt text: Arrow pointing to the custom popover in the content tree.
+    \[Omitted image "image.popover-content-tree"\] Alt text: Arrow pointing to the custom popover in the content tree.
 
 12. Click **Save**.
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Hardware Asset Management on Product Hub, Installing Hardware Asset Management, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install Hardware Asset Management from Product Hub
@@ -19,7 +21,7 @@ Install the Hardware Asset Management application on your ServiceNow instance fr
 ## Before you begin
 
 -   The Hardware Asset Management application must be licensed for your ServiceNow instance.
--   To access the Admin Home page, install the application that matches your SKU type: ServiceNow Otto for Setup \(sn\_ia\) version 5.0.10 or later for AI Native SKUs, or Setup Hub \(sn\_ia\_base\) version 3.0.4 or later for non-AI Native SKUs.
+-   To access the Admin Home page, install the application that matches your SKU type: Setup Agent \(sn\_ia\) version 5.0.10 or later for AI Native SKUs, or Setup Hub \(sn\_ia\_base\) version 3.0.4 or later for non-AI Native SKUs.
 
 Role required: sn\_ia\_config.ia\_admin
 
@@ -35,7 +37,7 @@ Use this procedure for initial HAM installation. If HAM is already installed, Pr
 
 2.  Select **Start new setup** to install HAM.
 
-    **Note:** If you are moving an existing HAM setup from another ServiceNow instance, select **Upload new batch** instead of **Start new setup**. You may have to configure some instance-specific settings again after the upload. For details, see [Manage update set for ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-update-set.md).
+    **Note:** If you are moving an existing HAM setup from another ServiceNow instance, select **Upload new batch** instead of **Start new setup**. You may have to configure some instance-specific settings again after the upload. For details, see [Manage update set for Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-update-set.md).
 
     The Apps and plugins page opens, displaying the core HAM application for your highest entitled subscription tier in the **Not installed** tab. For example, if you are entitled to Hardware Asset Management Advanced, **Hardware Asset Management - Advanced** appears in the **Not installed** tab.
 

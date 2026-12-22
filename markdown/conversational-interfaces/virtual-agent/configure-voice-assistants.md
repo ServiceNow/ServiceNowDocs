@@ -8,8 +8,11 @@ product: Virtual Agent
 classification: virtual-agent
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 16
+reading_time_minutes: 20
 breadcrumb: [View assistants, Configure assistants overview, Create assistants, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a voice assistant
@@ -24,13 +27,13 @@ Set up your preferred user identification and authentication methods to allow ac
 
 ## About this task
 
-An AI voice assistant enables natural, conversational voice interactions between users and AI voice agents. It uses speech-to-text \(STT\), large language model \(LLM\), and text-to-speech \(TTS\) to understand and respond to callers in real time. You can configure a voice assistant with personalized voice and welcome message, fallback options, and assign AI voice agents with specific AI instructions. The fallback options include live agent transfer and ticket creation, based on the origin of the call.
+An AI voice assistant enables natural, conversational voice interactions between users and AI voice agents. It uses speech-to-text \(STT\), large language model \(LLM\), and text-to-speech \(TTS\) to interpret and respond to callers in real time. You can configure a voice assistant with a personalized voice, a welcome message, and fallback options. You can also assign AI voice agents that have specific AI instructions. The fallback options include live agent transfer and ticket creation, based on the origin of the call.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Conversational Interfaces** &gt; **Assistant Designer** &gt; **Assistants** and select **Create assistant**.
 
-2.  Select **Voice-only** option in the Create an assistant window and select **Continue**.
+2.  Select the **Voice-only** option in the Create an assistant window and select **Continue**.
 
     \[Omitted image "image.ai-voice-assistant-voice-only-option"\] Alt text: Voice-only option selected in the Create an assistant dialog, showing voice mode as the channel type for the new assistant.
 
@@ -66,7 +69,7 @@ Assistant instructions
 
 Instructions that tell the assistant how to handle specific situations and topics during a call. These instructions apply to all AI voice agents within the assistant. AI turns your instructions into rules that the assistant follows.
 
- For example: "You are an HR assistant for . Your job is to help callers with PTO balance, timeoff requests, payroll queries."
+ For example: "You are an HR assistant for . Your job is to help callers with PTO balance, time-off requests, and payroll queries."
 
 </td></tr></tbody>
 </table>        Follow these guidelines for writing effective assistant instructions:
@@ -87,15 +90,15 @@ Instructions that tell the assistant how to handle specific situations and topic
 
         You’re directed to the Voice AI agents page.
 
-4.  Add one or more AI voice agents to the voice assistant by selecting **Add from library** and select **Save and continue**.
+4.  Select **Add from library** to add one or more AI voice agents to the voice assistant, and then select **Save and continue**.
 
-    **Note:** Adding AI agents is optional. If no AI agents are added, you can add them later by editing this assistant. The assistant will be inactive. Select **Add from library** to add an existing agent, or select **Create** to create a new one. See  for more information.
+    **Note:** Adding AI agents is optional. If no AI agents are added, you can add them later by editing this assistant. The assistant is inactive. Select **Add from library** to add an existing agent, or select **Create** to create a new one. See  for more information.
 
-5.  Select language and voice persona.
+5.  Select a language and a voice persona.
 
     \[Omitted image "image.ai-voice-assistant-language-voice-step"\] Alt text: Language and voice step showing the Opening message field, primary and secondary language selection, and the Welcome message, Voice persona, Pronunciation dictionary, and Key term dictionary tabs.
 
-    1.  Select the primary language your assistant will use for interacting with callers.
+    1.  Select the primary language that your assistant uses to interact with callers.
 
         You can configure a primary language and any number of secondary languages. You can select from the following languages:
 
@@ -132,7 +135,7 @@ Instructions that tell the assistant how to handle specific situations and topic
 
     2.  Enter an **Opening message** for callers to hear when the call starts.
 
-        The opening message always plays first, before any language selection. If you configure only one language, end the opening message with an intent question, for example, "Thank you for calling. How may I help you today?" because it's the only greeting callers hear. If you configure secondary languages, keep the opening message general instead, for example, "Thank you for calling. This call may be recorded for quality purposes."
+        The opening message plays first, before any language selection. If you configure only one language, end the opening message with an intent question, for example, "Thank you for calling. How may I help you today?" because it's the only greeting callers hear. If you configure secondary languages, keep the opening message general instead, for example, "Thank you for calling. This call may be recorded for quality purposes."
 
     3.  On the **Welcome message** tab, add the message that plays immediately after the caller selects a language.
 
@@ -140,17 +143,17 @@ Instructions that tell the assistant how to handle specific situations and topic
 
     4.  In the **Language input selections** section, select how callers can choose a language during the call.
 
-        \[Omitted image "image.ai-voice-assistant-language-input-selections"\] Alt text: Language input selections section showing the DTMF option selected with a Recommended label, and the Voice option alongside it, with the Advanced settings hyperlink below the section description.
+        \[Omitted image "image.ai-voice-assistant-language-input-selections"\] Alt text: Language input selections section showing the DTMF option selected with a Recommended label, and the Voice option alongside it, with the Advanced settings hyperlink after the section description.
 
-        Select **DTMF** \(dual-tone multi-frequency\) to allow callers to press a keypad number to select a language. Select **Voice** to allow callers to speak a language name. DTMF is the recommended option. You can only enable one option.
+        Select **DTMF** \(dual-tone multi-frequency\) so callers can press a keypad number to select a language. Select **Voice** so callers can speak a language name. DTMF is the recommended option. You can only enable one option.
 
         This section is available only when secondary languages are added. For additional settings such as defining retry and goodbye messages, select the **Advanced settings** hyperlink in this section.
 
-    5.  On the **Voice persona** tab, select a voice persona that best suits the conversational experience that you want to deliver through the voice assistant.
+    5.  On the **Voice persona** tab, select a voice persona that best suits the conversational experience that you need to deliver through the voice assistant.
 
         \[Omitted image "image.ai-voice-assistant-voice-personality"\] Alt text: Voice persona tab showing voice persona options with audio preview controls.
 
-        Preview the voice samples to determine the appropriate voice and tone. All AI voice agents connected to the voice assistants share the same voice.
+        Preview the voice samples to determine the appropriate voice and tone. All AI voice agents connected to the voice assistant share the same voice.
 
     6.  Select **+ Add language** to add secondary languages.
 
@@ -188,9 +191,23 @@ Instructions that tell the assistant how to handle specific situations and topic
 
     1.  Select the **Telephony provider** tab to connect the voice assistant to a phone network.
 
-        Select a communication channel type from the **Communication channel** dropdown, then select a CCaaS provider and configure the required fields. For more information, see .
+        Select a communication channel type from the **Communication channel** drop-down list, then select a Contact Center as a Service \(CCaaS\) provider and configure the required fields. For more information, see .
 
-    2.  Select the **Web Real-Time Communication \(WebRTC\)** tab to connect the voice assistant to mobile, web, and external applications.
+    2.  In the **Context passing** section, select **Manage context passing** to receive the caller's language, call reason, and other details from the CCaaS provider.
+
+        The **Context passing** section is available after you link a CCaaS provider that supports context passing. For more information, see .
+
+        \[Omitted image "image.ai-voice-assistant-context-passing-panel-open"\] Alt text: Communication channels page with the Context passing panel open, showing Enable context passing turned on, Language selection marked Enabled, and the Call reason and Custom variables switches.
+
+        In the **Context passing** panel, configure the following settings:
+
+        -   **Enable context passing**: Turns context passing on or off for this voice assistant. When you turn it on, **Language selection** is enabled. When you turn it off, the other settings in the panel are unavailable.
+        -   **Language selection**: Passes the language that the caller chose in your contact center, so the voice assistant responds in that language. Enabled automatically when context passing is on. The languages configured in the voice assistant must match the languages that your CCaaS provider passes.
+        -   **Call reason**: Shares why the person is calling, captured in your contact center before the call reaches the voice assistant, so the voice assistant starts with the right context. Off by default.
+        -   **Custom variables**: Passes custom variables defined in your contact center to give the voice assistant more context. Off by default.
+        Select **Save** to keep your changes. If you select **Cancel** or leave the page with unsaved changes, you're prompted to save or discard them.
+
+    3.  Select the **Web Real-Time Communication \(WebRTC\)** tab to connect the voice assistant to mobile, web, and external applications.
 
         Select **Mobile applications** to configure  applications such as chat launcher functions, voice launcher functions, and prominent action button overrides. You can also configure external applications. For more information, see Integrate voice assistant with mobile app voice launcher.
 
@@ -198,7 +215,7 @@ Instructions that tell the assistant how to handle specific situations and topic
 
         **Note:** Guest callers connecting through a WebRTC web application, such as an unauthenticated portal visitor, are automatically authenticated using a cookie-based session. No additional widget configuration is required. Guest callers are still subject to the identification and authentication factors you configure in the next step, Identify and authenticate the caller. For more information about the voice call widget, see .
 
-    3.  Select **Save and continue**.
+    4.  Select **Save and continue**.
 
         You're directed to the Caller verification page.
 
@@ -210,7 +227,7 @@ Instructions that tell the assistant how to handle specific situations and topic
 
     Ensure the identification and authentication factors are configured at the platform level before you select them here. For more information, see .
 
-    To reload available factors from the platform-level configuration without leaving this page, select **Refresh configuration** at the top of the screen. If you have unsaved changes, a confirmation dialog appears before the refresh proceeds. Use this option when authentication factors or system properties have been updated outside Assistant Designer, as those changes are not reflected automatically.
+    To reload available factors from the platform-level configuration without leaving this page, select **Refresh configuration** at the top of the screen. If you have unsaved changes, a confirmation dialog appears before the refresh proceeds. Use this option when authentication factors or system properties have been updated outside Assistant Designer, because those changes are not reflected automatically.
 
     1.  Select the method used to identify the caller when the call begins.
 
@@ -224,7 +241,7 @@ Instructions that tell the assistant how to handle specific situations and topic
 
     3.  Select the **First factor** and **Second factor** authentication methods to enable caller access to AI voice agents.
 
-        Caller authentication verifies the caller’s identity before allowing access to AI voice agents that require authentication. Select a **First factor** and, when MFA is enabled, a **Second factor**. The option selected as the **First factor** is not available in the **Second factor** dropdown. To change or remove an authentication factor, select **Remove** on the factor card. The first and second factor can each be independently cleared.
+        Caller authentication verifies the caller’s identity before allowing access to AI voice agents that require authentication. Select a **First factor** and, when multi-factor authentication \(MFA\) is enabled, a **Second factor**. The option selected as the **First factor** is not available in the **Second factor** drop-down list. To change or remove an authentication factor, select **Remove** on the factor card. The first and second factor can each be independently cleared.
 
 <table id="table_auth_factors_qry"><thead><tr><th>
 
@@ -268,7 +285,7 @@ SMS verification code
 
 </td><td>
 
-Sends a one-time numeric code via SMS to the caller’s registered phone number. See  for more information.
+Sends a one-time numeric code by SMS to the caller’s registered phone number. See  for more information.
 
 </td><td>
 
@@ -276,7 +293,7 @@ Voice or DTMF
 
 </td></tr><tr><td>
 
-Authenticator app time-based One Time Password \(TOTP\)
+Authenticator app time-based one-time password \(TOTP\)
 
 </td><td>
 
@@ -315,7 +332,7 @@ Voice or DTMF
 
         This step is required if one or more AI voice agents in this assistant require step-up authentication. If none do, the step is optional and you can select the factor in advance. For more information about step-up authentication, see Step-up authentication.
 
-        Select one factor. The same factor applies to every AI voice agent in this assistant that requires step-up authentication. Supported factors are Okta Verify push notification, SMS verification code, and Authenticator app time-based One Time Password \(TOTP\). The factor selected as the **First factor** or **Second factor** can also be selected for step-up authentication. The caller receives a new challenge.
+        Select one factor. The same factor applies to every AI voice agent in this assistant that requires step-up authentication. Supported factors are Okta Verify push notification, SMS verification code, and Authenticator app time-based one-time password \(TOTP\). The factor selected as the **First factor** or **Second factor** can also be selected for step-up authentication. The caller receives a new challenge.
 
         An AI agent is set to require step-up authentication in AI Agent Studio, not on this screen. When one or more AI voice agents in this assistant require step-up authentication, the step-up authentication card shows which agents require it. For more information, see Create an AI voice agent.
 
@@ -339,27 +356,39 @@ Voice or DTMF
 
 8.  Set up safeguards to create a secure and seamless experience for users interacting with the assistant.
 
-    \[Omitted image "image.ai-voice-assistant-safeguards"\] Alt text: Safeguards step with Fallback behavior options for telephony and Call constraints showing Max call duration and Inactivity timeout fields.
+    \[Omitted image "image.ai-voice-assistant-safeguards"\] Alt text: Safeguards step with the Fallback behavior options for telephony and WebRTC, the Enable conversation guardrails check box selected with default instructions, and Call constraints.
 
     1.  Set fallback options to route the call to a live agent or create a ticket.
 
         When a voice agent cannot complete a user's request, the system determines the appropriate fallback behavior based on the call origin, for example, telephony provider or mobile channel.
 
-        -   Telephony provider requires either connect to live agent or a record producer as fallback option.
-        -   Mobile channel requires a record producer as fallback option.
-        -   **Connect to live agent** option. When selected, this option redirects the caller to a live agent. You must set up live agent transfer for your telephony provider separately.
+        -   A telephony provider requires either the **Connect to a live agent** option or a record producer as the fallback option.
+        -   A mobile channel requires a record producer as the fallback option.
+        -   **Connect to a live agent** option. When selected, this option redirects the caller to a live agent. You must set up live agent transfer for your telephony provider separately.
 
-            **Note:** You can enable the **Capture details before live agent handoff** option, in which the voice agent prompts the caller to provide details in order to triage the call to the appropriate live agent.
+            **Note:** To save the conversation context before the call is transferred, turn on **Capture details before live agent handoff** on the **Transfer deflection** tab of the Advanced settings step.
 
         -   **Generate a ticket with record producer** option. When selected, this option creates a ticket for further tracking.
 
             **Note:** If you choose to use generating a ticket with record producer as the fallback option, you must keep the fields in the record producer simple and short to optimize the user experience for both the communication channels. For example, a short description, description, and an optional field for the callback number should suffice. You can also enable the **Require authentication** option, which restricts ticket creation to authenticated employees.
 
-    2.  Set the time limits for call duration and reprompting users after inactivity.
+    2.  If you selected **Connect to a live agent**, select **Edit live agent transfer message** to change the message that the caller hears during the transfer.
 
-        -   Set Max call duration to trigger fallback behavior when the call reaches this limit. You can set up to 10 minutes.
+        In the **Live agent transfer message** field, enter the message, and then select **Apply**. To restore the default message, select **Reset to default**.
+
+    3.  For telephony, select **Enable conversation guardrails** to escalate calls that include threats or signs of danger to a live agent.
+
+        When you select this option, the default guardrail instructions appear. The default instructions tell the voice assistant to watch each caller statement for threats of violence or harm and to escalate the call to a live agent.
+
+        To use your own instructions, select **Replace with custom instructions**, enter the instructions in **Custom instructions**, and then select **Save**. After you save, **Custom instructions applied** appears. To change them, select **Edit custom instructions**. To go back to the defaults, select **Reset to default**.
+
+        Verify your custom instructions in the test panel before you deploy the assistant. Conversation guardrails use generative AI. Results can vary, and the voice assistant may miss a threat or escalate a call that doesn't need it. Review the results regularly.
+
+    4.  Set the time limits for call duration and reprompting users after inactivity.
+
+        -   Set **Max call duration** to trigger fallback behavior when the call reaches this limit. You can set up to 10 minutes.
         -   Set the duration of inactivity after which the user is reprompted for a response. If there's still no response, the call is disconnected. You can set up to 300 seconds. The default is 30 seconds.
-    3.  Select **Save and continue**.
+    5.  Select **Save and continue**.
 
         You're directed to the Advanced settings page.
 
@@ -387,9 +416,9 @@ Voice or DTMF
         |Retry message|Message played before each replay of the language selection prompt, up to three times.|
         |Goodbye message|Message played after the maximum number of retry attempts is reached without a valid selection.|
 
-    4.  On the **Interruption management** tab, select **Enable interruption handling** to allow the voice assistant to keep its context when a caller interrupts it.
+    4.  On the **Interruption management** tab, select **Enable interruption handling** so the voice assistant keeps its context when a caller interrupts it.
 
-        Without interruption handling, the assistant can lose track of what it was saying when a caller speaks over it. With interruption handling, the assistant is designed to respond to the interruption and resume where it left off, if applicable. This setting is turned off by default.
+        Without interruption handling, the assistant can lose track of what it was saying when a caller speaks over it. With interruption handling, the assistant responds to the interruption and resumes where it left off, if applicable. This setting is turned off by default.
 
         For example, the assistant asks, "Did you book your ticket through our website or through a third party?" The caller interrupts with "Yes." With interruption handling turned on, the assistant replies, "Got it. You booked your ticket. Did you book it through our website or through a third party?" With interruption handling turned off, the assistant replies, "Got it. You booked. Let's continue," and the context of the question is lost.
 
@@ -397,7 +426,21 @@ Voice or DTMF
 
         Results can vary based on audio quality, caller accent, and context, and the assistant's responses may be inaccurate. Test the assistant before you deploy it.
 
-    5.  Select **Save and continue**.
+    5.  On the **Transfer deflection** tab, configure how the voice assistant handles caller requests for a live agent.
+
+        \[Omitted image "image.ai-voice-assistant-transfer-deflection"\] Alt text: Transfer deflection tab in Advanced settings showing the Capture details and Deflect live transfer requests toggles, the Deflection limit, and the instructions for each case.
+
+        Turn on one of the following options. They are mutually exclusive, so turning on one turns off the other. Both are off by default.
+
+        -   **Capture details before live agent handoff**: Saves the conversation context before the transfer is made.
+        -   **Deflect live transfer requests**: Keeps the voice assistant helping the caller instead of transferring right away, until the deflection limit is reached.
+        If you turn on **Deflect live transfer requests**, select a **Deflection limit** of 1, 2, or 3. The limit is the number of times the voice assistant deflects a caller's request for a live agent before it transfers the call. The default is 1.
+
+        Two sets of instructions guide the voice assistant: one for when the deflection limit is not met, and one for when it is met. Each set shows default instructions. To use your own, select **Replace with custom instructions**, enter the instructions, and then select **Save**. To change saved instructions, select **Edit custom instructions**. To go back to the defaults, select **Reset to default**.
+
+        Verify your custom instructions in the test panel before you deploy the assistant. The instructions use generative AI, so results can vary and the voice assistant's responses may be inaccurate.
+
+    6.  Select **Save and continue**.
 
         You're directed to the Review page.
 
@@ -407,10 +450,10 @@ Voice or DTMF
 
 11. Select **Save and activate** to complete the configuration steps or review a previous step by selecting **Back**.
 
-    Activating the assistant also activates any inactive AI agents associated with it.The following conditions must be met in order to activate the assistant. If any of these conditions are not met, select **Save and close** to return later.
+    Activating the assistant also activates any inactive AI agents associated with it. The following conditions must be met to activate the assistant. If any of these conditions are not met, select **Save and close** to return later.
 
-    -   At least one communication channel is selected \(telephony provider or mobile channel\)
-    -   At least one AI agent is associated with the assistant
+    -   At least one communication channel is selected \(telephony provider or mobile channel\).
+    -   At least one AI agent is associated with the assistant.
     -   If a telephony provider is enabled, authentication is set up and fallback is configured to either connect to a live agent or create a record producer.
     -   If a mobile channel is enabled, fallback is configured to create a record producer.
 

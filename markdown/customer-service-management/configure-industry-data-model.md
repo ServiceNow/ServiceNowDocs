@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/configure-industry-data-model.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Data models, Set up your environment, Configure, Customer Service Management]
+last_updated: "2026-12-04"
+reading_time_minutes: 3
+breadcrumb: [Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Service Model Foundation
@@ -55,7 +57,7 @@ Description
 </td><td>
 
 Activate the plugins:-   Business Location \(com.snc.business\_location\)
--   Customer Household Data Model \(com.snc.household\)
+-   CRM Household Entities \(com.snc.household\), installed from the ServiceNow Store. For more information, see [Install CRM Household Entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-customer-service-household.md).
 
 
 </td></tr><tr><td>

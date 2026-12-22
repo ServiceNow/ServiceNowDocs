@@ -9,13 +9,15 @@ last_updated: "2026-10-28"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, use]
 breadcrumb: [Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Discovering and managing AI assets
 
 Get a complete picture of every AI system in your organization by building and maintaining a comprehensive AI asset inventory in Super Intelligence Control Tower.
 
-## Why discovery matters
+## Discovering AI assets
 
 Before you can govern, monitor, or measure the impact of AI, you need to know what AI assets exist in your organization. Many enterprises operate dozens or hundreds of AI systems across business units, with no single team holding a complete picture. Shadow AI, untracked models, and undocumented integrations create blind spots in governance and risk management. Control Tower addresses this by providing multiple discovery pathways that feed into a single AI asset inventory — a centralized record of every AI system, model, prompt, dataset, and MCP server across your enterprise. See [Discovering AI assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-discovering-ai-assets.md).
 

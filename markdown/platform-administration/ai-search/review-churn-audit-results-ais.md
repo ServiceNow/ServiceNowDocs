@@ -11,6 +11,10 @@ last_updated: "2026-09-17"
 reading_time_minutes: 3
 keywords: [churn audit, high-churn field detection]
 breadcrumb: [High-churn field detection, Indexed sources, Configure, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Review high-churn field audit results

@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
-breadcrumb: [Chargeback, Processing a Mastercard dispute, Resolving disputes with Mastercard, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Chargeback, Mastercard transaction processing, Mastercard disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review chargeback response and decide on pre-arbitration or arbitration
@@ -32,7 +34,7 @@ This task becomes active when the merchant proceeds with a second presentment af
     -   If the merchant responds, the task progresses to the next stage.
     -   If the merchant doesn't respond within the specified time frame, a response from Mastercard displays on your **Landing page** and according to which you can manually take an action on the disputed transaction.
 
-        **Note:** You can access this response from your **Landing Page** &gt; **Acquirer deadline expired tasks**. For more information, see [Dispute agent workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/workspace-for-agent.md)
+        **Note:** You can access this response from your **Landing Page** &gt; **Acquirer deadline expired tasks**. For more information, see [Dispute agent workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/workspace-for-agent.md)
 
 
 If Card Data Security is installed and configured, **Attachments** in the contextual side panel will handle files differently in transaction records. For more information, see [Manage attachments in Card Data Security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/manage-attachments-in-card-data-security.md).
@@ -77,15 +79,15 @@ If Card Data Security is installed and configured, **Attachments** in the contex
     -   When integrated with Mastercard's Mastercom APIs, the system automatically compresses multiple attachments into a single zip file. It also validates attached files against Mastercard requirements for file type and size, and alerts you when any attachment doesn’t meet Mastercard requirements. For more information, see [Mastercard document requirements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/mastercard-image-and-document-requirements.md).
 13. In the **Response outcome** field, select **Resolved** or **Unresolved**.
 
-<table id="choicetable_sc5_fy5_vfc"><thead><tr><th align="left" id="d56560e439">
+<table id="choicetable_sc5_fy5_vfc"><thead><tr><th align="left" id="d57698e441">
 
 Selection
 
-</th><th align="left" id="d56560e442">
+</th><th align="left" id="d57698e444">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d56560e448">
+</th></tr></thead><tbody><tr><td id="d57698e450">
 
 **Unresolved**
 
@@ -120,7 +122,7 @@ The **Arbitration response received** drop-down is displayed.
 -   **No** to end the chargeback, then the transaction moves to the Financial adjustments 2. The task is then marked as Complete.
 
 
-</td></tr><tr><td id="d56560e627">
+</td></tr><tr><td id="d57698e629">
 
 **Resolved**
 

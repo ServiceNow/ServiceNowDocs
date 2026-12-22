@@ -1,58 +1,70 @@
 ---
 title: Jumpstart Your Predictive Intelligence
-description: The Jumpstart Your Predictive Intelligence \(PI\) Accelerator provides a demonstration of the possibilities and capabilities of Predictive Intelligence and the clustering framework.
+description: This accelerator provides Impact customers with an overview, applied demonstration, and an optional guided deployment of Predictive Intelligence.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/accelerator-and-initiative-list/jumpstart-predictive-intelligence.html
 release: brazil
 product: Accelerator and Initiative List
 classification: accelerator-and-initiative-list
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-08"
 reading_time_minutes: 2
 breadcrumb: [Technical Accelerators, Accelerator catalog, Accelerators and Initiatives, Using Impact, Impact]
 ---
 
 # Jumpstart Your Predictive Intelligence
 
-The Jumpstart Your Predictive Intelligence \(PI\) Accelerator provides a demonstration of the possibilities and capabilities of Predictive Intelligence and the clustering framework.
+This accelerator provides Impact customers with an overview, applied demonstration, and an optional guided deployment of Predictive Intelligence.
 
 ## Accelerator Overview
 
-Jumpstart Your Predictive Intelligence provides Impact customers with an overview of Predictive Intelligence machine learning \(ML\) capabilities, benefits, and outcomes. An overview of the four PI frameworks with an applied demonstration of Clustering is offered. Additionally, specific use cases, a configuration overview, and key resources to enable customers to reach their automation goals are highlighted.
+Jumpstart Your Predictive Intelligence provides Impact customers with an overview, applied demonstration, and optional guided deployment of Predictive Intelligence.
 
-For related information, see [Predictive Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/predictive-intelligence-landing.md) or [Configuring advanced settings for your ML solutions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-advanced-settings-ml-solutions.md) for more information on Clustering parameters.
+This offering demonstrates how Predictive Intelligence streamlines ITSM Incident management. It automatically classifies incidents, identifies similar records for additional context, and analyzes historical incident data to uncover trends. These capabilities support human agents and give managers actionable insights.
+
+The accelerator pairs the capability demonstration with an optional hands-on deployment session. Customers can leave with selected Predictive Intelligence capabilities configured and ready for validation in a sub-production environment of their choice.
 
 ## Package Availability
 
 **Note:** This Accelerator is available for Impact Guided, Guided+ \(Strategic Value or Platform Governance\), Advanced, and Total packages.
 
-Offered pursuant to the applicable ServiceNow Impact Package and Accelerator descriptions available at [https://www.servicenow.com/legal/servicenow-impact.html](https://www.servicenow.com/legal/servicenow-impact.html).
+## Pre-requisites
+
+-   Active ServiceNow instance on Australia release or later
+-   Already live with ServiceNow ITSM with over 10,000 real tasks available in the instance
+-   Consent to automation of an Impact instance copy without which the demonstration will use demo data
+-   If you opt for deployment session:
+    -   AI licensing
+    -   Admin access to target sub production environment
 
 ## What You Get
 
 -   **Session Preparation**
 
-    -   Provision a temporary instance 
-    -   Activate and configure Predictive Intelligence capabilities
+    The Technical Accelerator Consultant:
+
+    -   Provisions an instance copy ​\(if applicable\)
+    -   Activates and configures related plugins
+    -   Trains Classification, Similarity, and Clustering models
     ​
 
--   **Customer Coaching Session \#1 \(Up to 90 minutes\)**
+-   **Customer Coaching Session \#1 \(Up to 1.5 hrs\)**
 
     Includes the following:
 
-    -   Predictive Intelligence capabilities, benefits, and outcomes
-    -   Overview of PI frameworks:
-        -   Classification
-        -   Clustering
-        -   Similarity
-        -   Regression
-    -   Demonstration of the Clustering framework with specific use cases
-    -   Configuration demonstration
-    -   Discussion on how to train, test, and monitor results
-    -   Interpretation of results and identification of next steps
--   **Customer Coaching Session \#2 \(Optional upon Customer request - up to 60 minutes\)**
+    -   Overview  and applied demonstration of Predictive Intelligence 
+    -   Technical demonstration of how to enable the demonstrated capabilities 
+    -   Review of findings from customer data
+    -   Key resources and leading practices guides​ 
+-   **Customer Coaching Session \#2 \(Optional upon Customer request - up to 1 hr\)**
+    -   Opportunity for Q&amp;A related to Predictive Intelligence
+    -   Hands-on “Deploy” session to deploy Predictive Intelligence to a sub production instance of their choice \(Delivered through an over-the-shoulder guided session\)
+-   **Output\(s\)**
+    -   30-day access to the instance copy and Technical Accelerator Consultant with whom you met for any further questions or in-depth explorations.
+    -   Copy of the Coaching Session Deck
+    -   Deployed Predictive Intelligence capabilities on customer sub production instance \(optional\).
 
-    Opportunity for Q&amp;A related to Predictive Intelligence
+        **Note:** If completed, a documented deployment plan will also be provided.
 
 
 ## Requested Customer Resources
@@ -107,6 +119,38 @@ Maintains the stability and usability of the ServiceNow platform by performing a
 
 </td></tr><tr><td>
 
+Subject Matter Expert\(s\)
+
+</td><td>
+
+Subject matter expert responsible for Predictive Intelligence.
+
+</td><td>
+
+✓
+
+</td><td>
+
+ 
+
+</td></tr><tr><td>
+
+Process Owner\(s\)
+
+</td><td>
+
+A senior leader within each business unit for each major process or service. Learn about Predictive Intelligence capabilities. Ensure that Predictive Intelligence solutions are fit-for-purpose.
+
+</td><td>
+
+✓
+
+</td><td>
+
+ 
+
+</td></tr><tr><td>
+
 Developer\(s\)
 
 </td><td>
@@ -138,13 +182,11 @@ Attends ServiceNow Impact Accelerator coaching session\(s\) to understand leadin
 ✓
 
 </td></tr></tbody>
-</table>## Requested Information
+</table>## Requested Information/Access
 
-Please refer to the applicable Impact Accelerator Description available at  [https://www.servicenow.com/legal/servicenow-impact.html](https://www.servicenow.com/legal/servicenow-impact.html)
+**Note:** Additional details on supplemental legal terms, prerequisites, specifications, requirements, and exclusions can be found in the [Impact Accelerator Terms Matrix](https://www.servicenow.com/legal/servicenow-impact.html).
 
-## Exceptions
+## Exclusions
 
-This Impact Accelerator in its entirety or portions of the Impact Accelerator Activities may not be available to customers in the FedRAMP, NSC DOD IL5, or Australia IRAP-Protected data centers, to self-hosted customers, or in other restricted environments, or to managed service providers \(except for their internal use\).
-
-ServiceNow is not responsible for implementing Predictive Intelligence recommendations on Customer’s sub-production or production instances.
+ServiceNow is not responsible for implementing any of the recommended configuration changes in your production instances. It offers only advisory support on sub production instances in the scope of this engagement.
 

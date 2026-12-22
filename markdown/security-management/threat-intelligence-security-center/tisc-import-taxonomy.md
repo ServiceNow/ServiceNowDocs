@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [import taxonomies, taxonomy values, bulk import, CSV XLSX import]
 breadcrumb: [Creating Taxonomies, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Bulk import Taxonomies

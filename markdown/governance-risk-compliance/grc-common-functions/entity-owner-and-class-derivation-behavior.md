@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Entity filters, Explore entities, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Entity filters, Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Entity owner and class derivation behavior
@@ -25,7 +27,7 @@ Entity owner and entity class derivation settings determine how the system selec
 
 |Field|Description|
 |-----|-----------|
-|Auto-update owner|Automatically updates the entity owner and entity class when source record changes or entity filter membership changes affect an entity.|
+|Auto update owner and class|Automatically updates the entity owner and entity class when source record changes or entity filter membership changes affect an entity.|
 |Derive owner from source field|Uses a field on the source record to determine the entity owner.|
 |Source field for owner|Specifies the source record field that contains the owner value.|
 |Preferred for owner and class derivation|Marks an entity filter as preferred when deriving owner and class values.|

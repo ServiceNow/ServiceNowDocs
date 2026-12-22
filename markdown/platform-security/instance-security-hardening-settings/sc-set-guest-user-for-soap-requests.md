@@ -20,6 +20,8 @@ Use the **com.glide.soap.guest\_user** system property to control the access lev
 
 Ensure the property is set to `soap.guest` to ensure an appropriate level of access for unauthenticated SOAP requests.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>

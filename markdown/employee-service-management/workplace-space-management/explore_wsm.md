@@ -7,9 +7,12 @@ release: brazil
 product: Workplace Space Management
 classification: workplace-space-management
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 4
+keywords: [space management, workplace location, space allocation, user assignment, neighborhood, workplace entity, cost center, department, Indoor Mapping, map-based space administration, space optimization, scenario planning]
 breadcrumb: [Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Workplace Space Management
@@ -20,7 +23,7 @@ Space Management helps users find and book desks, meeting rooms, and parking spa
 
 The Workplace Space Management application is an enhanced version of the existing Space administration module that is available in the ServiceNow® Workplace Core application. While you have complete access to the Workplace Core application, the Workplace Space Management application also enables you to perform workplace-related forms in the Space Management view.
 
-\[Omitted image "spaces-flow-space-mgmt-to-workplace-central.svg"\] Alt text: Diagram showing how spaces flow from Space Management to Workplace Central.
+\[Omitted image "spaces-flow-space-mgmt-to-workplace-central.png"\] Alt text: Spaces created in Space Management are available in Workplace Central for allocation and assignment by space planners.
 
 ## Monitor workplace locations
 
@@ -66,11 +69,11 @@ The application enables you to perform the following actions as you would in the
 
 -   [Create records for your workplace data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/create-records-of-workplace-data-wsd.md).
 -   [Configuring spreadsheets to import workplace data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/importing-workspace-data-wsd.md).
--   [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/add-space-type-configuration-wsd.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/add-space-type-configuration-wsd.md).
+-   [Add a space type configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/add-space-type-configuration-wsd.md).
 -   [Block a workplace location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/block-workplace-location.md).
 
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/space-mgmt-overview.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/space-mgmt-overview.md)**  
-
+-   **[Workplace Space Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/space-mgmt-overview.md)**  
+Workplace Space Management is the set of applications and modules that you use to view, administer, plan, and allocate spaces in Workplace Service Delivery.
 -   **[Space Optimization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/space-optimization.md)**  
 As a space planner, you can use the Workplace Central to monitor all your scenarios and workplace-related information from a single page called Space Optimization.
 -   **[Scenario planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/scenario-planning.md)**  

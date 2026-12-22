@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Additional Cloud Provisioning and Governance setup on day 2, Cloud Provisioning and Governance, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discover all resources in a datacenter on-demand
@@ -39,15 +41,15 @@ Role required: sn\_cmp.cloud\_admin
 
     **Note:** **Discover now** will also be disabled with an message suggesting you to install the latest Discovery and Service Mapping Patterns. This can be fixed by installing version 1.15.1 at least or by triggering the manual migration step.
 
-<table id="choicetable_hz2_yzr_bcc"><thead><tr><th align="left" id="d638854e147">
+<table id="choicetable_hz2_yzr_bcc"><thead><tr><th align="left" id="d659361e149">
 
 Scenario
 
-</th><th align="left" id="d638854e150">
+</th><th align="left" id="d659361e152">
 
 Next steps
 
-</th></tr></thead><tbody><tr><td id="d638854e156">
+</th></tr></thead><tbody><tr><td id="d659361e158">
 
 **__Discover Now__ is disabled for System Admin login**
 
@@ -57,7 +59,7 @@ Next steps
 -   The banner at the top of the page prompts you to visit **Go to Applications Manager** for installation
 
 
-</td></tr><tr><td id="d638854e179">
+</td></tr><tr><td id="d659361e181">
 
 **__Discover Now__ is disabled for sn\_cmp Cloud Admin login**
 
@@ -67,7 +69,7 @@ Next steps
 -   The page requests to contact the system admin for installation of patterns application.
 
 
-</td></tr><tr><td id="d638854e199">
+</td></tr><tr><td id="d659361e201">
 
 **Latest patterns application is installed**
 

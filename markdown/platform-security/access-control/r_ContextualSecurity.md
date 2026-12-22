@@ -73,5 +73,5 @@ Security Attribute Conditions can be defined as local or existing:
     The condition references a Security Attribute condition already defined on another ACL, enabling reuse across multiple rules.
 
 
-For a complete list of built-in security attribute types and configuration details, see [Security Attributes Fundamentals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/security-attribute-fundamentals.md) and [Security Attribute Type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/security-attribute-scope.md).
+For a complete list of built-in security attribute types and configuration details, see [Security attributes fundamentals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/security-attribute-fundamentals.md) and [Security Attribute Type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/security-attribute-scope.md).
 

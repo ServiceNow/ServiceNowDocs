@@ -9,6 +9,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 1
 keywords: [engagement onboarding links, engagement, onboarding case, multiple onboarding cases]
 breadcrumb: [Manage engagements, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Engagement onboarding links

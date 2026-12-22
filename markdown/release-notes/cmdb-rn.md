@@ -1,13 +1,13 @@
 ---
 title: Configuration Management Database \(CMDB\) release notes
-description: The ServiceNow Configuration Management Database \(CMDB\) application stores data about the infrastructure of your organization. See the following sections for release notes by version.The September 2026 release merges the CMDB Workspace and Service Graph Workspace features, updates several roles, and deprecates Service Graph Workspace as part of this change.
+description: The ServiceNow Configuration Management Database \(CMDB\) application stores data about the infrastructure of your organization. See the following sections for release notes by version.Use the Exposure Dashboard to get security exposure insights in CMDB Workspace, built only from data already in your CMDB.The September 2026 release merges the CMDB Workspace and Service Graph Workspace features, updates several roles, and deprecates Service Graph Workspace as part of this change.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/cmdb-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [ServiceNow AI Platform capabilities release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform capabilities release notes, Product release notes]
 ---
 
 # Configuration Management Database \(CMDB\) release notes
@@ -21,7 +21,7 @@ The ServiceNow® Configuration Management Database \(CMDB\) application stores d
 -   Monitors your network and help improve stability and performance.
 -   Enables and enhances the effectiveness of other ServiceNow applications, such as problem and change management, to support needed business goals.
 
-See [Configuration Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/manage-cmdb.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -35,10 +35,21 @@ See [Configuration Management](https://raw.githubusercontent.com/ServiceNow/Serv
 
     Dynamic IRE is now enabled by default on zBooted instances, while on upgraded instances that are using Static IRE, you can switch into using Dynamic IRE. Key benefits from the new Dynamic IRE engine include CI identification using an improved dynamic process and automatic updates of IRE identification rules during ingestion of data payloads.
 
-    For more information, see [Dynamic IRE](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/dynamic-ire.md).
+    For more information, see .
 
 
 **Parent Topic:**[ServiceNow AI Platform capabilities release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/now-platform-capabilities-rn-landing.md)
+
+## December 2026
+
+Use the Exposure Dashboard to get security exposure insights in CMDB Workspace, built only from data already in your CMDB.
+
+### What's new
+
+-   **Exposure snapshot in Insights view in CMDB Workspace**
+
+    The Exposure snapshot dashboard provides security exposure insights in CMDB Workspace, built only from data already in your CMDB. The dashboard shows devices with no known or detected managed-endpoint agents, and software running with multiple versions across your estate. It also identifies installed software that matches CVEs with known active exploits.
+
 
 ## Brazil Early Availability
 
@@ -50,15 +61,15 @@ The September 2026 release merges the CMDB Workspace and Service Graph Workspace
 
     Service Graph Workspace is deprecated as of this release. CMDB Workspace will have Service Graph Workspace features.
 
--   **[ServiceNow Otto replaces Now Assist name](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/reconcile-dup-task.md)**
+-   **ServiceNow Otto replaces Now Assist name**
 
     Now Assist and Moveworks experiences is renamed to ServiceNow Otto \(Duplicate CI Remediator\).
 
--   **[Reset certification tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/data-certific-reset-task-wrkspc.md)**
+-   **Reset certification tasks**
 
     Reset a certification task to restart the certification process for the task. Reset sets all certification results for the task to a 'Review not completed' state and removes any comments that were added.
 
--   **[Review certification tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/data-certific-review-tasks.md)**
+-   ****
 
     When opening a task that isn’t closed, the Review not completed tab is selected by default for a quick access to task review. An Important information panel is now available throughout the task review process, that provides key details for the task such as special instructions and the ‘Allow field updates’ setting. You can attach files, such as supporting documents for various findings, to a task, and also, a percent complete number shows on the task page. The percent complete number is calculated as various certification activities are complete and reflects on the task review progress in real time.
 
@@ -74,7 +85,7 @@ The September 2026 release merges the CMDB Workspace and Service Graph Workspace
 
     You can now review details about the outcome of a policy execution in the policy record in the CMDB Data Management Policy Executions \[cmdb\_data\_management\_policy\_execution\] table. Review the Wok Notes and the Activities fields and use details such as the number of CIs that weren't processed because they exist in other tasks, and access issues preventing processing of CIs to mitigate issues, for example, by updating the policy configurations or by updating user permissions.
 
--   **[Unified Map performance improvements for Safari](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/unified-map-config-browsers.md)**
+-   **Unified Map performance improvements for Safari**
 
     Unified Map now detects when it's running in Safari and disables edge animations by default to avoid a severe performance issue. This behavior applies to any workspace using the Unified Map template and its shared components, so pages built on that template are protected from the same issue without additional configuration.
 

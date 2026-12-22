@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Create a dashboard, Use dashboards, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit a dashboard
@@ -53,15 +55,15 @@ You can use the following elements to create or edit your dashboard.
 
 3.  From the dashboard header, select **Edit**.
 
-<table id="choicetable_qzs_rly_zbc"><thead><tr><th align="left" id="d319158e232">
+<table id="choicetable_qzs_rly_zbc"><thead><tr><th align="left" id="d328330e234">
 
 For this
 
-</th><th align="left" id="d319158e235">
+</th><th align="left" id="d328330e237">
 
 Perform these steps
 
-</th></tr></thead><tbody><tr><td id="d319158e241">
+</th></tr></thead><tbody><tr><td id="d328330e243">
 
 **Add a tab**
 
@@ -75,7 +77,7 @@ A new tab appears with the default name New Tab.
 3.  Press Enter to update the name of the tab.
 
 
-</td></tr><tr><td id="d319158e267">
+</td></tr><tr><td id="d328330e269">
 
 **Add a dashboard element**
 

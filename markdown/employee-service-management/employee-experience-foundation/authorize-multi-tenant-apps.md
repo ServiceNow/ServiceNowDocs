@@ -30,7 +30,7 @@ To connect your ServiceNow instance to your M365 tenant and to Authorize apps, t
 
     \[Omitted image "notify-ms-teams-app-02.png"\] Alt text: Install apps on ServiceNow instance.
 
-2.  Click **Authorize** for Notify Connector.
+2.  Select **Authorize** for Notify Connector.
 
 3.  Provide the admin consent by selecting **Accept**.
 

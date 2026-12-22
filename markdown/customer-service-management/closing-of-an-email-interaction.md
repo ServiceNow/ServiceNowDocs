@@ -9,6 +9,12 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Email Interaction for CSM, Email Interaction for CSM, Email Interaction for CSM]
 breadcrumb: [Engage via email interactions, Using Email Interaction for CSM, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Close an email interaction

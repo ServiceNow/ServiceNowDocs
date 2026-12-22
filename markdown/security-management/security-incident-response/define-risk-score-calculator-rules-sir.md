@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define the new Risk Score Calculator Rules
@@ -97,9 +101,9 @@ Use this option to add, edit, or remove, and enable and disable criteria that co
 </td></tr></tbody>
 </table>5.  To define the **Scoring Criteria** using the **Criteria Builder**, perform the following steps:
 
-    **Note:** You can edit or modify the existing criteria or add a new criteria.
+    **Note:** You can edit or modify the existing criteria or add a new criterion.
 
-    1.  To add a new criteria, select the **+New criteria** action.
+    1.  To add a new criterion, select the **+New criteria** action.
 
         To ingest and map third-party risk scores, and factor them into security incident risk calculation or prioritization logic, use the **External risk score criteria** fields. To include NIST complaint incident prioritization, use the **Functional Impact**, **Information Impact**, **Recoverability** fields
 
@@ -143,7 +147,7 @@ Use this option to add, edit, or remove, and enable and disable criteria that co
 
 7.  Select **Confirm**.
 
-    **Note:** Once your trigger this action, the process runs in the background and will take a few minutes to complete. You won't be able to make changes until it's finished.
+    **Note:** Once you trigger this action, the process runs in the background and will take a few minutes to complete. You won't be able to make changes until it's finished.
 
 8.  To define the **Scoring Criteria** using **Use Script \(Advanced\)** option, perform the following steps:
 
@@ -170,7 +174,7 @@ The Risk Score Calculator is provisioned with one risk-scoring rule as part of t
 
 [Setup for the UI Builder]()
 
-[Configuring ServiceNow Otto for Security Incident Response \(SIR\)]()
+[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)]()
 
 [Set up view of SIR Records]()
 

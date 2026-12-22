@@ -1,6 +1,6 @@
 ---
 title: Email Composer \(mini\) component setup
-description: Email Composer \(mini\) renders the email composer in smaller spaces and within another component, such in a side panel on a record page. The mini component shows fewer details, but can be expanded to show the To, Cc, and Bcc fields.Configure the Email Composer \(mini\) component to display in a collapsed or expanded state when the page loads.Select event handlers to configure the actions \(events\) provided with the Email Composer \(mini\) component.
+description: renders the email composer in smaller spaces and within another component, such in a side panel on a record page. The mini component shows fewer details, but can be expanded to show the To, Cc, and Bcc fields.Configure the component to display in a collapsed or expanded state when the page loads.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/email-composer-mini-uib-setup.html
 release: brazil
@@ -8,36 +8,38 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 3
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Email Composer \(mini\) component setup
 
-Email Composer \(mini\) renders the email composer in smaller spaces and within another component, such in a side panel on a record page. The mini component shows fewer details, but can be expanded to show the **To**, **Cc**, and **Bcc** fields.
+ renders the email composer in smaller spaces and within another component, such in a side panel on a record page. The mini component shows fewer details, but can be expanded to show the **To**, **Cc**, and **Bcc** fields.
 
 ## Before you begin
 
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
-
-For instructions on overriding styles using the Styles pane, see [Change the default appearance of components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-styling-to-component.md).
+For instructions on overriding styles using the Styles pane, see .
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Email Composer \(mini\) that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "email-composer-mini-content-tree.png"\] Alt text: Shows the email composer mini component in the UI Builder content tree
+    \[Omitted image "image.email-composer-mini-content-tree"\] Alt text: Shows the email composer mini component in the UI Builder content tree
 
-2.  Select the Email Composer \(mini\) component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Email Composer \(mini\) label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -45,12 +47,7 @@ Role required: admin or ui\_builder\_admin
 
 ## Email Composer \(mini\) component properties
 
-Configure the Email Composer \(mini\) component to display in a collapsed or expanded state when the page loads.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the  component to display in a collapsed or expanded state when the page loads.
 
 <table id="table_zdn_dc2_2cc"><thead><tr><th>
 
@@ -255,15 +252,13 @@ Suppresses events that rely on parent elements handling and only dispatches even
 </td></tr></tbody>
 </table>## Email Composer \(mini\) component events
 
-Select event handlers to configure the actions \(events\) provided with the Email Composer \(mini\) component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Email Composer \(mini\) component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Email Composer \(mini\) actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 

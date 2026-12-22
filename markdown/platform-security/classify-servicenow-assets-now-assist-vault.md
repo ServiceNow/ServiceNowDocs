@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [classify assets, data classification, Data Catalog, agentic AI]
 breadcrumb: [Classifying ServiceNow assets with Vault agents agentic workflow, Use agentic AI, ServiceNow Vault]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Classify ServiceNow assets

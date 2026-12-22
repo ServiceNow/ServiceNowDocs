@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Reference, Mastercard, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Mastercard disputes reference, Dispute Management, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with the Financial Services Operations Integration with Mastercard

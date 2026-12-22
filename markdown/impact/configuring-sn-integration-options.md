@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [User story integration, Scan Engine integrations, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [User story integration, Scan Engine integrations, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Configure ServiceNow user story integration
@@ -66,7 +66,7 @@ The field mapping script executes twice, once on the Source \(Development\) inst
 
 -   **Use payload to pass data across instances**
 
-    Populate `payload` on the Source instance with any values you need on the Destination. For example, set `payload.shortDescription = grFinding.short_description` on the Source, then read `payload.shortDescription` on the Destination to set the task field.
+    Populate `payload` on the Source instance with any values you need on the Destination. For example, set `grFinding.getValue('short_description')` on the Source, then read `payload.shortDescription` on the Destination to set the task field.
 
 -   **Enable ES12 mode for modern JavaScript**
 

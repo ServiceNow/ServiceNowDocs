@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a problem, Managing Problems, Problem Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a problem \(legacy\)
@@ -24,7 +26,7 @@ Role required: itil
 
 1.  Create the problem with one of these options.
 
-<table id="choicetable_agp_ckc_3t"><tbody><tr><td id="d251801e56">
+<table id="choicetable_agp_ckc_3t"><tbody><tr><td id="d146361e58">
 
 **From the Problem module**
 
@@ -32,7 +34,7 @@ Role required: itil
 
 Navigate to **Problem** &gt; **Create New**.
 
-</td></tr><tr><td id="d251801e74">
+</td></tr><tr><td id="d146361e76">
 
 **From an incident**
 

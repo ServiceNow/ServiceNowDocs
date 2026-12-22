@@ -7,9 +7,11 @@ release: brazil
 product: System Export Sets
 classification: system-export-sets
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 2
 breadcrumb: [Export sets, Exports, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an export set
@@ -32,7 +34,7 @@ Role required: export\_set\_admin
 
 3.  In the **What to export** section, define what data to export in one of these ways.
 
-<table id="choicetable_hdz_2mk_vs"><tbody><tr><td id="d436684e94">
+<table id="choicetable_hdz_2mk_vs"><tbody><tr><td id="d434450e96">
 
 **Select __Yes__ and select an __Export Definition__ record.**
 
@@ -40,7 +42,7 @@ Role required: export\_set\_admin
 
 Use this configuration if you have already created an export definition record specifying what data to export.
 
-</td></tr><tr><td id="d436684e109">
+</td></tr><tr><td id="d434450e111">
 
 **Select __No__ and select a table to export data from.**
 
@@ -51,7 +53,7 @@ Use this configuration if you have not created an export definition record. A ne
 </td></tr></tbody>
 </table>4.  In the **Where to export to** section, define where you want to export data to in one of these ways.
 
-<table id="choicetable_thz_tzk_vs"><tbody><tr><td id="d436684e133">
+<table id="choicetable_thz_tzk_vs"><tbody><tr><td id="d434450e135">
 
 **Select __Yes__ and select an __Export Target__ record.**
 
@@ -59,7 +61,7 @@ Use this configuration if you have not created an export definition record. A ne
 
 Use this configuration if you have already created an export target record specifying where to export data to.
 
-</td></tr><tr><td id="d436684e148">
+</td></tr><tr><td id="d434450e150">
 
 **Select __No__ and select a MID Server, and specify a path on the MID Server to save the exported data to.**
 
@@ -83,4 +85,5 @@ After creating the export set, the Export Set form appears. You can configure ad
 |Append timestamp|Select this check box to append the current date and time to the name of the exported file.|
 |Export definition|Select the export definition that specifies the data to export.|
 |Export target|Select the export target that specifies the location you want to export to.|
+|Maximum rows|Maximum number of records to export. If set to 0, the export uses the export limit for the selected format. For more information, see [Export limits](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_ExportLimits.md).|
 

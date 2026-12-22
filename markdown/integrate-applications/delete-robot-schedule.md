@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Robot calendar, Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Delete a robot schedule in RPA Hub
@@ -33,15 +35,15 @@ Role required: sn\_rpa\_fdn.rpa\_release\_manager, sn\_rpa\_fdn.rpa\_developer, 
 
 3.  View a robot calendar either from a robot or from a bot process.
 
-<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d487340e164">
+<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d484952e166">
 
 Option
 
-</th><th align="left" id="d487340e167">
+</th><th align="left" id="d484952e169">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d487340e173">
+</th></tr></thead><tbody><tr><td id="d484952e175">
 
 **View a robot calendar from a robot**
 
@@ -52,7 +54,7 @@ Action
 3.  In the form header, select **Robot Calendar**.
 
 
-</td></tr><tr><td id="d487340e206">
+</td></tr><tr><td id="d484952e208">
 
 **View a robot calendar from a bot process**
 
@@ -70,15 +72,15 @@ Action
 
 5.  To delete a schedule, perform any of the following tasks.
 
-<table id="choicetable_d1k_kk5_1yb"><thead><tr><th align="left" id="d487340e278">
+<table id="choicetable_d1k_kk5_1yb"><thead><tr><th align="left" id="d484952e280">
 
 Option
 
-</th><th align="left" id="d487340e281">
+</th><th align="left" id="d484952e283">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d487340e287">
+</th></tr></thead><tbody><tr><td id="d484952e289">
 
 **Right-click an event**
 
@@ -88,7 +90,7 @@ Action
 2.  In the Confirmation dialog box, select **Delete schedule**.
 
 
-</td></tr><tr><td id="d487340e311">
+</td></tr><tr><td id="d484952e313">
 
 **Select the event pop-up window**
 

@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Debug, Virtual Agent, Bot interconnect, Workflow studio, integration]
 breadcrumb: [Using ServiceNow Virtual Agent as a secondary bot, Virtual Agent Bot Interconnect, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Debug Virtual Agent Bot Interconnect with a ServiceNow Virtual Agent secondary bot

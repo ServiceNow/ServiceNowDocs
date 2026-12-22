@@ -23,7 +23,7 @@ This AI agent investigates LogicMonitor alerts and monitored entities, assesses 
 2.  Find the affected entity in LogicMonitor, and check its health, related alerts, and recent changes.
 3.  Return an assessment, including the probable cause and recommended actions.
 
-For more information about configuring this AI agent, see [Configure observability agents for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
+For more information about configuring this AI agent, see [Configure observability tool connections for ITOM AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
 
 <table><thead><tr><th>
 

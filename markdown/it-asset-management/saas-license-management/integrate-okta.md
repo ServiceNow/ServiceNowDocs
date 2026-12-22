@@ -10,6 +10,16 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 14
 breadcrumb: [Integrate with SSO providers, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Okta
@@ -171,15 +181,15 @@ If you’re using Software Asset Workspace, the option to create the Okta integr
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_fcx_4nx_qtb"><thead><tr><th align="left" id="d252491e578">
+<table id="choicetable_fcx_4nx_qtb"><thead><tr><th align="left" id="d258354e584">
 
 Interface
 
-</th><th align="left" id="d252491e581">
+</th><th align="left" id="d258354e587">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d252491e587">
+</th></tr></thead><tbody><tr><td id="d258354e593">
 
 **Core UI**
 
@@ -190,7 +200,7 @@ Action
 3.  Select **Okta Integration Profile**.
 
 
-</td></tr><tr><td id="d252491e629">
+</td></tr><tr><td id="d258354e635">
 
 **Software Asset Workspace**
 
@@ -294,15 +304,15 @@ Option for creating a direct integration profile to view Okta subscriptions afte
 
 5.  Open the Create Connection and Credential dialog box.
 
-<table id="choicetable_oww_kmj_lzb"><thead><tr><th align="left" id="d252491e1008">
+<table id="choicetable_oww_kmj_lzb"><thead><tr><th align="left" id="d258354e1014">
 
 Interface
 
-</th><th align="left" id="d252491e1011">
+</th><th align="left" id="d258354e1017">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d252491e1017">
+</th></tr></thead><tbody><tr><td id="d258354e1023">
 
 **Core UI**
 
@@ -310,7 +320,7 @@ Action
 
 Select the **Create New Connection &amp; Credential** related link on the SSO integration profile form.
 
-</td></tr><tr><td id="d252491e1029">
+</td></tr><tr><td id="d258354e1035">
 
 **Software Asset Workspace**
 

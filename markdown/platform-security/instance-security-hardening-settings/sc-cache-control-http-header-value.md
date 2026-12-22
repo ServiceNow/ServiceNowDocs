@@ -1,5 +1,5 @@
 ---
-title: Cache-Control HTTP Header Value \[Updated in Security Center 1.3 and removed in 1.5\]
+title: Cache-Control HTTP Header Value
 description: Use the glide.http.cache\_control property to set the default cache-control value in the HTTP response headers that the ServiceNow AI Platform sends when requesting static content data for a page. Examples of static content include images, CSS, and JavaScript rendered from within, for a page.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-cache-control-http-header-value.html
@@ -12,7 +12,7 @@ reading_time_minutes: 2
 breadcrumb: [Configuration, Hardening settings, Platform Security]
 ---
 
-# Cache-Control HTTP Header Value \[Updated in Security Center 1.3 and removed in 1.5\]
+# Cache-Control HTTP Header Value
 
 Use the **glide.http.cache\_control** property to set the default cache-control value in the HTTP response headers that the ServiceNow AI Platform sends when requesting static content data for a page. Examples of static content include images, CSS, and JavaScript rendered from within, for a page.
 

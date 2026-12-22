@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Lead-to-Cash Process Management, Order operations apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add attachments for a sales process record
@@ -38,15 +40,15 @@ You can attach files only to a sales process record. To add attachments to child
 
     **Note:** The default maximum file size is 1 GB, but this may vary based on the size limit set by your admin on your ServiceNow instance.
 
-<table id="choicetable_rbm_fqz_bgc"><thead><tr><th align="left" id="d179870e132">
+<table id="choicetable_rbm_fqz_bgc"><thead><tr><th align="left" id="d208880e134">
 
 Method
 
-</th><th align="left" id="d179870e135">
+</th><th align="left" id="d208880e137">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d179870e141">
+</th></tr></thead><tbody><tr><td id="d208880e143">
 
 **Drag and drop**
 
@@ -54,7 +56,7 @@ Action
 
 Drag and drop the file from your system to the Attachments pane.
 
-</td></tr><tr><td id="d179870e150">
+</td></tr><tr><td id="d208880e152">
 
 **Select a file from your system**
 

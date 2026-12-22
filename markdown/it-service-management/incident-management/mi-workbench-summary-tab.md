@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Major incident workbench UI elements, Major incident workbench, Managing major incidents, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Summary tab in the Major Incident workbench
@@ -24,28 +26,28 @@ The **Summary** tab of the Major incident workbench contain cards in horizontal 
 
 -   Impacted services - Displays the primary business service and Configuration Items \(CI\) that are impacted. The card has the following options:
     -   Add - Adds impacted business service or CIs to the major incident record.
-    -   Refresh - Select the More actions icon \(\[Omitted image "dpr-icon-more-actions-v.png"\]\) and then select **Refresh** to refresh the list of business service or CIs associated with the major incident record.
-    -   Manage - Select the More actions icon \(\[Omitted image "dpr-icon-more-actions-v.png"\]\) and then select **Manage** to open the list of business service filtered for the major incident record, in a separate tab.
+    -   Refresh - Select the More actions icon \[Omitted image "dpr-icon-more-actions-v.png"\] Alt text: and then select **Refresh** to refresh the list of business service or CIs associated with the major incident record.
+    -   Manage - Select the More actions icon \[Omitted image "dpr-icon-more-actions-v.png"\] Alt text: and then select **Manage** to open the list of business service filtered for the major incident record, in a separate tab.
 -   Affected CIs - Displays the number of CIs that are affected. The card has the following options:
     -   Add - Adds affected CIs to the major incident record.
-    -   Manage - Select the More actions icon \(\[Omitted image "dpr-icon-more-actions-v.png"\]\) and then select **Manage** to open the list of affected CIs filtered for the major incident record, in a separate tab.
--   Alerts - Displays alerts associated with the major incident record. You can select the More actions icon \(\[Omitted image "dpr-icon-more-actions-v.png"\]\) and then select **Manage** to open the list of alerts filtered for the major incident record, in a separate tab.
+    -   Manage - Select the More actions icon \[Omitted image "dpr-icon-more-actions-v.png"\] Alt text: and then select **Manage** to open the list of affected CIs filtered for the major incident record, in a separate tab.
+-   Alerts - Displays alerts associated with the major incident record. You can select the More actions icon \[Omitted image "dpr-icon-more-actions-v.png"\] and then select **Manage** to open the list of alerts filtered for the major incident record, in a separate tab.
 
     Activate the Event Management plugin \(com.glideapp.itom.snac\) to add an **Alert** card to the **Summary** tab that shows the number of alerts for each incident. The count is the total of all primary and secondary alerts for the incident. An alert is a notification for selected events that are considered to be important and require attention. Event Management generates alerts based on event rules. You can monitor and resolve alerts in ways that are based on alert impact calculations and alert configuration and property settings. For more information, see [Manage and monitor alerts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/c_EMAlert.md).
 
 -   Outages - Displays the task outages associated with the major incident record. The card has the following options:
     -   Create - Create a task outage for the major incident record.
-    -   Manage - Select the More actions icon \(\[Omitted image "dpr-icon-more-actions-v.png"\]\) and then select **Manage** to open the list of outages filtered for the major incident record, in a separate tab.
+    -   Manage - Select the More actions icon \[Omitted image "dpr-icon-more-actions-v.png"\] and then select **Manage** to open the list of outages filtered for the major incident record, in a separate tab.
 -   Affected locations - Displays the affected locations associated with the major incident record. The card has the following options:
     -   Add - Adds an affected location to the major incident record.
-    -   Manage - Select the More actions icon \(\[Omitted image "dpr-icon-more-actions-v.png"\]\) and then select **Manage** to open the list of locations filtered for the major incident record, in a separate tab.
+    -   Manage - Select the More actions icon \[Omitted image "dpr-icon-more-actions-v.png"\] and then select **Manage** to open the list of locations filtered for the major incident record, in a separate tab.
 -   Child Incidents - Displays the child incidents associated with the major incident record. The card has the followings options:
     -   Create - Creates an incident record which is added as a child incident of the major incident record.
-    -   Add - Select the More actions icon \(\[Omitted image "dpr-icon-more-actions-v.png"\]\) and then select **Add** to add an existing incident record as a child incident of the major incident record.
-    -   Manage - Select the More actions icon \(\[Omitted image "dpr-icon-more-actions-v.png"\]\) and then select **Manage** to open the list of child incidents filtered for the major incident record, in a separate tab.
+    -   Add - Select the More actions icon \[Omitted image "dpr-icon-more-actions-v.png"\] and then select **Add** to add an existing incident record as a child incident of the major incident record.
+    -   Manage - Select the More actions icon \[Omitted image "dpr-icon-more-actions-v.png"\] and then select **Manage** to open the list of child incidents filtered for the major incident record, in a separate tab.
 -   Incident Tasks - Displays the incident tasks associated with the major incident record. The card has the following options:
     -   Create - Creates an incident task which is added to the major incident record.
-    -   Manage - Select the More actions icon \(\[Omitted image "dpr-icon-more-actions-v.png"\]\) and then select **Manage** to open list of incident tasks filtered for the major incident record, in a separate tab.
+    -   Manage - Select the More actions icon \[Omitted image "dpr-icon-more-actions-v.png"\] and then select **Manage** to open list of incident tasks filtered for the major incident record, in a separate tab.
 
 The tab also provides a quantitative summary of the active and completed tasks and of the users or groups involved in resolving the major incident. The communication tasks are sorted in ascending order based on the order value.
 

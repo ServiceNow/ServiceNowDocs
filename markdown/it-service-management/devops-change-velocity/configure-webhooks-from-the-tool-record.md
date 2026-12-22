@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure webhooks from the tool record
@@ -30,15 +32,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner in DevOps Change Veloc
 
     **Note:** You can also select the a Project, Plan, or Repository record and configure the corresponding webhooks for them specifically.
 
-<table id="choicetable_wsy_mkv_w1c"><thead><tr><th align="left" id="d427769e97">
+<table id="choicetable_wsy_mkv_w1c"><thead><tr><th align="left" id="d240053e99">
 
 Options
 
-</th><th align="left" id="d427769e100">
+</th><th align="left" id="d240053e102">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d427769e106">
+</th></tr></thead><tbody><tr><td id="d240053e108">
 
 **Auto configure with existing token**
 
@@ -46,7 +48,7 @@ Description
 
 Configures a webhook with your existing token.
 
-</td></tr><tr><td id="d427769e115">
+</td></tr><tr><td id="d240053e117">
 
 **Auto configure with new token**
 
@@ -54,7 +56,7 @@ Configures a webhook with your existing token.
 
 Configures a webhook with a new token.
 
-</td></tr><tr><td id="d427769e124">
+</td></tr><tr><td id="d240053e126">
 
 **Configure manually**
 

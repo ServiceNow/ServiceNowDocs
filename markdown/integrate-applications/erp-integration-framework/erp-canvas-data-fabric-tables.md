@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [zero copy connector for erp, data fabric table, workflow data fabric, workflow data fabric hub, sap ecc connector, sap s/4hana connector, external records, gliderecord sap data]
 breadcrumb: [Data retrieval, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Accessing SAP data through Workflow Data Fabric in Zero Copy Connector for ERP

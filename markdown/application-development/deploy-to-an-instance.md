@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/deploy-
 release: brazil
 topic_type: task
 last_updated: "2026-09-29"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [Deploy to an instance, Prerequisites, Steps, What gets installed where, Release and promotion, Roll back a deploy, Promote between instances, Install through an update set, Deploying from Lux Lab, Deploying from ServiceNow IDE, Deploying through Maven, Diagnose a failed deploy, Ship checklist, Next steps]
 breadcrumb: [Test and deploy a Lux app, Lux Development, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
@@ -122,4 +122,6 @@ Source code  →  pnpm build  →  pnpm deploy  →  ServiceNow instance
 |Static assets|`sys_attachment`|Bundled into the scope|
 
 A real app produces hundreds of these records; a large app can emit well over a thousand, that volume is normal.
+
+**Parent Topic:**[Test and deploy a Lux app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/test-and-deploy.md)
 

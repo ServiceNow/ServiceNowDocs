@@ -1,27 +1,31 @@
 ---
 title: Prepare ServiceNow Otto for agentic workflows and AI agents
-description: Turn on ServiceNow Otto for Virtual Agent and activate the required conversational skills. Confirm an active LLM connection before you use the Explore ERP models agentic workflow or the OData Service Recommender AI agent.
+description: Turn on ServiceNow Otto for Virtual Agent, activate the required conversational skills, and confirm an active LLM connection. Then activate the Explore ERP models agentic workflow and the AI agents, which are inactive by default.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/erp-integration-framework/erpc-prepare-otto-for-erp-agentic-workflows.html
 release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: task
-last_updated: "2026-11-03"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
 keywords: [erp, zero, copy, connector, ai, otto, agentic, ai agent, virtual agent, llm, connection, prerequisite]
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Prepare ServiceNow Otto for agentic workflows and AI agents
 
-Turn on ServiceNow Otto for Virtual Agent and activate the required conversational skills. Confirm an active LLM connection before you use the Explore ERP models agentic workflow or the OData Service Recommender AI agent.
+Turn on ServiceNow Otto for Virtual Agent, activate the required conversational skills, and confirm an active LLM connection. Then activate the Explore ERP models agentic workflow and the AI agents, which are inactive by default.
 
 ## Before you begin
 
 Role required: admin
 
-The ServiceNow Otto for Zero Copy Connector and Knowledge Graph plugins are installed. For more information, see [Requirements for using AI in Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prereqs-for-ai.md).
+The ServiceNow Otto for Zero Copy Connector and Knowledge Graph plugins must be installed. For more information, see [Requirements for using AI in Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prereqs-for-ai.md).
+
+Users must have the sn\_erp\_integration.erp\_ai\_user role to use the Explore ERP models agentic workflow and the OData Service Recommender AI agent from the ServiceNow Otto panel.
 
 ## About this task
 
@@ -63,10 +67,8 @@ Agentic workflows and their AI agents use [role masking](https://raw.githubuserc
 
     If no connection is active, create one or activate an existing one. For more information, see [Get started with connections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/connection-information.md).
 
+5.  Activate the agentic workflows an AI agents that you want to use by following the steps in [Activate ERP agentic workflows and AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-erp-agentic-workflows.md).
 
-## Result
-
-Users with the sn\_erp\_integration.erp\_ai\_user role can use the Explore ERP models agentic workflow and the OData Service Recommender AI agent from the ServiceNow Otto panel.
 
 **Parent Topic:**[Configuring Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erp-integration-configuration-overview.md)
 

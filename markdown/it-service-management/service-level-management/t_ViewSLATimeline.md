@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Service Level Management, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View SLA timeline
@@ -24,15 +26,15 @@ Role required: itil, sla\_admin, sla\_manager
 
 1.  Open an SLA timeline from the SLA definition form, Task form, or Task SLA form.
 
-<table id="choicetable_s31_gjj_35"><thead><tr><th align="left" id="d388017e65">
+<table id="choicetable_s31_gjj_35"><thead><tr><th align="left" id="d219588e67">
 
 Location
 
-</th><th align="left" id="d388017e68">
+</th><th align="left" id="d219588e70">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d388017e74">
+</th></tr></thead><tbody><tr><td id="d219588e76">
 
 **SLA definition**
 
@@ -40,7 +42,7 @@ Navigation
 
 Navigate to **Service Level Management** &gt; **SLA** &gt; **SLA Definitions**. Select the name of a SLA definition and then select the **Validate SLA Definition** link.
 
-</td></tr><tr><td id="d388017e98">
+</td></tr><tr><td id="d219588e100">
 
 **Task SLA record**
 
@@ -48,7 +50,7 @@ Navigate to **Service Level Management** &gt; **SLA** &gt; **SLA Definitions**. 
 
 Open a task SLA record from the task form. Select the **Show SLA Timeline** link to view the SLA timeline for that specific SLA.
 
-</td></tr><tr><td id="d388017e110">
+</td></tr><tr><td id="d219588e112">
 
 **Task form**
 

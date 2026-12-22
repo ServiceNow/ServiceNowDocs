@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create service requests, Care Team Operations for Biomed, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Request other biomed service with Care Team Operations for Biomed
@@ -72,7 +74,7 @@ Urgency
 
 </td><td>
 
-The urgency of this issue. Options are:-   1 - High
+How quickly you need help. Options are:-   1 - High
 -   2 - Medium
 -   3 - Low
 

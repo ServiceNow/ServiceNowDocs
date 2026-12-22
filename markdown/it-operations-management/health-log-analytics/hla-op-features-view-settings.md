@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [features list, feature settings, feature descriptions, feature state, activate features, deactivate features, Health Log Analytics Administration, features form, system operations, feature configuration]
 breadcrumb: [Viewing system features and health alerts, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View the settings of Health Log Analytics system features

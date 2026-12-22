@@ -10,6 +10,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 13
 breadcrumb: [Integrate with SSO providers, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Microsoft Entra ID
@@ -153,15 +161,15 @@ If you’re using Software Asset Workspace, the option to create the Microsoft E
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_ipn_lnx_qtb"><thead><tr><th align="left" id="d57380e590">
+<table id="choicetable_ipn_lnx_qtb"><thead><tr><th align="left" id="d58393e596">
 
 Interface
 
-</th><th align="left" id="d57380e593">
+</th><th align="left" id="d58393e599">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d57380e599">
+</th></tr></thead><tbody><tr><td id="d58393e605">
 
 **Core UI**
 
@@ -172,7 +180,7 @@ Action
 3.  Select **Microsoft Entra ID Integration Profile**.
 
 
-</td></tr><tr><td id="d57380e641">
+</td></tr><tr><td id="d58393e647">
 
 **Software Asset Workspace**
 

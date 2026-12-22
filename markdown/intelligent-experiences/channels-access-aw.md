@@ -40,6 +40,8 @@ Once access channels are selected, agentic workflow executions are available in 
 
         Users who are accessing a record on the selected table can view the UI action in the Core UI and workspaces. See [In-product agentic AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/in-product-agentic-ai.md) for more information about the AI Workflows panel.
 
+        If you have enabled a UI action and don't see it on the form, confirm that you have the **com.glide.agentic\_processes\_view.enabled** property set to `true`. See [In-product agentic AI experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/in-product-agentic-ai.md)
+
     4.  Specify conditions for the UI action to appear and select **Add**.
 
         For example, you could only show a UI action for a Generate resolution plan agentic workflow if the record state is Active.

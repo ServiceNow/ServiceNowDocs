@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Inventory, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Analyze all work orders for a selected asset
@@ -32,15 +34,15 @@ Role required: wm\_agent or wm\_dispatcher
 
 5.  Do one of the following.
 
-<table id="choicetable_xjd_bdv_khb"><thead><tr><th align="left" id="d122270e101">
+<table id="choicetable_xjd_bdv_khb"><thead><tr><th align="left" id="d126668e103">
 
 To
 
-</th><th align="left" id="d122270e104">
+</th><th align="left" id="d126668e106">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d122270e110">
+</th></tr></thead><tbody><tr><td id="d126668e112">
 
 **View all work orders related to this asset**
 
@@ -52,7 +54,7 @@ Do this
     -   To view all upcoming work orders, click **Upcoming Work Orders**.
 
 
-</td></tr><tr><td id="d122270e145">
+</td></tr><tr><td id="d126668e147">
 
 **Create a work order for this asset**
 

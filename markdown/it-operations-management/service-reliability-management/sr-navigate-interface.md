@@ -8,17 +8,17 @@ product: Service Reliability Management
 classification: service-reliability-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Get started with Service Reliability Management, Exploring Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # SRM interface
 
 The different components on the Service Reliability Management \(SRM\) interface provide easy access to different functions. The features and functions that appear depend on your role and permissions.
 
-The SRM interface has the following different sections:
-
-\[Omitted image "sr-ui.png"\] Alt text: Reliability tasks page with numbered sections corresponding to the following table.
+The SRM interface has the following different sections.
 
 **Note:** If you use other Service Operations Workspace \(SOW\) applications, you may see the SOW Home page instead of the SRM Home page. The SOW Home page includes SRM alerts and incidents in its metrics. Depending on your role, you may see other icons in the primary navigation.
 
@@ -55,7 +55,7 @@ A home for your organization logo and system-level utilities present everywhere 
 
 </td><td>
 
-Easy access to specific pages in SRM. The primary navigation uses icons, including icons for Services, Reliability tasks, Teams, and Schedules. Use tooltips to identify them.
+Easy access to specific pages in SRM. The primary navigation uses icons, including icons for Services, Reliability activity, Teams, and Schedules. Use tooltips to identify them.
 
 </td></tr><tr><td>
 

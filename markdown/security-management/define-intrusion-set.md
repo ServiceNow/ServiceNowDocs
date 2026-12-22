@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Intrusion set, IoC Repository, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define an intrusion set
@@ -20,21 +22,21 @@ Role required: sn\_ti.admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **IoC Repository** &gt; **Intrustion Set**.
+1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **IoC Repository** &gt; **Intrusion Set**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d81012e82">
+<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d82249e84">
 
 Field
 
-</th><th align="left" id="d81012e85">
+</th><th align="left" id="d82249e87">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d81012e91">
+</th></tr></thead><tbody><tr><td id="d82249e93">
 
 **Name**
 
@@ -42,7 +44,7 @@ Description
 
 Enter a descriptive name to identify the intrusion set.
 
-</td></tr><tr><td id="d81012e100">
+</td></tr><tr><td id="d82249e102">
 
 **First Seen**
 
@@ -50,7 +52,7 @@ Enter a descriptive name to identify the intrusion set.
 
 The time that this intrusion set was first seen performing malicious activities.
 
-</td></tr><tr><td id="d81012e109">
+</td></tr><tr><td id="d82249e111">
 
 **Last Seen**
 
@@ -58,7 +60,7 @@ The time that this intrusion set was first seen performing malicious activities.
 
 The time that this intrusion set was last seen performing malicious activities.
 
-</td></tr><tr><td id="d81012e118">
+</td></tr><tr><td id="d82249e120">
 
 **Primary Motivation**
 
@@ -66,7 +68,7 @@ The time that this intrusion set was last seen performing malicious activities.
 
 The primary reason, motivation, or purpose behind this intrusion set. The motivation is why the Intrusion Set wants to achieve the goal \(what they are trying to achieve\).For example, an intrusion set with a goal to disrupt the finance sector in a country might be motivated by ideological hatred of capitalism.
 
-</td></tr><tr><td id="d81012e131">
+</td></tr><tr><td id="d82249e133">
 
 **Resource Level**
 
@@ -74,7 +76,7 @@ The primary reason, motivation, or purpose behind this intrusion set. The motiva
 
 This property specifies the organizational level at which this intrusion set typically works, which in turn determines the resources available for use in an attack.
 
-</td></tr><tr><td id="d81012e140">
+</td></tr><tr><td id="d82249e142">
 
 **Source**
 
@@ -82,7 +84,7 @@ This property specifies the organizational level at which this intrusion set typ
 
 Specifies the threat source from which this record is created.
 
-</td></tr><tr><td id="d81012e149">
+</td></tr><tr><td id="d82249e151">
 
 **Description**
 
@@ -90,7 +92,7 @@ Specifies the threat source from which this record is created.
 
 A description that provides more details and context about the intrusion set, potentially including its purpose and its key characteristics.
 
-</td></tr><tr><td id="d81012e158">
+</td></tr><tr><td id="d82249e160">
 
 **Aliases**
 
@@ -98,7 +100,7 @@ A description that provides more details and context about the intrusion set, po
 
 Alternative names to identify this intrusion set.
 
-</td></tr><tr><td id="d81012e167">
+</td></tr><tr><td id="d82249e169">
 
 **Goals**
 
@@ -106,7 +108,7 @@ Alternative names to identify this intrusion set.
 
 The high-level goals of this intrusion set, namely, what are they trying to do. For example, they may be motivated by personal gain, but their goal is to steal credit card numbers. To do this, they may execute specific campaigns that have detailed objectives like compromising point of sale systems at a large retailer.
 
-</td></tr><tr><td id="d81012e179">
+</td></tr><tr><td id="d82249e181">
 
 **Source ID**
 
@@ -114,7 +116,7 @@ The high-level goals of this intrusion set, namely, what are they trying to do. 
 
 Unique identifier for this object in the threat source.
 
-</td></tr><tr><td id="d81012e189">
+</td></tr><tr><td id="d82249e191">
 
 **Created Time in Source**
 
@@ -122,7 +124,7 @@ Unique identifier for this object in the threat source.
 
 Specifies the time the object is created in the source.
 
-</td></tr><tr><td id="d81012e198">
+</td></tr><tr><td id="d82249e200">
 
 **Modified Time in Source**
 
@@ -131,12 +133,12 @@ Specifies the time the object is created in the source.
 Specifies the time the object is modified in the source.
 
 </td></tr></tbody>
-</table>4.  Click **Submit**.
+</table>4.  Select **Submit**.
 
 
 ## What to do next
 
-Click any of the following related lists to view additional information about objects associated with the intrusion set.
+Select any of the following related lists to view additional information about objects associated with the intrusion set.
 
 <table id="table_gwj_x3v_wmb"><thead><tr><th>
 

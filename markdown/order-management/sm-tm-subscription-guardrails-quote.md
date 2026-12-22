@@ -1,6 +1,6 @@
 ---
 title: Guardrail rules for subscriptions
-description: Subscription guardrail rules are system-provided rules in Quote Experience that prevent invalid changes to non-configurable transaction lines during amendments and renewals.
+description: Subscription guardrail rules are rules in Quote Experience that prevent invalid changes to non-configurable transaction lines during amendments and renewals.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/sm-tm-subscription-guardrails-quote.html
 release: brazil
@@ -8,15 +8,19 @@ topic_type: reference
 last_updated: "2026-09-21"
 reading_time_minutes: 1
 breadcrumb: [Quote Experience configuration for subscriptions, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Guardrail rules for subscriptions
 
-Subscription guardrail rules are system-provided rules in Quote Experience that prevent invalid changes to non-configurable transaction lines during amendments and renewals.
+Subscription guardrail rules are rules in Quote Experience that prevent invalid changes to non-configurable transaction lines during amendments and renewals.
 
 ## Guardrail rules
 
-Subscription guardrails are available through the Quote Experience administration interface. Navigate to **All** &gt; **CPQ Administration** &gt; **Transaction** &gt; **Rule Groupings** and select `txnSubscriptionsGuardrails`.
+Guardrails for subscriptions must be imported into the transaction blueprint. See the [CPQ Subscription Business Rules \[KB3230725\]](https://support.servicenow.com/kb?sys_kb_id=124d33e697d4db980ed83bbe2153af66&id=kb_article_view) article in the Now Support knowledge base.
+
+After the import, subscription guardrails are available through the Quote Experience administration interface. Navigate to **All** &gt; **CPQ Administration** &gt; **Transaction** &gt; **Rule Groupings** and select `txnSubscriptionsGuardrails`.
 
 Guardrails are part of the business rules for subscriptions and are included in the transaction blueprint.
 

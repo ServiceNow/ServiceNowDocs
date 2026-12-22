@@ -8,7 +8,9 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [agentic contact centre insurance reference]
-breadcrumb: [Agentic Contact Center for Insurance, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Insurance, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Agentic Contact Center for Insurance reference
@@ -18,5 +20,5 @@ Learn about the components and properties that are installed with Agentic Contac
 -   **[Components installed with Agentic Contact Center for Insurance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/components-installed-with-agentic-contact-centre-for-insurance.md)**  
 Review the roles and other components installed when you activate Agentic Contact Center for Insurance.
 
-**Parent Topic:**[Agentic Contact Center for Insurance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/landing-agentic-contact-centre-for-insurance.md)
+**Parent Topic:**[Insurance applications reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-apps-reference.md)
 

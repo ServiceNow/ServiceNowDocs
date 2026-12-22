@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Incident Management in Service Operations Workspace reference, Incident Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Components installed with Remedial Actions Framework
@@ -63,7 +65,7 @@ Remedial action execution admin\[sn\_reacf.sn\_remedial\_action\_execution\_admi
 
 </td><td>
 
-Enables users with elevated access to the remedial actions framework. You can use this role to edit the state of the remedial action execution records. For example, you can change **In progress** to **Failed** or **Complete**. **Note:** You must add the role on top of the Remedial action admin \[sn\_reacf.sn\_remedial\_action\_admin\] role to utilize the elevated access to the framework.
+Enables users with elevated access to the remedial actions framework. You can use this role to edit the state of the remedial action execution records. For example, you can change **In progress** to **Failed** or **Complete**. **Note:** You must add the role on top of the Remedial action admin \[sn\_reacf.sn\_remedial\_action\_admin\] role to use the elevated access to the framework.
 
 </td><td>
 

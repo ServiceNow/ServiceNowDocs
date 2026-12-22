@@ -9,7 +9,9 @@ classification: compliance-case-management
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Employee Center, Report compliance case, Use, Compliance Case Management, Governance, Risk, and Compliance]
+breadcrumb: [Report through Employee Center, Report compliance case, Use, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Report a Compliance Case form

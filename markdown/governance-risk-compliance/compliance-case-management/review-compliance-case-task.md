@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Work on action task, Compliance case task workflow, Use, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Review and close an action task
@@ -28,15 +30,15 @@ Role required: sn\_compliance\_ws.corporate\_compliance\_analyst
 
 3.  Review the Action task and then select one of the following options.
 
-<table id="choicetable_l5k_yst_1wb"><thead><tr><th align="left" id="d439447e88">
+<table id="choicetable_l5k_yst_1wb"><thead><tr><th align="left" id="d444499e90">
 
 Choice
 
-</th><th align="left" id="d439447e91">
+</th><th align="left" id="d444499e93">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d439447e97">
+</th></tr></thead><tbody><tr><td id="d444499e99">
 
 **To request revision of the details provided by the Action task owner**
 
@@ -47,7 +49,7 @@ Steps
 3.  Select **Request revision**.
 
 
-</td></tr><tr><td id="d439447e124">
+</td></tr><tr><td id="d444499e126">
 
 **To close the task as complete**
 
@@ -58,7 +60,7 @@ Steps
 3.  Select **Close as complete**.
 
 
-</td></tr><tr><td id="d439447e151">
+</td></tr><tr><td id="d444499e153">
 
 **To close the task as incomplete**
 
@@ -69,7 +71,7 @@ Steps
 3.  Select **Close as incomplete**.
 
 
-</td></tr><tr><td id="d439447e178">
+</td></tr><tr><td id="d444499e180">
 
 **To cancel the Action task**
 

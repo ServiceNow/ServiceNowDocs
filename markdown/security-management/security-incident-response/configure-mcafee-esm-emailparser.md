@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [McAfee ESM, configuration, email security]
 breadcrumb: [McAfee ESM - Email Parser integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure McAfee ESM - Email Parser integration
@@ -18,7 +23,7 @@ McAfee ESM - Email Parser integration uses email notifications from ESM to drive
 
 ## Before you begin
 
-Role required: sn\_si\_admin
+Role required: sn\_si.admin
 
 ## About this task
 
@@ -36,7 +41,7 @@ A McAfee ESM email parser template is provided to use for the integration. It mu
 
 4.  Select the **McAfee ESM** link to edit the settings in the template email parser provided.
 
-    At a minimum, fill in the `Email is from` field. To create you own email parser, see [Create email parsers in Security Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/parsing-emails.md).
+    At a minimum, fill in the `Email is from` field. To create your own email parser, see [Create email parsers in Security Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/parsing-emails.md).
 
 5.  Check the **Active** box.
 

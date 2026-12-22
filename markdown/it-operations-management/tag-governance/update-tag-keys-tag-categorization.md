@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Tag Governance, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add or delete tag keys for Tag Categorization
@@ -36,15 +38,15 @@ Role required: tag\_governance\_admin
 
 4.  Under **CI tag keys**, either add a tag key or delete an existing tag key.
 
-<table id="choicetable_dvx_hzd_5fc"><thead><tr><th align="left" id="d753365e141">
+<table id="choicetable_dvx_hzd_5fc"><thead><tr><th align="left" id="d777587e143">
 
 Action
 
-</th><th align="left" id="d753365e144">
+</th><th align="left" id="d777587e146">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d753365e150">
+</th></tr></thead><tbody><tr><td id="d777587e152">
 
 **Add a tag key**
 
@@ -57,7 +59,7 @@ Steps
 5.  Select **Update** to save your changes.
 
 
-</td></tr><tr><td id="d753365e188">
+</td></tr><tr><td id="d777587e190">
 
 **Delete a tag key**
 

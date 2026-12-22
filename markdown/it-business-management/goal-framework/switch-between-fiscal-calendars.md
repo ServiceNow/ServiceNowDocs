@@ -11,6 +11,8 @@ last_updated: "2026-11-02"
 reading_time_minutes: 2
 audience: admin
 breadcrumb: [Setting a goal calendar, Configure, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Switch between fiscal calendars

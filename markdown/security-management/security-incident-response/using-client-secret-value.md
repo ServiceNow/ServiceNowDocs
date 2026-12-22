@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Establish Microsoft Teams Graph connection on ServiceNow AI Platform, Integrate, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using Client Secret value
@@ -24,9 +28,9 @@ Role required: admin
 
 1.  Navigate to **App registrations** in Azure AD portal.
 
-2.  Click **Certificates &amp; secrets** from the **Manage** section.
+2.  Select **Certificates &amp; secrets** from the **Manage** section.
 
-3.  Click **New client secret**.
+3.  Select **New client secret**.
 
 4.  Copy and make a note of the created client secret from the **Value** field.
 

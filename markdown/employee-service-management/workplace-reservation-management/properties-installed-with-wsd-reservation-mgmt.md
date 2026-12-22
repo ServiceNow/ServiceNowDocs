@@ -7,9 +7,11 @@ release: brazil
 product: Workplace Reservation Management
 classification: workplace-reservation-management
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 7
+last_updated: "2026-11-30"
+reading_time_minutes: 8
 breadcrumb: [Reference, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Properties installed with Workplace Reservation Management
@@ -57,14 +59,14 @@ Enable auto-search when changing criteria in the advanced search experience \[**
 
 </td><td>
 
-This property controls auto-search capability on the reservation portal while creating a reservation.By default, this property value is set to false. If set to true, the search button is not visible on the Advanced reservation portal page and the space details page. An auto search is triggered when one of the following information is changed in the reservation:-   Building
--   Floor.
--   Start Date.
--   End Date.
--   All day option is enabled.
--   Recurring \(Daily/Weekly, Monthly, and For/Until\) is enabled.
--   Reservable modules are updated.
--   Reservable paths are updated.
+This property controls auto-search capability on the reservation portal while creating a reservation. By default, this property value is set to false. If set to true, the search button is not visible on the Advanced reservation portal page and the space details page. An auto search is triggered when one of the following information is changed in the reservation:-   Building
+-   Floor
+-   Start Date
+-   End Date
+-   All day option is enabled
+-   Recurring \(Daily/Weekly, Monthly, and For/Until\) is enabled
+-   Reservable modules are updated
+-   Reservable paths are updated
 
 **Note:** All mandatory fields must be entered. The auto search capability is not triggered on the advanced search page if the mandatory fields are not filled in.
 
@@ -76,7 +78,7 @@ The amount of time \(in mins\) after the latest search to inform the employee of
 
 </td><td>
 
-Auto Refresh time interval\(in mins\) for showing reservables information while making a reservation. No auto refresh if set to 0 or negative number. Default value is 2 mins. Every 2 minutes \(depending on the property value that you have provided in the sn\_wsd\_rsv.auto\_refresh\_search\_rsv\_data\), the search results are refreshed. If results on the search page are outdated, the following message is shown along with a clickable referesh link, "The results you are viewing may be outdated. Please refresh to ensure you see the latest updates. Refresh the results."
+Auto Refresh time interval\(in mins\) for showing reservables information while making a reservation. No auto refresh if set to 0 or negative number. Default value is 2 mins. Every 2 minutes \(depending on the property value that you have provided in the sn\_wsd\_rsv.auto\_refresh\_search\_rsv\_data\), the search results are refreshed. If results on the search page are outdated, the following message is shown along with a clickable refresh link, "The results you are viewing may be outdated. Please refresh to ensure you see the latest updates. Refresh the results."
 
 </td></tr><tr><td>
 
@@ -137,12 +139,12 @@ Service blocker user sys\_id \[**sn\_wsd\_rsv.blocker\_user**\].
 
 </td><td>
 
-This property enables you to specify the user who is used to create the blocker reservations.-   Type: String
--   Default value: **9b21b32ddb88b01097acc900399619d8**
+This property enables you to specify the user under whom blocker reservations are created \(preparation and clean-up time is created when an extra service is requested with a reservation\). Enter the sys\_id of an active user. If the property is empty, or if the user is inactive or not found, the blocker reservations are created for the person for whom the reservation is requested \(Requested for\).-   Type: String
+-   Default value: Null \(no value\)
 
 </td></tr><tr><td>
 
-Number of minutes that which a reservation gets cancelled in case it it not confirmed by the calendar provider \[ **sn\_wsd\_rsv.cancel\_unconfirmed\_reservations**\].
+Number of minutes after which a reservation is canceled if it is not confirmed by the calendar provider \[**sn\_wsd\_rsv.cancel\_unconfirmed\_reservations**\].
 
 </td><td>
 
@@ -151,11 +153,11 @@ This property enables you to specify after how many minutes should a reservation
 
 </td></tr><tr><td>
 
-The amount of time in minutes until a reservation is cancelled without a check-in \[**sn\_wsd\_rsv.time\_when\_reservation\_cancelled\_without\_check\_in**\]
+The amount of time in minutes until a reservation is canceled without a check-in \[**sn\_wsd\_rsv.time\_when\_reservation\_cancelled\_without\_check\_in**\]
 
 </td><td>
 
-This property enables you to specify after how many minutes should a reservation be canceled if it is not checked in. Ensure that the you have enabled the **Cancel reservations exceeding check-in time** option in the reservable module on which you want to apply this action. -   Type: Integer
+This property enables you to specify after how many minutes should a reservation be canceled if it is not checked in. Make sure that you have enabled the **Cancel reservations exceeding check-in time** option in the reservable module on which you want to apply this action. -   Type: Integer
 -   Default value: **30**
 
 </td></tr><tr><td>
@@ -178,11 +180,11 @@ This property enables you to set the virtual meeting providers to generate a mee
 
 </td></tr><tr><td>
 
-Buffer time\(in minutes\) by with the recording must be retrieved \[**sn\_wsd\_rsv.recording\_buffer\_time**\]
+Buffer time \(in minutes\) by which the recording must be retrieved \[**sn\_wsd\_rsv.recording\_buffer\_time**\]
 
 </td><td>
 
-This property enables you to set the time in minutes by when ta meeting recording must be retrieved.-   Type: integer
+This property enables you to set the time in minutes by when a meeting recording must be retrieved.-   Type: integer
 -   Default value: 30
 
 </td></tr><tr><td>
@@ -200,7 +202,7 @@ Calculate and display the availability of a space within a recurring series \[**
 
 </td><td>
 
-This property enables you to display recurring availability within the series of a workplace location when an employee searches for workplace to make a recurring reservation.This propety also shows the non-available spaces. Select a space to -   Type: true/false
+This property enables you to display recurring availability within the series of a workplace location when an employee searches for workplace to make a recurring reservation.-   Type: true/false
 -   Default value: false
 
 </td></tr><tr><td>
@@ -209,7 +211,15 @@ sn\_wsd\_rsv.lead\_time\_info\_message\_for\_limited\_services
 
 </td><td>
 
-This property enabled displays a message ''Only items that can be prepared on time are available''.This message is displayed only for the special user sn\_wsd\_case.bypass\_services\_limitation and not for regular employees.
+When this property is enabled, it displays the message "Only items that can be prepared on time are available".This message is displayed only for the special user sn\_wsd\_case.bypass\_services\_limitation and not for regular employees.
+
+</td></tr><tr><td>
+
+sn\_wsd\_rsv.display\_invitees\_on\_outlook
+
+</td><td>
+
+If the **Allow invitees** check box is selected on the Reservation module configuration page and the **sn\_wsd\_rsv.display\_invitees\_on\_outlook**is set to true,employees can see the option to select invitees when making a reservation using Microsoft Outlook Add-in.**Note:** If **Allow invitees** check box is selected in Reservable Module configuration, and sn\_wsd\_rsv.display\_invitees\_on\_outlook property is set to true, then, this property value is given priority and employees are allowed to add invitees to a reservation. If **Allow invitees** is selected, and**sn\_wsd\_rsv.display\_invitees\_on\_outlook**is set to false, employees can’t add invitees to a reservation. For more information, see [Configure Reservable Module for Microsoft Outlook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-reservation-management/config-rsv-module-outlook.md).
 
 </td></tr><tr><td>
 

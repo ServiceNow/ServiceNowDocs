@@ -9,6 +9,8 @@ last_updated: "2026-10-05"
 reading_time_minutes: 4
 keywords: [regulatory risk classification, automated risk classification, risk ratings, AI Risk and Compliance]
 breadcrumb: [Reference, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Regulatory risk classification reference

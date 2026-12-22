@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Interaction Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an interaction in Service Operations Workspace
@@ -24,15 +26,15 @@ Role required: itil or admin
 
 1.  Perform one of the following actions to start creating an interaction.
 
-<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d255248e56">
+<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d148525e58">
 
 Option
 
-</th><th align="left" id="d255248e59">
+</th><th align="left" id="d148525e61">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d255248e65">
+</th></tr></thead><tbody><tr><td id="d148525e67">
 
 **From the List menu in the primary navigation**
 
@@ -43,7 +45,7 @@ Description
 3.  Select **New Interaction**.
 
 
-</td></tr><tr><td id="d255248e102">
+</td></tr><tr><td id="d148525e104">
 
 **From an interaction list**
 

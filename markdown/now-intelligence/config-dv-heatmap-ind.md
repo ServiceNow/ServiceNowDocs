@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 8
+keywords: [heatmap indicator data options, indicator data source, data configuration]
 breadcrumb: [Heatmap visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Indicator data options for heatmap visualizations

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure work plans, Planned Work Management, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Migrate maintenance plans to Planned Work Management
@@ -38,4 +40,8 @@ The maintenance plan will be deactivated and a new plan record will be created i
 ## What to do next
 
 To verify that the plan was migrated, navigate to **All** &gt; **Planned Work Management** &gt; **Plans**.
+
+After migrating a work plan, configure a schedule to the work plan. For more information, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-work-plan.md).
+
+Optionally, you can specify grouping criteria to group work orders. For more information, see [Add grouping criteria](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/add-grouping-criteria.md).
 

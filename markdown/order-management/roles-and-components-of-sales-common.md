@@ -1,34 +1,109 @@
 ---
 title: Components installed with Sales Common for Channel Partners
-description: The Sales Common for Channel Partners plugin \(com.snc.partner\_relationship\_management\_sales\_common\) application uses roles to provide access to information, identify internal and external users, and maintain data security.
+description: Components are installed with activation of the Sales Common for Channel Partners \(sn\_prm\_sales\) plugin, including user roles.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/roles-and-components-of-sales-common.html
 release: brazil
-topic_type: concept
-last_updated: "2026-11-19"
+topic_type: reference
+last_updated: "2026-12-22"
 reading_time_minutes: 1
-breadcrumb: [Install Sales Common for Partner Relationship Management, Configure Partner Relationship Management, Configure, Sales Customer Relationship Management]
+breadcrumb: [Partner Relationship Management, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Sales Common for Channel Partners
 
-The Sales Common for Channel Partners plugin \(com.snc.partner\_relationship\_management\_sales\_common\) application uses roles to provide access to information, identify internal and external users, and maintain data security.
+Components are installed with activation of the Sales Common for Channel Partners \(sn\_prm\_sales\) plugin, including user roles.
 
-The PRM plugin \(com.snc.partner\_relationship\_management\) comes with a set of functional and granular roles, each with varying levels of access.
+## Roles installed
 
-|Role|Description|Contains roles|
-|----|-----------|--------------|
-|sn\_prm\_sales\_partner\_b2b\_sales\_rep|This role is assigned to external channel partner organizational staff to manage the entire sales lead to cash life cycle for B2B customers.| |
-|sn\_prm\_sales\_partner\_b2c\_sales\_rep|This role is assigned to external channel partner organizational staff to manage the entire sales lead to cash life cycle for B2C customers.| |
-|sn\_prm\_sales\_partner\_sales\_manager|This role is assigned to external channel partner organizational staff to manage the entire sales lead to cash life cycle for B2B and B2C customers.| |
-|sn\_prm\_sales\_partner\_sales\_relationship\_manager|This role is assigned to enterprise personnel to manage the entire sales lead to cash life cycle for the hierarchy of their channel partners.| |
+<table id="table_sales_common_roles"><thead><tr><th>
 
-**Parent Topic:**[Install Sales Common for Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/install-sales-common-for-partner-relationship-management.md)
+Role title \[name\]
+
+</th><th>
+
+Description
+
+</th><th>
+
+Contains roles
+
+</th></tr></thead><tbody><tr><td>
+
+Partner B2B sales rep
+
+ \[sn\_prm\_sales.partner\_b2b\_sales\_rep\]
+
+</td><td>
+
+Assigned to external channel partner organizational staff to manage the entire sales lead to cash life cycle for B2B customers.
+
+</td><td>
+
+-   sn\_bus\_org\_orm.org\_b2b\_sales\_rep
+-   sn\_bus\_org\_opptym.org\_b2b\_sales\_rep
+-   sn\_bus\_org\_qm.org\_b2b\_sales\_rep
+-   sn\_prm.partner\_data\_viewer
+
+</td></tr><tr><td>
+
+Partner B2C sales rep
+
+ \[sn\_prm\_sales.partner\_b2c\_sales\_rep\]
+
+</td><td>
+
+Assigned to external channel partner organizational staff to manage the entire sales lead to cash life cycle for B2C customers.
+
+</td><td>
+
+-   sn\_bus\_org\_orm.org\_b2c\_sales\_rep
+-   sn\_bus\_org\_opptym.org\_b2c\_sales\_rep
+-   sn\_bus\_org\_qm.org\_b2c\_sales\_rep
+-   sn\_prm.partner\_data\_viewer
+
+</td></tr><tr><td>
+
+Partner sales manager
+
+ \[sn\_prm\_sales.partner\_sales\_manager\]
+
+</td><td>
+
+Assigned to external channel partner organizational staff to manage the entire sales lead to cash life cycle for both B2B and B2C customers.
+
+</td><td>
+
+-   sn\_prm\_sales.partner\_b2b\_sales\_rep
+-   sn\_prm\_sales.partner\_b2c\_sales\_rep
+-   sn\_bus\_org\_orm.org\_sales\_mgr
+-   sn\_bus\_org\_opptym.org\_sales\_mgr
+-   sn\_bus\_org\_qm.org\_sales\_mgr
+
+</td></tr><tr><td>
+
+Partner sales relationship manager
+
+ \[sn\_prm\_sales.partner\_sales\_relationship\_mgr\]
+
+</td><td>
+
+Assigned to enterprise personnel to manage the entire sales lead to cash life cycle for the hierarchy of their channel partners.
+
+</td><td>
+
+-   sn\_bus\_org\_orm.org\_relationship\_mgr
+-   sn\_bus\_org\_opptym.org\_relationship\_mgr
+-   sn\_bus\_org\_qm.org\_relationship\_mgr
+-   sn\_prm.partner\_data\_viewer
+
+</td></tr></tbody>
+</table>**Parent Topic:**[Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/partner-relationship-management-reference.md)
 
 **Related topics**  
 
 
-[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/partner-relationship-management.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/partner-relationship-management.md)
-
-[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-partner-relationship-management.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-partner-relationship-management.md)
+[Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-prm.md)
 

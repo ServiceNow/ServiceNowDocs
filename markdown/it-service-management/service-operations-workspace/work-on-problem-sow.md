@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Problem Management in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Work on a problem in Service Operations Workspace
@@ -32,15 +34,15 @@ Role required: itil, problem\_coordinator or higher \(for managing the life cycl
 
 2.  Perform any of the following actions on the problem record page.
 
-<table id="choicetable_ptk_vnq_cbc"><thead><tr><th align="left" id="d349229e105">
+<table id="choicetable_ptk_vnq_cbc"><thead><tr><th align="left" id="d417222e108">
 
 Option
 
-</th><th align="left" id="d349229e108">
+</th><th align="left" id="d417222e111">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d349229e114">
+</th></tr></thead><tbody><tr><td id="d417222e117">
 
 **View the unified dependency CMDB map in a new tab within the workspace view**
 
@@ -48,7 +50,7 @@ Description
 
 For the reference fields such as **Configuration item**, **Service offering** and **Service**, select the **Dependency view** icon \(\[Omitted image "dependency-icon-r.png"\] Alt text:\).
 
-</td></tr><tr><td id="d349229e140">
+</td></tr><tr><td id="d417222e143">
 
 **Create a problem task associated with the problem**
 
@@ -56,7 +58,7 @@ For the reference fields such as **Configuration item**, **Service offering** an
 
 Select **Create problem task**, or select **New** from the **Problem Tasks** tab. For more information about creating a problem task, see [Create a problem task in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-problem-task-sow.md).
 
-</td></tr><tr><td id="d349229e167">
+</td></tr><tr><td id="d417222e170">
 
 **Assess a problem**
 
@@ -64,7 +66,7 @@ Select **Create problem task**, or select **New** from the **Problem Tasks** tab
 
 Select **Assess** and fill in the required fields.
 
-</td></tr><tr><td id="d349229e179">
+</td></tr><tr><td id="d417222e182">
 
 **Confirm a problem**
 
@@ -72,7 +74,7 @@ Select **Assess** and fill in the required fields.
 
 Select **Confirm** to move the problem from the **Assess** state to the **Root Cause Analysis** state.
 
-</td></tr><tr><td id="d349229e198">
+</td></tr><tr><td id="d417222e201">
 
 **Investigate the root cause of a problem**
 
@@ -83,7 +85,7 @@ Select **Confirm** to move the problem from the **Assess** state to the **Root C
 
 For more information about creating a problem task, see [Create a problem task in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-problem-task-sow.md).
 
-</td></tr><tr><td id="d349229e228">
+</td></tr><tr><td id="d417222e231">
 
 **Create a change request from the problem**
 
@@ -91,7 +93,7 @@ For more information about creating a problem task, see [Create a problem task i
 
 From the drop-down list next to **Create problem task**, select **Create change request**, or select **New** from the **Fix Tasks** tab.For information about creating a change request, see [Create a change request in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-change-sow.md).
 
-</td></tr><tr><td id="d349229e258">
+</td></tr><tr><td id="d417222e261">
 
 **Create an outage associated with the problem**
 
@@ -99,7 +101,7 @@ From the drop-down list next to **Create problem task**, select **Create change 
 
 From the drop-down list next to **Create problem task**, select **Create outage**.
 
-</td></tr><tr><td id="d349229e273">
+</td></tr><tr><td id="d417222e276">
 
 **Create a known error article**
 
@@ -107,7 +109,7 @@ From the drop-down list next to **Create problem task**, select **Create outage*
 
 From the drop-down list next to **Create problem task**, select **Create known error article**.Known error articles document the root cause and the workaround of the problem. For a description of the field values, see [Known error article form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/known-error-article-form.md).
 
-</td></tr><tr><td id="d349229e298">
+</td></tr><tr><td id="d417222e301">
 
 **Assign the problem to yourself**
 
@@ -115,7 +117,7 @@ From the drop-down list next to **Create problem task**, select **Create known e
 
 Select **Assign to me**.
 
-</td></tr><tr><td id="d349229e310">
+</td></tr><tr><td id="d417222e313">
 
 **Mark a problem as a duplicate of an existing problem**
 
@@ -123,7 +125,7 @@ Select **Assign to me**.
 
 From the drop-down list next to **Cancel**, select **Mark duplicate** and fill in the required fields.
 
-</td></tr><tr><td id="d349229e326">
+</td></tr><tr><td id="d417222e329">
 
 **Cancel a problem**
 
@@ -131,7 +133,7 @@ From the drop-down list next to **Cancel**, select **Mark duplicate** and fill i
 
 Select **Cancel problem** and fill in the required fields.
 
-</td></tr><tr><td id="d349229e338">
+</td></tr><tr><td id="d417222e341">
 
 **Delete a problem**
 
@@ -139,7 +141,7 @@ Select **Cancel problem** and fill in the required fields.
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Delete**.
 
-</td></tr><tr><td id="d349229e355">
+</td></tr><tr><td id="d417222e358">
 
 **Create a known error article for a high-impact problem**
 
@@ -154,7 +156,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 2.  From the **Recommended actions** tab, select **Create article**. For a description of the field values, see [Known error article form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/known-error-article-form.md).
 
 
-</td></tr><tr><td id="d349229e405">
+</td></tr><tr><td id="d417222e408">
 
 **Attach knowledge articles or records that help a quick resolution of a problem**
 
@@ -164,7 +166,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 2.  Search for a resource and perform the required action.
 The knowledge articles attached here are displayed in the **Related records** tab.
 
-</td></tr><tr><td id="d349229e430">
+</td></tr><tr><td id="d417222e433">
 
 **Add an attachment to a problem**
 
@@ -172,7 +174,7 @@ The knowledge articles attached here are displayed in the **Related records** ta
 
 From the contextual side panel, select the attachments icon \(\[Omitted image "attachment-icon.png"\] Alt text:\).
 
-</td></tr><tr><td id="d349229e444">
+</td></tr><tr><td id="d417222e447">
 
 **Copy the record page URL to easily access the record**
 
@@ -180,7 +182,7 @@ From the contextual side panel, select the attachments icon \(\[Omitted image "a
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Copy URL**.
 
-</td></tr><tr><td id="d349229e462">
+</td></tr><tr><td id="d417222e465">
 
 **Share a workaround**
 
@@ -188,7 +190,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Share workaround**.
 
-</td></tr><tr><td id="d349229e479">
+</td></tr><tr><td id="d417222e482">
 
 **Share a fix**
 
@@ -196,7 +198,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Share fix**.
 
-</td></tr><tr><td id="d349229e496">
+</td></tr><tr><td id="d417222e499">
 
 **Create templates for reuse**
 
@@ -204,7 +206,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 From the contextual side panel, select the templates icon \(\[Omitted image "template-icon.png"\] Alt text:\).
 
-</td></tr><tr><td id="d349229e510">
+</td></tr><tr><td id="d417222e513">
 
 **Acknowledge the problem while recognizing there is currently no permanent resolution**
 
@@ -212,7 +214,7 @@ From the contextual side panel, select the templates icon \(\[Omitted image "tem
 
 From the drop-down list next to **Cancel**, select **Accept risk** and fill in the required fields.**Note:** You can apply workaround notes to a risk-accepted problem.
 
-</td></tr><tr><td id="d349229e527">
+</td></tr><tr><td id="d417222e530">
 
 **Re-analyze a problem**
 

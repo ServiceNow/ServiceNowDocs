@@ -1,6 +1,6 @@
 ---
 title: Complete AI asset lifecycle
-description: Complete the AI asset lifecycle process starting from assessment through deployment.
+description: Complete the AI asset lifecycle process in Super Intelligence Control Tower, from assessment through deployment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/complete-ai-asset-lifecycle.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Using Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Using \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Complete AI asset lifecycle
 
-Complete the AI asset lifecycle process starting from assessment through deployment.
+Complete the AI asset lifecycle process in Super Intelligence Control Tower, from assessment through deployment.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: AI steward \[sn\_ai\_governance.ai\_steward\] or Asset owner \[sn
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From the Control Tower, open the AI assets view.
 
@@ -53,5 +53,5 @@ The life cycle status of an AI asset is deployed and completed.
 
 \[Omitted image "aict-lifecycle-deploy.png"\] Alt text: Screenshot showing the completion of the deploy stage and its tasks.
 
-To manage the approval workflow for ServiceNow® AI, see [Create a Playbook workflow in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/create-a-playbook-workflow-for-now-assist-approvals.md).
+To manage the approval workflow for ServiceNow® AI, see [Create a Playbook workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/create-a-playbook-workflow-for-now-assist-approvals.md).
 

@@ -1,19 +1,21 @@
 ---
-title: System properties for Super Intelligence Control Tower
-description: Several system properties that affect core Control Tower are available.
+title: System properties
+description: Several system properties that affect Super Intelligence Control Tower are available.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aict-reference-system-properties.html
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Reference, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
-# System properties for Super Intelligence Control Tower
+# System properties
 
-Several system properties that affect core Control Tower are available.
+Several system properties that affect Super Intelligence Control Tower are available.
 
 These properties exist in the System Properties \[sys\_properties\] table. The admin role is necessary to set system properties.
 
@@ -65,6 +67,22 @@ The main switch for intelligent agentic AI asset deduplication. When fails, all 
 
 </td></tr><tr><td>
 
+sn\_ai\_observe.rediscovery.config
+
+</td><td>
+
+See [Indirect discovery system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-reference-indirect-discovery-properties.md).
+
+</td></tr><tr><td>
+
+sn\_ai\_observe.rediscovery.enabled
+
+</td><td>
+
+See [Indirect discovery system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-reference-indirect-discovery-properties.md).
+
+</td></tr><tr><td>
+
 sn\_ai\_security.veza.api.key
 
 </td><td>
@@ -74,6 +92,14 @@ See [System properties for AI asset security](https://raw.githubusercontent.com/
 </td></tr><tr><td>
 
 sn\_ai\_security.veza.api.url
+
+</td><td>
+
+See [System properties for AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-reference-system-properties.md).
+
+</td></tr><tr><td>
+
+sn\_ai\_security.veza.instance\_host
 
 </td><td>
 

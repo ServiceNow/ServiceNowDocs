@@ -1,6 +1,6 @@
 ---
 title: Configure proactive case flows for business organizations
-description: Automate workflows for proactive case creation to improve your operational efficiency and respond to business organizations issues faster.
+description: Automate workflows for proactive case creation to improve your operational efficiency and respond to business organization's issues faster.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/configure-flow-designer-bo.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure Proactive Customer Service, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure proactive case flows for business organizations
 
-Automate workflows for proactive case creation to improve your operational efficiency and respond to business organizations issues faster.
+Automate workflows for proactive case creation to improve your operational efficiency and respond to business organization's issues faster.
 
 ## Before you begin
 

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/address-sharing-account-hierarchy.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 1
 breadcrumb: [Reusing addresses between multiple accounts, Enhanced address data model for accounts, Configure accounts and contacts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Address sharing through account hierarchy
@@ -24,6 +26,8 @@ Role required: One of the following roles:
 -   sn\_crm\_account\_relationship\_data\_manager
 -   sn\_crm\_foundation\_data\_manager
 -   sn\_crm\_foundation\_admin
+
+Addresses are shared across the account hierarchy only when the **enable\_account\_address\_sharing** system property is set to true. The property is true by default. On instances upgraded from earlier releases, the property may be missing or set to false, so check its value before you share addresses.
 
 ## Procedure
 

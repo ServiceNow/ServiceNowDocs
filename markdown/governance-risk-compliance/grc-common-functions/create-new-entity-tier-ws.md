@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Entity tiers, Explore entities, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Entity tiers, Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an entity tier
