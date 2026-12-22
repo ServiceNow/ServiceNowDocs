@@ -9,7 +9,10 @@ classification: project-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [All RIDAC, add RIDAC record, add risk, add issue, request change]
 breadcrumb: [Manage RIDAC, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add RIDAC records to projects from All RIDAC page
@@ -32,7 +35,7 @@ For information about RIDAC records for project management, see [Adding RIDAC re
 
     For information, see [Access the Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/access-new-project-workspace.md).
 
-2.  Open the RIDAC page of the project by selecting **RIDAC** from the list.
+2.  Navigate to **RIDAC** &gt; **All RIDAC**.
 
     The filter icon in the side panel shows the filters applied to the RIDAC records, and its pane stays empty until you apply one. To apply a filter, select the filter icon in a column header, select the check boxes for the values that you want to show, and select **Apply**.
 

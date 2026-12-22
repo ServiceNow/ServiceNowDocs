@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2025-05-06"
 reading_time_minutes: 3
+keywords: [value formatting, data visualization formatting, format values]
 breadcrumb: [Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Value formatting in data visualizations

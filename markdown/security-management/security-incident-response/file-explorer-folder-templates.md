@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure File Explorer Component, Configure, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create Folder Templates
@@ -24,7 +28,7 @@ As an MSI Administrator, you define the initial folder structure necessary to al
 
 The defined Folder Templates configuration is applied to the major security incident only when the condition is matched.
 
-**Note:** A base system configuration \(without any sub folders\), is applied to all the security incidents. You may either edit this default configuration to include specific subfolders or create a new configuration based on a specified set of major security incident field values. For example, category = malicious code activity.
+**Note:** A base system configuration \(without any sub folders\) is applied to all the security incidents. You may either edit this default configuration to include specific subfolders or create a new configuration based on a specified set of major security incident field values. For example, category = malicious code activity.
 
 Role required: sn\_msi.workspace\_admin
 
@@ -51,7 +55,7 @@ Role required: sn\_msi.workspace\_admin
 
 6.  Click the desired **Sub folder**.
 
-    If you don't create a sub folder with an appropriate name then the sub folders names are created as **Default** in the **Subfolder Configurations** section. . The same folder structure will be created automatically in the Microsoft SharePoint using the same access privileges that are configured on the **Folder Templates** page.
+    If you don't create a sub folder with an appropriate name then the subfolder names are created as **Default** in the **Subfolder Configurations** section. . The same folder structure will be created automatically in the Microsoft SharePoint using the same access privileges that are configured on the **Folder Templates** page.
 
     Example default sub-folders: Documents, Logs, Legal Docs, System Images.
 

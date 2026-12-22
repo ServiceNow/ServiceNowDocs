@@ -72,7 +72,7 @@ Option to mute the participants in a conference call.
 
 </td></tr><tr><td>
 
-Enable Bot calling to user when click **Join Call** instead of opening link in a new browser tab
+Enable Bot calling to user when you select **Join Call** instead of opening link in a new browser tab
 
 </td><td>
 

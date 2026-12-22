@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Opportunity Management, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Get product recommendations for opportunities using needs analysis
@@ -16,7 +18,7 @@ Choose a needs template from the product selection guide in the product catalog 
 
 ## Before you begin
 
-Role required: sales\_agent
+Role required: sn\_opty\_mgmt\_core.opportunity\_writer or sn\_sales\_common.sales\_agent
 
 ## About this task
 
@@ -43,10 +45,10 @@ A needs template is a questionnaire that you complete to get product recommendat
 6.  After replying to the last question, review or select the recommendations:
 
     -   To review your responses, select the **Edit** \[Omitted image "workspace-icon-edit.png"\] Alt text: icon. You can change your responses if needed.
-    -   To view product recommendations, choose **Select Recommendations**. The Catalog tab displays the recommended products.
+    -   To view product recommendations, choose **Show Recommendations**. The Catalog tab displays the recommended products.
 7.  Choose a recommendation by selecting **Add** in the card for the product that best matches your customer needs.
 
-    The selected product is added to the opportunity. The Needs tab displays the needs template that you selected. You can review the needs template and if needed, change your answers, which might result in different product recommendations.
+    The selected product is added to the opportunity. The Needs tab displays the needs template that you selected. You can review the needs template and if needed, change your answers, which might result in different product recommendations. An opportunity has one need for each needs template. If you complete the same needs template again, your new answers replace the saved answers.
 
 
 **Related topics**  

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure allocation types, Opportunity Management, Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Associate allocation dimensions with allocation types

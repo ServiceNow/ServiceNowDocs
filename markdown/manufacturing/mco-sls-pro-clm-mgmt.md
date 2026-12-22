@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [sales promotion claim, sales promotion claim case, claim management, Manufacturing Commercial Operations]
 breadcrumb: [Sales promotion, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Sales promotion claim management

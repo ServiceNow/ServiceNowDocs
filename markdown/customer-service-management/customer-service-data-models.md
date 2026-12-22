@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure customer data models for B2B2C, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer service business models

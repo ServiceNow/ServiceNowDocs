@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Insurance Claims Core, Data Models, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Insurance Claims Core roles and properties

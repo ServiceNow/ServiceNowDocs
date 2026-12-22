@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Mobile properties, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Switch the date/time fields between device time zone and UTC

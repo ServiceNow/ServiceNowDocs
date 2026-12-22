@@ -1,0 +1,35 @@
+---
+title: Set a status for the Next Experience Developer Tools extension
+description: Activate or inactivate the Next Experience Developer Tools extension by setting a status.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/application-development/set-status-ned-tools.html
+release: brazil
+topic_type: task
+last_updated: "2026-12-09"
+reading_time_minutes: 1
+breadcrumb: [Use, Next Experience Developer Tools, Building pro-code applications, Developing your application, Classic app development, Building applications]
+---
+
+# Set a status for the Next Experience Developer Tools extension
+
+Activate or inactivate the Next Experience Developer Tools extension by setting a status.
+
+## Before you begin
+
+Install the Next Experience Developer Tools extension on Google Chrome. For instructions, see [Install Next Experience Developer Tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/install-ned-tools.md).
+
+Role required: admin
+
+## Procedure
+
+1.  Open Google Chrome.
+
+2.  From the Google Chrome toolbar, select the ServiceNow icon.
+
+    The Next Experience Developer Tools extension pop-up window opens.
+
+3.  Select a status for the Next Experience Developer Tools extension.
+
+    The status is set to **Active** by default.
+
+

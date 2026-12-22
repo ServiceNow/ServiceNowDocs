@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Jack Henry jXchange, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Integrations, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Financial Services Operations Integration with Jack Henry jXchange
@@ -96,5 +98,4 @@ Product Model Mapping\[sn\_fso\_intg\_jha\_product\_model\_mapping\]
 Table that stores the unique identification value in its ID field. This value is generated when the product model record was created.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Financial Services Operations Integration with Jack Henry jXchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integration-with-jha-integthub-landing-page.md)
-
+</table>

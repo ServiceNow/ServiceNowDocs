@@ -9,7 +9,10 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [management dashboard, usage analytics, error diagnosis]
 breadcrumb: [Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # \(Legacy\) Performance Analytics Admin Console

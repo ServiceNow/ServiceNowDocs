@@ -1,13 +1,14 @@
 ---
 title: Asset Audit Response release notes
-description: The ServiceNow Asset Audit Response application provides workspaces where asset managers can manage their regulatory audits, request evidence for these audits, respond to these requests through a guided experience, and access regulatory content to help drive more efficient and accurate responses to these requests. See the following sections for release notes by version.The version 2.0.6 release adds an option to view reports that are associated with your evidence records.
+description: The ServiceNow Asset Audit Response application provides workspaces where asset managers can manage their regulatory audits, request evidence for these audits, respond to these requests through a guided experience, and access regulatory content to help drive more efficient and accurate responses to these requests. See the following sections for release notes by version.The version 2.0.7 release changes the default activation state of many AI assets to OFF.The version 2.0.6 release adds an option to view reports that are associated with your evidence records.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/asset-audit-response-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Asset Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 2
+keywords: [Asset Audit Response]
+breadcrumb: [Asset Management release notes, Product release notes]
 ---
 
 # Asset Audit Response release notes
@@ -22,7 +23,7 @@ The ServiceNow® Asset Audit Response application provides workspaces where asse
 
 See [Asset Audit Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-audit-response.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 ## Activation and other requirements
 
@@ -32,6 +33,17 @@ See [Asset Audit Response](https://raw.githubusercontent.com/ServiceNow/ServiceN
 
 
 **Parent Topic:**[Asset Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-asset-management-rn-landing.md)
+
+## Version 2.0.7
+
+The version 2.0.7 release changes the default activation state of many AI assets to OFF.
+
+### What's changed
+
+-   **Some generative AI skills, AI agents, agentic workflows, and AI specialists are off by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the AI Admin Hub. To turn on AI agents, agentic workflows, or AI specialists, use .
+
 
 ## Version 2.0.6
 

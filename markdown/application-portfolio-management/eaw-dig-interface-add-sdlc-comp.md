@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/application-portfolio-managemen
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Working with digital interfaces, Working with digital integration management in Enterprise Architecture Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 1
+breadcrumb: [Working with digital interfaces, Working with digital integration management in Enterprise Architecture Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Relate an SDLC component to a digital interface
@@ -16,7 +18,7 @@ Associate an SDLC component to a digital interface in the Enterprise Architectur
 
 ## Before you begin
 
-Activate the CMDB CI Class Models \[app-cmdb-content\] store app \(version 1.49.0 or later\). For instructions, see [CMDB CI Class Models app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/cmdb-ci-class-models.md).
+Activate the CMDB CI Class Models \[app-cmdb-content\] store app \(version 1.49.0 or later\). For instructions, see .
 
 **Note:** You must have the read access to the cmdb\_ci\_sdlc\_component table to view the SDLC component tab in the digital interface related list
 
@@ -38,14 +40,8 @@ Role required: sn\_apm.apm\_analyst
 
 7.  Select **New**.
 
-8.  On the Digital Interface SDLC Component form, fill in the fields.
+8.  Select **Save**.
 
-    For field descriptions, see [Digital interface SDLC component form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-sdlc-comp-form.md).
-
-9.  Select **Save**.
-
-
-**Parent Topic:**[Working with digital interfaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-work-with-digital-interfaces.md)
 
 **Related topics**  
 
@@ -54,11 +50,11 @@ Role required: sn\_apm.apm\_analyst
 
 [Manage architectural artifacts of a digital interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-manage-artifacts-digital-interface.md)
 
-[Add or edit a digital interface in the EA Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-digital-interface.md)
+[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-digital-interface.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-digital-interface.md)
 
 [Relate credentials to a digital interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-add-credential.md)
 
 [Relate an information object to a digital interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-add-info-object.md)
 
-[Connect a digital interface with the CMDB API in the EA Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-relate-dig-interface-api.md)
+[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-relate-dig-interface-api.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-relate-dig-interface-api.md)
 

@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure, Visa, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Visa dispute configuration, Dispute Management, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up Financial Services Operations Integration with Visa
@@ -24,7 +26,7 @@ Role required: admin
 
 2.  Navigate to **Flow Designer** &gt; **Designer** &gt; **Subflows** tab and select the subflows that you want to test.
 
-3.  Click **Test**.
+3.  Select **Test**.
 
     The system displays the Test Action dialog box.
 
@@ -32,7 +34,7 @@ Role required: admin
 
     **Note:** Complete all required fields in the Test Action dialog box.
 
-5.  Click **Run Test**.
+5.  Select **Run Test**.
 
     **Note:** Select the **Run test in background** option to test an action asynchronously in the background.
 
@@ -41,7 +43,7 @@ Role required: admin
 
 ## What to do next
 
-To view the action execution details, click **Your test has finished running. View the Action execution details.**
+To view the action execution details, select **Your test has finished running. View the Action execution details.**
 
-**Parent Topic:**[Configuring Financial Services Operations Integration with Visa](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configuring-financial-services-operations-integration-with-visa.md)
+After completing setup, customize the properties that control settings for features in Financial Services Operations Integration with Visa, such as integration with specific APIs. For more information, see [Properties installed with Financial Services Operations Integration with Visa](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/properties-installed-with-fso-integration-with-visa.md).
 

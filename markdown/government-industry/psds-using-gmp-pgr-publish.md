@@ -1,5 +1,5 @@
 ---
-title: Publish a grant program opportunity to the Grants Management Portal in Grants Management
+title: Publish a grant program to the Grants Management Portal
 description: Define announcement removal and proposal close dates and publish the program announcement to the Grants Management Portal.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/government-industry/psds-using-gmp-pgr-publish.html
@@ -7,16 +7,18 @@ release: brazil
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Grants Management Program Setup, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Grants Management Program Setup, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Publish a grant program opportunity to the Grants Management Portal in Grants Management
+# Publish a grant program to the Grants Management Portal
 
 Define announcement removal and proposal close dates and publish the program announcement to the Grants Management Portal.
 
 ## Before you begin
 
-Role required: grant program admin, director, manager
+Role required: sn\_svc\_appl\_pgm\_mg.grant\_program\_admin, sn\_svc\_appl\_pgm\_mg.grant\_program\_director, or sn\_svc\_appl\_pgm\_mg.grant\_program\_manager
 
 ## About this task
 
@@ -55,18 +57,6 @@ Role required: grant program admin, director, manager
     |**Proposal close date**|The date when the proposal is closed.|
 
 7.  Select **Publish** to create the grant catalog item and publish the grant to the Grants Management Portal either immediately, or on the scheduled date.
-
-8.  Select one of the following actions to complete the review:
-
-    -   **Request Approval**- Submit a request to the internal program team or the grant program director to review and approve the grant proposal. You can publish the grant program only after it is approved by the internal program team or the grant program director.
-    -   **Skip approval**- Move to the next activity without requesting an approval from the internal program team or the grant program director.
-9.  Either publish the grant program immediately, or schedule the date that you want the program to be displayed live.
-
-    Configure the following details:
-
-    -   **Announcement removal date**- The date on which the grant or the catalog item is removed from the announcement page.
-    -   **Proposal close date**- The date when the proposal is closed.
-10. Choose **Publish** to create the grant catalog item and publish the grant to the Grants Management portal.
 
 
 ## Result

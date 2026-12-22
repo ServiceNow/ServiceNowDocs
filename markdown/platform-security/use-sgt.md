@@ -51,7 +51,7 @@ Auto-assignment
 
 </td><td>
 
-Auto-assignment assigns new users to the **Conditional Script Writer** group if the users are `internal users` and have one functional role. To turn off auto-assignment, select the toggle switch.**Note:** Disable auto-assignment and scan for users who should not be blocked from scripting on the ServiceNow AI Platform. Until auto-assignment is disabled, a background job keeps adding existing and new users to the **Conditional Script Writer** group, which assigns the `snc_required_script_writer_permission` role to users.
+Auto-assignment assigns new users to the **Conditional Script Writer** group if the users are `internal users` and have one functional role. To turn off auto-assignment, select the toggle switch.**Note:** Disable auto-assignment to control who is added to the **Conditional Script Writer** group. Security administrators \(users with the security\_admin role\) decide who belongs to this group, because membership determines who on your ServiceNow AI Platform instance has access to scripting.
 
 **Warning:** Turning off auto-assignment can't be undone. After you turn it off, you can't turn it back on.
 

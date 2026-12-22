@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [use]
 breadcrumb: [Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Activity Management
@@ -37,7 +39,7 @@ Activity Management enables you to log and track every customer interaction acro
 
 
 -   **[Create a CRM touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-crm-touchpoint.md)**  
-Create a CRM touchpoint to log and track customer interactions across the sales cycle. Link touchpoints to accounts, contacts, and associated records to maintain a complete interaction history and support timely follow-ups.
+Log and track customer interactions across the sales cycle by creating a CRM touchpoint linked to accounts, contacts, and related records.
 -   **[Schedule a meeting from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/schedule-meeting-touchpoint.md)**  
 Schedule meetings with leads, opportunities, and accounts directly from the touchpoint record. Align internal and external stakeholders, avoid scheduling conflicts, and build a timeline view of customer interactions for risk analysis and planning future actions.
 -   **[Schedule a call from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/schedule-call-crm-touchpoint.md)**  
@@ -60,7 +62,7 @@ Create a new lead or contact record and associate an email with it directly from
 **Related topics**  
 
 
-[Configuring Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-activity-management.md)
+[Configure Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-activity-management.md)
 
 [Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-activity-management.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a demand, Use, Demand Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Migrate budget of active demands to Next Experience
@@ -26,15 +28,15 @@ Role required: it\_demand\_manager
 
 2.  Migrate baselines using one of the following options.
 
-<table id="choicetable_v4j_f5z_d1c"><thead><tr><th align="left" id="d232524e87">
+<table id="choicetable_v4j_f5z_d1c"><thead><tr><th align="left" id="d238372e89">
 
 Choice
 
-</th><th align="left" id="d232524e90">
+</th><th align="left" id="d238372e92">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d232524e96">
+</th></tr></thead><tbody><tr><td id="d238372e98">
 
 **Using list actions**
 
@@ -45,7 +47,7 @@ Description
 3.  On the migrate budget confirmation window, select **OK**.
 
 
-</td></tr><tr><td id="d232524e126">
+</td></tr><tr><td id="d238372e128">
 
 **Using related links**
 
@@ -56,7 +58,7 @@ Description
 3.  On the migrate budget confirmation window, select **OK**.
 
 
-</td></tr><tr><td id="d232524e153">
+</td></tr><tr><td id="d238372e155">
 
 **Activate a scheduled job**
 

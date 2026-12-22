@@ -7,7 +7,7 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Platform Analytics, Financial Services Operations \(FSO\)]
+breadcrumb: [Platform Analytics, Explore, Financial Services Operations \(FSO\)]
 ---
 
 # Personal Deposit Operations dashboard

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Cloud Admin Portal, Cloud Provisioning and Governance administration guide, Cloud Provisioning and Governance, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Resource blocks in Cloud Provisioning and Governance

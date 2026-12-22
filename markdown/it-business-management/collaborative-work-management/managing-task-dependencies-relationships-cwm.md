@@ -10,7 +10,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [dependencies, relationships, prerequisite, dependent, related to, CWM, work items, agile]
-breadcrumb: [Agile in CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Agile in CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Task dependencies and relationships in CWM

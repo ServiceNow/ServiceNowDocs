@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Branding, chat, client, customize, interface, brand, Microsoft Teams, Facebook, Messenger, Conversational Integration, Virtual agent]
 breadcrumb: [General chat settings, Conversational Interfaces Home for NLU, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Branding your NLU chat client

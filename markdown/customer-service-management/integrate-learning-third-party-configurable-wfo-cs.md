@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Setting up Workforce Optimization Coaching, Optimize workforce operations, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Integrate Coaching with Learning with third-party learning management systems
@@ -128,15 +130,15 @@ Configuration set to push a record if the last push fails.**Note:** This field a
 </table>    7.  Click **Submit**.
 2.  Integrate your ServiceNow instance with your third-party learning source accounts.
 
-<table id="choicetable_bzs_wvn_rpb"><thead><tr><th align="left" id="d140998e304">
+<table id="choicetable_bzs_wvn_rpb"><thead><tr><th align="left" id="d145154e306">
 
 To integrate with this third-party learning source
 
-</th><th align="left" id="d140998e307">
+</th><th align="left" id="d145154e309">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d140998e313">
+</th></tr></thead><tbody><tr><td id="d145154e315">
 
 **Pluralsight Skills account**
 
@@ -144,7 +146,7 @@ Do this
 
 Use an API key to authenticate the ServiceNow requests. Follow the steps in [Set up the Pluralsight spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/setup-pluralsight-spk.md) to perform the integration.
 
-</td></tr><tr><td id="d140998e326">
+</td></tr><tr><td id="d145154e328">
 
 **Cornerstone application**
 
@@ -152,7 +154,7 @@ Use an API key to authenticate the ServiceNow requests. Follow the steps in [Set
 
 Register an OAuth application in Cornerstone and authenticate requests from ServiceNow. Follow the steps in [Set up the Cornerstone spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/setup-cornerstone.md) to perform the integration.
 
-</td></tr><tr><td id="d140998e339">
+</td></tr><tr><td id="d145154e341">
 
 **Udemy application**
 

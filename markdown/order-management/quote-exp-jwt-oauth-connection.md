@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-23"
 reading_time_minutes: 1
 breadcrumb: [Without guided setup, Setting up ServiceNow CPQ, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up JWT and OAuth authentication for ServiceNow Quote Experience

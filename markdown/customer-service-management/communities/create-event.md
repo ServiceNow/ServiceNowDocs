@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Community events, Post and respond to content in the community, Using communities, Communities, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Post a community event
@@ -167,15 +169,15 @@ Click the check box to publish an event on a specified date. Select the date and
 </td></tr></tbody>
 </table>2.  Perform one of the following actions.
 
-<table id="choicetable_zfq_bvh_x1b"><thead><tr><th align="left" id="d228811e389">
+<table id="choicetable_zfq_bvh_x1b"><thead><tr><th align="left" id="d236497e391">
 
 To
 
-</th><th align="left" id="d228811e392">
+</th><th align="left" id="d236497e394">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d228811e398">
+</th></tr></thead><tbody><tr><td id="d236497e400">
 
 **Save as Draft**
 
@@ -188,7 +190,7 @@ From your profile page, you have the following options.1.  Click **Edit** to rev
 -   Click the corresponding ellipsis \[Omitted image "moreoptions-icon.png"\] Alt text: More Options. icon and then click **Delete**.
 
 
-</td></tr><tr><td id="d228811e459">
+</td></tr><tr><td id="d236497e461">
 
 **Schedule**
 
@@ -196,7 +198,7 @@ From your profile page, you have the following options.1.  Click **Edit** to rev
 
 Click **Schedule** to publish an event on the specified date. **Note:** This option appears for an event for which **Schedule Publish** option is selected.
 
-</td></tr><tr><td id="d228811e477">
+</td></tr><tr><td id="d236497e479">
 
 **Publish**
 

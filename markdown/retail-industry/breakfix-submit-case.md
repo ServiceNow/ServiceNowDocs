@@ -5,9 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/retail-industry/breakfix-submit-case.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Create and manage Break-Fix cases, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit Break-Fix Cases through Portal or Mobile
@@ -32,31 +35,20 @@ Upon submission, the case is created in the "New" state and routed to HQ support
 
 2.  Navigate to **Browse Catalog &gt; Break-fix**
 
-3.  Review the **Requesting store** field—your service organization is automatically populated
+3.  Complete the fields on the Break-fix form.
 
-    **Note:** Store-level users cannot change this field. Regional and Area Managers can select a different managed store.
-
-4.  In the **Affected device \(Install base\)** field, select the failed equipment from the filtered list
+    |Field|What to enter|
+    |-----|-------------|
+    |**Requesting store**|Your service organization is populated automatically. Store-level users cannot change this field. Regional and Area Managers can select a different managed store.|
+    |**Affected device \(Install base\)**|Select the failed equipment from the filtered list.|
+    |**Priority**|Required. Select 1 - Urgent, 2 - High, 3 - Moderate, or 4 - Low. The default is 3 - Moderate.|
+    |**Issue title**|Required. Enter a brief summary of the equipment failure, for example, "POS Terminal 5 not booting".|
+    |**Description**|Required. Provide detailed failure information: symptoms, when the failure started, affected business operations, and any troubleshooting already attempted.|
+    |**Attachment**|Optional. Attach supporting files. Recommended for complex failures, such as screenshots, error logs, or photos.|
 
     **Note:** Only equipment registered to your store \(where your organization is the buyer organization\) appears. If equipment is missing, verify it exists in Install Base with your organization as buyer.
 
-5.  In the **Priority** field, select a priority level \(default: 3 - Moderate\)
-
-    **Note:** Mandatory. Options: 1 - Urgent, 2 - High, 3 - Moderate, 4 - Low.
-
-6.  In the **Issue title** field, enter a brief summary of the equipment failure
-
-    **Note:** Mandatory. Example: "POS Terminal 5 not booting"
-
-7.  In the **Description** field, provide detailed failure information
-
-    **Note:** Mandatory. Include: symptoms, when failure started, affected business operations, any troubleshooting already attempted.
-
-8.  Attach supporting files using the **Attachment** field
-
-    **Note:** Recommended for complex failures \(screenshots, error logs, photos\).
-
-9.  Click \(portal\) or tap \(mobile\) **Submit**
+4.  Click \(portal\) or tap \(mobile\) **Submit**
 
     **Note:** If an open case exists for same store/equipment, a duplicate warning appears. Click/tap Yes to proceed with new case or No to cancel and review existing case.
 

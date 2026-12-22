@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-16"
 reading_time_minutes: 2
 breadcrumb: [Issue approval flows, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Request an approval
@@ -38,15 +40,15 @@ A **State Change** approval can also be requested from the playbook, where it ap
 
     An approval that is already awaiting a decision can't be requested again while it's in progress.
 
-<table id="choicetable_approval_request_type"><thead><tr><th align="left" id="d83995e99">
+<table id="choicetable_approval_request_type"><thead><tr><th align="left" id="d84341e101">
 
 Option
 
-</th><th align="left" id="d83995e102">
+</th><th align="left" id="d84341e104">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d83995e108">
+</th></tr></thead><tbody><tr><td id="d84341e110">
 
 **__State Change__ approval**
 
@@ -54,7 +56,7 @@ Action
 
 Select **Request Approval**.
 
-</td></tr><tr><td id="d83995e125">
+</td></tr><tr><td id="d84341e127">
 
 **__Due Date Extension__ approval**
 

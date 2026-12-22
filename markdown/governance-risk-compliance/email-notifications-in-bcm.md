@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [BCM, email, notifications]
 breadcrumb: [Reference, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Email notifications in Business Continuity Management

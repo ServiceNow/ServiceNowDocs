@@ -12,6 +12,9 @@ reading_time_minutes: 1
 keywords: [dex reference, dex forms, dex cards, dex metrics, dex tables]
 audience: administrator
 breadcrumb: [Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+category: Reference
 ---
 
 # Digital End-User Experience reference

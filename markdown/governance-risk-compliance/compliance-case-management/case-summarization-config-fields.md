@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Activate GRC case summarization, Case summarization for compliance cases, AI in Compliance Case Management, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # GRC case summarization skill configuration fields

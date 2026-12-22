@@ -1,6 +1,6 @@
 ---
 title: SLA timeline
-description: The SLA timeline is a feature of the Service Level Management application. The SLA timeline detail helps you understand the progress of an SLA. The timeline provides detailed insight to the task updates which triggered stage changes during the life cycle of a task SLA.
+description: The SLA timeline is a feature of the Service Level Management application. The SLA timeline detail helps you understand the progress of an SLA. The timeline provides detailed insight into the task updates that triggered stage changes during the life cycle of a task SLA.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-level-management/c\_SLATimeline.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Service Level Management reference, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # SLA timeline
 
-The SLA timeline is a feature of the Service Level Management application. The SLA timeline detail helps you understand the progress of an SLA. The timeline provides detailed insight to the task updates which triggered stage changes during the life cycle of a task SLA.
+The SLA timeline is a feature of the Service Level Management application. The SLA timeline detail helps you understand the progress of an SLA. The timeline provides detailed insight into the task updates that triggered stage changes during the life cycle of a task SLA.
 
 The SLA timeline detail helps you to:
 
@@ -23,7 +25,7 @@ The SLA timeline detail helps you to:
 -   Identify the reason a task update triggered a specific stage in the task SLA.
 -   Debug and verify a task SLA and the SLA definition.
 
-**Note:** This feature is available only on the SLA Engine 2011 version.
+**Note:** This feature is available only on the SLA engine 2011 version.
 
 Role required: itil, sla\_admin, sla\_manager
 
@@ -67,7 +69,7 @@ Preference to see **Business elapsed time** or **Business time left** on timelin
 
  **Business time left:**
 
-Specifies the business time that is remaining by which the SLA task must be completed.**Note:** The selected option from the choice list is saved as a user preference and is selected by default when you navigate to the SLA timeline in the future. Whether you set the system property **Always populate business fields on a Task SLA** to true or false, the SLA timeline always populates the **Business fields for representation**.
+Specifies the business time that is remaining by which the SLA task must be completed.**Note:** The selected option from the list is saved as a user preference and is selected by default when you navigate to the SLA timeline in the future. Whether you set the system property **Always populate business fields on a Task SLA** to true or false, the SLA timeline populates the **Business fields for representation**.
 
 </td></tr><tr><td>
 
@@ -96,7 +98,7 @@ Enables filtering of the data displayed by the SLA timeline . You can filter dat
 
 </td><td>
 
-Lets you view detailed information about the task when you click the information icon.
+Lets you view detailed information about the task when you select the information icon.
 
 </td></tr><tr><td>
 
@@ -108,7 +110,7 @@ Lets you view detailed information about the task when you click the information
 
 </td><td>
 
-Provides several zoom in/out levels to control SLA timeline zoom resolution.**Note:** If the duration of any task SLA is more than 1 year, then the 5-minutes view is disabled because of performance issues and browser limitations. The condition is applicable for all the browsers.
+Provides several zoom in or out levels to control SLA timeline zoom resolution.**Note:** If the duration of any task SLA is more than 1 year, then the 5-minute view is disabled because of performance issues and browser limitations. The condition is applicable for all the browsers.
 
 For IE and EDGE:
 
@@ -177,7 +179,7 @@ Task SLA Details
 
 </td><td>
 
-Displays the details of a task SLA, depending on where you click the timeline. **Stage details**: When you click the update on the task SLA timeline, the stage details section appears with the following information:
+Displays the details of a task SLA, depending on where you select the timeline. **Stage details**: When you select the update on the task SLA timeline, the stage details section appears with the following information:
 
 -   Summary of the changes or useful information relevant to the selected stage.
 -   Information on stage start and stage end such as the start and the end time, actual elapsed time and percentage, actual time left, pause duration. The stage information also displays any breach of the SLA.
@@ -185,17 +187,17 @@ Displays the details of a task SLA, depending on where you click the timeline. *
 **Note:** If no schedule is attached to the SLA definition, then business values are hidden and actual values are displayed. If any schedule is attached to the SLA definition, both the business and the actual values are displayed.
 
 
- **Task update details**: When you click the task update, the **Task update details** section appears with the following information:
+ **Task update details**: When you select the task update, the **Task update details** section appears with the following information:
 
 -   **SLA definition conditions**: Displays the respective conditions of the task SLA and the values for the related columns at that point for the task. A blue check mark appears for the conditions that affect the SLA stage change.
 -   **Time**: Displays the date and the time when an update takes place in the task SLA. It also displays the delta changes that occurred in the task for that update.
 
- **Out of schedule details**: When you click the out of business schedule on the task SLA timeline, the outside business period details section appears with the following information:-   **Start date**: Displays the start date of the selected task SLA.
+ **Out of schedule details**: When you select the out of business schedule on the task SLA timeline, the outside business period details section appears with the following information:-   **Start date**: Displays the start date of the selected task SLA.
 -   **End date**: Displays the end date of the selected task SLA.
 -   **Duration**: Displays the duration of the current out of schedule selection.
 -   **Total out of schedule duration**: Displays the total out-ofschedule hours until the end of the current selection.
 
- **Note:** Click \[Omitted image "SLALeftCarousel.png"\] Alt text: Left Carousel in SLA Timeline and \[Omitted image "SLARightCarousel.png"\] Alt text: Right Carousel in SLA Timeline to navigate to the left and right task update in the details section.
+ **Note:** Select \[Omitted image "SLALeftCarousel.png"\] Alt text: Left Carousel in SLA Timeline and \[Omitted image "SLARightCarousel.png"\] Alt text: Right Carousel in SLA Timeline to navigate to the left and right task update in the details section.
 
 </td></tr></tbody>
 </table>**Note:**
@@ -205,9 +207,9 @@ The SLA timeline receives information about the task from the audit history and 
 -   **[Understand why an SLA did not trigger as expected](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/why-sla-did-not-trigger.md)**  
 Describes the conditions when an SLA might not trigger as expected.
 -   **[Use SLA timeline to determine business schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/sla-timeline-determines-bus-schedule.md)**  
-This example demonstrates how to use the SLA timeline to determine the business schedules and business percentage time related to a task SLA.
+The SLA timeline shows the business schedules and business percentage time related to a task SLA.
 -   **[Use SLA timeline to understand SLA stage change](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/understand-sla-stage-change.md)**  
-Describes how you can understand SLA stage changes using SLA timeline.
+The SLA timeline helps you understand SLA stage changes.
 -   **[Use SLA Timeline to validate a new SLA definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/validate-new-sla-definition.md)**  
 When a new SLA Definition is created the SLA Timeline can be used to see how the SLA will behave against existing task records.
 

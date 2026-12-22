@@ -1,5 +1,5 @@
 ---
-title: Update capacity value and reservation for a territory in capacity console
+title: Update capacity and reservation for a territory in capacity console
 description: The Capacity Console provides flexibility for capacity planners and managers to modify capacity value and reservation rule for better allocation of resources. Reservations determine the demand channels applicable and the percentage allocation of capacity for each channel on a given day.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/field-service-management/field-service-manager-workforce/update-reservation-rule-in-capacity-console.html
@@ -10,9 +10,11 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [View territory and demand channel summary, Using the Capacity Console, Capacity, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Update capacity value and reservation for a territory in capacity console
+# Update capacity and reservation for a territory in capacity console
 
 The Capacity Console provides flexibility for capacity planners and managers to modify capacity value and reservation rule for better allocation of resources. Reservations determine the demand channels applicable and the percentage allocation of capacity for each channel on a given day.
 
@@ -24,8 +26,8 @@ Role required: sn\_fsm\_adv\_cap.wm\_capacity\_planner, sn\_fsm\_capacity\_mg.wm
 
 Use contextual side panel \(CSP\) to:
 
--   **Update capacity value**: Capacity values can be modified for hours and tasks but not for agent schedules. Agent schedule values are dynamically calculated and cannot be adjusted manually.
--   Create or modify reservation: The CSP allows two types of reservation updates:
+-   **Update capacity value**: Capacity values can be modified for hours and tasks.
+-   **Create or modify reservation**: The CSP allows two types of reservation updates:
 
     -   **Create a new reservation**: Use this option to define a new reservation and apply it to the selected context.
     -   **Override reservation**: Replace the current reservation with another from the existing list.
@@ -36,6 +38,8 @@ Use contextual side panel \(CSP\) to:
 
 1.  Navigate to **All** &gt; **CRM Workspace** &gt; **Capacity console**.
 
+    Alternatively, navigate to **All** &gt; **Field Service** &gt; **Capacity Management** &gt; **Capacity Console**.
+
 2.  Select the **Group by** filter and choose **Territory**.
 
 3.  Locate the **Summary** row or an event for a specific duration within the territory.
@@ -44,9 +48,11 @@ Use contextual side panel \(CSP\) to:
 
     The Territory summary page appears in the contextual side panel.
 
-5.  To update the capacity value, select the Edit \[Omitted image "edit-mobile-icon.png"\] Alt text: Edit icon icon and change the value in terms of hours or tasks in whichever way the capacity definition is defined.
+5.  Select the Edit \[Omitted image "edit-mobile-icon.png"\] Alt text: Edit icon icon to update the capacity value.
 
-6.  To change the applied reservation, select the Actions \[Omitted image "more\_actions.png"\] Alt text: Actions icon. icon and click **Override Reservation**.
+6.  Change the value in hours or tasks, based on how the capacity definition is defined.
+
+7.  To change the applied reservation, select the Actions \[Omitted image "more\_actions.png"\] Alt text: Actions icon. icon and click **Override Reservation**.
 
     1.  In the **Reservation** field, select an existing reservation from the drop-down menu.
 
@@ -54,7 +60,7 @@ Use contextual side panel \(CSP\) to:
 
     2.  Click **Apply Override** to enforce the selected rule.
 
-7.  To create a new reservation by making a copy of current reservation, select **Copy &amp; Modify Reservation**.
+8.  To create a new reservation by making a copy of current reservation, select **Copy &amp; Modify Reservation**.
 
     1.  In the **New reservation name** field, enter the reservation name.
 

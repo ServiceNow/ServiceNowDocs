@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
-keywords: [Create bubble report, Create bubble visualization]
+keywords: [bubble report creation, bubble visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a bubble data visualization in the Visualization Designer

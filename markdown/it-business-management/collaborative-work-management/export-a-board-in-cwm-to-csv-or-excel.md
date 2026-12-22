@@ -9,7 +9,9 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Export a CWM Board to CSV or Microsoft Excel
@@ -34,15 +36,15 @@ Role required: sn\_cwm.cwm\_user
 
 4.  In the Export dialog, select the Board view that you want to export and the file type.
 
-<table id="choicetable_jqy_k2k_bdc"><thead><tr><th align="left" id="d268828e130">
+<table id="choicetable_jqy_k2k_bdc"><thead><tr><th align="left" id="d276130e132">
 
 Option
 
-</th><th align="left" id="d268828e133">
+</th><th align="left" id="d276130e135">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d268828e139">
+</th></tr></thead><tbody><tr><td id="d276130e141">
 
 **Current board view**
 
@@ -52,7 +54,7 @@ Description
 -   From the File type drop-down list, select **CSV** or **Excel**.
 
 
-</td></tr><tr><td id="d268828e165">
+</td></tr><tr><td id="d276130e167">
 
 **Complete board view**
 

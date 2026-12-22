@@ -9,7 +9,9 @@ classification: workforce-optimization-for-hr
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Access external courses on Workforce Optimization for HR, Learning in Workforce Optimization for HR, Coaching in Workforce Optimization for HR, Using Workforce Optimization for HR, Workforce Optimization overview, HR Service Delivery, Employee Service Management]
+breadcrumb: [Access external courses on Workforce Optimization for HR, Learning in Workforce Optimization for HR, Coaching in Workforce Optimization for HR, Using Workforce Optimization for HR, Workforce Optimization, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Assign a course item to agents
@@ -43,15 +45,15 @@ You can analyze the course items that were most taken by your team members. You 
 
 6.  In the **Assign learning course** screen, assign the learning course to groups or team members.
 
-<table id="choicetable_byw_mnk_rvb"><thead><tr><th align="left" id="d386399e152">
+<table id="choicetable_byw_mnk_rvb"><thead><tr><th align="left" id="d393752e154">
 
 To
 
-</th><th align="left" id="d386399e155">
+</th><th align="left" id="d393752e157">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d386399e161">
+</th></tr></thead><tbody><tr><td id="d393752e163">
 
 **Assign the course to all groups that you directly and additionally manage**
 
@@ -59,7 +61,7 @@ Do this
 
 Select **To my groups**.
 
-</td></tr><tr><td id="d386399e173">
+</td></tr><tr><td id="d393752e175">
 
 **Assign the course to specific groups or team members**
 

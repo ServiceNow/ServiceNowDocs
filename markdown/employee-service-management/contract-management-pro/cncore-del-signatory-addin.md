@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Edit a contract template in Microsoft Word, Manage clauses, tables, and contract templates, Manage, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Edit or delete participants using add-in
@@ -40,15 +42,15 @@ Role required: sn\_cm\_core.contract\_config and canvas\_user
 
 7.  Edit or delete the signatory.
 
-<table id="choicetable_phr_kxb_gzb"><thead><tr><th align="left" id="d640241e144">
+<table id="choicetable_phr_kxb_gzb"><thead><tr><th align="left" id="d653937e146">
 
 Action
 
-</th><th align="left" id="d640241e147">
+</th><th align="left" id="d653937e149">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d640241e153">
+</th></tr></thead><tbody><tr><td id="d653937e155">
 
 **Edit the signatory**
 
@@ -59,7 +61,7 @@ Steps
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d640241e180">
+</td></tr><tr><td id="d653937e182">
 
 **Delete the signatory**
 

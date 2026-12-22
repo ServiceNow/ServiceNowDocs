@@ -70,6 +70,8 @@ Density scales spacing, item heights, and sidebar widths globally, because every
 
 **Important:** A component that needs to react to color scheme rather than set it should reflect its own attribute onto its host and style against that. The generated theme CSS declares `[data-theme]` rules at the document level, which outrank a `:host` rule for the same token. An override written against `data-theme` inside a shadow root does not apply.
 
+**Parent Topic:**[Theming with Lux](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/theming.md)
+
 **Related topics**  
 
 

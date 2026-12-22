@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 13
 breadcrumb: [Configure components and repeaters \(advanced feature\), Advanced UI Builder, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add and configure components
@@ -44,15 +48,15 @@ Components are the building blocks used to create custom pages in UI Builder. Le
 
     UI Builder comes with a library of components to choose from. You add components as the building blocks of your page. For example, you can add a heading, data visualizations, and so on. The following table shows you the different ways you can add a component to a page.
 
-<table id="choicetable_dzv_llh_wnb"><thead><tr><th align="left" id="d520321e198">
+<table id="choicetable_dzv_llh_wnb"><thead><tr><th align="left" id="d479913e200">
 
 To add a component
 
-</th><th align="left" id="d520321e201">
+</th><th align="left" id="d479913e203">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d520321e207">
+</th></tr></thead><tbody><tr><td id="d479913e209">
 
 **Directly from your page**
 
@@ -60,7 +64,7 @@ Do the following
 
 From your page, select **+** and choose a component from the toolbox. You can search for a component or scroll through the list.\[Omitted image "component-add-from-stage.png"\] Alt text: Add content icon selected on the stage showing the toolbox window with Components tab selected.
 
-</td></tr><tr><td id="d520321e227">
+</td></tr><tr><td id="d479913e229">
 
 **Floating menu above page**
 
@@ -70,7 +74,7 @@ Select the floating menu above your component. -   Select **Add before** or **Ad
 -   Choose a component from the toolbox.
 
 
-</td></tr><tr><td id="d520321e253">
+</td></tr><tr><td id="d479913e255">
 
 **Content tree**
 

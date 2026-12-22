@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Oracle Database options and management packs, Software Asset Management publisher pack for Oracle, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request Data Collection for Oracle Global Licensing and Advisory Services \(GLAS\)

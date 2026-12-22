@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Stats Tools, System Diagnostics, Maintain and monitor, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Slow events log record detail

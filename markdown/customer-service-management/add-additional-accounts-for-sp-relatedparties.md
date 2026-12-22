@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Adding related parties to a sold product, Using customer access management, Customer management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add additional accounts for the sold product

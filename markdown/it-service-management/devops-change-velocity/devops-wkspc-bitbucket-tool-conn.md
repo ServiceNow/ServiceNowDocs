@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Bitbucket, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard Bitbucket to DevOps Change Velocity — Workspace
@@ -26,15 +28,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard Bitbucket.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d346624e98">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d415884e100">
 
 Option
 
-</th><th align="left" id="d346624e101">
+</th><th align="left" id="d415884e103">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d346624e107">
+</th></tr></thead><tbody><tr><td id="d415884e109">
 
 **Homepage**
 
@@ -44,7 +46,7 @@ Steps
 2.  On the  Connect to a tool  modal, select Bitbucket from the **Code** category.
 
 
-</td></tr><tr><td id="d346624e134">
+</td></tr><tr><td id="d415884e136">
 
 **Applications module**
 
@@ -56,7 +58,7 @@ Steps
 4.  On the  Connect to a tool  modal, select Bitbucket from the **Code** category.
 
 
-</td></tr><tr><td id="d346624e186">
+</td></tr><tr><td id="d415884e188">
 
 **Tools module**
 
@@ -77,15 +79,15 @@ Steps
 
 3.  On the Bitbucket instance details playbook activity, enter the following details.
 
-<table id="choicetable_krv_ykg_42c"><thead><tr><th align="left" id="d346624e274">
+<table id="choicetable_krv_ykg_42c"><thead><tr><th align="left" id="d415884e276">
 
 Tool
 
-</th><th align="left" id="d346624e277">
+</th><th align="left" id="d415884e279">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d346624e283">
+</th></tr></thead><tbody><tr><td id="d415884e285">
 
 **Bitbucket Server**
 
@@ -96,7 +98,7 @@ Steps
 3.  If your Bitbucket instance is attached to a MID Server, select the MID Server option and enter its details. A MID server is required if your tool instance is hosted on-prem. For more information about MID server, see [MID Server selection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_MIDServerSelector.md).
 \[Omitted image "bitbucket-connect-server.png"\] Alt text: Enter Bitbucket instance details page for Bitbucket Server
 
-</td></tr><tr><td id="d346624e320">
+</td></tr><tr><td id="d415884e322">
 
 **Bitbucket Cloud**
 

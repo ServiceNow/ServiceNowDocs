@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [Process Mining map, process optimization, dashboards, map component]
 breadcrumb: [Configure, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure a Process Mining map on a dashboard

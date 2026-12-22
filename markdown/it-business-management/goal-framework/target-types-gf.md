@@ -11,6 +11,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 9
 keywords: [target type, Maximize, Minimize, Maintain above, Maintain below, Maintain constant, Milestone]
 breadcrumb: [Explore, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Target types and achievement strategies

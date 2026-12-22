@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/install
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Defined desktop actions, Configure, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
@@ -118,4 +118,6 @@ The AI Desktop Actions installer guides you through installation of .NET Desktop
 ## What to do next
 
 Use AI Desktop Actions to design desktop actions. For more information, see [Defined desktop actions in AI Desktop Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/desktop-actions-designer-workspace-ad.md).
+
+**Parent Topic:**[Configuring AI Desktop Actions for defined path desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-defined-path-da.md)
 

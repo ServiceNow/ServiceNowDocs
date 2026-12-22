@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use, Workplace Service Delivery for Mobile, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Get directions to a workplace
@@ -20,7 +22,7 @@ View the directions from one workplace location to another using the Workplace S
 
 The Workplace Space Mapping application must be installed.
 
-**Note:** The **Get Directions** option appears only if the workplace has a floor map defined and a map provider is selected as **Indoor Mapping** or **Mappedin** in Map Properties.
+**Note:** The **Get Directions** option appears only if the workplace has a floor map defined and a map provider is selected as **Indoor Mapping** in Map Properties.
 
 Native mobile Indoor Mapping capabilities are dependent on the Tokyo family release.
 

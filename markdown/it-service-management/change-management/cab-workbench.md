@@ -8,8 +8,10 @@ product: Change Management
 classification: change-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Explore, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change Advisory Board \(CAB\) Workbench
@@ -47,7 +49,12 @@ The CAB workbench assists you in managing CAB meetings in the following ways:
     Record meeting notes from a specific CAB meeting and share these notes with other meeting attendees.
 
 
+For a list of the email notifications that the CAB Workbench sends and when they fire, see [CAB Workbench notification events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/cab-notification-events.md).
+
 The CAB Definition \[cab\_definition\] table inherits the domain properties from the Schedule \[cmn\_schedule\] table which has the Domain and Domain path columns. Because the CAB Definition table uses the same Child Schedule and Schedule Entry tables as the Schedule table, domain support is identical. The **domain\_master** attribute derives Domain from a parent record. For more information, see [Domain support for schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/domain-support-for-schedules.md) .
+
+-   **[CAB Workbench notification events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/cab-notification-events.md)**  
+The CAB Workbench sends email notifications to CAB meeting attendees, board members, delegates, and agenda item recipients when specific meeting and agenda events occur.
 
 **Parent Topic:**[Exploring Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/exploring-change-management.md)
 

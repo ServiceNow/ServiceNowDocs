@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [data visualization generation, limitations, unsupported queries]
 breadcrumb: [Generate visualizations, Platform Analytics in the ServiceNow Otto panel, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Limitations to generating data visualizations

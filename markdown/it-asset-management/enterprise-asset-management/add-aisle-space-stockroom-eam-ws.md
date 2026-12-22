@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage enterprise asset picking, Create and manage enterprise asset inventory, Managing enterprise asset inventory and contracts, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add aisles and spaces to a stockroom in the Enterprise Asset Workspace
@@ -40,36 +42,40 @@ A space is associated with an aisle in the stockroom. You can add a space only a
 
     1.  Select **Add aisle**.
 
-        The **Add aisle** dialog box is displayed.
+        The Add aisle dialog box appears.
 
-    2.  In the **Aisle** field, enter a unique identifier for the aisle.
+    2.  In the **Aisle** field, enter an identifier for the aisle.
 
         You can enter any string value in this field. For example, `aisle_0001`.
 
-    3.  To add more aisles, select the Add icon \[Omitted image "add-aisle-icon.png"\] Alt text: and enter a unique identifier for the aisle in the **Aisle** field.
+        **Note:** Identifiers for aisles don't have to be unique. You can use the same identifier across multiple aisles.
+
+    3.  To add more aisles, select the Add icon \[Omitted image "add-aisle-icon.png"\] Alt text: and then enter an identifier for the aisle in the **Aisle** field.
 
     4.  Select **OK**.
 
-    The aisle is added to the list in the Aisle and spaces tab.
+    The aisle is added to the list in the **Aisle and spaces** tab.
 
 6.  Add a space to an aisle in the stockroom.
 
     1.  Select **Add space**.
 
-        The **Add space** dialog box is displayed.
+        The Add space dialog box appears.
 
     2.  In the **Aisle** field, select the aisle for which you want to add a space.
 
-    3.  In the **Space** field, enter a unique identifier for the space.
+    3.  In the **Space** field, enter an identifier for the space.
 
         You can enter any string value in this field. For example, `space_0001`.
 
-    4.  To add more spaces, select the Add icon \[Omitted image "add-aisle-icon.png"\] Alt text: and enter a unique identifier for the space in the **Space** field.
+        **Note:** Identifiers for spaces don't have to be unique. You can use the same identifier across multiple spaces.
+
+    4.  To add more spaces, select the Add icon \[Omitted image "add-aisle-icon.png"\] Alt text: and then enter an identifier for the space in the **Space** field.
 
     5.  Select **OK**.
 
-    -   The space is added to the list in the Aisle and spaces tab.
-    -   The display name of the space is automatically set based on the **Aisle** and **Space** fields. For example, the display name of the space whose aisle is aisle\_001 and space is space\_001 is **aisle\_001 - space\_001**.
+    -   The space is added to the list in the **Aisle and spaces** tab.
+    -   The display name of the space automatically populates based on the values that you entered in the **Aisle** and **Space** fields. For example, the display name of the space whose aisle is aisle\_001 and space is space\_001 is **aisle\_001 - space\_001**.
 
 **Parent Topic:**[Manage enterprise asset picking within your stockrooms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/manage-asset-picking-stockroom-eam-ws.md)
 

@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Create, bot, Microsoft Teams, MSTeams, GCC-H, DoD]
 breadcrumb: [Integrate VA with MS Teams for GCC-H, Specialized VA integrations for Teams, Integrate VA with Teams, Microsoft Teams, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a bot in Microsoft Teams for GCC-Hor DoD

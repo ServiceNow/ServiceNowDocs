@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Use]
 breadcrumb: [Now Assist, Use, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using ServiceNow Otto for Operational Sustainability \(formerly ESG\) skills

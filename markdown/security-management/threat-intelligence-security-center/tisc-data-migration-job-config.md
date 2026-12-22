@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [data migration job, SIR TI migration, migration configuration]
 breadcrumb: [Data migration in TISC, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Data migration from SIR TI to TISC

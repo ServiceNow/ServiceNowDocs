@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/logik\_io-sale
 release: brazil
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 5
+reading_time_minutes: 6
 breadcrumb: [ServiceNow CPQ integration with Salesforce B2B Commerce, ServiceNow CPQ with other apps, Integrate, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow CPQ and Salesforce managed packages
@@ -25,7 +27,7 @@ This is the base package for ServiceNow CPQ interacting with Salesforce. This pa
     -   Navigate to the Salesforce Products tab and select the 'ServiceNow CPQ View' list view. Find a ServiceNow CPQ enabled product and click the corresponding Click Here link in the View ServiceNow CPQ Setup column.
     -   Open the Product2 record and click the link in the **View ServiceNow CPQ.io Setup** section on the product's page.
 -   Support embedding the ServiceNow CPQ UI in Salesforce applications outside of CPQ using Visualforce. See [Use case: Embed ServiceNow CPQ UI in a Salesforce VisualForce page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use_case_embed_logik_io_ui_in_salesforce_visualforce_page.md).
--   Call ServiceNow CPQ admin APIs using Salesforce Tokens. For detailed steps, see [Admin APIs: Authentication using a Salesforce-connected app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/admin-apis-authentication-via-salesforce-connected-app.md).
+-   Call ServiceNow CPQ admin APIs using Salesforce Tokens. For detailed steps, see [Authenticate admin API calls using a Salesforce JWT](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/admin-apis-authentication-via-salesforce-connected-app.md).
 
 Notable components of this package include:
 
@@ -91,4 +93,6 @@ Notable components of this package include:
 ## All package components
 
 To view all the components contained in each package, go to Setup, search for "Installed Packages" in the Quick Find box, drill into either package, and click **View Components**. To request an environment setup or upgrade, verify that a user has been created with the email address [provisioning@logik.io](mailto:provisioning@Logik.io), and request the setup or upgrade through our [support site](https://support.servicenow.com). For step-by-step instructions, see [Create a case on Now Support for customers](https://support.servicenow.com/kb?sys_kb_id=d67d3e71475d7a90f64de825126d4326&id=kb_article_view).
+
+**Parent Topic:**[ServiceNow CPQ integration with Salesforce B2B Commerce](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/logik_io_integration_with_salesforce_b2b_commerce.md)
 

@@ -1,6 +1,6 @@
 ---
 title: Create prompt assets
-description: Create AI assets to track and manage the life cycles of your prompts.
+description: Create AI assets in Super Intelligence Control Tower to track and manage the life cycles of your prompts.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/create-prompt-assets.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Now Assist, generative AI]
-breadcrumb: [Creating AI assets, Using Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Creating AI assets, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Create prompt assets
 
-Create AI assets to track and manage the life cycles of your prompts.
+Create AI assets in Super Intelligence Control Tower to track and manage the life cycles of your prompts.
 
 ## Before you begin
 
@@ -27,7 +27,7 @@ A prompt is the instructive input that you provide to AI models to elicit specif
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From Control Tower, open the AI assets view.
 

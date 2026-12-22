@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [remote tasks, remote task definition, incident fulfillment, bidirectional workflow]
 breadcrumb: [Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Remote tasks

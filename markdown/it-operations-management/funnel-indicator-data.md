@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Create a funnel visualization, Data visualization in ITOM, AIOps Dashboards in SOW for ITOM, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Indicator data options for funnel visualizations
@@ -132,7 +134,7 @@ Field
 
 Source field from the data set for the selected metric.**Note:** The data appears in a format that matches the field type. For example, an integer field like **Priority** is shown as a number. A duration field like **Business duration** from the \[Incident\] table is displayed in days, hours, and minutes.
 
-If function fields were created in Report Designer for the table, they are available in the drop-down list. For more information, see .
+If function fields were created in Report Designer for the table, they are available in the drop-down list. For more information, see [Report on function fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/function-fields-reporting.md).
 
 </td></tr><tr><td>
 
@@ -140,7 +142,7 @@ Format values
 
 </td><td>
 
-Formatting style for displaying metric values. Select to open the Formatting values dialog.For more information, see .
+Formatting style for displaying metric values. Select to open the Formatting values dialog.For more information, see [Value formatting in reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/value-formatting-reports.md).
 
 </td></tr><tr><td colspan="2">
 

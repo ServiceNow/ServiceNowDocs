@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Discovery, Admin, Workspace]
 breadcrumb: [Visibility to TLS certificates, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Run Certificate Discovery via port scans in Discovery Admin Workspace

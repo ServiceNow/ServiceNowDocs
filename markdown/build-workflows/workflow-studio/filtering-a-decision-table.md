@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Decision tables, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Filter conditions in a decision table

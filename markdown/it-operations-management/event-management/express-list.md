@@ -7,9 +7,11 @@ release: brazil
 product: Event Management
 classification: event-management
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-25"
 reading_time_minutes: 4
 breadcrumb: [Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Express List in the Service Operations Workspace for ITOM
@@ -71,6 +73,8 @@ Each tile displays the following alert information:
 -   Configuration items
 -   Duration
 -   Metric name
+
+For an alert that has related alerts, such as an Azure Issue or a Datadog Case, the **Related Records** tab on the preview panel lists the related alerts.
 
 ## Viewing alerts: Essential and Extended modes
 

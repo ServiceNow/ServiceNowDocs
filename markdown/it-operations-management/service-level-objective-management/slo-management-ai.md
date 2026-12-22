@@ -11,6 +11,8 @@ last_updated: "2026-07-07"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Service Level Objective Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AI in SLO Management
@@ -42,6 +44,8 @@ SLO generation with the SLO creator agent
 </td><td>
 
 Analyzes CI data and automatically generates baseline SLOs for eligible configuration items \(CIs\). You can review, update, and manage the generated SLOs and adjust the agent settings.
+
+ **Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
 
 </td><td>
 

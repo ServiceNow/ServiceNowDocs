@@ -8,6 +8,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 11
 breadcrumb: [Configure, Email client, Notifications, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create an email client template
@@ -187,15 +193,15 @@ Enter a comma-separated list of either field names that contain user email addre
 </td></tr></tbody>
 </table>6.  On the **Sender Configuration** tab, select the **From Generation Type** method to determine how the sender \(From address\) in the email client message is generated.
 
-<table id="choicetable_f3x_twt_pfc"><thead><tr><th align="left" id="d40278e501">
+<table id="choicetable_f3x_twt_pfc"><thead><tr><th align="left" id="d40539e503">
 
 Type
 
-</th><th align="left" id="d40278e504">
+</th><th align="left" id="d40539e506">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d40278e510">
+</th></tr></thead><tbody><tr><td id="d40539e512">
 
 **None**
 
@@ -203,7 +209,7 @@ Description
 
 The From address isn’t generated in the email client message.
 
-</td></tr><tr><td id="d40278e519">
+</td></tr><tr><td id="d40539e521">
 
 **SMTP Email Account**
 
@@ -211,7 +217,7 @@ The From address isn’t generated in the email client message.
 
 Use the From address of the SMTP email account for the instance as the sender.
 
-</td></tr><tr><td id="d40278e528">
+</td></tr><tr><td id="d40539e530">
 
 **Select From List**
 
@@ -219,7 +225,7 @@ Use the From address of the SMTP email account for the instance as the sender.
 
 Choose from a list of allowable From addresses defined in the Email Client From Address \[sys\_email\_client\_from\_address\] table.
 
-</td></tr><tr><td id="d40278e537">
+</td></tr><tr><td id="d40539e539">
 
 **Script**
 
@@ -242,7 +248,7 @@ Run a GlideRecord query on the Email Client From Address \[sys\_email\_client\_f
 })(fromAddressQuery, targetRecord);
 ```
 
-</td></tr><tr><td id="d40278e551">
+</td></tr><tr><td id="d40539e553">
 
 **Text**
 
@@ -250,7 +256,7 @@ Run a GlideRecord query on the Email Client From Address \[sys\_email\_client\_f
 
 Enter the email From address to be used in the client.
 
-</td></tr><tr><td id="d40278e560">
+</td></tr><tr><td id="d40539e562">
 
 **User Email Addresses**
 

@@ -11,6 +11,8 @@ last_updated: "2026-10-04"
 reading_time_minutes: 4
 keywords: [standalone renewal request, record producer, contract renewal]
 breadcrumb: [Standalone contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit a standalone renewal request
@@ -25,15 +27,15 @@ Role required: sn\_cm\_core.contract\_user or sn\_cm\_core.contract\_fulfiller
 
 1.  Navigate to the contract request form.
 
-<table><thead><tr><th align="left" id="d95930e77">
+<table><thead><tr><th align="left" id="d97541e79">
 
 Entry point
 
-</th><th align="left" id="d95930e80">
+</th><th align="left" id="d97541e82">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d95930e86">
+</th></tr></thead><tbody><tr><td id="d97541e88">
 
 **Employee Center \(sn\_cm\_core.contract\_user\)**
 
@@ -44,7 +46,7 @@ Navigation
 3.  Select **Contract Amendment and Renewal request**.
 
 
-</td></tr><tr><td id="d95930e128">
+</td></tr><tr><td id="d97541e130">
 
 **Contract Workspace \(sn\_cm\_core.contract\_fulfiller\)**
 
@@ -59,15 +61,15 @@ Navigation
 
 3.  Enter the contract details.
 
-<table><thead><tr><th align="left" id="d95930e170">
+<table><thead><tr><th align="left" id="d97541e172">
 
 Option
 
-</th><th align="left" id="d95930e173">
+</th><th align="left" id="d97541e175">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d95930e179">
+</th></tr></thead><tbody><tr><td id="d97541e181">
 
 **Select an existing contract**
 
@@ -85,7 +87,7 @@ Steps
 3.  Select **Select** to choose the contract.
 
 
-</td></tr><tr><td id="d95930e223">
+</td></tr><tr><td id="d97541e225">
 
 **Enter contract details manually**
 
@@ -107,15 +109,15 @@ Steps
 
     -   For own paper renewals: Adding documents is optional. Attached documents are classified as supporting documents.
     -   For third-party paper renewals: Attaching at least one contract document is required. Attaching a supporting document is optional. You must classify each attached document.
-<table id="choicetable_eks_mwq_qkc"><thead><tr><th align="left" id="d95930e303">
+<table id="choicetable_eks_mwq_qkc"><thead><tr><th align="left" id="d97541e305">
 
 Method
 
-</th><th align="left" id="d95930e306">
+</th><th align="left" id="d97541e308">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d95930e312">
+</th></tr></thead><tbody><tr><td id="d97541e314">
 
 **Choose a file**
 
@@ -125,7 +127,7 @@ Actions
 2.  Select the files to attach and select **Open**.
 
 
-</td></tr><tr><td id="d95930e336">
+</td></tr><tr><td id="d97541e338">
 
 **Drag and drop**
 

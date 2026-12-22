@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using the Capacity Console, Capacity, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View data in capacity console
@@ -32,6 +34,8 @@ When you open the Capacity Console, the calendar appears to present the capacity
 
 1.  Navigate to **All** &gt; **CRM Workspace** &gt; **Capacity console**.
 
+    Alternatively, navigate to **All** &gt; **Field Service** &gt; **Capacity Management** &gt; **Capacity Console**.
+
 2.  In the **Territory** filter, select the territories.
 
 3.  In the **Demand Channel** filter, select the demand channels.
@@ -40,17 +44,17 @@ When you open the Capacity Console, the calendar appears to present the capacity
 
     The data view can be grouped either by territory or demand channel, enabling the capacity planner to switch perspectives easily. For example, grouping by territory shows capacity for each territory, broken down by demand channels, while grouping by demand channel shows data for each channel and its territories.
 
-5.  Use the unit filter to choose between **Hours** for hour-based capacity assignments \(for example, agent schedules and hour-type definitions\) or **Tasks** for task-based capacity assignments, focusing on task distribution.
+5.  Use the unit filter to choose between **Hours** for hour-based capacity assignments \(for example, hour-type definitions\) or **Tasks** for task-based capacity assignments, focusing on task distribution.
 
-    **Note:** When unit is set to **Hours**, you can view Hour and Agent schedule capacity definitions based assignments only. Task-based capacity assignments aren't available when **Hours** is selected. When unit is set to **Tasks**, only task-based capacity assignments are displayed.
+    **Note:** When unit is set to **Hours**, you can view assignments based on **Hour** capacity definitions only. Task-based capacity assignments aren't available when **Hours** is selected. When unit is set to **Tasks**, only task-based capacity assignments are displayed.
 
 6.  Use the advanced filter to view data specific to territories and demand channels based on performance.
 
     Choose either of the following.
 
     -   Under Utilized \(Orange\): Displays days and demand channels with significant underutilization, enabling users to make targeted decisions. Less than 25% of capacity is used.
-    -   Optimally Utilized \(Green\): Highlights areas with optimal usage, helping users maintain efficiency. Optimal utilization falls between 25% and 75%.
-    -   Over utilized \(Blue\): Identifies days and channels where capacity is exceeded, aiding in resource reallocation. More than 75% of capacity is over used.
+    -   Optimally Utilized \(Green\): Highlights areas with optimal usage, helping users maintain efficiency. Optimal utilization is 25% or more and less than 75% of capacity booked.
+    -   Over utilized \(Blue\): Identifies days and channels where 75% or more of capacity is booked, helping you reallocate resources.
     -   Not Defined \(Blank\): No capacity is defined for the selected criteria.
 7.  Select **Save filters**.
 
@@ -74,7 +78,7 @@ The capacity data appears in the calendar based on the applied filters.
 
 [View territory and demand channel summary in the contextual side panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-manager-workforce/view-territory-summary-in-capacity-console.md)
 
-[Update capacity value and reservation for a territory in capacity console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-manager-workforce/update-reservation-rule-in-capacity-console.md)
+[Update capacity and reservation for a territory in capacity console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-manager-workforce/update-reservation-rule-in-capacity-console.md)
 
 [Activate Field Service Advanced Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/capacity-console-plugin.md)
 

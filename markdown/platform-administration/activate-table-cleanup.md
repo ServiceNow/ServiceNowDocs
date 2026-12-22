@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Deleting older or unwanted records in Core UI, Manage data growth in Core UI, Data Management, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a table cleanup rule in Core UI
@@ -22,15 +24,15 @@ Role required: admin
 
 1.  Access the new Auto Flush form in one of the following ways.
 
-<table id="choicetable_bxv_hjk_1bc"><thead><tr><th align="left" id="d73222e54">
+<table id="choicetable_bxv_hjk_1bc"><thead><tr><th align="left" id="d74234e56">
 
 Option
 
-</th><th align="left" id="d73222e57">
+</th><th align="left" id="d74234e59">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d73222e63">
+</th></tr></thead><tbody><tr><td id="d74234e65">
 
 **Using the Data Management Console**
 
@@ -40,7 +42,7 @@ Steps
 2.  On the Overview tab, select **New cleanup rule**.
 
 
-</td></tr><tr><td id="d73222e98">
+</td></tr><tr><td id="d74234e100">
 
 **Using a data management policy**
 

@@ -9,6 +9,7 @@ last_updated: "2026-11-03"
 reading_time_minutes: 4
 keywords: [vibe coding, AI-assisted development, Developer Sandboxes, Personal Developer Instance, PDI, Build Agent, development environment, AI tools, non-production instance, isolated environment, parallel development, version control, Git workflows, metadata copy, ServiceNow SDK, VS Code]
 breadcrumb: [Develop, Agentic development guide, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: Development Environment
 ---
 
 # Agentic development in ServiceNow AI Platform environments

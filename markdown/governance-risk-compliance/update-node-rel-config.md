@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configure the Main node configurations, Configure, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure the Node relationship configurations
@@ -104,15 +106,15 @@ Role required: sn\_oper\_res.admin
 
     All the relationship options are explained in this step.
 
-<table id="choicetable_vzr_ppt_1gc"><thead><tr><th align="left" id="d126116e337">
+<table id="choicetable_vzr_ppt_1gc"><thead><tr><th align="left" id="d127750e339">
 
 Step
 
-</th><th align="left" id="d126116e340">
+</th><th align="left" id="d127750e342">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d126116e346">
+</th></tr></thead><tbody><tr><td id="d127750e348">
 
 **One-to-one**
 
@@ -124,7 +126,7 @@ This is valid for One-to-one and One-to-many types.
 
 \[Omitted image "node-rel-target.png"\] Alt text: Target.
 
-</td></tr><tr><td id="d126116e375">
+</td></tr><tr><td id="d127750e377">
 
 **One-to-many**
 
@@ -134,7 +136,7 @@ If the Relationship table is an m2m table, select **Sys ID** in the **Target ref
 
 \[Omitted image "one-to-many.png"\] Alt text: One-to-many.For One-to-many, the relationship shows the list of tables that has source table as a reference field.
 
-</td></tr><tr><td id="d126116e404">
+</td></tr><tr><td id="d127750e406">
 
 **Many-to-many**
 
@@ -142,7 +144,7 @@ If the Relationship table is an m2m table, select **Sys ID** in the **Target ref
 
 For Many-to-many, the **Relationship** field shows the list of m2m tables in which the source table is referred. Notice that for Many-to-many, you have to select the field from the drop-down that you want as output. For example, \[cmdb\_rel\_ci\] table has **Parent** \(cmdb\_ci\) and **Child** \(cmdb\_ci\) fields. If you want to find the child service, you can select **Child**.\[Omitted image "many-to-many.png"\] Alt text: Many-to-many.
 
-</td></tr><tr><td id="d126116e433">
+</td></tr><tr><td id="d127750e435">
 
 **Scripted**
 

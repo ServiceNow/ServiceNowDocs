@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Explore Workplace Reservation, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Make a reservation
@@ -30,7 +32,7 @@ The 'Make a reservation' form enables you to do the following:
 
 -   View workplace items such as meeting rooms and desks for your location or for a different location.
 -   View the availability of a meeting room or desk before making a reservation request.
--   Use workplace floor maps to find and reserve a space within Workplace Core. To view the maps in the Location directory and within Workplace Reservation Management, use Mappedin and Indoor Mapping. For more information on how to use floor maps, see [Workplace Space Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/wsm-mappedin-admin.md).
+-   Use workplace floor maps to find and reserve a space within Workplace Core. To view the maps in the Location directory and within Workplace Reservation Management, use Indoor Mapping. For more information on how to use floor maps, see [Workplace Space Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/wsm-mappedin-admin.md).
 -   Check for any standard services that are available with workplace items, such as whiteboards, seating capacity, and projector.
 -   Reserve a workplace item for yourself or on behalf of someone else.
 -   Reserve multiple buildings for a single reservation. For more information, see [Create multi-building reservations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-reservation-management/create-multi-building-reservation.md).

@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Use Remediation Effort records, Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a remediation effort in the Security Exposure Management Workspace

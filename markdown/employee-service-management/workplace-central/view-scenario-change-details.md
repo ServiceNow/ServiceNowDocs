@@ -8,8 +8,10 @@ product: Workplace Central
 classification: workplace-central
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [Working with Space Optimization, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View scenario change details
@@ -42,15 +44,15 @@ View details of every change made in the scenario. You can view details such as 
 
 3.  Open the scenario that you want to view by using any of the following paths.
 
-<table id="choicetable_vtv_5nj_3vb"><thead><tr><th align="left" id="d786691e144">
+<table id="choicetable_vtv_5nj_3vb"><thead><tr><th align="left" id="d804772e146">
 
 Path
 
-</th><th align="left" id="d786691e147">
+</th><th align="left" id="d804772e149">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d786691e153">
+</th></tr></thead><tbody><tr><td id="d804772e155">
 
 **From the Scenarios list section**
 
@@ -64,7 +66,7 @@ A list of all the scenarios created in the application is displayed.
 
 You can use the search and filter options on the list.
 
-</td></tr><tr><td id="d786691e178">
+</td></tr><tr><td id="d804772e180">
 
 **From the Buildings list section**
 

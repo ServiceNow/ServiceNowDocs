@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [email-based AI case intake, automatic case creation, inbound email]
 breadcrumb: [Explore, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Automatic AI case and inquiry creation from inbound email

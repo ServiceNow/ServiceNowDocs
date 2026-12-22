@@ -5,11 +5,14 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/exploring-build-agent.html
 release: brazil
 topic_type: concept
-last_updated: "2026-10-20"
-reading_time_minutes: 10
-keywords: [AI agent, application development, natural language, full-stack applications, conversational interface, autonomous AI, code generation, ServiceNow Otto, AI Agents, generative AI, agentic AI]
+last_updated: "2026-12-02"
+reading_time_minutes: 11
+keywords: [AI agent, application development, natural language, full-stack applications, conversational interface, chat interface, autonomous AI, code generation, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 audience: developer
 breadcrumb: [Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+category: concept
 ---
 
 # Exploring Build Agent
@@ -26,9 +29,9 @@ Build Agent is an AI tool designed for developers within ServiceNow Studio and t
 
 If you currently build applications in App Engine Studio \(AES\), you can migrate to Build Agent when your development needs grow beyond what AES supports. For example, when you need custom scripting, global scope applications, or the ability to modify base system applications. Existing app artifacts like tables, flows, workspaces, and ACLs are already accessible in ServiceNow Studio, so migration is primarily a workflow adjustment rather than a conversion process. For more information, see [Migrating to Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/app-engine-studio/aes-migrating-to-build-agent.md).
 
-## Conversational interface
+## Chat interface
 
-Using the chat panel within ServiceNow Studio or the ServiceNow IDE, you can interact with Build Agent through an easy-to-use multi-turn conversation interface. You can also ask it general questions about developing on the ServiceNow AI Platform.
+Using the chat panel within ServiceNow Studio or the ServiceNow IDE, you can interact with Build Agent through an easy-to-use multi-turn chat interface. You can also ask it general questions about developing on the ServiceNow AI Platform.
 
 All you have to do is describe an application in natural language, and the agent can then automatically create it. Build Agent generates the necessary code, organizes files clearly, and manages both the core logic and user interface components of the application.
 
@@ -126,8 +129,16 @@ To learn more about prompting, see this Community article on [The fastest way to
 
 -   **[Build Agent use cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/additional-build-agent-use-cases.md)**  
 Use Build Agent for a wide range of development scenarios beyond application creation, including app analysis, modernization, documentation, governance, and learning assistance.
+-   **[Read-only mode in Build Agent and Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-read-only-mode.md)**  
+Assign the read-only role to users who should use Build Agent and Autonomous Engineer to investigate, analyze, and plan without making changes.
 -   **[Autonomous Engineer in Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-autonomous-engineer.md)**  
 Autonomous Engineer is an agentic worker that augments product development capacity across the SDLC. It intakes requirements, applies platform best practices through agent packs, and generates an implementation plan before building work items in parallel through Build Agent.
+-   **[Build Agent and Autonomous Engineer modes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-mode-comparison.md)**  
+Compare how you work, plan, build, test, and receive output in Build Agent and Autonomous Engineer.
+-   **[Rules and skills apply best practices consistently in Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-about-rules-skills.md)**  
+Use rules and skills to make Build Agent follow your standards and repeat your processes the same way every time. Rules set the standard. Skills set the process.
+-   **[Accessibility skill in Build Agent and Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-accessibility-skill.md)**  
+Build Agent and Autonomous Engineer support an accessibility skill that directs them to apply accessibility practices when they create or change user interface code. The accessibility skill is enabled by default.
 -   **[Build Agent workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/build-agent-workflow.md)**  
 The Build Agent workflow automates building applications, testing, and deploying update sets on the ServiceNow AI Platform. Build Agent streamlines development by handling code compilation, quality checks, and deployment steps without manual intervention.
 -   **[Build Agent and Autonomous Engineer chat panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-chat-panel.md)**  
@@ -141,7 +152,7 @@ Use these guidelines to get the most out of Build Agent in your development work
 -   **[Build Agent tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/build-agent-tools.md)**  
 Build Agent tools support application development tasks such as semantic search, schema inspection, code search, planning, UI validation, database querying, app navigation, and script execution. Each tool extends what Build Agent can do during a build session.
 -   **[Playbook authoring with Build Agent and Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-playbooks.md)**  
-Use Build Agent and Autonomous Engineer to author and manage Playbook Designer artifacts through a conversation. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
+Use Build Agent and Autonomous Engineer to author and manage Playbook Designer artifacts through a chat. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
 -   **[MCP connections and Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/accelerate-design-to-development-with-figma-mcp-server.md)**  
 MCP connections enable Build Agent to access external tools and resources through standardized communication. Use these connections to integrate third-party applications like Figma for accelerated design-to-development workflows.
 -   **[Build Agent governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/build-agent-governance.md)**  

@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Service Graph Connector for Microsoft Defender for IoT \(Azure\), Integrate, Operational Technology Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Accessing the connection details of the Service Graph Connector for Microsoft Defender for IoT \(Azure\)

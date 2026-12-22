@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Setup, Agent Chat, live agents]
 breadcrumb: [Configure, Agent Chat, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Setting up Agent Chat
@@ -79,7 +82,7 @@ Agent names and avatars
 
 </td><td>
 
-Slide the toggle switch to show or hide agent names and avatars in the Agent Chat client. This setting applies when a live agent enters, transfers, or exits a chat. Agents set their names and pictures in their Live Feed profiles.
+Slide the toggle switch to activate or deactivate the display of the agent names and avatars in the Agent Chat client. The names and avatars display when a live agent enters, transfers, or exits a chat. Agents set their names and pictures in their Live Feed profiles.
 
  -   If activated, the **Agent name in header** is automatically activated and displays the agent name at the top of the chat client.
 -   If deactivated, agent identities remain anonymous. No names or avatars are displayed in the chat window.
@@ -203,7 +206,7 @@ Conversation History
 
 Select **View all** to display the Conversation History screen.
 
- Set the maximum number of past conversation to display in the conversation window. Apply filters by channel type, assignment group, and more so agents see only the most relevant conversations.
+ Set the maximum number of past conversations to display in the conversation window. Apply filters such as channel type and assignment group to show agents only the most relevant conversations.
 
  For details on configuring the Conversation History options, see [Setting up conversation history](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/agent-chat/ac-configure-conversation-history.md).
 

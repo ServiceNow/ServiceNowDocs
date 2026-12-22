@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Explore entities, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Entity filters
@@ -23,7 +25,7 @@ The **Entity filter** tab under the Entity type provides the following ways to d
 -   Build your own conditions.
 -   Select from predefined queries using the Configuration Management Database \(CMDB\) Query Builder.
 
-The **Entity filters** tab displays several fields that determine how entities are generated and assigned. See [Entity filter fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/entity-filter-fields.md) for field descriptions.
+The **Entity filters** tab displays several fields that determine how entities are generated and assigned. See [Entity filter form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/entity-filter-fields.md) for field descriptions.
 
 Use the Entity class field in the entity filters under the entity type to assign an entity class to an entity filter. When you use an entity filter to create an entity, an entity class gets assigned to it automatically.
 
@@ -35,12 +37,10 @@ To derive ownership from source data, configure the entity filter to use a sourc
 
 If multiple filters are marked as preferred, creation order determines precedence.
 
--   **[Entity filter fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/entity-filter-fields.md)**  
-Descriptions of the fields displayed in the Entity filters related list under Entity type.
 -   **[Create an entity filter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-new-entity-filter-ws.md)**  
 Create an entity filter under an entity type in the workspace view. Entities in entity type are created based on the conditions set in the Entity Filter. The entity filter defines the table from which data is pulled into each entity type for display.
 -   **[Create an entity filter in the Core UI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-entity-filter-in-classic-user-interface.md)**  
-Create an entity filter under an entity type in the classic user interface. The entity filter defines the table from which data is pulled into each entity type for display. If the entities belong to an application, the users who have access to the entity class that is associated with the entity can only view those entities.
+Create an entity filter under an entity type in the Core UI. The entity filter defines the table from which data is pulled into each entity type for display. If the entities belong to an application, the users who have access to the entity class that is associated with the entity can only view those entities.
 -   **[Configure automatic updates for entity owner and class](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/configure-automatic-updates-for-entity-owner-and-entity-class.md)**  
 Configure an entity filter to automatically update entity owner and class when source data changes or an entity moves between filters.
 -   **[Entity owner and class derivation behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/entity-owner-and-class-derivation-behavior.md)**  

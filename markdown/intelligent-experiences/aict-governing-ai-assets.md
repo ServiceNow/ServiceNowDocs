@@ -9,6 +9,8 @@ last_updated: "2026-10-28"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Governing AI assets
@@ -90,5 +92,5 @@ Control Tower supports the following types of policies:
 -   Arc policies: Control what ServiceNow Arc can do on your users' devices, including which actions wait for a person's approval.
 
 
-For more information about managing policies and reviewing enforcement activity, see [Controlling AI asset usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-landing.md).
+For more information about managing policies and reviewing enforcement activity, see [Controlling AI asset usage via policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-landing.md).
 

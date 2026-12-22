@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [SAFe Board — Team level, Essential SAFe, Scaled Agile Framework \(SAFe\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage your team backlog
@@ -95,7 +99,7 @@ Perform sprint planning by evaluating stories in the backlog, selecting stories 
 
 ### Before you begin
 
-Role required: scrum\_master
+Role required: safe\_scrum\_master, safe\_art\_user, or safe\_admin
 
 The tab displays only the sprints of the current program increment.
 

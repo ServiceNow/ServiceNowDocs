@@ -1,5 +1,5 @@
 ---
-title: Restrict access to custom journal entries \[Updated in Security Center 1.3 and removed in 2.0\]
+title: Restrict access to custom journal entries
 description: Use the glide.live\_feed.custom\_journal.acl\_check\_enabled property to respect ACL's on custom journal fields.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-secure-custom-journal-entries.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Restrict access to custom journal entries \[Updated in Security Center 1.3 and removed in 2.0\]
+# Restrict access to custom journal entries
 
 Use the **glide.live\_feed.custom\_journal.acl\_check\_enabled** property to respect ACL's on custom journal fields.
 

@@ -214,7 +214,7 @@ Install patches and platform updates as soon as possible to help maintain the se
 
  Security fixes are routinely released for the ServiceNow AI Platform through the patches and hot fixes that accompany product feature updates. Upgrading when new patches and hot fixes are available helps reduce the risk of potential vulnerabilities.
 
- You can find information about ServiceNow AI Platform releases, patches, and hot fixes in the Release Notes section of the product documentation. For more information, see [Phase 1 -](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/upgrades-phase-1.md).
+ You can find information about ServiceNow AI Platform releases, patches, and hot fixes in the Release Notes section of the product documentation. For more information, see .
 
 </td></tr><tr><td>
 

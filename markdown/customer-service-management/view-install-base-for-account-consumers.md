@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/view-install-base-for-account-consumers.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 breadcrumb: [Using customer data models for B2B2C, Customer management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View install base information as an account consumer
@@ -34,6 +36,6 @@ View the list of install base items information from the Customer Service Portal
 
 3.  Select an install base to view its details.
 
-    **Note:** The default view is the form view. If you switch to the list view, the **Account** and **Consumer** fields aren’t displayed. See [Configure the Install Base items and Sold Products lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/config-b2b2c-data-model-case-list.md) for details.
+    **Note:** The default view is the form view. If you switch to the list view, the **Account** and **Consumer** fields aren’t displayed. See [Configure the Install Base items and Sold Products lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/config-b2b2c-data-model-lists.md) for details.
 
 

@@ -8,8 +8,18 @@ product: Employee Travel Safety
 classification: employee-travel-safety
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 9
+reading_time_minutes: 10
 breadcrumb: [Employee Travel Safety, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Employee Travel Safety

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Define the new Risk Score Calculator Rules, Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Risk Score Calculator for Additional Related Tables
@@ -42,7 +46,7 @@ Role required: sn\_si.admin.
 
 7.  Navigate to **All** &gt; **System Definition** &gt; **Business Rules**.
 
-    You can use the following two business rules as reference to create your own business rules:
+    You can use the following two business rules as a reference to create your own business rules:
 
     -   Add Security Incidents \(SIs\) to Score Calculator Queue
     -   Add Relation to Score Calculator Queue \(This is applicable for m2m tables\)

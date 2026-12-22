@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [work on a fraud case, card fraud case, investigate fraud cases, resolve fraud cases, fraud case playbook, initiate fraud case, fraud investigation stage, case disposition, fraud write-off, manager approval for fraud, verify fraud transactions, collect fraud documents, sn\_bom\_fraud.agent]
-breadcrumb: [Use, Intelligent Servicing for Fraud, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Work on fraud cases, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a fraud case for card fraud

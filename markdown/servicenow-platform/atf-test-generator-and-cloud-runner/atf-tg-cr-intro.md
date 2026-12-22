@@ -18,7 +18,7 @@ ATF Test Generator and Cloud Runner is a tool that enables you to leverage Servi
 
 The test generator intelligently creates tests by analyzing instance behavior and workflows. The ATF Test Generator integrates with the existing ATF framework providing you with a seamless user experience. You also have the option to execute these tests using ServiceNow’s Cloud Runner which runs ATF tests on a headless browser hosted by ServiceNow.
 
-**Note:** Check that your instance is using an ADCv2 load balancer. For more information, see the [ADCv2 Migration knowledge article](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0952875). If your instance is not using the ADCv2 load balancer, contact Now Support. Notice that mTLS is activated automatically and causes a rolling restart of the application nodes. See [KB1639216](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1639216) for more information.
+**Note:** Starting with Cloud Runner 3.3, ATF Test Generator and Cloud Runner uses JSON Web Token \(JWT\) authentication. JWT authentication doesn't require the Mutual Auth plugin or cause a rolling restart of the application nodes. Earlier Cloud Runner versions continue to use mutual TLS \(mTLS\) authentication.
 
 ## Get started
 

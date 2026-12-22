@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-11"
 reading_time_minutes: 1
 breadcrumb: [Grants Management, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure PaCE Eligibility Framework Engine for use with Grants Management

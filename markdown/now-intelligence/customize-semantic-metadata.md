@@ -1,14 +1,20 @@
 ---
 title: Customizing semantic metadata
-description: Semantic metadata — descriptions, labels, and usage instructions — control how Query Generation interprets natural language questions. Customize these metadata to improve accuracy for your organization's terminology and data.
+description: Semantic metadata — descriptions, labels, and usage instructions — control how Query Generation interprets natural language questions. Customize these metadata to improve accuracy for your organization's terminology and data.Create custom entity descriptions in the Semantic Table Configuration table so that customizations can be transferred between instances via update sets.Create custom column descriptions and usage instructions in the Semantic Column Configuration table so that customizations can be transferred between instances via update sets.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/now-intelligence/customize-semantic-metadata.html
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 5
-keywords: [semantic metadata, semantic descriptions, semantic labels, usage instructions, entities, dimensions, query generation, update sets]
+reading_time_minutes: 10
+keywords: [semantic metadata, semantic descriptions, semantic labels, usage instructions, entities, dimensions, query generation, update sets, semantic layer, entity descriptions, table descriptions, query generation, Semantic Table Configuration, update sets, semantic layer, column descriptions, usage instructions, query generation, dimensions, Semantic Column Configuration, update sets]
 breadcrumb: [Tuning the semantic layer, Configure, Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Customizing semantic metadata
@@ -76,7 +82,7 @@ Usage instructions teach the LLM how to query a field dynamically, allowing the 
 
 ## Semantic description
 
-For an Incident entity, instead of using just "Incident table", use a description like "IT incidents, outages, service disruptions, and IT support tickets" to include terminology your users actually say.
+For an Incident entity, instead of using just "Incident table", use a description. For example, use "IT incidents, outages, service disruptions, and IT support tickets" to include terminology your users actually say.
 
 ## Data conventions in usage instructions
 
@@ -118,15 +124,147 @@ These usage instructions are for a free-text Approximate Location field with hie
     -   User: "Show me things in North Carolina" → Query: location CONTAINS "North Carolina" OR location CONTAINS "NC"
     -   User: "Show me everything in Europe" → Decomposition: Europe &gt; \[UK, Spain, France, Germany...\] → Query: location CONTAINS "UK" OR location CONTAINS "United Kingdom" OR location CONTAINS "Spain" OR location CONTAINS "France"...
 
--   **[Customize entity descriptions for the semantic layer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/customize-entity-descriptions.md)**  
-Create custom entity descriptions in the Semantic Table Configuration table so that customizations can be transferred between instances via update sets.
--   **[Customize column descriptions and usage instructions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/customize-column-descriptions.md)**  
-Create custom column descriptions and usage instructions in the Semantic Column Configuration table so that customizations can be transferred between instances via update sets.
-
 **Parent Topic:**[Tuning the semantic layer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/semantic-layer-tuning-overview.md)
 
 **Related topics**  
 
 
 [Roles, tables, and scheduled jobs included with Query Generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/tables-sched-jobs-query-gen.md)
+
+## Customize entity descriptions for the semantic layer
+
+Create custom entity descriptions in the Semantic Table Configuration table so that customizations can be transferred between instances via update sets.
+
+### Before you begin
+
+Role required: sn\_query\_gen.admin or higher
+
+### About this task
+
+The Query Generation semantic layer uses natural-language descriptions to help AI understand what each table represents. By default, descriptions are auto-derived from the Field Label \[sys\_documentation\] table. However, you can override these descriptions with custom descriptions that better explain the business purpose of your tables. When you clear a custom description, the system falls back to the Field Label value.
+
+This procedure uses the Semantic Table Configuration table. Customizations made this way can be transferred between instances via update sets and override descriptions set directly in the Entity table. For simpler, single-instance testing, you can edit the Semantic Description field directly in the Entity \[sn\_query\_gen\_entity\] table instead.
+
+**Note:** Entity labels and entity-level usage instructions can only be set in the Entity \[sn\_query\_gen\_entity\] table. The Semantic Table Configuration table supports entity descriptions only.
+
+### Procedure
+
+1.  Navigate to **Query Generation** &gt; **Semantic Table Configuration**.
+
+2.  Open the record for your table, or create a record if one does not exist.
+
+    If creating a new record, set **Table Name** to your table name and **Enable Semantic Generation** to selected. For more information, see [Add a table to the semantic data layer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/add-table-semantic-layer.md).
+
+3.  In the **Entity Semantic Description** field, enter your custom description.
+
+    Maximum 4,000 characters. Write the description in plain business language that explains what the table represents, who uses it, and its business purpose.
+
+4.  Select **Update**.
+
+    The system automatically syncs the custom description to the entity record in the semantic layer.
+
+
+### Result
+
+The custom entity description is active and will be used by Query Generation when processing queries for this table. Because this customization is stored in the Semantic Table Configuration table, it can be included in an update set and transferred to other instances. For more information, see .
+
+### Entity descriptions
+
+This example shows the difference between auto-generated and custom descriptions:
+
+<table><thead><tr><th>
+
+Table
+
+</th><th>
+
+Auto-generated \(poor\)
+
+</th><th>
+
+Custom \(good\)
+
+</th></tr></thead><tbody><tr><td>
+
+incident
+
+</td><td>
+
+Incident table
+
+</td><td>
+
+IT incidents, outages, service disruptions, and IT support tickets
+
+</td></tr><tr><td>
+
+`alm_ai_digital_asset`
+
+</td><td>
+
+Tracks records for AI digital assets.
+
+</td><td>
+
+Base inventory table for all AI-related digital assets within the AI Control Tower \(AICT\) governance framework. Each record represents an AI artifact — model, prompt, dataset, skill, agent, or tool — tracked for governance, compliance, and lifecycle management. Governance teams, product managers, and AI platform owners use this table for centralized AI inventory oversight, audit readiness, and traceability.
+
+</td></tr></tbody>
+</table>### What to do next
+
+Test your custom description by asking questions about the table in Query Generation and verifying that the correct table is selected.
+
+## Customize column descriptions and usage instructions
+
+Create custom column descriptions and usage instructions in the Semantic Column Configuration table so that customizations can be transferred between instances via update sets.
+
+### Before you begin
+
+Role required: sn\_query\_gen.admin or higher
+
+### About this task
+
+The Query Generation semantic layer uses column descriptions and usage instructions to help AI understand what each field represents and how to query it. You can override the auto-generated descriptions from the `sys_documentation` table and add usage instructions that guide query construction.
+
+This procedure uses the Semantic Column Configuration table. Customizations made this way can be transferred between instances via update sets and override descriptions and usage instructions set directly in the Dimension table. For simpler, single-instance testing, you can edit the Semantic Label and Semantic Usage Instructions fields directly in the Dimension \[sn\_query\_gen\_dimension\] table instead. Such changes might be overridden by changes to the Dimension table included in a plugin upgrade.
+
+Use column configuration when you want to provide custom descriptions. Add usage instructions for query guidance, or deactivate specific columns without removing the entire table from the semantic layer.
+
+### Procedure
+
+1.  Navigate to **Query Generation** &gt; **Semantic Column Configuration**.
+
+2.  Select **New**.
+
+3.  In the Semantic Column Configuration form, fill in the following information.
+
+    |Field|Description|
+    |-----|-----------|
+    |Table Name|The table the column belongs to. Must have an active entity in the semantic layer.|
+    |Column Name|The column to configure. Use the database column name, not the display label.|
+    |Semantic Description|Custom description of what the column represents in business terms. Overrides the auto-generated description from `sys_documentation`. Maximum 2,000 characters.|
+    |Semantic Usage Instructions|Guidance to AI on how to use this column during query generation. Include preferred operators, expected value formats, and filtering behavior. Maximum 2,000 characters.|
+    |Active|Whether the column configuration is applied. When cleared, the column falls back to auto-generated state.|
+
+4.  Select **Submit**.
+
+    The system automatically syncs the configuration to the corresponding dimension record in the semantic layer.
+
+
+### Result
+
+The custom column configuration is active and will be used by Query Generation when processing queries that involve this column. Because this customization is stored in the Semantic Column Configuration table, it can be included in an update set and transferred to other instances. For more information, see .
+
+### Column configurations
+
+The following examples show effective column descriptions and usage instructions:
+
+|Column|Type|Semantic Description|Usage Instructions|
+|------|----|--------------------|------------------|
+|`creation_type`|Choice|Indicates how the dataset was produced. Values: 'Curated' \(hand-selected\), 'Derived' \(transformed from existing datasets\), 'Synthetic' \(artificially generated\).|Leave empty — choice values are auto-populated by the system|
+|`dataset_creation_date`|Date|The date the dataset itself was originally created or compiled, independent of when the asset record was added to the instance.|Use date operators \(&gt;=, &lt;=, BETWEEN\) with YYYY-MM-DD format.|
+|`base_datasets`|Reference|A list of other AI dataset assets this dataset is derived from or built upon, representing dataset lineage.|Reference field. Use IS EMPTY to find original/root datasets. Use IS NOT EMPTY to find derived datasets.|
+
+### What to do next
+
+Test your column configuration by asking questions that involve this field in Query Generation and verifying that the correct filters are generated.
 

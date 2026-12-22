@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/manufacturing/mco-plan-and-exec
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Create a campaign, Recall management, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Plan and execute recall campaign phases and sub-phases using ServiceNow Otto
@@ -17,6 +19,8 @@ Plan and execute recall campaign phases and sub-phases AI agent enables product 
 ## Before you begin
 
 Role required: sn\_rcl\_claim\_mgmt.recall\_manager and sn\_rcl\_claim\_mgmt.recall\_phase\_owner
+
+The Product Recall Phase Planning skill must be active. If the skill is inactive, the Plan and Execute Recall Campaign Phases and Sub-phases AI agent can't run.
 
 ## About this task
 
@@ -30,6 +34,8 @@ The Plan and Execute Recall Campaign Phases AI agent generates and manages recal
 
 3.  Submit a request to create phases for my recall campaign.
 
+    If the Product Recall Phase Planning skill isn't active, the agent displays a message asking you to contact your administrator to activate the skill.
+
     The orchestrator activates the Plan and Execute Recall Campaign Phases and Subphases AI Agent, prompting you to proceed with the creation of the phases and subphases.
 
 4.  The agent prompts you to choose one of the **In progress recall campaigns** for which require phases and subphase planning.
@@ -37,6 +43,10 @@ The Plan and Execute Recall Campaign Phases AI agent generates and manages recal
 5.  The agent reviews the recall campaign, which is selected.
 
     The agent displays existing phases and sub-phases on the recall campaign. It prompts you to confirm whether draft phases should be cancelled and their associated assets included in the new plan.
+
+    **Note:**
+
+    The agent doesn't update an existing phase hierarchy. If you change the phase requirements for a campaign that already has phases, the agent cancels the draft phases and creates a new phase hierarchy. For example, adding a sub-phase to an existing phase triggers this behavior. Impacted assets are removed from the cancelled phases in the background, so they might stay associated with those phases for a short time.
 
     The agent checks if a plan exists. Also, it provides the list on what basis the phases can be organized.
 
@@ -46,7 +56,7 @@ The Plan and Execute Recall Campaign Phases AI agent generates and manages recal
 
 7.  Select a plan from the options to add a subphase level plan.
 
-    You can modify phase plans by adding sub-phases, merging phases, or removing phases. Once you approve the plan, the system creates the phases and sub-phases and assigns eligible impacted assets to the newly created phases.
+    Before you approve the plan, you can modify it by adding sub-phases, merging phases, or removing phases. After you approve the plan, the system creates the phases and sub-phases and assigns eligible impacted assets to the newly created phases.
 
     The recommendation score shows how well the option matches your requirements.
 

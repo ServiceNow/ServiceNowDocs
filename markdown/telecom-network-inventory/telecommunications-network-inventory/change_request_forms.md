@@ -8,7 +8,7 @@ product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 16
+reading_time_minutes: 18
 breadcrumb: [Reference, Telecommunications Network Inventory]
 ---
 
@@ -96,6 +96,14 @@ Add equipment to Rack/cabinet
 </td><td>
 
 Change model to add a new or existing equipment to a rack. To learn more, see [Change request and change task forms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/change_request_forms.md).
+
+</td></tr><tr><td>
+
+Add/Remove Multiple Equipment to Rack Slot Along with Shelf
+
+</td><td>
+
+Change model to add a shelf to a rack and place multiple equipment on it, or to place or remove equipment on a shelf that is already in the rack. A shelf is a horizontal platform or tray mounted inside a server or network rack to hold equipment. To learn more, see [Add or modify multiple equipment in a rack space](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/add-equipment-shelf-rack-slot.md).
 
 </td></tr><tr><td>
 
@@ -422,7 +430,7 @@ This type of request definition enables you to create a cable record. o learn mo
 
 -   **IP Address Allocation**
 
-This type of request definition enables you to instantiate an IP address allocation and assign new services to the IP addresses. To learn more, see IP address allocation form in [Change request and change task forms]().
+This type of request definition enables you to create an IP Address Block, create an IP Network Subnet, or convert the CIDR of an IP Network Subnet to Allocated IP addresses. To learn more, see IP address allocation form in [Change request and change task forms]().
 
 -   **Phone Number Allocation**
 
@@ -575,6 +583,14 @@ Template name of the rack template where you want to add all the slots to.
 
 </td></tr><tr><td>
 
+Rack Slot Sequence
+
+</td><td>
+
+Direction in which the rack units of the new rack or cabinet are numbered in the rack view. Select **Bottom to top** or **Top to bottom**. If you leave the field empty, the rack or cabinet uses the RU numbering direction of its rack model. This field is applicable only for Create Rack/Cabinet.
+
+</td></tr><tr><td>
+
 Stockroom Location
 
 </td><td>
@@ -594,79 +610,37 @@ Name of the asset that is associated with this record.
  To learn more, see [Telecommunications Network Inventory integration with Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/integration-with-hardware-asset-management.md).
 
 </td></tr></tbody>
-</table><table id="table_z1z_g4v_4xb"><thead><tr><th>
+</table>The **Operation Type** field offers the following options: **Create IP Address Block** \(the default\), **Create IP Network Subnet**, and **Convert IP Network Subnet CIDR to Allocated IP**. The fields on the form depend on the operation that you select. An asterisk \(\*\) marks a required field.
 
-Field
+|Field|Description|
+|-----|-----------|
+|Operation Type|Option that creates a top-level IP Address Block. This option is selected by default.|
+|Address Block Name\*|Name of the IP Address Block.|
+|CIDR\*|CIDR of the block. IPv4 prefixes from /1 to /32 and IPv6 prefixes from /1 to /128 are supported.|
+|Managed Network|Managed Network that the block belongs to. The system checks the uniqueness of the CIDR within this Managed Network.|
+|Description|Description of the block.|
+|Life Cycle Stage|Life cycle stage of the block. Default: **Operational**.|
+|Life Cycle Stage Status|Status for the selected life cycle stage. Default: **In Use**.|
 
-</th><th>
+|Field|Description|
+|-----|-----------|
+|Operation Type|Option that creates an IP Network Subnet under a parent IP Address Block or IP Network Subnet.|
+|Parent\*|Parent IP Address Block or IP Network Subnet. The parent must be active.|
+|Subnet name\*|Name of the subnet.|
+|CIDR\*|CIDR of the subnet. It must be within the range of the parent.|
+|Managed Network|Managed Network of the subnet. If the parent has a Managed Network, the field is filled in from the parent and is read-only. Otherwise, you can select a Managed Network.|
+|DNS Domain|Optional. DNS domain of the new IP Network Subnet. The system saves it in the **DNS Domain** field of the subnet record.|
+|Description|Description of the subnet.|
+|Life Cycle Stage|Life cycle stage of the subnet. Default: **Operational**.|
+|Life Cycle Stage Status|Status for the selected life cycle stage. Default: **In Use**.|
+|Create IP Address Record|When selected, the system also creates one IP Address record that uses the subnet CIDR and is related to the subnet by a Contains relationship.|
 
-Description
+|Field|Description|
+|-----|-----------|
+|Operation Type|Option that creates an Allocated IP record for each address in the CIDR of an existing IP Network Subnet.|
+|IP Network Subnet\*|Subnet to convert. The subnet must be active and must not already have Allocated IP addresses.|
 
-</th></tr></thead><tbody><tr><td>
-
-Operation Type
-
-</td><td>
-
-Type of operation. Select one of the following options:-   **Create IP network subnet**: Creates a network subnet with a CIDR value.
-
-**Note:** For the IP network subnet creation, the Create IP Subnetwork flow action is initiated. To learn more, see [Create IP subnetwork function](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/create_ip_subnetwork.md).
-
--   **Convert CIDR to IP addresses**: Converts a single or multiple CIDRs to IP addresses and stores them in an IP address allocation.
-
-**Note:** For the CIDR-to-IP address conversion, the CIDR-to-IP range flow action is initiated. To learn more, see [CIDR to IP range function](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/cidr_to_ip_range.md).
-
-
-</td></tr><tr><td>
-
-Name
-
-</td><td>
-
-Name for this IP allocation.
-
-</td></tr><tr><td>
-
-IP pool
-
-</td><td>
-
-Parent pool of this IP address allocation.
-
-</td></tr><tr><td>
-
-IP network subnet CIDR
-
-</td><td>
-
-CIDR value.
-
-</td></tr><tr><td>
-
-Managed Network
-
-</td><td>
-
-IP address or allocation that you can select and assign a network to.
-
-</td></tr><tr><td>
-
-Owned by configuration item
-
-</td><td>
-
-Configuration item that owns this allocation.
-
-</td></tr><tr><td>
-
-IP network subnet
-
-</td><td>
-
-Network subnet that you searched for and selected to convert its CIDR-to-IP addresses. **Note:** This field is used only for converting the CIDR-to-IP address.
-
-</td></tr></tbody>
-</table><table id="table_rgv_w4f_4xb"><thead><tr><th>
+<table id="table_rgv_w4f_4xb"><thead><tr><th>
 
 Fields
 

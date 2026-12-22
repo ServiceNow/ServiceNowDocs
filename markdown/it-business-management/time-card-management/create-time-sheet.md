@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Time Sheets, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a time sheet
@@ -30,15 +32,15 @@ A user can create only one time sheet per week.
 
 1.  Create the time sheet with one of these options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d217224e82">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d222454e84">
 
 Option
 
-</th><th align="left" id="d217224e85">
+</th><th align="left" id="d222454e87">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d217224e91">
+</th></tr></thead><tbody><tr><td id="d222454e93">
 
 **From the time sheet menu**
 
@@ -46,7 +48,7 @@ Steps
 
 Navigate to **Time Sheets** &gt; **My Time Sheets** &gt; **Current \(This Week\)**.The time sheet form for the current week opens.
 
-</td></tr><tr><td id="d217224e115">
+</td></tr><tr><td id="d222454e117">
 
 **From the time sheet list**
 

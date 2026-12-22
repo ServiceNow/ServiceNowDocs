@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
+keywords: [close a security incident, closure code, security incident Review state, close SIR incident]
 breadcrumb: [Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Close security incidents
@@ -18,7 +23,7 @@ When a security incident has transitioned to the Review state, it’s possible t
 
 ## Before you begin
 
-Role required: sn\_si.write
+Role required: sn\_si.basic
 
 ## About this task
 

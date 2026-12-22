@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [step-up authentication, AI voice agent, caller verification]
-breadcrumb: [ServiceNow AI Platform security release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform security release notes, Product release notes]
 ---
 
 # Authentication release notes
@@ -27,7 +27,7 @@ The ServiceNow® Authentication application supports many authentication mechani
 -   Configure SSL/TLS certificate validation for individual outbound endpoints by creating outbound certificate policies, so you can adjust hostname verification, certificate chain validation, and revocation checking for a specific host without changing the global validation policy for every other endpoint.
 -   Register an external authorization server — such as Microsoft Entra ID or Okta — as a trusted token issuer for the MCP Server, so MCP clients can authenticate using tokens from your enterprise identity provider.
 
-See [Authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/c_Authentication.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -50,7 +50,7 @@ The Brazil Patch 1 release adds step-up authentication for AI voice agents in Au
 
 ### What's new
 
--   **[Step-up authentication for AI voice agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/step-up-authentication.md)**
+-   **Step-up authentication for AI voice agents**
 
     Require a caller who is already authenticated to complete an additional challenge before reaching an AI voice agent that handles a sensitive request, such as a password reset or access to bank account details. Select Okta Verify push notification, SMS verification code, or authenticator app time-based one-time password \(TOTP\) as the step-up factor on the Assistant Designer's Caller verification page.
 
@@ -65,11 +65,11 @@ The Brazil Early Availability release adds security features for Authentication.
 
     Use the policy-based login experience in the Authentication Console to create identifier-first login policies that simplify the login experience by presenting relevant login methods based on user context, such as username or email. To turn on the experience, set the glide.authenticate.policy\_based\_login\_experience.enabled property to true, turn on Enable policy-based login in the Authentication Console, and create at least one active identifier-first login policy.
 
--   **[SAML certificate expiry notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/c_SAML2.0WebBrowserSSOProfile.md)**
+-   **SAML certificate expiry notifications**
 
     Receive banner alerts on the home page when SAML SP signing or encryption keystores are approaching or past their expiry date. The instance displays two separate banners — one for signing certificates and one for encryption certificates — each linking to a dedicated customer action in Security Center.
 
--   **[Email OTP as an authentication factor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/email-otp-authentication.md)**
+-   **Email OTP as an authentication factor**
 
     Use Email OTP as a standalone factor, a primary factor, or a secondary factor in AI voice agent authentication flows. When a caller reaches the voice agent, a one-time passcode is sent to their registered email address. The caller provides the passcode to complete authentication.
 
@@ -77,11 +77,11 @@ The Brazil Early Availability release adds security features for Authentication.
 
     Prompt callers for authentication or identification details at the start of every call, before the voice-only assistant responds to any request, using the Authenticate at the start of the call option on the Assistant Designer's Caller verification page.
 
--   **[Workload Identity Federation for Microsoft Azure and Google Cloud Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/workload-identity-federation.md)**
+-   **Workload Identity Federation for Microsoft Azure and Google Cloud Platform**
 
     Authenticate outbound connections to Microsoft Azure and Google Cloud Platform using federated identity.
 
--   **[Domain-Level Certificate Validation Exclusion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/outbound-certificate-policies.md)**
+-   **Domain-Level Certificate Validation Exclusion**
 
     Configure SSL/TLS certificate validation for individual outbound endpoints by creating outbound certificate policies, so you can adjust hostname verification, certificate chain validation, and revocation checking for a specific host without changing the global validation policy for every other endpoint.
 
@@ -89,11 +89,11 @@ The Brazil Early Availability release adds security features for Authentication.
 
     Issue ID tokens signed with the RSA SHA-256 algorithm \(RS256\) from the OpenID Provider. Use the ID Tokens in OAuth client applications to verify end-user identity.
 
--   **[Restrict Basic Authentication access with the Basic Auth Restriction page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/basic-auth-restriction.md)**
+-   **Restrict Basic Authentication access with the Basic Auth Restriction page**
 
     Use the Basic Auth Restriction page to strengthen instance security by limiting Basic Authentication access to a defined allowlist. Run the tracking period first to identify users currently relying on Basic Auth, then enable enforcement to block Basic Auth requests that don't match the allowlist. The allowlist covers Web Services Access Only \(WSAO\) users, SNC users, OAuth ROPC flow users, users presenting a valid OTP, and users granted the snc\_basic\_auth\_api\_access role.
 
--   **[Authenticate MCP clients with external authorization servers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/mcp-3p-auth-concept.md)**
+-   **Authenticate MCP clients with external authorization servers**
 
     Register an external authorization server as a trusted token issuer for the MCP Server by creating an OIDC Provider Configuration that identifies the provider's issuer URI and metadata endpoint. The MCP Server validates a token from a registered provider locally — confirming the issuer is trusted, the signature is valid, the audience matches, and the token has not expired — without depending on the ServiceNow authorization server. Tokens from issuers that aren't registered and active are rejected.
 

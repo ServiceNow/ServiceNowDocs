@@ -1,6 +1,6 @@
 ---
 title: Configure the Generate closure notes UI action
-description: Add generative AI-specific functionality to the task closure screens by configuring the Generate closure notes UI action that is included with the ServiceNow Otto for Field Service Management \(FSM\) application.
+description: Configure the Generate closure notes UI action to enable agents to generate work order task closure summaries in the ServiceNow Otto for Field Service Management \(FSM\) application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/field-service-management/work-order-management/configure-close-ui-actions.html
 release: brazil
@@ -9,22 +9,26 @@ classification: work-order-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure, Set up work orders and tasks, Configure, Field Service Management]
+breadcrumb: [Configure ServiceNow Otto for Field Service Management \(FSM\), Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the Generate closure notes UI action
 
-Add generative AI-specific functionality to the task closure screens by configuring the Generate closure notes UI action that is included with the ServiceNow Otto for Field Service Management \(FSM\) application.
+Configure the Generate closure notes UI action to enable agents to generate work order task closure summaries in the ServiceNow Otto for Field Service Management \(FSM\) application.
 
 ## Before you begin
 
 Role required: admin
 
+Application scope: ServiceNow Otto for Field Service Management
+
 ## About this task
 
 The Field Service Management application includes Close complete and Close incomplete parameter screens that agents can use to close work order tasks.
 
-The ServiceNow Otto for FSM application includes generative AI-specific functionality that agents can use to generate work order task closure summaries.
+The ServiceNow Otto for FSM application includes AI functionality that agents can use to generate work order task closure summaries. The actions required to generate closure summaries are inactive by default. Activate them to make them available to agents.
 
 ## Procedure
 
@@ -63,5 +67,11 @@ The ServiceNow Otto for FSM application includes generative AI-specific function
 
 ## Result
 
-The Generate closure notes UI action is enabled. Technicians can generate closure notes when closing work order tasks on the Mobile Agent® application. For more information, see [Generate work order task closure summaries in ServiceNow Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/close-wo-wot-mobile.md).
+The Generate closure notes UI action is now active. Agents can generate closure notes when closing work order tasks on the ServiceNow Agent application. Agents must review the AI-generated closure notes for accuracy before submitting.
+
+For more information about generating closure notes, see [Generate work order task closure summaries in ServiceNow Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/close-wo-wot-mobile.md).
+
+## What to do next
+
+If you activate UI actions to generate closure notes using ServiceNow Otto for Field Service Management \(FSM\), the work order task form might display duplicate buttons. You can deactivate the base UI buttons to only display the ServiceNow Otto for Field Service Management \(FSM\) buttons. For more information, see [Deactivate closure buttons on work order tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/deactivate-close-buttons-wots.md).
 

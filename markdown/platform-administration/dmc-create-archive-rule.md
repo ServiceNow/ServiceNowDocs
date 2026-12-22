@@ -8,6 +8,16 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Archiving records in Data Management Console, Manage data growth in Data Management, Data Management, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create an archive rule in Data Management Console
@@ -26,15 +36,15 @@ Because you can define multiple archive rules for a table, verify any existing a
 
 1.  Access the create rule wizard in the Data Management Console in one of the following ways.
 
-<table id="choicetable_snz_r2m_13c"><thead><tr><th align="left" id="d285835e69">
+<table id="choicetable_snz_r2m_13c"><thead><tr><th align="left" id="d293804e71">
 
 Option
 
-</th><th align="left" id="d285835e72">
+</th><th align="left" id="d293804e74">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d285835e78">
+</th></tr></thead><tbody><tr><td id="d293804e80">
 
 **Overview tab**
 
@@ -45,7 +55,7 @@ Steps
 3.  Select **Create rule**.
 
 
-</td></tr><tr><td id="d285835e116">
+</td></tr><tr><td id="d293804e118">
 
 **Rules tab**
 

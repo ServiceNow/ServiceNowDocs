@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage, Gifts and Entertainment Compliance, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Update a submitted gifts and entertainment disclosure request
@@ -28,15 +30,15 @@ Role required: sn\_lg\_ops.legal\_user
 
 3.  On the Standard Ticket page, review and edit the request details, manage attachments, or cancel the request.
 
-<table id="choicetable_pdc_mqj_znb"><thead><tr><th align="left" id="d621397e95">
+<table id="choicetable_pdc_mqj_znb"><thead><tr><th align="left" id="d633815e97">
 
 Action
 
-</th><th align="left" id="d621397e98">
+</th><th align="left" id="d633815e100">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d621397e104">
+</th></tr></thead><tbody><tr><td id="d633815e106">
 
 **Modify the request details**
 
@@ -50,7 +52,7 @@ Steps
 4.  Click **Back** to return to the Standard Ticket page.
 The gifts and entertainment disclosure request is updated with the new information.
 
-</td></tr><tr><td id="d621397e140">
+</td></tr><tr><td id="d633815e142">
 
 **Cancel the request**
 
@@ -68,15 +70,15 @@ Any associated active flows are terminated. Any pending approval record is also 
 
 5.  Manage documents supporting your request.
 
-<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d621397e190">
+<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d633815e192">
 
 Option
 
-</th><th align="left" id="d621397e193">
+</th><th align="left" id="d633815e195">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d621397e199">
+</th></tr></thead><tbody><tr><td id="d633815e201">
 
 **If the Attachments tab is visible**
 
@@ -87,7 +89,7 @@ Steps
 -   To remove an attached file, select the delete icon \(\[Omitted image "delete-icon.png"\] Alt text: Delete icon.\).
 
 
-</td></tr><tr><td id="d621397e238">
+</td></tr><tr><td id="d633815e240">
 
 **If the Documents tab is visible**
 

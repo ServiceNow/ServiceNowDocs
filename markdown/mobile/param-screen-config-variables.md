@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure an input form screen, Input form screen, Mobile screen types, Mobile screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure attributes for input form screen variables
@@ -152,9 +154,15 @@ Enter this attribute name for Scripted variables.**Note:** Enter the attribute n
 
     12. Navigate back to Mobile App Builder by selecting that browser tab.
 
-8.  In Mobile App Builder, select **Save**.
+8.  Configure the script to handle date/time values correctly.
 
-    **Important:** If you performed optional Step 7, you already saved the record in Mobile App Builder so you don't need to save it again.
+    When a user opens an input form screen, date/time values are converted to the device's time zone before they appear.
+
+    To avoid the double conversion, return the UTC value: `new GlideDateTime().getValue();`.
+
+9.  In Mobile App Builder, select **Save**.
+
+    **Important:** If you performed optional Step 5, you already saved the record in Mobile App Builder so you don't need to save it again.
 
 
 ## What to do next

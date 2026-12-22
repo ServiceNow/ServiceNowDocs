@@ -1,6 +1,6 @@
 ---
 title: Example 3: Add specific runtime details inputs to an implementation: Run Additional Actions
-description: Add specific runtime details inputs to an implementation, Run Additional Actions.Add specific run time inputs for each of the selected implementation as applicable.
+description: Add specific runtime details inputs to an implementation, Run Additional Actions.Add specific run time inputs for each of the selected implementations as applicable.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/security-incident-response/example-3-add-specific-runtime-details-inputs.html
 release: brazil
@@ -10,6 +10,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Examples, Unified experience framework, SIR Workspace Orchestration, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Example 3: Add specific runtime details inputs to an implementation: Run Additional Actions
@@ -21,7 +29,7 @@ You can perform **Run Additional Actions** related integration capabilities acti
 1.  On the **Investigation** tab, navigate to the **Entry Points Lists** section displayed on the left side of the page.
 2.  Select the respective entry point and run the integration capability action.
 
-    **Note:** You can also navigate to the **Related Records** tab on the workspace to perform the integrations capabilities action.
+    **Note:** You can also navigate to the **Related Records** tab on the workspace to perform the integration capabilities action.
 
 
 **Parent Topic:**[Unified Experience examples](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/unified-expereince-example.md)
@@ -35,7 +43,7 @@ You can perform **Run Additional Actions** related integration capabilities acti
 
 ## Add specific inputs to an implementation
 
-Add specific run time inputs for each of the selected implementation as applicable.
+Add specific run time inputs for each of the selected implementations as applicable.
 
 ### Before you begin
 
@@ -82,13 +90,13 @@ The available implementations are listed. Select the implementation\(s\), after 
 
     \[Omitted image "additional-actions.png"\] Alt text: Run Additional Actions
 
-9.  Click **Next**.
+9.  Select **Next**.
 
     You will now be moved to the next step to add the run time details.
 
 10. Enter a comment to associate with the action.
 
-11. Click **Submit**.
+11. Select **Submit**.
 
     \[Omitted image "specific-run-time.png"\] Alt text: Submitted records and Activity stream work notes.
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Generate work orders, Configure work plans, Planned Work Management, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Run a scheduled job to execute a planned work schedule
@@ -19,6 +21,8 @@ Planned work schedules are implemented regularly using the **Planned Maintenance
 ## Before you begin
 
 Role required: admin
+
+[Create planned work records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/create-planned-work-records.md)
 
 ## About this task
 
@@ -37,7 +41,7 @@ For example, consider the job is scheduled to run at 12.00 AM on 12 March, 2026.
 
 |Schedule occurrence|Earliest start date|Is work order generated?|
 |-------------------|-------------------|------------------------|
-|Schedule Occurrence 1|8 March, 20206|Yes|
+|Schedule Occurrence 1|8 March, 202062026|Yes|
 |Schedule Occurrence 2|15 March, 2026|No|
 |Schedule Occurrence 3|At 10 PM on 11 March, 2026|Yes|
 
@@ -77,4 +81,8 @@ For example, consider the job is scheduled to run at 12.00 AM on 12 March, 2026.
 ## Result
 
 Work orders for the existing schedule occurrences are generated and the next schedule occurrences are created.
+
+## What to do next
+
+[Generate work orders for schedule occurrences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/create_wo_schedule_occurrence.md)
 

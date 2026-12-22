@@ -23,7 +23,7 @@ This AI agent investigates ThousandEyes tests by analyzing metrics, anomalies, n
 2.  Retrieve the test configuration, metrics, anomalies, and related network events and outages from ThousandEyes.
 3.  Return the findings, including information such as probable causes and recommended next steps.
 
-For more information about configuring this AI agent, see [Configure observability agents for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
+For more information about configuring this AI agent, see [Configure observability tool connections for ITOM AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
 
 <table><thead><tr><th>
 

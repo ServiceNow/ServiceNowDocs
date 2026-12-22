@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Agent Workspace, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Exploring Agent Workspace for HR Case Management
@@ -148,7 +150,7 @@ Displays a graphical representation of the data related to the teams you belong 
 </td></tr></tbody>
 </table>## My team
 
-\[Omitted image "My-teams-tab.png"\] Alt text: My teams tab
+\[Omitted image "image.my-teams-tab"\] Alt text: My teams tab
 
 Information related to the teams your HR agents belong to display in the **My team** section.
 

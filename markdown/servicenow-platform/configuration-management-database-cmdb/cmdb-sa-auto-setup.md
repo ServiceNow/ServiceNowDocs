@@ -7,10 +7,12 @@ release: brazil
 product: Configuration Management Database \(CMDB\)
 classification: configuration-management-database-cmdb
 topic_type: concept
-last_updated: "2026-09-28"
+last_updated: "2026-11-10"
 reading_time_minutes: 3
 keywords: [auto-setup, automatic dashboard setup, Data Foundations advisor dashboard, principal classes]
 breadcrumb: [Get started with dashboard setup, Advisor setup, Use Data Foundations advisor, CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Automatic dashboard setup for Data Foundations in CMDB success advisor
@@ -21,7 +23,7 @@ CMDB success advisor can automatically configure the Data Foundations advisor da
 
 When you install or upgrade CMDB success advisor, the **CMDB Advisor - Auto Setup** on-demand scheduled job configures the Data Foundations advisor dashboard automatically. The job checks eligibility conditions, applies the recommended principal class scope, creates the Data Foundations content template, and triggers initial data collection.
 
-After data collection completes, users with the sn\_cmdb\_admin role receive a notification with a link to the configured dashboard.
+After data collection completes, a notification with a link to the configured dashboard is sent.
 
 The dashboard card on the CMDB success advisor landing page displays a badge with the number of principal classes that auto-setup selected.
 
@@ -33,21 +35,22 @@ Auto-setup runs only when all the following conditions are met. If any condition
 
 -   The instance has no existing Data Foundations dashboard.
 -   The total number of CIs on the instance is fewer than 5 million.
--   No more than 200 principal classes are already marked on the instance.
+-   The number of principal classes already marked on the instance doesn't exceed the principal class selection limit. The default limit is 200. For more information, see [Principal classes in CMDB success advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-principal-class.md).
 -   The **com.snc.task.principal\_class\_filter** system property is empty, or at least one principal class already exists on the instance.
+-   The principal classes already marked on the instance that match the CI class exclusion list contain no more than 500,000 CIs in total.
 
 ## Scope selected by auto-setup
 
 The following logic applies when auto-setup selects the principal class scope:
 
 -   If no principal classes exist, the top five recommended classes form the scope. Rankings reflect recent incident, problem, and change \(IPC\) activity. For more information, see [CI class recommendations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-class-recom.md).
--   If one or more principal classes already exist, up to the 200-class scope limit, all existing classes form the scope. Auto-setup doesn't add recommended classes to top up the count.
+-   If one or more principal classes already exist, up to the principal class selection limit, all existing classes form the scope. Auto-setup doesn't add recommended classes to top up the count.
 
 ## Data collection and notifications after auto-setup
 
 After auto-setup completes, data collection begins automatically. Data collection runs monthly and changes to daily after you open the dashboard for the first time.
 
-The **CMDB Advisor - Check Job Completion and Notify** scheduled job checks whether data collection has completed. When collection completes, the job sends a notification to users with the sn\_cmdb\_admin role that includes a link to the configured dashboard. After all notifications are sent, the job is deactivated.
+The **CMDB Advisor - Check Job Completion and Notify** scheduled job checks whether data collection has completed. When collection completes, the job sends a notification that includes a link to the configured dashboard. After all notifications are sent, the job is deactivated.
 
 When you first open the Data Foundations advisor after auto-setup completes, a notification indicates that the advisor is ready and shows the number of principal classes automatically selected based on incident, problem, and change \(IPC\) activity.
 

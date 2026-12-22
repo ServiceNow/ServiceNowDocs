@@ -1,6 +1,6 @@
 ---
-title: Control Tower dashboard
-description: The Control Tower dashboard displays a comprehensive overview of the AI status, AI inventory, and other AI related metrics.
+title: Dashboard
+description: The Super Intelligence Control Tower dashboard displays a comprehensive overview of the AI status, AI inventory, and other AI related metrics.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-governance.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, Gen AI, Generative AI, AI Governance, Now LLM, large language model]
-breadcrumb: [Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
-# Control Tower dashboard
+# Dashboard
 
-The Control Tower dashboard displays a comprehensive overview of the AI status, AI inventory, and other AI related metrics.
+The Super Intelligence Control Tower dashboard displays a comprehensive overview of the AI status, AI inventory, and other AI related metrics.
 
 The Control Tower dashboard's left navigation view has **Home**, **AI assets**, and **Configuration** icons.
 
@@ -71,7 +71,7 @@ Risk and compliance user
 
 ## Control Tower Home
 
-The Home view on the dashboard features recommendations for actions at the top displaying task statuses, pending asset reviews, and newly added AI systems. The home page displays the [Overview tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/overview-tab-in-ai-control-tower.md), [AI strategy tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/ai-strategy-ai-control-tower.md), [AI asset inventory tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/ai-asset-inventory.md), [Value tab in Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/aict-value-tab.md), [Adoption tab in Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/aict-adoption-tab.md), [Risk and compliance tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/risk-compliance-tab-aict.md), [AI cases tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/ai-cases-tab-aict.md) and [Security &amp; Privacy tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/security-privacy-tab.md) tabs.
+The Home view on the dashboard features recommendations for actions at the top displaying task statuses, pending asset reviews, and newly added AI systems. The home page displays the [Overview tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/overview-tab-in-ai-control-tower.md), [AI strategy tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/ai-strategy-ai-control-tower.md), [AI asset inventory tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/ai-asset-inventory.md), [Value tab in Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/aict-value-tab.md), , [Risk and compliance tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/risk-compliance-tab-aict.md), [AI cases tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/ai-cases-tab-aict.md) and [Security &amp; Privacy tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/security-privacy-tab.md) tabs.
 
 Each of these tabs includes widgets, and you can explore the data within each widget in more detail. For instance, the AI system trend widget displays trends based on historical data about AI system deployments. Similarly, the AI risk classification widget shows data according to the default risk classification settings for your skills.
 

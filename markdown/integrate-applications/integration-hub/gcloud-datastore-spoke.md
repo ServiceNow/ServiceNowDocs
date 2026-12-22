@@ -7,7 +7,7 @@ release: brazil
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-15"
 reading_time_minutes: 2
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Cloud Datastore spoke v1.0.2 is the latest version. For version history of the spoke, see [Google Cloud Datastore spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-datastore.html).
+Google Cloud Datastore spoke v1.0.4 is the latest version. For version history of the spoke, see [Google Cloud Datastore spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-datastore.html).
 
 ## Supported versions
 
@@ -40,7 +40,12 @@ Google Cloud Datastore account.
 
 If you’re having trouble installing the app, ensure that these dependent plugins are installed:
 
-IntegrationHub \(com.glide.hub.integrations\)
+-   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   Google Cloud Storage Spoke \(sn\_gcp\_cs\_spoke\)
 
 **Note:** Some of these plugins are licensable features and require appropriate licenses, if used outside the spoke implementation.
 

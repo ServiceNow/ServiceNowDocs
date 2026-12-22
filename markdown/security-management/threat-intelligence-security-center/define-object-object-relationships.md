@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [object-object relationships, SDO relationships, define relationships]
 breadcrumb: [Relationships Objects, TISC Library Repository, Threat Intel Library, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define object-object relationships
@@ -33,15 +35,15 @@ Role required: sn\_sec\_tisc.analyst
 
 5.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d187283e112">
+<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d192071e114">
 
 Field
 
-</th><th align="left" id="d187283e115">
+</th><th align="left" id="d192071e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d187283e121">
+</th></tr></thead><tbody><tr><td id="d192071e123">
 
 **Source Object**
 
@@ -49,7 +51,7 @@ Description
 
 Select and define the source object.
 
-</td></tr><tr><td id="d187283e130">
+</td></tr><tr><td id="d192071e132">
 
 **Source Object Type**
 
@@ -57,7 +59,7 @@ Select and define the source object.
 
 Defines the type of source object.
 
-</td></tr><tr><td id="d187283e139">
+</td></tr><tr><td id="d192071e141">
 
 **Target Object**
 
@@ -65,7 +67,7 @@ Defines the type of source object.
 
 Select and define the target object.
 
-</td></tr><tr><td id="d187283e148">
+</td></tr><tr><td id="d192071e150">
 
 **Target Object Type**
 
@@ -73,7 +75,7 @@ Select and define the target object.
 
 Defines the type of target object.
 
-</td></tr><tr><td id="d187283e158">
+</td></tr><tr><td id="d192071e160">
 
 **Relationship Type**
 
@@ -85,7 +87,7 @@ A description that provides more details and context about the relationship type
 -   Direct - This is the type of relationship between the object and observable.
 
 
-</td></tr><tr><td id="d187283e177">
+</td></tr><tr><td id="d192071e179">
 
 **Start Time**
 
@@ -93,7 +95,7 @@ A description that provides more details and context about the relationship type
 
 Specifies the time when the relationship is created.
 
-</td></tr><tr><td id="d187283e186">
+</td></tr><tr><td id="d192071e188">
 
 **Stop Time**
 
@@ -101,7 +103,7 @@ Specifies the time when the relationship is created.
 
 Specifies the time when the relationship is stopped or removed.
 
-</td></tr><tr><td id="d187283e195">
+</td></tr><tr><td id="d192071e197">
 
 **Description**
 

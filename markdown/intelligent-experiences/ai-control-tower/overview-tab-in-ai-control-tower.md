@@ -1,6 +1,6 @@
 ---
-title: Overview tab in Control Tower
-description: Explore the overview tab in Control Tower and the widgets available on the tab.
+title: Overview tab
+description: Explore the overview tab in Super Intelligence Control Tower and the widgets available on the tab.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/overview-tab-in-ai-control-tower.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Control Tower Home, Control Tower dashboard, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Home, Dashboard, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
-# Overview tab in Control Tower
+# Overview tab
 
-Explore the overview tab in Control Tower and the widgets available on the tab.
+Explore the overview tab in Super Intelligence Control Tower and the widgets available on the tab.
 
 ## Overview dashboard
 

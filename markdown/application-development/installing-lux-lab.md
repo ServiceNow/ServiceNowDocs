@@ -54,7 +54,7 @@ Download the Lux Lab app using the following links.
 
     1.  Download the Lux Lab `.dmg` installer using the following link.
 
-        [Lux Lab for macOS](https://install.service-now.com/glide/distribution/builds/package/app-signed/aiux/Lab-2.11.0-arm64-mac.dmg)
+        [Lux Lab for macOS](https://install.service-now.com/glide/distribution/builds/package/app-signed/aiux/Lux-Lab-2.12.2-arm64-mac.dmg)
 
     2.  Open the `.dmg` file.
 
@@ -68,7 +68,7 @@ Download the Lux Lab app using the following links.
 
     1.  Download the Lux Lab `.exe` installer using the following link.
 
-        [Lux Lab for Windows](https://install.service-now.com/glide/distribution/builds/package/app-signed/app-aiux-lab/LUX-Lab-2.11.0-win-x64.exe).
+        [Lux Lab for Windows](https://install.service-now.com/glide/distribution/builds/package/app-signed/app-aiux-lab/Lux-Lab-2.12.2-win-x64.exe).
 
     2.  Run the installer.
 
@@ -84,4 +84,6 @@ Lux Lab is installed. On first launch, a guided setup screen takes you through t
 ## What to do next
 
 To complete setup, connect Lux Lab to your instance; this step is required, because you can't reach the app without it. For the procedure, see [Connect Lux Lab to an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/connecting-lux-lab-to-an-instance.md).
+
+**Parent Topic:**[Configuring Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configuring-lux-lab.md)
 

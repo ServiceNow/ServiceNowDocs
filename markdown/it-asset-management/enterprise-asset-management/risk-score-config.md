@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring risk, Configure, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create configuration values for risk scores
@@ -34,15 +36,15 @@ Role required: sn\_eam.enterprise\_admin
 
 5.  Fill in the form details.
 
-<table id="choicetable_or4_fxl_stb"><thead><tr><th align="left" id="d175257e109">
+<table id="choicetable_or4_fxl_stb"><thead><tr><th align="left" id="d178686e111">
 
 Field
 
-</th><th align="left" id="d175257e112">
+</th><th align="left" id="d178686e114">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d175257e118">
+</th></tr></thead><tbody><tr><td id="d178686e120">
 
 **Start**
 
@@ -50,7 +52,7 @@ Description
 
 Start value of the risk score band.
 
-</td></tr><tr><td id="d175257e127">
+</td></tr><tr><td id="d178686e129">
 
 **End**
 
@@ -58,7 +60,7 @@ Start value of the risk score band.
 
 End value of the risk score band. The value is automatically populated using the maximum likelihood and impact configuration values.
 
-</td></tr><tr><td id="d175257e136">
+</td></tr><tr><td id="d178686e138">
 
 **Label**
 
@@ -66,7 +68,7 @@ End value of the risk score band. The value is automatically populated using the
 
 Label of the risk score band.
 
-</td></tr><tr><td id="d175257e145">
+</td></tr><tr><td id="d178686e147">
 
 **Color**
 

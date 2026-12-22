@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [Query Generation, reference, tables, logs]
 breadcrumb: [Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Query Generation reference
@@ -26,6 +29,8 @@ Every call to a Query Generator and its results are logged in the Query Generati
 Several types of components are installed with Query Generation, including tables and scheduled jobs.
 -   **[Query Generation properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/querygen-properties.md)**  
 The properties included with Query Generation apply to segments. They define whether the record or indicator that is the basis for a segment has been recently used or changed.
+-   **[Query Generation error messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/query-gen-error-messages.md)**  
+This document lists all errors that appear in Query Generation logs in alphabetical order.
 
 **Parent Topic:**[Query Generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/query-generation.md)
 

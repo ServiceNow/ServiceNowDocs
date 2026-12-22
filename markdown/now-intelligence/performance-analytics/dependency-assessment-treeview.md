@@ -9,7 +9,10 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [entity relationships, hierarchy navigation, node effects]
 breadcrumb: [\(Legacy\) Dependency Assessment, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Dependency Assessment tree view

@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 keywords: [enable browser extension, dex browser extension, chrome extension, edge extension, web application monitoring]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable the DEX browser extension
@@ -33,15 +35,15 @@ Role required: none
 
 1.  Install the DEX browser extension for your browser.
 
-<table id="choicetable_hcv_5qt_fgc"><thead><tr><th align="left" id="d560997e113">
+<table id="choicetable_hcv_5qt_fgc"><thead><tr><th align="left" id="d579403e115">
 
 Browser
 
-</th><th align="left" id="d560997e116">
+</th><th align="left" id="d579403e118">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d560997e122">
+</th></tr></thead><tbody><tr><td id="d579403e124">
 
 **Google Chrome**
 
@@ -52,7 +54,7 @@ Steps
 3.  In the confirmation dialog box, select **Add extension**.
 
 
-</td></tr><tr><td id="d560997e156">
+</td></tr><tr><td id="d579403e158">
 
 **Microsoft Edge**
 

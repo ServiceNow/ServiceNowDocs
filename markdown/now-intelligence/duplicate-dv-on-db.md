@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-keywords: [Copy a data visualization, Copy a report]
+keywords: [dashboard visualization duplication, report duplication on dashboards]
 breadcrumb: [Duplicate a visualization in the Visualization Designer, Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Duplicate a visualization on an inline dashboard

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create or manage a control on a processing activity
@@ -43,15 +45,15 @@ You can add or manage controls to a processing activity in the following ways:
 
 4.  To add a control to the processing activity, do one of the following.
 
-<table id="choicetable_ijw_qcj_qpb"><thead><tr><th align="left" id="d280728e125">
+<table id="choicetable_ijw_qcj_qpb"><thead><tr><th align="left" id="d283515e127">
 
 Option
 
-</th><th align="left" id="d280728e128">
+</th><th align="left" id="d283515e130">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d280728e134">
+</th></tr></thead><tbody><tr><td id="d283515e136">
 
 **To create a control**
 
@@ -59,7 +61,7 @@ Description
 
 Click **New** and fill in the form.For details see, [Create a control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/policy-and-compliance-management/c_GRCControls.md).
 
-</td></tr><tr><td id="d280728e156">
+</td></tr><tr><td id="d283515e158">
 
 **To add a control by using the existing control objectives**
 
@@ -70,7 +72,7 @@ Click **New** and fill in the form.For details see, [Create a control](https://r
 3.  Click **Add**.
 
 
-</td></tr><tr><td id="d280728e183">
+</td></tr><tr><td id="d283515e185">
 
 **To select a control from the list of recommended controls**
 
@@ -85,6 +87,9 @@ Click **New** and fill in the form.For details see, [Create a control](https://r
 ## Result
 
 The mitigating controls are added to the processing activity.
+
+-   **[Delete a control from a processing activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/delete-controls.md)**  
+Delete the controls that are no longer required in the processing activity.
 
 **Parent Topic:**[Using Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/using-privacy-mgmt.md)
 

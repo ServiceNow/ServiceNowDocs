@@ -8,9 +8,11 @@ product: ITOM Visibility
 classification: itom-visibility
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 101
+reading_time_minutes: 102
 keywords: [ITOM, Visibility, ServiceNow, Discovery, Cloud, API, Permissions, Patterns, AWS, Azure, GCP, IBM, Oracle, OCI]
 breadcrumb: [Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Detailed information on products discovered by ITOM Visibility
@@ -2746,6 +2748,32 @@ Patterns:-   Amazon AWS - Owned Template \(LP\)
 -   Amazon AWS - Executable Template \(LP\)
 -   Amazon AWS - Owned Cloud OS Image \(LP\)
 -   Amazon AWS - Executable Cloud OS Image \(LP\)
+
+</td></tr><tr><td>
+
+[AWS Outpost](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-outpost-pattern.md)
+
+</td><td>
+
+AWS
+
+</td><td>
+
+N/A
+
+</td><td>
+
+REST
+
+</td><td>
+
+Horizontal
+
+</td><td>
+
+Patterns:-   Amazon AWS Outpost Infrastructure \(LP\)
+-   Amazon AWS Outpost - Device \(LP\)
+-   Amazon AWS Outpost - Site \(LP\)
 
 </td></tr><tr><td>
 
@@ -8775,7 +8803,7 @@ Oracle - Enterprise Manager Management Server
 
 </td></tr><tr><td>
 
-[Oracle Exadata cloud as a service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/oracle-exadata-pattern.md)
+[Oracle Exadata and OCI databases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/oracle-exadata-database-pattern.md)
 
 </td><td>
 
@@ -8796,6 +8824,35 @@ Horizontal
 </td><td>
 
 Oracle OCI - Exadata \(LP\)
+
+</td></tr><tr><td>
+
+[Oracle Exadata cloud as a service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/oracle-exadata-pattern.md)
+
+</td><td>
+
+OCI
+
+</td><td>
+
+N/A
+
+</td><td>
+
+REST
+
+</td><td>
+
+Horizontal
+
+</td><td>
+
+Patterns:-   Oracle OCI - Exadata Infra \(LP\)
+-   Oracle OCI - Exadata DB Instance \(LP\)
+-   Oracle OCI - Exadata DB Cluster \(LP\)
+-   Oracle OCI - Exadata DB Home \(LP\)
+-   Oracle OCI - Exadata DB Node \(LP\)
+-   Oracle OCI - Exadata DB Server \(LP\)
 
 </td></tr><tr><td>
 

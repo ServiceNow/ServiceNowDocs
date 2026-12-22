@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use generative AI skills, Using AI in Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate publisher compliance summaries by using ServiceNow Otto for Software Asset Management \(SAM\)
@@ -80,15 +84,15 @@ Use a publisher summary to review the compliance status of all products from one
 
 5.  You can perform the following actions on the generated summary.
 
-<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d304026e276">
+<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d311085e278">
 
 Action
 
-</th><th align="left" id="d304026e279">
+</th><th align="left" id="d311085e281">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d304026e285">
+</th></tr></thead><tbody><tr><td id="d311085e287">
 
 **Copy to clipboard icon**
 
@@ -96,7 +100,7 @@ Description
 
 Copies the summary to a clipboard.
 
-</td></tr><tr><td id="d304026e294">
+</td></tr><tr><td id="d311085e296">
 
 **Refresh icon**
 
@@ -104,7 +108,7 @@ Copies the summary to a clipboard.
 
 Regenerates the publisher summary.
 
-</td></tr><tr><td id="d304026e303">
+</td></tr><tr><td id="d311085e305">
 
 **Feedback**
 

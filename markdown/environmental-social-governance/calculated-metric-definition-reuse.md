@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Create a calculated metric definition, Configuring GRC: Metrics, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Calculated metric definition form

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using Employee Center, Employee Center, Employee Center \(Pro\), Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Manage approvals from Microsoft Teams
@@ -45,15 +47,15 @@ Role required: approver\_user
 
     **Note:** You cannot accept or reject a report if the assigned approver has been modified or the report has been updated or closed.
 
-<table id="choicetable_wnl_kjd_4xb"><thead><tr><th align="left" id="d244551e177">
+<table id="choicetable_wnl_kjd_4xb"><thead><tr><th align="left" id="d249062e179">
 
 Decision
 
-</th><th align="left" id="d244551e180">
+</th><th align="left" id="d249062e182">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d244551e186">
+</th></tr></thead><tbody><tr><td id="d249062e188">
 
 **Approve the report**
 
@@ -61,7 +63,7 @@ Action
 
 Select **Approve**.
 
-</td></tr><tr><td id="d244551e198">
+</td></tr><tr><td id="d249062e200">
 
 **Reject the report**
 

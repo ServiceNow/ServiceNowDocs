@@ -1,6 +1,6 @@
 ---
 title: Mapping Cisco Meraki CIs and relationships
-description: Use the Service Graph Connector \(SGC\) for Cisco Meraki to map discovered physical and logical network resources to telecom-aligned configuration item \(CI\) classes in the Configuration Management Database \(CMDB\). Service Graph Connectors support consistent service modeling, provide visibility into chassis-level components, and automate the creation of logical and physical relationships.
+description: The Service Graph Connector \(SGC\) for Cisco Meraki maps discovered network resources to telecom-aligned configuration item \(CI\) classes in the Configuration Management Database \(CMDB\) and creates their relationships.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-service-ops/telecommunications-service-operations-management/map-cisco-meraki-cis-and-relationships.html
 release: brazil
@@ -9,12 +9,13 @@ classification: telecommunications-service-operations-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [meraki CI mapping relationships cmdb network service instance ip camera industrial sensor]
 breadcrumb: [Configure Cisco Meraki SGC, Configure service graph connectors, Configure Telecom Visibility, Configure, Telecommunications Service Operations Management]
 ---
 
 # Mapping Cisco Meraki CIs and relationships
 
-Use the Service Graph Connector \(SGC\) for Cisco Meraki to map discovered physical and logical network resources to telecom-aligned configuration item \(CI\) classes in the Configuration Management Database \(CMDB\). Service Graph Connectors support consistent service modeling, provide visibility into chassis-level components, and automate the creation of logical and physical relationships.
+The Service Graph Connector \(SGC\) for Cisco Meraki maps discovered network resources to telecom-aligned configuration item \(CI\) classes in the Configuration Management Database \(CMDB\) and creates their relationships.
 
 To confirm accurate CI classification and insertion, the connector uses the Robust Transform Engine \(RTE\) and Identification and Reconciliation Engine \(IRE\).
 
@@ -54,7 +55,7 @@ Network site
 
 </td><td>
 
-CI → Site →Network Site
+CI → Site → Network Site
 
 </td><td>
 
@@ -63,8 +64,8 @@ Organization network
 </td><td>
 
 -   Represents the physical location of IP routers according to their longitude, latitude, and address.
--   Network site contains IP routers and network interfaces.
--   Network site is a member of a group.
+-   Contains IP routers and network interfaces.
+-   Is a member of a group.
 
 </td></tr><tr><td>
 
@@ -84,9 +85,10 @@ IP Camera
 
 </td><td>
 
--   Represents an IP camera device discovered from a Meraki network.
--   Related to the network site.
--   Related to the network service instance.
+-   Represents an IP camera device discovered from a Cisco Meraki network.
+-   Relates to the network site.
+-   Relates to the network service instance.
+-   The firmware version is stored as a `firmwareVersion` key-value record on the CI, because the IP Camera class has no firmware version field. A later discovery updates the value without creating a duplicate CI.
 
 </td></tr><tr><td>
 
@@ -106,9 +108,10 @@ Industrial Sensor
 
 </td><td>
 
--   Represents an industrial sensor device discovered from a Meraki network.
--   Related to the network site.
--   Related to the network service instance.
+-   Represents an industrial sensor device discovered from a Cisco Meraki network.
+-   Relates to the network site.
+-   Relates to the network service instance.
+-   The firmware version is stored in the `firmware_version` field of the CI. A later discovery updates the value without creating a duplicate CI.
 
 </td></tr><tr><td>
 
@@ -120,7 +123,7 @@ IP router
 
 </td><td>
 
-CI → HW →NG → IP router
+CI → HW → NG → IP router
 
 </td><td>
 
@@ -128,10 +131,10 @@ SD-WAN Edge / network or service router is represented by the IP router
 
 </td><td>
 
--   Represents the Meraki device.
+-   Represents the Cisco Meraki device.
 -   Contains network interface CIs.
--   Contained by network sites and network service instances.
--   IP router is a member of a group.
+-   Is contained by network sites and network service instances.
+-   Is a member of a group.
 
 </td></tr><tr><td>
 
@@ -189,7 +192,7 @@ Port → Network Port → Network interface
 
 </td><td>
 
-The list of support port models is defined in the vendor-specific network physical information.
+The list of supported port models is defined in the vendor-specific network physical information.
 
 </td><td>
 
@@ -215,8 +218,8 @@ Network service instance
 
 </td><td>
 
--   Network service instance includes IP routers and network interfaces.
--   Network site is a member of a group.
+-   Network service instance includes IP routers, IP cameras, OT industrial sensors, and network interfaces.
+-   Network service instance is a member of a group.
 
 </td></tr><tr><td>
 
@@ -232,11 +235,11 @@ CI → Group
 
 </td><td>
 
-Represents organization
+Represents the organization
 
 </td><td>
 
-Network sites and network service instance are members.
+Network sites and network service instances are members. The organization licensing model, such as `co-term` or `per-device`, is stored as a `licensing_model` key-value record on the CI when the Meraki API returns it.
 
 </td></tr><tr><td>
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Apache Hive, Community connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an Apache Hive connection
@@ -48,15 +50,15 @@ Work with your data source admin to create a connection to Apache Hive. For addi
 
 4.  Configure the metastore that you want to use with Apache Hive.
 
-<table id="choicetable_xqf_z3l_rfc"><thead><tr><th align="left" id="d588050e245">
+<table id="choicetable_xqf_z3l_rfc"><thead><tr><th align="left" id="d584579e247">
 
 Option
 
-</th><th align="left" id="d588050e248">
+</th><th align="left" id="d584579e250">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d588050e254">
+</th></tr></thead><tbody><tr><td id="d584579e256">
 
 **Hive Thrift**
 
@@ -70,7 +72,7 @@ Description
 
 `thrift://<host>:<port>`
 
-</td></tr><tr><td id="d588050e289">
+</td></tr><tr><td id="d584579e291">
 
 **AWS Glue**
 

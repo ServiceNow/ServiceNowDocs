@@ -750,8 +750,8 @@ Boolean
 
 Flag that indicates whether callback was attempted by a customer service agent.Valid values:
 
--   true: The callback was attempted by a customer service agent. If true, set **closeInEndTime**.
--   false: The callback wasn’t attempted by a customer service agent. If false, set **dialInEndTime**.
+-   true: The callback was attempted by a customer service agent. If **initiateCall** is also `true`, the UI displays a Retry option instead of the call number so the agent can retry the callback to the customer. If **initiateCall** is `false`, the UI displays only the Close callback action.
+-   false: The callback wasn’t attempted by a customer service agent.
 
 Default: False
 
@@ -777,7 +777,7 @@ String
 
 </td><td>
 
-Applies only when `callAttemptedByAgent=true`. End time for callback in UTC format.
+Applies only to auto-close scenarios. End time for callback auto-closure in UTC format. When set, the UI displays the auto-closure timer.
 
 </td></tr><tr><td>
 
@@ -801,7 +801,7 @@ String
 
 </td><td>
 
-Only applies when `callAttemptedByAgent=false` and the type of callback is auto-dial. Dial-in end time for callback in UTC format.
+Applies only to auto-dial scenarios. Dial-in end time for callback auto-dial in UTC format. When set, the UI displays the auto-dial timer.
 
 </td></tr><tr><td>
 

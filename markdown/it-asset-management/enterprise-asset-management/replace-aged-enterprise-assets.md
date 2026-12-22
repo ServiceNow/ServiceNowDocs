@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Request an enterprise asset refresh, Using Service Catalog for Enterprise Asset Management requests and flows, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Replace aged enterprise assets
@@ -35,15 +37,15 @@ After sourcing the new assets, asset refresh is completed through the following 
 
 1.  Select the hardware asset refresh request.
 
-<table id="choicetable_upl_qst_ywb"><thead><tr><th align="left" id="d288548e75">
+<table id="choicetable_upl_qst_ywb"><thead><tr><th align="left" id="d295686e77">
 
 Interface
 
-</th><th align="left" id="d288548e78">
+</th><th align="left" id="d295686e80">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d288548e84">
+</th></tr></thead><tbody><tr><td id="d295686e86">
 
 **Core UI**
 
@@ -53,7 +55,7 @@ Action
 2.  Select the request number of the enterprise asset refresh request that you want to fulfill.
 
 
-</td></tr><tr><td id="d288548e117">
+</td></tr><tr><td id="d295686e119">
 
 **Enterprise Asset Workspace**
 

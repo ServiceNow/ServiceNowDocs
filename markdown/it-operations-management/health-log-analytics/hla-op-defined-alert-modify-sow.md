@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Health Log Analytics, log analytics alert rule, modify alert rule, change alert rule, update alert settings, defined alerts, Log viewer, Defined alerts table, alert rule management, alert configuration, custom alert rules, alert settings, alert rule modification]
 breadcrumb: [Use custom alert rules, Managing alert generation, prioritization, anomaly detection, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change a custom Log Analytics alert rule in Health Log Analytics

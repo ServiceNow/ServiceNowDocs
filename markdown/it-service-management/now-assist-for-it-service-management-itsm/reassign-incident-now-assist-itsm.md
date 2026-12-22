@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Summarize an incident, Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Summarize an incident when reassigning it by using ServiceNow Otto for IT Service Management \(ITSM\)
@@ -31,15 +33,15 @@ You can reassign an incident in Core UI and Service Operations Workspace for ITS
 
 2.  Perform one of the following steps.
 
-<table id="choicetable_ftd_4w2_lzb"><thead><tr><th align="left" id="d153314e108">
+<table id="choicetable_ftd_4w2_lzb"><thead><tr><th align="left" id="d99279e110">
 
 Option
 
-</th><th align="left" id="d153314e111">
+</th><th align="left" id="d99279e113">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d153314e117">
+</th></tr></thead><tbody><tr><td id="d99279e119">
 
 **From the Overview tab of an incident in Service Operations Workspace for ITSM**
 
@@ -47,7 +49,7 @@ Description
 
 Select **Reassign**.
 
-</td></tr><tr><td id="d153314e134">
+</td></tr><tr><td id="d99279e136">
 
 **From the Details tab of an incident in Service Operations Workspace for ITSM**
 
@@ -57,7 +59,7 @@ Select **Reassign**.
 2.  Select **Save**.
 
 
-</td></tr><tr><td id="d153314e166">
+</td></tr><tr><td id="d99279e168">
 
 **Core UI**
 

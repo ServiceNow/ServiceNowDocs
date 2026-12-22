@@ -10,6 +10,14 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Orchestration custom activity templates, Orchestration activity designer, Classic Orchestration, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a probe activity
@@ -32,7 +40,7 @@ For instructions on using the activity template process flow, see [create custom
 
 2.  After setting up [general properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/orchestration/General-Flds-Templates.md) and [creating input variables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/orchestration/CreateInputVariables.md), configure the Probe Execution Command.
 
-<table id="choicetable_bf3_bpv_vz"><tbody><tr><td id="d439200e122">
+<table id="choicetable_bf3_bpv_vz"><tbody><tr><td id="d437035e124">
 
 **[Map the input variables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/orchestration/CreateInputVariables.md)**
 
@@ -40,7 +48,7 @@ For instructions on using the activity template process flow, see [create custom
 
 Use the variables you created to configure the command that Orchestration executes.
 
-</td></tr><tr><td id="d439200e138">
+</td></tr><tr><td id="d437035e140">
 
 **Probe**
 
@@ -48,7 +56,7 @@ Use the variables you created to configure the command that Orchestration execut
 
 Probe to run with this activity, from the list of probes in the system
 
-</td></tr><tr><td id="d439200e147">
+</td></tr><tr><td id="d437035e149">
 
 **Target host**
 
@@ -56,7 +64,7 @@ Probe to run with this activity, from the list of probes in the system
 
 Host name or IP address of the target server for this activity.
 
-</td></tr><tr><td id="d439200e156">
+</td></tr><tr><td id="d437035e158">
 
 **Parameters**
 
@@ -64,7 +72,7 @@ Host name or IP address of the target server for this activity.
 
 MID Server to use, by capabilities.
 
-</td></tr><tr><td id="d439200e165">
+</td></tr><tr><td id="d437035e167">
 
 **Required MID Server capabilities**
 

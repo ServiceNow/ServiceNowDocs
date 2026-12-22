@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [context menu, Dashboard Summary, Now Assist, skills configuration, NACM]
 breadcrumb: [Add a ServiceNow Otto context menu, Add elements, Edit a dashboard, Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure the ServiceNow Otto context menu in Now Assist Experiences

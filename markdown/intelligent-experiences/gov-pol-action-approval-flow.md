@@ -9,6 +9,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 7
 keywords: [action approval, tool gates, approval patterns, auto approval, hard gate, soft gate, arc policies]
 breadcrumb: [Working with Arc policy rules, Managing Arc policies, Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Action approval flow in ServiceNow Arc
@@ -83,7 +85,7 @@ Auto approval works only when the auto approval capability is turned on for the 
 
 When an action needs approval, Arc holds it and shows the user an approval card. The card offers **Allow** for every matched action, and **Always Allow** only for soft gate patterns. Steps that the model reviewer approves show **Auto-mode allowed this**.
 
-When a user selects **Always Allow**, Arc saves the decision and runs later actions of the same type without a prompt, such as the same command run on different files. An action of a different type prompts the user again. Users can view and revoke saved approvals in **Settings** &gt; **Approvals**. For more about the user's experience, see [How policy affects ServiceNow Arc users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/policy-effect-cowork-users.md).
+When a user selects **Always Allow**, Arc saves the decision and runs later actions of the same type without a prompt, such as the same command run on different files. An action of a different type prompts the user again. Users can view and revoke saved approvals in **Settings** &gt; **Approvals**. For more about the user's experience, see [Policy effects on ServiceNow Arc users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/policy-effect-cowork-users.md).
 
 When an action reads or changes a path outside the user's workspace folders but inside the home folder, Arc asks for approval. The approval card offers **Always Allow** unless the policy would apply a hard gate to the same action on its own, in which case the user approves it each time. Because the decision comes from the policy, a change to your approval patterns changes this behavior too.
 

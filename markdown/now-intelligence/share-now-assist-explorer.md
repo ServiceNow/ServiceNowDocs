@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [AI Data Explorer, sharing, collaboration, real-time collaboration, tag colleagues]
 breadcrumb: [Use, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Share and collaborate on an exploration
@@ -50,7 +53,7 @@ Participants \(shared with editing rights\) in an exploration can work together 
 
 6.  Select one of the following options.
 
-<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d200821e177">
+<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d204994e187">
 
 **Add as viewer**
 
@@ -58,7 +61,7 @@ Participants \(shared with editing rights\) in an exploration can work together 
 
 Grant only viewing rights to the users you are sharing the exploration with. They cannot edit it.
 
-</td></tr><tr><td id="d200821e186">
+</td></tr><tr><td id="d204994e196">
 
 **Add as editor**
 

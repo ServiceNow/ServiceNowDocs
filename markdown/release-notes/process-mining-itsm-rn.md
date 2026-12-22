@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # Process Mining for ITSM release notes
@@ -19,13 +19,13 @@ The ServiceNow® Process Mining for ITSM application helps analysts and process 
 -   See your real processes, not assumptions — automated discovery maps actual workflow paths from audit logs.
 -   Find where work breaks down — bottleneck and root-cause analysis pinpoint stalled approvals and rework.
 
-See [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
 -   **Activation information**
 
-    Process Mining is available by default. See [Access Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/activate-po-plugin.md) for more information.
+    Process Mining is available by default. See  for more information.
 
 
 **Parent Topic:**[IT Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-service-management-rn-landing.md)

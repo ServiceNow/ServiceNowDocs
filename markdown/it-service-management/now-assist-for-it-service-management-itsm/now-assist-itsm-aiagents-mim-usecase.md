@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [ITSM, Use agentic AI in IT Service Management, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # IT Service Management AI agent collection Generate post incident reviews agentic workflow
@@ -18,6 +20,8 @@ breadcrumb: [ITSM, Use agentic AI in IT Service Management, ServiceNow Otto for 
 Use the Post-incident review AI agent to generate a review report after a major incident is resolved. You can review and revise this report if necessary.
 
 ## Generate post incident reviews agentic workflow overview
+
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 Using the Generate post incident reviews agentic workflow, generate reports after an incident is resolved. The report includes the following sections:
 

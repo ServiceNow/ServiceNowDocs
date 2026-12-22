@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure, Verifi, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Configure Financial Services Operations Integration with Verifi, Pre-dispute resolution configuration, Dispute Management, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the Authentication Profile
@@ -30,9 +32,4 @@ Role required: admin
 
 4.  Attach the required headers at call time.
 
-
--   **[Storing credentials for Verifi CDRN](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/store-credentials-for-verifi-cdrn.md)**  
-Credential storage information for securely managing Issuer ID and Shared Secret values for Financial Services Operations Integration with Verifi.
-
-**Parent Topic:**[Configuring Financial Services Operations Integration with Verifi](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-financial-services-integration-with-verifi-cdrn.md)
 

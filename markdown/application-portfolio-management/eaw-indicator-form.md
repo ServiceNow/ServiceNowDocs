@@ -1,18 +1,23 @@
 ---
 title: Indicator form
-description: Application indicators are business metrics that assess the applications across dimensions such as cost, quality, technical risk, investments, user satisfaction, and business value.
+description: Application indicators are business metrics that assess applications across cost, quality, technical risk, investments, user satisfaction, and business value.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/eaw-indicator-form.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
-breadcrumb: [Form field information for Enterprise Architecture Workspace, Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+keywords: [indicator form, application indicator, business metrics, Enterprise Architecture, Application Portfolio Management, scorecard, dashboard, data source, Performance Analytics, custom script, query condition, assessments, normalization script, consolidation, result precision, target minimum, target maximum, indicator frequency, click through URL, child indicators]
+audience: administrator
+breadcrumb: [Form field information for Enterprise Architecture Workspace, Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
+category: Enterprise Architecture
 ---
 
 # Indicator form
 
-Application indicators are business metrics that assess the applications across dimensions such as cost, quality, technical risk, investments, user satisfaction, and business value.
+Application indicators are business metrics that assess applications across cost, quality, technical risk, investments, user satisfaction, and business value.
 
 ## Indicator form fields
 
@@ -70,7 +75,7 @@ Result Precision
 
 </td><td>
 
-Define how many decimal places are displayed for the indicator's calculated value in the scorecards and dashboards. For example, a result precision value of 0 means that the value is rounded to the nearest whole number.
+Number of decimal places displayed for the indicator's calculated value in the scorecards and dashboards. For example, a result precision value of 0 means that the value is rounded to the nearest whole number.
 
 </td></tr><tr><td>
 
@@ -80,7 +85,7 @@ Unit
 
 A number, currency, time, duration in minutes, hours, days, month, or quarter, or rate.
 
- You can also create units as per your requirements.
+ You can also create units according to your requirements.
 
 </td></tr><tr><td>
 
@@ -120,15 +125,7 @@ Active
 
 </td><td>
 
-Select the **Active** option to enable the indicator.
-
-</td></tr><tr><td>
-
-CI Class
-
-</td><td>
-
-CI type for which the score is generated.
+Option to enable the indicator.
 
 </td></tr><tr><td>
 
@@ -163,11 +160,11 @@ Data source
 
 Defines the location from which the indicator receives data.
 
- -   **Performance Analytics**: Collects scores from indicators created in Performance Analytics. See [Performance Analytics indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/c_Indicators.md).
--   **Custom Script**: Allows you to write a script that collects data from another application. Beneath the **Data Source** field, a sample script appears. Customize the script as needed.
--   **Query Condition**: Allows you to select a table to run filters on to obtain data.
--   **Assessments**: Allows you to evaluate, score, and rank records by assessing records in a table. See [Create metric types and generate assessable records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_CreatMetricTypesAndGenAssessRecs.md).
--   **Indicators**: Allows you to add dependent child indicators. Through the child indicators, data is gathered to the parent indicator.
+ -   **Performance Analytics**: Collects scores from indicators created in Performance Analytics. See Performance Analytics indicators.
+-   **Custom Script**: Enables you to write a script that collects data from another application. Beneath the **Data Source** field, a sample script appears. Customize the script as needed.
+-   **Query Condition**: Enables you to select a table to run filters on to obtain data.
+-   **Assessments**: Enables you to evaluate, score, and rank records by assessing records in a table. See Create metric types and generate assessable records.
+-   **Indicators**: Enables you to add dependent child indicators. Through the child indicators, data is gathered to the parent indicator.
 
 For example, if the parent indicator is number of issues, the dependent indicators can be number of incident counts, number of problems, and changes. These dependent indicators are child indicators and the number of incidents, problems, and changes recorded are consolidated up to the parent indicator as the number of issues.
 
@@ -180,7 +177,7 @@ Indicator
 
 The **Indicator** field appears when **Performance Analytics** is selected from the **Data source** list.Indicators are statistics that are used to measure current conditions and forecast trends.
 
- **Note:** If the collection frequency of the application indicator is not greater than the frequency at which the data of the Performance Analytic indicator are generated, then the system displays an error message: `Frequency of the indicator must always be greater than or equal to the frequency of the datasource configuration indicator`.
+ **Note:** If the collection frequency of the application indicator isn’t greater than the frequency at which the data of the Performance Analytic indicator are generated, then the system displays an error message: `Frequency of the indicator must always be greater than or equal to the frequency of the datasource configuration indicator`.
 
 </td></tr><tr><td>
 
@@ -229,8 +226,8 @@ Category of the metric.
 </td></tr></tbody>
 </table>|Field|Description|
 |-----|-----------|
-|Click through URL navigation type|Select whether to view the application or capability indicator details in a new window, in the same window, or in a dialog box.|
-|Click through URL script|The script associated with an indicator that allows users to select a URL and view the indicator data in a related application or dashboard. This enables quick access to relevant information, or actions related to the indicator data.|
+|Click through URL navigation type|Option to view the application or capability indicator details in a new window, in the same window, or in a dialog box.|
+|Click through URL script|The script associated with an indicator that enables users to select a URL and view the indicator data in a related application or dashboard. This enables quick access to relevant information, or actions related to the indicator data.|
 
 **Parent Topic:**[Form field information for Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-form-field-information.md)
 

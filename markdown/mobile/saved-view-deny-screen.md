@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Bookmark screens &amp; web pages, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Make saved views unavailable on specific pages

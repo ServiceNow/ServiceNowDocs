@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 6
+keywords: [Microsoft Exchange Online, response actions, email security]
 breadcrumb: [Microsoft Exchange Online integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Approve delete email requests for the Microsoft Exchange Online integration
@@ -57,15 +62,15 @@ Role required: sn\_si.admin or all members of an assigned approval group.
 
     2.  In the email notification, choose one option to continue.
 
-<table id="choicetable_fwm_nrk_4gb"><thead><tr><th align="left" id="d107160e170">
+<table id="choicetable_fwm_nrk_4gb"><thead><tr><th align="left" id="d109001e180">
 
 Option
 
-</th><th align="left" id="d107160e173">
+</th><th align="left" id="d109001e183">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d107160e179">
+</th></tr></thead><tbody><tr><td id="d109001e189">
 
 **Select the Click here to approve Approve link**
 
@@ -75,7 +80,7 @@ Approve the delete request. All the email items with a status of `false` in the 
 
 A work note is posted to the security incident record with the number of successfully deleted emails. If tagging is enabled, the `Email Delete - Completed` tag replaces the `Email Delete - Initiated` tag.
 
-</td></tr><tr><td id="d107160e206">
+</td></tr><tr><td id="d109001e216">
 
 **Select the Click here to reject link**
 
@@ -83,7 +88,7 @@ A work note is posted to the security incident record with the number of success
 
 Reject the delete request. A work note is posted with the name of the person who rejected the request. After a request is rejected, as the user with the sn\_si.analyst role, you're required to submit a new delete request if you determine that the emails should be deleted.
 
-</td></tr><tr><td id="d107160e218">
+</td></tr><tr><td id="d109001e228">
 
 **Select the link to the security incident record \(SIR0010002\)**
 

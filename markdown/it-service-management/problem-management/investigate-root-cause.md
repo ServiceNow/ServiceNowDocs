@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing Problems, Problem Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Investigate root cause of a problem
@@ -30,15 +32,15 @@ Activate the Problem Management Best Practice — Madrid — State Model \(com.s
 
 1.  You can perform any one of the following tasks.
 
-<table id="choicetable_v1k_dbk_wfb"><thead><tr><th align="left" id="d391839e85">
+<table id="choicetable_v1k_dbk_wfb"><thead><tr><th align="left" id="d220983e87">
 
 Option
 
-</th><th align="left" id="d391839e88">
+</th><th align="left" id="d220983e90">
 
 Actions to be taken
 
-</th></tr></thead><tbody><tr><td id="d391839e94">
+</th></tr></thead><tbody><tr><td id="d220983e96">
 
 **Investigate the problem**
 
@@ -48,7 +50,7 @@ Actions to be taken
 -   If you are not the subject matter expert and you want help with the investigation, create a problem task of type root cause analysis and assign that to the relevant team. Once the subject matter expert has completed the problem task, then you can manually copy the cause notes and proposed fix from the problem task to this problem.
  For more information about creating a problem task, see [Create a problem task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/create-problem-task.md).
 
-</td></tr><tr><td id="d391839e122">
+</td></tr><tr><td id="d220983e124">
 
 **If you can resolve the problem**
 
@@ -56,7 +58,7 @@ Actions to be taken
 
 Click **Fix**. The problem state changes to **Fix in Progress**. You can then create a new Change Request or link to an existing Change Request to apply a permanent fix to the problem. **Note:** Notification is sent to the problem coordinator, who is assigned to the Problem, when all the related Change Requests are completed or canceled.
 
-</td></tr><tr><td id="d391839e140">
+</td></tr><tr><td id="d220983e142">
 
 **If you acknowledge the problem but there is no permanent resolution to the problem**
 
@@ -64,7 +66,7 @@ Click **Fix**. The problem state changes to **Fix in Progress**. You can then cr
 
 Click **Accept Risk**. The problem directly enters the **Closed** or **Resolved** state with the **Resolution code** as **Risk accepted**.**Note:** Whether the problem enters the **Closed** state or the **Resolved** state, depends on the property **Accept Risk moves the Problem to Closed state instead of Resolved state** \(**problem.acceptrisk.move\_to\_closed**\).
 
-</td></tr><tr><td id="d391839e180">
+</td></tr><tr><td id="d220983e182">
 
 **If you decide to reanalyze the problem**
 

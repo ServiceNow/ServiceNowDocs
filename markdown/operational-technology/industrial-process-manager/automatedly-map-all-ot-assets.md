@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Automated Mapping Across Zone-based IP Network Groups, Managing equipment models, Use, Industrial Process Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Automatically map all OT devices to an equipment model entity
@@ -39,7 +41,7 @@ OT devices are automatically mapped to the Equipment Model Entities listed on al
 **Note:** Subnet mapping also supports Discovery created configuration items \(CIs\) for ISA equipment models.
 
 -   **[Create an OT subnet mapping record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-process-manager/create-a-new-ot-subnet-mapping-record.md)**  
-Create an OT subnet mapping to associate with an equipment model entity.
+Create an Operational Technology \(OT\) subnet mapping to associate with an equipment model entity.
 -   **[Map all OT devices within a subnet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-process-manager/map-all-ot-assets-within-subnet.md)**  
 An OT admin can trigger automated mapping of all OT devices within a selected subnet.
 -   **[Use the Equipment Model Manager to map OT devices](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-process-manager/map-ot-devices-in-iw.md)**  

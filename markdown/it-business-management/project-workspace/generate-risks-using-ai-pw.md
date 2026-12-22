@@ -9,7 +9,10 @@ classification: project-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [AI identified risks, generate risks, accept risk, reject risk, RIDAC]
 breadcrumb: [Manage RIDAC, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate, accept, and reject risks

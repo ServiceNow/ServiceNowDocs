@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Recommended Actions for ITSM reference, Recommended Actions for ITSM in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Rules in Recommended Actions for ITSM
@@ -30,7 +32,7 @@ Active incident
 
 </td><td>
 
-This will show all valid recommendations if the incident is active.
+Shows all valid recommendations if the incident is active.
 
 </td></tr><tr><td>
 
@@ -38,7 +40,7 @@ Active non-child non-MI Incident
 
 </td><td>
 
-This will show all valid recommendations if the incident is active, with no child incident, and which is not a major incident.
+Shows all valid recommendations if the incident is active, with no child incident, and which is not a major incident.
 
 </td></tr><tr><td>
 
@@ -46,7 +48,7 @@ AI Search
 
 </td><td>
 
-This will allow you to search for AI powered recommendations across various records in the Service Operations Workspace, including Incident, Incident task, Problem, Problem task, Change Request, Change task, Interaction, and Request.
+You can search for AI powered recommendations across various records in the Service Operations Workspace, including Incident, Incident task, Problem, Problem task, Change Request, Change task, Interaction, and Request.
 
 </td></tr><tr><td>
 
@@ -54,7 +56,7 @@ Major Incident with no Problem record
 
 </td><td>
 
-This will show all valid recommendations for the major incidents with no problem record.
+Shows all valid recommendations for the major incidents with no problem record.
 
 </td></tr><tr><td>
 

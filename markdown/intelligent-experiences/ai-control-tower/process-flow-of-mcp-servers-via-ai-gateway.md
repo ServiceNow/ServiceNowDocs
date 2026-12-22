@@ -1,6 +1,6 @@
 ---
 title: Process flow of MCP servers via AI Gateway
-description: Explore the process flow of configuring and introducing MCP servers via AI Gateway in Control Tower.
+description: Explore the process flow of configuring and introducing MCP servers via AI Gateway in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/process-flow-of-mcp-servers-via-ai-gateway.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
-breadcrumb: [AI Gateway, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [AI Gateway, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Process flow of MCP servers via AI Gateway
 
-Explore the process flow of configuring and introducing MCP servers via AI Gateway in Control Tower.
+Explore the process flow of configuring and introducing MCP servers via AI Gateway in Super Intelligence Control Tower.
 
 The following steps are performed in the following order to complete the process flow of MCP servers.
 

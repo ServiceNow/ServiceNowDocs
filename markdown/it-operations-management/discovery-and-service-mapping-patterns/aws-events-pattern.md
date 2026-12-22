@@ -7,10 +7,12 @@ release: brazil
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-06-16"
+last_updated: "2026-11-29"
 reading_time_minutes: 3
 keywords: [AWS Events, Amazon AWS Events, AWS event discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Events pattern-based discovery
@@ -29,32 +31,104 @@ Download the [Cloud Discovery patterns spreadsheet](https://downloads.docs.servi
 
 Discovery uses patterns to find events created for Amazon AWS Cloud components. If there are events that indicate the change of state in one of the Amazon AWS Cloud components, it triggers discovery of Amazon AWS Cloud components using the patterns.
 
-|Pattern|CI|
-|-------|---|
-|Amazon AWS Application and Network LBs Events|Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|
-|Amazon AWS Classic LB Events|Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|
-|Amazon AWS Network Events|Cloud Network \[cmdb\_ci\_network\]|
-|Amazon AWS Security Group Events|Compute Security Group \[cmdb\_ci\_compute\_security\_group\]|
-|Amazon AWS Storage Events|Storage Volume \[cmdb\_ci\_storage\_volume\]|
-|Amazon AWS Subnet Events|Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]|
-|Amazon AWS Virtual Server Events|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
+Event patterns monitor changes to Amazon AWS Cloud resources and update the CIs that the parent discovery patterns populate.
 
-**Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
+<table id="table_fmp_4td_mmb"><thead><tr><th>
 
-**Related topics**  
+Pattern
 
+</th><th>
 
-[AWS Application and Network LB pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-application-network-lb-pattern.md)
+CI
 
-[AWS Classic Load Balancer pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-classic-lb-pattern.md)
+</th><th>
 
-[AWS Network pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-network-pattern.md)
+Parent pattern
 
-[AWS Security Group pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-security-group-pattern.md)
+</th></tr></thead><tbody><tr><td>
 
-[AWS Storage pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-storage-pattern.md)
+Amazon AWS Application and Network LBs Events
 
-[AWS subnet pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-subnet-pattern.md)
+</td><td>
 
-[AWS virtual server pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-virtual-server-pattern.md)
+Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]
+
+</td><td>
+
+Amazon AWS - Application and Network LB \(LP\).For more information, see [AWS Application and Network LB pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-application-network-lb-pattern.md).
+
+</td></tr><tr><td>
+
+Amazon AWS Classic LB Events
+
+</td><td>
+
+Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]
+
+</td><td>
+
+Amazon AWS - Classic LB \(LP\).For more information, see [AWS Classic Load Balancer pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-classic-lb-pattern.md).
+
+</td></tr><tr><td>
+
+Amazon AWS Network Events
+
+</td><td>
+
+Cloud Network \[cmdb\_ci\_network\]
+
+</td><td>
+
+Amazon AWS - Network \(LP\).For more information, see [AWS Network pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-network-pattern.md).
+
+</td></tr><tr><td>
+
+Amazon AWS Security Group Events
+
+</td><td>
+
+Compute Security Group \[cmdb\_ci\_compute\_security\_group\]
+
+</td><td>
+
+Amazon AWS - Security Group \(LP\).For more information, see [AWS Security Group pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-security-group-pattern.md).
+
+</td></tr><tr><td>
+
+Amazon AWS Storage Events
+
+</td><td>
+
+Storage Volume \[cmdb\_ci\_storage\_volume\]
+
+</td><td>
+
+Amazon AWS - Storage \(LP\).For more information, see [AWS Storage pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-storage-pattern.md).
+
+</td></tr><tr><td>
+
+Amazon AWS Subnet Events
+
+</td><td>
+
+Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]
+
+</td><td>
+
+Amazon AWS - Subnet \(LP\).For more information, see [AWS subnet pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-subnet-pattern.md).
+
+</td></tr><tr><td>
+
+Amazon AWS Virtual Server Events
+
+</td><td>
+
+Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]
+
+</td><td>
+
+Amazon AWS - Virtual Server \(LP\).For more information, see [AWS virtual server pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-virtual-server-pattern.md).
+
+</td></tr></tbody>
+</table>**Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Assess third-party risk, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Review responses to external questionnaires
@@ -117,15 +119,15 @@ Select the check box to add an **External comment** for the third party.
 </td></tr></tbody>
 </table>5.  After you review the assessment and add comments, perform one of the following steps.
 
-<table id="choicetable_yxv_pmr_5mb"><thead><tr><th align="left" id="d304504e269">
+<table id="choicetable_yxv_pmr_5mb"><thead><tr><th align="left" id="d307360e271">
 
 Choice
 
-</th><th align="left" id="d304504e272">
+</th><th align="left" id="d307360e274">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d304504e278">
+</th></tr></thead><tbody><tr><td id="d307360e280">
 
 **To generate issues associated with each question in the classic assessment engine**
 
@@ -135,7 +137,7 @@ Select **Create Issue**. A message with the issue number appears, and each quest
 
  **Note:** This is available when you’re using the Classic assessment engine.
 
-</td></tr><tr><td id="d304504e301">
+</td></tr><tr><td id="d307360e303">
 
 **To resubmit the assessment to the third party or engagement**
 
@@ -145,7 +147,7 @@ Select **Return to third party**.If the assessment schedule might be affected, y
 
 **Note:** After the assessment has been submitted, the third party or engagement can’t make edits to the assessment. You can return the assessment to the third party or engagement if changes are required.
 
-</td></tr><tr><td id="d304504e320">
+</td></tr><tr><td id="d307360e322">
 
 **To export a spreadsheet with responses, comments, and issues in the classic assessment engine**
 
@@ -155,7 +157,7 @@ Select **Export responses**.A Microsoft Excel spreadsheet is generated containin
 
 **Note:** This is available when you’re using the Classic assessment engine.
 
-</td></tr><tr><td id="d304504e339">
+</td></tr><tr><td id="d307360e341">
 
 **To add notes or comments and review questionnaire activity**
 

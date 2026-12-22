@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use generative AI skills, Using AI in Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate product compliance summaries by using ServiceNow Otto for Software Asset Management \(SAM\)
@@ -84,15 +88,15 @@ When you run reconciliation with grouping, product summarization and recommended
 
 6.  You can perform the following actions on the generated summary.
 
-<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d276760e271">
+<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d283691e273">
 
 Action
 
-</th><th align="left" id="d276760e274">
+</th><th align="left" id="d283691e276">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d276760e280">
+</th></tr></thead><tbody><tr><td id="d283691e282">
 
 **Copy to clipboard icon**
 
@@ -100,7 +104,7 @@ Description
 
 Copies the summary to a clipboard.
 
-</td></tr><tr><td id="d276760e289">
+</td></tr><tr><td id="d283691e291">
 
 **Refresh icon**
 
@@ -108,7 +112,7 @@ Copies the summary to a clipboard.
 
 Regenerates the product summary and recommended actions.
 
-</td></tr><tr><td id="d276760e298">
+</td></tr><tr><td id="d283691e300">
 
 **Feedback**
 

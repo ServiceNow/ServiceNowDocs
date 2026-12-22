@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Time sheet policies, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a time sheet policy
@@ -24,7 +26,7 @@ Role required: timecard\_admin
 
 1.  Navigate to **All** &gt; **Time Sheets** &gt; **Administration** &gt; **Time Sheet Policies**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  On the form, fill in the fields.
 
@@ -77,8 +79,8 @@ Option to fill in time cards automatically when you enter time in the **Time wor
 
  If a time card does not exist for the task, one is created when the time worked is updated if the following conditions are true:
 
- -   You are a time card user.
--   You are assigned to the task through the **Assigned to** or **Additional assignee list** field.
+ -   You're a time card user.
+-   You're assigned to the task through the **Assigned to** or **Additional assignee list** field.
  By default, this option is not selected.
 
 </td></tr><tr><td>
@@ -138,6 +140,8 @@ Week starts on
 </td><td>
 
 Start day of the week for the time sheet.
+
+ The "Week starts on" setting defines when the work week begins for a specific organization, so each org can align its time sheets to its own calendar. This makes weekly cadence practical to manage at a granular level, such as by org or by time sheet policy.
 
  The default value is Sunday.
 
@@ -236,14 +240,14 @@ Default Policy
 
 </td><td>
 
-Option to set the time sheet policy as the default. The default policy is a global time sheet policy that applies to all users who are not assigned to any other time sheet policy.
+Option to set the time sheet policy as the default. The default policy is a global time sheet policy that applies to all users who aren't assigned to any other time sheet policy.
 
  Only one time sheet policy can be set as the default.
 
- A time sheet policy set as the default policy cannot be deleted. You must first set another policy as the default policy.
+ A time sheet policy set as the default policy can't be deleted. You must first set another policy as the default policy.
 
 </td></tr></tbody>
-</table>4.  Click **Submit**.
+</table>4.  Select **Submit**.
 
 
 ## What to do next

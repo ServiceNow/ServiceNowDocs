@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [rpa hub, bot process settings, attended bot process, unattended bot process, bot process rpa hub, bot process configuration rpa hub, attended bot process form, unattended bot process form, rpa hub]
 breadcrumb: [Configuring a bot process record, Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a bot process configuration record in RPA Hub
@@ -43,15 +47,15 @@ When you associate the bot process configuration record with a bot process recor
 
 2.  Create a bot process configuration record from either the list icon or from the plus icon.
 
-<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d597479e164">
+<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d594894e166">
 
 Option
 
-</th><th align="left" id="d597479e167">
+</th><th align="left" id="d594894e169">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d597479e173">
+</th></tr></thead><tbody><tr><td id="d594894e175">
 
 **Create a bot process configuration record from the list icon**
 
@@ -62,7 +66,7 @@ Action
 3.  Select **Create Configuration**.
 
 
-</td></tr><tr><td id="d597479e212">
+</td></tr><tr><td id="d594894e214">
 
 **Create a bot process configuration record from the plus icon**
 
@@ -79,15 +83,15 @@ Action
 
 4.  Save the configuration record only or create a configuration record and bot process and then associate the record with the bot process.
 
-<table id="choicetable_twb_ds5_tvb"><thead><tr><th align="left" id="d597479e264">
+<table id="choicetable_twb_ds5_tvb"><thead><tr><th align="left" id="d594894e266">
 
 Option
 
-</th><th align="left" id="d597479e267">
+</th><th align="left" id="d594894e269">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d597479e273">
+</th></tr></thead><tbody><tr><td id="d594894e275">
 
 **Only save the bot process configuration record**
 
@@ -99,7 +103,7 @@ This configuration record is not associated to a bot process. It remains orphane
 
  If you want to associate it with a bot process record later, follow the steps in [Associate a bot process to a bot process configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/select-botprocess.md).
 
-</td></tr><tr><td id="d597479e303">
+</td></tr><tr><td id="d594894e305">
 
 **Create a bot process and bot process configuration record. Then associate the record with the bot process**
 

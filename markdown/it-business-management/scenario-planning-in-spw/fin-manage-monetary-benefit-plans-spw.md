@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage financials for planning items, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create monetary benefit plans for your planning items in Strategic Planning
@@ -38,15 +40,15 @@ Create and manage monetary benefit plans to capture the potential benefits while
 
 4.  Create a monetary benefit plan using one of the following options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d319971e140">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d329159e142">
 
 Option
 
-</th><th align="left" id="d319971e143">
+</th><th align="left" id="d329159e145">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d319971e149">
+</th></tr></thead><tbody><tr><td id="d329159e151">
 
 **Using Monetary benefit plan related list**
 
@@ -56,7 +58,7 @@ Procedure
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d319971e173">
+</td></tr><tr><td id="d329159e175">
 
 **Using finanicals record page**
 

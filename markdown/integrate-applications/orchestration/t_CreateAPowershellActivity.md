@@ -10,6 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Orchestration custom activity templates, Orchestration activity designer, Classic Orchestration, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a PowerShell activity
@@ -32,7 +38,7 @@ ServiceNow supports PowerShell 3.0 to 5.1.
 
 2.  After setting up [general properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/orchestration/General-Flds-Templates.md) and [creating input variables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/orchestration/CreateInputVariables.md), configure the PowerShell Execution Command.
 
-<table id="choicetable_asj_mzp_vz"><tbody><tr><td id="d607586e118">
+<table id="choicetable_asj_mzp_vz"><tbody><tr><td id="d605070e120">
 
 **[Map the input variables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/orchestration/CreateInputVariables.md)**
 
@@ -40,7 +46,7 @@ ServiceNow supports PowerShell 3.0 to 5.1.
 
 Use the variables you created to configure the command that Orchestration executes on the MID Server.
 
-</td></tr><tr><td id="d607586e134">
+</td></tr><tr><td id="d605070e136">
 
 **Target host**
 
@@ -48,7 +54,7 @@ Use the variables you created to configure the command that Orchestration execut
 
 Host name or IP address of the target server for this PowerShell activity.
 
-</td></tr><tr><td id="d607586e143">
+</td></tr><tr><td id="d605070e145">
 
 **Script type**
 
@@ -58,7 +64,7 @@ Type of PowerShell script to run on the PowerShell host. Available options are:-
 -   MID Server script file
 
 
-</td></tr><tr><td id="d607586e161">
+</td></tr><tr><td id="d605070e163">
 
 **MID Server script file**
 
@@ -66,7 +72,7 @@ Type of PowerShell script to run on the PowerShell host. Available options are:-
 
 The MID Server script file contains the PowerShell scripts. This field is available when the **Script type** selected is MID Server script file.
 
-</td></tr><tr><td id="d607586e173">
+</td></tr><tr><td id="d605070e175">
 
 **Command**
 
@@ -74,7 +80,7 @@ The MID Server script file contains the PowerShell scripts. This field is availa
 
 PowerShell command the activity executes. This field is available when the **Script type** selected is Custom PowerShell command. You can create your commands by dragging and dropping input variables from the variable builder into this field.
 
-</td></tr><tr><td id="d607586e189">
+</td></tr><tr><td id="d605070e191">
 
 **PowerShell variables**
 
@@ -82,7 +88,7 @@ PowerShell command the activity executes. This field is available when the **Scr
 
 Name-value pairs to pass to the host with PowerShell. You can create these variables manually, or drag input variables into the **Value** field. Encrypted input variables retain their encryption, regardless of the data type settings in this field. If you type in a value and select the **Encrypted** data type, your value appears in plain text. It is only encrypted when it passes to the ECC Queue.
 
-</td></tr><tr><td id="d607586e204">
+</td></tr><tr><td id="d605070e206">
 
 **Use MID Service Account**
 
@@ -90,7 +96,7 @@ Name-value pairs to pass to the host with PowerShell. You can create these varia
 
 If checked, this activity authenticates on the target host using the credentials of the MID Server service account only, without trying any other credentials. **Note:** The **Credential tag** field is not available.
 
-</td></tr><tr><td id="d607586e219">
+</td></tr><tr><td id="d605070e221">
 
 **Credential tag**
 
@@ -98,7 +104,7 @@ If checked, this activity authenticates on the target host using the credentials
 
 Credential tag this activity must use to run PowerShell commands on the host. If this field is left blank, the MID Server tries all the available credentials until it finds a valid one, ending with the MID Server service account. If a credential tag is defined, the MID Server tries the credentials with that tag specified only and does not try the MID Server service account. **Note:** This field is not available when the **Use MID service account** check box is selected.
 
-</td></tr><tr><td id="d607586e234">
+</td></tr><tr><td id="d605070e236">
 
 **Required MID Server capabilities**
 

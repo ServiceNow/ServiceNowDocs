@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [guided selling, playbook, stage exit criteria, opportunity stages, process compliance, mandatory activities]
 breadcrumb: [Opportunity Management, Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure guided selling activities in a playbook

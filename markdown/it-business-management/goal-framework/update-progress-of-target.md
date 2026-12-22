@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create targets for a goal, Manage goals, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update the progress of a manual target
@@ -28,15 +30,15 @@ Role required: sn\_gf.goal\_useror sn\_gf.goal\_admin
 
 1.  Open the target record of the goal using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d281229e63">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d289104e65">
 
 Option
 
-</th><th align="left" id="d281229e66">
+</th><th align="left" id="d289104e68">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d281229e72">
+</th></tr></thead><tbody><tr><td id="d289104e74">
 
 **From the Targets related list**
 
@@ -47,7 +49,7 @@ Steps
 3.  In the Quantitative Targets or Qualitative Targets related list, click **New**.
 
 
-</td></tr><tr><td id="d281229e105">
+</td></tr><tr><td id="d289104e107">
 
 **From the Targets module**
 

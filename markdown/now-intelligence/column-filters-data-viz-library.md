@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-10-13"
 reading_time_minutes: 1
+keywords: [column filters, data visualization library, library filtering]
 breadcrumb: [View, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Column filters in the Data visualization library

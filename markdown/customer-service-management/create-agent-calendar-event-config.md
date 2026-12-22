@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuring an agent calendar, Agent calendar, Schedules and sites, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an event configuration
@@ -35,15 +37,15 @@ Role required: agent\_schedule\_admin
 
 1.  Navigate to **Agent Schedule** &gt; **Event Configuration** and perform one of the following actions.
 
-<table id="choicetable_v4z_cfp_gfb"><thead><tr><th align="left" id="d337527e125">
+<table id="choicetable_v4z_cfp_gfb"><thead><tr><th align="left" id="d351068e127">
 
 Option
 
-</th><th align="left" id="d337527e128">
+</th><th align="left" id="d351068e130">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d337527e134">
+</th></tr></thead><tbody><tr><td id="d351068e136">
 
 **Create a configuration from an existing event configuration**
 
@@ -54,7 +56,7 @@ Description
 
 A copy of the selected event type configuration is created.
 
-</td></tr><tr><td id="d337527e157">
+</td></tr><tr><td id="d351068e159">
 
 **Create a new event configuration**
 

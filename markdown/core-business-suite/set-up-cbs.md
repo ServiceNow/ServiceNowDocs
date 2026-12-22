@@ -43,7 +43,7 @@ Role required: admin
 
 ## What to do next
 
-Install the Core Business Suite applications. For more information, see .
+Install the Core Business Suite applications. For more information, see [Install Core Business Suite applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/install-cbs-apps.md).
 
 -   **[Core Business Suite default configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/cbs-default-configs.md)**  
 Details of the default configurations for Core Business Suite.

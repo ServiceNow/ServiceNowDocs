@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/widget-
 release: brazil
 topic_type: concept
 last_updated: "2026-10-01"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [Widget Builder, Widgets catalog, Editor, Build Service]
 breadcrumb: [Lux widgets, Build with Lux, Lux Development, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
@@ -21,11 +21,11 @@ The Widgets catalog lists every widget on the instance, except internal widgets.
 
 -   Use the search box to filter widgets by name.
 -   Select **Create widget** to open a new widget in the Editor.
--   Select a widget's action menu for **Edit**, **Clone**, or **Delete**.
+-   Select the widget action menu for **Edit**, **Clone**, or **Delete**.
 
 Use the scope picker in the header to choose which application scope a widget you create lands in.
 
-A widget included with the base system, or one from a store app rather than created by you, shows a locked state. Trying to edit or delete it is blocked. For details, see [Customize a base system widget](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/customize-a-base-system-widget.md).
+A widget included with the base system, or 1 from a store app rather than created by you, shows a locked state. Trying to edit or delete it is blocked. For details, see [Customize a base system widget](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/customize-a-base-system-widget.md).
 
 ## Editor
 
@@ -55,4 +55,6 @@ Selecting Save or Publish hands the widget to the Build Service, an in-browser b
 **Note:** The first time you open the Editor, Widget Builder sets up the Build Service. A modal shows progress while this completes, it can take a few minutes.
 
 \[Omitted image "aiux-builder-build-service-setup.png"\] Alt text: Build Service setup progress modal
+
+**Parent Topic:**[Lux widgets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/widgets.md)
 

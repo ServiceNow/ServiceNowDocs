@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/u
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Commercial Lines Servicing, Property and Casualty Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+reading_time_minutes: 1
+breadcrumb: [Insurance servicing, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Commercial Lines Servicing
@@ -91,12 +93,4 @@ Underwriter
 Views the status of and works on underwriting tasks.
 
 </td></tr></tbody>
-</table>-   **[Request, review, and approve change coverage request workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/request-review-approve-change-coverage-request-workflows-commercial-lines.md)**  
-Learn how agents, using the change coverage limits workflows, resolve service requests for requesting, reviewing, and approving policy change requests.
--   **[Submit a policy service request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/submit-ins-policy-service-request-commercial-lines-servicing.md)**  
-Help your customers by submitting a policy service request for them.
--   **[Work on a policy service case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/work-commercial-policy-case.md)**  
-Review a policy case for a policy service request and update its details to trigger its workflow.
-
-**Parent Topic:**[Commercial Lines Servicing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-ins-commercial-policy-ops-landing-page.md)
-
+</table>

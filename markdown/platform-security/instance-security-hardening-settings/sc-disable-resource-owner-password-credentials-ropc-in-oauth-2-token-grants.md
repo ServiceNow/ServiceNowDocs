@@ -1,5 +1,5 @@
 ---
-title: Disable resource owner password credentials \(ROPC\) in OAuth 2 token grants \[New in Security Center 7.0\]
+title: Disable resource owner password credentials \(ROPC\) in OAuth 2 token grants
 description: Prevent Resource Owner Password Credentials \(ROPC\) from granting OAuth 2 tokens.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-disable-resource-owner-password-credentials-ropc-in-oauth-2-token-grants.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Authentication, Hardening settings, Platform Security]
 ---
 
-# Disable resource owner password credentials \(ROPC\) in OAuth 2 token grants \[New in Security Center 7.0\]
+# Disable resource owner password credentials \(ROPC\) in OAuth 2 token grants
 
 Prevent Resource Owner Password Credentials \(ROPC\) from granting OAuth 2 tokens.
 

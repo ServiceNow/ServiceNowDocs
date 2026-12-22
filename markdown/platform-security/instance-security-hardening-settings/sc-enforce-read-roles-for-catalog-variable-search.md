@@ -1,5 +1,5 @@
 ---
-title: Enforce Read Roles for Catalog Variable Search \[New in Security Center 7.0\]
+title: Enforce read roles for catalog variable search
 description: Use system properties to ensure that only catalog variables with an empty read role are indexed for search.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-read-roles-for-catalog-variable-search.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Enforce Read Roles for Catalog Variable Search \[New in Security Center 7.0\]
+# Enforce read roles for catalog variable search
 
 Use system properties to ensure that only catalog variables with an empty read role are indexed for search.
 

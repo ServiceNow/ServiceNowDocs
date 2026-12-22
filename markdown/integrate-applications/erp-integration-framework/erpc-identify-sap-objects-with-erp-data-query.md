@@ -7,10 +7,12 @@ release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: task
-last_updated: "2026-11-03"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
 keywords: [erp, zero, copy, connector, sap, ai, otto, skill, data query, table, bapi, odata, endpoint, model]
 breadcrumb: [ERP models, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Identify SAP objects for a model with the ERP data query skill
@@ -23,9 +25,9 @@ Role required: sn\_erp\_integration.erp\_ai\_user
 
 The ServiceNow Otto for Zero Copy Connector plugin is installed. For more information, see [Install the ServiceNow Otto for Zero Copy Connector plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-install-the-erp-ai-plugin.md).
 
-## About this task
+The ERP data query skill is activated. For more information, see [Activate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md).
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+## About this task
 
 Use the ERP data query skill to find the correct SAP data source without looking it up manually. For example, ask for the OData endpoint that returns the data you need, and then use it in a model operation.
 
@@ -63,7 +65,7 @@ Add the SAP object to a model. For more information, see [Create a model](https:
 **Related topics**  
 
 
-[View and deactivate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md)
+[Activate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md)
 
 [Set access controls for ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-set-access-for-erp-skills.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [request AI use case form, AI system intake form, intake fields]
 breadcrumb: [Request an AI use case, Use, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Request an AI use case form
@@ -133,7 +135,7 @@ One or more business applications to associate with the AI system. This field is
 -   If you don't select a business application, intake and onboarding continue without interruption.
 -   Retired business applications aren't available for selection.
 
-For more information, see [AI Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md).
+For more information, see [Super Intelligence Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md).
 
  **Note:** Starting in version 23.1.1, availability depends on the Enterprise Architecture for AICT plugin instead. If AI Risk and Compliance, Enterprise Architecture Workspace, and Control Tower Core are upgraded out of sync, this field's behavior and your existing business application associations may be temporarily affected. For more information, see [Enterprise Architecture for AICT plugin installation and upgrade considerations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-ea-common-upgrade-considerations.md).
 

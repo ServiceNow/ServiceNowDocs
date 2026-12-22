@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Generating expense lines based on assets or users, Create a contract rate card, Contracts, Contract Management use, Contract Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a rate card and assign a user or asset

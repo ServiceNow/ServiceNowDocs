@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Explore entities, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Entity scoping in GRC
@@ -37,6 +39,8 @@ Create and edit entity types and map them to existing ServiceNow® tables for wh
 Entities can be created manually, rather than generating them from the entity types. Entities can also be created without needing to refer to an existing ServiceNow® table, like assets, applications, business services, or processes.
 -   **[Relate entities to each other](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/relate-profiles-to-each-other.md)**  
 Create relationships between entities to understand how controls and risks affect each other and how they affect the enterprise.
+-   **[Relate entities to form a hierarchy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/relate-entities-in-workspace.md)**  
+Add upstream and downstream entities to an entity to show how the entities depend on each other and how they affect the enterprise.
 
 **Parent Topic:**[Exploring the entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/exploring-the-entities.md)
 

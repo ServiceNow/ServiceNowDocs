@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Inventory and stockroom operations, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View RFID information of assets
@@ -24,15 +26,15 @@ Role required: asset
 
 1.  Navigate to a hardware asset for which you want to view the RFID information.
 
-<table id="choicetable_l5h_2mg_ywb"><thead><tr><th align="left" id="d203210e52">
+<table id="choicetable_l5h_2mg_ywb"><thead><tr><th align="left" id="d207257e54">
 
 Interface
 
-</th><th align="left" id="d203210e55">
+</th><th align="left" id="d207257e57">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d203210e61">
+</th></tr></thead><tbody><tr><td id="d207257e63">
 
 **Core UI**
 
@@ -44,7 +46,7 @@ Action
 4.  Select **Open Record** to view the RFID information of the asset.
 
 
-</td></tr><tr><td id="d203210e109">
+</td></tr><tr><td id="d207257e111">
 
 **Hardware Asset Workspace**
 

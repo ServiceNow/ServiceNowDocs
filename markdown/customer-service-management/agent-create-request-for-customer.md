@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a request on behalf of a customer or consumer
@@ -39,15 +41,15 @@ Customer service agents can browse the catalog and make a selection to create a 
 
 5.  To complete the request, do one of the following.
 
-<table id="choicetable_vjq_k4q_g3b"><thead><tr><th align="left" id="d127529e120">
+<table id="choicetable_vjq_k4q_g3b"><thead><tr><th align="left" id="d131734e122">
 
 Interface
 
-</th><th align="left" id="d127529e123">
+</th><th align="left" id="d131734e125">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d127529e129">
+</th></tr></thead><tbody><tr><td id="d131734e131">
 
 **CRM Workspace**
 
@@ -60,7 +62,7 @@ Complete these steps:
 3.  Click **Checkout**.
  The system creates the request and displays the request number. Click **View Details** to open the request record.
 
-</td></tr><tr><td id="d127529e174">
+</td></tr><tr><td id="d131734e176">
 
 **Platform interface**
 

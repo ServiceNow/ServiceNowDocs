@@ -17,7 +17,7 @@ Create an AI agent and add desktop action tool in AI Agent Studio to mimic human
 
 ## AI agent and agentic workflow for AI Desktop Actions
 
-In the ServiceNow agentic ecosystem, an AI agent is a set of large language model \(LLM\) instructions and tools that can perform specific tasks. The AI agents can perform specific tasks and functions, often using natural language instead of traditional code. For more information creating AI agents, see .
+In the ServiceNow agentic ecosystem, an AI agent is a set of large language model \(LLM\) instructions and tools that can perform specific tasks. The AI agents can perform specific tasks and functions, often using natural language instead of traditional code. For more information creating AI agents, see [Create an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-aia-new.md).
 
 AI agents process instructions, generate execution plans, and run desktop actions autonomously and semi-autonomously across legacy systems, thick client applications, and web applications lacking APIs or backend integrations. AI agents can interpret your goal and map them to one or more desktop actions via metadata \(capabilities, inputs, and outputs\).
 
@@ -30,11 +30,11 @@ Use AI agents to do the following tasks for your organization:
 
 Trigger conditions aren't supported for AI agents that execute desktop actions. You must manually trigger these agents from the system where the AI Desktop Actions application is installed.
 
-For adaptive desktop actions, an AI agent named **Web Automation Agent** and agentic workflow named **Web Automation** are provided by default when you install AI Desktop Actions. You can create a different agentic workflow referencing this AI agent or AI agent that you created. For more information about creating agentic workflows, see .
+For adaptive desktop actions, an AI agent named **Web Automation Agent** and agentic workflow named **Web Automation** are provided by default when you install AI Desktop Actions. You can create a different agentic workflow referencing this AI agent or AI agent that you created. For more information about creating agentic workflows, see [Create an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-aw-new.md).
 
 ## Desktop action tool for an AI agent
 
-Desktop actions are tools that AI agents use to interact with web and desktop applications. An AI agent uses a desktop action to automate tasks in desktop-based or web-based applications on the end user's system. You can create a desktop action or add an existing one as a tool to your AI agent. For more information about adding desktop action tools, see .
+Desktop actions are tools that AI agents use to interact with web and desktop applications. An AI agent uses a desktop action to automate tasks in desktop-based or web-based applications on the end user's system. You can create a desktop action or add an existing one as a tool to your AI agent. For more information about adding desktop action tools, see [Add a desktop action tool to an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-desktop-action-new.md).
 
 There are two types of desktop actions.
 
@@ -54,7 +54,7 @@ There are two types of desktop actions.
 
 ## Testing an AI agent or agentic workflow
 
-Test an AI agent or agentic workflow that uses adaptive desktop actions in AI Agent Studio to evaluate its performance. For more information, see .
+Test an AI agent or agentic workflow that uses adaptive desktop actions in AI Agent Studio to evaluate its performance. For more information, see [Manually test an agentic AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/test-ai-asset-new.md).
 
 **Related topics**  
 

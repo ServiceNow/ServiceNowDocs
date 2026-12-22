@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing agent skills,schedules, and tasks, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Allow agents to start traveling before their scheduled work hours
@@ -34,15 +36,15 @@ Role required: wm\_dispatcher, wm\_manager, wm\_admin, or admin
 
 4.  To add or update user records, do one of the following.
 
-<table id="choicetable_pnx_tzm_vgb"><thead><tr><th align="left" id="d91011e128">
+<table id="choicetable_pnx_tzm_vgb"><thead><tr><th align="left" id="d94121e130">
 
 Option
 
-</th><th align="left" id="d91011e131">
+</th><th align="left" id="d94121e133">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d91011e137">
+</th></tr></thead><tbody><tr><td id="d94121e139">
 
 **Add a new record for this user**
 
@@ -55,7 +57,7 @@ Description
 5.  Click **Submit**.
 
 
-</td></tr><tr><td id="d91011e178">
+</td></tr><tr><td id="d94121e180">
 
 **Updated an existing record**
 

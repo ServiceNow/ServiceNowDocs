@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-12"
 reading_time_minutes: 3
 breadcrumb: [Explore, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Status reporting in Project Workspace
@@ -47,6 +49,8 @@ Status report templates simplify the process of generating project updates by pr
 -   One Page Status Report: This template provides a concise one-page summary of key project metrics, making it ideal for quick updates where a high-level overview is sufficient.
 -   Default Status Report: This template includes a more comprehensive range of data points, covering areas such as milestones, risks, issues, decisions, and change requests. It offers a detailed view of the project's progress and status, similar to a classic status report.
 
+To include a risk, issue, decision, action, or change request in a status report, select **Show on project status report** on that record.
+
 -   You can create a status report using one of the existing templates: [Create a status report in Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/create-a-status-report-in-project-workspace.md)
 -   You can also create your own status report template from scratch: [Create a status report or docs template in Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/create-a-status-report-template-project-workspace.md)
 
@@ -63,11 +67,11 @@ This reduces manual effort and helps stakeholders quickly understand what change
 
 ## AI project health prediction
 
-ServiceNow Otto health outcomes \(such as red/yellow/green\) are determined by admin-configured criteria. The test plan for the feature specifically validates rules such as:
+ServiceNow Otto health outcomes \(such as red/yellow/green\) are determined by admin-configured criteria. Overall health follows these rules:
 
--   Including all dimensions \(schedule/cost/resource/scope\) in overall health rollups.
--   Handling missing/incomplete dimension configuration.
--   Rollup behavior like “overall = red if any dimension is red”.
+-   Overall health includes all dimensions: schedule, cost, resources, and scope.
+-   Dimensions with missing or incomplete configuration are handled in the rollup.
+-   If any dimension is red, overall health is red.
 
 **Parent Topic:**[Exploring Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/exploring-project-workspace.md)
 

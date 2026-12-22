@@ -7,9 +7,11 @@ release: brazil
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-12"
 reading_time_minutes: 5
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Google Cloud Storage Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Cloud Storage spoke v1.1.1 is the latest version. For version history of the spoke, see [Google Cloud Storage spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-storage.html).
+Google Cloud Storage spoke v1.1.2 is the latest version. For version history of the spoke, see [Google Cloud Storage spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-storage.html).
 
 ## Spoke dependencies
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Control Objective Impact Analyzer skill, Gen AI skill, Impacted control objectives]
 breadcrumb: [ServiceNow Otto for Integrated Risk Management \(IRM\), Policy and Compliance Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use Control Objective Impact Analyzer skill to identify control objectives
@@ -23,7 +25,7 @@ Role required: sn\_grc\_sharegenai.compliance\_library\_gen\_ai\_user
 
 Verify that the Control Objective Impact Analyzer skill is activated.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 ## Procedure
 

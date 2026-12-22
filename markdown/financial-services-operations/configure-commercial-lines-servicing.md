@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Commercial Lines Servicing, Property and Casualty Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Insurance servicing, Insurance, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Commercial Lines Servicing
@@ -28,15 +30,15 @@ Role required: sn\_ins\_policy\_b2b.admin or admin
 
 2.  Review the installed components and modify them or add new ones as applicable.
 
-<table id="choicetable_ajc_kk5_z4b"><thead><tr><th align="left" id="d36049e125">
+<table id="choicetable_ajc_kk5_z4b"><thead><tr><th align="left" id="d36373e131">
 
 Task
 
-</th><th align="left" id="d36049e128">
+</th><th align="left" id="d36373e134">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d36049e137">
+</th></tr></thead><tbody><tr><td id="d36373e143">
 
 **Configure service definitions**
 
@@ -46,7 +48,7 @@ Description
 -   Commercial Lines Underwriting
 
 
-</td></tr><tr><td id="d36049e170">
+</td></tr><tr><td id="d36373e176">
 
 **Configure record producers**
 
@@ -54,7 +56,7 @@ Description
 
 [Create or modify record producers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/create-modify-record-producers-fso-apps.md) to define request forms.
 
-</td></tr><tr><td id="d36049e190">
+</td></tr><tr><td id="d36373e196">
 
 **Create flows**
 
@@ -62,7 +64,7 @@ Description
 
 [Create flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-flow-designer-flows-fso-apps.md) using Workflow Studio.
 
-</td></tr><tr><td id="d36049e212">
+</td></tr><tr><td id="d36373e218">
 
 **Configure playbooks**
 
@@ -70,7 +72,7 @@ Description
 
 [Edit or create a new playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-playbooks-fso-apps.md) using Playbooks.
 
-</td></tr><tr><td id="d36049e234">
+</td></tr><tr><td id="d36373e240">
 
 **Configure CRM Workspace**
 
@@ -78,7 +80,7 @@ Description
 
 [Configure CRM Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-csm-workspace-fso-apps.md) to enable requesters, contributors, and processors to interact with customers, and create and work on cases.
 
-</td></tr><tr><td id="d36049e261">
+</td></tr><tr><td id="d36373e267">
 
 **Modify interceptors and workspace record type selectors**
 
@@ -86,7 +88,7 @@ Description
 
 [Modify interceptors and workspace record type selectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-request-types-fso.md) to configure policy request types.
 
-</td></tr><tr><td id="d36049e280">
+</td></tr><tr><td id="d36373e286">
 
 **Configure user groups**
 
@@ -94,7 +96,7 @@ Description
 
 [Configure user groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-groups-fso.md) for assignment of cases and tasks. You can also assign roles to groups and users.
 
-</td></tr><tr><td id="d36049e299">
+</td></tr><tr><td id="d36373e305">
 
 **Configure assignment rules**
 
@@ -102,7 +104,7 @@ Description
 
 [Configure assignment rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-assignment-rules-fso-applications.md) to identify cases that meet certain conditions and then route those cases to agents.
 
-</td></tr><tr><td id="d36049e316">
+</td></tr><tr><td id="d36373e322">
 
 **Configure Service Level Agreements \(SLAs\)**
 
@@ -110,7 +112,7 @@ Description
 
 [Configure the installed SLAs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-sla-definitions-fso-cases.md) to configure SLA timings for policy service cases and tasks.
 
-</td></tr><tr><td id="d36049e335">
+</td></tr><tr><td id="d36373e341">
 
 **Configure Document Processor**
 
@@ -120,5 +122,3 @@ Description
 
 </td></tr></tbody>
 </table>
-**Parent Topic:**[Commercial Lines Servicing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-ins-commercial-policy-ops-landing-page.md)
-

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Safety inspections and audits, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add an action for a safety inspection or audit
@@ -42,15 +44,15 @@ For information on adding an action for a safety inspection or audit through Mob
 
     **Note:** You can add actions from the Actions tab on the record or by using the Action planner in the contextual sidebar. For more information on Action planner, see [Create and manage a safety action in the Action planner](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-core/hs-create-action-in-action-planner.md).
 
-<table id="choicetable_nd5_sdp_c1c"><thead><tr><th align="left" id="d753153e164">
+<table id="choicetable_nd5_sdp_c1c"><thead><tr><th align="left" id="d770534e166">
 
 Option
 
-</th><th align="left" id="d753153e167">
+</th><th align="left" id="d770534e169">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d753153e173">
+</th></tr></thead><tbody><tr><td id="d770534e175">
 
 **From an inspection record**
 
@@ -61,7 +63,7 @@ Steps
 3.  In the **Inspection actions** tab, select **New**.
 
 
-</td></tr><tr><td id="d753153e206">
+</td></tr><tr><td id="d770534e208">
 
 **From an audit record**
 
@@ -72,7 +74,7 @@ Steps
 3.  In the **Audit actions** tab, select **New**.
 
 
-</td></tr><tr><td id="d753153e239">
+</td></tr><tr><td id="d770534e241">
 
 **From the Findings tab**
 

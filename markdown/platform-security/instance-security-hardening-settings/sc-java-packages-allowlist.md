@@ -1,5 +1,5 @@
 ---
-title: Restrict allowed Java packages \[Updated in Security Center 1.3\]
+title: Restrict allowed Java packages
 description: Configuring these properties protect from dangerous APIs being exposed to the scripting engine.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-java-packages-allowlist.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
-# Restrict allowed Java packages \[Updated in Security Center 1.3\]
+# Restrict allowed Java packages
 
 Configuring these properties protect from dangerous APIs being exposed to the scripting engine.
 

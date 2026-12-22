@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Virtual Agent Designer, Application scope, Unified navigation, Globe icon, Virtual Agent topic]
 breadcrumb: [Create an NLU topic, Build and deploy NLU conversations, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Change the application scope for Virtual Agent Designer topics
@@ -29,7 +32,7 @@ If you have multiple topics open at once, every topic shows its individual scope
 
 ## Procedure
 
-1.  In the unified navigation bar, select the globe icon \(\[Omitted image "icon-scope.png"\] Alt text:\).
+1.  In the unified navigation bar, select the globe icon \[Omitted image "icon-scope.png"\] Alt text:.
 
 2.  Select **Application Scope**, then choose the appropriate scope for your conversations.
 
@@ -40,7 +43,7 @@ If you have multiple topics open at once, every topic shows its individual scope
 
 ## Result
 
-The application scope updates, and the new scope is displayed in the topic page when you refresh or open the topic. When the scope isn’t global, a ring appears around the globe icon \(\[Omitted image "globe-icon-red-ring.png"\] Alt text:\).
+The application scope updates, and the new scope is displayed in the topic page when you refresh or open the topic. When the scope isn’t global, a ring appears around the globe icon \[Omitted image "globe-icon-red-ring.png"\] Alt text:.
 
 If the new scope matches a topic that was locked before, the warning banner disappears and you can edit the topic.
 

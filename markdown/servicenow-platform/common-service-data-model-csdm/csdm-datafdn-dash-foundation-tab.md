@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Reference, Common Service Data Model \(CSDM\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # 'Foundation' stage reports on the CSDM Data Foundations dashboard

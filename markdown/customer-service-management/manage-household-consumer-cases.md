@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring households, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create and manage cases for a consumer or household
@@ -43,7 +45,7 @@ When a consumer case is created or updated, the consumer receives an email notif
 
 3.  Perform one of the following actions.
 
-<table id="choicetable_cyw_rnc_gmb"><tbody><tr><td id="d201136e114">
+<table id="choicetable_cyw_rnc_gmb"><tbody><tr><td id="d207318e116">
 
 **Add a consumer.**
 
@@ -54,7 +56,7 @@ Select a consumer in the **Consumer** field. -   If the consumer belongs to only
 -   If the consumer doesn’t belong to a household, you can leave the **Household** field empty.
 
 
-</td></tr><tr><td id="d201136e147">
+</td></tr><tr><td id="d207318e149">
 
 **Add a household.**
 

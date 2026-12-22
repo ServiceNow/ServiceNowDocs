@@ -6,8 +6,12 @@ canonical_url: https://www.servicenow.com/docs/r/security-management/integrating
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 18
+reading_time_minutes: 19
 breadcrumb: [Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Unified Security Exposure Management integrations
@@ -30,7 +34,17 @@ Unified Security Exposure Management supports multiple third-party integrations 
 
 It centralizes scanner integration through a unified ingestion and normalization pipeline that normalizes assets and exposure findings from across scanners.
 
-**Important:** Unified exposure pipeline cannot be configured alongside the standard scanner integration applications from ServiceNow Store. You must disable all standard scanner integration applications and clear their data before using the unified exposure pipeline.
+**Important:**
+
+-   Unified exposure pipeline cannot be configured alongside the standard scanner integration applications from ServiceNow Store. You must disable all standard scanner integration applications and clear their data before using the unified exposure pipeline.
+-   The following capabilities available with direct scanner integrations are not supported in the unified exposure pipeline. Scanner data is delivered as normalized and deduplicated exports from Unified Security Exposure Management \(USEM\), rather than through direct connections to scanners from the instance.
+    -   Rescan: On-demand rescans cannot be triggered from the instance because scanner connections are managed upstream by USEM.
+    -   Granularity: Custom detection and vulnerable item keys can't be configured, including for container images. The pipeline uses predefined keys.
+    -   Criticality Mapping: Custom criticality mappings aren't supported. Findings are consolidated by USEM rather than received from individual scanner sources.
+    -   Technologies: The Technologies library is not populated because technology data is not imported through the pipeline.
+    -   Reapply Lookup Rules: You can't re-run CI lookup rules on existing discovered items because they aren't associated with individual scanner integrations. CI lookup rules are applied automatically when assets are imported.
+    -   Simulate CI Lookup Rules: You can't simulate CI matching for individual discovered items because matching is performed automatically during asset import, rather than through scanner-specific integrations.
+    -   Get More Details: Additional details for application vulnerable items can't be fetched from scanners because the instance does not have direct scanner connectivity.
 
 For information about installing the Unified Exposure Pipeline application, see [Install Unified Exposure Pipeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/install-unified-exposure-pipeline.md).
 
@@ -88,7 +102,7 @@ Vulnerability Response
 
 Match assets, import third-party vulnerabilities to create vulnerable items.
 
-**Note:** Tenable.io doesn’t support launching rescan on agent-based machines.
+**Note:** Tenable Vulnerability Management doesn’t support launching rescan on agent-based machines.
 
 </td><td>
 
@@ -1454,7 +1468,7 @@ Application security findings.
 
 </td><td>
 
- 
+[Tenable Web Application Scanning Vulnerability Response Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/application-vulnerability-response/tenable-was-integration.md)
 
 </td><td>
 
@@ -2178,7 +2192,7 @@ Application security findings.
 
 </td><td>
 
- 
+[Tenable Web Application Scanning Vulnerability Response Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/application-vulnerability-response/tenable-was-integration.md)
 
 </td><td>
 

@@ -1,5 +1,5 @@
 ---
-title: Configure permissions
+title: Configure permissions for Multi Provider Documents
 description: Configure permission for roles and groups for multi provider documents.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/document-management-services/configure-permissions-mp.html
@@ -9,10 +9,10 @@ classification: document-management-services
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Using Multi Provider Document Services Framework, Multi Provider Document Services Framework, Document Services, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [Multi Provider Document Services Framework, Document Services, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Configure permissions
+# Configure permissions for Multi Provider Documents
 
 Configure permission for roles and groups for multi provider documents.
 
@@ -40,6 +40,4 @@ Role required: admin
 
 9.  Select **Submit**.
 
-
-**Parent Topic:**[Using Multi Provider Document Services Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/use-mp-document-services-framework.md)
 

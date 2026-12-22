@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure stockrooms, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a stock rule
@@ -33,15 +35,15 @@ Role required: inventory\_admin
 
 1.  Create a stock rule.
 
-<table id="choicetable_ggf_c2c_tfc"><thead><tr><th align="left" id="d289602e85">
+<table id="choicetable_ggf_c2c_tfc"><thead><tr><th align="left" id="d296754e87">
 
 Interface
 
-</th><th align="left" id="d289602e88">
+</th><th align="left" id="d296754e90">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d289602e94">
+</th></tr></thead><tbody><tr><td id="d296754e96">
 
 **Core UI**
 
@@ -51,7 +53,7 @@ Action
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d289602e130">
+</td></tr><tr><td id="d296754e132">
 
 **Hardware Asset Workspace**
 

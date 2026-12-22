@@ -9,6 +9,8 @@ last_updated: "2026-09-24"
 reading_time_minutes: 4
 keywords: [EA MCP server]
 breadcrumb: [MCP for Enterprise Architecture, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Explore MCP for Enterprise Architecture

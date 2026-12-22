@@ -8,13 +8,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Account onboarding playbook, Configure, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the onboarding playbook activities
 
 Use Playbooks in Workflow Studio to configure the account onboarding playbook activities.
 
-In Playbooks, an activity represents one step in your overall business process. You can sequence many activities together in the stages of your process. A stage is made up of many sequenced activities that are grouped in a logical way. You can add or create your own activity definitions, or delete an activity that is not required. For more details, see [Playbook builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/exploring-process-automation-designer.md).
+In Playbooks, an activity represents one step in your overall business process. You can sequence many activities together in the stages of your process. A stage is made up of many sequenced activities that are grouped in a logical way. You can add or create your own activity definitions, or delete an activity that is not required. For more details, see [Playbook designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/exploring-process-automation-designer.md).
 
 \[Omitted image "account-lifecycle-pad.png"\] Alt text: Process Automation Designer: Account lifecycle onboarding
 

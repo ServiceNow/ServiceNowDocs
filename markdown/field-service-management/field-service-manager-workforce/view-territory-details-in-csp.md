@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing territories and agents, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View territory information in contextual side panel
@@ -40,15 +42,15 @@ Territory Key Performance Indicators \(KPIs\) offer valuable insights into the p
 
 3.  View details in the contextual side panel.
 
-<table id="choicetable_wc2_mgn_2yb"><thead><tr><th align="left" id="d157894e125">
+<table id="choicetable_wc2_mgn_2yb"><thead><tr><th align="left" id="d163377e127">
 
 To view
 
-</th><th align="left" id="d157894e128">
+</th><th align="left" id="d163377e130">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d157894e134">
+</th></tr></thead><tbody><tr><td id="d163377e136">
 
 **Map overlay data items**
 
@@ -58,7 +60,7 @@ Do the following
 -   You can customize the display using the Settings icon \(\[Omitted image "IconPersonalizeList.png"\] Alt text: Settings icon\).
 
 
-</td></tr><tr><td id="d157894e158">
+</td></tr><tr><td id="d163377e160">
 
 **Territory**
 

@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure DCE Visualizations, Data context engine, Customer success, Configure, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # DCE Insights tables

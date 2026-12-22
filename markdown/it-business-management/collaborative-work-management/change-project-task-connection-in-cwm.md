@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [project task connection, break connection, move task, un-indent]
-breadcrumb: [Integration with Project Workspace, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Integration with Project Workspace, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change or remove the project task connection for a CWM item

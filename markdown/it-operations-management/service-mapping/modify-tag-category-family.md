@@ -9,7 +9,9 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Modify or update tag definitions for tag-based mapping
@@ -18,9 +20,9 @@ You can change tag definitions that Service Mapping uses for tag-based mapping. 
 
 ## Before you begin
 
-If you need to create a new tag category or modify an existing tag category, follow the prerequisites in [Map application services using tags with classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/map-service-tag.md).
+If you need to create a new tag category or modify an existing tag category, follow the prerequisites in [Map service instances using tags with classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/map-service-tag.md).
 
-Review recommendations in [Prepare for mapping application services based on tags](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/prepare-map-service-tag.md).
+Review recommendations in [Prepare for tag-based mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/prepare-map-service-tag.md).
 
 Role required: service\_mapping\_admin
 
@@ -61,7 +63,7 @@ Service Mapping generates new tag-based service candidates that you use to map s
     -   Remove a tag category by clicking the **Mark for deletion** icon next to it.
     -   Modify the use of a tag category already associated with the service family by changing the tag values or the service naming order.
 
-        For multiple tag values, use comma as a separator. The service naming order defines how Service Mapping uses the tag category name in the names of application services generated for the service family.
+        For multiple tag values, use comma as a separator. The service naming order defines how Service Mapping uses the tag category name in the names of service instances generated for the service family.
 
     -   Modify the tag category itself by clicking the tag category name and then defining the CI tag keys.
 5.  Click **Update**.
@@ -69,30 +71,30 @@ Service Mapping generates new tag-based service candidates that you use to map s
 
 ## What to do next
 
-[Remap tag-based application services to reflect tag changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/remap-tag-based-services-tag-changes.md)
+[Remap tag-based service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/remap-tag-based-services-tag-changes.md)
 
-**Parent Topic:**[Application service mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
+**Parent Topic:**[Service instance mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
 
 **Related topics**  
 
 
-[Map multiple application services suggested by classic Service Mapping]()
+[Map multiple service instances suggested by classic Service Mapping]()
 
-[Map application services using tags with classic Service Mapping]()
+[Map service instances using tags with classic Service Mapping]()
 
-[Map multiple application services from a CSV file using classic Service Mapping]()
+[Map multiple service instances from a CSV file using classic Service Mapping]()
 
-[Map a single application service using classic Service Mapping]()
+[Map a single service instance using classic Service Mapping]()
 
-[Fix application service errors in bulk]()
+[Fix service instance errors in bulk]()
 
-[Fix errors in individual application service maps]()
+[Fix errors in individual service maps]()
 
-[Review and approval of application service maps]()
+[Review and approval of service maps]()
 
-[Fine-tune application services to implement owner requests]()
+[Fine-tune service instances]()
 
-[Application service completion]()
+[Service instance completion]()
 
-[Application service analysis and maintenance using classic Service Mapping]()
+[Service instance analysis and maintenance using classic Service Mapping]()
 

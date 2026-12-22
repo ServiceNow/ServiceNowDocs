@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-11-13"
 reading_time_minutes: 2
 keywords: [MCP tools, approval preview, Get Approval Details, approval routing, quote approval, Advanced Approval Management AI, ServiceNow Otto for Advanced Approval Management]
-breadcrumb: [Advanced Approval Management AI, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+breadcrumb: [ServiceNow Otto for Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Preview approval routing in an MCP client
@@ -19,7 +21,7 @@ View the approval routing to be triggered for a quote that has not been submitte
 
 The following applications must be installed and configured on your ServiceNow instance:
 
--   Advanced Approval Management AI
+-   ServiceNow Otto for Advanced Approval Management
 -   Quote Management
 
 Input required: Quote number of a quote in the Draft state.
@@ -30,7 +32,7 @@ Role required: sn\_adv\_appr\_mgmt.approval\_request\_viewer
 
 ## About this task
 
-Use the Get Approval Details tool in Advanced Approval Management AI to see the approval routing that would be triggered if you submitted the quote now. Previewing doesn't submit the quote or change its state. You can then decide whether to adjust your quote before you submit it for approval.
+Use the Get Approval Details tool in ServiceNow Otto for Advanced Approval Management to see the approval routing that would be triggered if you submitted the quote now. Previewing doesn't submit the quote or change its state. You can then decide whether to adjust your quote before you submit it for approval.
 
 You don't invoke the tool directly. Instead, enter a conversational request in your MCP client, which calls the tool for you.
 
@@ -60,7 +62,7 @@ If the quote isn't in the Draft state, the client indicates that previews are av
 
     -   If you want to make further changes to your quote, enter `Update quote`. The client asks if you like to review quote details. You can review the details. Next, if needed, update the quote, perhaps to make pricing adjustments to the quote in your ServiceNow instance.
 
-**Parent Topic:**[Using Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-advanced-approval-mgmt-ai.md)
+**Parent Topic:**[Using ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-advanced-approval-mgmt-ai.md)
 
 **Related topics**  
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Incident Communications Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing incident communications
@@ -20,8 +22,12 @@ Incident Communications Management provides a framework for defining and managin
 An incident communication plan helps you streamline communication for an incident. It defines the stakeholders who should be informed, what information should be shared, when the information should be delivered, and the methods of communication.
 -   **[Communication task definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-communications-management/communication-task-definition.md)**  
 The communication plan involves a series of communication tasks. A communication task definition enables you to specify the mode of communication \(channel\) such as email or SMS and the frequency of communication.
+-   **[Define contact responsibilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-communications-management/define-contact-responsibilities-icm.md)**  
+Define the different contacts or target audience involved in the communication process and their responsibility to understand the expectations from those contacts throughout the process.
 -   **[Communication contact definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-communications-management/communication-contact-definition.md)**  
 Communication contact definitions identify the recipients to whom the communication is sent as part of the communication plan and the responsibilities they handle for each communication task.
+-   **[Define a recipient list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-communications-management/define-recipient-list-icm.md)**  
+Define recipient list to create list of users. Use the recipient list as the contact for a particular communication plan.
 -   **[Communication channel definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-communications-management/communication-channel-definition.md)**  
 You can define a communication channel for each communication task. The communication channel determines which mode of communication to use for the task when a plan is attached to an incident. The modes of communication available are email, SMS, conference, and Slack.
 -   **[Creating ad hoc incident communication plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-communications-management/c_CreateIncidentAlerts.md)**  

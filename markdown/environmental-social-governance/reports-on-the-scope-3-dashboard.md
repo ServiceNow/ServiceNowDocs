@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Scope 3 dashboard, Explore, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Reports on the scope 3 dashboard

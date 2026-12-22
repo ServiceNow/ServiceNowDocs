@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Campaigns, IoC Repository, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define a campaign
@@ -26,15 +28,15 @@ Role required: sn\_ti.admin
 
 3.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d369202e82">
+<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d382121e84">
 
 Field
 
-</th><th align="left" id="d369202e85">
+</th><th align="left" id="d382121e87">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d369202e91">
+</th></tr></thead><tbody><tr><td id="d382121e93">
 
 **Name**
 
@@ -42,7 +44,7 @@ Description
 
 Enter a descriptive name for this campaign.
 
-</td></tr><tr><td id="d369202e100">
+</td></tr><tr><td id="d382121e102">
 
 **Spec Version**
 
@@ -50,7 +52,7 @@ Enter a descriptive name for this campaign.
 
 The version of the STIX specification used to represent this object.The value of this property must be 2.1 for STIX Objects defined according to this specification.
 
-</td></tr><tr><td id="d369202e112">
+</td></tr><tr><td id="d382121e114">
 
 **Source**
 
@@ -58,7 +60,7 @@ The version of the STIX specification used to represent this object.The value of
 
 Specifies the threat source from which this record is created.
 
-</td></tr><tr><td id="d369202e121">
+</td></tr><tr><td id="d382121e123">
 
 **Description**
 
@@ -66,7 +68,7 @@ Specifies the threat source from which this record is created.
 
 A description that provides more details and context about the campaign. This includes its purpose and its key characteristics.
 
-</td></tr><tr><td id="d369202e131">
+</td></tr><tr><td id="d382121e133">
 
 **Aliases**
 
@@ -74,7 +76,7 @@ A description that provides more details and context about the campaign. This in
 
 Alternative names to identify this campaign.
 
-</td></tr><tr><td id="d369202e140">
+</td></tr><tr><td id="d382121e142">
 
 **Objective**
 
@@ -82,7 +84,7 @@ Alternative names to identify this campaign.
 
 The campaign’s primary goal, objective, desired outcome, or intended effect. What the threat actor or intrusion set hopes to accomplish with this campaign.
 
-</td></tr><tr><td id="d369202e149">
+</td></tr><tr><td id="d382121e151">
 
 **Source ID**
 
@@ -90,7 +92,7 @@ The campaign’s primary goal, objective, desired outcome, or intended effect. W
 
 Unique identifier for this object in the threat source.
 
-</td></tr><tr><td id="d369202e158">
+</td></tr><tr><td id="d382121e160">
 
 **Created Time in Source**
 
@@ -98,7 +100,7 @@ Unique identifier for this object in the threat source.
 
 Specifies the time the object is created in the source.
 
-</td></tr><tr><td id="d369202e167">
+</td></tr><tr><td id="d382121e169">
 
 **Modified Time in Source**
 

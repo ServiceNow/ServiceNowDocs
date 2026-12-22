@@ -1,14 +1,14 @@
 ---
 title: ITSM MCP Server release notes
-description: The ServiceNow ITSM MCP Server application connects an AI-enabled Model Context Protocol \(MCP\) client application to your ServiceNow environment using the ITSM MCP Server. This connection enables incident and change management for service desk agents and IT managers, and enables requesters to check and manage their own tickets.Some of the ITSM MCP tools have been renamed and have also been made available to fulfillers and requesters in ITSM MCP Server in this release. Manage incidents, change requests, request items, and on-call schedules with the ITSM MCP Server. Empower requesters to handle their own tickets and access shared tools for approvals and ITSM data queries.
+description: The ServiceNow ITSM MCP Server application connects an AI-enabled Model Context Protocol \(MCP\) client application to your ServiceNow environment using the ITSM MCP Server. This connection enables incident and change management for service desk agents and IT managers, and enables requesters to check and manage their own tickets.An additional role has been added to some of the ITSM MCP Server change management tools. The requester.escalate tool has been removed in the ITSM MCP Server in this release. Use the incident.create\_incident to create incidents directly.Some of the ITSM MCP tools have been renamed and have also been made available to fulfillers and requesters in ITSM MCP Server in this release. Manage incidents, change requests, request items, and on-call schedules with the ITSM MCP Server. Empower requesters to handle their own tickets and access shared tools for approvals and ITSM data queries.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/itsm-mcp-server-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-keywords: [ITSM MCP Server, Model Context Protocol, incident management, change management, ITSM MCP Server, ITSM MCP Server, change management, service catalog, change.query, change.relation, change.analyze]
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+keywords: [ITSM MCP Server, Model Context Protocol, incident management, change management, ITSM MCP Server, ITSM MCP Server, ITSM MCP Server, change management, service catalog, change.query, change.relation, change.analyze]
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # ITSM MCP Server release notes
@@ -28,7 +28,7 @@ Using ITSM MCP Server, manage incidents, change requests, and on-call schedule. 
 -   **On-call scheduling:** Retrieve rosters and shifts, request time off, and query availability through natural-language questions.
 
 
-See [ITSM MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-mcp-server-overview.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -39,10 +39,35 @@ See [ITSM MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDoc
     -   Now Assist for ITSM plugin \(sn\_itsm\_gen\_ai\)
     -   Model Context Protocol Server \(sn\_mcp\_server\)
     -   ITSM MCP Server \(sn\_itsm\_mcp\_server\)
-    For details, see [Activate the ITSM MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/set-up-itsm-mcp-server.md).
+    For details, see .
 
 
 **Parent Topic:**[IT Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-service-management-rn-landing.md)
+
+## Brazil Patch 4 and App version 3.5
+
+An additional role has been added to some of the ITSM MCP Server change management tools. The requester.escalate tool has been removed in the ITSM MCP Server in this release. Use the incident.create\_incident to create incidents directly.
+
+### What's new
+
+-   **ITSM MCP Server tools**
+
+    Use the **incident.create\_incident** tool to create incidents using the REST API without invoking any additional checks or agents.
+
+
+### What's changed
+
+-   **Changes to the ITSM MCP Server tools**
+
+    The itil role has been added to the change.query and change.relation ITSM MCP Server change management tools.
+
+
+### What's deprecated or removed
+
+-   **Removed sn\_itsm\_mcp\_server.request.escalate tool**
+
+    The **sn\_itsm\_mcp\_server.request.escalate** tool has been removed.
+
 
 ## Brazil Patch 1 and Version 3.3
 
@@ -50,7 +75,7 @@ Some of the ITSM MCP tools have been renamed and have also been made available t
 
 ### What's changed
 
--   **[Changes to the ITSM MCP Server tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-mcp-server-tools-reference.md)**
+-   **Changes to the ITSM MCP Server tools**
     -   You need the sn\_mcp\_server.viewer role as the base role to access ITSM MCP server.
     -   The **sn\_itsm\_mcp\_server.incident.get\_details** and **sn\_itsm\_mcp\_server.incident.modify** incident tools are available to both fulfillers and requesters.
         -   As a fulfiller, you can use the **sn\_itsm\_mcp\_server.incident.modify** tool to also escalate incidents.
@@ -61,7 +86,7 @@ Some of the ITSM MCP tools have been renamed and have also been made available t
 
 ### What's deprecated or removed
 
--   **[Deprecated sn\_itsm\_mcp\_server.requester.escalate tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/manage-employee-experience-itsm-mcp-server.md)**
+-   **Deprecated sn\_itsm\_mcp\_server.requester.escalate tool**
 
     The **sn\_itsm\_mcp\_server.requester.escalate** tool is turned off by default. Use **sn\_itsm\_mcp\_server.incident.modify** with the **escalate** and **escalation\_reason** inputs instead.
 
@@ -72,7 +97,7 @@ Manage incidents, change requests, request items, and on-call schedules with the
 
 ### What's new
 
--   **[Managing incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/manage-incidents-itsm-mcp-server.md)**
+-   **Managing incidents**
 
     Use incident management tools to get details, update fields, and find similar incidents in the ITSM MCP Server.
 
@@ -83,7 +108,7 @@ Manage incidents, change requests, request items, and on-call schedules with the
     -   Search for similar incidents using semantic search with `incident.search_similar`, and look up assignment groups and users with `lookup_assignment_groups` and `lookup_users`.
     -   Search similar Knowledge Base \(KB\) articles using `incident.search_similar_kb`, and retrieve details for a published KB article using `incident.get_kb_details`.
     -   Link a KB article to an incident as a related reference using `incident.attach_kb`.
--   **[Managing change requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/manage-change-requests-itsm-mcp-server.md)**
+-   **Managing change requests**
 
     Use change management tools to query, analyze, and update change requests in the ITSM MCP Server.
 
@@ -93,16 +118,16 @@ Manage incidents, change requests, request items, and on-call schedules with the
     -   Analyze changes by recommending assignment groups, retrieving risk and impact data, and suggesting configuration items and templates with `change.analyze`.
     -   Retrieve, search, and aggregate change data, check schedules and conflicts, and score data quality with `change.query`.
     -   List tasks, affected CIs, approvals, incidents, problems, outages, and change policies with `change.relation`.
--   **[Managing request items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/manage-employee-experience-itsm-mcp-server.md)**
+-   **Managing request items**
 
     Use request item tools to create and manage your own tickets in the ITSM MCP Server.
 
     For example:
 
-    -   Create incidents or request catalog items through a guided workflow that includes knowledge base deflection, catalog item redirection, and duplicate detection using `requester.create_incident`.
+    -   Create incidents or request catalog items through a guided workflow that includes knowledge base deflection, catalog item redirection, and duplicate detection using `incident.create`.
     -   Escalate an incident's urgency with a mandatory reason using `requester.escalate`.
     -   Add customer-visible comments to your open incidents or requested items using `requester.add_comment`.
--   **[Managing on-call schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/manage-on-call-schedule-itsm-mcp-server.md)**
+-   **Managing on-call schedules**
 
     Use on-call management tools to look up coverage and manage your on-call schedule in the ITSM MCP Server.
 
@@ -110,7 +135,7 @@ Manage incidents, change requests, request items, and on-call schedules with the
 
     -   Identify current on-call engineers by assignment group or shift name, and view your next or active on-call shift details using `oncall.on_call_lookup`.
     -   Request time off from an on-call shift and arrange coverage through a two-phase analyze-and-create workflow using `oncall.timeoff_request`.
--   **[Using ITSM MCP Server common tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-mcp-server-tools-reference.md)**
+-   **Using ITSM MCP Server common tools**
 
     Use common tools to use with the ITSM MCP Server.
 

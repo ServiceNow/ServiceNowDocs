@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Telecommunications, Media, and Technology \(TMT\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Telecommunications Service Management \(TSM\)
@@ -58,5 +60,5 @@ TSM combines purpose-built applications with CSM and core platform capabilities 
 **Related topics**  
 
 
-[Telecommunications, Media, and Technology \(TMT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/telecom-media-tech-landing.md)
+[customer dispute managementCDMdispute resolution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/telecom-media-tech-landing.md)
 

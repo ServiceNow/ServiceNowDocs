@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure indicators, Configure EA Workspace using the Setup page, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure indicators, Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Activate or turn off an application or capability indicator
@@ -38,8 +40,6 @@ Role required: sn\_apm.apm\_admin
     -   **false**: This state denotes that the indicator is turned off and isn't used to calculate the overall application score by fiscal period.
 7.  Select **OK**.
 
-
-**Parent Topic:**[Configure indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-setup-indicators.md)
 
 **Related topics**  
 

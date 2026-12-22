@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [HL7 FHIR Spoke, FHIR integration, IntegrationHub, Healthcare Operations]
 breadcrumb: [Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # HL7 FHIR Spoke
@@ -17,7 +19,7 @@ The HL7 FHIR Spoke is an Integration Hub action pack that gives Workflow Studio 
 
 ## What the HL7 FHIR Spoke provides
 
-The HL7 FHIR Spoke connects ServiceNow to any HL7 FHIR R4-conformant server. It exposes eight read-only Workflow Studio actions — a look-up-by-ID action and a search-and-stream action for each of the four FHIR R4 provider-directory resources: Organization, Location, Practitioner, and PractitionerRole. The spoke returns raw FHIR field values as data pills; it does not map them to any ServiceNow data model.
+The HL7 FHIR Spoke connects ServiceNow to any HL7 FHIR R4-conformant server. It exposes nine read-only Workflow Studio actions — a look-up-by-ID action and a search-and-stream action for each of the four FHIR R4 provider-directory resources: Organization, Location, Practitioner, and PractitionerRole. A ninth action counts the resources that match a search. The spoke returns raw FHIR field values as data pills; it does not map them to any ServiceNow data model.
 
 ## Relationship to the EMR Provider Directory Sync
 

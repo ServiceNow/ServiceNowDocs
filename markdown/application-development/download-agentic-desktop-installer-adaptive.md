@@ -27,8 +27,8 @@ Role required: sn\_aia.admin or now\_assist\_panel\_user
 
 2.  On the AI Desktop Actions Downloads page, do any of the following actions to download the required application for macOS:
 
-    -   Select the download icon \(\[Omitted image "image.rpa-hub-download-icon"\] Alt text:\).
-    -   Select the copy link \(\[Omitted image "image.rpa-hub-copyurl-icon"\] Alt text:\). In a browser, right-click and select the **Paste and go** option.
+    -   Select the download icon \(\[Omitted image "rpa-hub-download-icon.png"\] Alt text:\).
+    -   Select the copy link \(\[Omitted image "rpa-hub-copyurl-icon.png"\] Alt text:\). In a browser, right-click and select the **Paste and go** option.
     \[Omitted image "agentic-desktop-download-msi.png"\] Alt text: Downloads page showing available installer files.
 
     The system might prompt you to save or open the file.
@@ -42,6 +42,7 @@ Role required: sn\_aia.admin or now\_assist\_panel\_user
 
 ## What to do next
 
+-   Activate the ServiceNow AI Lens and AI Desktop Actions skills from All &gt; AI Admin Hub &gt; Skills &gt; Platform &gt; Others to enable your users to execute desktop actions using AI. The skills are turned off by default. For more information, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md).
 -   Configure policies and rules to control access to various resources. For more information, see [Controlling what AI Desktop Actions can access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/security_policy_governance_concept.md).
 -   Use AI Desktop Actions to run adaptive desktop actions for desktop and web. For more information, see [Execute adaptive desktop actions for desktop and web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/use_ai_desktop_actions_adaptive.md).
 

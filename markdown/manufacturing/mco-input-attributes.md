@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [MCO input attribute, Manufacturing Commercial Operations, input attribute, sales promotion campaign, Promotion Questionnaire]
 breadcrumb: [Set up Sales promotion, Configure, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an MCO input attribute

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Risk and compliance dashboard for GRC: Metrics, Cybersecurity Executive Dashboard, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Risk and Compliance Dashboard reports and solutions

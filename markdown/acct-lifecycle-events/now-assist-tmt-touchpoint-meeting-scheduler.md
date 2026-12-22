@@ -1,5 +1,5 @@
 ---
-title: ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\) draft and schedule touchpoint meetings agentic workflow
+title: Draft and schedule touchpoint meetings agentic workflow
 description: Use the Draft and schedule touchpoint meetings agentic workflow to schedule and edit a touchpoint meeting for a specific user.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/acct-lifecycle-events/now-assist-tmt-touchpoint-meeting-scheduler.html
@@ -8,9 +8,11 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Touchpoints, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\) draft and schedule touchpoint meetings agentic workflow
+# Draft and schedule touchpoint meetings agentic workflow
 
 Use the Draft and schedule touchpoint meetings agentic workflow to schedule and edit a touchpoint meeting for a specific user.
 

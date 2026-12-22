@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Context inputs in Recommended Actions]
 breadcrumb: [Recommended Actions, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Context inputs in Recommended Actions
@@ -30,6 +32,8 @@ The following data types are supported for a context input:
 -   Reference
 -   Reference dot walked
 -   Sys id
+
+\[Omitted image "ra-context-input.png"\] Alt text: Context inputs in Recommended Actions
 
 ## Configuring a context using a context input
 

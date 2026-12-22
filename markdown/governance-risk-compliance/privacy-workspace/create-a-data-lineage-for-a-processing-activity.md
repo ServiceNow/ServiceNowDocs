@@ -8,8 +8,10 @@ product: Privacy Workspace
 classification: privacy-workspace
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 2
 breadcrumb: [Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add relationships to a hierarchy for a processing activity
@@ -42,15 +44,15 @@ A business user can also define such relationships as part of a privacy assessme
 
 5.  Create new relationships in one the following ways.
 
-<table id="choicetable_y5d_d1q_hkc"><thead><tr><th align="left" id="d299742e143">
+<table id="choicetable_y5d_d1q_hkc"><thead><tr><th align="left" id="d302808e142">
 
 Choice
 
-</th><th align="left" id="d299742e146">
+</th><th align="left" id="d302808e145">
 
 Path
 
-</th></tr></thead><tbody><tr><td id="d299742e152">
+</th></tr></thead><tbody><tr><td id="d302808e151">
 
 **From Hierarchy tab**
 
@@ -60,7 +62,7 @@ Path
 2.  Select **Add**.
 
 
-</td></tr><tr><td id="d299742e182">
+</td></tr><tr><td id="d302808e181">
 
 **From Data lineage map**
 
@@ -103,9 +105,6 @@ Manage relationships from the **Processing data inventory** &gt; **Hierarchy** t
 
 -   To edit a relationship, select the record, and select **Edit**.
 -   To delete a relationship, select the record, and select **Remove**.
-
--   **[Hierarchy relationship forms in Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/new-relationship-forms.md)**  
-When you create a new hierarchy relationship in Privacy Management, you first define how a node is related to another, and then provide details for each related node.
 
 **Parent Topic:**[Using Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/using-privacy-mgmt.md)
 

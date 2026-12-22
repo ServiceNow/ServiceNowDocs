@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Add a reference field, Reference field type, Reference, Field administration, Forms, fields, and lists, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure cascade delete rules
@@ -36,15 +38,15 @@ For example, if you delete a user record that is referenced in the **Caller ID**
 
     **Note:** The option for this field have no effect for tables with m2m relationships, meaning that in this example, if the tables have an m2m relationship, the user record is deleted.
 
-<table id="choicetable_vwv_kpx_rt"><thead><tr><th align="left" id="d371714e116">
+<table id="choicetable_vwv_kpx_rt"><thead><tr><th align="left" id="d381959e118">
 
 Option
 
-</th><th align="left" id="d371714e119">
+</th><th align="left" id="d381959e121">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d371714e125">
+</th></tr></thead><tbody><tr><td id="d381959e127">
 
 **__Clear__ or __-- None --__**
 
@@ -52,7 +54,7 @@ Description
 
 Deleting a record clears references \(default option\).
 
-</td></tr><tr><td id="d371714e140">
+</td></tr><tr><td id="d381959e142">
 
 **__Delete__ or __Cascade__**
 
@@ -62,7 +64,7 @@ Deleting a record also deletes all referencing records. For example, when a user
 
 Use this method with caution.
 
-</td></tr><tr><td id="d371714e158">
+</td></tr><tr><td id="d381959e160">
 
 **__Restrict__**
 
@@ -70,7 +72,7 @@ Use this method with caution.
 
 Deleting a record is restricted unless there are no references to the record. For example, prevent the user record from being deleted if any incident includes a reference to the user.
 
-</td></tr><tr><td id="d371714e170">
+</td></tr><tr><td id="d381959e172">
 
 **__None__**
 

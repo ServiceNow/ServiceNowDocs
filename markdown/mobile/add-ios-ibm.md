@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [IBM MaaS360, Device management, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add the ServiceNow app for iOS to the IBM MaaS360 portal

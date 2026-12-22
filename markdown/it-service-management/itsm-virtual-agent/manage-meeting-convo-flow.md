@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Using ITSM Virtual Agent pre-built topics, ITSM Virtual Agent, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Microsoft Exchange Online meeting management pre-built topic for ITSM Virtual Agent

@@ -8,8 +8,10 @@ product: Service Exchange
 classification: service-exchange
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 6
 breadcrumb: [Configure outbound FDS as consumers, Configure for consumers, Service Exchange for Consumers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create and publish a provider-bound FDS offering definition
@@ -108,7 +110,7 @@ Clear the **Auto publish FDS subscriptions** check box.
 
     6.  If it isn't already selected, select **Send attachments** check box to send attachments.
 
-        When enabled, file attachments linked to records are included in the synchronization.
+        When enabled, file attachments linked to records are included in the synchronization. After the first sync, only attachments added since the previous sync are sent. Send attachments option is selected by default.
 
         **Send attachments** option is selected by default.
 
@@ -120,7 +122,7 @@ Clear the **Auto publish FDS subscriptions** check box.
 
         When enabled, new records created in the destination instance maintain their original sys\_id. However, if an existing record is updated, the sys\_id may not be preserved.
 
-        **Maintain SysID** option is selected by default for non-CMDB tables and not available for CMDB tables.
+        **Maintain SysID** option is selected by default for non-CMDB tables and not available for CMDB tables. The Maintain SysID setting on a dependent offering item must match the setting on its parent offering item. If the settings don't match, the system doesn't save the dependent item and displays an error message.
 
         **Note:** Beginning with Service Exchange version 2.3.18, **Maintain SysID** is supported for both CMDB and non-CMDB tables.
 
@@ -130,7 +132,7 @@ Clear the **Auto publish FDS subscriptions** check box.
 
 8.  Create a dependent relationship for the offering item.
 
-    If the table you're offering depends on another table, you must create a dependent table offering to share the related table. You can create multiple dependent offerings to maintain referential integrity.
+    If the table you're offering depends on another table, you must create a dependent table offering to share the related table. You can create multiple dependent offerings to maintain referential integrity. Use the same Maintain SysID setting on each dependent offering item as on its parent offering item. You can't publish the offering if any setting doesn't match.
 
     1.  Select **Create Dependent Offering Item**.
 
@@ -173,6 +175,8 @@ Clear the **Auto publish FDS subscriptions** check box.
     Adding a provider help you control which providers can subscribe to your data offerings based on specific attributes or conditions. If you don't select any provider, your offering will be available to all the connected providers.
 
 12. Select **Publish**.
+
+    If the Maintain SysID setting on any dependent offering item doesn't match its parent offering item, the offering isn't published and an error message lists the affected items. Update the setting on the listed items, then select Publish again.
 
 
 ## Result

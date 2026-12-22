@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-16"
 reading_time_minutes: 3
 breadcrumb: [Configuring metadata collectors, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # SQL Server Reporting Services \(SSRS\) metadata collector

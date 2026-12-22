@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reports in Security Incident Response, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a report
@@ -41,7 +45,7 @@ Role required: sn\_si.analyst
 6.  Select **Expand** and insert/remove the desired fields.
 
     -   **Common SIR Fields**: The list of most used fields for an incident.
-    -   **All SIR Fields**: All the fields related to an incident. For example, when you are generating a incident report and want to add a field called Short description then you can select that field from the **All SIR Fields**. When you add a field, the short description if the incident is displayed in the report.
+    -   **All SIR Fields**: All the fields related to an incident. For example, when you are generating an incident report and want to add a field called Short description then you can select that field from the **All SIR Fields**. When you add a field, the short description of the incident is displayed in the report.
     -   **Related Records**: The related records of a particular incident. For example, if you want to add any associated observables in the report, you can add it to your report. These related records are displayed in the table format
     -   **Scripts**: To add the date and time of the report, you can add the Current Date Time script to your report. This will add the Report Created Date and Time in report.
 7.  Select **Preview** to view a preview of the report.

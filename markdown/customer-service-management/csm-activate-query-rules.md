@@ -1,18 +1,36 @@
 ---
 title: Activate query rules
-description: Set the query rules system property \[sn\_cs\_queryrules.use\_query\_rules\] value to true. For upgrade customers, once set to true, you must migrate any changes made in before query business rules to the query rules feature and validate them.
+description: Activate query rules by setting the sn\_cs\_queryrules.use\_query\_rules system property to true. If the property is false on your instance, for example after an upgrade, move any customizations that you made to the query business rules into query rules. Validate them before you set the property to true.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/csm-activate-query-rules.html
 release: brazil
-topic_type: concept
-last_updated: "2026-09-10"
+topic_type: task
+last_updated: "2026-12-04"
 reading_time_minutes: 1
-breadcrumb: [Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Activate query rules
 
-Set the query rules system property \[sn\_cs\_queryrules.use\_query\_rules\] value to **true**. For upgrade customers, once set to **true**, you must migrate any changes made in before query business rules to the query rules feature and validate them.
+Activate query rules by setting the **sn\_cs\_queryrules.use\_query\_rules** system property to **true**. If the property is false on your instance, for example after an upgrade, move any customizations that you made to the query business rules into query rules. Validate them before you set the property to true.
 
-Ensure you have sn\_queryrules.admin role to activate the query rules.
+## Before you begin
+
+Role required: sn\_queryrules.admin
+
+## Procedure
+
+1.  Navigate to **All** &gt; **Customer Service** &gt; **Administration** &gt; **Properties**.
+
+2.  Set the **sn\_cs\_queryrules.use\_query\_rules** property to **true**.
+
+3.  Select **Save**.
+
+
+**Related topics**  
+
+
+[CSM Query Rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-query-rules.md)
 

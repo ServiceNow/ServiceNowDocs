@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Insurance Claims Core, Data Models, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Insurance Claims Core tables
@@ -106,7 +108,7 @@ Defines the configuration for claim incidents that can be created as part of the
 -   Display order of the service definitions in the playbook
 -   Whether the service definition is shown in the UI or not
 
-For more information, see [Claim Incident Configuration table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-claims/claim-incident-configuration-table.md).
+For more information, see [Claim Incident Configuration table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/claim-incident-configuration-table.md).
 
 </td></tr><tr><td>
 

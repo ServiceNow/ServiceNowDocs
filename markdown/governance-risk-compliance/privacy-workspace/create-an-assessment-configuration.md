@@ -9,7 +9,9 @@ classification: privacy-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [Create classic assessments, Configure, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create and validate an assessment configuration
@@ -57,5 +59,5 @@ After you create the configurations, you can validate if the responses create th
     2.  Click **Validate**.
 
 
-**Parent Topic:**[Configuring Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/configure-privacy-mgmt.md)
+**Parent Topic:**[Create classic assessments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/create-assessment-template.md)
 

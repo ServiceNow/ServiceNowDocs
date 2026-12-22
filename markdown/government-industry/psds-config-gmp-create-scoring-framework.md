@@ -8,6 +8,12 @@ topic_type: task
 last_updated: "2026-03-18"
 reading_time_minutes: 3
 breadcrumb: [Configure the Merit Review Scoring Framework and Rubric, Set up a grant program, Grants Management, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a custom Merit Review scoring framework for a Grant Program in the Reviewer Service Portal

@@ -8,8 +8,14 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 5
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Lookup component setup
@@ -18,23 +24,15 @@ Look up a record on any table in card format.
 
 ## Before you begin
 
-This component contains a preset configuration. Presets automatically configure properties and event handlers for a component, making the component ready to work when you add it to a page. You can apply one preset to a single instance of a component on a page. For more information, see [Automatically configure components using presets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-A preset connects to a controller, which acts as a data resource for the component. Controllers provide the configuration data and event binding the component needs to function in your experience. For more information see [Bind data to UI pages using controllers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/controllers.md).
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
-
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for Lookup that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-2.  Select the Lookup component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component.
     -   Select the Action bar label you created for your component in the content tree.
@@ -42,11 +40,11 @@ Role required: admin or ui\_builder\_admin
 
 3.  Either select **None** to configure the component properties manually, or select one of the available presets to use pre-configured properties and events for the component.
 
-    When you select the first preset on a page, a configuration panel appears with instructions for configuring the required controller for that preset. For more information, see [Select a component preset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md)
+    When you select the first preset on a page, a configuration panel appears with instructions for configuring the required controller for that preset. For more information, see 
 
 4.  Supply the data that connects a preset to its controller and select **Use**.
 
-    UI Builder automatically configures any other presets in the page to use the same controller with the same configuration. For more information, see [Add a controller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/controllers.md).
+    UI Builder automatically configures any other presets in the page to use the same controller with the same configuration. For more information, see .
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
@@ -55,15 +53,11 @@ Role required: admin or ui\_builder\_admin
 
 Look up a record on any table in card format.
 
-Presets are intended to suit a specific use case. However, you can override a property that has a preset value with a custom configuration if necessary for your design. For details on overriding and resetting presets, see [Override a component preset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-**Important:** Preset values that you override aren't updated automatically when you upgrade the instance.
-
 ### Available presets
 
 -   **__Record lookup__**
 
-    This preset adds event binding for Email request, Phone request, and Open record request for the Lookup component. This preset requires the **Form** controller.
+    This preset adds event binding for Email request, Phone request, and Open record request for the  component. This preset requires the **Form** controller.
 
     Properties included in this preset are: View.
 
@@ -319,20 +313,18 @@ UI view name to use to show fields in the form.
 
 To configure properties manually, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 ## Lookup component events
 
 If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
 
-The Events tab shows the events used by the Lookup component. Events with presets are marked with the **Preset** badge. To show events that do not have preset configurations, select **+ Add event mapping**. If the component has only one event and that event does not have a preset, the event is displayed and is ready for configuration.
+The Events tab shows the events used by the  component. Events with presets are marked with the **Preset** badge. To show events that do not have preset configurations, select **+ Add event mapping**. If the component has only one event and that event does not have a preset, the event is displayed and is ready for configuration.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Lookup actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instruction on how to add and delete event handlers with presets and how to disable an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md) and [Disable preset event mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/disable-preset-event-mappings.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Preset events
 

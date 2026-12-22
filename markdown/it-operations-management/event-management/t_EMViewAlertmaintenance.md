@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [View alert information, Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View all alerts by the maintenance status
@@ -41,7 +43,7 @@ The alert maintenance status can change due to any of these reasons:
 
     A value of **true** indicates that the CI is under maintenance.
 
-    **Note:** If the **Maintenance** field is not visible on the Alert form, personalize the list to add the field. For more information, see Personal lists.
+    **Note:** If the **Maintenance** field is not visible on the Alert form, personalize the list to add the field. For more information, see [Personal lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_PersonalLists.md).
 
 
 **Parent Topic:**[View alert information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/t_EMViewAlert.md)

@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [technical dashboard filter, UI Builder, event handlers, filter component]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a filter on a technical dashboard in UI Builder

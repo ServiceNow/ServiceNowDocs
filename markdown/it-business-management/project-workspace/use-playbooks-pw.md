@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Use Playbooks in Project Workspace
@@ -38,7 +40,7 @@ You can view the **Playbook** menu only if a playbook is active and the project 
 
 2.  Use an existing playbook or create one.
 
-    -   To create a playbook, define the trigger condition in Workflow Studio. For more information, see [Triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/process-automation-designer-triggers.md).
+    -   To create a playbook, define the trigger condition in Workflow Studio. For more information, see [Defining triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/process-automation-designer-triggers.md).
     -   To use an existing playbook:
 
         1.  From the menu, select **Playbooks**.
@@ -49,7 +51,7 @@ You can view the **Playbook** menu only if a playbook is active and the project 
         -   When you select **Mark Complete** or **Skip**, the activity is set to read-only.
         -   A stage is marked complete when all activities within it are either completed or skipped.
         -   Use the **Restart** option \(available at both the activity and stage levels\) to revisit or edit completed or skipped activities.
-    For more information on how to use playbooks, see [Building Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/building-a-process.md) and [Designing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-experience-admins.md).
+    For more information on how to use playbooks, see [Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/building-a-process.md) and [Customizing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-experience-admins.md).
 
 
 **Parent Topic:**[Managing projects with Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/use-projects-pw.md)
@@ -57,7 +59,7 @@ You can view the **Playbook** menu only if a playbook is active and the project 
 **Related topics**  
 
 
-[Running Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-agents-and-fulfillers.md)
+[Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-agents-and-fulfillers.md)
 
 [Playbooks reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/process-automation-designer-reference.md)
 

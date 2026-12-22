@@ -109,6 +109,8 @@ The **Executions** section displays the total number of executions for each AI a
 
 The **Business value configuration** table lists all configured AI assets and the values used to calculate business value metrics. Use this table to review and manage the configuration for each asset.
 
+**Note:** A domain can have up to 30 business value configurations. If you try to add a 31st, the message `Cannot add more than 30 benchmarks` appears and the configuration isn't saved.
+
 -   **Asset type**
 
     The category of the AI asset, such as AI Agent, Skill, or Agentic Workflow.

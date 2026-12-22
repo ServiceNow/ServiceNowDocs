@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-09-29"
 reading_time_minutes: 1
 breadcrumb: [Configure, SPM Enterprise-Wide Deployment, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Map a dashboard to a partition
@@ -47,7 +51,7 @@ In Strategic Planning Workspace, users select a partition from the **Current vie
     |Field|Description|
     |-----|-----------|
     |Experience|Experience that the dashboard applies to, such as **Demand Management**.|
-    |Dashboard|Dashboard to map to the partition for the selected experience.|
+    |Dashboard|Dashboard to map to the partition for the selected experience. Only active dashboards that are visible in **Strategic Planning Workspace** for the selected experience are listed.|
 
 6.  Select **Submit**.
 

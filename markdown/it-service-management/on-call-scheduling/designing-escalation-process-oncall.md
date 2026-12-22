@@ -7,9 +7,11 @@ release: brazil
 product: On-Call Scheduling
 classification: on-call-scheduling
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 3
 breadcrumb: [Escalations in On-Call Scheduling, Defining On-Call Scheduling escalation process, On-Call Scheduling, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Designing an escalation process
@@ -20,7 +22,7 @@ A trigger rule specifies both the conditions under which an escalation process s
 
 ## How a trigger rule works
 
-When a task is created or updated, the instance compares the assignment rules with the rule's conditions to determine whether a condition is met. If there is a match, then the instance activates the workflow or script that is specified by the rule's action. Trigger rules are an extension of assignment rules and they have the same behavior as assignment rules.
+When a task is created or updated, the instance compares the assignment rules with the rule's conditions to determine whether a condition is met. If there is a match, then the instance activates the workflow or script that is specified by the rule's action. Starting with Brazil Patch 4, by default, the instance starts the action after it saves the source record in the database. For more information, see [On-Call Scheduling system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/on-call-scheduling/on-call-properties.md). Trigger rules are an extension of assignment rules and they have the same behavior as assignment rules.
 
 For example, a trigger rule might specify:
 

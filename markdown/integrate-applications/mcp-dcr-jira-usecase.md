@@ -1,18 +1,20 @@
 ---
 title: Dynamic client registration use case: Jira
-description: This use case illustrates manual client registration for Jira.
+description: This use case illustrates dynamic client registration for Jira.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/mcp-dcr-jira-usecase.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Dynamic client registration, Model Context Protocol connectors, Build integrations with connectors, Connect, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Dynamic client registration use case: Jira
 
-This use case illustrates manual client registration for Jira.
+This use case illustrates dynamic client registration for Jira.
 
 ## Before you begin
 
@@ -26,7 +28,7 @@ Role required: admin
 
 3.  Navigate to **Rovo** &gt; **Rovo MCP server**.
 
-4.  Click **Add domain**.
+4.  Select **Add domain**.
 
     \[Omitted image "jira-dcr.png"\] Alt text:
 
@@ -34,7 +36,7 @@ Role required: admin
 
     \[Omitted image "jira-dcr-add-domain.png"\] Alt text:
 
-6.  Click **Add**.
+6.  Select **Add**.
 
 
 ## What to do next

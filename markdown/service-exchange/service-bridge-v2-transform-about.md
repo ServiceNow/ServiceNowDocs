@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [transform framework, data transformation, remote task data, inbound outbound transform]
 breadcrumb: [Remote tasks, Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Transform data with the Service Exchange transform framework

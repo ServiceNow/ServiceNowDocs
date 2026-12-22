@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Certifying services using self-attestation, Manage, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Perform the self-attestation assessment
@@ -36,15 +38,15 @@ Role required: sn\_oper\_res.manager
 
     You can select the type of assessment as shown in the table.
 
-<table id="choicetable_ltj_f4q_xfc"><thead><tr><th align="left" id="d132057e127">
+<table id="choicetable_ltj_f4q_xfc"><thead><tr><th align="left" id="d133822e129">
 
 Choice
 
-</th><th align="left" id="d132057e130">
+</th><th align="left" id="d133822e132">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d132057e136">
+</th></tr></thead><tbody><tr><td id="d133822e138">
 
 **Select __Smart assessment__.**
 
@@ -52,7 +54,7 @@ Description
 
 Select the Smart Assessment method for performing the self-attestation.
 
-</td></tr><tr><td id="d132057e154">
+</td></tr><tr><td id="d133822e156">
 
 **Select __Legacy assessment__.**
 

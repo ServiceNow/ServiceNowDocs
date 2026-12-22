@@ -7,9 +7,11 @@ release: brazil
 product: Workplace Reservation Management
 classification: workplace-reservation-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-29"
 reading_time_minutes: 3
 breadcrumb: [Connect Workplace Reservation Management with Microsoft Teams, Configure, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Authenticate Microsoft Teams with Microsoft Azure
@@ -61,7 +63,7 @@ In order for Workplace Reservation Management to be able to generate Microsoft T
 
     1.  Navigate to **Manage** &gt; **Certificates and secrets**.
 
-    2.  Click **New client secret**
+    2.  Select **New client secret**
 
     3.  In the **Description** field, enter a short description about the secret.
 
@@ -112,18 +114,6 @@ OnlineMeetings.ReadWrite.All
 </td><td>
 
 Read and create online meetings
-
-</td><td>
-
-Create virtual meeting link
-
-</td></tr><tr><td>
-
-Directory.Read.All
-
-</td><td>
-
-Read directory data
 
 </td><td>
 

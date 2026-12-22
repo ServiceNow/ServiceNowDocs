@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Software Asset Workspace, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create user subscriptions in the workspace
@@ -30,15 +32,15 @@ If you’re using Software Asset Workspace, the option to create user subscripti
 
 1.  Navigate to the Create New Software Subscription form.
 
-<table id="choicetable_sw5_ydb_ddc"><thead><tr><th align="left" id="d105397e79">
+<table id="choicetable_sw5_ydb_ddc"><thead><tr><th align="left" id="d107520e81">
 
 Interface
 
-</th><th align="left" id="d105397e82">
+</th><th align="left" id="d107520e84">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d105397e88">
+</th></tr></thead><tbody><tr><td id="d107520e90">
 
 **Core UI**
 
@@ -46,7 +48,7 @@ Action
 
 Navigate to **All** &gt; **Software Asset** &gt; **Software Subscriptions**.
 
-</td></tr><tr><td id="d105397e110">
+</td></tr><tr><td id="d107520e112">
 
 **Software Asset Workspace**
 

@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Virtual Agent, Lite, Quick start, ITSM, IT Service Management, pre-built, conversations, slack, Microsoft, teams, msteams, workplace, facebook, messenger, service portal]
 breadcrumb: [Virtual Agent Lite, Explore NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Quick start for Virtual Agent Lite

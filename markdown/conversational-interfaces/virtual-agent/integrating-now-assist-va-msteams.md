@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Integrating, ServiceNow Otto, Virtual Agent, LLM, Large Language Model, NLU, Natural Language Understanding]
 breadcrumb: [Integrate VA with Teams, Microsoft Teams, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Integrating ServiceNow Otto for Virtual Agent with Microsoft Teams

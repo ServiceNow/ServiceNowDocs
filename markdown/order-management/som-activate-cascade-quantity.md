@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/som-activate-cascade-quantity.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+last_updated: "2026-11-23"
+reading_time_minutes: 2
+breadcrumb: [Relating and bundling product offerings, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Control cascading quantity values in child product offerings
@@ -15,6 +17,8 @@ breadcrumb: [Configuring product offerings and catalogs, Lead-to-cash foundation
 Control how the quantities for child line items in a product offering for an opportunity, quote, or order are calculated by using the **sn\_prd\_pm.enable\_cascade\_quantity** system property.
 
 ## Before you begin
+
+The application scope must be set to Product Catalog Management Core. You can change the application scope using the application picker \[Omitted image "globe-outline-24.svg"\] Alt text: in the Unified Navigation bar.
 
 Role required: admin
 
@@ -38,13 +42,15 @@ However, if you consider the quantity on the child offer as the quantity of the 
     -   Enter `false` to suppress this property if it's currently enabled.
 4.  Select **Update**.
 
-    If you enabled this property, quantity values are cascaded to the child lines for product offers. If you suppressed this property, quantity values are not cascaded to the child lines for product offers.
+    If you enabled this property, quantity values are cascaded to the child lines for product offers. If you suppressed this property, quantity values aren't cascaded to the child lines for product offers.
 
+
+**Parent Topic:**[Relating and bundling product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/relating-bundling-product-offerings.md)
 
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

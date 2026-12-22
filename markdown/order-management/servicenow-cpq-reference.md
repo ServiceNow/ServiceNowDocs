@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow CPQ reference
@@ -20,16 +22,12 @@ View a list of boundaries and limits in ServiceNow CPQ.
 Learn how timeouts for inactive or abandoned configurations improve system efficiency and prevent resource waste.
 -   **[Troubleshooting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/troubleshooting.md)**  
 Steps to take if you encounter problems using ServiceNow CPQ.
--   **[Solution configuration limits](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)**  
-Structural limits that apply to solution configurations, including hierarchy depth, total configuration count, and field mapping constraints.
--   **[Field mapping supported field types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)**  
-Field types that are supported as source and target fields in solution configuration field mappings.
 -   **[ServiceNow Quote Experience: Use cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/transaction-manager-use-cases.md)**  
 View a list of example use cases for ServiceNow CPQ ServiceNow Quote Experience.
--   **[Solution configuration terminology](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)**  
-Terms used in solution configurations and their definitions.
 -   **[Common browser issues while using ServiceNow CPQ](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/common_browser_issues_while_using_logik_io.md)**  
 When cookies are blocked by the browser or by browser extensions, it can interfere with the use of ServiceNow CPQ.
+-   **[Add to Cart API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/cpq-b2b-add-to-cart-api.md)**  
+The Add to Cart API adds configured products to a Salesforce cart, either as a new cart or as an existing cart.
 -   **[ServiceNow CPQ Support Team access to customer Salesforce sites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/logik_ai_support_team_access_to_customer_salesforce_sites.md)**  
 Learn how ServiceNow CPQ support team members can securely access customer Salesforce and ServiceNow CPQ Admin environments for troubleshooting. This article outlines recommended access methods, user-management practices, and considerations for customers with stricter security policies.
 -   **[Common error messages and causes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/common_error_messages_and_causes.md)**  

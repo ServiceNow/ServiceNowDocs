@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Duplicate, copy, publish, Virtual Agent, Lite, topic, ITSM, IT Service Management]
 breadcrumb: [Virtual Agent Lite, Explore NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Duplicate and publish Virtual Agent Lite topics

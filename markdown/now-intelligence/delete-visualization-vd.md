@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-keywords: [Delete a visualization, Delete a report, How to delete a visualization in the Visualization Designer, How to delete a visualization in Platform Analytics experience]
+keywords: [visualization deletion, report deletion, Platform Analytics visualizations]
 breadcrumb: [Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Delete a visualization in the Visualization Designer

@@ -48,5 +48,7 @@ Because the Contract Management Overview module is a type of homepage, you can a
 
 [Condition check definitions]()
 
+[Contract model types]()
+
 [Domain separation and Contract Management]()
 

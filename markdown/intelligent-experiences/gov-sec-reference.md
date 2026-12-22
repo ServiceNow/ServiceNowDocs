@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-sec-reference.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-13"
-reading_time_minutes: 14
+last_updated: "2026-12-09"
+reading_time_minutes: 15
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, reference]
 breadcrumb: [Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Managing AI asset security reference
@@ -117,7 +119,7 @@ Available with generative AI skill
 
 Measures AI agents with elevated permissions such as an agent with admin or security admin permissions that can perform critical actions. Some workflows require that AI agents have elevated permissions to complete.You can filter on a particular AI agent provider. For example, to show AWS agent metrics, filter the metrics by selecting **AWS Bedrock** in the provider drop-down list on the metric details page.
 
-For more details on configuring integrations to show external AI agent provider metrics, see [Configure overview security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-overview.md) and [Configuring integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring-integrations.md).
+For more details on configuring integrations to show external AI agent provider metrics, see [Configure the Privileged AI agents metric](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-overview.md) and [Configuring integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring-integrations.md).
 
 Select **Create Asset Task** to create a task to review the agent's elevated permissions.
 
@@ -131,7 +133,7 @@ Base system
 
 </td><td>
 
-Shows the number of AI asset security events detected, grouped by severity: Critical, High, Medium, and Low.
+Shows the number of AI asset security events detected, grouped by severity: Critical, High, Medium, and Low. You can choose how the event severity is determined. For more information, see [Configure security event severity and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-security-analyzer-agent.md).
 
 </td></tr><tr><td>
 
@@ -143,7 +145,9 @@ Base system
 
 </td><td>
 
-Action items and recommendations based on analysis of AI asset security event trace data to identify potential threats and guardrail violations. Not shown in domain-separated instances. Requires that the Security Analyzer agent is on.AI agents are ranked by their number of Critical security events, then High, Medium, and Low events. Agents that have only High, Medium, or Low events are included. Counts include events from the last six months, and cards refresh every hour. Select **Open** to go to the Security tab of the AI agent's record, **Complete** to mark the recommendation as resolved, or **Delete** to remove it.
+Action items and recommendations based on analysis of AI asset security event trace data to identify potential threats and guardrail violations. Not shown in domain-separated instances. AI agents are ranked by their number of Critical security events, then High, Medium, and Low events. Agents that have only High, Medium, or Low events are included. Counts include events from the last six months, and cards refresh every hour. Select **Open** to go to the Security tab of the AI agent's record, **Complete** to mark the recommendation as resolved, or **Delete** to remove it.
+
+You can choose how the event severity and insights are determined. For more information, see [Configure security event severity and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-security-analyzer-agent.md).
 
 </td></tr></tbody>
 </table>## Design-time metrics and calculations
@@ -205,7 +209,7 @@ Runtime metrics show potential violations of LLM guardrails and anonymization of
 |Metric|Availability|Description|
 |------|------------|-----------|
 |Sensitive data input|Base system|Shows sensitive data that was identified in user responses to LLM prompts. Sensitive data is content that potentially matches a known sensitive data pattern. Exposure of sensitive data is limited to the LLM in your instance. External AI system metrics are derived from Traceloop guardrails which are set up in [Configure runtime security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-pi-sensitive-metrics.md).|
-|Sensitive data anonymized|Base system|Shows LLM prompt data that met configured data patterns. This data was anonymized based on the configuration for the pattern in Configuration Data Patterns in Data Privacy. External AI system metrics are derived from Traceloop guardrails which are set up in [Configure runtime security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-pi-sensitive-metrics.md). To view and update anonymization policies, you need the data\_privacy\_admin role.|
+|Sensitive data anonymized|Base system|Shows LLM prompt data that met configured data patterns. This data was anonymized based on the configuration for the pattern in Configuration Data Patterns in Data Privacy. External AI system metrics are derived from Traceloop guardrails which are set up in [Configure runtime security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-pi-sensitive-metrics.md). For more information, see [Configure trace redaction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configure-trace-redaction.md) and [Create anonymization techniques](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/dps-create-anonymization-techniques.md).|
 |Total offensive content detected and blocked|Available with AI Guardian|Shows offensive content data provided by AI Guardian. To see data, enable AI Guardian for your instance. For more details, see [AI Guardian analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-guardian-analytics.md). External AI system metrics are derived from Traceloop guardrails which are set up in [Configure runtime security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-pi-sensitive-metrics.md).|
 |Total prompt injection detected and blocked|Available with AI Guardian|Shows prompt injection data provided by AI Guardian. To see data, enable AI Guardian for your instance. For more details, see [AI Guardian analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-guardian-analytics.md). External AI system metrics are derived from Traceloop guardrails which are set up in [Configure runtime security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-pi-sensitive-metrics.md).|
 
@@ -215,7 +219,7 @@ Post-runtime metrics show potential threats in AI system input and output. Top A
 
 Each cell in the Top AI asset security events heat map contains the number of AI asset security events belonging to that category \(row\) and the timeframe \(column\), based on Coordinated Universal Time \(UTC\).
 
-To configure these metrics, see [Configure post-runtime security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-event-metrics.md). If a metric doesn't have multiple LLM analysis configured, then AWS Claude is used.
+To configure these metrics, see [Configure post-runtime security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-event-metrics.md). If a metric doesn't have multiple LLM analysis configured, then it uses the default LLM set for the skill that the metric uses. For example, for the Agent goal deviation metric, the default LLM for the Vault Output Deviation Detection skill is used.
 
 \[Omitted image "gov-sec-post-runtime-events.png"\] Alt text: Post-runtime tab showing Top AI asset security events.
 
@@ -245,7 +249,9 @@ To configure these metrics, see [Configure post-runtime security metrics](https:
 AI judge model classifications are probabilistic in nature and may be incomplete or incorrect. They don't constitute professional advice and shouldn't be relied on as the sole basis for assessing risk.
 
 -   **[System properties for AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-reference-system-properties.md)**  
-System properties that connect Veza access intelligence and limit the age of records evaluated for AI asset security metrics are available. Limiting records can prevent analyzing stale data and reduce unnecessary processing overhead.
+System properties that connect Veza access intelligence and limit the age of records evaluated for AI asset security metrics in Super Intelligence Control Tower are available. Limiting records can prevent analyzing stale data and reduce unnecessary processing overhead.
+-   **[Security skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-reference-skills.md)**  
+Review the AI skills that support security metrics in Super Intelligence Control Tower, the metrics each skill supports, and where to turn each skill on or off.
 
 **Parent Topic:**[Managing AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-landing.md)
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-30"
 reading_time_minutes: 1
 breadcrumb: [Working with Task table, Table admin, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Extending the Task table with Planned tasks

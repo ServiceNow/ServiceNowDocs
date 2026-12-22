@@ -9,6 +9,9 @@ last_updated: "2026-06-28"
 reading_time_minutes: 3
 keywords: [retail case types, case type, retail implementation]
 breadcrumb: [Explore, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Retail case types
@@ -43,7 +46,7 @@ Each example use case requires distinct processes, automation, fulfillers, form 
 For more information on extending retail case types, see [Extending the Retail base case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-extending-retail-base-case.md).
 
 -   **[Prebuilt Retail case types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-ootb-case-types.md)**  
-Retail includes four prebuilt case types that extend the retail framework. Each is dependent on its own plugin and is tuned to a common retail scenario, so you can deploy quickly and stay consistent across locations.
+Retail includes five prebuilt case types that extend the retail framework. Each is dependent on its own plugin and is tuned to a common retail scenario, so you can deploy quickly and stay consistent across locations.
 -   **[Extending the Retail base case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-extending-retail-base-case.md)**  
 Extend the Retail Case \(`sn_retail_case`\) base case to create custom case types that take advantage of prebuilt roles, business rules, workflows, and the Retail data model rather than creating them manually.
 -   **[Service definitions in Retail](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-service-definitions.md)**  

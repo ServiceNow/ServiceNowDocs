@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Resolve issues, Platform performance, Maintain and monitor, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add a module to test connection speed
@@ -24,15 +26,15 @@ Role required: admin
 
 1.  Perform the appropriate action for your version of the UI.
 
-<table id="choicetable_bbq_5lz_hfc"><thead><tr><th align="left" id="d65810e56">
+<table id="choicetable_bbq_5lz_hfc"><thead><tr><th align="left" id="d66349e58">
 
 UI version
 
-</th><th align="left" id="d65810e59">
+</th><th align="left" id="d66349e61">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d65810e65">
+</th></tr></thead><tbody><tr><td id="d66349e67">
 
 **Core UI**
 
@@ -42,7 +44,7 @@ Steps
 2.  Open the application menu to which you want to add the module, for example, **System Diagnostics**.
 
 
-</td></tr><tr><td id="d65810e96">
+</td></tr><tr><td id="d66349e98">
 
 **UI15**
 

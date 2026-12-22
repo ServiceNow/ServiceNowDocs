@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [task plan template, flow, template item, automation, AI agent, subflow]
 breadcrumb: [Flow-based automation for task plan template items, Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Trigger a flow from a task plan template item

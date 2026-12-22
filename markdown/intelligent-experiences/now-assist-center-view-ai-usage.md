@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/now-assist-center-view-ai-usage.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-02"
+last_updated: "2026-12-09"
 reading_time_minutes: 2
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [Monitor, AI Admin Center, Getting started with AI, Enable AI Experiences]

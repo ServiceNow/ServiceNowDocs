@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/bcm-lite-operators.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-12-12"
+reading_time_minutes: 4
 breadcrumb: [BCM and ServiceNow Store, Configure, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # BCM lite operators
@@ -37,11 +39,9 @@ The BCM lite operator role \(sn\_bcm\_lite.lite\_operator\) contains the roles l
 
 |Role|Description|Additional Information|
 |----|-----------|----------------------|
-|sn\_bcm\_contributor|Enables the user to respond to BIAs in which they are tagged as a contributor.|The BIA owner must add the user as a contributor to the BIA.|
 |sn\_bcm.core\_viewer|Enables the user to view the BIA, plans, exercises, and events in the workspace UI.| |
 |sn\_bia.bia\_contributor|Enables the user to respond to BIAs in which they are tagged as a contributor.|The BIA owner must add the user as a contributor to the BIA.|
 |sn\_bcm.recovery\_team\_member|Enables the user to receive and respond to the assigned recovery tasks.| |
-|sn\_bcm\_viewer|Enables the user to view all records in the BCM application.| |
 |sn\_bcp.plan\_viewer|Enables the user to view the plans in a read-only format.| |
 |sn\_bia.bia\_viewer|Enables the user to view the BIA responses in a read-only format.| |
 |sn\_recovery.event\_viewer|Enables the user to view an exercise or event in a read-only format.|The read-only information is needed so that the recovery event member has the context of the entire exercise though the user can only respond to assigned tasks.|

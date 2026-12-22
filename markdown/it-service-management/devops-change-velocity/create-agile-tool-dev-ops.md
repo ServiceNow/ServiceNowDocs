@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Agile Development 2.0, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard Agile Development 2.0 to DevOps Change Velocity — Classic

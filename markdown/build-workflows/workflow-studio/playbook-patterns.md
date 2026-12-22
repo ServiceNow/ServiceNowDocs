@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Playbooks patterns
@@ -42,7 +44,7 @@ Each pattern topic describes the intended use of the pattern, its prerequisites,
 **Related topics**  
 
 
-[Building Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/building-a-process.md)
+[Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/building-a-process.md)
 
-[Designing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-experience-admins.md)
+[Customizing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-experience-admins.md)
 

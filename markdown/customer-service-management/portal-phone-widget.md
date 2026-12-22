@@ -9,6 +9,8 @@ last_updated: "2026-08-20"
 reading_time_minutes: 2
 keywords: [voice call widget, voice calls, portal, Engagement Messenger, WebRTC, call management]
 breadcrumb: [Configure voice, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable WebRTC for Voice calls

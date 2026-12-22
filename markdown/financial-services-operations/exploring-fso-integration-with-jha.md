@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/e
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Jack Henry jXchange, Integrate, Financial Services Operations \(FSO\)]
+reading_time_minutes: 1
+breadcrumb: [Integrations, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring the Financial Services Operations Integration with Jack Henry jXchange
@@ -63,5 +65,5 @@ Layer that includes the Jack Henry jXchange spoke plugin. This layer provides th
 -   Look up Financial Transactions Stream
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Financial Services Operations Integration with Jack Henry jXchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integration-with-jha-integthub-landing-page.md)
+</table>**Parent Topic:**[Exploring FSO integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integrate-other-applications.md)
 

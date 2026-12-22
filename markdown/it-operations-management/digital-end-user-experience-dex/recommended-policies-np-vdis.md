@@ -12,6 +12,8 @@ reading_time_minutes: 1
 keywords: [non-persistent vdi, vdi policies, vdi configuration files, sn\_agent\_vdi\_policy, sn\_agent\_vdi\_config\_file, agent client collector]
 audience: administrator
 breadcrumb: [DEX Application and Device Health reference, Reference, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Recommended VDI policies and configuration files for NPVDIs

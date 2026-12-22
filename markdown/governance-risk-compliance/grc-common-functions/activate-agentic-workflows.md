@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
 breadcrumb: [Configure, ServiceNow Otto for Integrated Risk Management \(IRM\), Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate agentic workflows in ServiceNow Otto for Integrated Risk Management \(IRM\)
@@ -21,7 +23,7 @@ You must activate agentic workflows that contain a set of LLM instructions with 
 
 Install the ServiceNow Otto for IRM plugin \(sn\_irm\_gen\_ai\).
 
-Role required: sn\_nowassist\_admin.nsa\_admin or sn\_aia.admin
+Roles required: sn\_nowassist\_admin.nsa\_admin, sn\_aia.admin
 
 ## Procedure
 

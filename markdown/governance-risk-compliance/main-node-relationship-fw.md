@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 17
 breadcrumb: [Explore, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Main node configurations: A component of the Data Relationships Framework
@@ -135,7 +137,7 @@ You can update the following UI parameters for the node:
     **Context record**: You can define the context record for the selected entity, for example, **Applies to record**.
 
 
-Node map grouping and expansion: The node map displays grouped nodes, such as first node, second node, and third group as expandable. Right-selecting on the grouped node provides the options to either expand the node or view the open list, which lists the number of nodes grouped at that point.
+Node map grouping and expansion: The node map displays grouped nodes, such as first node, second node, and third group as expandable. Selecting and holding \(or right-clicking\) on the grouped node provides the options to either expand the node or view the open list, which lists the number of nodes grouped at that point.
 
 \[Omitted image "expand-fun-node.png"\] Alt text: Grouped node.\[Omitted image "open-list.png"\] Alt text: Open list.
 
@@ -147,7 +149,7 @@ Node map aggregation feature: The node map includes an aggregation feature that 
 
 \[Omitted image "main-node-config-group-type.png"\] Alt text: Group type.
 
-When loading a map with a grouped configuration, nodes are initially displayed in a grouped state. Right-selecting on an aggregated node provides the **Open list** option, which displays the entities aggregated at that point.
+When loading a map with a grouped configuration, nodes are initially displayed in a grouped state. Selecting and holding \(or right-clicking\) on an aggregated node provides the **Open list** option, which displays the entities aggregated at that point.
 
 \[Omitted image "open-list-option.png"\] Alt text: Open list option.
 

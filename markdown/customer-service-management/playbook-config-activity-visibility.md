@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Playbooks for Customer Service Management, Playbooks in Customer Service Management, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure playbook stage and activity visibility
@@ -33,21 +35,21 @@ Use the following fields in the playbook experience configuration record to cont
 
 3.  In the Configurations related list, click the desired configuration.
 
-4.  Select **Hide Inaccessible Activity** from the **Inaccessible Data Visibility** field drop-down list to hide the activities in a stage that the logged-in user cannot access.
+4.  Select **Hide inaccessible data from activities** from the **Inaccessible Data Visibility** field drop-down list to hide the activities in a stage that the logged-in user cannot access.
 
     The default value for this field is false.
 
 5.  In the **Pending Item Visibility** field, select one of the following options.
 
-<table id="choicetable_zlx_32h_vpb"><thead><tr><th align="left" id="d315674e123">
+<table id="choicetable_zlx_32h_vpb"><thead><tr><th align="left" id="d328239e126">
 
 Option
 
-</th><th align="left" id="d315674e126">
+</th><th align="left" id="d328239e129">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d315674e132">
+</th></tr></thead><tbody><tr><td id="d328239e135">
 
 **Show pending stages and activities**
 
@@ -58,7 +60,7 @@ Description
 -   Default setting.
 
 
-</td></tr><tr><td id="d315674e153">
+</td></tr><tr><td id="d328239e156">
 
 **Hide pending activity**
 
@@ -68,7 +70,7 @@ Description
 -   If all activities are pending and hidden, the stage is grayed out.
 
 
-</td></tr><tr><td id="d315674e171">
+</td></tr><tr><td id="d328239e174">
 
 **Hide pending activities and stages**
 

@@ -1,5 +1,5 @@
 ---
-title: New privacy assessment creation form
+title: Privacy assessment creation form
 description: Use the fields on the new privacy assessment creation form to create a new privacy assessment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/privacy-workspace/new-privacy-assessment-creation-form.html
@@ -9,14 +9,16 @@ classification: privacy-workspace
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Send a privacy assessment from an entity, Initiating privacy assessments, Types of privacy assessments, Use, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [Send a privacy assessment from an entity, Initiating privacy assessments, Use smart assessments, Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# New privacy assessment creation form
+# Privacy assessment creation form
 
 Use the fields on the new privacy assessment creation form to create a new privacy assessment.
 
-## Create a new privacy assessment creation form fields
+## Privacy assessment creation form fields
 
 |Field|Description|
 |-----|-----------|
@@ -32,7 +34,7 @@ Use the fields on the new privacy assessment creation form to create a new priva
 |Assignee|Name of the person who will take the assignment.|
 |Reviewers|Names of the persons who will review the assessment. You can select multiple reviewers in this field.|
 |Schedule|
-|Due date|Date by which the assessment would be completed.|
+|Due date|Date by which the assessment must be completed. This field is automatically populated based on the assessment duration set in the selected template.|
 |Accepted date|Date the assessment is accepted. This field is read-only and displays the date only when the task is accepted.|
 |Created|Date the assessment is created. This field is read-only.|
 |Task closure date|Date when the assessment task is closed. This field is read-only and displays the date only when the task is closed.|

@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 11
-keywords: [Create pareto bar report, Create pareto bar visualization]
+keywords: [pareto bar report creation, pareto bar visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Pareto bar data visualization

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Monitoring an AI system, Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Review scores for an AI system
@@ -17,7 +19,7 @@ Determine whether a specific AI system is meeting quality and safety targets by 
 
 ## Before you begin
 
-Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner, or sn\_ai\_governance.ai\_steward and sn\_ai\_observe.ai\_observability\_admin
 
 ## About this task
 
@@ -27,9 +29,9 @@ When a specific AI system needs attention, determine which metrics are affecting
 
 1.  Navigate to the **Monitor** tab for the AI system that you want to review in one of the following ways:
 
-    -   Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory**. Select the AI system asset and then select the **Monitor** tab.
-    -   Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and select a system name in the **AI systems ranked by score** widget.
-    -   Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** &gt; **Evaluated sessions** and select the AI system name in the **AI system** column.
+    -   Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory**. Select the AI system asset and then select the **Monitor** tab.
+    -   Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and select a system name in the **AI systems ranked by score** widget.
+    -   Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** &gt; **Evaluated sessions** and select the AI system name in the **AI system** column.
 2.  Set the date range for the data you want to review.
 
     Select the date range picker and choose a time period. The default is **Last 30 days**. Select **Custom range** to specify an exact start and end date, up to 18 months apart.

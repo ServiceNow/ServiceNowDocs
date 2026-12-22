@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Operational Success Admin Console, Configure, ITSM Success Dashboard indicators, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an operational success dashboard
@@ -37,6 +39,8 @@ Role required: sn\_sd.success\_dashboard\_admin
 4.  Select **Submit**.
 
 5.  In the navigation list, enter `sn_sd_tab_m2m_dashboard.list`.
+
+    The default dashboard of an Operational success tab is set in the Tab Dashboard Configurations `sn_sd_tab_m2m_dashboard` table, not in the KPI category `sn_sd_kpi_category` table.
 
 6.  Select **New**.
 

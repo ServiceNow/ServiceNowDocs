@@ -1,6 +1,6 @@
 ---
 title: Create a hyperscaler connection for asset discovery for Azure Foundry
-description: Use the Control Tower workspace to create a hyperscaler connection for asset discovery from Azure Foundry.
+description: Use the Super Intelligence Control Tower workspace to create a hyperscaler connection for asset discovery from Azure Foundry.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/create-a-hyperscaler-connection-for-asset-discovery-for-azure.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
-breadcrumb: [Connect to Azure from ServiceNow, Hyperscaler connection with Azure, Using Control Tower to create hyperscaler connections, Using Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Connect to Azure from ServiceNow, Hyperscaler connection with Azure, Hyperscaler connections, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Create a hyperscaler connection for asset discovery for Azure Foundry
 
-Use the Control Tower workspace to create a hyperscaler connection for asset discovery from Azure Foundry.
+Use the Super Intelligence Control Tower workspace to create a hyperscaler connection for asset discovery from Azure Foundry.
 
 ## Before you begin
 
@@ -30,7 +30,7 @@ Ensure the plugin AI discovery \(sn\_ai\_disc\) is installed.
 
 1.  Login to Azure portal and ensure to activate your roles.
 
-2.  Navigate to **All** &gt; **Control Tower** &gt; **Configuration** &gt; **AI discovery setup**.
+2.  Navigate to **All** &gt; **Super Intelligence Control Tower \(Legacy\)** &gt; **Configuration** &gt; **AI discovery setup**.
 
 3.  Select **Set up now** to create a new connection or if there are existing connection aliases, select **New**.
 

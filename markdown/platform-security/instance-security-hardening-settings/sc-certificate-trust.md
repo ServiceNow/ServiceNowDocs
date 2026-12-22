@@ -1,5 +1,5 @@
 ---
-title: Enforce certificate trust \[Updated in Security Center 1.3, removed in 2.0, added in 7.0\]
+title: Enforce certificate trust
 description: Use system properties to ensure that certificate expiration and trust are checked for certificates received from outbound HTTPS call endpoints when host verification is not performed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-certificate-trust.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Communications, Hardening settings, Platform Security]
 ---
 
-# Enforce certificate trust \[Updated in Security Center 1.3, removed in 2.0, added in 7.0\]
+# Enforce certificate trust
 
 Use system properties to ensure that certificate expiration and trust are checked for certificates received from outbound HTTPS call endpoints when host verification is not performed.
 

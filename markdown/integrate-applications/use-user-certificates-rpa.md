@@ -8,6 +8,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Obtaining client authentication and code signing certificates, Configure, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Generating and installing user certificates
@@ -93,15 +101,15 @@ Generate a code signing certificate for publishing an automation project from RP
 
 9.  Generate a user certificate.
 
-<table id="choicetable_xwg_ksg_q2c"><thead><tr><th align="left" id="d606344e366">
+<table id="choicetable_xwg_ksg_q2c"><thead><tr><th align="left" id="d603814e370">
 
 Certificate type
 
-</th><th align="left" id="d606344e369">
+</th><th align="left" id="d603814e373">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d606344e375">
+</th></tr></thead><tbody><tr><td id="d603814e379">
 
 **mTLS authentication for client certificate**
 
@@ -123,7 +131,7 @@ Steps
 7.  Select **OK**.
 
 
-</td></tr><tr><td id="d606344e454">
+</td></tr><tr><td id="d603814e458">
 
 **Code signing certificate**
 

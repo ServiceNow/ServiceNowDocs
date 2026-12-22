@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Manage, Workplace Core, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View workplace service usage analytics with Usage Insights
@@ -39,7 +41,7 @@ The Usage Insights application enables you to specify the analytics settings on 
 
 [Import your workspaces data from an Excel spreadsheet]()
 
-[]()
+[Add a space type configuration]()
 
 [Configure a workplace card]()
 

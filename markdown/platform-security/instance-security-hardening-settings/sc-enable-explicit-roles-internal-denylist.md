@@ -1,5 +1,5 @@
 ---
-title: Deny internal access to explicit external roles \[Updated in Security Center 1.3 and 1.5\]
+title: Deny internal access to explicit external roles
 description: Use system properties to determine whether external users can be assigned the snc\_internal role.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enable-explicit-roles-internal-denylist.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Deny internal access to explicit external roles \[Updated in Security Center 1.3 and 1.5\]
+# Deny internal access to explicit external roles
 
 Use system properties to determine whether external users can be assigned the snc\_internal role.
 

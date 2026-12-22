@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add key stakeholders to a processing activity
@@ -103,6 +105,11 @@ Selected stakeholders receive an email notification confirming they have been ad
 After the key stakeholders are defined, assign the processing activity to stakeholders with edit access. They can then review and update the related lists. See [Enable key stakeholders to update processing activities directly](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/assign-pa-to-keystakeholders.md).
 
 Send privacy assessments to the stakeholders with the sn\_privacy.assessment\_responder or sn\_privacy.business\_user role who were added. See [Send a privacy assessment from a processing activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/send-privacy-asmt-from-pa.md).
+
+-   **[Enable key stakeholders to update processing activities directly](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/assign-pa-to-keystakeholders.md)**  
+Enable stakeholders to update processing activities directly from the Employee Center by assigning the activity to them.
+-   **[Request edit access to a processing activity from the Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/request-edit-access-pa.md)**  
+Access a processing activity directly from the Employee Center and request edit access to update the details your team is responsible for.
 
 **Parent Topic:**[Using Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/using-privacy-mgmt.md)
 

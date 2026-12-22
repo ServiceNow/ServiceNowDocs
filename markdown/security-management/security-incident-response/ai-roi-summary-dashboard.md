@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AI ROI dashboard, value realization, time saved, AI adoption, Now Assist for Security Incident Response]
 breadcrumb: [Security Incident AI ROI Summary dashboard overview, View SIR Workspace Dashboards, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Review Security Incident AI ROI Summary dashboard

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AI inquiry, raise inquiry, AI case business user]
 breadcrumb: [Use, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Raise an AI inquiry
@@ -25,15 +27,15 @@ Role required: sn\_ai\_case\_mgmt.ai\_case\_business\_user
 
 1.  Raise an AI inquiry from the Employee Center or from the AI Risk and Compliance Workspace.
 
-<table id="choicetable_afh_4hk_23c"><thead><tr><th align="left" id="d258834e81">
+<table id="choicetable_afh_4hk_23c"><thead><tr><th align="left" id="d261066e83">
 
 Option
 
-</th><th align="left" id="d258834e84">
+</th><th align="left" id="d261066e86">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d258834e90">
+</th></tr></thead><tbody><tr><td id="d261066e92">
 
 **Raise an AI inquiry using the Employee Center**
 
@@ -43,7 +45,7 @@ Navigate to **All** &gt; **Self-Service** &gt; **Employee Center**. 1.  Select *
 2.  Select the **Raise an AI inquiry** card.
 **Note:** AI Risk and Compliance Business User and AI Asset owner can complete this option.
 
-</td></tr><tr><td id="d258834e139">
+</td></tr><tr><td id="d261066e141">
 
 **Raise an AI inquiry using the AI Risk and Compliance Workspace**
 

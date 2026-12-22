@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring Change Management
@@ -22,8 +24,6 @@ The ITSM guided setup provides a sequence of tasks that help you configure Chang
 You can activate one or more of the Change Management plugins if they are not already active. Some plugins include demo data.
 -   **[Standard change catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/c_StandardChangeCatalogPlugin.md)**  
 Standard changes are pre-approved, low risk changes with a proven history of success. The standard change catalog contains the changes that have been approved by the Change Management application as standard changes.
--   **[Enhanced change data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/change-data-model.md)**  
-The enhanced Change data model supports better categorization, change model linkage, and role-based access to change templates. This new data model does not impact the existing standard change catalog and no migration of existing standard changes is required.
 -   **[Create a Change model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/create-a-change-model.md)**  
 Create change models to configure the states and transitions to match your organization's change processes.
 -   **[ITIL change process assignment for change models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/itil_change_process_models.md)**  

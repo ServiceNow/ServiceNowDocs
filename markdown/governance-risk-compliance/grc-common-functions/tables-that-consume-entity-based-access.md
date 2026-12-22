@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Entity Based Access, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Entity-based access applicable record types
@@ -151,6 +153,22 @@ GRC Advanced Core
 </td><td>
 
 sn\_grc\_advanced\_triage \(primary table\)
+
+</td></tr><tr><td rowspan="3">
+
+Privacy Management
+
+</td><td>
+
+sn\_privacy\_processing\_activity \(primary table\)
+
+</td></tr><tr><td>
+
+sn\_privacy\_privacy\_task \(secondary table\)
+
+</td></tr><tr><td>
+
+sn\_privacy\_pa\_regulatory\_details \(secondary table\)
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Entity Based Access reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/entity-based-access-reference.md)

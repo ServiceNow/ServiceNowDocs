@@ -7,16 +7,18 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Exploring Portfolio list view, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Exploring Portfolio list view, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring the AI Portfolio tab on the Enterprise Architecture Workspace dashboard
 
 The **AI Portfolio** tab on the Enterprise Architecture Workspace dashboard provides visualization widgets that show how business applications and AI systems in your organization are associated.
 
-When the AI Control Tower \(AICT\) workspace is installed, the **AI Portfolio** tab appears on the Enterprise Architecture Workspace dashboard alongside the existing portfolio tabs. Use this tab to monitor AI adoption and understand how business applications and AI systems are connected across your enterprise.
+When the Super Intelligence Control Tower workspace is installed, the **AI Portfolio** tab appears on the Enterprise Architecture Workspace dashboard alongside the existing portfolio tabs. Use this tab to monitor AI adoption and understand how business applications and AI systems are connected across your enterprise.
 
-**Note:** The **AI Portfolio** tab is visible only when the AI Control Tower workspace is installed on your instance.
+**Note:** The **AI Portfolio** tab is visible only when the Super Intelligence Control Tower workspace is installed on your instance.
 
 ## AI Portfolio widgets
 
@@ -44,11 +46,11 @@ If no AI systems are associated with any business applications, the widgets disp
 **Related topics**  
 
 
-[AI Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
+[Super Intelligence Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
 
 [Explore the Enterprise Architecture Workspace dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-workspace-dashboard.md)
 
 [Add an existing AI system to a business application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-add-ai-system-to-ba.md)
 
-[AI Control Tower Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower-home-page.md)
+[bundle-platai.ai-control-tower-home-page]
 

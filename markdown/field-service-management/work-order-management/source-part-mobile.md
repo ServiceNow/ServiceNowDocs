@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Inventory, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View transfer order lines for requested parts
@@ -33,15 +35,15 @@ Transfer orders move necessary parts between stockrooms or to a location where a
 
 2.  View the transfer orders.
 
-<table id="choicetable_sb2_zt1_5fb"><thead><tr><th align="left" id="d125293e91">
+<table id="choicetable_sb2_zt1_5fb"><thead><tr><th align="left" id="d129781e93">
 
 To
 
-</th><th align="left" id="d125293e94">
+</th><th align="left" id="d129781e96">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d125293e100">
+</th></tr></thead><tbody><tr><td id="d129781e102">
 
 **View transfer order lines for a part requirement**
 
@@ -54,7 +56,7 @@ Do this
 5.  In the **Transfer order lines** section, tap **See all**.
 
 
-</td></tr><tr><td id="d125293e145">
+</td></tr><tr><td id="d129781e147">
 
 **View transfer order lines related to a work order task**
 
@@ -68,7 +70,7 @@ Do this
 6.  In the **Transfer order lines** section, tap **See all**.
 
 
-</td></tr><tr><td id="d125293e200">
+</td></tr><tr><td id="d129781e202">
 
 **View transfer order lines for a part request**
 

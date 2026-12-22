@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using product offering recommendations, Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Get additional product offering recommendations for quotes
@@ -18,7 +20,7 @@ Get product offering recommendations to upsell or cross-sell additional products
 
 Your quote must have at least one or more line items and be in the draft state.
 
-Role required: sales\_agent
+Role required: sn\_sales\_common.sales\_agent
 
 ## About this task
 
@@ -40,7 +42,7 @@ When you're working on a draft quote and adding or updating products, product of
 
     -   To accept a recommendation, change the quantity if needed and select **Add** in the card.
 
-        The product is added as a line item to the quote. When a configurable product is added from the recommendations panel, quote line items are created with default selections configured as set in the product offering definition. The product offering card is moved to the recommendation history.
+        The product is added as a line item to the quote. For an upsell recommendation, the source line item stays in the quote. When a configurable product is added from the recommendations panel, quote line items are created with default selections configured as set in the product offering definition. The product offering card is moved to the recommendation history.
 
     -   To remove a recommendation from the side panel, select **Dismiss**.
 

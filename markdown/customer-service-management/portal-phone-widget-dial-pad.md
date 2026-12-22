@@ -9,6 +9,8 @@ last_updated: "2026-10-28"
 reading_time_minutes: 2
 keywords: [dial pad, DTMF, voice call widget, WebRTC, IVR, portal]
 breadcrumb: [Voice call widget, Configure voice, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Dial pad for voice calls

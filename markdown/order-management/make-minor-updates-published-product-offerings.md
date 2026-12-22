@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/make-minor-updates-published-product-offerings.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Minor changes to published offerings, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+last_updated: "2026-11-18"
+reading_time_minutes: 2
+breadcrumb: [Minor changes to published offerings, Publishing and managing catalog entity versions, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Make minor updates to published product offerings
@@ -16,7 +18,7 @@ Make minor changes to certain  fields  in  a published product offering 
 
 ## Before you begin
 
-Role required: admin
+Role required: sn\_prd\_pm.product\_catalog\_manager or sn\_prd\_pm\_adv.catalog\_creator
 
 ## Procedure
 
@@ -49,6 +51,7 @@ Product offering
 -   Description
 -   Sellable
 -   Allow multiple configurations:  Change the setting from unselected to selected \(true\). 
+-   Transient: Change the setting from unselected to selected \(true\). You can't turn off Transient on a published product offering. To clear it, create a new version of the offering and clear Transient on the draft version.
 
 
 </td></tr><tr><td>
@@ -59,7 +62,7 @@ Product Offering Characteristics
 
 -   Customer input required
 -   Order
--   Mandatory
+-   Mandatory: Change the setting from selected to unselected \(false\).
 
 
 </td></tr><tr><td>
@@ -112,6 +115,8 @@ Add Characteristic option
 
     **Note:** If a specification is associated with more than one product offerings, then it can't be added to the product offering as a child product offering relationship. You must create a new version of the parent product offering.
 
+    You can add a child offering to a published product offering only when the parent isn't a simple offering and has no product specification. The child offering must be published, and the relationship must have an effective start date in the future.
+
     1.  Navigate to the **Product Offering Relationships** tab.
 
     2.  Select **New**.
@@ -138,4 +143,6 @@ Add Characteristic option
 
     4.  Select **Save**.
 
+
+**Parent Topic:**[Minor changes to published product offerings and specifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/minor-updates-published-offerings-specs.md)
 

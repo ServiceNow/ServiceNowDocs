@@ -11,6 +11,8 @@ last_updated: "2026-07-23"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Playbooks as an MCP tool, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add a playbook as an MCP tool

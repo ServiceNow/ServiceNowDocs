@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Prioritizing on ServiceNow Agent, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Accept or reject a work order task
@@ -32,15 +34,15 @@ Unlike other work order tasks, the task card for a work order task related to a 
 
 3.  Perform one of the following actions.
 
-<table id="choicetable_udq_gsr_4fb"><thead><tr><th align="left" id="d119650e97">
+<table id="choicetable_udq_gsr_4fb"><thead><tr><th align="left" id="d123989e99">
 
 Option
 
-</th><th align="left" id="d119650e100">
+</th><th align="left" id="d123989e102">
 
 Details
 
-</th></tr></thead><tbody><tr><td id="d119650e106">
+</th></tr></thead><tbody><tr><td id="d123989e108">
 
 **Accept a task**
 
@@ -55,7 +57,7 @@ Do one of the following:
     -   Tap **Accept**.
 When you accept a task, the work order task state changes to **Accepted**.
 
-</td></tr><tr><td id="d119650e147">
+</td></tr><tr><td id="d123989e149">
 
 **Reject a task**
 

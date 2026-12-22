@@ -1,5 +1,5 @@
 ---
-title: Activation and installation of Control Tower
+title: Activation and installation of Super Intelligence Control Tower
 description: The following section provides an order of installing the applications and their dependent plug-ins.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/activation-and-installation-of-ai-control-tower.html
@@ -10,10 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, generative AI, installation, activation, plugins, Control Tower]
-breadcrumb: [Configuring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Configuring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
-# Activation and installation of Control Tower
+# Activation and installation of Super Intelligence Control Tower
 
 The following section provides an order of installing the applications and their dependent plug-ins.
 
@@ -21,7 +21,7 @@ The following section provides an order of installing the applications and their
 
 Installing **Control Tower \(sn\_aict\)**, the dependent plug-ins are installed in the following order:
 
-1.  Control Tower Core- This combines AI assets and controls in a central hub, ensuring comprehensive governance and management.
+1.  Super Intelligence Control Tower Core- This combines AI assets and controls in a central hub, ensuring comprehensive governance and management.
 2.  AI Asset management- The ability to collect information, track changes and manage lifecycle of AI artifacts like AI systems, models, datasets, prompts etc.
 3.  AI Risk and Compliance management- It is a comprehensive framework that facilitates end-to-end lifecycle management of AI risks. It supports activities such as risk classification of AI assets, mapping to regulatory authority documents, continuous monitoring, and policy compliance to ensure responsible and accountable AI usage.
 4.  AI Case management- This module enables tracking, triaging, and resolution of incidents or inquiries related to AI systems. It provides a structured case handling mechanism for AI stewards, compliance officers, and stakeholders to manage AI-related exceptions, investigations, and operational events efficiently.
@@ -39,7 +39,7 @@ Dependent plug-in
 
 </th></tr></thead><tbody><tr><td>
 
-Control Tower Core
+Super Intelligence Control Tower Core
 
 </td><td>
 
@@ -51,7 +51,7 @@ AI Risk and Compliance management
 
 </td><td>
 
--   Control Tower Core \(sn\_ai\_governance:4.0.2\)
+-   Super Intelligence Control Tower Core \(sn\_ai\_governance:4.0.2\)
 -   GRC Feature roles \(sn\_grc\_ftr\_role:21.0.1\)
 -   GRC: Common workspace elements \(sn\_grc\_workspace:21.0.4\)
 -   GRC: Policy and Compliance management \(sn\_compliance:21.0.2\)
@@ -79,7 +79,7 @@ Control Tower
 </td><td>
 
 -   AI Asset Management \(sn\_ai\_asset\_mgmt: 2.0.0\)
--   Control Tower Core \(sn\_ai\_governance:4.0.2\)
+-   Super Intelligence Control Tower Core \(sn\_ai\_governance:4.0.2\)
 -   AI Risk and Compliance integration with Control Tower \(sn\_grc\_ai\_irm\_intg:21.0.1\)
 -   Engagement dashboard for Control Tower \(sn\_ai\_engagement:2.1.6\)
 -   Value dashboard for Control Tower \(sn\_ai\_value:2.1.6\)

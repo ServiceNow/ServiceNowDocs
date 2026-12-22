@@ -11,6 +11,8 @@ last_updated: "2026-10-16"
 reading_time_minutes: 1
 keywords: [import data, rte, transform map]
 breadcrumb: [Imports, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Import sets
@@ -21,7 +23,7 @@ Import sets enable administrators to import data from various data sources, and 
 
 **Explore**
 
- -   [Upgrade to Washington DC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/upgrade.md)
+ -   Upgrade to Washington DC
 -   [Import sets key concepts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/system-import-sets/c_ImportSetsKeyConcepts.md)
 
 </td><td>

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [What's New, feature preview]
 breadcrumb: [Feature Preview Program, Basic system configuration, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Activate a pre-release feature

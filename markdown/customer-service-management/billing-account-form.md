@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-18"
 reading_time_minutes: 2
 breadcrumb: [Customer Service forms, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Billing Account form
@@ -86,9 +88,7 @@ Paying billing account
 
 </td><td>
 
-Billing account that pays the charges. **Note:** This field is mandatory unless Paying party is None, and it isn't available when Paying party is None. When Paying party is Self, the field is set to the current billing account and is read-only. When Paying party is Parent or Designated, you select the account. Changing Paying party clears this field
-
-.
+Billing account that pays the charges. **Note:** This field isn't available when Paying party is None. When Paying party is Self, the field is set to the current billing account and is read-only. When Paying party is Parent or Designated, you select the account. Changing Paying party clears this field.
 
 </td></tr><tr><td>
 

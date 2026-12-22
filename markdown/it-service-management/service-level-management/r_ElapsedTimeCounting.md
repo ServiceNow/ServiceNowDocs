@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Service Level Agreement \(SLA\) processing, Exploring Service Level Management, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Actual and business elapsed times

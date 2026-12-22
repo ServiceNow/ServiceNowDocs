@@ -10,13 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Level Management reference, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Level Agreement \(Legacy\) engines
 
 If you are on an earlier version of the SLA engine, you can upgrade to the 2011 engine to use the complete service level management functionality.
 
-The SLA engine has three versions:
+The SLA engine has three versions are described in the following table.
 
 <table id="table_fjl_jhc_cs"><thead><tr><th>
 

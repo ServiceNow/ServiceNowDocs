@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [activate alert rules, deactivate alert rules, alert rule status, enable monitoring rules, dex alerts]
 breadcrumb: [Managing alert rules, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Activate or deactivate alert rules

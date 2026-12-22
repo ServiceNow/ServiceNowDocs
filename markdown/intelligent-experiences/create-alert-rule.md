@@ -9,6 +9,8 @@ last_updated: "2026-08-04"
 reading_time_minutes: 1
 keywords: [Create usage alert rule]
 breadcrumb: [Usage alerts, AI Admin Hub Settings, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create alert rule

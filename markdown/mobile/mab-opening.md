@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Mobile App Builder, Building tools, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Access Mobile App Builder and using the application scope selection screen
@@ -30,15 +32,15 @@ For more information about the delegated developer role, see [Delegated developm
 
 2.  Perform one or all of the following actions from the application scope selection screen.
 
-<table id="choicetable_j52_czt_ktb"><thead><tr><th align="left" id="d40516e108">
+<table id="choicetable_j52_czt_ktb"><thead><tr><th align="left" id="d40831e110">
 
 Action
 
-</th><th align="left" id="d40516e111">
+</th><th align="left" id="d40831e113">
 
 Process
 
-</th></tr></thead><tbody><tr><td id="d40516e117">
+</th></tr></thead><tbody><tr><td id="d40831e119">
 
 **Access documentation**
 
@@ -46,7 +48,7 @@ Process
 
 Select **Go to product documentation** to get information about Mobile App Builder and how to use the tool.
 
-</td></tr><tr><td id="d40516e132">
+</td></tr><tr><td id="d40831e134">
 
 **Access Mobile Card Builder**
 
@@ -54,7 +56,7 @@ Select **Go to product documentation** to get information about Mobile App Build
 
 Select **Open Mobile Card Builder** to customize the appearance of the mobile cards you use within Mobile App Builder.
 
-</td></tr><tr><td id="d40516e150">
+</td></tr><tr><td id="d40831e152">
 
 **Select an application scope**
 

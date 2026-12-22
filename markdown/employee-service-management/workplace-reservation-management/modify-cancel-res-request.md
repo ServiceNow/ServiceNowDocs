@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Reserve workplace items, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Share, modify, or cancel a reservation
@@ -36,15 +38,15 @@ You can also update the reserved workplace item in your reservation and change t
 
 1.  Navigate to **My Reservations** page from any of the following starting points.
 
-<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d253594e93">
+<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d258577e95">
 
 Location
 
-</th><th align="left" id="d253594e96">
+</th><th align="left" id="d258577e98">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d253594e102">
+</th></tr></thead><tbody><tr><td id="d258577e104">
 
 **From application navigator**
 
@@ -52,7 +54,7 @@ Steps
 
 Navigate to **Workplace Reservation Management** &gt; **Portal** &gt; **My Reservations**.
 
-</td></tr><tr><td id="d253594e123">
+</td></tr><tr><td id="d258577e125">
 
 **From Workplace Service Portal**
 

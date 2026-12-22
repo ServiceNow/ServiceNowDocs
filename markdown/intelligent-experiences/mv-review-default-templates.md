@@ -1,6 +1,6 @@
 ---
 title: Review or create default template rules
-description: Assign a default value template to each AI system category and vendor so that newly onboarded AI systems are mapped automatically.
+description: Assign a default value template to each AI system category and vendor in Super Intelligence Control Tower so that newly onboarded AI systems are mapped automatically.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mv-review-default-templates.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [default template rules, value template, Control Tower, vendor]
 breadcrumb: [Value, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Review or create default template rules
 
-Assign a default value template to each AI system category and vendor so that newly onboarded AI systems are mapped automatically.
+Assign a default value template to each AI system category and vendor in Super Intelligence Control Tower so that newly onboarded AI systems are mapped automatically.
 
 ## Before you begin
 
@@ -27,7 +29,7 @@ After you set up default rules, value templates are automatically assigned to ne
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
 2.  Navigate to **Settings** &gt; **Rules and Templates** &gt; **Templates** &gt; **Default template rules**.
 

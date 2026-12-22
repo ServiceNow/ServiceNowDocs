@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-10-01"
 reading_time_minutes: 1
 breadcrumb: [Languages on your mobile device, Using the mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Selecting languages on your mobile device \(ServiceNow mobile client version 22.2 and later\)

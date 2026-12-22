@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Inventory, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Move excess assets through the transfer process from a mobile device
@@ -34,15 +36,15 @@ Role required: wm\_agent or wm\_dispatcher
 
 5.  Move the part to be returned to the stockroom by doing one of the following actions.
 
-<table id="choicetable_ijp_w1y_2jb"><thead><tr><th align="left" id="d113795e111">
+<table id="choicetable_ijp_w1y_2jb"><thead><tr><th align="left" id="d117814e113">
 
 Option
 
-</th><th align="left" id="d113795e114">
+</th><th align="left" id="d117814e116">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d113795e120">
+</th></tr></thead><tbody><tr><td id="d117814e122">
 
 **Drop off**
 
@@ -53,7 +55,7 @@ Description
 3.  Select the quantity that you want to return.
 
 
-</td></tr><tr><td id="d113795e144">
+</td></tr><tr><td id="d117814e146">
 
 **View part details and then drop off**
 

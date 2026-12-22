@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure advanced appointment scheduling for a center, Configure, Vaccine Administration Management, Healthcare and Life Sciences Service Management, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Guidance for configuring advanced appointment scheduling for a vaccination center

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Issue Auto Resolution for ITSM Virtual Agent, ITSM Virtual Agent pre-built actionable notifications, ITSM Virtual Agent, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enabling AI Search in Issue Auto Resolution

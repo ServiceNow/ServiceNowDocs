@@ -8,8 +8,9 @@ product: Value Library
 classification: value-library
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Value Management, Using Impact, Impact]
+reading_time_minutes: 1
+keywords: [product value, product value overview, outcome cards, estimated monetized value, recommendations, capabilities, enhanced outcomes]
+breadcrumb: [Value management, Using Impact, Impact]
 ---
 
 # Product value
@@ -17,8 +18,6 @@ breadcrumb: [Value Management, Using Impact, Impact]
 View how your ServiceNow investment is performing against the outcomes you are tracking, with full visibility into how values are calculated and the assumptions that drive them.
 
 The product value overview surfaces operational and monetized performance data directly from your ServiceNow instance. It is currently available for IT Service Management, Customer Service Management, and HR Service Delivery.
-
-**Note:** This experience requires the current version of the Impact Store Application and is only available to IT Service Management, Customer Service Management, and HR Service Delivery customers using enhanced outcome definitions. The Product Value Overview is available from the Value management navigation menu.
 
 \[Omitted image "product\_value.png"\] Alt text: Product value overview page showing outcome cards and the side panel
 

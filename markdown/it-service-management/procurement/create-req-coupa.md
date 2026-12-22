@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Integrating with Coupa, Integrating with external procurement applications, Procurement, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a requisition on Coupa through Procurement application
@@ -93,7 +95,7 @@ Ship to
 
 </td><td>
 
-The stockroom to which the items on the purchase order should be shipped.**Note:** This field is required but doesn't affect creating requisitions for software on Coupa.
+The stockroom to which the items on the purchase order should be shipped.**Note:** This field is required and you can't submit the purchase order without it. But it doesn't affect creating requisitions for software on Coupa.
 
 </td></tr><tr><td>
 
@@ -109,7 +111,7 @@ Status
 
 </td><td>
 
-The status of the purchase order: **Canceled**, **Ordered**, **Received**, **Requested**, or **Suspended**.
+The status of the purchase order: **Canceled**, **Ordered**, **Pending Delivery**, **Received**, **Requested**, or **Suspended**.**Note:** This field is read-only. The status changes as you process the purchase order, for example when you select **Order** or **Cancel**, or when you receive items. The system sets the status to **Pending Delivery** when assets are created before delivery.
 
 </td></tr><tr><td>
 
@@ -223,7 +225,7 @@ Expected delivery
 
 </td><td>
 
-The date the items associated with the purchase order are expected to arrive in the stockroom identified in the **Ship to** field. This field can’t be edited when the purchase order has a **Status** of **Received** or **Canceled**. \(For more information about this field, see[Purchase order expected delivery date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/r_SetExpectDelDateOnPurchOrder.md).\)
+The date the items associated with the purchase order are expected to arrive in the stockroom identified in the **Ship to** field. This field can’t be edited when the purchase order has a **Status** of **Received**, **Canceled**, or **Suspended**. \(For more information about this field, see[Purchase order expected delivery date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/r_SetExpectDelDateOnPurchOrder.md).\)
 
 </td></tr><tr><td>
 

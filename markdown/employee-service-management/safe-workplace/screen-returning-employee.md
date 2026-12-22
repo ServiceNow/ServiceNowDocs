@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Employee Health Screening, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Conduct a health screen for entry
@@ -32,15 +34,15 @@ The following procedure includes the steps your organization might use in settin
 
 1.  Open the QR code scanning or requirement status page based on the type of device that you're using.
 
-<table id="choicetable_bgv_ws5_r2c"><thead><tr><th align="left" id="d90450e94">
+<table id="choicetable_bgv_ws5_r2c"><thead><tr><th align="left" id="d91745e96">
 
 Platform
 
-</th><th align="left" id="d90450e97">
+</th><th align="left" id="d91745e99">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d90450e103">
+</th></tr></thead><tbody><tr><td id="d91745e105">
 
 **Smartphone or tablet**
 
@@ -48,7 +50,7 @@ Action
 
 From the Now Mobile **Health** screen under the **Health Screening** section, tap **Scan for Entry**.Scan the code that the person presents on their mobile device or on paper. If there is no QR code, enter the user ID in the **User ID** field, for example, `john.smith`.
 
-</td></tr><tr><td id="d90450e133">
+</td></tr><tr><td id="d91745e135">
 
 **Computer**
 
@@ -67,15 +69,15 @@ Navigate to **Employee Health and Safety Status** &gt; **View Employee and Visit
 
 3.  Perform the health screen.
 
-<table id="choicetable_pjf_l3s_zlb"><thead><tr><th align="left" id="d90450e204">
+<table id="choicetable_pjf_l3s_zlb"><thead><tr><th align="left" id="d91745e206">
 
 Platform
 
-</th><th align="left" id="d90450e207">
+</th><th align="left" id="d91745e209">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d90450e213">
+</th></tr></thead><tbody><tr><td id="d91745e215">
 
 **Smartphone or tablet**
 
@@ -83,7 +85,7 @@ Action
 
 Tap **Health Screen** on the Scan for entry page.
 
-</td></tr><tr><td id="d90450e225">
+</td></tr><tr><td id="d91745e227">
 
 **Computer**
 

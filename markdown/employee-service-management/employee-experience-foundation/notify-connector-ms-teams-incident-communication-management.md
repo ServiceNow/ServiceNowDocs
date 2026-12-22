@@ -21,9 +21,9 @@ The property **com.snc.iam.enable\_notify** must be enabled in Notify Properties
 1.  Navigate to **Notify** &gt; **Administration** &gt; **Notify Properties**.
 2.  Check the option **Enable Notify integration for Incident Communications Management. Entering phone number in 'com.snc.iam.notify\_number' property is equivalent to setting this to true** \(com.snc.iam.enable\_notify\).
 
-    Right-click on the "Enable Notify integration for Incident Communications Management. Entering phone number in 'com.snc.iam.notify\_number' property is equivalent to setting this to true" text and click **Edit Property** to view the property details.
+    Open the context menu for the "Enable Notify integration for Incident Communications Management. Entering phone number in 'com.snc.iam.notify\_number' property is equivalent to setting this to true" text and select **Edit Property** to view the property details.
 
-3.  Click **Save**.
+3.  Select **Save**.
 
 **Parent Topic:**[Use Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/c-agent-ex-use-nc.md)
 
@@ -41,11 +41,11 @@ Role required: incident\_communication\_manager
 
 2.  Open the relevant incident communication plan.
 
-3.  Click the **Initiate Conference Call** related link.
+3.  Select the **Initiate Conference Call** related link.
 
 4.  In the dialog box, select the participants for the conference.
 
-5.  After you finalize the participant list, click **Start Call**.
+5.  After you finalize the participant list, select **Start Call**.
 
 
 ### Result
@@ -68,13 +68,13 @@ Role required: ia\_admin, or admin
 
 2.  Open the relevant incident communication plan.
 
-3.  Click the **Conference** tab.
+3.  Select the **Conference** tab.
 
-4.  Click \(+\) Participants under **Active Participants**.
+4.  Select \(+\) Participants under **Active Participants**.
 
 5.  In the dialog box, select the participants you want to add to the conference call.
 
-6.  Click **Add Participants**.
+6.  Select **Add Participants**.
 
 
 ### Result
@@ -99,9 +99,9 @@ Role required: ia\_admin, or admin
 
 2.  Open the relevant incident communication plan.
 
-3.  Click the **Conference** tab.
+3.  Select the **Conference** tab.
 
-4.  Click **Mute** next to the participant name you want to mute.
+4.  Select **Mute** next to the participant name you want to mute.
 
 
 ## End a conference call made through an incident record
@@ -118,9 +118,9 @@ Role required: ia\_admin or admin
 
 2.  Open the relevant incident communication plan.
 
-3.  Click the **Conference** tab.
+3.  Select the **Conference** tab.
 
-4.  Click **End Conference Call**.
+4.  Select **End Conference Call**.
 
 
 ### Result

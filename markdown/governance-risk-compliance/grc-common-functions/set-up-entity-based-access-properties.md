@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Entity Based Access, Entity Based Access, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up Entity Based Access properties
@@ -19,8 +21,6 @@ Enable or disable the Entity Based Access properties to control access to the ob
 ## Before you begin
 
 Role required: sn\_grc\_ent\_access.admin
-
-**Note:**
 
 ## Procedure
 

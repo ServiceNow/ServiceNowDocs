@@ -9,6 +9,12 @@ last_updated: "2026-09-10"
 reading_time_minutes: 25
 keywords: [BCM, import, export, Excel, integration, extension point, Record Transform Engine]
 breadcrumb: [Reference, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Components installed with Business Continuity Management

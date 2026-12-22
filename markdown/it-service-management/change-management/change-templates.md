@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change templates
@@ -35,5 +37,5 @@ You can view template metrics to analyze the usage and efficiency of the templat
 
 [Configure template categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/configure-template-categories.md)
 
-[Enhanced change data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/change-data-model.md)
+[Enhanced change data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
 

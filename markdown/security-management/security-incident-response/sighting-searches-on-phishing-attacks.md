@@ -10,6 +10,22 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 11
 breadcrumb: [Legacy: Manage security threats using the Security Analyst Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Legacy: Sightings searches on user-reported phishing and malware attacks
@@ -270,7 +286,7 @@ For example, the Sightings Search Configuration form contains the email address 
 
 \[Omitted image "cj-sir-si-saved-config.png"\] Alt text: Saved configuration
 
-In your Splunk instance, define the saved search with the same name, Default Saved Search - Emails, and the same search parameters for the email address and email subject. If the name and search parameters are not the same, sightings search does not generate accurate result.
+In your Splunk instance, define the saved search with the same name, Default Saved Search - Emails, and the same search parameters for the email address and email subject. If the name and search parameters are not the same, sightings search does not generate accurate results.
 
 ### Procedure
 

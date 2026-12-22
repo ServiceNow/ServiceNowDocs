@@ -9,7 +9,9 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Plan sprints, Agile in CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Plan sprints, Agile in CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update sprint details in CWM
@@ -19,6 +21,8 @@ Modify the duration, capacity, and dates for a sprint in Collaborative Work Mana
 ## Before you begin
 
 Role required: sn\_cwm.cwm\_user
+
+Owner or Editor access to the Space that contains the Board.
 
 ## Procedure
 
@@ -33,6 +37,8 @@ Role required: sn\_cwm.cwm\_user
     \[Omitted image "cwm-edit-sprint.png"\] Alt text: Edit Sprint details in CWM.
 
 5.  Make the necessary edits to the sprint details.
+
+    **Note:** On a Board that is connected to an EAP team, you can change only the story points capacity of a sprint. The sprint name, duration, start date, and end date are managed in EAP.
 
 6.  Select **Save**.
 

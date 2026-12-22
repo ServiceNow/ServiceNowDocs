@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [activate virtual agent csm, customer service virtual agent, csm chatbot conversations, virtual agent plugin]
 breadcrumb: [Configure chat, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Activate Virtual Agent for Customer Service Management

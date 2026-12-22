@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-11-17"
 reading_time_minutes: 2
-breadcrumb: [Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Maintaining and scaling the product catalog, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable localized product catalogs and product offerings
@@ -15,6 +17,8 @@ breadcrumb: [Configuring product offerings and catalogs, Lead-to-cash foundation
 Make product catalogs and offerings available in multiple languages so sales agents can view catalog content in their preferred locale.
 
 ## Before you begin
+
+The application scope must be set to Product Catalog Management Core. You can change the application scope using the application picker \[Omitted image "globe-outline-24.svg"\] Alt text: in the Unified Navigation bar.
 
 Role required: sn\_prd\_pm.product\_catalog\_admin, sn\_prd\_pm.product\_catalog\_manager, admin
 
@@ -62,8 +66,8 @@ Role required: sn\_prd\_pm.product\_catalog\_admin, sn\_prd\_pm.product\_catalog
 
         |Record type|Option|
         |-----------|------|
-        |Product Offering|**Regenerate product offering cache**|
-        |Product Offering Catalog|**Regenerate catalog hierarchy cache**|
+        |Product Offering|**Regenerate Product Offering Cache**|
+        |Product Offering Catalog|**Regenerate Catalog Hierarchy Cache**|
 
         **Note:** You must regenerate the cache if you're adding translations for a published product offering or catalog.
 
@@ -73,6 +77,8 @@ Role required: sn\_prd\_pm.product\_catalog\_admin, sn\_prd\_pm.product\_catalog
 Records are created in the specified languages in two tables. In the Product Offering Translation \[sn\_prd\_pm\_product\_offering\_translation\] table, the Configuration JSON field holds the translated product offering. In the Product Offering Catalog Translation \[sn\_prd\_pm\_product\_offering\_catalog\_translation\] table, the Hierarchy JSON field holds the translated catalog category hierarchy. Each row corresponds to a product offering or product catalog per locale.
 
 The products in the product configurator UIs are displayed in the language set in the user preferences, from the list of available languages.
+
+**Parent Topic:**[Maintaining and scaling the product catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/maintaining-scaling-product-catalog.md)
 
 **Related topics**  
 

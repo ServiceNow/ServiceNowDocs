@@ -32,7 +32,7 @@ Role required: Microsoft Teams admin
     -   Requester: Select the Credential alias record created in the section [Create a Connection &amp; Credentials alias for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/create-connection-credential-aliases.md).
     -   Service user Azure ID: Enter the objectId of the service user created in [Create a Service user to make calls from Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/provide-app-access-policy-nc-st.md).
     -   Enable create online meeting: Ensure this option is selected.
-3.  Right-click the form header and select **Save**.
+3.  Open the context menu for the form header and select **Save**.
 
 
 ## Result

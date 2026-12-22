@@ -1,6 +1,6 @@
 ---
 title: Service definition transfer from one instance to another
-description: Save time and effort by exporting definitions of service instances from the source instance and importing these definitions into the target instance. You can use this method to copy definitions of service instances only of the discovered type.Create an import set containing definitions of services. You use this import set to import service definitions into another instance.Import definitions of application services from the source instance.
+description: Save time and effort by exporting definitions of service instances from the source instance and importing these definitions into the target instance. You can use this method to copy definitions of service instances only of the discovered type.Create an import set containing definitions of services. You use this import set to import service definitions into another instance.Import definitions of service instances from the source instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/transfer-service-definitions.html
 release: brazil
@@ -9,16 +9,22 @@ classification: service-mapping
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
-breadcrumb: [Application service completion, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance completion, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service definition transfer from one instance to another
 
 Save time and effort by exporting definitions of service instances from the source instance and importing these definitions into the target instance. You can use this method to copy definitions of service instances only of the discovered type.
 
-Typically, you maintain two ServiceNow instances in your organization: for production and for development. Perform the initial mapping of application services in your organization on the development instance, which you use for testing. The results of initial mapping often require some basic troubleshooting or fine-tuning. Once you finish mapping application services on your source instance, transfer service definitions into the target \(production\) instance.
+Typically, you maintain two ServiceNow instances in your organization: for production and for development. Perform the initial mapping of service instances in your organization on the development instance, which you use for testing. The results of initial mapping often require some basic troubleshooting or fine-tuning. Once you finish mapping service instances on your source instance, transfer service definitions into the target \(production\) instance.
 
-Notice that you cannot export the actual application services, only service definitions. Mapping is a dynamic process, and the mapping result reflects the actual infrastructure and its configuration. Therefore, the services you exported from one instance and imported into another may look different.
+Notice that you cannot export the actual service instances, only service definitions. Mapping is a dynamic process, and the mapping result reflects the actual infrastructure and its configuration. Therefore, the services you exported from one instance and imported into another may look different.
 
 By default, you export the following service definitions:
 
@@ -44,20 +50,20 @@ The system uses the Sys ID \[sys\_id\] attribute to identify services on the sou
 
 When transferring service definitions between instances, imported service instances and service groups are assigned to the user's domain.
 
-By default, the system assigns **Non-operational** status to application services whose definitions you imported.
+By default, the system assigns **Non-operational** status to service instances whose definitions you imported.
 
 A service definition transfer deploys the standard import set feature available on the ServiceNow AI Platform. When you export service definitions on the source instance, the system creates a JSON file containing exported data. When you copy service definitions into the target instance, you import the data from this JSON file, which becomes an import set.
 
-**Parent Topic:**[Application service completion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/advanced-business-service-definitions.md)
+**Parent Topic:**[Service instance completion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/advanced-business-service-definitions.md)
 
 **Related topics**  
 
 
-[Define criticality for application services]()
+[Define service instance criticality]()
 
-[Group application services]()
+[Group service instances]()
 
-[Control user access to application services]()
+[Control access to service instances]()
 
 [Schedule a top-down discovery by Service Mapping]()
 
@@ -85,7 +91,7 @@ Role required: service\_mapping\_admin
 
 2.  Navigate to **Service Mapping** &gt; **Services** &gt; **Application Services**.
 
-3.  Select the application services that you want to export.
+3.  Select the service instances that you want to export.
 
 4.  Click **Actions on selected rows** at the bottom of the page and select **Export Services**.
 
@@ -96,7 +102,7 @@ Role required: service\_mapping\_admin
 
 ## Import service definitions from one instance to another
 
-Import definitions of application services from the source instance.
+Import definitions of service instances from the source instance.
 
 ### Before you begin
 
@@ -150,7 +156,7 @@ Changes you have recently made to an service instance disappear.
 
 </td><td>
 
-Definitions of existing application services are always overridden during transfer.
+Definitions of existing service instances are always overridden during transfer.
 
 </td><td>
 
@@ -163,7 +169,7 @@ An imported service group does not appear.
 
 </td><td>
 
-The import of an application service assigned to this group failed and the system did not create the group because it appears to be empty.
+The import of a service instance assigned to this group failed and the system did not create the group because it appears to be empty.
 
 </td><td>
 
@@ -173,7 +179,7 @@ The import of an application service assigned to this group failed and the syste
 
 </td></tr><tr><td>
 
-An imported service group appears to have wrong application services assigned to it.
+An imported service group appears to have wrong service instances assigned to it.
 
 </td><td>
 
@@ -184,11 +190,11 @@ This is a different service group with the same name, not the service group you 
 1.  Check the import log.
 2.  If an error states that a record creation failed while running the Check Name Uniqueness business rule, perform the following steps:
     1.  Rename the service group on the source instance.
-    2.  Re-export the application services assigned to this group.
+    2.  Re-export the service instances assigned to this group.
     3.  Import the latest import set on the target instance.
 3.  If an error states that a record creation failed because the Sys ID already exists, perform the following steps:
     1.  Recreate the service group on the source instance, ensuring you provide a different group name and Sys ID to it.
-    2.  Re-export the application services assigned to this group.
+    2.  Re-export the service instances assigned to this group.
     3.  Import the latest import set on the target instance.
 4.  Verify that the service group appears correctly on the source instance.
 

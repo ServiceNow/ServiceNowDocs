@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-07-16"
 reading_time_minutes: 3
 breadcrumb: [Risk conditions and calculation, Analyze change request risk and impact, Reference, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add or modify risk and impact conditions
@@ -111,15 +113,15 @@ Description of how this risk calculation is applied.
     -   If **Use script values** is selected, the script assigns both the **Risk** and **Impact** values.
 4.  Specify the rule based on your selected rule method.
 
-<table id="choicetable_zdq_xvm_lz"><thead><tr><th align="left" id="d399825e331">
+<table id="choicetable_zdq_xvm_lz"><thead><tr><th align="left" id="d224339e333">
 
 Choice
 
-</th><th align="left" id="d399825e334">
+</th><th align="left" id="d224339e336">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d399825e340">
+</th></tr></thead><tbody><tr><td id="d224339e342">
 
 **Condition**
 
@@ -127,7 +129,7 @@ Action
 
 Use the condition builder to add conditions. Do not use the Keywords field as a filter condition. Risk and impact values are not calculated for keywords. To achieve equivalent filtering, use the **Use advanced condition** option and write a script that performs the text comparison explicitly.**Note:** The **Condition** section is hidden if you selected **Use advanced condition**.
 
-</td></tr><tr><td id="d399825e360">
+</td></tr><tr><td id="d224339e362">
 
 **Use advanced conditions**
 
@@ -135,7 +137,7 @@ Use the condition builder to add conditions. Do not use the Keywords field as a 
 
 Write the script in the **Advanced condition** field using standard business rule syntax. The condition must set the global variable answer to *true* or *false*.
 
-</td></tr><tr><td id="d399825e378">
+</td></tr><tr><td id="d224339e380">
 
 **Use script values**
 

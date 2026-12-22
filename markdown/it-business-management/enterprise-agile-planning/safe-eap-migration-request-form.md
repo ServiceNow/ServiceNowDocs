@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # SAFe-EAP migration request form
@@ -76,6 +78,8 @@ PIs starting on or after
 </td><td>
 
 Program Increments with planned start date falling on or after the selected date are migrated.Sprints and features tied to Program Increments that start before the selected date are not migrated, so they don't appear in EAP. Features that have no Program Increment are migrated with their ART.
+
+A Story whose Sprint is in a skipped Planning Interval can still migrate with its Feature. Its Enterprise agile iteration is then empty.
 
 If you leave this field empty, all Program Increments of the selected ARTs are migrated.
 

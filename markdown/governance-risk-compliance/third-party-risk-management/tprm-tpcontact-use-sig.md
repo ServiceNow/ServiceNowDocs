@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using the SIG questionnaire for a risk assessment, Manage the third-party portal, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Respond using the SIG
@@ -40,15 +42,15 @@ If you upload a version prior to the earliest supported SIG, all responses for m
 
 2.  Upload a completed questionnaire or complete the questionnaire.
 
-<table id="choicetable_fqs_r3c_jfb"><thead><tr><th align="left" id="d74193e94">
+<table id="choicetable_fqs_r3c_jfb"><thead><tr><th align="left" id="d74652e96">
 
 Action
 
-</th><th align="left" id="d74193e97">
+</th><th align="left" id="d74652e99">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d74193e103">
+</th></tr></thead><tbody><tr><td id="d74652e105">
 
 **Upload a completed SIG questionnaire**
 
@@ -58,7 +60,7 @@ Select **Import**, navigate to the file, and then select **Open**.
 
  \[Omitted image "import-sig.png"\] Alt text: Import SIG questionnaire widget.
 
-</td></tr><tr><td id="d74193e137">
+</td></tr><tr><td id="d74652e139">
 
 **Complete the questionnaire**
 

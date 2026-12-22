@@ -1,5 +1,5 @@
 ---
-title: New hardening settings
+title: Hardening settings release notes
 description: New hardening settings are broken out by baseline release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/hardening-settings-new.html
@@ -9,27 +9,26 @@ classification: instance-security-hardening-settings
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Baseline versions, Hardening settings, Platform Security]
+keywords: [instance hardening settings]
+breadcrumb: [Hardening settings, Platform Security]
 ---
 
-# New hardening settings
+# Hardening settings release notes
 
 New hardening settings are broken out by baseline release.
 
--   **[New hardening settings for baseline 9.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/new-hardening-settings-for-baseline-nine.md)**  
-New hardening settings are available in Security Center baseline version 9.0.
--   **[New hardening settings for baseline 8.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/new-hardening-settings-for-baseline-eight.md)**  
-New hardening settings have been released with Security Center baseline version 8.0.
--   **[New hardening settings for baseline 7.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/new-hardening-settings-for-baseline-seven.md)**  
-New hardening settings have been released with Security Center baseline version 7.0.
--   **[New hardening settings for baseline version 6.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/new-hardening-settings-for-baseline-six.md)**  
-New hardening settings have been released with Security Center baseline version 6.0.
--   **[New hardening settings for baseline version 5.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/new-hardening-settings-for-baseline-five.md)**  
-New hardening settings have been released with Security Center baseline version 5.0.
--   **[New hardening settings for baseline version 4.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/new-hardening-settings-for-baseline-four.md)**  
-New hardening settings have been released with Security Center baseline version 4.0.
--   **[New hardening settings for baseline version 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/new-hardening-settings.md)**  
-New hardening settings have been released with Security Center baseline version 2.0.
+This section organizes information about new hardening settings by baseline release. Each release topic lists the settings added or changed in that release, so you can review what's new before you upgrade your instance.
 
-**Parent Topic:**[Hardening settings baseline versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/hardening-settings-baseline.md)
+-   **[Baseline version 9.1 \(latest\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/hardening-settings-rn-2026-11.md)**  
+The baseline version 9.1 release adds seven hardening settings to Security Center and updates guidance for existing settings. Baseline version 9.1 is included in Security Center version 3.5.4.
+-   **[Baseline version 9.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/hardening-settings-rn-baseline-9-0.md)**  
+Baseline version 9.0 adds 33 hardening settings to Security Center, updates existing settings, and removes three settings.
+-   **[Baseline version 8.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/hardening-settings-rn-baseline-8-0.md)**  
+Baseline version 8.0 adds 19 hardening settings to Security Center, updates existing settings, and removes 3 settings.
+-   **[Baseline version 7.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/hardening-settings-rn-baseline-7-0.md)**  
+Baseline version 7.0 adds 15 hardening settings to Security Center, updates existing settings, and removes 3 settings.
+-   **[Baseline version 6.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/hardening-settings-rn-baseline-6-0.md)**  
+Baseline version 6.0 adds 16 hardening settings to Security Center, updates existing settings, and removes 22 settings.
+
+**Parent Topic:**[Hardening settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/security-hardening-settings.md)
 

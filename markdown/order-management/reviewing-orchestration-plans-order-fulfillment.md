@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Order fulfillment
@@ -56,8 +58,6 @@ Track the progress of an order in the fulfillment process by reviewing the orche
 Review and update the fulfillment tasks that are associated with an order, or order orchestration plan, so that you can make sure that all tasks are properly completed.
 -   **[Creation of sold product and product inventory records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-sold-product-creation.md)**  
 Learn how the Order Management application creates and maintains the customer product and service inventory. By using this application, you can maintain an accurate inventory of your customer products and services.
--   **[Horizontal relationships between products](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/horizontal-relationships.md)**  
-By using a compatibility rule, you can define the horizontal relationships between your product, service, and resource specifications.
 
 **Parent Topic:**[Using Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-order-management.md)
 

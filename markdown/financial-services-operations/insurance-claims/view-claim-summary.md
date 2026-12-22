@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Commercial Lines Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage commerical lines claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View a claim's summary
@@ -21,7 +23,7 @@ Use the Claim summary page to view items such as claim status, service level agr
 **Note:**
 
 -   The Claim summary page is read-only and cannot be updated.
--   An admin can view and modify the page variant of the Claim summary page by accessing it from the UI Builder **CSM default record-post Details** page collection. For more information, see [Enable Claim workspace, Fraud score, and Claim summary pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-claims/enable-fraud-score-and-claim-summary-pages.md).
+-   An admin can view and modify the page variant of the Claim summary page by accessing it from the UI Builder **CSM default record-post Details** page collection. For more information, see [Enable Claim workspace, Fraud score, and Claim summary pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/enable-fraud-score-and-claim-summary-pages.md).
 
 From a claim case or adjuster task, select **Claim summary** to view the Claim Summary page.
 

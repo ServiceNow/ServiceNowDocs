@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Core
 classification: health-and-safety-core
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 2
 breadcrumb: [Use, Health and Safety Core, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Managing safety knowledge articles
@@ -40,7 +42,7 @@ The following empty knowledge base articles are available with the Health and Sa
 -   **Investigation Plan**: Use it to enter your company's investigation plan.
 -   **Health and Safety submission guidelines**: Use it to enter your company's safety submission guidelines.
 
-Employees can access these knowledge articles from the Employee Center by navigating to **Health and Safety** &gt; **Policy and procedures**.
+Employees can access these knowledge articles from the Employee Center by navigating to **Help center** &gt; **Health and Safety** &gt; **Policies and procedures**.
 
 ## Accessing knowledge articles in Health and Safety Workspace
 

@@ -31,7 +31,7 @@ A test group run is one execution of a test group. It contains the test runs for
 
 3.  Open the test group run record.
 
-4.  Check the **State** and the scheduled date.
+4.  Check the **State**, **Result**, and the scheduled date.
 
     For the values, see [States and choice values](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/stm-states-choices.md).
 

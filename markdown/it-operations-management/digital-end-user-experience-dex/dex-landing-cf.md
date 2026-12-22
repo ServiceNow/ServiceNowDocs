@@ -12,6 +12,9 @@ reading_time_minutes: 2
 keywords: [digital end-user experience, dex, application monitoring, application and device health, network monitoring, end-user experience, employee self-service, proactive issue detection, remediation, dex score, proactive engagement, desktop assistant, agentic ai, agentic workflows, it operations]
 audience: [administrator, user]
 breadcrumb: [IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+category: Digital end-user experience
 ---
 
 # Digital End-User Experience

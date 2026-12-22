@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Integrating with Workday, Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate with Workday using Basic Authentication
@@ -67,15 +73,15 @@ If you’re using Software Asset Workspace, the option to create the Workday int
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d146180e345">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d148951e351">
 
 Interface
 
-</th><th align="left" id="d146180e348">
+</th><th align="left" id="d148951e354">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d146180e354">
+</th></tr></thead><tbody><tr><td id="d148951e360">
 
 **Core UI**
 
@@ -86,7 +92,7 @@ Action
 3.  Select **Workday Integration Profile**.
 
 
-</td></tr><tr><td id="d146180e396">
+</td></tr><tr><td id="d148951e402">
 
 **Software Asset Workspace**
 
@@ -222,15 +228,15 @@ Password of the Integration system user created while [configuring permissions i
 
     **Note:** Only an admin role can create or update the SOAP user name and password.
 
-<table id="choicetable_rhj_5w1_stb"><thead><tr><th align="left" id="d146180e888">
+<table id="choicetable_rhj_5w1_stb"><thead><tr><th align="left" id="d148951e894">
 
 Interface
 
-</th><th align="left" id="d146180e891">
+</th><th align="left" id="d148951e897">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d146180e897">
+</th></tr></thead><tbody><tr><td id="d148951e903">
 
 **Core UI**
 
@@ -241,7 +247,7 @@ Action
 3.  Select **WorkdayHR**.
 
 
-</td></tr><tr><td id="d146180e936">
+</td></tr><tr><td id="d148951e942">
 
 **Software Asset Workspace**
 

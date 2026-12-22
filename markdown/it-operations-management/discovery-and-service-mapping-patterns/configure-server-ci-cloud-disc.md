@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [cloud discovery, Server CI, Windows Server, Linux Server, system property, pattern extension]
 breadcrumb: [Server CI population during cloud discovery, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure Server CI creation during cloud discovery
@@ -29,13 +31,15 @@ The **sn\_itom\_pattern.cloud\_discovery\_populate\_server\_ci** property contro
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** column, search for `sn_itom_pattern.cloud_discovery_populate_server_ci`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **sn\_itom\_pattern.cloud\_discovery\_populate\_server\_ci** property.
+3.  In the **Name** column, search for `sn_itom_pattern.cloud_discovery_populate_server_ci`.
 
-4.  In the **Value** field, enter one of the following values.
+4.  Select the **sn\_itom\_pattern.cloud\_discovery\_populate\_server\_ci** property.
+
+5.  In the **Value** field, enter one of the following values.
 
     |Value|Description|
     |-----|-----------|
@@ -44,7 +48,7 @@ The **sn\_itom\_pattern.cloud\_discovery\_populate\_server\_ci** property contro
     |**linux\_only**|Linux Server CIs are created.|
     |**all**|Windows Server CIs and Linux Server CIs are created for all VMs.|
 
-5.  Select **Update**.
+6.  Select **Update**.
 
 
 ## What to do next

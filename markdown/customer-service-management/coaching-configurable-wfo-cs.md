@@ -6,8 +6,26 @@ canonical_url: https://www.servicenow.com/docs/r/customer-service-management/coa
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 13
+reading_time_minutes: 14
 breadcrumb: [Coaching, Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Coaching in Workforce Optimization for Customer Service
@@ -182,15 +200,15 @@ The Coaching Overview screen displays the average quality of the tasks that were
 
 3.  Do any of the following.
 
-<table id="choicetable_k5z_rpq_pnb"><thead><tr><th align="left" id="d166982e650">
+<table id="choicetable_k5z_rpq_pnb"><thead><tr><th align="left" id="d172311e656">
 
 To
 
-</th><th align="left" id="d166982e653">
+</th><th align="left" id="d172311e659">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d166982e659">
+</th></tr></thead><tbody><tr><td id="d172311e665">
 
 **Perform adhoc assessments**
 
@@ -202,7 +220,7 @@ Do this
 4.  Click the plus \(+\) icon.
 
 
-</td></tr><tr><td id="d166982e695">
+</td></tr><tr><td id="d172311e701">
 
 **Use assessments triggered by coaching opportunities**
 
@@ -340,15 +358,15 @@ You can view skills for all users grouped by assignment group and the overall sk
 
 4.  Add a skill or skill level.
 
-<table id="choicetable_ufk_1hx_nlb"><thead><tr><th align="left" id="d166982e1026">
+<table id="choicetable_ufk_1hx_nlb"><thead><tr><th align="left" id="d172311e1034">
 
 To
 
-</th><th align="left" id="d166982e1029">
+</th><th align="left" id="d172311e1037">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d166982e1035">
+</th></tr></thead><tbody><tr><td id="d172311e1043">
 
 **Add a skill**
 
@@ -359,7 +377,7 @@ Do this
 3.  Click **OK**.
 The skill gets automatically added to the agent.
 
-</td></tr><tr><td id="d166982e1065">
+</td></tr><tr><td id="d172311e1073">
 
 **Update a skill level**
 

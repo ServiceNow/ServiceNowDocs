@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Migrate from ITSM Agent Workspace to Service Operations Workspace for ITSM, Migration from ITSM Agent Workspace to Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Migration of ITSM Agent workspace configurations to SOW for ITSM
@@ -33,13 +35,13 @@ Migration from ITSM Agent Workspace to Service Operations Workspace \(SOW\) for 
 -   **[Migration of form headers from ITSM Agent Workspace to Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/form-headers-migration-itsm-aw-sow.md)**  
 Migration of the form headers from ITSM Agent Workspace to Service Operations Workspace \(SOW\) include identifying the required tables, eligible form header records for migrations and the migration process. Form headers provide an overview of the record.
 -   **[Migration of search configurations from ITSM Agent Workspace to Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/search-config-migration-itsm-aw-sow.md)**  
-Migration of the search configuration from ITSM Agent Workspace to Service Operations Workspace \(SOW\) include identifying the eligible form header records and the migration process.
+Migration of the search configuration from ITSM Agent Workspace to Service Operations Workspace \(SOW\) includes identifying the eligible form header records and the migration process.
 -   **[Migration of Agent assist from ITSM Agent Workspace to Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/agent-assist-migration-itsm-aw-sow.md)**  
-Migration of the Agent assist from ITSM Agent Workspace to Service Operations Workspace \(SOW\) include identifying the required tables, eligible form header records for migrations and the migrations process.
+Migration of the Agent assist from ITSM Agent Workspace to Service Operations Workspace \(SOW\) includes identifying the required tables, eligible form header records for migrations and the migration process.
 -   **[Migration of Related list declarative actions from ITSM Agent Workspace to Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/related-list-declarative-actions-aw-sow.md)**  
-Migration of the related list declarative actions from ITSM Agent Workspace to Service Operations Workspace that includes identifying the tables and the migration process.
+Migration of the related list declarative actions from ITSM Agent Workspace to Service Operations Workspace includes identifying the tables and the migration process.
 -   **[Migration of field decorators from ITSM Agent Workspace to Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/field-declarative-actions-aw-sow.md)**  
-Migration of the field decorators actions from ITSM Agent Workspace to Service Operations Workspace that includes identifying the tables and the migration process.
+Migration of the field decorator actions from ITSM Agent Workspace to Service Operations Workspace includes identifying the tables and the migration process.
 
 **Parent Topic:**[Migrate from ITSM Agent Workspace to Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/migrate-itsm-agent-workspace-to-sow.md)
 

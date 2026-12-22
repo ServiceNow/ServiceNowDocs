@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Contract analysis playbook, Create playbook, Contract negotiation, Negotiation playbook]
 breadcrumb: [Configure Contract Management Pro MCP Server, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create a contract analysis playbook

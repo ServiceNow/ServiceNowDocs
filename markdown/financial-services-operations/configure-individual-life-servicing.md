@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Individual Life Servicing, Life Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Insurance servicing, Insurance, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Individual Life Servicing
@@ -28,15 +30,15 @@ Role required: sn\_ins\_indiv\_life.admin or admin
 
 2.  Review the installed components and modify them or add new ones as applicable.
 
-<table><thead><tr><th align="left" id="d30269e131">
+<table><thead><tr><th align="left" id="d30278e137">
 
 Task
 
-</th><th align="left" id="d30269e134">
+</th><th align="left" id="d30278e140">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d30269e143">
+</th></tr></thead><tbody><tr><td id="d30278e149">
 
 **Configure service definitions**
 
@@ -46,7 +48,7 @@ Description
 -   Individual Life Underwriting
 
 
-</td></tr><tr><td id="d30269e174">
+</td></tr><tr><td id="d30278e180">
 
 **Configure record producers**
 
@@ -54,7 +56,7 @@ Description
 
 [Create or modify record producers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/create-modify-record-producers-fso-apps.md) to define request forms.
 
-</td></tr><tr><td id="d30269e193">
+</td></tr><tr><td id="d30278e199">
 
 **Create flows**
 
@@ -62,7 +64,7 @@ Description
 
 [Create flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-flow-designer-flows-fso-apps.md) using Workflow Studio.
 
-</td></tr><tr><td id="d30269e216">
+</td></tr><tr><td id="d30278e222">
 
 **Configure playbooks**
 
@@ -70,7 +72,7 @@ Description
 
 [Edit or create a new playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-playbooks-fso-apps.md) using Playbooks.
 
-</td></tr><tr><td id="d30269e238">
+</td></tr><tr><td id="d30278e244">
 
 **Configure CRM Workspace**
 
@@ -78,7 +80,7 @@ Description
 
 [Configure CRM Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-csm-workspace-fso-apps.md) to enable requesters, contributors, and processors to interact with customers, and create and work on cases.
 
-</td></tr><tr><td id="d30269e265">
+</td></tr><tr><td id="d30278e271">
 
 **Modify interceptors and workspace record type selectors**
 
@@ -86,7 +88,7 @@ Description
 
 [Modify interceptors and workspace record type selectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-request-types-fso.md) to configure policy request types.
 
-</td></tr><tr><td id="d30269e284">
+</td></tr><tr><td id="d30278e290">
 
 **Configure user groups**
 
@@ -94,7 +96,7 @@ Description
 
 [Configure user groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-groups-fso.md) for assignment of cases and tasks. You can also assign roles to groups and users.
 
-</td></tr><tr><td id="d30269e303">
+</td></tr><tr><td id="d30278e309">
 
 **Configure assignment rules**
 
@@ -102,7 +104,7 @@ Description
 
 [Configure assignment rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-assignment-rules-fso-applications.md) to identify cases that meet certain conditions and then route those cases to agents.
 
-</td></tr><tr><td id="d30269e319">
+</td></tr><tr><td id="d30278e325">
 
 **Configure Service Level Agreements \(SLAs\)**
 
@@ -110,7 +112,7 @@ Description
 
 [Configure the installed SLAs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-sla-definitions-fso-cases.md) to configure SLA timings for policy service cases and tasks.
 
-</td></tr><tr><td id="d30269e339">
+</td></tr><tr><td id="d30278e345">
 
 **Configure Document Processor**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Additional data input setup tasks, Set up data inputs manually, Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add a source type manually in Health Log Analytics
@@ -71,7 +73,7 @@ Created manually
 
 </td><td>
 
-Option for indicating that this source type was created manually. Default: true.
+Option for indicating that this source type was created manually. Default: true.**Note:** When HLA removes stale source types in learning mode, it doesn't delete source types that are created manually. For more information, see [Source type life cycle management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/health-log-analytics/hla-source-type-cleanup.md).
 
 </td></tr><tr><td>
 

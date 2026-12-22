@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [go-live support, post go-live, account onboarding, onboarding case, account lifecycle]
 breadcrumb: [Account onboarding playbook, Manage account onboarding cases, Account onboarding, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Go-live and post support

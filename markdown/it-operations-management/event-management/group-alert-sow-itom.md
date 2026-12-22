@@ -7,9 +7,11 @@ release: brazil
 product: Event Management
 classification: event-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-22"
 reading_time_minutes: 11
 breadcrumb: [Alert automation in SOW for ITOM, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create Group automation
@@ -50,6 +52,8 @@ For users familiar with the classic Event Management experience, this feature of
 
     -   To create the automation using natural language, select **Configure with Otto**. The ServiceNow Otto panel opens with guidance for describing the grouping automation that you want to create. Continue creating the automation in the panel.
     -   To create the automation manually, continue to the next step.
+    **Note:** The **Configure with Otto** choice appears only when the Alert automation AI agent is active. If you don't see it, ask an administrator to confirm that the agent is active.
+
 5.  Select **Create automation**.
 
     \[Omitted image "group-automtion-name.png"\] Alt text: Group alerts page opens.
@@ -97,7 +101,7 @@ For users familiar with the classic Event Management experience, this feature of
 
                 For example, if you have alerts from USA, CA, and USA, NY, you can group the alerts by country. Set the **Source** field to the location. If the **Match Method for Grouping** is a fuzzy match and the **Similarity threshold \(percentage\)** is 50%, alerts are grouped when they are at least 50% similar. They share the country "USA" as a common attribute.
 
-            -   When you select a value for the pattern match method in the grouping field, the **Pattern matching** field becomes visible. Alerts are grouped when the specified pattern matches. For more information, see .
+            -   When you select a value for the pattern match method in the grouping field, the **Pattern matching** field becomes visible. Alerts are grouped when the specified pattern matches. For more information, see [Pattern matching](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_PatternMatching.md).
 
                 Use asterisks \(\*\) in the search string to match any number of characters or a question mark \(?\) to match any single character. Everything else in the search string matches itself. For example, use "HTTP Error 5??" to match all HTTP 500 errors.
 

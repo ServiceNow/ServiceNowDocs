@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure an activity stream screen, Record screen, Mobile screen types, Mobile screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # General guidelines for activity stream

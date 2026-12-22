@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using the Eligibility Rules Engine, Using Social Benefits Playbook, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Understanding Policy as Code Engine \(PaCE\) and the Social Benefits Playbook

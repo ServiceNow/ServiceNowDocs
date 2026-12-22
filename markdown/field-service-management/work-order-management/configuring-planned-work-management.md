@@ -8,8 +8,10 @@ product: Work Order Management
 classification: work-order-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring Planned Work Management
@@ -26,11 +28,11 @@ The steps for setting up planned work management are:
 
 2.  \(Optional\) [Use extension point for planned work management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/extention-point-template-management.md)
 
-    Use extension points to build on the Field Service Management functionality without changing the application code.
+    Use extension points to build on the Field Service ManagementField Service Management functionality without changing the application code.
 
 3.  [Configuring work plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/managing-work-plans.md)
 
-    Create a work plan for a product model, or other criteria, such as location or asset. For example, you can set up the work schedule to specify that service is performed every six months for the first two years from the date of purchase, or after completing 10,000 miles, whichever comes first.
+    Create a work plan for a product model, or other criteria, such as location or asset. For example, you can set upset up the work schedule to specify that service is performed every six months for the first two years from the date of purchase. Alternatively, base the schedule on usage, such as after completing 10,000 miles, whichever comes first.
 
 4.  \(Optional\) [Configure schedule occurrence suppression](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-suppression-of-schedule-occurrences.md)
 
@@ -45,6 +47,8 @@ The steps for setting up planned work management are:
 
 
 [Create a work order for the planned work](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/creating-work-orders-from-planned-work.md)
+
+[Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/planned-work-management.md)
 
 [Work plan example](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/example-planned-work.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [request AI model, AI model intake, AI governance]
 breadcrumb: [Use, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Request an AI model
@@ -19,25 +21,25 @@ Request the development or procurement of an AI model to support an AI system an
 
 ## Before you begin
 
-Role required: sn\_ai\_case\_mgmt.ai\_case\_business\_user \(Employee Center\), sn\_ai\_asset\_mgmt.ai\_asset\_owner \(AI Control Tower dashboard\)
+Role required: sn\_ai\_case\_mgmt.ai\_case\_business\_user \(Employee Center\), sn\_ai\_asset\_mgmt.ai\_asset\_owner \(Super Intelligence Control Tower dashboard\)
 
 ## About this task
 
-An AI model is a core component of an AI system that performs learning, prediction, classification, or generation based on training data. Requesting an AI model initiates governance review, risk assessment, and life cycle tracking before the model is trained, procured, or deployed. After you submit this request, you land on the confirmation page in Employee Center. The **here** link in the confirmation message and the **Open in AI Control Tower** link on the post-submission page open the corresponding AI model in Control Tower instead of the legacy Control Tower workspace. The AI model record header also displays the model name and identifier.
+An AI model is a core component of an AI system that performs learning, prediction, classification, or generation based on training data. Requesting an AI model initiates governance review, risk assessment, and life cycle tracking before the model is trained, procured, or deployed. After you submit this request, you land on the confirmation page in Employee Center. The **here** link in the confirmation message and the **Open in Super Intelligence Control Tower workspace** link on the post-submission page open the corresponding AI model in Control Tower instead of the legacy Control Tower workspace. The AI model record header also displays the model name and identifier.
 
 ## Procedure
 
 1.  Request an AI model using one of the following options.
 
-<table><thead><tr><th align="left" id="d98520e105">
+<table><thead><tr><th align="left" id="d99300e110">
 
 Option
 
-</th><th align="left" id="d98520e108">
+</th><th align="left" id="d99300e113">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d98520e114">
+</th></tr></thead><tbody><tr><td id="d99300e119">
 
 **Employee Center**
 
@@ -50,13 +52,13 @@ Description
 
 AI Risk and Compliance Business User and AI Asset owner can complete this option.
 
-</td></tr><tr><td id="d98520e166">
+</td></tr><tr><td id="d99300e171">
 
-**AI Control Tower**
+**Super Intelligence Control Tower**
 
 </td><td>
 
-1.  Navigate to **All** &gt; **AI Control Tower**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower**.
 2.  On the Control Tower dashboard, select the list icon \[Omitted image "list-icon-airc-ws.png"\] Alt text:, and navigate to the **AI asset inventory - Managed** or **AI asset inventory - Unmanaged**.
 3.  Select **AI Model**, then select **Add AI Model**.
  **Note:**
@@ -89,7 +91,7 @@ AI Product Owner or Requester \[`sn_grc_ai_gov.ai_risk_and_compliance_business_u
 
 AI Steward or AI Center of Excellence \(AI CoE\) \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager, sn\_ai\_asset\_mgmt.ai\_asset\_owner\]: Review submitted requests for business and strategy alignment, initiate the review process and trigger required assessments, and coordinate cross-functional reviews. Continue to oversee the AI model through its life cycle, including inventory tracking, governance activities, linkage to related datasets and AI systems, and collaboration across stakeholders.
 
-For more information, see [AI Control Tower dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-governance.md).
+For more information, see [Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-governance.md).
 
 Risk and Compliance Manager \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager\]: Assess the AI model for regulatory, policy, and risk considerations. Assign risk and impact assessments, recommend controls and attestations, and monitor compliance throughout the AI model life cycle and its associated AI system life cycle.
 

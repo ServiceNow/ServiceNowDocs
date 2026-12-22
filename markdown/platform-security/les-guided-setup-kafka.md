@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/les-guided-setup-kafka.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 8
-breadcrumb: [Kafka consumer, Configure, Log Export Service \(LES\), Platform Security]
+breadcrumb: [Kafka consumer \(Legacy setup\), Configure, Log Export Service \(LES\), Platform Security]
 ---
 
 # Guided setup for Kafka consumers
@@ -15,6 +15,8 @@ breadcrumb: [Kafka consumer, Configure, Log Export Service \(LES\), Platform Sec
 Implement the following steps for a complete guided setup for Kafka consumers.
 
 ## Before you begin
+
+**Note:** This is the legacy guided setup for Kafka consumers. To set up Log Export Service with the new guided setup, see [Log Export Service guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/les-guided-setup.md).
 
 Navigate to **All** &gt; **Log Export Service \(LES\)** &gt; **Kafka Consumer** &gt; **Guided Setup**.
 

@@ -8,7 +8,7 @@ product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
@@ -25,6 +25,8 @@ To configure this property:
 1.  Confirm the current user has the admin role or has elevated to that role.
 2.  Navigate to /sys\_properties\_list.do on the instance.
 3.  Confirm the **glide.security.use\_csrf\_token** property exists and is set to `true`.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/create-snowflake-connection-zcc.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-12"
+last_updated: "2026-12-10"
 reading_time_minutes: 3
 breadcrumb: [Snowflake, Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Snowflake connection
@@ -113,15 +115,15 @@ Option to enable table statistics. Optimize SQL queries using table statistics b
 </td></tr></tbody>
 </table>4.  Configure the authentication method that you want to use with Snowflake.
 
-<table id="choicetable_ckm_bgh_b3c"><thead><tr><th align="left" id="d142546e268">
+<table id="choicetable_ckm_bgh_b3c"><thead><tr><th align="left" id="d141575e272">
 
 Option
 
-</th><th align="left" id="d142546e271">
+</th><th align="left" id="d141575e275">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d142546e277">
+</th></tr></thead><tbody><tr><td id="d141575e281">
 
 **JWT**
 
@@ -129,7 +131,7 @@ Description
 
 Option to use key pair authentication. See [Snowflake authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/snowflake-authentication-method-fields-zcc.md) for the specific fields \(private key, connection user, passphrase, role\).
 
-</td></tr><tr><td id="d142546e296">
+</td></tr><tr><td id="d141575e300">
 
 **OAuth**
 
@@ -140,6 +142,7 @@ Option to use OAuth authentication. Select the OAuth credential type that you wa
  -   **Client credentials**: option to enter OAuth credentials directly from your identity provider. See [Snowflake authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/snowflake-authentication-method-fields-zcc.md) for the specific fields \(client ID, client secret, token request URL, scope\).
 -   **Access Token**: option to use a pre-configured OAuth entity profile, with either a shared \(**System**\) or per-user \(**Personal**\) integration type. See [Snowflake authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/snowflake-authentication-method-fields-zcc.md) for the specific fields \(OAuth entity profile, OAuth integration type\).
 
+Before you use the Access Token credential type, create a record in the Application Registries \[oauth\_entity\] table with an OAuth entity profile for your data source or identity provider. For details, see [Use a third-party OAuth provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/t_UseAThirdPartyOAuthProvider.md).
 
 </td></tr></tbody>
 </table>5.  Select **Connect**.

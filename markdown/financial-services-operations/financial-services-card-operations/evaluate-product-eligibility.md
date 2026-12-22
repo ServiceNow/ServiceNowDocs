@@ -9,7 +9,9 @@ classification: financial-services-card-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Setting up a new credit card account, Use, Card Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Setting up a new credit card account, Manage credit card service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Evaluate the product eligibility for a customer
@@ -34,15 +36,15 @@ A credit card task to evaluate the product eligibility is automatically created 
 
 3.  Open the task from a credit card service case or from the Credit Card Task list.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d79658e122">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d82035e124">
 
 Option
 
-</th><th align="left" id="d79658e125">
+</th><th align="left" id="d82035e127">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d79658e131">
+</th></tr></thead><tbody><tr><td id="d82035e133">
 
 **From a credit card service case**
 
@@ -53,7 +55,7 @@ Steps
 3.  In the case, click the **Tasks** tab and select the credit card task.
 
 
-</td></tr><tr><td id="d79658e164">
+</td></tr><tr><td id="d82035e166">
 
 **From the Credit Card Task list**
 

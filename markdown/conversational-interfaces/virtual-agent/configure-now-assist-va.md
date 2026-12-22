@@ -10,6 +10,9 @@ topic_type: task
 last_updated: "2026-10-27"
 reading_time_minutes: 3
 breadcrumb: [Create assistants, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure assistants overview

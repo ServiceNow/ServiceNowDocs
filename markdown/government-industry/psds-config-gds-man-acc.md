@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-06-01"
 reading_time_minutes: 1
 breadcrumb: [Configure UK GDS Service Portal, GOV.UK Developer Toolkit, Set up self-service, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage role-based access to pages and widgets in GOV.UK Design System Service Portal

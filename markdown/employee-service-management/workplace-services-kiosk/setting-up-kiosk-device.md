@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage, Workplace Services Kiosk, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Setting up a kiosk device
@@ -73,15 +79,15 @@ Role required: sn\_wsd\_kiosk.operator
 
 2.  On the Kiosk setup page, select any of the following options.
 
-<table id="choicetable_qxc_hnq_pbc"><thead><tr><th align="left" id="d156968e271">
+<table id="choicetable_qxc_hnq_pbc"><thead><tr><th align="left" id="d159970e277">
 
 Option
 
-</th><th align="left" id="d156968e274">
+</th><th align="left" id="d159970e280">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d156968e280">
+</th></tr></thead><tbody><tr><td id="d159970e286">
 
 **Remove Kiosk**
 
@@ -89,7 +95,7 @@ Description
 
 Remove the assigned kiosk from the device.
 
-</td></tr><tr><td id="d156968e289">
+</td></tr><tr><td id="d159970e295">
 
 **Change Kiosk**
 
@@ -107,7 +113,7 @@ Assign a different kiosk to the device by following these steps:1.  Select **Cha
 
 Security features of Google Chrome on iOS don't allow permanent camera access to websites, therefore, camera-related functions of the kiosk are disabled.
 
-</td></tr><tr><td id="d156968e330">
+</td></tr><tr><td id="d159970e336">
 
 **Update Kiosk**
 

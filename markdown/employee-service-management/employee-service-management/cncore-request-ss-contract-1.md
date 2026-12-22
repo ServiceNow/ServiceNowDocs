@@ -7,6 +7,8 @@ topic_type: concept
 last_updated: "2026-05-19"
 reading_time_minutes: 5
 audience: sn\_cm\_core.contract\_fulfiller
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Own paper contract requests

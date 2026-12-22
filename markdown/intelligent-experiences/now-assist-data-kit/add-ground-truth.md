@@ -79,7 +79,7 @@ Templates give you a starting point. The Manual ground truth template sets up a 
 
 10. On the Project summary tab, review the project, and then select **Publish**.
 
-    **Important:**
+    **Warning:**
 
     After you publish a project, you can't change it. Make sure that the labeling instructions, labelers, data collection, and layout are correct.
 

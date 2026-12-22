@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [submit a fraud case request, create a fraud case, card fraud by alert, fraud case fulfillment, collect customer documents, document verification tasks, fraud case workflow, fraud types, sn\_bom\_fraud.agent]
-breadcrumb: [Use, Intelligent Servicing for Fraud, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Work on fraud cases, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a fraud case request

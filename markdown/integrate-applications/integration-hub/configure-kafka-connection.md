@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Message replication, Using Stream Connect for Apache Kafka, Import and stream data, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure a Kafka connection
@@ -98,19 +100,11 @@ Comma-separated list in the format HOST:PORT,HOST:PORT. The list doesn't need to
 
 </td></tr><tr><td>
 
-Consumer group id
-
-</td><td>
-
-Kafka consumer group.id. If not provided, the value is created with the format `{instance_name}-consumer-{kafka_connection.sys_id}`
-
-</td></tr><tr><td>
-
 Additional client properties
 
 </td><td>
 
-Any additional client properties that should be specified when connecting to Kafka. For a full list and description of the available properties, see the Kafka documentation at [https://kafka.apache.org/documentation/](https://kafka.apache.org/documentation/).
+Any additional client properties, listed by property **Name** and **Value**, that should be specified when connecting to Kafka. For a full list and description of the available properties, see the Kafka documentation at [https://kafka.apache.org/documentation/](https://kafka.apache.org/documentation/).
 
 </td></tr><tr><td>
 

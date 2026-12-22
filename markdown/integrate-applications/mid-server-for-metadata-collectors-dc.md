@@ -9,6 +9,8 @@ last_updated: "2026-04-29"
 reading_time_minutes: 2
 keywords: [MID Server]
 breadcrumb: [Configuring metadata collectors, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # MID Server for metadata collectors

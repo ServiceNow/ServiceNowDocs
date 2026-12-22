@@ -8,7 +8,7 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [customer dispute management, CDM case stages, dispute resolution]
-breadcrumb: [Reference, Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Reference, Customer Dispute Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
 # CDM playbook stages and activities

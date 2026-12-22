@@ -8,6 +8,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [NLU topic discovery, Explore NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Dialog Acts for Virtual Agent
@@ -24,7 +27,7 @@ User utterances are stored in the Open NLU Predict State Tracking \[open\_nlu\_p
 
 ## Activating Dialog Acts
 
-Activate Dialog Acts by toggling the **Enable Dialog Acts** switch in the [Create a topic form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-creation-form.md) or the [Topic Properties tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-properties-tab.md). When activated, a second **Confirm modified values** toggle appears. Use this switch to provide a prompt confirming that a variable is to be changed based on your utterances.
+Activate Dialog Acts by toggling the **Enable Dialog Acts** switch in the [Topic creation form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-creation-form.md) or the [Topic Properties tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-properties-tab.md). When activated, a second **Confirm modified values** toggle appears. Use this switch to provide a prompt confirming that a variable is to be changed based on your utterances.
 
 ## Considerations for implementing Dialog Acts
 

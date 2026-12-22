@@ -9,7 +9,9 @@ classification: financial-services-loan-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Loan Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage loan service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a credit task for a loan service case

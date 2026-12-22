@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Asana
@@ -79,15 +85,15 @@ Role required: sam\_integrator
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d266997e403">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d273400e409">
 
 Interface
 
-</th><th align="left" id="d266997e406">
+</th><th align="left" id="d273400e412">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d266997e412">
+</th></tr></thead><tbody><tr><td id="d273400e418">
 
 **Core UI**
 
@@ -98,7 +104,7 @@ Action
 3.  Select **Asana Integration Profile**.
 
 
-</td></tr><tr><td id="d266997e454">
+</td></tr><tr><td id="d273400e460">
 
 **Software Asset Workspace**
 

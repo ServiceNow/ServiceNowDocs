@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [AWS DynamoDB items, Out Of Box Catalogs using Cloud Services Catalog, Cloud Services Catalog, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Amazon Web Services DynamoDB Out Of Box permissions

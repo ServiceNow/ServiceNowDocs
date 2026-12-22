@@ -23,7 +23,7 @@ This AI agent investigates Azure Monitor alerts by querying Log Analytics worksp
 2.  Gather context about the alert and the affected resource, and investigate metrics or logs.
 3.  Return findings, including the probable cause, trend direction, and recommended actions.
 
-For more information about configuring this AI agent, see [Configure observability agents for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
+For more information about configuring this AI agent, see [Configure observability tool connections for ITOM AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
 
 <table><thead><tr><th>
 

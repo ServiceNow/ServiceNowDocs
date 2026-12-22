@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Manage, Workplace Core, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Block a workplace location
@@ -62,7 +64,7 @@ The workplace location is blocked for the specified period. You can’t make any
 
 [Import your workspaces data from an Excel spreadsheet]()
 
-[]()
+[Add a space type configuration]()
 
 [Configure a workplace card]()
 

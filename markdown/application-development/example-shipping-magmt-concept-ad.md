@@ -186,7 +186,7 @@ Role required: sn\_aia.admin
 
 3.  On the New AI Agent page, in the Define the specialty step, define your AI agent and provide the specialties that this agent contains so that the LLM can analyze the wording you use to understand the purpose of the AI agent.
 
-    \[Omitted image "image.create-ai-agent-latest"\] Alt text: AI Agent Guided Setup showcasing the different stages of configuring an AI agent.
+    \[Omitted image "create-ai-agent-latest.png"\] Alt text: AI Agent Guided Setup showcasing the different stages of configuring an AI agent.
 
     **Note:** The more details that you provide, the more accurately your AI agent can perform.
 

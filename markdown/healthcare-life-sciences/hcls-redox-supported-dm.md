@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Redox Inbound Integration, Healthcare and Life Sciences Service Management, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Supported data models and event types for Redox Inbound Integration

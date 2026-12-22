@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Form field information for Project Workspace, Project Workspace reference, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Project form in Project Workspace
@@ -34,7 +36,7 @@ Project class
 
 </td><td>
 
-Type of project that you want to create. Options include: project, customer project, and TeamSpace1 project.
+Type of project that you want to create. Options include: project, customer project, and TeamSpace project.
 
 </td></tr><tr><td>
 

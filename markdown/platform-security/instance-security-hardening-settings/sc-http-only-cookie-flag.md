@@ -20,7 +20,7 @@ If the **glide.cookies.http\_only** system property is not set to the recommende
 
 Ensure that the property **glide.cookies.http\_only** is set to **true**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

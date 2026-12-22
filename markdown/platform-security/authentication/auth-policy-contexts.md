@@ -36,7 +36,7 @@ Policies assigned to the MFA context define whether to enforce MFA during the lo
 
 ## Account recovery context
 
-Administrators can configure account recovery \(ACR\) to perform recovery activities such as addressing SSO misconfiguration or expired certificates. To use account recovery, you must register at least one admin account as an account recovery user. Single sign-on can’t be activated on your instance until there is at least one account configured. For more information about the context that can be set, see [Account recovery context](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/authentication/account-recovery-context.md).
+Administrators can configure account recovery \(ACR\) to perform recovery activities such as addressing SSO misconfiguration or expired certificates. To use account recovery, enable the **glide.sso.acr.enabled** property and register at least one admin account as an account recovery user. Single sign-on can’t be activated on your instance until at least one admin account is registered as an account recovery user. Before an account is enrolled, it must have a local password and a registered MFA factor. For more information about the context that can be set, see [Account recovery context](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/authentication/account-recovery-context.md).
 
 ## Session Validation context
 

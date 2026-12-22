@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Risk Management
 classification: health-and-safety-risk-management
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-13"
+reading_time_minutes: 4
 breadcrumb: [Safety exposure management, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Perform an exposure assessment for a location
@@ -43,6 +45,8 @@ Role required: sn\_hs\_rm.industrial\_hygienist or sn\_hs\_rm.exposure\_writer
         \[Omitted image "hs-exposure-creation-conditions.png"\] Alt text: Exposure creation conditions with measurement limit set to greater than 100 and unit as dBA.
 
         **Note:** The measurement condition will only apply when a measurement record is created in the **Measurements** tab.
+
+        **Tip:** After you enter the condition value, select any area of the condition builder and then select **Set**. Save the assessment, and then refresh the form to confirm that the condition is still displayed in the **Exposure creation conditions** field. If the condition isn't saved, exposure records aren't created when measurements exceed the limit.
 
 6.  In the **Affected people conditions** field, add conditions to see all the people affected from an exposure.
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [support-video]
 breadcrumb: [Email and SMS notifications, System notifications, Notifications, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Notification email logs and diagnostics

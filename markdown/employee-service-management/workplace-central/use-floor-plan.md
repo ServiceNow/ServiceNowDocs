@@ -8,8 +8,10 @@ product: Workplace Central
 classification: workplace-central
 topic_type: task
 last_updated: "2026-10-22"
-reading_time_minutes: 6
+reading_time_minutes: 7
 breadcrumb: [Working with Space Planning, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use Floor Plan
@@ -25,6 +27,8 @@ For the Floor plan, make sure that you have configured the map in Indoor Mapping
 Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_planner
 
 **Note:** The sn\_wsd\_core.scenario\_reader role has access to view the map, space allocations, and user assignments.
+
+To print the map, you must have the `sn_map_core.map_printer` role.
 
 ## Procedure
 
@@ -53,7 +57,7 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
     -   `Assignment ratio`: Ratio of the assigned profiles to the total effective capacity.
     -   `Usable area size (sq. ft.)`: Total usable area of the floor or the selected spaces. This KPI is displayed only if you have installed Workplace Space Management.
     -   `Gross area total (sq. ft.)`: Total gross area of the floor or the selected spaces. This KPI is displayed only if you have installed Workplace Space Management.
-    If you have installed Workplace Space Management, space admins can configure custom KPIs to be displayed on the details panel. For more information about configuring KPIs, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/create-kpi-configuration.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/create-kpi-configuration.md). For the KPIs that Workplace Space Management installs by default, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/default-kpis-installed-with-workplace-space-mgmt.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/default-kpis-installed-with-workplace-space-mgmt.md).
+    If you have installed Workplace Space Management, space admins can configure custom KPIs to be displayed on the details panel. For more information about configuring KPIs, see [Create a KPI Configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/create-kpi-configuration.md). For the KPIs that Workplace Space Management installs by default, see [Default KPIs installed with Workplace Space Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/default-kpis-installed-with-workplace-space-mgmt.md).
 
 5.  Select a **View by** option to group spaces on the map.
 
@@ -73,15 +77,15 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
 
 6.  Perform any of the following actions based on your requirement.
 
-<table id="choicetable_y3x_khj_3vb"><thead><tr><th align="left" id="d503172e282">
+<table id="choicetable_y3x_khj_3vb"><thead><tr><th align="left" id="d512975e303">
 
 Action
 
-</th><th align="left" id="d503172e285">
+</th><th align="left" id="d512975e306">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d503172e291">
+</th></tr></thead><tbody><tr><td id="d512975e312">
 
 **Zoom in or out on the map**
 
@@ -89,7 +93,7 @@ Steps
 
 Use the zoom options \[Omitted image "zoom-options.png"\] Alt text: on the map.
 
-</td></tr><tr><td id="d503172e305">
+</td></tr><tr><td id="d512975e326">
 
 **Change the map to a different floor and building**
 
@@ -97,7 +101,7 @@ Use the zoom options \[Omitted image "zoom-options.png"\] Alt text: on the map.
 
 Select a building and floor from the **Building** and **Floor** list options.
 
-</td></tr><tr><td id="d503172e320">
+</td></tr><tr><td id="d512975e341">
 
 **Search for a user or space**
 
@@ -116,7 +120,7 @@ For more information, see either of the following topics:
     -   [Edit space allocations on the floor plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/edit-space-allocations-floor-plan.md)
 
 
-</td></tr><tr><td id="d503172e363">
+</td></tr><tr><td id="d512975e384">
 
 **Select spaces**
 
@@ -135,7 +139,7 @@ For example, `Department is Finance`. For more information about conditions, see
 
  The details panel displays information about the selected spaces and their assigned users.
 
-</td></tr><tr><td id="d503172e409">
+</td></tr><tr><td id="d512975e430">
 
 **Select a neighborhood**
 
@@ -152,7 +156,7 @@ All spaces on the floor that are allocated to the neighborhood are selected.
 
  Alternatively, for a single neighborhood, you can select the neighborhood from the legend.
 
-</td></tr><tr><td id="d503172e446">
+</td></tr><tr><td id="d512975e467">
 
 **Select Users**
 
@@ -169,7 +173,7 @@ For example, `Workplace profile is Active`. For more information about condition
 3.  Select the users from the list.
  The details panel displays information about the selected users and their assigned spaces.
 
-</td></tr><tr><td id="d503172e484">
+</td></tr><tr><td id="d512975e505">
 
 **Print the map**
 
@@ -182,7 +186,7 @@ For more information about map printing and its options, see [Print a map](https
 
  To print a map, you need the `sn_map_core.map_printer` role.
 
-</td></tr><tr><td id="d503172e517">
+</td></tr><tr><td id="d512975e538">
 
 **Edit space details**
 
@@ -193,7 +197,7 @@ For more information about map printing and its options, see [Print a map](https
 3.  On the Spaces list, edit the details based on your requirement.
 
 
-</td></tr><tr><td id="d503172e541">
+</td></tr><tr><td id="d512975e562">
 
 **Review move information for a space**
 
@@ -209,7 +213,7 @@ For more information about map printing and its options, see [Print a map](https
 4.  On the user card, select the link icon to view the details of the move case.
 
 
-</td></tr><tr><td id="d503172e585">
+</td></tr><tr><td id="d512975e606">
 
 **Display user assignments on the map**
 
@@ -226,7 +230,7 @@ This option is switched on by default.
 4.  Select **Apply**.
 
 
-</td></tr><tr><td id="d503172e636">
+</td></tr><tr><td id="d512975e657">
 
 **View the map as defined in the Map Studio**
 

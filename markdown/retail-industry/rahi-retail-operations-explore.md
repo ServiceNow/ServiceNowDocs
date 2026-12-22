@@ -8,6 +8,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Retail
@@ -26,6 +29,8 @@ Retail helps you accomplish the following:
 -   Help reduce calls to the call center, reduce or eliminate truck rolls, and enable store-based case management.
 -   Get better visibility into store performance, which can also drive improvement in metrics for store support.
 -   Streamline task assignment from teams at headquarters\(HQ\) to multiple retail organizations at once.
+
+For the applications that provide these capabilities and where each type of user starts, see .
 
 ## Retail users
 
@@ -70,7 +75,7 @@ To learn more about configuring and using Retail, see:
 
 -   [Configuring Retail](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-operations-configuring.md)
 -   [Manage customer complaints](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-manage-customer-complaints.md)
--   [Manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-manage-store-inquiries.md)
+-   [Create and manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-manage-store-inquiries.md)
 -   [Track cases and tasks from the Retail portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-navigating-retail.md)
 -   [Retail reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-operations-reference.md)
 

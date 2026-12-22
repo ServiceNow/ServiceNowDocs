@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuring Major Incident Management in Service Operations Workspace, Setting up Major Incident Management in Service Operations Workspace, Getting started with Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure major incident trigger rules
@@ -46,10 +48,10 @@ Role required: admin
 
     The Trigger rules page displays a list of available trigger rules. You can select any available trigger rule and select the following actions:
 
-    -   **Activate**: Activates the selected trigger rule. The base system major incident trigger rules are inactive by default.
-    -   **Delete**: Deletes the selected trigger rule.
-    -   **Deactivate**: Deactivates the selected active trigger rule.
-    -   **Copy**: Copies the trigger rule along with the information. This option helps in creating a trigger rule using the data of an existing trigger rule.
+    -   Activate: Activates the selected trigger rule. The base system major incident trigger rules are inactive by default.
+    -   Delete: Deletes the selected trigger rule.
+    -   Deactivate: Deactivates the selected active trigger rule.
+    -   Copy: Copies the trigger rule along with the information. This option helps in creating a trigger rule using the data of an existing trigger rule.
 4.  Select **New**.
 
 5.  On the form, fill in the fields.
@@ -88,9 +90,9 @@ Action taken on the incident when the trigger rule is executed. Possible values:
 
  -   **Propose Major Incident**: Incident is proposed as a major incident candidate when the trigger rule is executed. After it’s approved, the incident is promoted to a major incident.
 -   **Promote Major Incident**: Incident is promoted directly to a major incident when the trigger rule is executed.
- **Note:** The **Create major incident from candidate** \(**sn\_major\_inc\_mgmt.com.snc.incident .min.major\_incident\_creation**\) system property creates different behaviors depending on which options are selected.
+ **Note:** The **Create major incident from candidate** \(**sn\_major\_inc\_mgmt.com.snc.incident .mim.major\_incident\_creation**\) system property creates different behaviors depending on which options are selected.
 
- When the system property is set to **Create new**, the following behaviors occur in relation to the **Action to take** values:
+ When the system property is set to **Create new**, the following behaviors occur in relation to the **Action to take values**:
 
  -   **Propose Major Incident**: The incident is proposed as a major incident candidate. After it’s approved, a new major incident is created and the existing incident is marked as its child.
 -   **Promote Major Incident**: A new incident is created and promoted to a major incident. The existing incident is marked as its child.
@@ -114,7 +116,7 @@ Execution order
 
 </td><td>
 
-The sequence in which the rules are triggered. The rule with the lowest execution order is triggered first. For example, a rule with order = 100 is executed first, and then a rule with order = 200.
+The sequence that the rules are triggered. The rule with lowest execution order is triggered first. For example, a rule with order = 100 is executed first then a rule with order = 200.
 
  **Note:** If any of the existing trigger rule conditions are met, the incident is considered to be a major incident candidate. Verification of the remaining rules isn’t required. Otherwise, all the rules are verified based on the execution order.
 

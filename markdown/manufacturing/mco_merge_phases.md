@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [merge phases, merge sub-phases, cancel phase, recall campaign phase, Manufacturing Commercial Operations]
 breadcrumb: [Recall management, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Merge two or more phases

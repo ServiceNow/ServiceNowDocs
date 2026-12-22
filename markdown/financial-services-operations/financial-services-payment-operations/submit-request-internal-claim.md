@@ -9,7 +9,9 @@ classification: financial-services-payment-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Managing payment claims and debit approvals, Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Managing payment claims and debit approvals, Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a request for an internal claim
@@ -34,15 +36,15 @@ Internal claims can also be created by inquiry agents if the investigation of an
 
 3.  Create a claim from the customer record or an interaction record.
 
-<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d73007e118">
+<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d75289e120">
 
 Option
 
-</th><th align="left" id="d73007e121">
+</th><th align="left" id="d75289e123">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d73007e127">
+</th></tr></thead><tbody><tr><td id="d75289e129">
 
 **Create a claim from a consumer record**
 
@@ -52,7 +54,7 @@ Steps
 2.  Click the customer that you want to create a claim for.
 
 
-</td></tr><tr><td id="d73007e154">
+</td></tr><tr><td id="d75289e156">
 
 **Create a claim from a business account record**
 
@@ -62,7 +64,7 @@ Steps
 2.  Click the account that you want to create a claim for.
 
 
-</td></tr><tr><td id="d73007e181">
+</td></tr><tr><td id="d75289e183">
 
 **Create a claim from an interaction record**
 

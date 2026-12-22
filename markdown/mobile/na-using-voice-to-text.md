@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [speech to text, speech-to-text]
 breadcrumb: [Using Otto, ServiceNow Otto for Mobile, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Using Voice Input for mobile

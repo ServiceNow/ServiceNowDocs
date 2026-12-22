@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-10-01"
 reading_time_minutes: 22
 breadcrumb: [Flows, subflows, and actions reference, Flows, subflows, and actions, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Workflow Studio flow system properties

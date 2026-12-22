@@ -1,6 +1,6 @@
 ---
 title: Edit on-call team preferences using the Teams menu
-description: Use the Teams menu to edit the on-call preferences for a selected team.
+description: Set on-call shift managers, PTO requests, shift overlap, and week start day preferences for a team from the Teams menu.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/oncall-team-preference-tab-in-teams.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create notification preference rule, Configuring On-Call Scheduling in Service Operations Workspace, On-Call Scheduling in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit on-call team preferences using the Teams menu
 
-Use the **Teams** menu to edit the on-call preferences for a selected team.
+Set on-call shift managers, PTO requests, shift overlap, and week start day preferences for a team from the **Teams** menu.
 
 ## Before you begin
 

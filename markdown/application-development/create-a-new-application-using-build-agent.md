@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Use, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create an application using Build Agent default mode
@@ -39,21 +41,21 @@ A ServiceNow app is a package that performs a specific task for a specified grou
 
     You can also open Build Agent in the ServiceNow IDE if you prefer a more code-centric experience.
 
-    ServiceNow Studio opens. Use the central chat area on the ServiceNow Studio home page to start a new Build Agent conversation. You can access an existing conversation by selecting the Conversations icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel.
+    ServiceNow Studio opens. Use the central chat area on the ServiceNow Studio home page to start a new Build Agent chat. You can access an existing chat by selecting the Chats icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel.
 
     \[Omitted image "ba-sns-full-page-chat.png"\] Alt text: ServiceNow Studio home screen with a Build Agent prompt input area, Recents panel, Recent chats panel, and Plans panel listing example plans with statuses.
 
 2.  In the chat panel, with **Default** mode selected, describe the application that you want to create in plain language or select a prompt.
 
-<table id="choicetable_qzh_hj2_lgc"><thead><tr><th align="left" id="d504427e244">
+<table id="choicetable_qzh_hj2_lgc"><thead><tr><th align="left" id="d463026e246">
 
 Scenario
 
-</th><th align="left" id="d504427e247">
+</th><th align="left" id="d463026e249">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d504427e253">
+</th></tr></thead><tbody><tr><td id="d463026e255">
 
 **Describe the app you want to create**
 
@@ -61,7 +63,7 @@ Actions
 
 Describe the application that you want to create, and then select the Send icon \[Omitted image "ba-send-icon.png"\] Alt text:. For example, `Create a basic to-do task tracker app with a user interface. Name the application Planner.`You can also attach images, such as architectural diagrams or UI wireframes, to provide context for prompts.
 
-</td></tr><tr><td id="d504427e271">
+</td></tr><tr><td id="d463026e273">
 
 **Select a predetermined prompt**
 
@@ -93,7 +95,7 @@ Describe the application that you want to create, and then select the Send icon 
 
 ## Result
 
-Review the application and its metadata in ServiceNow Studio using the change log. For more information, see [Checkpoints and conversation change log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-conversational-change-log.md). You can also review the application using the File Navigator in ServiceNow Studio. For more information, see [Find an app or app file using the Navigator panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/qs-find-app-app-file-using-navigator-panel.md).
+Review the application and its metadata in ServiceNow Studio using the change log. For more information, see [Checkpoints and chat change log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-conversational-change-log.md). You can also review the application using the File Navigator in ServiceNow Studio. For more information, see [Find an app or app file using the Navigator panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/qs-find-app-app-file-using-navigator-panel.md).
 
 For information on deploying your application, see [Deploying what you built with Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/build-agent-deployment.md).
 

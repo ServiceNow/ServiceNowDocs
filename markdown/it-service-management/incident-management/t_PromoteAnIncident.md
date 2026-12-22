@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing incidents, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a record from an incident
@@ -34,15 +36,15 @@ When the cause of an incident is an error or widespread issue, a problem is gene
 
 3.  Select the **Additional Action** \(\[Omitted image "additional-actions.png"\] Alt text: Additional Action Menu icon\) icon and then select the appropriate option.
 
-<table id="choicetable_s5g_lgw_xy"><thead><tr><th align="left" id="d107393e118">
+<table id="choicetable_s5g_lgw_xy"><thead><tr><th align="left" id="d76965e120">
 
 Task record
 
-</th><th align="left" id="d107393e121">
+</th><th align="left" id="d76965e123">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d107393e127">
+</th></tr></thead><tbody><tr><td id="d76965e129">
 
 **Problem**
 
@@ -50,7 +52,7 @@ Action
 
 Create Problem. For more information, see [Create a problem](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/create-a-problem-v2.md).**Note:** Use the property **List of attributes \(comma-separated\) that will be copied from the incident to create a new problem** \(**com.snc.problem.create\_from\_incident.attributes**\) to specify fields on the Incident form. The values of these fields are copied to the respective fields on the Problem form. The property is available for customers starting with the Madrid release.
 
-</td></tr><tr><td id="d107393e152">
+</td></tr><tr><td id="d76965e154">
 
 **Request**
 
@@ -58,7 +60,7 @@ Create Problem. For more information, see [Create a problem](https://raw.githubu
 
 Create Request. For more information, see [Create a request from an incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-management/create-request-from-incident.md).
 
-</td></tr><tr><td id="d107393e168">
+</td></tr><tr><td id="d76965e170">
 
 **Change**
 

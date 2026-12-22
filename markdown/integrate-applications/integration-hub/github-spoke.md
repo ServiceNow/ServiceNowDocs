@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-22"
 reading_time_minutes: 14
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # GitHub Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-GitHub spoke v3.6.4 is the latest version. For version history of the spoke, see [GitHub spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-github.html).
+GitHub spoke v3.6.6 is the latest version. For version history of the spoke, see [GitHub spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-github.html).
 
 ## Supported versions
 
@@ -39,6 +41,20 @@ This spoke was built for GitHub API version v3, but may be compatible with later
 -   Token to authenticate the ServiceNow instance
 
 See the [GitHub documentation](https://help.github.com/en) for instructions on creating a GitHub account and generating a token.
+
+## Spoke dependencies
+
+If you’re having trouble installing the app, ensure that these dependent plugins are installed:
+
+-   Utility spoke \(sn\_utility\_spoke\)
+-   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+-   ServiceNow IntegrationHub External Trigger \(com.glide.ih.external\_trigger\)
+
+**Note:** Some of these plugins are licensable features and require appropriate licenses, if used outside the spoke implementation.
 
 ## GitHub Webhooks module
 

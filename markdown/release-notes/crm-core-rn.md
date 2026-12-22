@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [CRM Core, lead to cash, product life cycle, entity mapping, declarative actions, CRM Core, Lead to Cash Core, application rename]
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # CRM Core release notes

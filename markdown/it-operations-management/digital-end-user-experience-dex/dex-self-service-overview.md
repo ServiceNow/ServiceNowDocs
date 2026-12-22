@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [dex self service, dex self service overview, device health check, check device health, suggested resolutions, self help instructions, fallback actions, device actions, resolve device issues]
 breadcrumb: [Explore, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Digital End-user Experience Self-service

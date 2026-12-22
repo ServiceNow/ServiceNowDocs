@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/instance-integration-scan-engine.html
 release: brazil
 topic_type: concept
-last_updated: "2026-10-27"
-reading_time_minutes: 4
-breadcrumb: [Activate Scan Engine and review settings, Configuring Impact, Impact]
+last_updated: "2026-11-20"
+reading_time_minutes: 6
+breadcrumb: [Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Scan Engine integrations
@@ -21,7 +21,7 @@ Scan Engine integrates with your other environments running Impact so that you c
 -   Enable approvals for finding exceptions in production
 -   Create user stories from findings
 
-Before you configure any integration, complete the setup in [Instance integration setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-integrations-overview.md). It covers the inputs, setup sequence, required roles, and platform notes that apply to every integration.
+Before you configure any integration, review the setup inputs, required roles, and platform notes..
 
 The following integrations are available for the Scan Engine. The table shows where each integration is configured.
 
@@ -110,14 +110,51 @@ Creates tasks for findings from a ServiceNow instance to:
     -   Each Environment record has an **Instance credential** field that points to a Connection and Credential Alias.
 
 </td></tr></tbody>
-</table>-   **[Instance integration setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-integrations-overview.md)**  
-Setup for Scan Engine integrations between instances starts with common steps. The roles and platform requirements depend on the integration.
+</table>## Before you begin
+
+Gather these inputs before you set up an integration between ServiceNow instances. The Azure DevOps and Other integration types need different inputs, which their topics list. Each entry shows where you use the input.
+
+|Input|Details|Topic|
+|-----|-------|-----|
+|Instance name and URL|The instance name must match the `instance_name` system property. Use the URL format `https://instancename.service-now.com`.|[Register your instance in My SN Instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/register-your-instance.md)|
+|Environment type|Development, Test, or Production. Only one instance in the stack can be Production.|[Register your instance in My SN Instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/register-your-instance.md)|
+|Integration user ID and password|Record the password in a secure location. You enter it in several fields.|[Create an integration user account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/task-create-integration-user.md)|
+|Authentication method|Use either OAuth or Basic authentication for an integration. You can't use both or combine them. OAuth is recommended.|[Configure the OAuth authentication method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-oauth-auth-method.md) or [Configure the Basic authentication method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-basic-auth-method.md)|
+
+## Role requirements
+
+Two sets of roles apply to this setup. The first set is the roles to assign to set up the integrations. The second set is the roles you assign to the integration user.
+
+|Role|When you need it|
+|----|----------------|
+|Scan Engine admin, `sn_se.scan_engine_admin`|To configure Scan Engine properties and the integrations|
+|admin|To create the integration user and the setup records|
+|KMF admin, `sn_kmf.admin`|To grant KMF access to the setup user on each instance that receives imported records. See [Grant Key Management Framework access on an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/complete-kmf-access.md).|
+
+|Role|Purpose|Where required|
+|----|-------|--------------|
+|`sn_se.scan_engine_admin`|Full admin access to Scan Engine configuration|Integration user on all instances|
+|`sn_se.internal_rest_integration`|Allows REST calls between instances|Integration user on each instance that receives calls|
+|`sn_se.scan_engine_user`|Runs update set scans|Scanning user for the Update set integration, unless that user also has `sn_se.scan_engine_admin`|
+|`snc_platform_rest_api_access`|Allows REST API access when REST API access control lists are enabled|Integration user, only on instances where REST API access control lists are enabled|
+
+**Important:** The platform admin role does not include the Scan Engine roles. Assign them explicitly on every instance the integration user is imported to.
+
+## Platform notes
+
+-   **Key Management Framework \(KMF\)**
+
+    KMF encrypts passwords with a key that is unique to each instance, so imported passwords must be re-entered on the receiving instance. See [Grant Key Management Framework access on an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/complete-kmf-access.md) for the steps.
+
+-   **ECMAScript 2021 \(ES12\) mode**
+
+    For User Story integrations, enable ECMAScript 2021 \(ES12\) mode in Scan Engine Properties to use modern JavaScript syntax in field mapping scripts. Without this mode, only the application default JavaScript mode is available.
+
+
 -   **[Create an integration user account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/task-create-integration-user.md)**  
 Create a dedicated integration user account and assign the required roles so that the Scan Engine can authenticate and communicate between your ServiceNow instances.
 -   **[Grant Key Management Framework access on an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/complete-kmf-access.md)**  
 Give the setup user KMF roles and approve the Scan Engine decryption policy so that imported credentials can be decrypted on the instance.
--   **[Integrations across multiple instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/multi-instance-integration.md)**  
-A stack with more than two instances needs an OAuth provider registry and an OAuth client registry for every instance in the stack.
 -   **[Register your instance in My SN Instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/register-your-instance.md)**  
 Register each participating ServiceNow instance in the My SN Instances table before configuring any instance-to-instance integration.
 -   **[Definitions integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/definitions-integrations.md)**  

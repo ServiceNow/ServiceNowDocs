@@ -1,5 +1,5 @@
 ---
-title: Require approval for agent-based Office 365 group membership changes \[New in Security Center 7.0\]
+title: Require approval for agent-based Office 365 group membership changes
 description: Enable the approval flow for adding or removing Office 365 group members through the Microsoft 365 group membership AI Agent using a system property.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-require-approval-for-agent-based-office-365-group-membership-changes.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Require approval for agent-based Office 365 group membership changes \[New in Security Center 7.0\]
+# Require approval for agent-based Office 365 group membership changes
 
 Enable the approval flow for adding or removing Office 365 group members through the Microsoft 365 group membership AI Agent using a system property.
 

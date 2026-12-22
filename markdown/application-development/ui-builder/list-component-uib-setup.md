@@ -1,6 +1,6 @@
 ---
 title: List component setup
-description: The List component displays records in configurable columns with sorting and filtering capabilities. Header controls perform various actions on the list, and an optional pagination component provides access to records that overflow the list.Use these properties to specify what records your List displays and how it displays them.To refresh a list, update the Refresh Requested property by binding the value to a client state parameter and changing that value.Select event handlers to configure the actions \(events\) provided with the List component.If you enable the drag and drop feature in a list and want those changes to persist, you must create a "transform" data broker that the Rows Reordered event can call.
+description: The component displays records in configurable columns with sorting and filtering capabilities. Header controls perform various actions on the list, and an optional pagination component provides access to records that overflow the list.Use these properties to specify what records your displays and how it displays them.To refresh a list, update the Refresh Requested property by binding the value to a client state parameter and changing that value.Select event handlers to configure the actions \(events\) provided with the component.If you enable the drag and drop feature in a list and want those changes to persist, you must create a "transform" data broker that the Rows Reordered event can call.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/list-component-uib-setup.html
 release: brazil
@@ -8,34 +8,40 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 19
+reading_time_minutes: 17
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # List component setup
 
-The List component displays records in configurable columns with sorting and filtering capabilities. Header controls perform various actions on the list, and an optional pagination component provides access to records that overflow the list.
+The  component displays records in configurable columns with sorting and filtering capabilities. Header controls perform various actions on the list, and an optional pagination component provides access to records that overflow the list.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your List that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "list-config-content-tree.png"\] Alt text: component with label displayed in the content tree
+    \[Omitted image "image.list-config-content-tree"\] Alt text: component with label displayed in the content tree
 
-2.  To configure the List component, select it using one of these methods:
+2.  To configure the  component, select it using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the component from the content tree using the label you created for your List component.
+    -   Select the component from the content tree using the label you created for your  component.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,12 +49,7 @@ Role required: admin or ui\_builder\_admin
 
 ## List component properties
 
-Use these properties to specify what records your List displays and how it displays them.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Use these properties to specify what records your  displays and how it displays them.
 
 <table id="table_kmr_ndz_zmb"><thead><tr><th>
 
@@ -899,13 +900,13 @@ Role required: admin or ui\_builder\_admin
 
 ## List component events
 
-Select event handlers to configure the actions \(events\) provided with the List component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the List component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the list actions to the data you want to display to your users. Expand the event in the list and add one or more event handlers. For information about event handlers, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the list actions to the data you want to display to your users. Expand the event in the list and add one or more event handlers. For information about event handlers, see .
 
 ### Event descriptions
 
@@ -1334,44 +1335,44 @@ Role required: admin or ui\_builder\_admin
 
 7.  In UI Builder select the data resources icon in the frame.
 
-    \[Omitted image "list-open-data-resources.png"\] Alt text: Shows the location of the data resources icon to select in the UI Builder frame
+    \[Omitted image "image.list-open-data-resources"\] Alt text: Shows the location of the data resources icon to select in the UI Builder frame
 
 8.  In the data resource instances pane, select **+ Add**.
 
-    \[Omitted image "list-add-data-resource.png"\] Alt text: Shows the action button for adding a data resource
+    \[Omitted image "image.list-add-data-resource"\] Alt text: Shows the action button for adding a data resource
 
     The **Search data resources** window appears.
 
 9.  In the Applications pane, select **Global** and then expand the list under **Transform** in the Data resources pane.
 
-    \[Omitted image "list-select-data-resource.png"\] Alt text: Shows the list of available transform data brokers
+    \[Omitted image "image.list-select-data-resource"\] Alt text: Shows the list of available transform data brokers
 
 10. Select the transform data broker that you created and select **Add**.
 
     In our example, we used **Persist Order**.The new transform appears in the list of local data resources instances.
 
-    \[Omitted image "list-data-resource-added.png"\] Alt text: The new transform data broker displayed in the list of local data resource instances
+    \[Omitted image "image.list-data-resource-added"\] Alt text: The new transform data broker displayed in the list of local data resource instances
 
 11. Close the data resource window and select the List component in the content tree.
 
-    \[Omitted image "list-client-script-icon.png"\] Alt text: Selecting the list component in the content tree to configure the event
+    \[Omitted image "image.list-client-script-icon"\] Alt text: Selecting the list component in the content tree to configure the event
 
 12. Select the **Events** tab in the configuration panel.
 
 13. Expand the **Rows Reordered** event and select **Add a new event handler**.
 
-    \[Omitted image "list-add-event-handler.png"\] Alt text:
+    \[Omitted image "image.list-add-event-handler"\] Alt text:
 
     The list of event handlers appears.
 
 14. Search for your transform data broker in the list and select **Execute**.
 
-    \[Omitted image "list-select-new-event-handler.png"\] Alt text: Shows the new data broker that appears in the list of available event handlers
+    \[Omitted image "image.list-select-new-event-handler"\] Alt text: Shows the new data broker that appears in the list of available event handlers
 
 15. Select **Add**.
 
     The event handler appears under the Rows Reordered event in the Events tab.
 
-    \[Omitted image "list-new-handler.png"\] Alt text: Displays new event handler that is attached to the Rows Reordered event
+    \[Omitted image "image.list-new-handler"\] Alt text: Displays new event handler that is attached to the Rows Reordered event
 
 

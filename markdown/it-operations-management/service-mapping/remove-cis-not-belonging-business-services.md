@@ -1,6 +1,6 @@
 ---
-title: Remove CIs not belonging to application services
-description: Remove CIs erroneously mapped as part of an application service by Service Mapping. Unnecessary CIs included in the map can generate irrelevant alerts in Event Management. For example, when creating an application service for a web portal, Service Mapping might automatically discover a connection to unaffiliated external services, such as PayPal.
+title: Remove CIs not belonging to service instances
+description: Remove CIs erroneously mapped as part of a service instance by Service Mapping. Unnecessary CIs included in the map can generate irrelevant alerts in Event Management. For example, when creating a service instance for a web portal, Service Mapping might automatically discover a connection to unaffiliated external services, such as PayPal.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/remove-cis-not-belonging-business-services.html
 release: brazil
@@ -9,16 +9,18 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Fine-tune application services to implement owner requests, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Fine-tune service instances, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Remove CIs not belonging to application services
+# Remove CIs not belonging to service instances
 
-Remove CIs erroneously mapped as part of an application service by Service Mapping. Unnecessary CIs included in the map can generate irrelevant alerts in Event Management. For example, when creating an application service for a web portal, Service Mapping might automatically discover a connection to unaffiliated external services, such as PayPal.
+Remove CIs erroneously mapped as part of a service instance by Service Mapping. Unnecessary CIs included in the map can generate irrelevant alerts in Event Management. For example, when creating a service instance for a web portal, Service Mapping might automatically discover a connection to unaffiliated external services, such as PayPal.
 
 ## Before you begin
 
-You remove CIs only from application services discovered by Service Mapping.
+You remove CIs only from service instances discovered by Service Mapping.
 
 **Important:** You cannot fine-tune or edit tag-based and dynamic services from the map.
 
@@ -32,9 +34,9 @@ Depending on why Service Mapping mapped an unwanted CI, you can remove it by the
 
 -   Add mapping boundaries to remove the unnecessary CIs. A boundary makes Service Mapping stop discovery from this point and not follow outgoing connections. Use this method to remove CIs that Service Mapping discovered using patterns or using traffic-based discovery.
 
--   Tweak traffic-based discovery. Service Mapping can discover and map configuration items \(CIs\) following their traffic-based connections. This method is referred to as traffic-based mapping and complements pattern-based mapping. Service Mapping generates connection suggestions based on traffic-based connections and on Predictive Intelligence analysis of application fingerprints. If the connection suggestions feature is enabled, Service Mapping doesn't automatically add any traffic-based connections to application services, providing suggestions. Review the suggestions and choose which CIs to add or to remove.
+-   Tweak traffic-based discovery. Service Mapping can discover and map configuration items \(CIs\) following their traffic-based connections. This method is referred to as traffic-based mapping and complements pattern-based mapping. Service Mapping generates connection suggestions based on traffic-based connections and on Predictive Intelligence analysis of application fingerprints. If the connection suggestions feature is enabled, Service Mapping doesn't automatically add any traffic-based connections to service instances, providing suggestions. Review the suggestions and choose which CIs to add or to remove.
 
-    If the connection suggestions feature is disabled, Service Mapping automatically adds traffic-based connections and CIs to application services. Remove connections that lead to irrelevant CIs to declutter application services.
+    If the connection suggestions feature is disabled, Service Mapping automatically adds traffic-based connections and CIs to service instances. Remove connections that lead to irrelevant CIs to declutter service instances.
 
 
 ## Procedure
@@ -49,15 +51,15 @@ Depending on why Service Mapping mapped an unwanted CI, you can remove it by the
 
 2.  Remove CIs that do not belong to this service instance by completing the following actions.
 
-<table id="choicetable_rsk_cnk_hnb"><thead><tr><th align="left" id="d398190e174">
+<table id="choicetable_rsk_cnk_hnb"><thead><tr><th align="left" id="d409198e176">
 
 Action
 
-</th><th align="left" id="d398190e177">
+</th><th align="left" id="d409198e179">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d398190e183">
+</th></tr></thead><tbody><tr><td id="d409198e185">
 
 **Add mapping boundaries**
 
@@ -70,7 +72,7 @@ The CI is marked as boundary on the map \(\[Omitted image "MapBoundaryIcon.png"\
 
  **Note:** Ensure that you are looking at the map in Edit view.
 
-</td></tr><tr><td id="d398190e215">
+</td></tr><tr><td id="d409198e217">
 
 **\(If the connection suggestions feature is disabled\) Remove CIs discovered using traffic-based connections**
 
@@ -89,7 +91,7 @@ The Traffic Based Connections List opens. See [Traffic-based connections list](h
 5.  Click **Close**.
 
 
-</td></tr><tr><td id="d398190e271">
+</td></tr><tr><td id="d409198e276">
 
 **\(If the connection suggestions feature is enabled\) Remove CIs discovered using traffic-based connections**
 
@@ -99,7 +101,7 @@ Perform the procedure described in [Manage CI connections for a single service u
 
 </td></tr></tbody>
 </table>
-**Parent Topic:**[Fine-tune application services to implement owner requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/review-implement-business-service-maps.md)
+**Parent Topic:**[Fine-tune service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/review-implement-business-service-maps.md)
 
 **Related topics**  
 

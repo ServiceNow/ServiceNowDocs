@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a project using Playbook data
@@ -48,15 +50,15 @@ The key benefits of the feature are as follows:
 
 3.  Provide details on the **Set objectives** tab.
 
-<table id="choicetable_akh_rrs_33c"><thead><tr><th align="left" id="d371819e152">
+<table id="choicetable_akh_rrs_33c"><thead><tr><th align="left" id="d332402e154">
 
 Field
 
-</th><th align="left" id="d371819e155">
+</th><th align="left" id="d332402e157">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d371819e161">
+</th></tr></thead><tbody><tr><td id="d332402e163">
 
 **Select type**
 
@@ -64,7 +66,7 @@ Description
 
 Select `Project`.
 
-</td></tr><tr><td id="d371819e173">
+</td></tr><tr><td id="d332402e175">
 
 **Name**
 
@@ -72,7 +74,7 @@ Select `Project`.
 
 Provide an intuitive name for the project that you’re creating.
 
-</td></tr><tr><td id="d371819e182">
+</td></tr><tr><td id="d332402e184">
 
 **Short description**
 
@@ -80,7 +82,7 @@ Provide an intuitive name for the project that you’re creating.
 
 Provide a short description for the project you’re creating.
 
-</td></tr><tr><td id="d371819e191">
+</td></tr><tr><td id="d332402e193">
 
 **Source Type**
 
@@ -88,7 +90,7 @@ Provide a short description for the project you’re creating.
 
 Select `Playbook` from the list.
 
-</td></tr><tr><td id="d371819e204">
+</td></tr><tr><td id="d332402e206">
 
 **Playbook**
 
@@ -96,7 +98,7 @@ Select `Playbook` from the list.
 
 Select a table with playbook data from the list.
 
-</td></tr><tr><td id="d371819e213">
+</td></tr><tr><td id="d332402e215">
 
 **Mark as restricted**
 
@@ -106,7 +108,7 @@ Select the check box if you want to limit project access to the owner and the us
 
 When you’re dealing with sensitive data and must restrict access, you can use this option.
 
-</td></tr><tr><td id="d371819e226">
+</td></tr><tr><td id="d332402e228">
 
 **Auto retire**
 

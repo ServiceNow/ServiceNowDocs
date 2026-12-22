@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [value templates, AI system templates, productivity calculation, template mapping, mapping status]
 breadcrumb: [Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Viewing templates associated with an AI system

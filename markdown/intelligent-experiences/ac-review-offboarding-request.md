@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Change and offboarding requests, Managing tasks and approvals, Address action items, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Review and approve an offboarding request
@@ -21,7 +23,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
 
 2.  Select the **Requests** sub-tab.
 
@@ -39,15 +41,15 @@ Role required: sn\_ai\_governance.ai\_steward
 
 6.  Approve or reject the offboarding request.
 
-<table><thead><tr><th align="left" id="d52029e133">
+<table><thead><tr><th align="left" id="d53873e135">
 
 Option
 
-</th><th align="left" id="d52029e136">
+</th><th align="left" id="d53873e138">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d52029e142">
+</th></tr></thead><tbody><tr><td id="d53873e144">
 
 **Approve the request.**
 
@@ -58,7 +60,7 @@ Description
 3.  Confirm the approval. Control Tower moves the asset into the offboarding lifecycle stage and generates the offboarding tasks defined by the offboarding playbook.
 
 
-</td></tr><tr><td id="d52029e169">
+</td></tr><tr><td id="d53873e171">
 
 **Reject the request.**
 

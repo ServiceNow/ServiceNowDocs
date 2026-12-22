@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [clone, Demand Summarization, Now Assist for Strategic Portfolio Management]
 breadcrumb: [Configure the demand AI skills, Configure, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Copy and customize the demand summarization skill
@@ -47,15 +49,15 @@ The demand summarization skill generates a summary of a demand record from a set
 
 7.  Add or remove an input field.
 
-<table id="choicetable_zn4_5qk_fkc"><thead><tr><th align="left" id="d206330e159">
+<table id="choicetable_zn4_5qk_fkc"><thead><tr><th align="left" id="d211294e161">
 
 Goal
 
-</th><th align="left" id="d206330e162">
+</th><th align="left" id="d211294e164">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d206330e168">
+</th></tr></thead><tbody><tr><td id="d211294e170">
 
 **Add a field**
 
@@ -66,7 +68,7 @@ Action
 3.  Provide a description for the field.
 
 
-</td></tr><tr><td id="d206330e192">
+</td></tr><tr><td id="d211294e194">
 
 **Remove a field**
 
@@ -81,15 +83,15 @@ Select the cross icon next to an input field.
 
 9.  Add or remove a field from a related table, add or remove a related table, or add rule conditions for each related table.
 
-<table id="choicetable_wzc_j5k_fkc"><thead><tr><th align="left" id="d206330e229">
+<table id="choicetable_wzc_j5k_fkc"><thead><tr><th align="left" id="d211294e231">
 
 Goal
 
-</th><th align="left" id="d206330e232">
+</th><th align="left" id="d211294e234">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d206330e238">
+</th></tr></thead><tbody><tr><td id="d211294e240">
 
 **Add a field from a related table**
 
@@ -100,7 +102,7 @@ Action
 3.  Provide a description for the field.
 
 
-</td></tr><tr><td id="d206330e262">
+</td></tr><tr><td id="d211294e264">
 
 **Remove a field from a related table**
 
@@ -108,7 +110,7 @@ Action
 
 Select the cross icon next to a related table field.
 
-</td></tr><tr><td id="d206330e271">
+</td></tr><tr><td id="d211294e273">
 
 **Add a related table**
 
@@ -120,7 +122,7 @@ Select the cross icon next to a related table field.
 4.  Provide a description for the field.
 
 
-</td></tr><tr><td id="d206330e298">
+</td></tr><tr><td id="d211294e300">
 
 **Remove a related table**
 
@@ -128,7 +130,7 @@ Select the cross icon next to a related table field.
 
 Select the cross icon next to a related table.
 
-</td></tr><tr><td id="d206330e308">
+</td></tr><tr><td id="d211294e310">
 
 **Add rule conditions for a related table**
 

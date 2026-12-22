@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up policy acknowledgement campaign, Acknowledge policy, Manage control objectives and policies, Use, GRC Compliance workspace, Use, Policy and Compliance Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an audience using the Compliance Workspace
@@ -30,7 +32,7 @@ Role required: sn\_compliance\_admin or sn\_compliance\_manager
 
 4.  Use the three tabs to identify members for this audience.
 
-<table id="choicetable_iyr_syf_mjb"><tbody><tr><td id="d240616e102">
+<table id="choicetable_iyr_syf_mjb"><tbody><tr><td id="d243083e104">
 
 **Users**
 
@@ -38,7 +40,7 @@ Role required: sn\_compliance\_admin or sn\_compliance\_manager
 
 Click **Edit** and add one or more individual users to the audience.
 
-</td></tr><tr><td id="d240616e114">
+</td></tr><tr><td id="d243083e116">
 
 **Groups**
 
@@ -46,7 +48,7 @@ Click **Edit** and add one or more individual users to the audience.
 
 Click **Edit** and add one or more predefined groups of users to the audience.
 
-</td></tr><tr><td id="d240616e126">
+</td></tr><tr><td id="d243083e128">
 
 **User Filters**
 

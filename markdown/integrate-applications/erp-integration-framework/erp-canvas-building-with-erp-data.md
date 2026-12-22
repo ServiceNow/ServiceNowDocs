@@ -11,6 +11,8 @@ last_updated: "2026-11-03"
 reading_time_minutes: 1
 keywords: [zero copy connector for erp, build with erp data, extracted erp data, erp data application, servicenow studio, workflow studio, playbook]
 breadcrumb: [Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Building applications and flows with ERP data from Zero Copy Connector for ERP

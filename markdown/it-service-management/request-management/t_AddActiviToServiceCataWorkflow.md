@@ -1,6 +1,6 @@
 ---
 title: Add an activity to a catalog workflow
-description: You can add activities to a workflow to perform tasks such as running a script, sending notifications, or requesting approvals. Activities can succeed or fail, which can result in actions performed by other activities.
+description: Add activities to a workflow to run scripts, send notifications, or request approvals. Activity results can trigger actions in other activities.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/t\_AddActiviToServiceCataWorkflow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Service catalog workflows, Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add an activity to a catalog workflow
 
-You can add activities to a workflow to perform tasks such as running a script, sending notifications, or requesting approvals. Activities can succeed or fail, which can result in actions performed by other activities.
+Add activities to a workflow to run scripts, send notifications, or request approvals. Activity results can trigger actions in other activities.
 
 ## Before you begin
 
@@ -36,8 +38,8 @@ After creating the workflow to add a laptop fulfillment process, add the activit
 
         -   **Name**: `Manager Approval`
         -   **Stage**: **Waiting for Approval**
-        -   **User**: Click the lock icon in the Approvers section, and then click the select fields icon. Expand **Requested** &gt; **Requested For**, and then select **Manager**.
-    3.  Click **Submit**.
+        -   **User**: Select the lock icon in the Approvers section, and then select the select fields icon. Expand **Requested** &gt; **Requested For**, and then select **Manager**.
+    3.  Select **Submit**.
 
 2.  Complete the following steps to add an action for when the approver rejects the request.
 
@@ -47,14 +49,14 @@ After creating the workflow to add a laptop fulfillment process, add the activit
 
         -   **Name**: `Rejected`
         -   **Stage**: **Completed**
-        -   **Values** condition builder: **\[Approval\] \[Rejected\]**
-    3.  Click **Submit**.
+        -   **Values** condition builder: \[**Approval**\] \[**Rejected**\]
+    3.  Select **Submit**.
 
     4.  Drag from the yellow box beside **Rejected** on the **Approval - User** activity to the new **Set Values** activity.
 
     5.  Drag again from the yellow box beside **Always** on the **Set Values** activity to **End**.
 
-        This activity marks the request as rejected if the manager rejects the request and then ends the workflow
+        This activity marks the request as rejected if the manager rejects the request and then ends the workflow.
 
 3.  Complete the following steps to add an action for when the approver approves the request.
 
@@ -64,12 +66,12 @@ After creating the workflow to add a laptop fulfillment process, add the activit
 
         -   **Name**: `Approved`
         -   **Stage**: **Fulfillment**
-        -   **Values** condition builder: **\[Approval\] \[Approved\]**
-        This activity marks the request as approved once a manager approves it.
+        -   **Values** condition builder: \[**Approval**\] \[**Approved**\]
+        This activity marks the request as approved when a manager approves it.
 
-    3.  Click **Submit**.
+    3.  Select **Submit**.
 
-4.  Expand **Tasks** and drag the activity **Create Task** onto the arrow between **Approval - User** and **End**, add the following information, and click **Submit**.
+4.  Expand **Tasks** and drag the activity **Create Task** onto the arrow between **Approval - User** and **End**, add the following information, and select **Submit**.
 
     -   **Name**: `Laptop Procurement`
     -   **Stage**: **Fulfillment**
@@ -79,17 +81,17 @@ After creating the workflow to add a laptop fulfillment process, add the activit
     -   **Short description**: `Procure a Laptop`
     This task tells Procurement to procure a laptop for the user.
 
-5.  Expand **Notifcations** and drag the activity **Notification** onto the arrow between **Laptop Procurement** and **End**, add the following information, and click **Submit**.
+5.  Expand **Notifications** and drag the activity **Notification** onto the arrow between **Laptop Procurement** and **End**, add the following information, and select **Submit**.
 
     -   **Name**: `Procurement`
     -   **Stage**: **Fulfillment**
-    -   **To**: Click the lock icon in the Addressee\(s\) section, and then click the select fields icon. Expand **Requested** and select **Requested For**.
+    -   **To**: Select the lock icon in the Addressee\(s\) section, and then select the select fields icon. Expand **Requested** and select **Requested For**.
     -   **Subject**: `Your laptop has been procured.`
     This activity marks the request as approved if a manager approves it.
 
 6.  Drag the activity **Create Task** onto the arrow between **Procurement** and **End**, and then fill in the form.
 
-<table id="choicetable_yn3_s25_dq"><tbody><tr><td id="d373329e471">
+<table id="choicetable_yn3_s25_dq"><tbody><tr><td id="d211286e486">
 
 **Name**
 
@@ -97,7 +99,7 @@ After creating the workflow to add a laptop fulfillment process, add the activit
 
 Set Up Laptop
 
-</td></tr><tr><td id="d373329e480">
+</td></tr><tr><td id="d211286e495">
 
 **Stage**
 
@@ -105,7 +107,7 @@ Set Up Laptop
 
 Fulfillment
 
-</td></tr><tr><td id="d373329e489">
+</td></tr><tr><td id="d211286e504">
 
 **Task Type**
 
@@ -113,7 +115,7 @@ Fulfillment
 
 Catalog Task
 
-</td></tr><tr><td id="d373329e498">
+</td></tr><tr><td id="d211286e513">
 
 **Priority**
 
@@ -121,7 +123,7 @@ Catalog Task
 
 3 - Moderate
 
-</td></tr><tr><td id="d373329e507">
+</td></tr><tr><td id="d211286e522">
 
 **Fulfillment Group**
 
@@ -129,7 +131,7 @@ Catalog Task
 
 Hardware
 
-</td></tr><tr><td id="d373329e517">
+</td></tr><tr><td id="d211286e532">
 
 **Short Description**
 
@@ -140,18 +142,18 @@ Set up laptop.
 </td></tr></tbody>
 </table>    This task tells Hardware to configure the laptop and prepare it for use.
 
-7.  Drag the activity **Create Task** onto the arrow between **Set Up Laptop** and **End**, add the following information, and click **Submit**.
+7.  Drag the activity **Create Task** onto the arrow between **Set Up Laptop** and **End**, add the following information, and select **Submit**.
 
     -   **Name**: `Pickup Laptop`
     -   **Stage**: **Delivery**
     -   **Task Type**: **Catalog Task \[sc\_task\]**
     -   **Priority**: **3 - Moderate**
-    -   **Assigned to**: Leave the field blank, as the script in the **Advanced** field assigns this task to the requester.
+    -   **Assigned to**: Leave the field empty, because the script in the **Advanced** field assigns this task to the requester.
     -   **Short description**: `Pick up laptop.`
     -   **Advanced**: Select the check box and set the **Advanced Script** value to: `task.assigned_to=current.requested_for;`
     This task informs the requester to come pick up the laptop.
 
-8.  Drag the activity **Log Message** onto the arrow between **Pick Up Laptop** and **End**, add the following information, and click **Submit**.
+8.  Drag the activity **Log Message** onto the arrow between **Pick Up Laptop** and **End**, add the following information, and select **Submit**.
 
     -   **Name**: `Delivered`
     -   **Stage**: **Completed**

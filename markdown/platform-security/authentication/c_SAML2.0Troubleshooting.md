@@ -64,5 +64,13 @@ SAML does not redirect users to the appropriate page after authentication.
 
 Determine if the relay state is passed out to the IdP and then passed back during authentication. You can do this with a browser capable of saving HTTP request headers and POST info, such as Chrome with its built-in developer tools, or Firefox with the add-on called HTTPfox. For Internet Explorer, use a third-party application such as Fiddler. The goal is to watch the requests pass from the client \(browser\) to the instance, and from the client to the IdP.
 
+</td></tr><tr><td>
+
+After SAML login, the user lands on `/navpage.do` instead of the requested page.
+
+</td><td>
+
+The landing page comes from the RelayState token. Request the target page through a deep link, for example `/nav_to.do?uri=/ess`. For details, see [Add deep linking support for SAML](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/authentication/c_AddSupportForDeepLinking.md).
+
 </td></tr></tbody>
 </table>

@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 9
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # Pricing Management release notes
@@ -48,9 +48,11 @@ Define pricing rules for individual consumers with a new context variable and re
 
     Define pricing and eligibility rules for individual consumers with the new system-defined Consumer context variable for transaction lines. The variable references the Consumer \[csm\_consumer\] table.
 
--   **[Deselected lines in the pricing response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/sales-crm-pricing-api.md)**
+-   **Deselected lines in the pricing response**
 
-    Keep a complete view of the transaction in pricing responses by returning deselected lines. When the **price\_all\_lines** request setting is true, lines sent with **selected** set to false are included in the response. Deselected lines don't contribute to derived prices.
+    Include deselected, non-derived lines in pricing responses by setting `settings.price_all_lines: true` in the pricing request. These lines are priced and returned with the same price fields as selected lines, including list price, base price, one-time and recurring prices, and a status. Deselected lines are excluded from line rollups and header totals, such as total\_amount, total\_new\_amount, and total\_acv. If no lines are selected, the totals are 0.
+
+    This setting doesn't apply to derived lines, and deselected derived lines remain excluded from the response. By default, the setting is turned off, and only selected lines are returned.
 
 
 ### What's changed
@@ -69,7 +71,7 @@ Define pricing rules for individual consumers with a new context variable and re
     -   Early renewals
         -   For early renewals that cover multiple contracts, source lines, target lines, and sold products are now limited to the contract being renewed. Previously, a no-change line could be selected from a different contract.
         -   No-change lines are now skipped when the parent line is also renewed. Previously, these lines could be inserted under the renewal wrapper.
--   **[Pricing requests and responses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/sales-crm-pricing-api.md)**
+-   **Pricing requests and responses**
 
     Get complete and consistent pricing responses for your integrations.
 
@@ -150,7 +152,7 @@ Automate derived product line creation, configure rounding precision for non-cur
 
     Configure the rounding precision applied to non-currency pricing fields, such as margin percentage, to match your organization's rounding requirements. The default precision is 4 decimal digits. To use a different precision, set the **sn\_csm\_pricing.rounding.non\_currency\_max\_precision\_digits** property in the system properties. Viewing or setting this property requires the Price List Administrator \(sn\_csm\_pricing.pricelist\_administrator\) role.
 
--   **[Floor and ceiling price in the pricing response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/sales-crm-pricing-api.md)**
+-   **Floor and ceiling price in the pricing response**
 
     Access floor and ceiling pricing values directly in pricing responses and persist them on custom quote or order line fields for downstream business processes and validations. To include these values in the response, the include\_floor\_ceiling pricing request setting must be set to true. When the setting is absent or false, floor and ceiling price are omitted from the response. If pricing\_elements setting isn't specified in the request, the PRICE element is included by default.
 

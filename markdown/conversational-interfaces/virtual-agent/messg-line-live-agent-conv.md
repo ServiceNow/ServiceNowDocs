@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Transfer, LINE, chat, conversations, Live Agent, AWA, Advanced Work Assignment, Conversational, Messaging, Integration]
 breadcrumb: [Use, LINE, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Transfer LINE chat conversations to live agents

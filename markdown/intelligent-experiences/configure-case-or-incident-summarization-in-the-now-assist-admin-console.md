@@ -9,6 +9,8 @@ last_updated: "2026-09-28"
 reading_time_minutes: 5
 keywords: [Configure, Case, incident, record, summarization, Now Assist, guided setup, admin console, gen AI, generative AI]
 breadcrumb: [Make a copy of an AI skill, Using AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure case or incident summarization in the AI Admin Hub console

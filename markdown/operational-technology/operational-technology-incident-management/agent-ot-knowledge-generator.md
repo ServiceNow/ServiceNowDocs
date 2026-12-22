@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Agentic AI for Operational Technology Service Management, Use, Operational Technology Incident Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Generate OT KB articles agentic workflow
@@ -61,7 +63,7 @@ The minimum role needed to duplicate an agentic workflow is the sn\_aia.admin ro
 
 The OT knowledge generator AI agent is used to generate a KB article for a resolved OT incident.
 
-**Important:** This AI agent is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
 
 **Parent Topic:**[Agentic AI for Operational Technology Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-incident-management/now-assist-otsm-use-cases.md)
 

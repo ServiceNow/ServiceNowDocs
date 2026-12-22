@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-10-22"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
 keywords: [install acc windows, agent client collector windows, acc for dex, install agent client collector, collect dex metrics]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install ACC for DEX on Windows
@@ -19,7 +21,7 @@ Install Agent Client Collector \(ACC\) on a Windows device so that Digital End-U
 
 ## Before you begin
 
-The ITOM Cloud Services plugin must be installed.
+The ITOM Cloud Services Core plugin \(sn\_itom\_cloud\_svc\) must be installed.
 
 An agent registration key must be created. For instructions, see [Create an ACC registration key](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/create-acc-reg-key.md).
 
@@ -47,7 +49,9 @@ Role required: agent\_client\_collector\_admin
     -   AMER \(Americas\): `itomcnc-prod-gateway-amer.sncapps.service-now.com:443`
     -   EMEA \(Europe\): `itomcnc-prod-gateway-emea.sncapps.service-now.com:443`
     -   APAC \(Asia Pacific\): `itomcnc-prod-gateway-apac.sncapps.service-now.com:443`
-3.  On the Windows server where the agent is installed, enter the following command:
+3.  Download the Windows MSI artifact from the Agent Downloads page on your instance.
+
+4.  On the Windows server where the agent is installed, enter the following command:
 
     ```
     msiexec /i <msi_file_path> /quiet /qn /norestart CONNECT_WITHOUT_MID="true" ACC_CNC="<gateway_endpoint>" REGISTRATION_KEY="<registration_key>" INSTANCE_URL="https://<instance_url>"
@@ -120,21 +124,21 @@ LOCALUSERNAME
 Optional string. Specify `SYSTEM` to run ACC as a local system account user.**Note:** If you specify this parameter, you don't need to complete the procedure [Run ACC as a local system account user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/run-acc-local-sys-account.md).
 
 </td></tr></tbody>
-</table>4.  Start the Agent Client Collector service using the default ServiceNow user role created during this installation.
+</table>5.  Start the Agent Client Collector service using the default ServiceNow user role created during this installation.
 
     The default ServiceNow user role has the following privileges:
 
     -   Performance Monitor: Viewing all performance counters in the system.
     -   Log on as a service: Starting network services and services that run continuously, even when no one is logged in to the console.
     -   Debug program: Monitoring the installed applications and collecting in-depth metrics and remedial actions, such as restart and stop.
-5.  To collect DEX metrics, restart the ACC service using one of the following methods:
+6.  To collect DEX metrics, restart the ACC service using one of the following methods:
 
     -   Add **Remote Desktop user** to ServiceNow user.
     -   [Run as a local system account user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/run-acc-local-sys-account.md).
     -   [Run as a managed group user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/run-acc-as-managed-group-user.md).
-6.  Restart the Agent Client Collector service.
+7.  Restart the Agent Client Collector service.
 
-7.  Verify that the agent registered with your instance and is collecting host data.
+8.  Verify that the agent registered with your instance and is collecting host data.
 
     For details, see [Verify that an Agent Client Collector agent is registered](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/verify-acc-agent-registration.md).
 

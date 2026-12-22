@@ -25,7 +25,7 @@ For complete details on roles, see [Roles installed with Key Management Framewor
 
 ## Admin and Security Admin
 
-Users must have the admin role to elevate to the Security Admin role. You need the Security Admin role to perform high Security Tasks, such as configuring encrypted field configurations and configuring Access Observer.
+Users must have the admin role to elevate to the Security Admin role. You need the Security Admin role to perform high Security Tasks, such as configuring encrypted field configurations.
 
 Admins can elevate to Security admin using this procedure.
 

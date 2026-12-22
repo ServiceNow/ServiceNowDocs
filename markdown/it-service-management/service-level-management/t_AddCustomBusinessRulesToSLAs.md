@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Service Level Management, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add custom business rules to Service Level Agreement \(SLA\)
@@ -24,7 +26,7 @@ Role required: admin
 
 1.  Select one of the following methods to add custom business rules.
 
-<table id="choicetable_rhy_4yf_4v"><tbody><tr><td id="d425858e65">
+<table id="choicetable_rhy_4yf_4v"><tbody><tr><td id="d239180e67">
 
 **Use setWorkflow\(false\)**
 
@@ -45,7 +47,7 @@ Prior to updating your task, add a call to `setWorkflow(false)` on the GlideReco
           ();
 ```
 
-</td></tr><tr><td id="d425858e85">
+</td></tr><tr><td id="d239180e87">
 
 **Create a sys\_trigger \(Schedule job\) to update the task**
 

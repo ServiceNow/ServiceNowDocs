@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure, Visa, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Visa dispute configuration, Dispute Management, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Financial Services Operations Integration with Visa
@@ -15,6 +17,8 @@ breadcrumb: [Configure, Visa, Integrate, Financial Services Operations \(FSO\)]
 If you have the admin role, you can install the Financial Services Operations Integration with Visa application.
 
 ## Before you begin
+
+[Request an Integration Hub subscription](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/request-ih-overview.md). Use the Integration Hub to integrate a Visa account with your ServiceNow instance before installing this application.
 
 Role required: admin
 
@@ -39,5 +43,7 @@ Role required: admin
 5.  Select **Install**.
 
 
-**Parent Topic:**[Configuring Financial Services Operations Integration with Visa](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configuring-financial-services-operations-integration-with-visa.md)
+## What to do next
+
+**Important:** Set the `sn_bom_credit_card.is_visa_integration_enabled` property to `True` to enable Financial Services Operations Integration with Visa. By default, this property is set to `False`, so you need to update it manually. Financial Services Operations Integration with Visa will not function until this property is enabled.
 

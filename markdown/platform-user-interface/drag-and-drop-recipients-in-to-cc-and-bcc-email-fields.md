@@ -34,7 +34,7 @@ Role required: email\_composer
 
 4.  Move a recipient to a different field by dragging the pill icon.
 
-5.  Right-select a recipient.
+5.  Select and hold \(or right-click\) a recipient.
 
     You can edit a recipient's email address by selecting **Edit**, copy and paste recipients with **Copy** and **Cut**, and remove recipients with **Remove**.
 

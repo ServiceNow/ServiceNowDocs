@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Enable on-call scheduling in SOW ITOM]
 breadcrumb: [On-call scheduling, Configure, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add alert table to enable on-call scheduling for Service Operations Workspace for ITOM
@@ -38,7 +40,7 @@ Role required: evt\_mgmt\_admin
 
 ## What to do next
 
-Create on-call shift for your team.
+[Create on-call shift for your team](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/on-call-scheduling-in-sow.md).
 
 **Parent Topic:**[On-call scheduling in Service Operations Workspace for ITOM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/oncall-schedule-escalation.md)
 

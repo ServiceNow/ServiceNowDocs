@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Enabling/selecting options, Location tracking in the Now Mobile Agent app, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configuring manual location tracking
@@ -36,15 +38,15 @@ There are two system properties which control how location tracking registers us
 
 2.  Select the location tracking mobile properties that you want to configure.
 
-<table id="choicetable_dtv_3vz_2wb"><thead><tr><th align="left" id="d41165e106">
+<table id="choicetable_dtv_3vz_2wb"><thead><tr><th align="left" id="d41488e108">
 
 System property
 
-</th><th align="left" id="d41165e109">
+</th><th align="left" id="d41488e111">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d41165e115">
+</th></tr></thead><tbody><tr><td id="d41488e117">
 
 **glide.geolocation.tracking.frequency**
 
@@ -54,7 +56,7 @@ Procedure
 2.  In the **Value** field for the selected system property, select the value and change it to your desired amount.
 
 
-</td></tr><tr><td id="d41165e142">
+</td></tr><tr><td id="d41488e144">
 
 **glide.geolocation.proximity**
 

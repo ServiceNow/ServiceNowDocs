@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [PaCE content, PaCE policies, PaCE content policies, DevOps Config policies, Default DevOps Config policies, PaCE default policies, DevOps Config Policy content pack]
 breadcrumb: [Default DevOps Config policies, DevOps Config reference, DevOps Config, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Red Hat OpenShift policies in DevOps Config

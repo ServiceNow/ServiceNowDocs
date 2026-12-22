@@ -1,6 +1,6 @@
 ---
 title: Pagination Control component setup
-description: Use the Pagination Control component to divide large sets of content into consolidated pages. Users can navigate the pages using the navigation tool at the bottom of the page.Configure the appearance and number of pages for the Pagination Control component.Select event handlers to configure the actions \(events\) provided with the Pagination Control component.
+description: Use the component to divide large sets of content into consolidated pages. Users can navigate the pages using the navigation tool at the bottom of the page.Configure the appearance and number of pages for the component.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/pagination-control-component-uib-setup.html
 release: brazil
@@ -8,53 +8,50 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 2
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Pagination Control component setup
 
-Use the Pagination Control component to divide large sets of content into consolidated pages. Users can navigate the pages using the navigation tool at the bottom of the page.
+Use the  component to divide large sets of content into consolidated pages. Users can navigate the pages using the navigation tool at the bottom of the page.
 
 ## Before you begin
 
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
-
-This component contains preset configuration values that are intended for use with the Record List component bundle only. Some preset values for Pagination Control won’t function as expected if used with the standalone component. When using this component outside of the Record List bundle, configure it manually.
+This component contains preset configuration values that are intended for use with the Record List component bundle only. Some preset values for  won’t function as expected if used with the standalone component. When using this component outside of the Record List bundle, configure it manually.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Pagination Control that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "pagination-control-content-tree.png"\] Alt text: Content tree with the Pagination Control component.
+    \[Omitted image "image.pagination-control-content-tree"\] Alt text: Content tree with the Pagination Control component.
 
-2.  Select the Pagination Control component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Pagination Control label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
-3.  If using Pagination Control as a standalone component \(not in a bundle\), select **None** in the Config panel to remove preset values.
+3.  If using  as a standalone component \(not in a bundle\), select **None** in the Config panel to remove preset values.
 
-    \[Omitted image "pagination-control-preset-panel.png"\] Alt text: Shows the preset panel for the pagination control component
+    \[Omitted image "image.pagination-control-preset-panel"\] Alt text: Shows the preset panel for the pagination control component
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## Pagination Control component properties
 
-Configure the appearance and number of pages for the Pagination Control component.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the appearance and number of pages for the  component.
 
 |Field|Property|Description|
 |-----|--------|-----------|
@@ -76,15 +73,13 @@ To configure the properties, enter either static or dynamic input. Enter dynamic
 
 ## Pagination Control component events
 
-Select event handlers to configure the actions \(events\) provided with the Pagination Control component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Pagination Control component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Pagination Control events to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  events to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 

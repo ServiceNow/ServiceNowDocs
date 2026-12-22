@@ -21,7 +21,8 @@ Role required: sn\_app\_arc.user
 
 ## About this task
 
-When your request says what to do and when, Arc creates the schedule for you. Schedules you create in a chat appear in the **Schedules** list with the ones you create there.
+-   When your request says what to do and when, Arc creates the schedule for you. Schedules you create in a chat appear in the **Schedules** list alongside the schedules you create in the **Schedules** window.
+-   A schedule you create in a chat runs on that chat's ServiceNow instance. To run it on a different instance, name that instance by its label in your request.
 
 ## Procedure
 

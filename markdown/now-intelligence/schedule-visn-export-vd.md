@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-21"
 reading_time_minutes: 4
+keywords: [scheduled export, data visualizations, dashboards, email]
 breadcrumb: [Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Schedule the export of data visualizations or dashboards
@@ -31,7 +34,8 @@ You can export multiple dashboards and data visualizations together in one sched
 
 |Data visualization or dashboard element|Supported dashboard export formats|Supported data visualization export formats|
 |---------------------------------------|----------------------------------|-------------------------------------------|
-|Calendar reports, Indicator scorecards, Pivot tables, Geomap|None|None|
+|Calendar reports, Indicator scorecards, Geomap|None|None|
+|Pivot table|PowerPoint, PDF|PowerPoint, PDF, PNG, JPEG, Embedded PNG|
 |Lists|PDF|PDF, Microsoft Excel \(.xls or .xlsx\), Embedded LIST, CSV|
 |Other data visualizations|PowerPoint, PDF|PowerPoint, PDF, PNG, JPEG, Embedded PNG|
 |Non-data visualization dashboard elements, like Headings|None|Not applicable|

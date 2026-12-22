@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create a Work scheduler card using the Next Experience UI Builder, Setting up, Work scheduler, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define event mappings for Work scheduler
@@ -54,15 +56,15 @@ Role required: workspace\_admin or ui\_builder\_admin​
 
     The **Create an event** popup screen displays.
 
-<table id="choicetable_c2r_hgm_ntb"><thead><tr><th align="left" id="d245358e234">
+<table id="choicetable_c2r_hgm_ntb"><thead><tr><th align="left" id="d143705e236">
 
 To Attach
 
-</th><th align="left" id="d245358e237">
+</th><th align="left" id="d143705e239">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d245358e243">
+</th></tr></thead><tbody><tr><td id="d143705e245">
 
 **The __CARD\_CLICKED__ event**
 
@@ -74,7 +76,7 @@ Do this
 4.  Click **Add**.
 
 
-</td></tr><tr><td id="d245358e290">
+</td></tr><tr><td id="d143705e292">
 
 **The __CARD\_ACTION\_CLICKED \(Work item cards\)__ event**
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-24"
 reading_time_minutes: 4
 keywords: [Share a Core UI report, Share a report in the classic environment]
 breadcrumb: [Distribute Core UI reports, Using Core UI reporting, Core UI Reporting, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Share a Core UI report

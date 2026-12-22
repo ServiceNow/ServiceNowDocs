@@ -9,7 +9,10 @@ classification: project-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [export RIDAC, All RIDAC, RIDAC Excel export, RIDAC CSV export]
 breadcrumb: [Manage RIDAC, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Export RIDAC data from All RIDAC page

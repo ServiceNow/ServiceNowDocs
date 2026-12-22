@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up coaching, Workforce Optimization, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure an indicator to display in the Coaching Overview tab in Workforce Optimization for Field Service

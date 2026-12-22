@@ -1,25 +1,30 @@
 ---
 title: Reference the main CI on discovered IP addresses
-description: Populate the Owned By Configuration Item field on discovered IP address records with a direct reference to the main CI, instead of requiring a dot-walk through the network adapter. Populating the reference is supported only for AIX Server discovery.
+description: Populate the Owned By Configuration Item field on discovered IP address records with a direct reference to the main CI, instead of requiring a dot-walk through the network adapter. Populating the reference is supported for AIX, Linux, HP-UX, and Solaris Server discovery.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/populate-owned-by-field-ip-address.html
 release: brazil
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-11-09"
+reading_time_minutes: 2
 keywords: [IP address discovery, cmdb\_ci\_ip\_address, owned by configuration item, AIX discovery]
 breadcrumb: [Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Reference the main CI on discovered IP addresses
 
-Populate the **Owned By Configuration Item** field on discovered IP address records with a direct reference to the main CI, instead of requiring a dot-walk through the network adapter. Populating the reference is supported only for AIX Server discovery.
+Populate the **Owned By Configuration Item** field on discovered IP address records with a direct reference to the main CI, instead of requiring a dot-walk through the network adapter. Populating the reference is supported for AIX, Linux, HP-UX, and Solaris Server discovery.
 
 ## Before you begin
 
-Verify that you have at least version 1.35.1 of Discovery and Service Mapping Patterns.
+Verify that you have the required version of Discovery and Service Mapping Patterns.
+
+-   For AIX: at least version 1.35.2
+-   For Linux, HP-UX, and Solaris: at least version 1.37.0.
 
 Role required: discovery\_admin
 
@@ -29,17 +34,19 @@ By default, the relationship between a discovered IP address and its main CI is 
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** column, search for `add.owned.by.attribute`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **add.owned.by.attribute** system property.
+3.  In the **Name** column, search for `add.owned.by.attribute`.
 
-4.  In the **Value** field, enter `true`.
+4.  Select the **add.owned.by.attribute** system property.
+
+5.  In the **Value** field, enter `true`.
 
     To revert to the default behavior and leave the **Owned By Configuration Item** field unpopulated, set the value to `false`.
 
-5.  Select **Update**.
+6.  Select **Update**.
 
 
 ## What to do next
@@ -48,7 +55,7 @@ Run Discovery again to apply the change.
 
 **Parent Topic:**[Discovery patterns used by ITOM Visibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/c_MappingPatternsCustomization.md)
 
-**Previous topic:**[Enable Oracle Wallet authentication for discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/enable-oracle-wallet-authentication.md)
+**Previous topic:**[Set the SQL\*Plus path for central Oracle Wallet authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/set-central-wallet-sqlplus-path.md)
 
 **Next topic:**[Cryptographic Asset Compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/CAC-landing-page.md)
 
@@ -56,4 +63,10 @@ Run Discovery again to apply the change.
 
 
 [AIX server discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/r_DataCollDiscoAIXComputers.md)
+
+[HP-UX discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/r_DataCollDiscoHPUXComputers.md)
+
+[Linux discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/r_DataCollDiscoLinuxComputers.md)
+
+[Solaris discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/r_DataCollDiscoSolarisComputers.md)
 

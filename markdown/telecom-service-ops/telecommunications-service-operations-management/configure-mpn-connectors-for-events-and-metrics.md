@@ -8,7 +8,7 @@ product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Configure event and metric connectors, Configure Telecom Assurance, Configure, Telecommunications Service Operations Management]
 ---
 
@@ -22,9 +22,11 @@ The MID Server MID Server must have Access Control \(ACL\) records for each of t
 
 -   `sn_tsom_em_conns_kpi_definitions` \(KPI definitions table\)
 -   `cmdb_ci_network_service_instance`
--   `cmdb_ci_app`
+-   `cmdb_ci_appl`
 
 For more information, see [Set up a MID Server role](https://www.servicenow.com/docs/r/servicenow-platform/mid-server/t_SetupMIDServerRole.html).
+
+The CIs that you collect metrics for must exist in the CMDB table that you set in the **configuration\_item\_version\_resolution\_filter** parameter, with the mapped fields populated. The connector uses these fields to find each CI and its software version.
 
 Roles required: tsom\_assurance\_admin and assigned roles for MID Server.
 
@@ -40,14 +42,77 @@ Roles required: tsom\_assurance\_admin and assigned roles for MID Server.
     -   To create an instance, select **New** and complete all required fields as described in the following steps.
 4.  On the form, fill in the fields.
 
-    |Field|Description|
-    |-----|-----------|
-    |Host IP|URL of the MPN host|
-    |Credential|Username and password for basic authentication|
-    |kpi\_domain identifier|Domains to collect metrics from. Leaving the field empty collects metrics from all domains. Entering one or more domain identifiers, with values separated by commas \(for example, `RAN, Core`\) collect metrics only from specific domains.|
-    |Metrics collection schedule|How long, in seconds, each metrics collection should run.|
+<table id="table_fwp_tj2_kjc"><thead><tr><th>
 
-    **Note:** Active connector instances also collect the latency KPIs, from a separate Elasticsearch index, on the same metrics collection schedule. For a list of the latency KPIs collected and how the derived KPI is calculated, see the MPN latency KPIs reference.
+Field
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Host IP
+
+</td><td>
+
+URL of the MPN host
+
+</td></tr><tr><td>
+
+Credential
+
+</td><td>
+
+Username and password for basic authentication
+
+</td></tr><tr><td>
+
+Vendor
+
+</td><td>
+
+Vendor of the MPN deployment. The default value is `Nokia`.
+
+</td></tr><tr><td>
+
+configuration\_item\_version\_resolution\_filter
+
+</td><td>
+
+JSON object that tells the connector how to find each CI and its software version in the CMDB. The key is the CMDB table to search. The value is an array of mappings, each from a field in the Elastic source document to a field in that table. Use dot notation for nested source fields. This field is required.
+
+ For example, the following value matches the source `correlation_id` and `hw_id` fields to the `correlation_id` and `model_number` fields on network service instance CIs:
+
+ ```
+{
+  "cmdb_ci_network_service_instance": [
+    { "correlation_id": "correlation_id" },
+    { "hw_id": "model_number" }
+  ]
+}
+```
+
+ If no CI matches, the connector uses the `enriched_data.Release` value from the source document.
+
+</td></tr><tr><td>
+
+kpi\_domain identifier
+
+</td><td>
+
+Domains to collect metrics from. Leaving the field empty collects metrics from all domains. Entering one or more domain identifiers, with values separated by commas \(for example, `RAN, Core`\) collect metrics only from specific domains.
+
+</td></tr><tr><td>
+
+Metrics collection schedule
+
+</td><td>
+
+How often, in seconds, the connector collects metrics.
+
+</td></tr></tbody>
+</table>    **Note:** The **Nokia Latency Collector Metrics** connector instance in the **Connector Instances** list collects the latency KPIs from a separate Elasticsearch index. For a list of the latency KPIs collected and how the derived KPI is calculated, see [MPN latency KPIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/nokia-mpn-latency-kpis.md).
 
 5.  Add a MID Server.
 
@@ -59,10 +124,16 @@ Roles required: tsom\_assurance\_admin and assigned roles for MID Server.
 
 6.  Enable the connector instance by selecting the **Active** check box.
 
+    You can't activate the instance until **configuration\_item\_version\_resolution\_filter** has at least one field mapping. If it has none, the instance stays inactive and an error message appears.
+
     The connector begins collecting metrics from Elastic data store.
 
 7.  Select **Update**.
 
+
+## Result
+
+The connector instance collects metrics, including latency KPIs, from the specified KPI domains in Elastic data store and publishes them for assurance monitoring and analytics.
 
 **Parent Topic:**[Configure event and metric connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/configure-event-and-metric-connectors.md)
 

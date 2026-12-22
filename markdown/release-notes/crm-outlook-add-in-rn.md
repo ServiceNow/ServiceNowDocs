@@ -1,13 +1,13 @@
 ---
 title: CRM Outlook Add-in release notes
-description: The ServiceNow CRM Outlook Add-in application captures and logs email interactions into CRM directly from Microsoft Outlook. See the following sections for release notes by version.The September 2026 release includes user experience improvements.
+description: The ServiceNow CRM Outlook Add-in application captures and logs email interactions into CRM directly from Microsoft Outlook. See the following sections for release notes by version.This release changes how AI sales activity association is turned on for new installs.The September 2026 release includes user experience improvements.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/crm-outlook-add-in-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # CRM Outlook Add-in release notes
@@ -44,7 +44,18 @@ See [CRM Outlook Add-in](https://raw.githubusercontent.com/ServiceNow/ServiceNow
 
 **Parent Topic:**[Sales Customer Relationship Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/sales-order-management-rn-landing.md)
 
-## Version 1.2.1
+## December 2026
+
+This release changes how AI sales activity association is turned on for new installs.
+
+### What's changed
+
+-   **AI assets for AI sales activity association are off by default**
+
+    For new installations, the AI skills, agents, and agentic workflows for AI sales activity association are off by default. Activate them, and then the Invoke the Intent to Action promotion rule, to turn on automatic email association. For more information, see [Enable AI auto-association for staged emails](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/enable-ai-autoassociation-emails.md).
+
+
+## September 2026
 
 The September 2026 release includes user experience improvements.
 

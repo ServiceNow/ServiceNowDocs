@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Running Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Run playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Testing support for playbooks
@@ -23,5 +25,5 @@ Configure the Automated Test Framework \(ATF\) to support testing playbooks by a
 -   **[Run an automated test on a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/run-atf-test-on-playbook.md)**  
 After creating your test and adding steps, run and monitor the progress of your automated test.
 
-**Parent Topic:**[Running Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
+**Parent Topic:**[Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
 

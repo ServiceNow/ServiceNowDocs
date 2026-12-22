@@ -9,7 +9,10 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [view SAP transaction codes, SAP user active transactions, SAP system user, t-codes, reclamation rule, samp\_sap\_system\_user]
 breadcrumb: [User transaction activity for named user types, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View active transaction codes for your SAP users

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Working on major incident management, Managing major incidents, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Accept or reject a major incident candidate
@@ -26,15 +28,15 @@ Role required: major\_incident\_manager
 
     **Note:** If the UI16 module link redirection feature is enabled in Service Operations Workspace \(SOW\) and the UI16 module supports the redirect configuration, navigating through UI16 paths automatically redirects you to the equivalent list or record pages in SOW instead of displaying the UI16 forms or lists. For more information, see [Redirect UI16 module links to Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/redirect-ui16-module-links-sow.md).
 
-<table id="choicetable_r21_xbw_3db"><thead><tr><th align="left" id="d301937e79">
+<table id="choicetable_r21_xbw_3db"><thead><tr><th align="left" id="d173499e81">
 
 Option
 
-</th><th align="left" id="d301937e82">
+</th><th align="left" id="d173499e84">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d301937e88">
+</th></tr></thead><tbody><tr><td id="d173499e90">
 
 **Accept a major incident candidate**
 
@@ -49,7 +51,7 @@ Description
 -   The incident is assigned to the user who approves the major incident.
 
 
-</td></tr><tr><td id="d301937e152">
+</td></tr><tr><td id="d173499e154">
 
 **Reject a major incident candidate**
 

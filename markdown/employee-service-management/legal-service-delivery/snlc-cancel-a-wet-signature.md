@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Signature workflow for a request, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Cancel a wet signature process for non-disclosure agreement legal requests
@@ -28,15 +30,15 @@ The state of the contract request should be Awaiting signature.
 
 1.  Open a legal request.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d737614e76">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d754212e78">
 
 Method
 
-</th><th align="left" id="d737614e79">
+</th><th align="left" id="d754212e81">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d737614e85">
+</th></tr></thead><tbody><tr><td id="d754212e87">
 
 **__Employee Center__**
 
@@ -47,7 +49,7 @@ Actions
 3.  Open the non-disclosure agreement request.
 
 
-</td></tr><tr><td id="d737614e118">
+</td></tr><tr><td id="d754212e120">
 
 **__Legal Service Portal__**
 

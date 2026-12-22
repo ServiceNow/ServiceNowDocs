@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [sales promotion claim, sales promotion claim case, dealer sales agent, incentive claim, manufacturing commercial operations]
 breadcrumb: [Sales promotion claim management, Sales promotion, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a sales promotion claim case
@@ -63,5 +65,5 @@ Sales promotion claim case is created.
 **Related topics**  
 
 
-[bundle-csm.filter-activity-stream-csm]
+[Use the Activity stream](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/filter-activity-stream-csm.md)
 

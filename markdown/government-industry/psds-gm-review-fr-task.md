@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use rolling grant approvals, Evaluate a grant application, Grants Management Proposal Playbook, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Use rolling grant approvals, Evaluate a grant application, Grants Management Proposal Playbook, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review and Approve a Funding Request
@@ -25,7 +27,7 @@ Role required: sn\_svc\_appl\_pgm\_mg.grant\_program\_director
 
 ## About this task
 
-When a grant program manager submits a Funding Request, the Grant Program Director is notified in the workspace and by email that a new funding request is ready for review.
+When a grant program manager submits a Funding Request, the grant program director receives a workspace and email notification that a new funding request is ready for review.
 
 ## Procedure
 
@@ -47,7 +49,7 @@ When a grant program manager submits a Funding Request, the Grant Program Direct
 8.  Approve the funding request
 9.  After reviewing all proposals, select **Approve** or **Reject**.
 
-    When you approve a funding request, the funding request transitions to Accepted state. Proposals recommended for funding transition to **Funding confirmed** or **Decline confirmed** and proceed to result notice generation and contracting. Proposals recommended for decline transition to Decline confirmed and proceed to rejection letter generation. Budget figures are updated, where the amounts move from Pending Funding Approval to Approved for Funding in the Spending Overview. The grant program manager is notified and can begin releasing result notices to applicants.
+    When you approve a funding request, the funding request transitions to Accepted state. Proposals recommended for funding transition to **Funding confirmed** and proceed to result notice generation and contracting. Proposals recommended for decline transition to Decline confirmed and proceed to rejection letter generation. Budget figures are updated, where the amounts move from Pending Funding Approval to Approved for Funding in the Spending Overview. The grant program manager is notified and can begin releasing result notices to applicants.
 
 10. Reject the funding request
 11. If you disagree with the grant program manager's recommendations, select **Reject**.

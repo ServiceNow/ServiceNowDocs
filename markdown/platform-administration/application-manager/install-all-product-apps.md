@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Installing apps, plugins, and products, Application Manager, Administering applications, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Install all applications in a product
@@ -59,15 +61,15 @@ Role required: admin, sn\_appclient.app\_client\_user, or sn\_appclient.app\_cli
 
 8.  Install the product now or schedule installation for a later time.
 
-<table id="choicetable_dm4_3km_yfc"><thead><tr><th align="left" id="d301667e231">
+<table id="choicetable_dm4_3km_yfc"><thead><tr><th align="left" id="d310033e233">
 
 Installation option
 
-</th><th align="left" id="d301667e234">
+</th><th align="left" id="d310033e236">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d301667e240">
+</th></tr></thead><tbody><tr><td id="d310033e242">
 
 **Install now**
 
@@ -77,7 +79,7 @@ Procedure
 2.  Select **Install**.
 
 
-</td></tr><tr><td id="d301667e264">
+</td></tr><tr><td id="d310033e266">
 
 **Install later**
 

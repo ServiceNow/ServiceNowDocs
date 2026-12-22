@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-08"
 reading_time_minutes: 1
 breadcrumb: [View the performance, Use, L1 IT Service Desk AI Specialist, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Quality view of L1 IT Service Desk AI Specialist performance

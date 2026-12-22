@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Agent Client Collector, Kubernetes, Visibility, labels, annotations, include, exclude, Cloud Native Operations for Visibility, CNO for Visibility]
 breadcrumb: [Install Kubernetes Visibility Agent \(KVA\) Informer, Configure, Kubernetes discovery using Kubernetes Visibility Agent, Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define include and exclude lists of Labels and Annotations
@@ -36,15 +38,15 @@ If both options are configured, **excludeLabelsAndAnnotations** takes precedence
 
 1.  Create an include or exclude list by using the following procedure.
 
-<table id="choicetable_zc3_nht_51c"><thead><tr><th align="left" id="d479627e143">
+<table id="choicetable_zc3_nht_51c"><thead><tr><th align="left" id="d494207e145">
 
 Task
 
-</th><th align="left" id="d479627e146">
+</th><th align="left" id="d494207e148">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d479627e152">
+</th></tr></thead><tbody><tr><td id="d494207e154">
 
 **Create an include list**
 
@@ -59,7 +61,7 @@ Quotes are required when specifying more than one label.
 -   When using the k8s\_informer.yaml file, add values under the environment variable INCLUDE\_LABELS\_AND\_ANNOTATIONS.
 
 
-</td></tr><tr><td id="d479627e176">
+</td></tr><tr><td id="d494207e178">
 
 **Create an exclude list**
 

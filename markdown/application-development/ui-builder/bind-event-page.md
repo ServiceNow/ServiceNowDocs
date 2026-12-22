@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Bind events to add actions, Manage actions in UI Builder pages, Working in UI Builder, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Bind an event to a page
@@ -51,15 +53,15 @@ You can bind an event to a page by using the following types of events:
 
 6.  Add an event handler in one of the following ways.
 
-<table id="choicetable_tqw_v1s_znb"><thead><tr><th align="left" id="d143399e180">
+<table id="choicetable_tqw_v1s_znb"><thead><tr><th align="left" id="d122184e182">
 
 To add this event handler
 
-</th><th align="left" id="d143399e183">
+</th><th align="left" id="d122184e185">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d143399e189">
+</th></tr></thead><tbody><tr><td id="d122184e191">
 
 **Page event mappings**
 
@@ -73,7 +75,7 @@ Do this
 3.  To add the event handler to your page, click **Add**.
 
 
-</td></tr><tr><td id="d143399e259">
+</td></tr><tr><td id="d122184e261">
 
 **Variant event mappings**
 
@@ -93,7 +95,7 @@ Do this
 -   These mappings are automatically created on a page save when you have mapped a component's dispatched event to another event. For example, when you map a **Button clicked** event to the **Link to destination** event, the event creates a dispatched relay event and a variant event mapping after you save the page.
 
 
-</td></tr><tr><td id="d143399e332">
+</td></tr><tr><td id="d122184e334">
 
 **Dispatched events**
 
@@ -120,7 +122,7 @@ Do this
 
 -   These events are often used to create relay event mappings. You can select a **Target parent event handler** to model the payload fields after the selected event. You can also manually create payload fields for your dispatched event.
 
-</td></tr><tr><td id="d143399e439">
+</td></tr><tr><td id="d122184e441">
 
 **Handled events**
 

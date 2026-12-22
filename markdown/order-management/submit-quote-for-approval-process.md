@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [approvals, quote, submit, workflow]
 breadcrumb: [Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a quote for approval
@@ -21,7 +23,7 @@ Role required: sn\_adv\_appr\_mgmt.approval\_request\_writer or sn\_adv\_appr\_m
 
 **Important:** Before submitting quotes for approval, ensure that your administrator has completed the following setup tasks:
 
--   [Set up the environment to manage approvals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/setup-approvals-prerequisites.md) - Install required plugins and enable approval tenant settings
+-   [Set up approvals prerequisites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/setup-approvals-prerequisites.md) - Install required plugins and enable approval tenant settings
 -   [Create an approval configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-approval-configuration.md) - Create approval configurations with trigger conditions and rules
 -   [Define an approval user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-approval-users.md) - Assign approvers for the configured approval rules
 

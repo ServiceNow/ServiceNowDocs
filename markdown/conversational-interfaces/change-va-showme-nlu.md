@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [VIrtual Agent, show me everything, button, change, text, system properties, sys\_properties]
 breadcrumb: [Working with NLU setup topics, Customizing an NLU chat experience, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Change text in the Show me everything button
@@ -33,15 +36,15 @@ The Greetings setup topic contains the Send Topic Picker script action, which co
 
 1.  Navigate to **All** and use one of the following methods.
 
-<table id="choicetable_llf_w4t_d1c"><thead><tr><th align="left" id="d80459e140">
+<table id="choicetable_llf_w4t_d1c"><thead><tr><th align="left" id="d81957e142">
 
 Method
 
-</th><th align="left" id="d80459e143">
+</th><th align="left" id="d81957e145">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d80459e149">
+</th></tr></thead><tbody><tr><td id="d81957e151">
 
 **System properties**
 
@@ -52,7 +55,7 @@ Description
 3.  Select the Save icon \[Omitted image "icon\_save.png"\] Alt text:.
 
 
-</td></tr><tr><td id="d80459e183">
+</td></tr><tr><td id="d81957e185">
 
 **Virtual Agent Designer**
 

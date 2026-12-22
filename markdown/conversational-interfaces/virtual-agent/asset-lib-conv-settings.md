@@ -10,13 +10,16 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Conversational settings for assets in the Asset library
 
 Manage asset settings from the Asset library for individual active assets.
 
-To manage the settings for an asset directly from the Asset library page, select the **Show actions for this row** icon \(\[Omitted image "icon-show-actions-for-this-row.png"\] Alt text:\) and select **Conversational settings**.
+To manage the settings for an asset directly from the Asset library page, select the **Show actions for this row** icon \[Omitted image "icon-show-actions-for-this-row.png"\] Alt text: and select **Conversational settings**.
 
 \[Omitted image "asset-lib-conv-set-01.png"\] Alt text: Conversational settings for an asset in the Asset library.
 

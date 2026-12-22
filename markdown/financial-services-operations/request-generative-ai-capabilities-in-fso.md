@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [generative AI for financial services operations now assist panel, generative AI for FSO now assist panel]
 breadcrumb: [AI capabilities, AI in FSO, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use AI skills and agents in Financial Services Operations with ServiceNow Otto panel
@@ -41,15 +43,15 @@ For more information about the ServiceNow Otto panel, see [ServiceNow Otto panel
 
 3.  If you have enabled the Case summarization skill, you can use ServiceNow Otto panel to summarize a case using generative AI.
 
-<table id="choicetable_zrx_zlr_mbc"><thead><tr><th align="left" id="d28847e241">
+<table id="choicetable_zrx_zlr_mbc"><thead><tr><th align="left" id="d28810e243">
 
 Option
 
-</th><th align="left" id="d28847e244">
+</th><th align="left" id="d28810e246">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d28847e250">
+</th></tr></thead><tbody><tr><td id="d28810e252">
 
 **Summarize a case**
 
@@ -71,7 +73,7 @@ Description
 
 [Configure case summarization in ServiceNow Otto for Financial Services Operations \(FSO\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-now-assist-for-fso.md)
 
-[Summarize a dispute or claims case with case summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/summarize-case-using-now-assist-fso.md)
+[Summarize an FSO case with case summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/summarize-case-using-now-assist-fso.md)
 
 [Request AI agent support in the Interaction page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/request-ai-agent-interaction-workspace.md)
 

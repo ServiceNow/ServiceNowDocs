@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [redaction library, redaction category, outbound intelligence sharing, case sensitivity, sensitive information]
 breadcrumb: [Exploring Outbound Intel Sharing, Configuring Threat Intelligence External Sharing, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Working on the Redaction Library
@@ -60,15 +62,15 @@ By leveraging the Redaction Library feature, TISC administrators and analysts ca
 
 9.  Select **New** to create Redaction Category Value record.
 
-<table id="choicetable_qsf_s3c_qfc"><thead><tr><th align="left" id="d408303e216">
+<table id="choicetable_qsf_s3c_qfc"><thead><tr><th align="left" id="d423717e218">
 
 Field
 
-</th><th align="left" id="d408303e219">
+</th><th align="left" id="d423717e221">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d408303e225">
+</th></tr></thead><tbody><tr><td id="d423717e227">
 
 **Redaction Category**
 
@@ -83,7 +85,7 @@ Indicates the redaction category. Few examples of Redaction Category are as foll
 -   Identification\_Number
 
 
-</td></tr><tr><td id="d408303e253">
+</td></tr><tr><td id="d423717e255">
 
 **Value**
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Azure Private Gateway, Azure virtual network gateway, Azure discovery, Azure patterns, Private Gateway pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Azure Private Gateway pattern-based discovery
@@ -47,7 +49,7 @@ Discovery populates the data in the CMDB when running the Azure - Private Gatewa
 |Object ID \[object\_id\]|A unique identifier, allocated by Azure for this resource.|
 |Region \[region\]|The Azure region in which the endpoint is located.|
 
-## CI relationships
+## CI relationships and references
 
 The Azure - Private Gateway \(LP\) pattern creates the following relationships and references to support Azure Private Gateway discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -58,8 +60,8 @@ The Azure - Private Gateway \(LP\) pattern creates the following relationships a
 |Cloud Network \[cmdb\_ci\_network\]|Use End Point To::Use End Point From|Virtual Private Gateway Endpoint \[cmdb\_ci\_endpoint\_vpg\]|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Virtual Private Gateway \[cmdb\_ci\_virtual\_pvt\_gateway\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Virtual Private Gateway \[cmdb\_ci\_virtual\_pvt\_gateway\]|
 
 ## Azure Tag discovery

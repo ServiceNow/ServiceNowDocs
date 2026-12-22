@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Product non-conformance, Product non-conformance, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a work order
@@ -16,7 +18,7 @@ When off-site work is required, create a work order to provide field service age
 
 ## Before you begin
 
-Role required: Quality Issue Management Admin, product non-conformance submitter \(sn\_mfg\_qm.product\_non\_conformance\_submitter\), or product non-conformance resolver \(sn\_mfg\_qm.product\_non\_conformance\_resolver\)
+Role required: Quality Issue Management Admin, product non-conformance submitter \(sn\_mfg\_qm.product\_non\_conformance\_submitter\), or product non-conformance resolver \(sn\_mfg\_qm.product\_non\_conformance\_case\_resolver\)
 
 ## About this task
 
@@ -28,7 +30,7 @@ Role required: Quality Issue Management Admin, product non-conformance submitter
 
 1.  Navigate to **Workspaces** &gt; **CRM Workspace** &gt; **List** &gt; **Product Non Conformance Case** &gt; **Correction Actions**.
 
-    **Note:** Work order can be created from Product Non Conformance tasks, Containment actions, Product Quality Investigation Tasks, Corrective, and Preventive actions.
+    **Note:** You can create work orders from product non-conformance tasks, containment actions, correction actions, product quality investigation tasks, corrective actions, and preventive actions.
 
 2.  Select the Correction actions record for which you want to create a work order.
 

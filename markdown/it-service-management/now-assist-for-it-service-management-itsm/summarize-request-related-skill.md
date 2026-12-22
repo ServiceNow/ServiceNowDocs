@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Summarize Request Management records by using ServiceNow Otto for IT Service Management \(ITSM\)
@@ -49,15 +51,15 @@ These Request Management summarization skills provide you with concise summaries
 
 3.  When you're finished summarizing a record, you can add the summary to your work notes, copy it, or provide feedback.
 
-<table id="choicetable_h4z_krw_53c"><thead><tr><th align="left" id="d306983e197">
+<table id="choicetable_h4z_krw_53c"><thead><tr><th align="left" id="d397840e199">
 
 Option
 
-</th><th align="left" id="d306983e200">
+</th><th align="left" id="d397840e202">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d306983e206">
+</th></tr></thead><tbody><tr><td id="d397840e208">
 
 **Add summary to work notes**
 
@@ -68,7 +70,7 @@ Procedure
 3.  Select **Save to work notes**.
 
 
-</td></tr><tr><td id="d306983e233">
+</td></tr><tr><td id="d397840e235">
 
 **Expand or collapse**
 
@@ -76,7 +78,7 @@ Procedure
 
 Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text: expand card icon.\) to view the complete summary. Select the collapse card icon \(\[Omitted image "icon-collapse.png"\] Alt text: collapse card icon.\) to view a collapsed summary.
 
-</td></tr><tr><td id="d306983e256">
+</td></tr><tr><td id="d397840e258">
 
 **Provide feedback**
 
@@ -84,7 +86,7 @@ Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text: expa
 
 If you think that the summary was helpful, select the helpful icon \(\[Omitted image "icon-helpful.png"\] Alt text: Helpful icon.\). If you think that the summary wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text: Not helpful icon.\).**Note:** This feedback improves the generative AI model and can help to improve future versions of this skill.
 
-</td></tr><tr><td id="d306983e279">
+</td></tr><tr><td id="d397840e281">
 
 **Copy summary**
 
@@ -92,7 +94,7 @@ If you think that the summary was helpful, select the helpful icon \(\[Omitted i
 
 If you want to reuse the summary, select the copy to clipboard icon \(\[Omitted image "icon-copy.png"\] Alt text: Copy to clipboard icon.\).
 
-</td></tr><tr><td id="d306983e295">
+</td></tr><tr><td id="d397840e297">
 
 **View more information about the summary**
 

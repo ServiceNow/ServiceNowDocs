@@ -20,7 +20,7 @@ The Enterprise Architecture Success Metric Definitions in this application rely 
 
 **Note:** If you have Strategic Portfolio Management Data Collection packs activated, navigate to the Enterprise Architecture indicator \(Impact VM - \# of Applications Migrated\) &gt; indicator source \(Impact VM APM - Number of Applications Migrated\) and verify that the state is set to complete.
 
-Role required: Impact user
+Role required: admin or pa\_admin
 
 ## Procedure
 

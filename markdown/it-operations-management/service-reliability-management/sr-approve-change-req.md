@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Approve a change request for SRM
@@ -18,7 +20,7 @@ Approve a service change request in Service Reliability Management \(SRM\) to al
 
 ## Before you begin
 
-Only open change requests are available on the **Reliability tasks** page.
+Only open change requests are available on the **Reliability activity** page.
 
 Role required: SRM approval team or admin
 
@@ -30,7 +32,7 @@ Role required: SRM approval team or admin
 
     **Note:** If you use other Service Operations Workspace \(SOW\) applications, you may see the SOW Home page instead of the SRM Home page. The SOW Home page includes SRM alerts and incidents in its metrics.
 
-2.  From the primary navigation, select **Reliability tasks** \(\[Omitted image "icon-sr-reliability-tasks.png"\] Alt text: Reliability tasks icon\).
+2.  From the primary navigation, select **Reliability activity** \(\[Omitted image "icon-sr-reliability-tasks.png"\] Alt text: Reliability activity icon\).
 
 3.  Select the **Changes** tab.
 

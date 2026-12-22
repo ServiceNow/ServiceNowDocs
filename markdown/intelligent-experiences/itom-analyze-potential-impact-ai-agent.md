@@ -107,6 +107,16 @@ Optional. None defined by default. An admin can specify triggers if desired. For
 
 </td></tr><tr><td>
 
+Status
+
+</td><td>
+
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
+ To activate the agent, open AI Agent Studio, search for **Analyze Potential Impact Agent**, and select **Activate**. When you upgrade, existing installations keep their activation state.
+
+</td></tr><tr><td>
+
 Channels
 
 </td><td>

@@ -11,6 +11,10 @@ last_updated: "2026-11-15"
 reading_time_minutes: 5
 keywords: [scenario planning, space planning, stack plan, space allocation, Workplace Central]
 breadcrumb: [Explore, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Scenario planning
@@ -73,7 +77,7 @@ For more information, see [Space Optimization](https://raw.githubusercontent.com
 **Related topics**  
 
 
-[]()
+[Workplace Space Management]()
 
 [Space Optimization]()
 
@@ -94,4 +98,6 @@ For more information, see [Space Optimization](https://raw.githubusercontent.com
 [Case management]()
 
 [Kiosk Indoor Mapping]()
+
+[Workplace entities in Workplace Central]()
 

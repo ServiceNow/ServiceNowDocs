@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Collaborate using conference call or chat in Security Incident Response, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Start a conference call in Security Incident Response
@@ -18,7 +22,7 @@ Using conference call, security analysts can collaborate with other analysts and
 
 ## Before you begin
 
-Make sure you’ve done the installed and activated the following apps and plugins:
+Make sure you’ve installed and activated the following apps and plugins:
 
 -   Notify plugin \(com.snc.notify\).
 -   Notify UI Components for Configurable Workspaces app.

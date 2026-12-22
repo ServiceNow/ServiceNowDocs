@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [configure visualization library]
 breadcrumb: [Implement, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure Visualization library
@@ -105,7 +109,7 @@ Group by
 
 </td><td>
 
-The column on the findings table which provides the score for the widgets or categorizes the data.
+The column on the findings table which provides the score for the widgets or categorizes the data.**Note:** Dot-walking is not supported for this field.
 
 </td></tr><tr><td>
 

@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use Customer DIspute Management, Use, Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Use, Customer Dispute Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
 # Create a Customer Dispute Management case
@@ -55,14 +55,14 @@ Disputes can be submitted directly by the customer or by an authorized represent
 
 ## Result
 
-The dispute record is created with any uploaded attachments. An email notification is sent to the customer or authorized representative confirming the dispute registration. The dispute moves to the Investigation stage. For more information, see [Investigate customer disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/investigate-customer-dispute.md).
+The dispute record is created with any uploaded attachments. An email notification is sent to the customer or authorized representative confirming the dispute registration. The dispute moves to the Investigation stage. For more information, see [Investigate disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/investigate-customer-dispute.md).
 
 **Parent Topic:**[Using Customer Dispute Management case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/use-alternative-dispute-resolution-case.md)
 
 **Related topics**  
 
 
-[Investigate customer disputes]()
+[Investigate disputes]()
 
 [Resolve a customer dispute and record the dispute analysis]()
 
@@ -70,5 +70,5 @@ The dispute record is created with any uploaded attachments. An email notificati
 
 [View a Customer Dispute Management case record]()
 
-[Customer Dispute Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/alternative-dispute-resolution.md)
+[Customer Dispute Management architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/cdm-architecture.md)
 

@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # New cloud account request fields
@@ -54,7 +56,7 @@ Account name suffix
 
 </td><td>
 
-Suffix a name for easier tracking.
+The suffix a name for easier tracking.
 
 </td></tr><tr><td>
 
@@ -70,9 +72,7 @@ Monthly budget amount \($\)
 
 </td><td>
 
-Monthly budget for this account. **Note:**
-
-When the budget threshold is reached, an email alert is sent based on the cloud provider.
+Monthly budget for this account. When the budget threshold is reached, an email alert is sent based on the cloud provider.
 
 -   For AWS accounts, an alert is sent to the root user of the AWS organization account and owner of the newly created account.
 -   For Azure subscriptions, an alert is sent to the contact email preconfigured in the config form.
@@ -81,7 +81,7 @@ Even if the threshold is exceeded, there are no restrictions in accessing the ac
 
 </td></tr><tr><td>
 
-Project/ application service
+Project/Application service
 
 </td><td>
 
@@ -160,7 +160,7 @@ Secondary teams supporting this account
 The secondary team that will support the account.
 
 </td></tr></tbody>
-</table>**Note:** For AWS and AWS GovCloud accounts, the values entered in the **Cost center**, **Business Unit**, **Department**, **Project/Application service**, **Business application**, and **Environment** fields are synced to AWS as tags. AWS restricts tag values to letters, numbers, spaces, and the following special characters: `+ - = . _ : / @`. Any other characters are automatically replaced with spaces. If all characters in a field value are unsupported, the tag is skipped. A tooltip on the form indicates this behavior. These actions are recorded in the execution log which you can view in the request details page.
+</table>**Note:** For AWS and AWS GovCloud accounts, the values entered in the **Cost center**, **Business Unit**, **Department**, **Project/Application service**, **Business application**, and **Environment** fields are synced to AWS as tags. AWS restricts tag values to letters, numbers, spaces, and the following special characters: `+ - = . _ : / @`. Any other characters are automatically replaced with spaces. If all characters in a field value are unsupported, the tag is skipped. A tooltip on the form indicates this behavior. These actions are recorded in the execution log, which you can view in the request details page.
 
 To return to the procedure, see [Request a cloud account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/request-account.md).
 

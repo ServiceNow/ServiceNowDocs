@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Field Service Manager Mobile, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage Field Service agents from Field Service Manager Mobile
@@ -30,15 +32,15 @@ Role required: wm\_manager, sn\_fsm\_tp.fsm\_territory\_resource\_manager
 
 4.  Choose from the following.
 
-<table id="choicetable_yv1_mhr_2hc"><thead><tr><th align="left" id="d110551e100">
+<table id="choicetable_yv1_mhr_2hc"><thead><tr><th align="left" id="d114451e102">
 
 Selection
 
-</th><th align="left" id="d110551e103">
+</th><th align="left" id="d114451e105">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d110551e109">
+</th></tr></thead><tbody><tr><td id="d114451e111">
 
 **Contact**
 
@@ -46,7 +48,7 @@ Action
 
 Displays a choice to call or message the agent.
 
-</td></tr><tr><td id="d110551e118">
+</td></tr><tr><td id="d114451e120">
 
 **View tasks**
 
@@ -54,7 +56,7 @@ Displays a choice to call or message the agent.
 
 Shows the tasks that are assigned to the selected agent.
 
-</td></tr><tr><td id="d110551e127">
+</td></tr><tr><td id="d114451e129">
 
 **View schedule**
 
@@ -62,7 +64,7 @@ Shows the tasks that are assigned to the selected agent.
 
 Shows the selected agent’s schedule. **Note:** Tap a different day at the top of your screen to see the agent’s schedule for a different day.
 
-</td></tr><tr><td id="d110551e139">
+</td></tr><tr><td id="d114451e141">
 
 **View profile**
 

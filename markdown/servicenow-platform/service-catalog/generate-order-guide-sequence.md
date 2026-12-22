@@ -1,6 +1,6 @@
 ---
 title: Configure a sequence to fulfill items in order guides
-description: Configure a sequence in Playbooks to fulfill items in order guides. Once you define a sequence, you don't have to manually check whether required items have been fulfilled before fulfilling their dependent items.
+description: Configure a sequence in Playbooks to fulfill items in order guides. After you define a sequence, you don't have to manually check whether required items have been fulfilled before fulfilling their dependent items.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/service-catalog/generate-order-guide-sequence.html
 release: brazil
@@ -14,7 +14,7 @@ breadcrumb: [Create an order guide, Order guides, Types of catalog items, Explor
 
 # Configure a sequence to fulfill items in order guides
 
-Configure a sequence in Playbooks to fulfill items in order guides. Once you define a sequence, you don't have to manually check whether required items have been fulfilled before fulfilling their dependent items.
+Configure a sequence in Playbooks to fulfill items in order guides. After you define a sequence, you don't have to manually check whether required items have been fulfilled before fulfilling their dependent items.
 
 ## Before you begin
 
@@ -81,8 +81,6 @@ Sequence generated for order guides with only record producers as rule base item
 15. View the properties of the configured sequence by selecting the **Properties** button in the top-right corner.
 
 16. Publish the sequencing process by selecting **Activate**.
-
-    Watch this six-minute video to understand how to configure a sequence to fulfill items in order guides.
 
 
 **Parent Topic:**[Create an order guide](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/t_CreateAnOrderGuide.md)

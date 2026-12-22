@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [unclassed hardware, how to reclassify unclassed hardware]
 breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Reclassify unclassed hardware
@@ -57,7 +61,7 @@ If the Identification and Reconciliation engine \(IRE\) is activated, the reclas
 
         It shows a match to an existing asset.
 
-6.  To apply the script for Tenable.io, do the following:
+6.  To apply the script for Tenable Vulnerability Management, do the following:
 
     1.  Navigate to **Vulnerability Response** **Host Import Maps**.
 
@@ -65,9 +69,9 @@ If the Identification and Reconciliation engine \(IRE\) is activated, the reclas
 
     3.  Update the script for each element.
 
-    **Note:** For Tenable.io, the scanner returns an array for NetBIOS, HOSTNAMES, and FQDNS name, for which the script doesn’t work as expected.
+    **Note:** For Tenable Vulnerability Management, the scanner returns an array for NetBIOS, HOSTNAMES, and FQDNS name, for which the script doesn’t work as expected.
 
-    Because the Host Import Map for Tenable.io contains **netbios\_name** in the **Source** field, you must write a script. During lookup, another source field **NETBIOS** is used, which has an array of values. So a new row is added in the table, and the same logic must be written in a loop in the script. Similarly, for **FQDNS** and **HOSTNAMES**.
+    Because the Host Import Map for Tenable Vulnerability Management contains **netbios\_name** in the **Source** field, you must write a script. During lookup, another source field **NETBIOS** is used, which has an array of values. So a new row is added in the table, and the same logic must be written in a loop in the script. Similarly, for **FQDNS** and **HOSTNAMES**.
 
 7.  To apply the script for Rapid7, do the following:
 

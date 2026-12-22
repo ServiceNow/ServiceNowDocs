@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [View SIR Workspace Dashboards, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View CISO Reporting Overview dashboard
@@ -39,7 +43,7 @@ The CISO Reporting Overview dashboard provides key insights about the security i
 
 1.  Navigate to **All** &gt; **Workspaces** &gt; **Security Incident Response**.
 
-2.  Click the **SIR Dashboards** icon on the left side of the workspace homepage.
+2.  Select the **SIR Dashboards** icon on the left side of the workspace homepage.
 
 3.  Select **CISO Reporting Overview** from the drop-down list.
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Service Mapping Plus, CSDM, business context]
 breadcrumb: [Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit a unified service
@@ -93,7 +95,7 @@ Parent service
 
 </td><td>
 
-Search for and select a parent application service. Use this field to establish hierarchical relationships and build logical context for your service instance.
+Search for and select a parent service instance. Use this field to establish hierarchical relationships and build logical context for your service instance.
 
  Single selection only. If you type text without selecting from the list, an error state appears \(red border\). The **Next** button is disabled until you select a valid option or clear the field.
 

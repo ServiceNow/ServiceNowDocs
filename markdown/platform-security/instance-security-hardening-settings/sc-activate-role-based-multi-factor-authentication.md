@@ -1,5 +1,5 @@
 ---
-title: Activate role-based multi-factor authentication \[Updated in Security Center 1.3\]
+title: Activate role-based multi-factor authentication
 description: Use the glide.authenticate.multifactor property to enforce role-based multi-factor authentication \(MFA\) for all users assigned to specific roles.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-activate-role-based-multi-factor-authentication.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Authentication, Hardening settings, Platform Security]
 ---
 
-# Activate role-based multi-factor authentication \[Updated in Security Center 1.3\]
+# Activate role-based multi-factor authentication
 
 Use the **glide.authenticate.multifactor** property to enforce role-based multi-factor authentication \(MFA\) for all users assigned to specific roles.
 

@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2023-08-03"
 reading_time_minutes: 5
+keywords: [breakdown elements, multiple targets, baseline target, KPI details]
 breadcrumb: [Targets and thresholds, KPI Details, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Add a target to multiple breakdown elements in KPI Details

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Care Team Operations for Facilities, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up work order synchronization in Care Team Operations for Facilities
@@ -20,7 +22,12 @@ This plugin provides all roles and features needed for the healthcare facilities
 
 For information on fulfilling work orders, see [Manage work orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/c_ManageWorkOrders.md).
 
-Case and work order states are synchronized according to a predefined state mapping. To change which case state maps to which work order state, see [Modify state decision tables in Care Team Operations for Facilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/healthcare-life-sciences/cto-facilities-modify-state-tables.md).
+When a work order created from a Care Team Operations for Facilities case is updated, the case is updated to match:
+
+-   **State**: The case state is set according to a predefined state mapping. To change which work order state maps to which case state, see [Modify state decision tables in Care Team Operations for Facilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/healthcare-life-sciences/cto-facilities-modify-state-tables.md).
+-   **Comments**: Work order comments are added to the case as work notes.
+
+Changes to work order tasks aren't copied to the case.
 
 **If the Field Service Management \[com.snc.work\_management\] plugin isn’t installed:**
 

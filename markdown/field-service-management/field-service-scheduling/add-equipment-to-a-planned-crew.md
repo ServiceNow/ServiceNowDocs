@@ -10,6 +10,14 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Scheduling and assigning equipment to tasks and crews, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign equipment to a planned crew
@@ -69,15 +77,15 @@ Role required: wm\_ admin, wm\_dispatcher
 
 3.  Use either the dispatcher calendar or the dispatcher calendar sidebar to add equipment to a crew.
 
-<table id="choicetable_pvs_vdv_dwb"><thead><tr><th align="left" id="d142848e345">
+<table id="choicetable_pvs_vdv_dwb"><thead><tr><th align="left" id="d147708e351">
 
 Method
 
-</th><th align="left" id="d142848e348">
+</th><th align="left" id="d147708e354">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d142848e354">
+</th></tr></thead><tbody><tr><td id="d147708e360">
 
 **Dispatcher calendar**
 
@@ -88,7 +96,7 @@ Action
 3.  Select a crew to add the equipment to.
 
 
-</td></tr><tr><td id="d142848e384">
+</td></tr><tr><td id="d147708e390">
 
 **Dispatcher calendar sidebar**
 

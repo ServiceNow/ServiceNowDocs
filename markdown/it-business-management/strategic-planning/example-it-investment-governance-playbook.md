@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-03"
 reading_time_minutes: 9
 breadcrumb: [Playbooks in Next Experience for Demand Management, Manage demands, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Creation example for a demand playbook for IT governance

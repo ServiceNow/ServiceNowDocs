@@ -9,7 +9,10 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [element display, cutoff limits, score history]
 breadcrumb: [Properties, Reference, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Collected scores and com.snc.pa.breakdown\_element\_cutoff

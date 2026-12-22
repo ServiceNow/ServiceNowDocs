@@ -1,6 +1,6 @@
 ---
-title: Control Tower \(legacy\)
-description: The Control Tower is a platform that connects different parts of an organization to speed up the AI adoption.
+title: Super Intelligence Control Tower \(legacy\)
+description: Super Intelligence Control Tower is a platform that connects different parts of an organization to speed up the AI adoption.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-control-tower-landing.html
 release: brazil
@@ -13,9 +13,9 @@ keywords: [Now Assist, Gen AI, Generative AI, AI Governance, Now LLM, large lang
 breadcrumb: [Establishing AI governance, Enable AI Experiences]
 ---
 
-# Control Tower \(legacy\)
+# Super Intelligence Control Tower \(legacy\)
 
-The Control Tower is a platform that connects different parts of an organization to speed up the AI adoption.
+Super Intelligence Control Tower is a platform that connects different parts of an organization to speed up the AI adoption.
 
 ## Get started
 

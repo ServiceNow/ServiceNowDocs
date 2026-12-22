@@ -8,6 +8,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Archiving records in Core UI, Manage data growth in Core UI, Data Management, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Managing archived data in Core UI
@@ -49,15 +57,15 @@ Role required: admin
 
 1.  Access the archive rule that you want to stop in one of the following ways.
 
-<table id="choicetable_cxh_nkk_1bc"><thead><tr><th align="left" id="d226731e197">
+<table id="choicetable_cxh_nkk_1bc"><thead><tr><th align="left" id="d231535e203">
 
 Option
 
-</th><th align="left" id="d226731e200">
+</th><th align="left" id="d231535e206">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d226731e206">
+</th></tr></thead><tbody><tr><td id="d231535e212">
 
 **Using a data management policy**
 
@@ -68,7 +76,7 @@ Steps
 3.  In the Archive Rules related list, select the archive rule that you want to stop.
 
 
-</td></tr><tr><td id="d226731e239">
+</td></tr><tr><td id="d231535e245">
 
 **Using the Archive Rules module**
 
@@ -101,15 +109,15 @@ Role required: admin
 
 1.  Navigate to the archived record that you want to restore in one of the following ways.
 
-<table id="choicetable_l2x_vvy_1bc"><thead><tr><th align="left" id="d226731e384">
+<table id="choicetable_l2x_vvy_1bc"><thead><tr><th align="left" id="d231535e392">
 
 Option
 
-</th><th align="left" id="d226731e387">
+</th><th align="left" id="d231535e395">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d226731e393">
+</th></tr></thead><tbody><tr><td id="d231535e401">
 
 **Using a data management policy**
 
@@ -122,7 +130,7 @@ Steps
 5.  In the Archive Log related list, select the archived record that you want to restore.
 
 
-</td></tr><tr><td id="d226731e432">
+</td></tr><tr><td id="d231535e440">
 
 **Using the Archive Log module**
 

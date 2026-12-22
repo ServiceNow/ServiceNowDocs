@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Workplace Calendar Synchronization, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Workplace Calendar Synchronization
@@ -62,4 +64,9 @@ The following plugins are activated when you install Workplace Calendar Synchron
 
 
 **Parent Topic:**[Configure Workplace Calendar Synchronization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-calendar-synchronization/configure-rsv-sync.md)
+
+**Related topics**  
+
+
+[Rich notifications for Microsoft Exchange Online]()
 

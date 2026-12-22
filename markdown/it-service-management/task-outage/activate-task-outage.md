@@ -9,7 +9,9 @@ classification: task-outage
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Task Outage, IT Service Management]
+breadcrumb: [Task outages, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Activate Task-Outage Relationship
@@ -40,9 +42,9 @@ The Task-Outage Relationship plugin creates a many-to-many relationship between 
 
 
 -   **[Components installed with Task-Outage Relationship](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-outage/components-instld-with-task-outage.md)**  
-The Task Outage table is installed with activation of the Task-Outage Relationship plugin \(com.snc.task\_outage\).
+Activating the Task-Outage Relationship plugin \(com.snc.task\_outage\) adds a role and a table for relating tasks to outages.
 
-**Parent Topic:**[Task Outage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-outage/task-outage.md)
+**Parent Topic:**[Task outages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-outage/task-outage.md)
 
 **Related topics**  
 

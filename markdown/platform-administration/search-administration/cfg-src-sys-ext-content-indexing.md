@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 8
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Explore, External Content Connectors, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configuring source systems for external content indexing
@@ -21,7 +23,7 @@ Each external content connector has its own source system configuration requirem
 
 **Note:** The following external content connectors don't require any source system configuration.
 
--   ServiceNow® documentation external content connector
+-   ServiceNow documentation external content connector
 -   Webcrawler external content connector
 
 **Parent Topic:**[Exploring External Content Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/exploring-ext-cont-connectors.md)

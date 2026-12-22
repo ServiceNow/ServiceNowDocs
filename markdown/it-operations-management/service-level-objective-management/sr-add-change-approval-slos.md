@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using SLO Management, Service Level Objective Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Activate SLO-based change approval decisions
@@ -18,7 +20,7 @@ Activate Service Level Objective \(SLO\) change approval decisions to evaluate c
 
 ## Before you begin
 
-Review change approval policies and their terminology, including policy inputs, decisions, and approval definitions. For more information, see .
+Review change approval policies and their terminology, including policy inputs, decisions, and approval definitions. For more information, see [Change approval policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-approval-policy.md).
 
 Role required: admin
 

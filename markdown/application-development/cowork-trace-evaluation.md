@@ -39,7 +39,7 @@ Arc doesn't display the traces it sends. Review traces and change the asset stat
 
 An Control Tower administrator can block access to Arc with an Explicit Block policy. A policy scoped to a specific user ends that user's active Arc session and helps prevent that user from starting a new one. A policy that doesn't name a user blocks everyone who has used Arc. The policy stays in effect until it's deleted.
 
-For how these policies work, see [Explicit Block policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-explicit-block.md). To block access, see [Create an Explicit Block policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-create-explicit-block-policy.md).
+For how these policies work, see [Gate policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-explicit-block.md). To block access, see [Create a Gate policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-create-explicit-block-policy.md).
 
 ## Sessions, traces, and spans
 
@@ -59,7 +59,7 @@ For how these policies work, see [Explicit Block policies](https://raw.githubuse
 For how Control Tower structures and scores each level, see [Sessions, traces, and spans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-sessions-traces-spans.md).
 
 -   **[Review Arc traces in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/cowork-review-traces-aict.md)**  
-Check the quality and safety scores of Arc sessions in Control Tower, then open a session or trace to see which metric scores and details.
+Check the quality and safety scores of Arc sessions in Control Tower, and then open a session or trace to see each metric's score and details.
 
 **Parent Topic:**[Configuring ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-cowork-configuring.md)
 

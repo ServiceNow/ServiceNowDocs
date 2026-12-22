@@ -32,7 +32,7 @@ This feature is disabled by default and holds significance for short-code and lo
 
 1.  Navigate to **All** &gt; **Notify** &gt; **Administration** &gt; **SMS Preference Configuration**.
 
-2.  Click **New** in the SMS Preference Configuration window.
+2.  Select **New** in the SMS Preference Configuration window.
 
 3.  Fill in the form fields.
 
@@ -127,7 +127,7 @@ Opt-in confirmation message
 A customized confirmation message to send to customers when they opt in to receiving SMS messages.
 
 </td></tr></tbody>
-</table>4.  Click **Submit**.
+</table>4.  Select **Submit**.
 
 
 **Parent Topic:**[Configuring Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/notify/configuring-notify.md)

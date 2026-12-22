@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Location tracking in the Now Mobile Agent app, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Enabling and selecting location tracking options
@@ -32,15 +34,15 @@ Role required: admin
 
 4.  Select the lock icon \(\[Omitted image "lock-icon.png"\] Alt text: Lock icon.\) in the **Location Tracking Options** field to edit the field, and select from the following location tracking options.
 
-<table id="choicetable_dn4_2vy_2wb"><thead><tr><th align="left" id="d48249e129">
+<table id="choicetable_dn4_2vy_2wb"><thead><tr><th align="left" id="d48657e131">
 
 Tracking options
 
-</th><th align="left" id="d48249e132">
+</th><th align="left" id="d48657e134">
 
 Behavior in the Mobile Agent
 
-</th></tr></thead><tbody><tr><td id="d48249e141">
+</th></tr></thead><tbody><tr><td id="d48657e143">
 
 **Manual tracking**
 
@@ -50,7 +52,7 @@ Displays the manual location tracking option to the user.**Note:** Manual locati
 
  \[Omitted image "location-tracking-manual.png"\] Alt text: Manual tracking option.
 
-</td></tr><tr><td id="d48249e166">
+</td></tr><tr><td id="d48657e168">
 
 **Action-based tracking**
 
@@ -60,7 +62,7 @@ Displays the action-based location tracking option.**Note:** Action-based locati
 
  \[Omitted image "location-tracking-action.png"\] Alt text: Action-based tracking option.
 
-</td></tr><tr><td id="d48249e191">
+</td></tr><tr><td id="d48657e193">
 
 **Action-based and manual tracking option**
 

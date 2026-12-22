@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Working with Technology Reference Model \(TRM\) in EA Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Technology Reference Model \(TRM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request a TRM product from the service catalog
@@ -32,7 +34,7 @@ Role required: sn\_apm.apm\_user
 
     1.  In the **Add Row** dialog, fill in the lifecycle fields.
 
-        For field information, see [Request TRM Product Lifecycle form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md).
+        For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md).
 
     2.  Select **Add** to save the lifecycle row.
 

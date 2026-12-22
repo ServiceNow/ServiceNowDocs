@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Identities, IoC Repository, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define identities
@@ -26,15 +28,15 @@ Role required: sn\_ti.admin
 
 3.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d470604e82">
+<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d488742e84">
 
 Field
 
-</th><th align="left" id="d470604e85">
+</th><th align="left" id="d488742e87">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d470604e91">
+</th></tr></thead><tbody><tr><td id="d488742e93">
 
 **Name**
 
@@ -42,7 +44,7 @@ Description
 
 Enter a descriptive name for this identity.When referring to a specific entity \(an individual or organization\), this property must contain the canonical name of the specific entity.
 
-</td></tr><tr><td id="d470604e103">
+</td></tr><tr><td id="d488742e105">
 
 **Identity Class**
 
@@ -50,7 +52,7 @@ Enter a descriptive name for this identity.When referring to a specific entity \
 
 The type of entity that this identity describes. For example, individual or organization.
 
-</td></tr><tr><td id="d470604e115">
+</td></tr><tr><td id="d488742e117">
 
 **Source**
 
@@ -58,7 +60,7 @@ The type of entity that this identity describes. For example, individual or orga
 
 Specifies the threat source from which this record is created.
 
-</td></tr><tr><td id="d470604e124">
+</td></tr><tr><td id="d488742e126">
 
 **Description**
 
@@ -66,7 +68,7 @@ Specifies the threat source from which this record is created.
 
 A description that provides more details and context about the identity, potentially including its purpose and its key characteristics.
 
-</td></tr><tr><td id="d470604e134">
+</td></tr><tr><td id="d488742e136">
 
 **Source ID**
 
@@ -74,7 +76,7 @@ A description that provides more details and context about the identity, potenti
 
 Unique identifier for this object in the threat source.
 
-</td></tr><tr><td id="d470604e143">
+</td></tr><tr><td id="d488742e145">
 
 **Created Time in Source**
 
@@ -82,7 +84,7 @@ Unique identifier for this object in the threat source.
 
 Specifies the time the object is created in the source.
 
-</td></tr><tr><td id="d470604e152">
+</td></tr><tr><td id="d488742e154">
 
 **Modified Time in Source**
 

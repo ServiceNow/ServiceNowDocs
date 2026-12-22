@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Using communities, Communities, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Accept an invitation to join a forum
@@ -32,7 +34,7 @@ Starting with the Brazil release, Communities is being prepared for future depre
     -   If you are a registered community user but have not accepted the community Terms &amp; Conditions, a message appears to accept the Terms &amp; Conditions. The forum opens after you accept the Term &amp; Conditions.
 2.  If the login page appears, take one of the following actions.
 
-<table id="choicetable_d4c_x3c_t1b"><tbody><tr><td id="d65567e99">
+<table id="choicetable_d4c_x3c_t1b"><tbody><tr><td id="d66942e101">
 
 **If you are a registered user and not logged in.**
 
@@ -40,7 +42,7 @@ Starting with the Brazil release, Communities is being prepared for future depre
 
 Enter your login credentials to access the forum.
 
-</td></tr><tr><td id="d65567e108">
+</td></tr><tr><td id="d66942e110">
 
 **If you are not a registered user.**
 

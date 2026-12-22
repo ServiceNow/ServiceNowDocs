@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Define a story in SAFe, SAFe entities, Essential SAFe, Scaled Agile Framework \(SAFe\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add dependencies to your SAFe stories
@@ -28,15 +30,15 @@ Prerequisite stories are the stories that must be completed before the current s
 
 1.  Navigate to a story by using any of the following options.
 
-<table id="choicetable_txj_1mx_4lb"><thead><tr><th align="left" id="d127344e66">
+<table id="choicetable_txj_1mx_4lb"><thead><tr><th align="left" id="d129505e68">
 
 Option
 
-</th><th align="left" id="d127344e69">
+</th><th align="left" id="d129505e71">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d127344e75">
+</th></tr></thead><tbody><tr><td id="d129505e77">
 
 **From the Stories module**
 
@@ -46,7 +48,7 @@ Steps
 2.  Click the story that you want to add dependencies to.
 
 
-</td></tr><tr><td id="d127344e102">
+</td></tr><tr><td id="d129505e104">
 
 **From the SAFe planning board**
 

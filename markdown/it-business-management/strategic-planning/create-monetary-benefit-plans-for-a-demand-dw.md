@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage financials for demands, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a monetary benefit plan for a demand
@@ -38,15 +40,15 @@ The monetary benefit plan breakdown records are automatically created when you s
 
 4.  Create a monetary benefit plan using one of the following options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d351080e129">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d361043e131">
 
 Option
 
-</th><th align="left" id="d351080e132">
+</th><th align="left" id="d361043e134">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d351080e138">
+</th></tr></thead><tbody><tr><td id="d361043e140">
 
 **Using the __Monetary Benefit Plans__ tab**
 
@@ -60,7 +62,7 @@ Procedure
 3.  Select **New**.
 
 
-</td></tr><tr><td id="d351080e185">
+</td></tr><tr><td id="d361043e187">
 
 **Using the __Financials__ page**
 

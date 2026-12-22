@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Insurance claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use the insurance claims workflow, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Approve a reserve or payment amount for an Insurance claims case
@@ -32,15 +34,15 @@ This procedure references service definitions and products that are used in the 
 
 2.  Open the task in one of the following ways.
 
-<table id="choicetable_crj_rkc_vcc"><thead><tr><th align="left" id="d89247e105">
+<table id="choicetable_crj_rkc_vcc"><thead><tr><th align="left" id="d91815e107">
 
 Option
 
-</th><th align="left" id="d89247e108">
+</th><th align="left" id="d91815e110">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d89247e114">
+</th></tr></thead><tbody><tr><td id="d91815e116">
 
 **From the landing page**
 
@@ -48,7 +50,7 @@ Description
 
 Select the task from the My pending tasks list.
 
-</td></tr><tr><td id="d89247e123">
+</td></tr><tr><td id="d91815e125">
 
 **From the Insurance claims approvals list**
 
@@ -64,15 +66,15 @@ Select the task from the My pending tasks list.
 </td></tr></tbody>
 </table>3.  Close the task from the Claim reserve or Claim payment task form.
 
-<table id="choicetable_tyn_clc_vcc"><thead><tr><th align="left" id="d89247e175">
+<table id="choicetable_tyn_clc_vcc"><thead><tr><th align="left" id="d91815e177">
 
 Approval task
 
-</th><th align="left" id="d89247e178">
+</th><th align="left" id="d91815e180">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d89247e184">
+</th></tr></thead><tbody><tr><td id="d91815e186">
 
 **Submit an approval**
 
@@ -80,7 +82,7 @@ Action
 
 Approve the reserve or payment amount by selecting **Approve**.
 
-</td></tr><tr><td id="d89247e196">
+</td></tr><tr><td id="d91815e198">
 
 **Submit a rejection**
 

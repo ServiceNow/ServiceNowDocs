@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Manage, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a campus
@@ -216,9 +218,7 @@ Search and select the Indoor Mapping campus that you want to integrate with Work
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

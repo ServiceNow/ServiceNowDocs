@@ -1,6 +1,6 @@
 ---
 title: Tabs component setup
-description: The Tabs component comprises a set of tabs, each displaying different components. Tabs can be arranged horizontally or vertically. This component was named Tab Set in versions prior to Tokyo.Configure the tabs displayed in your Tabs component.Select event handlers to configure the actions \(events\) provided with the Tabs component.
+description: The component comprises a set of tabs, each displaying different components. can be arranged horizontally or vertically. This component was named Tab Set in versions prior to Tokyo.Configure the tabs displayed in your component.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/tabs-uib-component-setup.html
 release: brazil
@@ -8,51 +8,48 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Tabs component setup
 
-The Tabs component comprises a set of tabs, each displaying different components. Tabs can be arranged horizontally or vertically. This component was named Tab Set in versions prior to Tokyo.
+The  component comprises a set of tabs, each displaying different components.  can be arranged horizontally or vertically. This component was named Tab Set in versions prior to Tokyo.
 
 ## Before you begin
 
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
-
-For instructions on overriding styles using the Styles pane, see [Change the default appearance of components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-styling-to-component.md)
+For instructions on overriding styles using the Styles pane, see 
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for Tabs that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "tabs-content-tree.png"\] Alt text: Shows the Tabs component in the UI Builder content tree
+    \[Omitted image "image.tabs-content-tree"\] Alt text: Shows the Tabs component in the UI Builder content tree
 
-2.  Select the Tabs component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component on the page.
     -   Select the label you created for your component in the content tree.
     The configuration options appear in the panel on the right.
 
-    \[Omitted image "tabs-properties.png"\] Alt text: Shows the properties for the Tabs component in the Config panel
+    \[Omitted image "image.tabs-properties"\] Alt text: Shows the properties for the Tabs component in the Config panel
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## Tabs component properties
 
-Configure the tabs displayed in your Tabs component.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the tabs displayed in your  component.
 
 <table id="table_bwt_nsz_xnb"><thead><tr><th>
 
@@ -188,17 +185,15 @@ When enabled, adds additional inline padding to vertical tab buttons. This prope
 </td></tr></tbody>
 </table>## Tabs component events
 
-Select event handlers to configure the actions \(events\) provided with the Tabs component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Tabs component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Tabs actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
-
-\[Omitted image "tabs-events.png"\] Alt text: Shows the available events for Tabs
+\[Omitted image "image.tabs-events"\] Alt text: Shows the available events for Tabs
 
 ### Event descriptions
 

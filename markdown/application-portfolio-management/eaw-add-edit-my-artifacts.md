@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/application-portfolio-managemen
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Working with your entities, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 1
+breadcrumb: [Working with your entities, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add or edit your architectural artifacts
@@ -34,7 +36,7 @@ Role required: sn\_apm.apm\_user
     -   To update details of an existing architectural artifact, select the architectural artifact, then select **Edit**.
 6.  Fill in the form fields.
 
-    For field information, see [Create architectural artifact form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-new-arch-artifact-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-new-arch-artifact-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-new-arch-artifact-form.md).
 
 7.  Select **Save**.
 

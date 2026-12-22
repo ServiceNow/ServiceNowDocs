@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-10-21"
 reading_time_minutes: 16
 breadcrumb: [Prerequisites for performing top-down discovery, Configuring Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Mapping commands requiring a privileged user

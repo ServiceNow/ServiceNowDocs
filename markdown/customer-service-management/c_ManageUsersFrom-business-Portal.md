@@ -8,6 +8,16 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use Business Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage contacts from Business Portal
@@ -142,15 +152,15 @@ Role required: sn\_customerservice.customer\_admin, sn\_customerservice.partner\
 
 4.  In the Actions list, select one of the following links, as required.
 
-<table id="choicetable_fnc_gct_lrb"><thead><tr><th align="left" id="d194574e817">
+<table id="choicetable_fnc_gct_lrb"><thead><tr><th align="left" id="d200654e825">
 
 Choice
 
-</th><th align="left" id="d194574e820">
+</th><th align="left" id="d200654e828">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d194574e826">
+</th></tr></thead><tbody><tr><td id="d200654e834">
 
 **Disable login**
 
@@ -158,7 +168,7 @@ Description
 
 Disables the login for this contact. When the login is inactive, the contact can’t access the business portal.This link is displayed if the login is enabled.
 
-</td></tr><tr><td id="d194574e838">
+</td></tr><tr><td id="d200654e846">
 
 **Enable login**
 

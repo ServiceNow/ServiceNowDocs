@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-11-09"
 reading_time_minutes: 4
 breadcrumb: [General administration setup for BCM, Configure, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure element definition

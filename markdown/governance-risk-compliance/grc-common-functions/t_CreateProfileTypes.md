@@ -7,9 +7,11 @@ release: brazil
 product: GRC Common Functions
 classification: grc-common-functions
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Entity scoping, Explore entities, Common GRC features, Governance, Risk, and Compliance]
+last_updated: "2026-12-01"
+reading_time_minutes: 3
+breadcrumb: [Entity scoping, Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Generate risks and controls from entity types
@@ -26,112 +28,75 @@ Role required:
 
 ## About this task
 
-An entity type provides you a method to group Entities together. An entity type can be explained in the following example: Assume that you want to generate a risk of earthquake for all the data centers in a particular region. You could simply create an entity type called "Data Center" and associate all the entities of that region to the risk of earthquake based on the risk statement.
+An entity type provides you a method to group entities together. An entity type can be explained in the following example:
+
+Assume that you want to generate a risk of earthquake for all the data centers in a particular region. You could simply create an entity type called "Data Center" and associate all the entities of that region to the risk of earthquake based on the risk statement.
+
+When you link an entity type to a control objective, the system creates the controls in the background. The **Item generation action queue processor** scheduled job processes the request and creates a control for each entity that matches the entity type.
+
+For more information, see [Using the item generation process to generate controls and risks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/item-generation-process.md).
 
 ## Procedure
 
 1.  Navigate to one of the following locations.
 
-    -   **Policy and Compliance** &gt; **Scoping** &gt; **Entity Types**.
-    -   **Risk** &gt; **Scoping** &gt; **Entity Types**.
-    -   **Audit** &gt; **Scoping** &gt; **Entity Types**.
-2.  Do one of the following actions.
+    -   **All** &gt; **Policy and Compliance** &gt; **Scoping** &gt; **Entity Types**.
+    -   **All** &gt; **Risk** &gt; **Scoping** &gt; **Entity Types**.
+    -   **All** &gt; **Audit** &gt; **Scoping** &gt; **Entity Types**.
+2.  Create, edit, or delete and entity type.
 
-<table id="choicetable_wn5_ds3_4w"><tbody><tr><td id="d359966e141">
+<table id="choicetable_wn5_ds3_4w"><tbody><tr><td id="d363730e178">
 
 **To create a new entity type**
 
 </td><td>
 
-Click **New**.
+1.  Select **New**.
+2.  Fill in the forms on the field.
 
-</td></tr><tr><td id="d359966e153">
+For field descriptions, see [Create an entity type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-new-entity-type-ws.md).
+
+3.  Select **Submit**
+
+
+</td></tr><tr><td id="d363730e213">
 
 **To edit an entity type**
 
 </td><td>
 
-Open the entity type from the list.
+1.  Open the desired entity type and edit it.
+2.  Select **Update**.
 
-</td></tr><tr><td id="d359966e162">
+
+</td></tr><tr><td id="d363730e234">
 
 **To delete an entity type**
 
 </td><td>
 
-Open the entity type from the list and click **Delete**.The item generation process executes these actions in the background. With the legacy implementation of the item generation process \(v1\), the entity type that was marked for deletion would get deleted instantly.
+Open the entity type from the list and select **Delete**.The item generation process executes these actions in the background. With the legacy implementation of the item generation process \(v1\), the entity type that was marked for deletion would get deleted instantly.
 
- With the implementation of the item generation process \(v2\), an entity type that is marked for deletion is not deleted instantly by the item generation process, but it is marked for deletion. When the nightly scheduled job runs, it deletes the entity type.
-
- For more information on the item generation process, see [Using the item generation process to generate controls and risks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/item-generation-process.md).
+With the implementation of the item generation process \(v2\), an entity type marked for deletion is not deleted instantly by the item generation process. It is only deleted when the nightly scheduled job runs.
 
 </td></tr></tbody>
-</table>3.  Fill in the fields on the form, as appropriate, and click **Submit** or **Update**.
+</table>3.  Once the entity type is saved, navigate to the **Entity Filters** tab.
 
-    |Name|Description|
-    |----|-----------|
-    |Name|Name of the entity type.|
-    |Description|Explanation of the entity type with any additional information that a user finds helpful.|
+4.  Add or update an entity filter.
 
-4.  Once the entity type is saved, click the **Entity filters** tab and On the form, fill in the fields.
+    For steps, see [Create an entity filter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-new-entity-filter-ws.md).
 
-<table id="table_xdv_yd3_x1b"><thead><tr><th>
+5.  In the **Entity type**, select **Update entities from filters**.
 
-Name
+    The update runs the active entity filters that you changed. It adds the entities that match the filters and removes entities that no longer match. It doesn't remove entities that you created manually.
 
-</th><th>
+    **Note:** **Update entities from filters** is displayed only when the entity type has entity filter changes that the system hasn't applied yet.
 
-Description
+6.  To generate controls and risks for these entities, associate control objectives or risk statements with the entity type.
 
-</th></tr></thead><tbody><tr><td>
-
-Entity Type
-
-</td><td>
-
-Indicates the entity type that the filters belong to.
-
-</td></tr><tr><td>
-
-Table
-
-</td><td>
-
-Table that contains the records to be queried.
-
-</td></tr><tr><td>
-
-Filter condition
-
-</td><td>
-
-Filter conditions for the source table to generate entities.
-
-</td></tr><tr><td>
-
-Owner field
-
-</td><td>
-
-Person who owns any new entities generated from the entity type.Identify the user reference field on the source table to automatically identify risk and control owners. Use default owner to assign risks to a single user when the owner field is empty.
-
-</td></tr><tr><td>
-
-Empty owner
-
-</td><td>
-
--   Create
--   Do not create
--   Use default
-
-
-</td></tr></tbody>
-</table>5.  Click **Submit**.
-
-6.  From the **Entity type** form, click **Update Entities from Filters**.
-
-    An informational message appears: Updating entities for this entity type.
+    -   To generate controls, in the **Control Objectives** tab, select **Add** and add the control objectives that apply.
+    -   To generate risks, in the **Risk Statements** tab, select **Add** and add the risk statements that apply.
+    A scheduled job generates the controls and risks in the background for each entity in the entity type. The generated controls and risks are displayed in the **Downstream controls** and **Downstream risks** related lists of the entity. For more information, see [Using the item generation process to generate controls and risks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/item-generation-process.md).
 
 
 **Parent Topic:**[Entity scoping in GRC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/c_Scoping.md)

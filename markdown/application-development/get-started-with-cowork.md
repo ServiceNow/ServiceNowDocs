@@ -1,18 +1,19 @@
 ---
 title: Start a ServiceNow Arc chat session
-description: Send your first request to ServiceNow Arc, from a simple question to a complex multi-step task, and track its progress.
+description: Send your first request to ServiceNow Arc, from a simple question to a complex task with several steps, and track its progress.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/get-started-with-cowork.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-25"
 reading_time_minutes: 1
-breadcrumb: [Use, ServiceNow Arc, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
+keywords: [start a chat, first request, message box, suggestion categories]
+breadcrumb: [Chats in Arc, Use, ServiceNow Arc, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
 # Start a ServiceNow Arc chat session
 
-Send your first request to ServiceNow Arc, from a simple question to a complex multi-step task, and track its progress.
+Send your first request to ServiceNow Arc, from a simple question to a complex task with several steps, and track its progress.
 
 ## Before you begin
 
@@ -29,7 +30,7 @@ Role required: sn\_app\_arc.user
     |Category|Use it to|
     |--------|---------|
     |**Get Started**|Connect Microsoft 365, try a skill such as `/plan-my-time`, or browse the available skills.|
-    |**For you**|Ask about your meetings, pending approvals, assigned incidents, and upcoming SLA breaches.|
+    |**For you**|Ask about your meetings, pending approvals, assigned incidents, and upcoming service level agreement \(SLA\) breaches.|
     |**IT Helpdesk**|Work with incidents, change requests, the knowledge base, and the service catalog.|
     |**Ask Anything**|Get help with everyday work, such as writing an email, drafting an agenda, or setting a reminder.|
 
@@ -46,7 +47,7 @@ Role required: sn\_app\_arc.user
     |**Attach files or photos**|Add a file or photo as context for your request. Attached items don't change your workspace.|
     |**Web search**|Turn web search on or off. A check mark shows that web search is on.|
     |**Workspace**|View your default workspace folder. To change it, select **Open in Settings**.|
-    |**ServiceNow**|View the ServiceNow instance Arc connects to.|
+    |**ServiceNow**|Select the ServiceNow instance for the chat. After you send the first message, the chat stays on that instance. For more information, see [Select the ServiceNow instance for a chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/choose-instance-chat-arc.md).|
     |**Diagnose issues**|Run a health check on Arc and get suggested fixes.|
 
 5.  Select the send icon.
@@ -54,5 +55,5 @@ Role required: sn\_app\_arc.user
     The chat appears in the sidebar so you can return to it later.
 
 
-**Parent Topic:**[Using ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-cowork-using.md)
+**Parent Topic:**[Chats in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/chats-arc.md)
 

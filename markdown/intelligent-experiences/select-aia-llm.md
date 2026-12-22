@@ -1,19 +1,19 @@
 ---
 title: Select the LLM for AI agents and agentic workflows
-description: Choose the large language model \(LLM\) service provider for AI agents in AI Agent Studio.
+description: Choose the large language model \(LLM\) service provider for agentic AI in AI Admin Hub.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/select-aia-llm.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 1
 keywords: [global LLM, AI agent LLM, use case LLM, agentic workflow LLM, GPT-4, GPT-4o, GPT4, GPT4o]
-breadcrumb: [Configure, AI Agent Studio \(legacy\), AI agents and agentic workflows, Enable AI Experiences]
+breadcrumb: [AI Agent Studio settings, Configure AI Agent Studio, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
 # Select the LLM for AI agents and agentic workflows
 
-Choose the large language model \(LLM\) service provider for AI agents in AI Agent Studio.
+Choose the large language model \(LLM\) service provider for agentic AI in AI Admin Hub.
 
 ## Before you begin
 
@@ -21,48 +21,46 @@ Role required: sn\_aia.admin
 
 ## About this task
 
-LLMs are part of the foundation of agentic AI. Different LLMs can provide slightly different performance and responses. You can select which LLM to use at a global level for agentic AI from the AI Agent Studio to help adjust the response quality to best fit your agentic workflows.
+LLMs are part of the foundation of agentic AI. Different LLMs can provide slightly different performance and responses, so changing the default provider can adjust the response quality of your agentic workflows.
 
-**Note:** If you already have agents built and you change the global LLM, then you must test the agents after making the change. You can test the models in the skill kit without changing the LLM provider for all generative AI skills. Outside of the Skill kit, skills use whichever provider is set as default for the AI Agent Skills group.
+**Note:**
+
+You can change the LLM provider for AI agents without changing the LLM provider for all generative AI skills. Outside of AI Skill Kit, skills attached to AI agents use whichever provider is set as default for the AI agents skill group.
 
 Depending on your region, you may have to consent to using a different service provider.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Settings**.
+1.  Navigate to **All** &gt; **AI Admin Hub**.
 
-2.  Navigate to the **Model provider** tab.
+2.  Select the **Settings** tab.
 
-3.  Select **Configure** to be redirected to AI Admin Hub.
+3.  Under **Manage AI models**, select **Manage model providers**.
 
-4.  In the **Choose a default model provider** field, select from the following choices.
+4.  Select **Edit model provider**.
 
-    -   Now LLM Service
-    -   AWS Claude
-    -   Azure OpenAI
-    -   Google Gemini
-    The new generative AI Config property records **sys\_generative\_ai\_config** and **sys\_generative\_ai\_prompt\_config** have been introduced for the Azure OpenAI: gpt 5.4 model provider. Both the properties share a **definition** field that references the same **sys\_one\_extend\_capability\_definition** record, which identifies the LLM provider.
+    \[Omitted image "edit-model-provider.png"\] Alt text: Manage model provider tab in AI Admin Hub with the edit model provider button highlighted
 
-    **Note:** The new prompt config records are set to **true** by default.
+5.  In the **Select edit scope** section, select **Customize**, and then select **Edit provider for skill groups**.
 
-5.  To use a different model provider:
+6.  In the **Select skill groups** field, select **AI Agents**.
 
-    1.  Navigate to the **sys\_generative\_ai\_prompt** table.
+7.  In the **Choose a default model provider** field, select a provider.
 
-    2.  Filter and group by the relevant skill definition.
+    \[Omitted image "select-llm-aia.png"\] Alt text: AI Admin Hub with the AI agents skill group model provider set
 
-    3.  Locate the record for the appropriate skill and provider.
+    Check the **Impact overview** to see which, if any, of your installed AI agents won't be affected by the model provider change.
 
-    4.  Set the preferred record as default.
-
-6.  Review the impacted AI agents.
-
-    Certain AI agents may require specific model providers. Select the AI agents tab in the **Impact overview** section to see which AI agents are affected by any changes to the model provider.
-
-7.  Select **Save**.
+8.  Select **Save**.
 
 
 ## Result
 
-Your chosen LLM is used globally for all AI agents and agentic workflows.
+Your chosen LLM is used as the default for all AI agents and agentic workflows.
+
+## What to do next
+
+Manually test the execution of your agentic AI asset to verify that it behaves as expected. See [Manually test an agentic AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/test-ai-asset-new.md) for instructions for testing your asset in AI Agent Studio.
+
+Also, consider evaluating your asset with its test scenarios to discover trends and opportunities for optimization with the new provider selected. See [Evaluate an agentic AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/launch-aia-eval.md) for instructions for evaluation.
 

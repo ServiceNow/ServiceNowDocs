@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Scenario Planning for PPM, Portfolio Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure the scenario planning type and scope
@@ -34,15 +36,15 @@ The option to use Investment Funding for funding your portfolios is available on
 
 3.  Configure the planning type and scope.
 
-<table id="choicetable_zkm_1vk_knb"><thead><tr><th align="left" id="d103488e96">
+<table id="choicetable_zkm_1vk_knb"><thead><tr><th align="left" id="d105232e98">
 
 Planning type
 
-</th><th align="left" id="d103488e99">
+</th><th align="left" id="d105232e101">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d103488e105">
+</th></tr></thead><tbody><tr><td id="d105232e107">
 
 **If you want to plan for a single fiscal year and single portfolio**
 
@@ -52,7 +54,7 @@ Steps
 2.  Select **Single Selected Portfolio** from the Planning Scope list.
 
 
-</td></tr><tr><td id="d103488e129">
+</td></tr><tr><td id="d105232e131">
 
 **If you want to plan for a single fiscal year and all portfolios**
 
@@ -62,7 +64,7 @@ Steps
 2.  Select **All Portfolios** from the Planning Scope list.
 
 
-</td></tr><tr><td id="d103488e153">
+</td></tr><tr><td id="d105232e155">
 
 **If you want to plan for multiple years and single portfolio**
 
@@ -74,7 +76,7 @@ Steps
 
 When you select a planning window, all the demands and projects falling within the selected duration appear on the Portfolio Planning Workbench.
 
-</td></tr><tr><td id="d103488e185">
+</td></tr><tr><td id="d105232e187">
 
 **If you want to plan for multiple years and all portfolios**
 

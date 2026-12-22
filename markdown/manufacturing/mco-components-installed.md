@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [installed components, roles installed, tables installed, plugins installed, business rules installed, Manufacturing Commercial Operations roles, Quality Issue Management roles]
 breadcrumb: [Reference, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed
@@ -370,7 +372,6 @@ Create, view, update, and cancel a non-conformance case. Create a correction act
 -   sn\_customerservice.requester knowledge
 -   sn\_customerservice.customer\_data\_viewer
 -   sn\_prm.external\_partner\_associate
--   sn\_mfg\_ai\_agents.submitter\_ai\_playbooks
 -   sn\_rm\_core.copq\_exp\_line\_creator
 
 </td></tr></tbody>

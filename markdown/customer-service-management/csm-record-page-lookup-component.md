@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Components, Record pages and page templates, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Lookup component
@@ -27,7 +29,7 @@ The lookup component is available on the following interaction record pages:
 For more information about the component usage and configuration, see the following topics:
 
 -   [Lookup](https://horizon.servicenow.com/workspace/components/record-lookup?release=brazil)
--   Lookup component setup
+-   [Lookup component setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/lookup-component-uib-setup.md)
 
 ## Using the lookup component
 

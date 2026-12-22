@@ -1,5 +1,5 @@
 ---
-title: Workflow of a processing activity
+title: Life cycle of a processing activity
 description: A processing activity workflow helps the privacy analysts to manage the life cycle of a processing activity.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/privacy-workspace/stages-pa.html
@@ -8,17 +8,38 @@ product: Privacy Workspace
 classification: privacy-workspace
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Uses of a processing activity, Reference, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Workflow of a processing activity
+# Life cycle of a processing activity
 
 A processing activity workflow helps the privacy analysts to manage the life cycle of a processing activity.
 
-The following section explains the different stages of the processing activity workflow.
+The following sections explain the states of a processing activity and the transition rules between them.
 
 **Note:** Privacy analysts who do not own the processing activity can only view the processing activity. They cannot edit it.
+
+## State transitions
+
+A processing activity transitions to the next state only when it meets the requirements for the new state. The conditions are:
+
+-   **From New to Discover**
+    -   A value in the **Name** field
+    -   An active entity in the **Entity** field
+    -   An entity that no other processing activity uses
+-   **From Discover to Review**
+    -   A user in the **Privacy analyst** field
+    -   At least one information object
+-   **From Review to Monitor**
+    -   At least one active control
+    -   No open privacy assessments
+-   **From Discover, Review or Monitor to Retire**
+
+    Justification in the **Work notes** field to retire the processing activity.
+
 
 ## New
 
@@ -27,7 +48,9 @@ This is a state to confirm if the business application, business process, vendor
 -   **Name**
 -   **Justification**
 -   **Privacy analyst**
--   **Entity**: Only when this field is filled, and the processing activity form is saved. After saving the form, the privacy manager or a privacy analyst can move the processing activity the **Discover** state.
+-   **Entity**: Only when this field is filled, and the processing activity form is saved.
+
+After saving the form, the privacy manager or a privacy analyst can move the processing activity to the **Discover** state.
 
 ## Discover
 
@@ -41,8 +64,6 @@ In this state, the privacy manager or the privacy analyst, who owns the processi
 
 -   Review the controls applied based on the privacy assessment responses.
 -   Add or remove additional controls as necessary.
-
-The processing activity then moves to the **Review** state.
 
 ## Review
 
@@ -64,7 +85,7 @@ This is a state to track the processing activity for continuous monitoring​. T
 
 ## Retire
 
-This is a state to retire the processing activity when the respective business application or business process is no longer used in the organization. When moved to this state, all the controls associated with the processing activity are retired. The privacy team cannot make any updates to a processing activity in the retired state. When an entity gets inactivated, the related processing activity is also automatically moved to the Retired state.
+This is a state to retire the processing activity when the respective business application or business process is no longer used in the organization. When moved to this state, all the controls associated with the processing activity are retired. The privacy team cannot make any updates to a processing activity in the retired state. When an entity gets inactivated, the related processing activity is also automatically moved to the Retired state. A processing activity can be retired only from the Discover, Review or Monitor states. To work on a retired processing activity again, move it back to Discover.
 
 **Parent Topic:**[Uses of a processing activity in Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/states-of-pa.md)
 

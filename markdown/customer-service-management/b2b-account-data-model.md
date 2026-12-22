@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/b2b-account-data-model.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
 breadcrumb: [Customer Data Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # B2B - Account data model
@@ -48,7 +50,7 @@ customer\_account
 
 </td><td>
 
-B2B customer or partner organization. Extends `core_company`. One table stores both customer and partner accounts, distinguished by the **Account type** field.
+B2B customer or partner organization. Extends `core_company`. One table stores both customer and partner accounts, distinguished by the **Customer** and **Partner** fields. An account can be both.
 
 </td></tr><tr><td>
 
@@ -68,7 +70,7 @@ Account relationship
 
 </td><td>
 
- 
+account\_relationship
 
 </td><td>
 
@@ -80,7 +82,7 @@ Account relationship type
 
 </td><td>
 
- 
+sn\_customerservice\_account\_relationship\_type
 
 </td><td>
 
@@ -96,7 +98,7 @@ sn\_customerservice\_contact\_relationship
 
 </td><td>
 
-Bi-directional link between two contacts, such as co-signers, authorized representatives, or buying-group members.
+Link between an account and a contact. Relates a contact to an additional account and records the contact’s responsibility and related-party type.
 
 </td></tr><tr><td>
 
@@ -114,6 +116,8 @@ Internal employee assigned to an account in a named role. Roles use responsibili
 </table>**Related topics**  
 
 
+[B2B account tables and plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/b2b-account-tables-and-plugins.md)
+
 [Configure accounts and contacts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configure-csm-accounts-contacts.md)
 
 [Create customer relationships](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/c_CustomerServiceRelationships.md)
@@ -124,5 +128,5 @@ Internal employee assigned to an account in a named role. Roles use responsibili
 
 [Contact relationships](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/c_ContactRelationships.md)
 
-[Creating an account team member](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configure-csm-account-teams.md)
+[Configure account teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configure-csm-account-teams.md)
 

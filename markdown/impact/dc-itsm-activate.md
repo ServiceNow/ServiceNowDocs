@@ -24,7 +24,7 @@ Role required: admin, pa\_admin, or pa\_data\_collector
 
 ## Procedure
 
-1.  Navigate to **Performance/PlatformAnalytics** &gt; **Data Collector** &gt; **Jobs**, and then open **Impact VM – IT Service Management - Monthly Data Collection**.
+1.  Navigate to **Performance/PlatformAnalytics** &gt; **Data Collector** &gt; **Jobs**, and then open **Impact VM - ITSM - Monthly Data Collection**.
 
 2.  Select **Active**, and then update the record.
 
@@ -42,7 +42,7 @@ Role required: admin, pa\_admin, or pa\_data\_collector
     -   Refer to data collection guide to build the appropriate metric using a ServiceNow report.
 6.  To run historical jobs, do the following:
 
-    1.  Navigate to **Performance/Platform Analytics &gt; Data Collector&gt; Jobs**, and then open **Impact VM – IT Service Management – Historical Data Collection**.
+    1.  Navigate to **Performance/Platform Analytics &gt; Data Collector&gt; Jobs**, and then open **Impact VM - ITSM - Historical Data Collection**.
 
         **Important:** Do not select Active as Historical Data collection within Performance/Platform Analytics runs on an on-demand basis.
 

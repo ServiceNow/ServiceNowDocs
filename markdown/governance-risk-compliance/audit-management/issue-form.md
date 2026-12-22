@@ -7,9 +7,11 @@ release: brazil
 product: Audit Management
 classification: audit-management
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 7
 breadcrumb: [Manually create issues, Audit issues and remediation, Audit Management overview, Audit Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Issue form

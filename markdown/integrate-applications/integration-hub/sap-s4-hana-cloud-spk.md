@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-SAP S4 HANA Public Cloud spoke v 1.3.0 is the latest version. For version history of the spoke, see [SAP S4 HANA Cloud Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-s4-hana-cloud.html).
+SAP S4 HANA Public Cloud spoke v 1.3.2 is the latest version. For version history of the spoke, see [SAP S4 HANA Cloud Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-s4-hana-cloud.html).
 
 ## Supported versions
 

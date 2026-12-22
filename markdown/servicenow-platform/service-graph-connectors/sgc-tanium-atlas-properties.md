@@ -67,7 +67,7 @@ sn\_tanium\_atlas.buffer\_days\_from\_last\_scan\_for\_hardware
 
 </td><td>
 
-This specifies the number of days to consider a software as still active after the last scan of harware on which it is installed-   Type: integer
+The number of days to consider a software as active after the last scan of the hardware on which it is installed.-   Type: integer
 -   Default value: `0`
 -   Location: System Property \[sys\_properties\] table
 
@@ -77,7 +77,7 @@ sn\_tanium\_atlas.exclude\_serial\_number\_for\_certain\_os
 
 </td><td>
 
-Exclude the serial number population on the CI for aix and solaris OS platforms-   Type: string
+Exclude populating the serial number on the CI for AIX and Solaris OS platforms.-   Type: string
 -   Default value: `true`
 -   Location: System Property \[sys\_properties\] table
 

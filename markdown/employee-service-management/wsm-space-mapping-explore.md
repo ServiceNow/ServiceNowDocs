@@ -1,6 +1,6 @@
 ---
 title: Exploring Workplace Space Mapping
-description: Workplace Space Mapping provides interactive locations and wayfinding solutions in your workplace with Indoor Mapping and Mappedin. Indoor Mapping provides inbuilt indoor maps for Workplace Space Mapping. Mappedin is a third-party map provider.
+description: Workplace Space Mapping provides interactive locations and wayfinding solutions in your workplace with Indoor Mapping. Indoor Mapping provides inbuilt indoor maps for Workplace Space Mapping.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/employee-service-management/wsm-space-mapping-explore.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Workplace Space Mapping, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Workplace Space Mapping
 
-Workplace Space Mapping provides interactive locations and wayfinding solutions in your workplace with Indoor Mapping and Mappedin. Indoor Mapping provides inbuilt indoor maps for Workplace Space Mapping. Mappedin is a third-party map provider.
+Workplace Space Mapping provides interactive locations and wayfinding solutions in your workplace with Indoor Mapping. Indoor Mapping provides inbuilt indoor maps for Workplace Space Mapping.
 
 ## Synchronize Workplace Indoor Mapping with Workplace Service Delivery
 
@@ -21,8 +23,4 @@ Workplace Space Mapping provides interactive locations and wayfinding solutions 
     **Note:** Install both Indoor Mapping and the dependent plugin Workplace Indoor Mapping.
 
 -   To synchronize Indoor Mapping map data and map objects \(campus, buildings, floors, place, and place types\) that you created in Indoor Mapping Map Studio with Workplace Service Delivery, see [Synchronize Indoor Mapping with Workplace Service Delivery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/synchronize-ind-mapping-wsd.md).
-
-## Using External IDs
-
-Use external IDs to resolve spaces that do not match the locations in Workplace Service Delivery from Indoor Mapping or Mappedin maps after importing or synchronizing a building.
 

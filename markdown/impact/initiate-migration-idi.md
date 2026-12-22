@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Register and connect to the data provider, Configuring Impact, Impact]
+breadcrumb: [Register and connect to the data provider, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Initiate data migration from IDI

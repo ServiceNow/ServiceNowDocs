@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 11
 breadcrumb: [GitHub, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard GitHub to DevOps Change Velocity — Workspace
@@ -102,15 +104,15 @@ Only enter a different hostname if you run a self-hosted GitHub Enterprise Serve
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard GitHub.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d244170e256">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d363972e258">
 
 Option
 
-</th><th align="left" id="d244170e259">
+</th><th align="left" id="d363972e261">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d244170e265">
+</th></tr></thead><tbody><tr><td id="d363972e267">
 
 **Homepage**
 
@@ -120,7 +122,7 @@ Steps
 2.  From the Connect to a tool modal, select the tool from the appropriate category \(Orchestration, Code, Plan, or Software quality\). For example, if you want to connect to GitHub as coding tool, you'd select the **Coding tools** category.
 
 
-</td></tr><tr><td id="d244170e292">
+</td></tr><tr><td id="d363972e294">
 
 **Applications module**
 
@@ -132,7 +134,7 @@ Steps
 4.  From the Connect to a tool modal, select the tool from the appropriate category. For example, if you want to connect to GitHub as coding tool, select GitHub under the **Code** category.
 
 
-</td></tr><tr><td id="d244170e347">
+</td></tr><tr><td id="d363972e349">
 
 **Tools module**
 

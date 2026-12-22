@@ -1,5 +1,5 @@
 ---
-title: Add OT users with ServiceNow Otto for Setup
+title: Add OT users with Setup Agent
 description: Add Operational Technology \(OT\) users to your system, edit existing users, and assign multiple users to a group.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/operational-technology/add-users-sn-otto-setup-ot.html
@@ -8,9 +8,11 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Operational Technology Setup, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Add OT users with ServiceNow Otto for Setup
+# Add OT users with Setup Agent
 
 Add Operational Technology \(OT\) users to your system, edit existing users, and assign multiple users to a group.
 
@@ -57,7 +59,7 @@ Role required: admin
 
 ## What to do next
 
-[Add an OT group with ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/add-users-assignment-group-sn-otto-setup-ot.md)
+[Add an OT group with Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/add-users-assignment-group-sn-otto-setup-ot.md)
 
 **Parent Topic:**[Use Operational Technology Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/use-ot-setup.md)
 

@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [McAfee ePO, file analysis, security incident response]
 breadcrumb: [McAfee ePO integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using McAfee ePO integration in Analyst Workspace
@@ -57,7 +62,7 @@ The McAfee ePO integration enables analysts to use the following McAfee ePO capa
 
     Similarly, you can try using the other McAfee ePO capability for you security incidents on the SIR Analyst Workspace.
 
-9.  You can use the McAfee ePO capabilities on the **Endpoint Detection and Reponse \(EDR\)** related list for analysis.
+9.  You can use the McAfee ePO capabilities on the **Endpoint Detection and Response \(EDR\)** related list for analysis.
 
 10. Browse and select a profile from the list of available profiles.
 

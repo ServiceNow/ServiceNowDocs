@@ -1,5 +1,5 @@
 ---
-title: Enforce security scope license and permit playbook \[New in Security Center 1.5 and updated in 2.0\]
+title: Enforce security scope license and permit playbook
 description: Use this property to determine if only the access control lists \(ACLs\) within the License and Permit plugin will be used in determining access to the scope, or if ACLs from all scopes will be considered.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-security-scope-license-and-permit-playbook.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Enforce security scope license and permit playbook \[New in Security Center 1.5 and updated in 2.0\]
+# Enforce security scope license and permit playbook
 
 Use this property to determine if only the access control lists \(ACLs\) within the License and Permit plugin will be used in determining access to the scope, or if ACLs from all scopes will be considered.
 
@@ -101,7 +101,7 @@ References
 </td><td>
 
 -   [Using License and Permit Administration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-using-lp-playbooks.md)
--   [Application scope](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_ApplicationScope.md)
+-   
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Access control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-access-control.md)

@@ -10,6 +10,9 @@ reading_time_minutes: 2
 keywords: [success blueprint, success objectives, success outcomes, success initiatives, blueprint template, customer success manager, engagement, value realization]
 audience: user
 breadcrumb: [Customer success, Explore, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+category: Customer success management
 ---
 
 # Success blueprint

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using Voice with Workforce Optimization for Customer Service, Using Channel Management, Channel Management, Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Analyze transcripts and sentiments for the Amazon Connect phone channel
@@ -30,15 +32,15 @@ When an agent interacts with an external caller, the call gets recorded and tran
 
 2.  Select an interaction record to analyze transcripts and sentiments.
 
-<table id="choicetable_icf_qv5_1nb"><thead><tr><th align="left" id="d140824e90">
+<table id="choicetable_icf_qv5_1nb"><thead><tr><th align="left" id="d144978e92">
 
 To analyze call transcripts and sentiments
 
-</th><th align="left" id="d140824e93">
+</th><th align="left" id="d144978e95">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d140824e99">
+</th></tr></thead><tbody><tr><td id="d144978e101">
 
 **From Channels**
 
@@ -51,7 +53,7 @@ Do this
 3.  Select an interaction record.
 
 
-</td></tr><tr><td id="d140824e132">
+</td></tr><tr><td id="d144978e134">
 
 **From Teams**
 
@@ -64,7 +66,7 @@ Do this
 5.  Select an interaction record.
 
 
-</td></tr><tr><td id="d140824e165">
+</td></tr><tr><td id="d144978e167">
 
 **From Coaching**
 
@@ -77,7 +79,7 @@ Do this
 3.  Select an assessment.
 
 
-</td></tr><tr><td id="d140824e198">
+</td></tr><tr><td id="d144978e200">
 
 **From Lists**
 

@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [Contract analysis, Create use case, Contract analysis use case, Now Assist use cases, Now Assist in contract management pro, ServiceNow Otto for contract management pro, AI for contract management pro]
 breadcrumb: [Configure contract analysis, Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create use cases for contract analysis
@@ -204,6 +206,8 @@ The use case for Contract analysis skill is created.
 
 **Related topics**  
 
+
+[Activate the Contract Analysis skill]()
 
 [Map a field group to a clause]()
 

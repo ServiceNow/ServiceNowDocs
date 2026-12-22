@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up campaign, Acknowledge policy, Manage, Classic UI, Use, Policy and Compliance Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an audience
@@ -32,7 +34,7 @@ Role required: sn\_compliance\_admin or sn\_compliance\_manager
 
 5.  Use the three tabs to identify members for this audience.
 
-<table id="choicetable_iyr_syf_mjb"><tbody><tr><td id="d100584e103">
+<table id="choicetable_iyr_syf_mjb"><tbody><tr><td id="d101382e105">
 
 **Users**
 
@@ -40,7 +42,7 @@ Role required: sn\_compliance\_admin or sn\_compliance\_manager
 
 Click **Edit** and add one or more individual users to the audience.
 
-</td></tr><tr><td id="d100584e115">
+</td></tr><tr><td id="d101382e117">
 
 **Groups**
 
@@ -48,7 +50,7 @@ Click **Edit** and add one or more individual users to the audience.
 
 Click **Edit** and add one or more predefined groups of users to the audience.
 
-</td></tr><tr><td id="d100584e127">
+</td></tr><tr><td id="d101382e129">
 
 **User Filters**
 

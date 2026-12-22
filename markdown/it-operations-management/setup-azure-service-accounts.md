@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Set up a cloud service account, Access to cloud environments for ITOM products, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up Azure service accounts
@@ -39,7 +41,7 @@ A service account is a secure record on your instance that stores the credential
 
 ## Procedure
 
-1.  In the navigation filter, enter `cmdb_ci_cloud_service_account.list`.
+1.  Select **All** and then enter `cmdb_ci_cloud_service_account.list` in the filter.
 
 2.  Select **New**.
 

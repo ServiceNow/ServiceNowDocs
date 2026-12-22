@@ -109,5 +109,5 @@ If you get en error that the file size is beyond 10 MB, you can increase the fil
 
 Create an AI agent. For more information, see [Creating AI agents and adding desktop action tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-ai-agents-ad.md).
 
-Enable AI agents to perform desktop actions by adding desktop actions as tools. For more information, see .
+Enable AI agents to perform desktop actions by adding desktop actions as tools. For more information, see [Add a desktop action tool to an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-desktop-action-new.md).
 

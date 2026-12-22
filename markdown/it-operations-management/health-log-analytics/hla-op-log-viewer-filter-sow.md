@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [filter search results, Log Viewer filters, field filters, column filters, filter operators, exclude filters, negative filters, remove filters, Selected fields, Available fields, filter values, field value filters]
 breadcrumb: [Review alert-related logs on the Log Viewer, Analyzing and resolving alerts, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Filter search results on the Log Viewer in Health Log Analytics
@@ -37,7 +39,7 @@ This feature is supported in the Health Log Analytics application, Version 20.0.
 
 3.  Filter the search results in one of the following ways.
 
-<table id="choicetable_ymv_1jg_ftb"><tbody><tr><td id="d427159e184">
+<table id="choicetable_ymv_1jg_ftb"><tbody><tr><td id="d438717e186">
 
 **Add filters using the fields list**
 
@@ -64,7 +66,7 @@ For example, to set the filter **\[Level\]\[is\]\[critical\]**, select **Add** f
 
 For example, to set the filter **\[Level\]\[is not\]\[critical\]**, select **Exclude** for the value "critical" in the Level field.
 
-</td></tr><tr><td id="d427159e258">
+</td></tr><tr><td id="d438717e260">
 
 **Add filters from the __Log Viewer__ table**
 

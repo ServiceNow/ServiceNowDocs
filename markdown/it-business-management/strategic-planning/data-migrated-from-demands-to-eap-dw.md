@@ -7,9 +7,11 @@ release: brazil
 product: Strategic Planning
 classification: strategic-planning
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
 breadcrumb: [Data migrated from demands to created entities, Reference, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Data migrated from demands to Enterprise Agile Planning \(EAP\) entities
@@ -93,6 +95,14 @@ Goal/target relationships
 </td><td>
 
 Goal/target relationships of the demand.
+
+</td></tr><tr><td>
+
+Conversion link
+
+</td><td>
+
+The demand records the entity it was converted to, in the **Converted to** field. The entity records the demand it was created from, in the **Converted from** field.
 
 </td></tr></tbody>
 </table>

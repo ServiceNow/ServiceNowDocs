@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-22"
 reading_time_minutes: 3
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Microsoft Security Response Center Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Security Response Center spoke v1.3.0 is the latest version. For version history of the spoke, see [Microsoft Security Response Center Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-src.html).
+Microsoft Security Response Center spoke v1.3.1 is the latest version. For version history of the spoke, see [Microsoft Security Response Center Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-src.html).
 
 ## Supported versions
 

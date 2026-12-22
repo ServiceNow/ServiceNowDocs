@@ -1,6 +1,6 @@
 ---
 title: Appointment Calendar component setup
-description: The Appointment Calendar component enables you to visualize time-related events in various calendar views.Configure the Appointment Calendar time and date formats with these properties.Select event handlers to configure the events provided with the Appointment Calendar component. Event handlers work with data resources to link the Appointment Calendar actions to the data you want to display to your users.
+description: The component enables you to visualize time-related events in various calendar views.Configure the time and date formats with these properties.Select event handlers to configure the events provided with the component. Event handlers work with data resources to link the actions to the data you want to display to your users.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/appointment-calendar-component-uib-setup.html
 release: brazil
@@ -8,47 +8,44 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 11
+reading_time_minutes: 9
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Appointment Calendar component setup
 
-The Appointment Calendar component enables you to visualize time-related events in various calendar views.
+The  component enables you to visualize time-related events in various calendar views.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Appointment Calendar that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "appointment-calendar-content-tree.png"\] Alt text: Appointment Calendar content tree.
+    \[Omitted image "image.appointment-calendar-content-tree"\] Alt text: content tree.
 
-2.  Select the Appointment Calendar component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component on the page.
     -   Select the Appointment Calendar label that you created for your component in the content tree.
-    The properties appear in the Config tab in the setup panel on the right.\[Omitted image "appointment-calendar-props.png"\] Alt text: Shows the configuration properties for the Appointment Calendar component
+    The properties appear in the Config tab in the setup panel on the right.\[Omitted image "image.appointment-calendar-props"\] Alt text: Shows the configuration properties for the component
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## Appointment Calendar component properties
 
-Configure the Appointment Calendar time and date formats with these properties.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the  time and date formats with these properties.
 
 <table id="table_bb3_rfz_bfc"><thead><tr><th>
 
@@ -596,15 +593,13 @@ Default: **false**
 </td></tr></tbody>
 </table>## Appointment Calendar component events
 
-Select event handlers to configure the events provided with the Appointment Calendar component. Event handlers work with data resources to link the Appointment Calendar actions to the data you want to display to your users.
+Select event handlers to configure the events provided with the  component. Event handlers work with data resources to link the  actions to the data you want to display to your users.
 
-The Events tab shows the events used by the Appointment Calendar component. Events with presets are marked with the **Preset** badge. To show events that don’t have preset configurations, select **+ Add event mapping**. If the component has only one event and that event doesn’t have a preset, the event is displayed and is ready for configuration.\[Omitted image "appointment-calendar-events.png"\] Alt text: Shows the events for the Appointment Calendar component
+The Events tab shows the events used by the  component. Events with presets are marked with the **Preset** badge. To show events that don’t have preset configurations, select **+ Add event mapping**. If the component has only one event and that event doesn’t have a preset, the event is displayed and is ready for configuration.\[Omitted image "image.appointment-calendar-events"\] Alt text: Shows the events for the component
 
 ### Event handlers
 
-Event handlers work with data resources to link the Appointment Calendar actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instruction on how to add and delete event handlers with presets and how to disable an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md) and [Disable preset event mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/disable-preset-event-mappings.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 

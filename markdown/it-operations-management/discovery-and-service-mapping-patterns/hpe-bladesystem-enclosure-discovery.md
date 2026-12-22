@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # HPE BladeSystem Enclosure Discovery
@@ -44,7 +46,7 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 
 -   **Populate only the serial number in the Serial Number field**
 
-    Starting with version 1.35.1 of Discovery and Service Mapping Patterns, you can populate the **Serial Number** field with only the serial number value, without the UUID suffix, by setting the **sn\_itom\_pattern.clear\_hpe\_serial\_numbers** MID Server property to true. For more information, see [Populate only the serial number for HPE BladeSystem](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/set-hpe-bladesystem-sn-only.md).
+    Starting with version 1.35.2 of Discovery and Service Mapping Patterns, you can populate the **Serial Number** field with only the serial number value, without the UUID suffix, by setting the **sn\_itom\_pattern.clear\_hpe\_serial\_numbers** MID Server property to true. For more information, see [Populate only the serial number for HPE BladeSystem](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/set-hpe-bladesystem-sn-only.md).
 
 
 ## Highlights and supported versions
@@ -135,19 +137,22 @@ The implementation of HPE BladeSystem Enclosure CMDB model includes three new CI
 |HPE BladeSystem Enclosure \[cmdb\_ci\_hpe\_bladesystem\_enclosure\]|A CI class for representing the enclosure entity.|
 |HPE BladeSystem Blade \[cmdb\_ci\_hpe\_bladesystem\_blade\]|A CI class for representing the blade server entity.|
 
-## CI relationships
+## CI relationships and references
 
-Discovery creates these relationships to support HPE BladeSystem Enclosure discovery.
+Discovery creates these relationships and references to support HPE BladeSystem Enclosure discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |HPE BladeSystem Enclosure \[cmdb\_ci\_hpe\_bladesystem\_enclosure\]|Contains::Contained by|HPE BladeSystem Blade \[cmdb\_ci\_hpe\_bladesystem\_blade\]|
 |HPE BladeSystem Blade \[cmdb\_ci\_hpe\_bladesystem\_blade\]|Owns::Owned by|Network Adapter \[cmdb\_ci\_network\_adapter\]|
 |HPE BladeSystem Blade \[cmdb\_ci\_hpe\_bladesystem\_blade\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
-|IP Address \[cmdb\_ci\_ip\_address\]|references|Network Adapter \[cmdb\_ci\_network\_adapter\]|
-|Network Adapter \[cmdb\_ci\_network\_adapter\]|references|HPE BladeSystem Blade \[cmdb\_ci\_hpe\_bladesystem\_blade\]|
-|Serial Number \[cmdb\_serial\_number\]|references|HPE BladeSystem Enclosure \[cmdb\_ci\_hpe\_bladesystem\_enclosure\]|
-|Serial Number \[cmdb\_serial\_number\]|references|HPE BladeSystem Blade \[cmdb\_ci\_hpe\_bladesystem\_blade\]|
+
+|CI/Table|Field|Referenced CI|
+|--------|-----|-------------|
+|IP Address \[cmdb\_ci\_ip\_address\]|Nic \[nic\]|Network Adapter \[cmdb\_ci\_network\_adapter\]|
+|Network Adapter \[cmdb\_ci\_network\_adapter\]|Configuration Item \[cmdb\_ci\]|HPE BladeSystem Blade \[cmdb\_ci\_hpe\_bladesystem\_blade\]|
+|Serial Number \[cmdb\_serial\_number\]|Configuration Item \[cmdb\_ci\]|HPE BladeSystem Enclosure \[cmdb\_ci\_hpe\_bladesystem\_enclosure\]|
+|Serial Number \[cmdb\_serial\_number\]|Configuration Item \[cmdb\_ci\]|HPE BladeSystem Blade \[cmdb\_ci\_hpe\_bladesystem\_blade\]|
 
 -   **[Populate only the serial number for HPE BladeSystem](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/set-hpe-bladesystem-sn-only.md)**  
 You can exclude the universally unique identifier \(UUID\) from the **Serial number** field for discovered HPE BladeSystem Enclosure and HPE BladeSystem Blade configuration items \(CIs\).

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/managing-user-subscriptions-v2.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-13"
 reading_time_minutes: 2
 breadcrumb: [Subscription Management, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Managing per-user subscriptions in Subscription Management
@@ -49,4 +51,13 @@ Groups that you add to a product subscription are considered subscribed groups. 
 Roles that require a subscription are considered measured roles. Measured roles grant users access to an application and are categorized by the level of access they provide.
 
 When possible, simplify role administration by assigning measured roles to groups instead of assigning roles directly to individual users.
+
+-   **[Allocate subscriptions in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/allocate-subscriptions-v2.md)**  
+Give users entitlement to ServiceNow products by allocating subscriptions in Subscription Management.
+-   **[Remove a group from a product subscription in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/remove-group-from-subscription-v2.md)**  
+Fix an over-allocated subscription and free up entitlements by removing a group from a product subscription in Subscription Management.
+-   **[Maintain per-user subscription allocations in Subscription Management at renewal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/maintain-allocations-renewal.md)**  
+Ensure subscription allocations remain consistent throughout the renewal process.
+
+**Parent Topic:**[Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/subscription-management-landing-page-v2.md)
 

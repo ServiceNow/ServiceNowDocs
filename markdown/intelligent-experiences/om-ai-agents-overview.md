@@ -34,8 +34,6 @@ This AI agent helps customers change an order by requesting faster delivery, inc
 The Order capture AI agent helps you create orders from quote lines or uploaded files, and manage, investigate, and update existing orders. For example, you can apply discounts, change quantities, fix shipping addresses, remove lines, create cases, and undo changes.
 -   **[Order exception AI voice agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/om-ord-order-exception-voice-ai-voice-agent.md)**  
 This AI voice agent helps customers change an order after they place it. Customers can request faster delivery, a higher quantity, or a different shipping location, in any combination, for one order line. The agent creates one case for the requested changes and can connect the customer to a live agent.
--   **[Telco order fulfilment template creation AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/som-telco-order-fulfilment-template-creation-agent-ai-agent.md)**  
-This Sales Customer Relationship Management AI agent generates a task plan template using the provided specification and dependency JSON.
 
 **Parent Topic:**[Sales CRM AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/sales-crm-ai-agents-overview.md)
 

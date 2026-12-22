@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 147
 breadcrumb: [Basic system configuration, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Available system properties
@@ -290,6 +292,13 @@ Some properties are available on a system properties form, but some lesser-used 
     Enables \(**true**\) or disables \(**false**\) display of the **Update App** permission in Manage Developers.
 
     -   Type: true \| false
+    -   Default value: true
+    -   Location: System Property \[sys\_properties\] table
+-   **com.snc.documentviewer.attachment\_redaction.enabled**
+
+    Set to **false** to hide the Redact PDF button and menu item for plain attachments in Document Viewer. Document Management documents aren't affected.
+
+    -   Type: Boolean
     -   Default value: true
     -   Location: System Property \[sys\_properties\] table
 -   **com.snc.hr.core.impersonateCheck**
@@ -2654,6 +2663,13 @@ Some properties are available on a system properties form, but some lesser-used 
     -   Type: true \| false
     -   Default value: true
     -   Location: [Add the property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md) to the System Property \[sys\_properties\] table.
+-   **glide.rest.service.stats.row.level.acl.enabled**
+
+    When true, applies table read ACL on the grouped fields of the aggregate operation. Applies to the [Aggregate API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/c_AggregateAPI.md), [GlideAggregateRecord\_Query API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/GlideAggregateRecord_QueryAPI.md), and GlideAggregate\_Query API.
+
+    -   Type: true \| false
+    -   Default value: false for upgrade, true for new instances
+    -   Location: System Property \[sys\_properties\] table
 -   **glide.rollback.version**
 
     Controls whether rollback behavior is used \(**true**\) or not \(**false**\).
@@ -2764,7 +2780,7 @@ Some properties are available on a system properties form, but some lesser-used 
     -   Location: [Add the property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md) to the System Property \[sys\_properties\] table.
 -   **glide.script.use.sandbox**
 
-    Enables the "script sandbox" feature. The script sandbox is mainly used when executing client-generated scripts such as query conditions and GlideAjax expressions. For more information, see [Enable script sandbox \[Updated in Security Center 1.3\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/sc-client-generated-scripts-sandbox.md).
+    Enables the "script sandbox" feature. The script sandbox is mainly used when executing client-generated scripts such as query conditions and GlideAjax expressions. For more information, see [Enable script sandbox](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/sc-client-generated-scripts-sandbox.md).
 
     -   Type: true \| false
     -   Default: true
@@ -2819,7 +2835,7 @@ Some properties are available on a system properties form, but some lesser-used 
     -   Type: true \| false
     -   Default value: false
     -   Location: System Property \[sys\_properties\] table
-    -   Instance Security Hardening Settings: [CSRF strict validation \(instance security hardening\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/sc-csrf-strict-validation.md)
+    -   Instance Security Hardening Settings: CSRF strict validation \(instance security hardening\)
 -   **glide.security.diag\_txns\_acl**
 
     Controls who can view the stats.do, threads.do, and replication.do pages. If **true**, only administrators or users from a known IP address are allowed to view the pages. If **false**, all users have access to the pages.
@@ -3030,7 +3046,7 @@ Some properties are available on a system properties form, but some lesser-used 
     -   Location: [Add a system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md) to the System Property \[sys\_properties\] table.
 -   **glide.stax.allow\_entity\_resolution**
 
-    Determines whether XML entities can be expanded during parsing by the streaming parser. For more information, see [Disable Entity Expansion within the XMLDocument2 Streaming Parser](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/sc-disable-entity-expansion.md).
+    Determines whether XML entities can be expanded during parsing by the streaming parser. For more information, see [Disable entity expansion within the XMLDocument2 streaming parser](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/sc-disable-entity-expansion.md).
 
     -   Type: true \| false
     -   Default: false
@@ -3109,6 +3125,13 @@ Some properties are available on a system properties form, but some lesser-used 
     -   Valid values:
         -   DB\_LISTENER: Enables a database listener that monitors update set commits on source code tables and invalidates RCA records at the time of the commits so that cross-scope access is based on the latest source code updates.
         -   SCRIPT\_ENGINE: If an update set contains a script with changes, the script engine doesn't invalidate associated RCA records.
+    -   Location: [Add the property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md) to the System Property \[sys\_properties\] table.
+-   **glide.sys.language**
+
+    Default language for the system. Use two-character values such as en \(English US\) or fr \(French\). Sets the language for both the login page and all users without a user role.
+
+    -   Type: string
+    -   Default Value: en
     -   Location: [Add the property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md) to the System Property \[sys\_properties\] table.
 -   **glide.sys.time\_format**
 

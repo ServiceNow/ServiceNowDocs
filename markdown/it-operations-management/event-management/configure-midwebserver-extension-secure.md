@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure the MID Web Server extension, MID Web Server, Event Management setup, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure a secure MID Web Server extension
@@ -36,15 +38,15 @@ Role required: agent\_client\_collector\_admin
 
     The MID Web Server unified keystore is the most efficient option. To enable backward compatibility and store keypairs in an additional keystore, use the Web server keystore. The Web server keystore allows you to use the MID unified keystore as well.
 
-<table id="choicetable_ezm_tvg_dsb"><thead><tr><th align="left" id="d84489e159">
+<table id="choicetable_ezm_tvg_dsb"><thead><tr><th align="left" id="d86138e161">
 
 Option
 
-</th><th align="left" id="d84489e162">
+</th><th align="left" id="d86138e164">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d84489e168">
+</th></tr></thead><tbody><tr><td id="d86138e170">
 
 **MID unified keystore**
 
@@ -57,7 +59,7 @@ For more information, see the **Install custom certificates in the MID Server un
 
 **Important:** Leaving the **Keystore Certificate Alias** field empty causes connecting clients to skip certificate verification. Instead, the MID Server uses its own self-signed certificate.
 
-</td></tr><tr><td id="d84489e211">
+</td></tr><tr><td id="d86138e213">
 
 **Web server keystore**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Investigate boot time issues
@@ -18,7 +20,7 @@ Identify the root cause of boot time issues and get resolutions such as remedial
 
 ## Before you begin
 
-Role required: `sn_dex.user` `sn_dex.service_desk_user`
+Role required: `sn_dex.user`
 
 ServiceNow Otto for DEX must be enabled to access AI-generated boot time diagnostics.
 
@@ -34,7 +36,9 @@ You can view boot time metrics in two locations: the **Insights** page and the *
 
 **Tip:** To view boot time on the **Insights** page, go to **Digital Employee Experience** &gt; **Insights** and select **System Time**. Review the **Boot time** and **Last boot timestamp** columns.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
+**Note:** To activate a skill, see .
 
 ## Procedure
 

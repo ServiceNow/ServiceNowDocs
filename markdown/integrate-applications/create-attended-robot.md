@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Robots, Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an attended robot in RPA Hub
@@ -34,15 +36,15 @@ An attended robot is mapped to only one user.
 
 2.  Create a robot by doing one of the following actions.
 
-<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d349383e111">
+<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d348936e113">
 
 Option
 
-</th><th align="left" id="d349383e114">
+</th><th align="left" id="d348936e116">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d349383e120">
+</th></tr></thead><tbody><tr><td id="d348936e122">
 
 **From the list icon**
 
@@ -53,7 +55,7 @@ Action
 3.  Select **New**.
 
 
-</td></tr><tr><td id="d349383e159">
+</td></tr><tr><td id="d348936e161">
 
 **From the plus icon**
 

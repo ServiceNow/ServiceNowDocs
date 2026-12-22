@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Collaborate with Docs, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Use templates with demand Doc pages
@@ -34,15 +36,15 @@ Role required: it\_demand\_user, it\_demand\_manager, or demand\_approver
 
 6.  Determine whether you want to apply a template to the doc or save the doc as a template.
 
-<table id="choicetable_yrn_2mf_zjc"><thead><tr><th align="left" id="d77943e116">
+<table id="choicetable_yrn_2mf_zjc"><thead><tr><th align="left" id="d78888e118">
 
 Goal
 
-</th><th align="left" id="d77943e119">
+</th><th align="left" id="d78888e121">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d77943e125">
+</th></tr></thead><tbody><tr><td id="d78888e127">
 
 **Apply a template**
 
@@ -52,7 +54,7 @@ Actions
 2.  Select **Use** in the card for the template that you want to use.
 
 
-</td></tr><tr><td id="d77943e149">
+</td></tr><tr><td id="d78888e151">
 
 **Save the doc as a template**
 

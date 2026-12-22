@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [Now Assist, ServiceNow Otto, generative AI]
-breadcrumb: [Configure AI capabilities for LSD, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+breadcrumb: [Activate LSD AI skills, Configure AI capabilities, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Customize a summarization skill in ServiceNow Otto for Legal Service Delivery \(LSD\)
@@ -154,22 +156,17 @@ Description of the base input field value.
 
 11. Define who can access the skilland the data.
 
-    1.  Select **Define access** to determine who can access the skill.
+    1.  Expand the **User access - Access Control List \(ACL\)** section.
 
-        By selecting specific roles, you're controlling who can use it. The roles you choose will also be available in the next step **Select display**.
+    2.  Select the Edit icon \(\[Omitted image "lsd-na-skill-define-access.png"\] Alt text: Edit icon\)
 
-        Default and Custom Roles:
+    3.  Configure roles who can access the skill.
 
-        -   If custom roles were added before the upgrade, they’ll be updated automatically by a script.
-        -   If new roles are created after the upgrade, you’ll need to manually add them in both the **Define Access** and **Select Display**.
-
-            **Note:** In the **Select Display** step, you can only choose roles that were added in the **Define Access** step. If you add a role in **Define Access**, you still need to manually select it in **Select Display** to make it active.
-
-    2.  In the **Role restrictions to skill** section, grant data access to additional roles.
+        -   Select `Any authenticated user` to grants access to any user authenticated on the instance, regardless of role.
+        -   Select `Select roles` and add roles that will access the skill.
+    4.  Expand the **Role restrictions to skill** section and grant data access to additional roles.
 
         For more information, see [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aia-role-masking.md).
-
-    3.  Select **Save and continue** to go to the next step.
 
 12. After you define access, select **Save and continue** to go to the next step.
 
@@ -193,8 +190,6 @@ Description of the base input field value.
 
     Review your choices and select **Activate** to complete the skill customization.
 
-    You can now select **Summarize** to generate the summary.
-
 15. Configure the variables of the practice areas that you want to be considered as inputs for the legal request or matter summarization.
 
     For more information, see [Configure variables for AI summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/configure-variables-for-now-assist-summarization.md).
@@ -205,5 +200,5 @@ Get a quick overview of the skill inputs for ServiceNow Otto for Legal Service D
 -   **[Configure variables for AI summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/configure-variables-for-now-assist-summarization.md)**  
 Configure the variables of the practice areas that you want to be considered as inputs for legal request or matter summarization by using the AI.
 
-**Parent Topic:**[Configure ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/now-assist-lsd-configuring.md)
+**Parent Topic:**[Activate ServiceNow Otto for Legal Service Delivery \(LSD\) skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/activate-lsd-ai-skills.md)
 

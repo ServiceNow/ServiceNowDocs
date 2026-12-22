@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Reserve workplace items, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Download an iCalendar for a reservation
@@ -32,15 +34,15 @@ For example, assume that your calendar provider is Microsoft Outlook. After you 
 
 1.  Navigate to **My Reservations** page from any of the following starting points.
 
-<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d426563e68">
+<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d434770e70">
 
 Location
 
-</th><th align="left" id="d426563e71">
+</th><th align="left" id="d434770e73">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d426563e77">
+</th></tr></thead><tbody><tr><td id="d434770e79">
 
 **From the application navigator**
 
@@ -48,7 +50,7 @@ Steps
 
 Navigate to **Workplace Reservation Management** &gt; **Portal** &gt; **My Reservations**.
 
-</td></tr><tr><td id="d426563e98">
+</td></tr><tr><td id="d434770e100">
 
 **Employee Center**
 

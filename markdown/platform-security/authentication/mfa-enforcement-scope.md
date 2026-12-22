@@ -33,7 +33,7 @@ FAQ related to MFA enforcement scope and why it’s important.
 
 3.  Is MFA required for external users?
 
-    No. With the default secure MFA policy, MFA isn’t required for users having the snc\_external role.
+    No. With the default secure MFA policy, MFA isn’t required for users having the snc\_external role. The snc\_external role is provided by the Explicit Roles plugin \(`com.glide.explicit_roles`\), which is available only with HR Service Delivery and Customer Service Management applications.
 
     -   Admins can modify this behavior and enforce MFA for external users by updating the MFA policy conditions.
     -   External users who were already undergoing MFA before the upgrade to Yokohama or later release continue to have MFA.

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Risk Workspace, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Filter data in the risk heatmap workbench
@@ -30,7 +32,9 @@ Using the condition builder feature, the risk heatmap workbench enables you to f
 
 2.  From the Home page, select the launch workbench icon \(\[Omitted image "risk\_heatmap\_workbench.png"\] Alt text: Launch workbench icon.\).
 
-3.  Select the filter\[Omitted image "filter-icon.png"\] Alt text: Filter icon. icon.
+3.  Select the filter \[Omitted image "filter-icon.png"\] Alt text: Filter icon. icon.
+
+    The tooltip for this icon reads "Select to open the filtered view." This icon appears above the heatmap only after the heatmap has data to display.
 
 4.  In the Advanced view dialog box, provide the values for field, operator, and value.
 
@@ -40,9 +44,11 @@ Using the condition builder feature, the risk heatmap workbench enables you to f
 
 6.  To view the filter conditions that you have built and applied, select **Filter Overview**.
 
-7.  To clear the filter condition results, select **Clear results**.
+7.  To clear the filter results, delete the filter condition as described in the last step.
 
 8.  To save the filter, select the save filter button \(\[Omitted image "save-filter.png"\] Alt text: Save icon.\) in the Contextual side panel.
+
+    To make the filter available to all users, select **Everyone** in the Permissions options when you save it from the Advanced view. The save button in the Contextual side panel doesn't offer this option.
 
     1.  In the **Title** field, provide a title for the filter.
 
@@ -50,7 +56,7 @@ Using the condition builder feature, the risk heatmap workbench enables you to f
 
     The saved filter appears in the My saved filters related list.
 
-9.  To delete a filter condition that you have built, open the Filter dialog box, and select the delete condition button \(\[Omitted image "delete-condition.png"\] Alt text: Delete icon.\) and click **Submit**.
+9.  To delete a filter condition that you have built, open the Filter dialog box, and select the delete condition button \(\[Omitted image "delete-condition.png"\] Alt text: Delete icon.\) and select **Submit**.
 
 
 **Parent Topic:**[Using the Risk Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/using-risk-workspace.md)

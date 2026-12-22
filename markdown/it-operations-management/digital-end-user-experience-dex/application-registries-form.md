@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [application registries form fields, oauth client registration, client id field, client secret field, redirect url field, public client, access token lifespan, refresh token lifespan, default grant type, application registry configuration, oauth client configuration]
 breadcrumb: [DEX Desktop Assistant reference, Reference, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Application Registries form

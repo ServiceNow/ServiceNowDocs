@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/csm-data-model-tables.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 4
-breadcrumb: [Service Model Foundation overview, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Configure Service Model Foundation, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Service Model Foundation tables and plugins
@@ -19,9 +21,9 @@ Tables that are included with or modified by the plugins that enable the Service
 The Service Model Foundation feature adds new tables or modifies existing tables when you activate the following plugins:
 
 -   Business Location \(com.snc.business\_location\)
--   Customer Household Data Model \(com.snc.household\)
+-   CRM Household Entities \(com.snc.household\)
 -   Service Organization \(com.snc.service\_organization\)
--   Customer Service Base Extension Entities \(com.snc.cs\_base\_extension\)
+-   CRM Base Extension Entities \(com.snc.cs\_base\_extension\)
 -   Customer Service Install Base Management \(com.snc.install\_base\)
 
 ## Business Location plugin
@@ -77,9 +79,9 @@ Extends the Business Organization \[sn\_csm\_business\_location\] table.
 **Note:** An external organization is a business organization with the **Internal** field set to **false**.
 
 </td></tr></tbody>
-</table>## Customer Household Data Model plugin
+</table>## CRM Household Entities application
 
-The Customer Household Data Model plugin adds or modifies the following tables.
+The CRM Household Entities application adds or modifies the following tables. You install it from the ServiceNow Store. For more information, see [Install CRM Household Entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-customer-service-household.md).
 
 <table id="table_c21_rkd_llb"><thead><tr><th>
 
@@ -97,7 +99,7 @@ Household\[csm\_household\]
 
 Stores consumer household records.
 
- For the Service Model Foundation feature, this table is updated to support the head of household.
+ The Household table is delivered by CRM Base Entities \(com.snc.cs\_base\). The CRM Household Entities application modifies it to support the head of household for the Service Model Foundation feature.
 
 </td></tr><tr><td>
 
@@ -189,9 +191,9 @@ Organization Member Responsibility \(formerly Service Organization Member Respon
 Configure the responsibilities of the staff working at service organizations or its extended entities.
 
 </td></tr></tbody>
-</table>## Customer Service Base Extension Entities plugin
+</table>## CRM Base Extension Entities plugin
 
-The Customer Service Base Extension Entities plugin adds the following tables.
+The CRM Base Extension Entities plugin adds the following tables.
 
 <table id="table_ylm_vld_llb"><thead><tr><th>
 
@@ -244,7 +246,7 @@ Case Management Core \(com.sn\_customerservice\)
 
 </td><td>
 
-Responsibility Definition\[sn\_customerservice\_responsibility\]​
+Responsibility Definition\[sn\_customerservice\_responsibility\_def\]
 
 </td><td>
 
@@ -268,7 +270,7 @@ Related Party Configuration\[sn\_customerservice\_related\_party\_configuration\
 
 </td></tr><tr><td>
 
-Case\[sn\_customersrevice\_case\]
+Case\[sn\_customerservice\_case\]
 
 </td><td>
 

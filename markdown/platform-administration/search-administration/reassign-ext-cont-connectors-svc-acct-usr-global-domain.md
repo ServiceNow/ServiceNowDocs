@@ -10,6 +10,8 @@ topic_type: topic
 last_updated: "2026-11-09"
 reading_time_minutes: 2
 breadcrumb: [Reference, External Content Connectors, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Reassign the External Content Connectors Service Account user to the global domain

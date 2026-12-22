@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Scenario Planning for PPM, Portfolio Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Track the progress of a portfolio
@@ -24,15 +26,15 @@ Role required: it\_portfolio\_manager
 
 1.  Navigate to Portfolio Planning Workbench from either of two starting points.
 
-<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d311341e73">
+<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d320185e75">
 
 Location
 
-</th><th align="left" id="d311341e76">
+</th><th align="left" id="d320185e78">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d311341e82">
+</th></tr></thead><tbody><tr><td id="d320185e84">
 
 **From application navigator**
 
@@ -42,7 +44,7 @@ Steps
 2.  From the **Portfolio** choice list, select the portfolio that you want to perform the planning for.
 
 
-</td></tr><tr><td id="d311341e118">
+</td></tr><tr><td id="d320185e120">
 
 **From the portfolio list**
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [List view in SIR Workspace, Explore, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Report Phish Email
@@ -24,7 +28,7 @@ Role required: sn\_si.analyst
 
 1.  Navigate to **Workspaces** &gt; **Security Incident Response Workspace**.
 
-2.  Click the list \(\[Omitted image "listview-icon.png"\] Alt text: list icon\) icon.
+2.  Select the list \(\[Omitted image "listview-icon.png"\] Alt text: list icon\) icon.
 
 3.  Go to **User Reported Phishing Emails** &gt; **All**.
 
@@ -32,17 +36,17 @@ Role required: sn\_si.analyst
 
     \[Omitted image "phish-email-list.png"\] Alt text: Phishing email list
 
-4.  Click **Report Phish Email** button.
+4.  Select **Report Phish Email** button.
 
     Report a phishing email by uploading it.
 
-5.  Click **Add File** to add attachments.
+5.  Select **Add File** to add attachments.
 
-6.  Click **Upload**.
+6.  Select **Upload**.
 
-    **Note:** Report a Phish Email by uploading the attachments. You can upload only one phishing email at once and should be in .eml format.
+    **Note:** Report a Phish Email by uploading the attachments. You can upload only one phishing email at once and it should be in .eml format.
 
-7.  Click **Submit**.
+7.  Select **Submit**.
 
     The phishing email to log a security incident is created.
 

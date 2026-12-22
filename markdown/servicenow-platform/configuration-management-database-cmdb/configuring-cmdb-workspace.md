@@ -8,8 +8,10 @@ product: Configuration Management Database \(CMDB\)
 classification: configuration-management-database-cmdb
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [CMDB Workspace, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configuring CMDB Workspace
@@ -44,6 +46,10 @@ Integrate a request for specific CI attributes when manually creating a new CI i
 Limit the selection of classes for a new CI being manually created in your workspace, to only those classes that are relevant to that workspace. When then creating a new CI in the respective workspace, users can only select a class that is authorized as an option.
 -   **[Create a custom list in the Lists view in CMDB Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/sg-workspace-create-custom-list.md)**  
 Create your own lists of classes that you can then navigate in the Lists view in CMDB Workspace to explore data.
+-   **[Complete your snapshot](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-review-exposure-snapshot.md)**  
+Complete your snapshot to unlock the full Exposure Snapshot, including active exposure, and to get the Security Exposure Snapshot PDF report.
+-   **[Refresh the snapshot](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-refresh-snapshot.md)**  
+Refresh the snapshot to recalculate the figures from your current CMDB data, for example after you load more data or add connectors.
 
 **Parent Topic:**[CMDB Workspace store app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace.md)
 

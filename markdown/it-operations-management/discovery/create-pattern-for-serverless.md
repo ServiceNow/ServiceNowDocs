@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-10-14"
 reading_time_minutes: 3
 breadcrumb: [Serverless Discovery, Running discoveries in your network, Using Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create pattern and schedule for standard serverless discovery

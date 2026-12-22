@@ -65,7 +65,6 @@ These roles are used to configure elements of Field Encryption.-   Field Encrypt
 -   Encrypted field configurations for fields and attachments
 -   Module Access Policies \(MAPs\)
 -   Configures, wraps, and uploads customer supplied keys \(for Field Encryption Enterprise\)
--   Configures Access Observer and review Access Observer logs.
 -   Schedule mass encryption, decryption, or re-keying
 
 </td></tr><tr><td>

@@ -1,145 +1,99 @@
 ---
-title: Migrate to updated AI asset onboarding playbook
-description: Configure the new AI asset onboarding playbook to simplify AI asset management through structured lifecycle workflows. The migration also includes an opt-in to decide between moving to the new playbook or continuing in the existing playbook.
+title: Migrate to V2 playbook
+description: Switch the AI Asset Onboarding playbook from V1 to V2 to use risk-based task selection and centralized task creation for new AI assets.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/migrate-new-playbook-govern.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 4
+last_updated: "2026-10-16"
+reading_time_minutes: 9
 keywords: [playbook]
-breadcrumb: [Control Tower playbooks, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Playbooks, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
-# Migrate to updated AI asset onboarding playbook
+# Migrate to V2 playbook
 
-Configure the new AI asset onboarding playbook to simplify AI asset management through structured lifecycle workflows. The migration also includes an opt-in to decide between moving to the new playbook or continuing in the existing playbook.
+Switch the AI Asset Onboarding playbook from V1 to V2 to use risk-based task selection and centralized task creation for new AI assets.
 
 ## Before you begin
 
+Required app and plugin versions:
+
+-   AI Asset Management \(sn\_ai\_asset\_mgmt\) 6.4
+-   Super Intelligence Control Tower \(sn\_aict\) 7.1
+-   AI Risk and Compliance Management \(sn\_grc\_ai\_gov\) 23.0
+-   AI Risk and Compliance Integration with Control Tower \(sn\_grc\_ai\_irm\_intg\) 23.0.2
+-   AICT UI Application \(sn\_app\_aict\_ui\) 3.0
+-   Control Tower Core \(sn\_ai\_governance\) 8.5
+
 Role required: admin
+
+## About this task
+
+The V1 playbook no longer receives updates, so switching to V2 keeps your onboarding process on a maintained playbook.
+
+Use this task if your instance is on V1 and V2 hasn't activated automatically. The automatic switch also doesn't happen when you customized the old playbook or any of the shipped old flows. For what changes in V2 and when V2 activates automatically, see [AI Asset Onboarding V2 playbook behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-asset-lifecycle-playbooks-v2.md). When V2 is on, the old playbook is deactivated, new requests use V2, and requests already in progress finish on the playbook they started with.
+
+The switch doesn't migrate customizations that you made to the existing playbook and flows. The migration utility lists the customized playbooks and flows so that you can review them before you switch.
 
 ## Procedure
 
-1.  Navigate to **Settings** &gt; **Playbooks**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Configurations** &gt; **Settings** &gt; **Playbooks**.
 
     The **Playbooks** settings page shows all published playbooks and their current status.
 
-2.  Locate the **Switch to AI Asset Onboarding playbook V2** option.
+2.  Select **Review and switch** on the **Switch to AI Asset Onboarding V2** card.
 
-    This card displays the scope of the migration. It includes a description of what will change and a **Review and switch** button.
+    **Note:** Activating AI Asset Onboarding V2 requires AI Asset Management 6.46.3 and Control Tower 7.1.
 
-    **Note:** Switching to the new playbook will not migrate customization that has been implemented in the existing playbook and flows. However, it will flag the customized playbooks and flows. This enables you to make fixes to prevent disruptions.
+3.  In the **What's changing** step of the migration utility, select **See what it affects**.
 
-3.  Select **Review and switch**.
+    The migration utility scans the instance for the artifacts that back AI Asset Onboarding.
 
-4.  On the **What’s changing** tab, review the three sections: **What's changing**, **What it affects**, and **Confirm**.
+4.  Review the artifacts that the **What it affects** step lists.
 
-    The dialog lists artifacts that will be deactivated, remain active without changes, and activate as part of the migration.
+    The step lists any of these groups that have items: the artifacts that the migration deactivates, the artifacts that remain active without changes, and the artifacts that it activates. A customized or inactive old playbook doesn't appear under the artifacts that the migration deactivates.
 
-    | | |
-    |---|---|
-    |What's changing|Review details of the new playbook structure that is being introduced. The system retires artifacts specific to the old playbook during migration. After the switch, the new AI Asset Onboarding playbook introduces updates six areas: playbook structure, task assignment per asset, task rule configuration, lifecycle progression triggers, stage-specific user views, and new task type addition. The new approach replaces fixed paths with flexible, configurable options.|
-    |What it affects|Existing playbooks and flows remain active without changes. Review these items to verify they do not create duplicate approval tasks. The system activates one new customized AI asset onboarding playbook with all required components|
-    |Confirm|The system deactivates the old playbook automatically. Your customized flows and playbooks remain active and require your review. The new playbook activates with all required components. Confirm that you understand the old setup deactivates while your customizations remain active.|
+5.  If the **What it affects** step lists customized playbooks or flows, complete the steps in [Migrate customized playbooks and flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/migrate-customized-playbook-flows.md) before you continue.
 
-    **Note:**
+    Customized flows that generate tasks can create duplicate tasks when they run alongside the new playbook.
 
-    Switching to the new playbook impacts only new AI Assets. Existing AI Assets which are already part of a playbook will not be impacted.
+6.  Select **Continue**.
 
-5.  Expand each section to confirm the specific playbooks, flows, and configurations affected by the switch.
+7.  On the **Confirm the switch** step, select the check box labeled **I understand the old setup will be turned off, and that my customized flows stay on and need my review**.
 
-    Based on your app version, complete the appropriate steps:
+8.  Select **Switch now**.
 
-<table id="table_mth_jt1_nkc"><thead><tr><th>
+    After the switch succeeds, a banner reports that AI Asset Onboarding V2 is active. New approval requests run through V2, and requests already in progress continue through the previous playbook.
 
-Scenario and impact
+9.  If the cutover finishes with errors, select **Retry the repoint step**.
 
-</th><th>
-
-Steps
-
-</th></tr></thead><tbody><tr><td class="sub-head" colspan="2">
-
-App versions from `AICT UI Application v7.1.1`
-
-</td></tr><tr><td>
-
-There are no impacts. AI Asset Onboarding V2 is enabled by default and requires no migration.
-
-</td><td>
-
-Not applicable.
-
-</td></tr><tr><td class="sub-head" colspan="2">
-
-App versions before `AICT UI Application v7.1.1`.
-
-</td></tr><tr><td>
-
-If no customizations were made to the default playbook, the switch to the new playbook is executed with no impacts.
-
- Impact: No impact
-
- Remedial measures: No remedial measures are required.
-
-</td><td>
-
-1.  In **Settings** &gt; **Playbooks**, select **Review impacts** on the **Switch to AI Asset Onboarding V2** banner.
-2.  Select **Review and switch** to complete the migration.
+    The migration utility reopens. Repeat the steps from [Review and switch](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/migrate-new-playbook-govern.md) onward to finish.
 
 
-</td></tr><tr><td>
+## Result
 
--   If the default playbook has been customized
--   If a custom playbook has been created to replace the default playbook and the default playbook has been deactivated.
- Impact: No impact
+After the switch succeeds, AI Asset Onboarding V2 is active. New AI assets use V2, and assets already in a playbook continue through the playbook they started with.
 
- Remedial measures: The existing playbook needs to be deactivated.
+## What to do next
 
-</td><td>
+Complete [Migrate customized playbooks and flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/migrate-customized-playbook-flows.md) if the migration utility lists customized playbooks or flows. Review the tasks that onboarding creates. For more information, see [Define onboarding tasks and trigger conditions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-onboarding-lifecycle-task.md).
 
-1.  Deactivate the customized playbook.
-2.  In **Settings** &gt; **Playbooks**, select **Review and switch** to switch to AI Asset Onboarding V2.
+-   **[Migrate customized playbooks and flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/migrate-customized-playbook-flows.md)**  
+Deactivate or update customized playbooks and flows so that they don't create duplicate tasks after you switch to AI Asset Onboarding V2.
 
+**Parent Topic:**[Playbook configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring-playbooks.md)
 
-</td></tr><tr><td>
-
-If the default flows are customized.
-
- Impact: Customized flows associated with the old playbook may create duplicate tasks when they continue to run alongside the new playbook.
-
- Remedial measures: Configure flow to check if AI Asset Governance Details record is linked to the old playbook and end the flow to prevent the flow from executing further. Add this check to all customized flows that generate tasks.
-
-</td><td>
-
-Modify the flow to introduce a check. For more information, see [Edit a flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/flow-edit.md)1.  Add an action **Check if AI Asset Governance Details record is linked to the old playbook** to the customized flow.
-2.  Add an **If** condition immediately after the check.
-3.  Configure the condition: if the AI Asset Governance Details record is not linked to the old playbook, add an **End Flow** step.
-
-This configuration allows the flow to exit early for new assets tied to the V2 playbook and continue running only for existing assets on the old playbook.
-
-**Note:** The action **Check if AI Asset Governance Details record is linked to the old playbook** is available only after upgrading to version `6.1.2`
-
-</td></tr><tr><td>
-
-If the V2 playbook is to be cloned and customized.
-
-</td><td>
-
-1.  Create a copy of the V2 playbook and modify it as needed.
-2.  Set the **sn\_ai\_asset\_mgmt.new\_playbook\_opt\_in** system property to `true`.
-3.  Deactivate the old playbook.
-4.  Activate the newly cloned playbook.
-5.  In the Playbook Configuration record, set the **Playbook record** field to `AI Asset Onboarding V2`.
-6.  In the `AIAssetLifecycleAPI` script include, update the *NEW\_PLAYBOOK\_SYS\_ID* variable to reference the copied playbook's sys\_id.
+**Related topics**  
 
 
-</td></tr></tbody>
-</table>6.  Select **Continue**.
+[AI Asset Onboarding V2 playbook behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-asset-lifecycle-playbooks-v2.md)
 
-7.  Review any additional confirmation prompts and select **Confirm** to complete the switch.
+[Define onboarding tasks and trigger conditions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-onboarding-lifecycle-task.md)
 
+[Migrate customized playbooks and flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/migrate-customized-playbook-flows.md)
 
-**Parent Topic:**[Control Tower playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-playbooks-reference.md)
+[AI Asset Onboarding V2 playbook components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-playbooks-v2-reference.md)
 

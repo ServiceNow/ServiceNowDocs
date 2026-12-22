@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [formula indicator, contributing indicators, KPI details]
 breadcrumb: [Examining indicators, KPI Details, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # View contributing indicators to a formula in KPI Details

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [HR notifications, HR Administration, Configure, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Add or modify email content for notifications
@@ -38,15 +40,15 @@ Email notifications can be sent for HR tasks with due dates and can be configure
 
 3.  Enter or edit the fields on the **Email Content** form.
 
-<table id="choicetable_yhq_hsr_mbb"><thead><tr><th align="left" id="d684176e109">
+<table id="choicetable_yhq_hsr_mbb"><thead><tr><th align="left" id="d699285e111">
 
 Field
 
-</th><th align="left" id="d684176e112">
+</th><th align="left" id="d699285e114">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d684176e118">
+</th></tr></thead><tbody><tr><td id="d699285e120">
 
 **Name**
 
@@ -54,7 +56,7 @@ Description
 
 Enter or edit the name of the email template.
 
-</td></tr><tr><td id="d684176e127">
+</td></tr><tr><td id="d699285e129">
 
 **Type**
 
@@ -64,7 +66,7 @@ Select the type of notification:-   Activity Notification
 -   HR Task Reminder
 
 
-</td></tr><tr><td id="d684176e145">
+</td></tr><tr><td id="d699285e147">
 
 **Subject**
 
@@ -72,7 +74,7 @@ Select the type of notification:-   Activity Notification
 
 Enter or edit the subject line of the reminder notification. The text appears in the subject line of the email sent as a reminder notification.
 
-</td></tr><tr><td id="d684176e154">
+</td></tr><tr><td id="d699285e156">
 
 **Message HTML**
 
@@ -80,7 +82,7 @@ Enter or edit the subject line of the reminder notification. The text appears in
 
 Enter or edit text that is the main body of the email notification. Use the formatting tools to format the text such as bold, italic, underline, font styling, justification, bullets, insert image, and numbers.
 
-</td></tr><tr><td id="d684176e164">
+</td></tr><tr><td id="d699285e166">
 
 **- +**
 
@@ -88,7 +90,7 @@ Enter or edit text that is the main body of the email notification. Use the form
 
 Click the - to delete lines from the message area or + to add lines.
 
-</td></tr><tr><td id="d684176e173">
+</td></tr><tr><td id="d699285e175">
 
 **Select variables**
 

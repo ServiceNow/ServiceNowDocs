@@ -1,24 +1,24 @@
 ---
 title: Workforce Optimization for HR Overview
-description: Workforce Optimization for HR simplifies the daily routine of HR Agent Managers to develop high-performing teams by optimizing schedules and work assignments, respond to ad hoc changes in real time, manage time-off requests and providing the skills they need to succeed—all in one workspace.Manage and maintain the productivity of your workforce from a single application using Workforce Optimization for HR. With this application, you can efficiently route work to your team, manage your team's skills and schedules, and monitor their performance.
+description: Workforce Optimization for HR simplifies the daily routine of HR Agent Managers to develop high-performing teams by optimizing schedules and work assignments, respond to ad hoc changes in real time, manage time-off requests and providing the skills they need to succeed—all in one workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/employee-service-management/workforce-optimization-for-hr/wfo-hr-overview.html
 release: brazil
 product: Workforce Optimization for HR
 classification: workforce-optimization-for-hr
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Workforce Optimization for HR Overview
 
 Workforce Optimization for HR simplifies the daily routine of HR Agent Managers to develop high-performing teams by optimizing schedules and work assignments, respond to ad hoc changes in real time, manage time-off requests and providing the skills they need to succeed—all in one workspace.
 
-## Workforce Optimization for HR
-
-Manage and maintain the productivity of your workforce from a single application using Workforce Optimization for HR. With this application, you can efficiently route work to your team, manage your team's skills and schedules, and monitor their performance.
+**Note:** Workforce Optimization for HR \(com.sn\_hr\_wfo\) is planned for deprecation in July 2027. There is no replacement for this application as of now.
 
 The application is available on configurable workspaces. Administrators can configure and customize the workspace using the application capabilities to complete the service objectives efficiently.
 
@@ -29,7 +29,7 @@ Workforce Optimization for HR WFO enables you to do these tasks:
 -   Forecast agent demand with precision modeling demand scenarios to analyze impact to agent schedules, and update forecast to properly staff for demand surges.
 -   Empower agents with the skills they need to succeed using internal and external learning management platforms.
 
-### Workforce Optimization for HR key features
+## Workforce Optimization for HR key features
 
 -   **Automating employee coaching and training**
 
@@ -48,7 +48,7 @@ Workforce Optimization for HR WFO enables you to do these tasks:
     You can organize each of your teams into assignment groups. You can define a set of key Performance Indicators \(KPIs\) to analyze the performance of all groups within that team. From a central location, you can drill into the metrics for a group, an agent, or an incident within that team.
 
 
-### Get started
+## Get started
 
 <table id="table_nlp_srv_zqb" class="nav-card"><tbody><tr><td>
 
@@ -75,11 +75,11 @@ Workforce Optimization for HR WFO enables you to do these tasks:
  
 
 </td></tr></tbody>
-</table>### Additional resources
+</table>## Additional resources
 
 -   Learn more about what's new and changed, see the .
 -   Log in to your ServiceNow® account and find additional information about implementing and deploying  features at [Employee Service Management](https://mynow.servicenow.com/now/best-practices/collections/employee-service-management-best-practices).
 -   Access real-time courses, self-paced training, and career resources at [ServiceNow University](https://learning.servicenow.com/lxp/en/pages/servicenow)
 -   Find useful resources related to your role and explore best practices at the [Customer Success Center](https://www.servicenow.com/success.html).
--   Connect with other Customer Service Management users at [Now Community](https://www.servicenow.com/community/).
+-   Connect with other Employee Service Management users at [Now Community](https://www.servicenow.com/community/).
 

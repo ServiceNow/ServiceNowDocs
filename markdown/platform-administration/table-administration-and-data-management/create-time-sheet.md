@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Time Sheets, Time Card management, Working with Task table, Table admin, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a time sheet
@@ -30,15 +32,15 @@ A user can create only one time sheet per week.
 
 1.  Create the time sheet with one of these options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d230000e80">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d234886e82">
 
 Option
 
-</th><th align="left" id="d230000e83">
+</th><th align="left" id="d234886e85">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d230000e89">
+</th></tr></thead><tbody><tr><td id="d234886e91">
 
 **From the time sheet menu**
 
@@ -46,7 +48,7 @@ Steps
 
 Navigate to **Time Sheets** &gt; **My Time Sheets** &gt; **Current \(This Week\)**.The time sheet form for the current week opens.
 
-</td></tr><tr><td id="d230000e113">
+</td></tr><tr><td id="d234886e115">
 
 **From the time sheet list**
 

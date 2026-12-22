@@ -6,8 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/now-intelligence/record-level-a
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
+keywords: [AI Data Explorer, record-level analysis, record-level security, ACL]
 breadcrumb: [Configure, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure record level analysis in AI Data Explorer

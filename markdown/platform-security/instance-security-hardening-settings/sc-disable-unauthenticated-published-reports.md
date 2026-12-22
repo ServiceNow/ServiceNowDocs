@@ -7,7 +7,7 @@ release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Architecture, design, and threat modeling, Hardening settings, Platform Security]
 ---
@@ -19,6 +19,8 @@ Deactivate this property to prevent the user from publishing or accessing report
 If the **glide.report.published\_reports.enabled** system property is not set to the recommended value of **false**, then reports stored on the instance can be made visible without authentication.
 
 Ensure that the **glide.report.published\_reports.enabled** system property exists in the System Properties \[sys\_properties\] table and is set to the value **false**. If the property does not appear in the sys\_properties table, add a new record.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -68,7 +70,7 @@ Default value
 
 </td><td>
 
-false
+false in Australia and newer, true prior
 
 </td></tr><tr><td>
 

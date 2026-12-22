@@ -20,7 +20,7 @@ The **glide.ui.jelly.js\_interpolation.protect** system property allows you to t
 
 Ensure that the property **glide.ui.jelly.js\_interpolation.protect** is set to **true**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate LEAP playbooks
@@ -36,15 +38,15 @@ Role required: LEAP admin
 
 4.  Select one of the following options to create playbook.
 
-<table id="choicetable_qgv_1wb_xhc"><thead><tr><th align="left" id="d846856e157">
+<table id="choicetable_qgv_1wb_xhc"><thead><tr><th align="left" id="d873442e159">
 
 UI option
 
-</th><th align="left" id="d846856e160">
+</th><th align="left" id="d873442e162">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d846856e166">
+</th></tr></thead><tbody><tr><td id="d873442e168">
 
 **Actions**
 
@@ -52,18 +54,18 @@ Steps
 
 Select Actions button \[Omitted image "actions-icon.png"\], and select **Create Playbook**.
 
-</td></tr><tr><td id="d846856e180">
+</td></tr><tr><td id="d873442e182">
 
 **Ask Otto**
 
 </td><td>
 
-1.  Select \[Omitted image "Otto-01.svg"\] Alt text: Ask Otto button.
+1.  Select \[Omitted image "Otto-01.svg"\] button.
 2.  In the ServiceNow Otto panel, select **Create playbook**.
 
 
 </td></tr></tbody>
-</table>    \[Omitted image "create-leap-playbook-updated.png"\] Alt text: Create playbooks from Actions button Workflow Studio opens and the playbook generation process starts. The **Playbook name** and **directions** fields are pre-filled with the problem record title and the generated resolution steps.
+</table>    \[Omitted image "create-leap-playbook-updated.png"\] Alt text: Create playbooks using Actions button Workflow Studio opens and the playbook generation process starts. The **Playbook name** and **directions** fields are pre-filled with the problem record title and the generated resolution steps.
 
     \[Omitted image "workflow-studio-for-playbooks.png"\] Alt text: LEAP playbook in Workflow studio
 

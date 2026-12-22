@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Collect data from your system devices, ACC deployment - shared between servers and endpoints, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create secure parameters for a check
@@ -38,15 +40,15 @@ Role required: agent\_client\_collector\_admin
 
 5.  Configure the fields on the page.
 
-<table id="choicetable_jz2_g32_1mb"><thead><tr><th align="left" id="d793702e114">
+<table id="choicetable_jz2_g32_1mb"><thead><tr><th align="left" id="d819318e116">
 
 Field Name
 
-</th><th align="left" id="d793702e117">
+</th><th align="left" id="d819318e119">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d793702e123">
+</th></tr></thead><tbody><tr><td id="d819318e125">
 
 **Name**
 
@@ -54,7 +56,7 @@ Description
 
 The name of the parameter, formatted as a reference prefix. For example, `cred_` is a reference prefix for the credentials table.
 
-</td></tr><tr><td id="d793702e135">
+</td></tr><tr><td id="d819318e137">
 
 **Check Definition**
 
@@ -62,7 +64,7 @@ The name of the parameter, formatted as a reference prefix. For example, `cred_`
 
 The name of the check definition connected to the parameter.
 
-</td></tr><tr><td id="d793702e144">
+</td></tr><tr><td id="d819318e146">
 
 **Order**
 
@@ -74,7 +76,7 @@ A number indicating the order in which the parameter is sent to the check comman
 
  The `READ` command is performed first on the **username** parameter and then on the **password** parameter. You can then use **$username** and **$password** in your Bash script.
 
-</td></tr><tr><td id="d793702e204">
+</td></tr><tr><td id="d819318e206">
 
 **Active**
 

@@ -1,0 +1,32 @@
+---
+title: Shift Planning standalone activation
+description: Shift Planning \(sn\_shift\_planning\) as a standalone plugin supports to manage agent schedules, team calendars, shift swaps, time off, and adherence, with access from supported CSM workspaces without requiring the full WFO suite.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/customer-service-management/schedule-management-as-a-standalone-activation.html
+release: brazil
+topic_type: reference
+last_updated: "2026-12-01"
+reading_time_minutes: 1
+breadcrumb: [Optimize workforce operations, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+---
+
+# Shift Planning standalone activation
+
+Shift Planning \(sn\_shift\_planning\) as a standalone plugin supports to manage agent schedules, team calendars, shift swaps, time off, and adherence, with access from supported CSM workspaces without requiring the full WFO suite.
+
+## Standalone activation overview
+
+Shift Planning as a standalone plugin deliver seamless shift and roster management without the need for the full WFO suite. Designed for CSM, FSM, and Retail organizations, it enables teams to effortlessly plan schedules, manage time off, approve shift swaps, and monitor adherence, all from a unified workspace experience.
+
+Standalone installation supports the following use cases:
+
+-   Shift and roster management for FSM and Retail customers.
+-   Team calendars and schedule visibility without Forecasting or advanced WFO features.
+-   Phased adoption where organizations start with scheduling and expand to other WFO modules later.
+
+**Note:** Existing WFO deployments that include Shift Planning continue to function after standalone activation. No additional configuration is required for existing integrated environments. Scheduling workflows, permissions, and integrations remain unchanged.
+
+**Parent Topic:**[Optimize workforce operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/setup-configurable-wfo-cs.md)
+

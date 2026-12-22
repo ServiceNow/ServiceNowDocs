@@ -7,9 +7,9 @@ release: brazil
 product: Delegated Development and Deployment
 classification: delegated-development-and-deployment
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-07"
 reading_time_minutes: 4
-breadcrumb: [Delegate permissions, Administer, Delegated Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Delegate permissions, Administer, Delegated Development, Application planning, Classic app development, Building applications]
 ---
 
 # Developer and deployment permissions

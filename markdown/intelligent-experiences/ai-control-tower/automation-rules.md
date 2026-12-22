@@ -1,6 +1,6 @@
 ---
 title: Automation rules
-description: The Automation rules define how AI assets are set to managed.
+description: The Automation rules in Super Intelligence Control Tower define how AI assets are set to managed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/automation-rules.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Controls, Configurations, Control Tower dashboard, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Controls, Configurations, Dashboard, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Automation rules
 
-The Automation rules define how AI assets are set to managed.
+The Automation rules in Super Intelligence Control Tower define how AI assets are set to managed.
 
 ## Automation rules Overview
 

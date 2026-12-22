@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create a status report in Project Workspace, Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update status report in Project Workspace
@@ -36,7 +38,7 @@ Any updates made on the status report form are reflected in the status report, r
 
 3.  From the Pages section, select the name of the status report you want to update.
 
-4.  Select the me of the stat icon and select **Edit status report** to edit the status report.
+4.  Select the **More actions** icon and select **Edit status report** to edit the status report.
 
     -   When editing is disabled, all fields in the status report are read-only.
     -   When editing is enabled, only dynamic fields in the status report remain read-only and you can add any static or manual information in the report.

@@ -1,6 +1,6 @@
 ---
 title: Version compatibility between Service Operations Workspace for ITSM and Service Operations Workspace ITOM
-description: Look for the version compatibility between Service Operations Workspace for ITSM and Service Operations Workspace for ITOM applications.
+description: Lists compatible versions of Service Operations Workspace for ITSM and Service Operations Workspace for ITOM applications.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/sow-itsm-itom-version.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Operations Workspace for ITSM reference, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Version compatibility between Service Operations Workspace for ITSM and Service Operations Workspace ITOM
 
-Look for the version compatibility between Service Operations Workspace for ITSM and Service Operations Workspace for ITOM applications.
+Lists compatible versions of Service Operations Workspace for ITSM and Service Operations Workspace for ITOM applications.
 
 ## Version compatibility chart
 

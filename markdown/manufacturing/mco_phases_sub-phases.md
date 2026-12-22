@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/manufacturing/mco\_phases\_sub-
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Recall a campaign phase, Create a campaign, Recall management, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a phase and sub-phase in a recall campaign
@@ -40,7 +42,7 @@ Role required: sn\_rcl\_claim\_mgmt.recall\_manager and sn\_rcl\_claim\_mgmt.rec
 
         For example: Unassigned impacted assets = phase assets \(non-leaf\) + sub-phase assets \(non-leaf\).
 
-        **Note:** Unassigned assets on a parent phase are the assets that are assigned to the parent phase but not to any leaf phase.
+        **Note:** Unassigned assets on a parent phase are the assets that are assigned to the parent phase but not to any leaf phase. If you cancel a sub-phase, its impacted assets move back to the parent phase as unassigned assets.
 
 4.  Select **Add phase**.
 

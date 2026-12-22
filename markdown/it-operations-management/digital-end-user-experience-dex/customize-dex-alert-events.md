@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 2
 keywords: [customize dex alert events, metric rule event extension, DEXMetricRuleEventExtension, extension point, transform event, event enrichment, event routing, read-only event properties]
 breadcrumb: [Managing alert rules, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize DEX alert events

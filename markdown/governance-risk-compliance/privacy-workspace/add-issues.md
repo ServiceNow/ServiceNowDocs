@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Privacy Case Management, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add or create an issue for a privacy case
@@ -32,15 +34,15 @@ Role required: sn\_privacy\_case.privacy\_case\_analyst
 
 5.  Select the Issues related list and do one of the following.
 
-<table id="choicetable_d5s_yl5_yvb"><thead><tr><th align="left" id="d104077e104">
+<table id="choicetable_d5s_yl5_yvb"><thead><tr><th align="left" id="d104900e106">
 
 Option
 
-</th><th align="left" id="d104077e107">
+</th><th align="left" id="d104900e109">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d104077e113">
+</th></tr></thead><tbody><tr><td id="d104900e115">
 
 **To add an existing issue**
 
@@ -51,7 +53,7 @@ Action
 3.  Select **Add**.
 
 
-</td></tr><tr><td id="d104077e139">
+</td></tr><tr><td id="d104900e141">
 
 **To create an issue**
 

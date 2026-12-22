@@ -18,7 +18,7 @@ Learn how to prevent unauthorized access to data in the Human Resources Lifecycl
 
 The **glide.enforce\_security\_scope.sn\_hr\_le** property limits the access control lists \(ACLs\) of several HR tables so that only the "sn\_hr\_le" scope is considered. If **glide.enforce\_security\_scope.sn\_hr\_le** isn’t set to the recommended value of true, then the data from the Human Resources: Lifecycle Events application will be exposed to ACLs from all other scopes which could lead to unauthorized users accessing sensitive data. For example, an IT administrator gaining access to HR data.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

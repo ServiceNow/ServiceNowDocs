@@ -9,7 +9,11 @@ classification: ai-search
 topic_type: task
 last_updated: "2026-10-22"
 reading_time_minutes: 1
-breadcrumb: [Search application configurations, Configure, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+breadcrumb: [Configure, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Display search result links as standard HTML anchors
@@ -49,5 +53,5 @@ This configuration setting affects how search result title links are displayed i
 
 Portal search and global/workspace search display search result title links as standard HTML anchor elements with `href` attributes. You can right-click or long-press a search result title to open it in a new tab in your web browser.
 
-**Parent Topic:**[Search application configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/defining-search-app-cfgs-ais.md)
+**Parent Topic:**[Configuring AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/configuring-ais.md)
 

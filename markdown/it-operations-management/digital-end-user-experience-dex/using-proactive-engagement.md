@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [proactive engagement, self-help, employee engagement, metric rules, proactive engagement workbench, life-cycle management]
 breadcrumb: [Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Using Proactive Engagement

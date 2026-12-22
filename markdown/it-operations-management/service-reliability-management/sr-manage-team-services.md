@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Add an SRM team, Working with SRM teams, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage or add a service to your SRM team
@@ -40,15 +42,15 @@ Role required: srm\_manager, srm\_responder, or srm\_admin
 
 6.  Add a new service or register an existing one.
 
-<table id="choicetable_m3m_brg_n1c"><thead><tr><th align="left" id="d280303e137">
+<table id="choicetable_m3m_brg_n1c"><thead><tr><th align="left" id="d286745e139">
 
 Option
 
-</th><th align="left" id="d280303e140">
+</th><th align="left" id="d286745e142">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d280303e146">
+</th></tr></thead><tbody><tr><td id="d286745e148">
 
 **Add a new service**
 
@@ -62,7 +64,7 @@ For more information on the field descriptions, see [Add service form](https://r
 3.  Select **Next**.
 
 
-</td></tr><tr><td id="d280303e188">
+</td></tr><tr><td id="d286745e190">
 
 **Register an existing service**
 
@@ -82,15 +84,15 @@ For more information on the field descriptions, see [Add service form](https://r
 
 8.  Finish setting up your service or do it later.
 
-<table id="choicetable_mrc_vh1_lbc"><thead><tr><th align="left" id="d280303e254">
+<table id="choicetable_mrc_vh1_lbc"><thead><tr><th align="left" id="d286745e256">
 
 Option
 
-</th><th align="left" id="d280303e257">
+</th><th align="left" id="d286745e259">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d280303e263">
+</th></tr></thead><tbody><tr><td id="d286745e265">
 
 **Finish setting up your service**
 
@@ -101,7 +103,7 @@ Steps
 3.  Select **Add SLO &amp; SLI** and create a service level objective and measure your service health with a service level indicator.
 
 
-</td></tr><tr><td id="d280303e293">
+</td></tr><tr><td id="d286745e295">
 
 **Do it later**
 

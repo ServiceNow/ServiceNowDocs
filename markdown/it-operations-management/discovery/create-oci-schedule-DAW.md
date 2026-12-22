@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Discovery, Admin, Workspace]
 breadcrumb: [Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an OCI Discovery schedule in Discovery Admin Workspace
@@ -54,15 +56,15 @@ Role required: discovery\_admin
 
 8.  Select a cloud account.
 
-<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d699089e331">
+<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d721710e333">
 
 Option
 
-</th><th align="left" id="d699089e334">
+</th><th align="left" id="d721710e336">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d699089e340">
+</th></tr></thead><tbody><tr><td id="d721710e342">
 
 **Existing cloud account**
 
@@ -70,7 +72,7 @@ Description
 
 Select an existing cloud account on your instance. Once an account is selected, the **Account name**, **Compartment ID**, and **Datacenter URL** fields auto-populate.**Note:** On a domain-separated instance, the cloud account must be in the same domain as the MID Server and the OCI API credentials.
 
-</td></tr><tr><td id="d699089e363">
+</td></tr><tr><td id="d721710e365">
 
 **New cloud account**
 

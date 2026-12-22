@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure integrations and ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure schedules for Simplified Change Management
@@ -32,7 +34,7 @@ Use the Blackout and Maintenance windows to schedule a change. Blackout schedule
 
 3.  On the Product Hub page for IT Service Management, from the Configure your product section, select **Configure**.
 
-4.  On the Configuration Console, from the left navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Change schedules**. \[Omitted image "simplified-change-schedules.png"\] Alt text: Change schedules configuration page
+4.  On the Configuration Console, from the navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Change schedules**. \[Omitted image "simplified-change-schedules.png"\] Alt text: Change schedules configuration page
 
     The **Schedules** list displays the pre-configured schedules, organized under the **Blackouts** and **Maintenance** tabs.
 

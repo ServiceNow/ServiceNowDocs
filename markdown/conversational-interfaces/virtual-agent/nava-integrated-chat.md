@@ -8,14 +8,19 @@ product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
 last_updated: "2026-08-17"
-reading_time_minutes: 25
+reading_time_minutes: 26
 keywords: [Using, Now Assist, Virtual Agent, AI Search, Multi-turn catalog ordering, genius results, generative AI]
 breadcrumb: [Using ServiceNow Otto for Virtual Agent, Use, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Premium chat
 
 ServiceNow® Otto for Virtual Agent premium chat is a contextual chat experience that adapts to where you are and what you're doing across the platform.
+
+\[Omitted video\] Description: This video walks through how admins set up premium chat and how end users interact with premium chat in the chat window and search omnibar.
 
 ## Accessing ServiceNow Otto for Virtual Agent premium chat
 
@@ -66,9 +71,9 @@ After you select the chat widget button, the floating chat window opens and repl
 
 The ServiceNow Otto subheader consists of various options. The chat input box area also includes multiple features. The figures and table in this section show examples and descriptions of those options and features.
 
-\[Omitted image "nava-premium-window-controls.png"\] Alt text:
+\[Omitted image "nava-premium-window-controls.png"\] Alt text: Otto chat window with numbered callouts 1 to 4 on the subheader controls, and callouts 6 and 7 on the plus and microphone buttons in the chat input box.
 
-\[Omitted image "nava-premium-callouts-screen.png"\] Alt text:
+\[Omitted image "nava-premium-callouts-screen.png"\] Alt text: Otto chat window with numbered callouts 1 to 4 on the subheader, labeled callouts for the plus sign and chat input box, and callout 7 on the microphone button.
 
 <table id="table_lgz_t33_33c"><thead><tr><th>
 
@@ -80,20 +85,20 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-1. Open chat history \(\[Omitted image "list-hamburger-icon.png"\] Alt text:\)
+1. Open chat history \[Omitted image "list-hamburger-icon.png"\] Alt text:
 
 </td><td>
 
 All chats appear.
 
- Chats are organized with the most recent conversations at the top. Selecting a chat opens the chat in the conversation area. If there are unread chats or notifications, a badge number appears on the Chats icon \(\[Omitted image "list-hamburger-icon.png"\] Alt text:\). Any unread chat or notification appears with a red dot next to it and the chat title appears in bold. Additionally, if you switch to a new chat while another active chat is ongoing, a pop-up message on the Chats icon \(\[Omitted image "list-hamburger-icon.png"\] Alt text:\) appears: `Your previous chat was saved. You can revisit all of your past chats and continue ones that are still active.` The following list includes the chat sections that you may see in the chats area.
+ Chats are organized with the most recent conversations at the top. Selecting a chat opens the chat in the conversation area. If there are unread chats or notifications, a badge number appears on the Chats icon \[Omitted image "list-hamburger-icon.png"\] Alt text:. Any unread chat or notification appears with a red dot next to it and the chat title appears in bold. Additionally, if you switch to a new chat while another active chat is ongoing, a pop-up message on the Chats icon \[Omitted image "list-hamburger-icon.png"\] Alt text: appears: `Your previous chat was saved. You can revisit all of your past chats and continue ones that are still active.` The following list includes the chat sections that you may see in the chats area.
 
  -   Active: Chats where you can continue the conversation. If applicable, active chats move to the Closed chats section after two hours of inactivity. You can configure this two-hour time limit in the Messaging Channels \[sys\_cs\_channel.list\] table. To change the inactivity time limit, from the Messaging Channels \[sys\_cs\_channel.list\] table, select the **NASS** record and enter your preferred active chat time limit in the **Conversation Idle Timeout** field. If you have no active chats, `No chatter at the moment` appears. If more than 12 active chats are running, a **Show more** link appears to view more chats. Selecting **Show more** displays an additional 10 chats.
 -   Updates: Updates for important notifications and reminders can be configured to display. When **sn\_nowassist\_va.nass\_notification\_enabled** is set to `true` \(the default\), simple \(nonactionable\) Virtual Agent notifications appear on your portal home page. After selecting a notification, you’re redirected to this Updates section. If you have no updates, `You're all caught up` appears. If more than four updates are available, a **Show more** link appears to view more updates. Selecting **Show more** displays an additional 10 updates.
 
 **Note:** If **sn\_nowassist\_va.nass\_notification\_enabled** is set to `false`, the Updates section doesn't appear.
 
--   Closed: Closed chats can be configured to display. A chat closes when the designated time passes \(two hours of inactivity\) or you receive the following response in the chat: `It looks like you're finished with this chat, so I'll go ahead and close it.` Turn on closed chats by selecting the **Show closed chats** check box in **Conversational Interfaces** &gt; **Assistant Designer** &gt; **&lt;Selected Assistant Name&gt;** &gt; **Chat experience** &gt; **Closed chats**. After you turn on closed chats, they appear for as long as they’re available in the Conversations \[sys\_cs\_conversation\] table. Closed chats appear in a read-only mode and can’t become active again. If more than four closed chats are available, a **Show more** link appears to view more closed chats. Selecting **Show more** displays an additional 10 closed chats. After a conversation has closed, you can’t reopen it.Hovering over a closed chat displays the delete icon \(\[Omitted image "delete-agent.png"\] Alt text: Delete icon\). Confirm the chat deletion on the Delete this chat? dialog box to permanently delete the chat from the interface.
+-   Closed: Closed chats can be configured to display. A chat closes when the designated time passes \(two hours of inactivity\) or you receive the following response in the chat: `It looks like you're finished with this chat, so I'll go ahead and close it.` Turn on closed chats by selecting the **Show closed chats** check box in **Conversational Interfaces** &gt; **Assistant Designer** &gt; **&lt;Selected Assistant Name&gt;** &gt; **Chat experience** &gt; **Closed chats**. After you turn on closed chats, they appear for as long as they’re available in the Conversations \[sys\_cs\_conversation\] table. Closed chats appear in a read-only mode and can’t become active again. If more than four closed chats are available, a **Show more** link appears to view more closed chats. Selecting **Show more** displays an additional 10 closed chats. After a conversation has closed, you can’t reopen it.Hovering over a closed chat displays the delete icon \[Omitted image "delete-agent.png"\] Alt text:. Confirm the chat deletion on the Delete this chat? dialog box to permanently delete the chat from the interface.
 
 </td></tr><tr><td>
 
@@ -107,7 +112,7 @@ The name of the conversation.
 
 </td></tr><tr><td>
 
-3. Start a new chat \(\[Omitted image "nass-new-chat-icon.png"\] Alt text:\)
+3. Start a new chat \[Omitted image "nass-new-chat-icon.png"\] Alt text:
 
 </td><td>
 
@@ -117,7 +122,7 @@ A new conversation begins.
 
 </td></tr><tr><td>
 
-4. More options \(\[Omitted image "ellipsis-vertical-outline-24.svg"\] Alt text:\)
+4. More options \[Omitted image "ellipsis-vertical-outline-24.svg"\] Alt text:
 
 </td><td>
 
@@ -213,7 +218,7 @@ Each Virtual Agent response includes a feedback icons panel.
 
 \[Omitted image "nava-premium-feedback-panel.png"\] Alt text: Feedback panel can include like or dislike options, copy, download, and Sources and more options.
 
-The feedback icons panel appears on the latest Virtual Agent response and whenever you hover over any Virtual Agent response. You can indicate if the response was helpful by selecting the like thumbs-up icon \(\[Omitted image "llm-thumbs-up-like.png"\] Alt text:\). If the response wasn't helpful, select the dislike thumbs-down icon \(\[Omitted image "llm-thumbs-down-dislike.png"\] Alt text:\). When you select the thumbs-up or thumbs-down icon, you're prompted to provide detailed feedback by selecting one or more reason check boxes. You can also select **Other** to add comments or suggestions \(up to 300 characters\). After making your selection, select **Submit Feedback** to submit your feedback or select **X** to close the dialog box without submitting feedback. All submitted feedback is captured, stored, and made available through analytics dashboards.
+The feedback icons panel appears on the latest Virtual Agent response and whenever you hover over any Virtual Agent response. You can indicate if the response was helpful by selecting the like thumbs-up icon \[Omitted image "llm-thumbs-up-like.png"\] Alt text:. If the response wasn't helpful, select the dislike thumbs-down icon \[Omitted image "llm-thumbs-down-dislike.png"\] Alt text:. When you select the thumbs-up or thumbs-down icon, you're prompted to provide detailed feedback by selecting one or more reason check boxes. You can also select **Other** to add comments or suggestions \(up to 300 characters\). After making your selection, select **Submit Feedback** to submit your feedback or select **X** to close the dialog box without submitting feedback. All submitted feedback is captured, stored, and made available through analytics dashboards.
 
 \[Omitted image "feedback-panel-granular.png"\] Alt text: Thumbs down granular feedback dialog.
 
@@ -242,21 +247,21 @@ When you submit a single question to the Virtual Agent, the agent interprets the
 
 Depending on your selection, the catalog request flow launches within either the form or the Virtual Agent chat. You can submit catalog requests directly from ServiceNow Otto for Virtual Agent premium chat without leaving the chat experience. You can either find the catalog item through chat or request it conversationally. After completing the required fields and follow-up questions, you can submit your request. Your request record is created and a confirmation message appears with the catalog information available to you for tracking purposes.
 
-\[Omitted image "nass-dw-catalog-order-confirmation-premium-chat.png"\] Alt text: Example of catalog request confirmation for a loaner laptop.
+\[Omitted image "nass-dw-catalog-order-confirmation-premium-chat.png"\] Alt text: Chat confirmation message for a catalog request in Open state with request number REQ0010254, short description Request for Loaner Laptop, and follow-up chat messages.
 
 ## Topics, subflows, or actions citations
 
-These assets are associated with the chat icon \(\[Omitted image "nass-chat-bubble-icon.png"\] Alt text:\), and if you select it, that flow begins in Virtual Agent. Selecting the form icon \(\[Omitted image "nass-form-notebook-icon.png"\]\) opens the form in the interactive view.
+These assets are associated with the chat icon \[Omitted image "nass-chat-bubble-icon.png"\] Alt text:, and if you select it, that flow begins in Virtual Agent. Selecting the form icon \[Omitted image "nass-form-notebook-icon.png"\] Alt text: opens the form in the interactive view.
 
 ## Q&amp;A knowledge base citations
 
-The answer is shown with the option to view your sources through the linked inline citation icon \(\[Omitted image "link-fill-24.svg"\] Alt text:\) and in the **Sources and more** feedback panel option. These Knowledge Base inline citations show which ServiceNow knowledge articles were used to generate the response. Selecting a Knowledge Graph article link opens the article in the interactive view.
+The answer is shown with the option to view your sources through the linked inline citation icon \[Omitted image "link-fill-24.svg"\] Alt text: and in the **Sources and more** feedback panel option. These Knowledge Base inline citations show which ServiceNow knowledge articles were used to generate the response. Selecting a Knowledge Graph article link opens the article in the interactive view.
 
 **Note:** If you have activated Knowledge Graph, you may get more personalized Q&amp;A Knowledge Base responses depending on whether the user schema attributes are triggered. For more information about receiving these personalized responses, see [Access Knowledge Graph schema](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/access-knowledge-graph-designer.md).
 
 ## External content connections citations
 
-The answer is shown with the option to view your sources through the linked inline citation icon \(\[Omitted image "link-fill-24.svg"\] Alt text:\) and in the **Sources and more** feedback panel option. If external search sources are added to your information sources when [Configure assistants overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/configure-now-assist-va.md), you can search through external content connections. This can include information from attachments and knowledge blocks, or from the following list of content connections:
+The answer is shown with the option to view your sources through the linked inline citation icon \[Omitted image "link-fill-24.svg"\] Alt text: and in the **Sources and more** feedback panel option. If external search sources are added to your information sources when [Configure assistants overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/configure-now-assist-va.md), you can search through external content connections. This can include information from attachments and knowledge blocks, or from the following list of content connections:
 
 -   Adobe Acrobat Sign external content connector
 -   Adobe Experience Manager as a Cloud Service external content connector
@@ -345,13 +350,13 @@ Extended entities from the custom tables associated with the Knowledge Graph NLQ
 
 Select an entity citation to view that entity record in a new tab, or select **View records** to view a list of additional entities. Selecting a link from the **View records** pop-up window opens a new tab with that entity table's data.
 
-\[Omitted image "dw-kg-nlq-view-records.png"\] Alt text: Example of open incidents assigned to you in a table format with two incidents found.
+\[Omitted image "dw-kg-nlq-view-records.png"\] Alt text: Chat response to "Show me all my incidents" with a table of two incidents, a Your incidents link, and response actions including Sources and more.
 
 ## Chatting with a live agent in Virtual Agent
 
 You can chat with a live agent if you need more support. Use any of the following methods to begin a live agent chat:
 
--   Select the **Support** &gt; **Request a live chat** option found in More options \(\[Omitted image "ellipsis-vertical-outline-24.svg"\] Alt text:\).
+-   Select the **Support** &gt; **Request a live chat** option found in More options \[Omitted image "ellipsis-vertical-outline-24.svg"\] Alt text:.
 -   Enter a request such as `Chat with live agent` into the chat.
 -   Select the **Request a live chat** fallback option.
 
@@ -379,9 +384,9 @@ Select a fallback option to launch that mode or action.
 
 You can ask follow-up questions about specific responses that you need further information on. To ask a follow-up question, highlight the text you want to ask about. An **Ask a follow-up** button appears.
 
-\[Omitted image "nap-follow-up-1.png"\] Alt text:
+\[Omitted image "nap-follow-up-1.png"\] Alt text: Chat response with the word keyboard highlighted and an Ask a follow-up button appearing next to the selected text.
 
 After you select the **Ask a follow-up** button, an input bar appears where you can enter a question about the specific highlighted text.
 
-\[Omitted image "nap-follow-up-2.png"\] Alt text:
+\[Omitted image "nap-follow-up-2.png"\] Alt text: Ask a follow-up input bar in the chat input area, with the quoted selected text keyboard shown over the entry field.
 

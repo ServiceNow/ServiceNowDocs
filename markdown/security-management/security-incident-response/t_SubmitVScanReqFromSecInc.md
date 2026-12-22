@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage lookups and scans, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Submit a vulnerability scan request from a security incident
@@ -20,7 +24,7 @@ If your security incident has one or more configuration items \(servers, compute
 
 The Vulnerability Response plugin must be activated.
 
-Role required: sn\_si.write
+Role required: sn\_si.basic
 
 ## Procedure
 
@@ -42,7 +46,7 @@ Role required: sn\_si.write
 
     \[Omitted image "ScanRequest.png"\] Alt text: Scan request with link
 
-4.  You can Select the scan request number to view the scan record.
+4.  You can select the scan request number to view the scan record.
 
     The incident details show the results of the scan in the Security Scan Request record.
 

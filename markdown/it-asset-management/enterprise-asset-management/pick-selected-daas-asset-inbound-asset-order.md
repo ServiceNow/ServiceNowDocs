@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Completing an inbound asset order, Managing inbound asset orders for requested DaaS assets, Enterprise Asset Management for Providers, Industry-specific EAM solutions, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Complete the Asset pick task for a requested Device as a Service \(DaaS\) asset
@@ -28,15 +30,15 @@ Role required: sn\_eam\_provider.provider\_asset\_technician
 
 2.  Open the Asset tasks list.
 
-<table id="choicetable_wwt_xxs_1hc"><thead><tr><th align="left" id="d192064e93">
+<table id="choicetable_wwt_xxs_1hc"><thead><tr><th align="left" id="d195960e95">
 
 Navigation option
 
-</th><th align="left" id="d192064e96">
+</th><th align="left" id="d195960e98">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d192064e102">
+</th></tr></thead><tbody><tr><td id="d195960e104">
 
 **Provider inbound asset order**
 
@@ -52,7 +54,7 @@ Procedure
 5.  On the inbound asset order line record, select the **Asset tasks** tab.
 
 
-</td></tr><tr><td id="d192064e146">
+</td></tr><tr><td id="d195960e148">
 
 **Provider inbound asset order line**
 
@@ -66,7 +68,7 @@ Procedure
 3.  On the inbound asset order line record, select the **Asset tasks** tab.
 
 
-</td></tr><tr><td id="d192064e181">
+</td></tr><tr><td id="d195960e183">
 
 **Provider asset tasks**
 

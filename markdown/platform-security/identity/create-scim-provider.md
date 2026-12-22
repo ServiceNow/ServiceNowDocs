@@ -20,7 +20,7 @@ Create a SCIM Provider to fetch resource types and schemas information from the 
 
 **Note:** A sample SCIM Provider is part of the base system. You can use and configure based on your requirement, or create a new record.
 
-Role required: scim\_client\_config\_admin
+Role required: scim\_admin
 
 ## Procedure
 

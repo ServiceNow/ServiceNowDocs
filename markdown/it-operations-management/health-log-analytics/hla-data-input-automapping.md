@@ -11,6 +11,8 @@ last_updated: "2026-10-04"
 reading_time_minutes: 6
 keywords: [ServiceNow, Health Log Analytics, HLA, logs, tagging, parsing, manual mapping, JavaScript function, auto-mapping, data input, source type, binding log data, CMDB]
 breadcrumb: [Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Log data auto-mapping and mapping in Health Log Analytics

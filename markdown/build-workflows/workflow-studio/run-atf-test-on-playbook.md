@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Testing support, Running Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Testing support, Run playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Run an automated test on a playbook

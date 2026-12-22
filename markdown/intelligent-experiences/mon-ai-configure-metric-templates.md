@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configure an evaluation metric template
@@ -17,7 +19,7 @@ Adjust the scoring formula for a metric template to change which metrics contrib
 
 ## Before you begin
 
-Role required: sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_governance.ai\_steward and sn\_ai\_observe.ai\_observability\_admin
 
 ## About this task
 
@@ -27,7 +29,7 @@ For the full list of quality and safety metrics, see [Evaluation metrics](https:
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
 
 2.  Select the **Metric templates** sub-tab.
 

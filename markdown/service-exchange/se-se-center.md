@@ -1,6 +1,6 @@
 ---
 title: Service Exchange Center
-description: The Service Exchange Center enables you to monitor connection health, resolve scan check issues, and add and manage Service Exchange connections from a single dashboard in the Provider Center or Consumer Center applications.
+description: The Service Exchange Center enables you to monitor connection health, resolve scan check issues, and add and manage Service Exchange connections. You can do this from a single dashboard in the Provider Center or Consumer Center applications.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/service-exchange/se-se-center.html
 release: brazil
@@ -11,11 +11,13 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Service Exchange Center, connection health, health dashboard, scan checks, resolution center]
 breadcrumb: [Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Service Exchange Center
 
-The Service Exchange Center enables you to monitor connection health, resolve scan check issues, and add and manage Service Exchange connections from a single dashboard in the Provider Center or Consumer Center applications.
+The Service Exchange Center enables you to monitor connection health, resolve scan check issues, and add and manage Service Exchange connections. You can do this from a single dashboard in the Provider Center or Consumer Center applications.
 
 Using single dashboard, you can manage and monitor Service Exchange connections between provider and consumer instances. It covers the full connection lifecycle, from registering consumers and completing the onboarding to monitoring connection health and resolving issues. Automated scan checks detect configuration issues and errors, and guided resolution steps help you fix each issue.
 
@@ -42,6 +44,7 @@ The Service Exchange Center is available from the Administration menu of the **P
 -   Detect configuration issues early with automated scan checks to reduce downtime and troubleshooting effort
 -   Resolve known errors using detailed resolution steps
 -   Fix known connection errors automatically when a connection goes down
+-   Delete transport queue records older than 90 days automatically each month to maintain connection performance
 -   Access consolidated health monitoring, connection management, and scan checks in one location
 -   View all connections across every onboarding stage, and monitor them without opening individual records
 -   Access registration details and connection settings from each connection card

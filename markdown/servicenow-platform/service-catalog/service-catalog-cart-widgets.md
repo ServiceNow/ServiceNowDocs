@@ -20,8 +20,6 @@ You can configure widgets for the shopping cart, catalog items, and order guides
 
 Role required: admin
 
-## About this task
-
 **Parent Topic:**[Cart layout](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/c_ConfigureCartLayout.md)
 
 ## Configure order guide widgets

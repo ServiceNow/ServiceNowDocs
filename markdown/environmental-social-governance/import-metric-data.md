@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Importing historical metric data, Configuring GRC: Metrics, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Import historical metric data and tasks
@@ -26,11 +28,15 @@ Importing historical metric data enables program managers and metric managers to
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Operational Sustainability Management** &gt; **Operational Sustainability Workspace** &gt; **Lists** &gt; **Metric Import jobs**.
+1.  Navigate to **All** &gt; **Operational Sustainability Management** &gt; **Operational Sustainability Workspace**.
 
-2.  Select **New** to create a new metric import job.
+2.  Select the List icon \[Omitted image "image.ListsIcon"\] Alt text:.
 
-3.  Fill in the form and then select **Save**.
+3.  In the Default lists tabs, navigate to **Metrics** &gt; **Metric import jobs**.
+
+4.  To create a metric import job, select **New**.
+
+5.  In the Details form, fill in the fields.
 
 <table id="table_krg_p53_2yb"><thead><tr><th>
 
@@ -46,7 +52,7 @@ Name
 
 </td><td>
 
-Provide a name for the metric data import job.
+Name of the metric data import job.
 
 </td></tr><tr><td>
 
@@ -54,7 +60,17 @@ Description
 
 </td><td>
 
-Provide a brief description of the metric data import job.
+Brief description of the metric data import job.
+
+</td></tr><tr><td>
+
+Type
+
+</td><td>
+
+Type of metric data that the job imports. The choices are as follows:-   Manual
+-   Automated
+Select the type that matches the template that you attach.
 
 </td></tr><tr><td>
 
@@ -62,22 +78,24 @@ State
 
 </td><td>
 
-The state of a job is updated as the metric import job is processed.-   Draft
+The state of a job is updated as the metric import job is processed. This field is read-only.-   Draft
 -   In progress
 -   Completed with errors
 -   Completed
 
 
 </td></tr></tbody>
-</table>4.  Attach the completed template file by selecting the attachments icon \[Omitted image "attachment-icon.png"\] Alt text: Attachment icon. and selecting the file from your local hard drive.
+</table>6.  Attach the completed template file by selecting the attachments icon \[Omitted image "attachment-icon.png"\] Alt text: Attachment icon. and selecting the file from your system.
 
-    **Important:** The questionnaire template is downloaded in the .xlsx format and after being completed must be uploaded in the same format.
+    **Important:** The metric import template is downloaded in the .xlsx format and after being completed must be uploaded in the same format.
 
-5.  Select **Save**.
+7.  To finish attaching the file, in the **Upload a file** dialog, enter a title for the file, and then select **Upload**.
 
-    The template file has been uploaded and a metric import job has been created.
+8.  Select **Save**.
 
-6.  Navigate to the **Transform history** tab and **Import log** tab to review potential errors, the number of metrics processed, ignored, or skipped, error messages, and their levels of severity, and so on.
+    The template file is uploaded and a metric import job is created.
+
+9.  Navigate to the **Transform history** tab and **Import log** tab to review potential errors, the number of metrics processed, ignored, or skipped, error messages, and their levels of severity, and so on.
 
     1.  Correct any errors in the Microsoft Excel spreadsheet.
 

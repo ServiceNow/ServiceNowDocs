@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Checkmarx, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard Checkmarx to DevOps Change Velocity - Workspace
@@ -30,15 +32,15 @@ Checkmarx has two types of tools - Checkmarx SAST and Checkmarx One.
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard Checkmarx.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d162221e83">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d318053e85">
 
 Option
 
-</th><th align="left" id="d162221e86">
+</th><th align="left" id="d318053e88">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d162221e92">
+</th></tr></thead><tbody><tr><td id="d318053e94">
 
 **Homepage**
 
@@ -48,7 +50,7 @@ Steps
 2.  On the  Connect to a tool  modal, select **Checkmarx One** or **Checkmarx SAST** from the **Security** category.
 
 
-</td></tr><tr><td id="d162221e122">
+</td></tr><tr><td id="d318053e124">
 
 **Applications module**
 
@@ -60,7 +62,7 @@ Steps
 4.  On the  Connect to a tool  modal, select **Checkmarx One** or **Checkmarx SAST** from the **Security** category.
 
 
-</td></tr><tr><td id="d162221e174">
+</td></tr><tr><td id="d318053e176">
 
 **Tools module**
 
@@ -77,15 +79,15 @@ Steps
 
 3.  On the instance details playbook activity section, enter the following credentials based on whether you are connecting to Checkmarx One or Checkmarx SAST.
 
-<table id="choicetable_e1f_tgd_xyb"><thead><tr><th align="left" id="d162221e245">
+<table id="choicetable_e1f_tgd_xyb"><thead><tr><th align="left" id="d318053e247">
 
 Tool
 
-</th><th align="left" id="d162221e248">
+</th><th align="left" id="d318053e250">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d162221e254">
+</th></tr></thead><tbody><tr><td id="d318053e256">
 
 **Checkmarx SAST**
 
@@ -96,7 +98,7 @@ Steps
 3.  In the **API key** field, enter the API key of your Checkmarx SAST instance.
 
 
-</td></tr><tr><td id="d162221e289">
+</td></tr><tr><td id="d318053e291">
 
 **Checkmarx One**
 

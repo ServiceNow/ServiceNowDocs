@@ -6,8 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/now-intelligence/select-workspa
 release: brazil
 topic_type: task
 last_updated: "2026-11-02"
-reading_time_minutes: 3
+reading_time_minutes: 4
+keywords: [inline dashboard filter, filter types, single select, multiple select, date filter]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create or add a filter on an inline dashboard

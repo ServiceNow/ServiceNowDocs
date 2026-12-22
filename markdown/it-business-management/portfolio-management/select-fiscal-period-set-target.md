@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Scenario Planning for PPM, Portfolio Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set target budget for a fiscal year
@@ -36,15 +38,15 @@ For information on creating a top level investment and allocating funds, see the
 
 1.  Navigate to Portfolio Planning Workbench from either of two starting points.
 
-<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d361053e108">
+<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d371223e110">
 
 Location
 
-</th><th align="left" id="d361053e111">
+</th><th align="left" id="d371223e113">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d361053e117">
+</th></tr></thead><tbody><tr><td id="d371223e119">
 
 **From application navigator**
 
@@ -54,7 +56,7 @@ Steps
 2.  From the **Portfolio** choice list, select the portfolio that you want to perform the planning for.
 
 
-</td></tr><tr><td id="d361053e150">
+</td></tr><tr><td id="d371223e152">
 
 **From the portfolio list**
 

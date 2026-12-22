@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [metric rule rate limiting, event rule rate limiting, alert rate limit, per metric rule limit, total rate limit, alert suppression, alert window]
 breadcrumb: [Managing alert rules, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Metric rule rate limiting

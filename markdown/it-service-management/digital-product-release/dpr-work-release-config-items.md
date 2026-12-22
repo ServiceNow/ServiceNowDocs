@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage releases for digital products and services, Use, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage configuration items in a release
@@ -38,15 +40,15 @@ You can add a specific configuration item to a phase only once, although it can 
 
 5.  Add or remove configuration items.
 
-<table id="choicetable_l2q_vl2_52c"><thead><tr><th align="left" id="d105493e113">
+<table id="choicetable_l2q_vl2_52c"><thead><tr><th align="left" id="d75875e115">
 
 Option
 
-</th><th align="left" id="d105493e116">
+</th><th align="left" id="d75875e118">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d105493e122">
+</th></tr></thead><tbody><tr><td id="d75875e124">
 
 **Add existing CIs to a release phase**
 
@@ -64,7 +66,7 @@ A list of available configuration items displays as per the following conditions
 3.  Select **Add**.
  The selected configuration items are added to the phase based on the **sn\_dpr.default\_phase\_for\_cis** system property.
 
-</td></tr><tr><td id="d105493e192">
+</td></tr><tr><td id="d75875e194">
 
 **Remove associated CIs from a phase**
 

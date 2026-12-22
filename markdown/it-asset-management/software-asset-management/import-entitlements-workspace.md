@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Using Software Asset Workspace, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Import bulk entitlements in workspace
@@ -40,11 +42,11 @@ You can leverage the Activity center in the Software asset overview landing page
 
     You can add software entitlement fields to the template to include additional fields in your import. Add each field as a new column in the template. The column name must match the field label exactly. Besides the Publisher, Product, Version, Edition, Platform and Language, the Install condition name column is also taken into account to find the correct software model while importing entitlements.
 
-    You can include base system software entitlement fields as well as your custom software entitlement fields. Custom choice columns \(where the type is Choice\) created in the Asset \[alm\_asset\] or Software Entitlement \[alm\_license\] table are also supported.
+    You can include base system software entitlement fields and your custom software entitlement fields. Custom choice columns \(where the type is Choice\) created in the Asset \[alm\_asset\] or Software Entitlement \[alm\_license\] table are also supported.
 
     **Note:** By default, the **Unit cost** column in the spreadsheet takes into account the currency that your system is set to. However you can manually change the currency and the Software Asset Management application will honor the currency that you specify. To specify a currency, enter the currency code followed by a semicolon and the cost. For example, `EUR;200`. Valid currency codes are the ones listed in the Currency \[fix\_currency\] table and have the **Active** column set to true.
 
-    In the spreadsheet template, if the **Publisher Part Number** column doesn't have a value or the value is invalid and the **Publisher** and **Product** columns have valid values, then during the import process, a software model is automatically created. The source type **entitlement\_import** gets stamped to the automatically created software model. The system property com.snc.samp.sm\_creation\_on\_entitlement\_import is used to control the software model creation on entitlement import. If you don't want the automatic creation of software models during the import process, you can set this property to false.
+    In the spreadsheet template, the **Publisher Part Number** column might not have a value, or the value might be invalid. If the **Publisher** and **Product** columns have valid values, then during the import process, a software model is automatically created. The source type entitlement\_import gets stamped to the automatically created software model. The system property com.snc.samp.sm\_creation\_on\_entitlement\_import is used to control the software model creation on entitlement import. If you don't want the automatic creation of software models during the import process, you can set this property to false.
 
 5.  Enter the entitlement details in the template and select **Attach File** to upload the spreadsheet.
 
@@ -62,7 +64,7 @@ You can leverage the Activity center in the Software asset overview landing page
 
 8.  Open the entitlement record to view its details.
 
-9.  Click the **Entitlements** tab to view the list of entitlements that got successfully created.
+9.  Select the **Entitlements** tab to view the list of entitlements that got successfully created.
 
     **Note:** The **Entitlements** tab only appears if the **Status** field displays the values, **Completed**, or **Completed with errors**.
 
@@ -74,7 +76,7 @@ You can leverage the Activity center in the Software asset overview landing page
     -   **Relate entitlements**: lists entitlements, such as maintenance entitlements, that are in the build state and can be linked to the base entitlements.
 11. Select the import error record to view the errors.
 
-    If an import error record doesn't have a software model but the **Publisher** and **Product** fields have valid values, then on selecting **Import**, a software model is automatically created and the status of the record changes to **Manually fixed**.
+    If an import error record doesn't have a software model but the **Publisher** and **Product** fields have valid values, on selecting Import, a software model is automatically created. The status of the record changes to **Manually fixed**.
 
     For a detailed description of the entitlement import error fields, see [Entitlement import error fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/entitlement-import-error-fields.md)
 

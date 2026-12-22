@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Button emphasis, Legacy theming, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure button emphasis according to function location
@@ -34,15 +36,15 @@ Button emphasis configuration is performed in web-based UI. For more information
 
 4.  Select a button emphasis for the chosen function location type.
 
-<table id="choicetable_gy3_yrp_3sb"><thead><tr><th align="left" id="d112683e121">
+<table id="choicetable_gy3_yrp_3sb"><thead><tr><th align="left" id="d114500e123">
 
 Function location
 
-</th><th align="left" id="d112683e124">
+</th><th align="left" id="d114500e126">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d112683e130">
+</th></tr></thead><tbody><tr><td id="d114500e132">
 
 **Swipe action**
 
@@ -57,7 +59,7 @@ Action
 4.  Select **Submit**.
 
 
-</td></tr><tr><td id="d112683e180">
+</td></tr><tr><td id="d114500e182">
 
 **Top menu action or Quick action function**
 
@@ -72,7 +74,7 @@ Action
 4.  Select **Submit**.
 
 
-</td></tr><tr><td id="d112683e229">
+</td></tr><tr><td id="d114500e231">
 
 **Footer function or Media section**
 

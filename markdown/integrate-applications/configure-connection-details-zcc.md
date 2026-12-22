@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Update an established connection
@@ -28,7 +30,7 @@ Role required: df\_connection\_admin
 
 3.  Update the connection details.
 
-    **Important:** Changing connection details can affect data mapping in the data fabric tables created using this connection. If you need to preserve the current data mapping, consult the data source administrator before updating the connection to ensure the data mapping isn't affected.
+    **Warning:** Changing connection details can affect data mapping in the data fabric tables created using this connection. If you need to preserve the current data mapping, consult the data source administrator before updating the connection to ensure the data mapping isn't affected.
 
     1.  Select **Edit**.
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-23"
 reading_time_minutes: 3
 keywords: [managed AI system, unmanaged AI system, value dashboard, value template]
 breadcrumb: [Value, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Value tracking for managed and unmanaged AI systems

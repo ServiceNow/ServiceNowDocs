@@ -1,6 +1,6 @@
 ---
 title: Configuring the Recommended Actions application
-description: As an admin, configure the Recommended Actions application to display relevant actions to your agents based on a record context.
+description: As an nba author \(sn\_nb\_action.next\_best\_action\_author\), configure the Recommended Actions application to display relevant actions to your agents based on a record context.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/configure-recommended-actions.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring the Recommended Actions application
 
-As an admin, configure the Recommended Actions application to display relevant actions to your agents based on a record context.
+As an nba author \(sn\_nb\_action.next\_best\_action\_author\), configure the Recommended Actions application to display relevant actions to your agents based on a record context.
 
 ## Recommended actions
 
@@ -94,6 +96,18 @@ A recommendation is a way to suggest an action to an agent.
 
 **Note:** New recommendations can only be created from within a rule.
 
+</td></tr><tr><td>
+
+5
+
+</td><td>
+
+[Configure the Recommended Actions component in UIB](https://developer.servicenow.com/dev.do#!/reference/next-experience/components?&query=&order_by=nameAsc&limit=120&offset=0&categories[]=uib_component&categories[]=uib_macroponent-component&categories[]=uib_facades).
+
+</td><td>
+
+Configure the Recommended Actions component for the record pages in UI Builder.
+
 </td></tr></tbody>
 </table>## Action types
 
@@ -140,7 +154,7 @@ Playbook
 An interactive, step-by-step guided workflow that helps agents make decisions and resolve issues. Playbooks appear as action cards in the Recommended Actions panel and can be launched inline without switching applications. For more information, see [Playbooks in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-playbooks.md).
 
 </td></tr></tbody>
-</table>For more information, see [Creating guidance and field recommendation in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-config-recommendations.md).
+</table>For more information, see [Creating guidance in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-config-recommendations.md).
 
 ## Resource generators
 

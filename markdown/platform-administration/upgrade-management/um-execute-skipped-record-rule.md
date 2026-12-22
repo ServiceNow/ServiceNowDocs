@@ -10,6 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Upgrade Skipped Record Rules Editor tool in Upgrade Console, Upgrade Console tools, Use, Upgrade Console, Upgrade, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Execute a skipped record rule
@@ -41,15 +47,15 @@ Role required: admin
 
 2.  Execute the rules on demand using either of the following ways.
 
-<table id="choicetable_rvp_hgn_sdb"><thead><tr><th align="left" id="d338225e139">
+<table id="choicetable_rvp_hgn_sdb"><thead><tr><th align="left" id="d347742e143">
 
 Option
 
-</th><th align="left" id="d338225e142">
+</th><th align="left" id="d347742e146">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d338225e148">
+</th></tr></thead><tbody><tr><td id="d347742e152">
 
 **Using Run Now**
 
@@ -60,7 +66,7 @@ Steps
 
 **Note:** When you select **Run Now**, a progress bar shows up to display the progress of the rule execution.
 
-</td></tr><tr><td id="d338225e174">
+</td></tr><tr><td id="d347742e178">
 
 **Using View Latest Upgrade History tab**
 

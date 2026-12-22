@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-27"
 reading_time_minutes: 2
 breadcrumb: [Configure order fulfillment, Order management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Task plan templates driven order fulfillment

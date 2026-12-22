@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Capacity, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using the Capacity Console
@@ -41,7 +43,7 @@ It provides an intuitive, visual representation of capacity utilization, empower
 
         -   Under Utilized: Below capacity limits.
         -   Optimally Utilized: Efficiently using resources.
-        -   Over utilized: Exceeding capacity limits.
+        -   Over utilized: 75% or more of capacity is booked.
         **Note:** You can also customize color codes and legend labels to match your business terminology and clear categorization.
 
     -   Save filter preferences: Save your chosen filter settings for quick and easy access in future sessions.
@@ -97,5 +99,9 @@ The following snapshot illustrates the Capacity Console, showcasing:
 
 [View territory and demand channel summary in the contextual side panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-manager-workforce/view-territory-summary-in-capacity-console.md)
 
-[Update capacity value and reservation for a territory in capacity console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-manager-workforce/update-reservation-rule-in-capacity-console.md)
+[Update capacity and reservation for a territory in capacity console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-manager-workforce/update-reservation-rule-in-capacity-console.md)
+
+[Configuring Field Service Territory Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/configuring-territory-planning-fsm.md)
+
+[Configuring Field Service Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/configuring-capacity-management.md)
 

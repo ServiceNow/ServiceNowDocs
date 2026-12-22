@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage releases for digital products and services, Use, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage artifacts in a release
@@ -38,15 +40,15 @@ Role required: sn\_dpr\_model.product\_manager or sn\_dpr\_model.release\_admin
 
 5.  On the Release Artifacts list view, add or remove artifacts.
 
-<table id="choicetable_i3k_312_c1c"><thead><tr><th align="left" id="d434733e125">
+<table id="choicetable_i3k_312_c1c"><thead><tr><th align="left" id="d462822e127">
 
 Option
 
-</th><th align="left" id="d434733e128">
+</th><th align="left" id="d462822e130">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d434733e134">
+</th></tr></thead><tbody><tr><td id="d462822e136">
 
 **Add an artifact**
 
@@ -64,7 +66,7 @@ A valid semantic version has the format as major.minor.patch. For example, 5.4.2
 4.  Select **Confirm**.
  **Note:** An artifact can only be added to a release once.
 
-</td></tr><tr><td id="d434733e180">
+</td></tr><tr><td id="d462822e182">
 
 **Remove an artifact**
 

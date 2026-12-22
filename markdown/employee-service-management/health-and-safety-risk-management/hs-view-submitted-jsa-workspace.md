@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Job safety analysis, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View submitted JSAs in the workspace
@@ -22,7 +24,7 @@ Role required: sn\_hs\_rm.jsa\_manager or sn\_hs\_rm.job\_safety\_analysis\_read
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Health and Safety** &gt; **Health and Safety Workspace**.
+1.  Navigate to **Workspaces** &gt; **Health and Safety Workspace**.
 
 2.  Select the risk management icon \(\[Omitted image "icon-risk-assessment.png"\] Alt text: Risk assessment icon\).
 

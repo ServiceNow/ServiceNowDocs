@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-18"
 reading_time_minutes: 3
 breadcrumb: [Indoor Mapping, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Indoor Mapping references
@@ -22,7 +24,7 @@ Find reference information for Indoor Mapping, including common terminology, ins
 -   Data migration and synchronization: [Snapshot Impacted tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/snapshot-ind-mapping-tables.md) and [Enhanced Sync Properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/enhanced-sync-properties.md).
 -   Import and upload fields: [Floor map import group form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/import-group-form.md) and [Bulk upload Excel columns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/bulk-template-columns.md).
 -   Printing: [Map printing options](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/map-printing-options.md).
--   Troubleshooting: [Resolving cloning issues in Indoor Mapping instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/troubleshooting-clone-issues.md)and [Places display on the wrong floor in Manage Directions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/troubleshooting-floors-overlap-manage-directions.md).
+-   Troubleshooting: [Resolving cloning issues in Indoor Mapping instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/troubleshooting-clone-issues.md)and .
 
 ## Tips for troubleshooting Indoor Mapping issues
 
@@ -48,8 +50,6 @@ You can define the behavior of sync operations by configuring the Enhanced Sync 
 Use the bulk upload template to provide information about your campuses, buildings, and floors.
 8.  [Resolving cloning issues in Indoor Mapping instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/troubleshooting-clone-issues.md)  
 After cloning an Indoor Mapping source instance to a target instance, workplace administrators may observe missing attachments and data discrepancies in their target instance.
-9.  [Places display on the wrong floor in Manage Directions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/troubleshooting-floors-overlap-manage-directions.md)  
-In Indoor Mapping Map Studio, floors appear to overlap when a place record has both Floor and Campus values.
 
 **Parent Topic:**[Indoor Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/Indoor-mapping.md)
 

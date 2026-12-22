@@ -8,8 +8,10 @@ product: GRC Common Functions
 classification: grc-common-functions
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using Approver Configurator for setting up approvals
@@ -19,9 +21,8 @@ The GRC: Approver Configurator application provides you with capabilities to def
 To set up multiple levels of approvals in your application, you must complete the following setup steps:
 
 1.  Set up an approval configuration record. For more information, see [Set up an approval configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-configurator.md).
-2.  Set up the approval levels. For more information, see [Assign an approval level for the approval configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-levels.md).
-3.  Set up assignment configurations. For more information, see [Set up auto-assignment for regulatory alerts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/set-up-assignment-configuration.md).
-4.  Set up the approval rules. For more information, see [Set up an approval rule for the approval level](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-rules.md).
+2.  Set up the approval levels. For more information, see [Assign approval level for approval configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-levels.md).
+3.  Set up the approval rules. For more information, see [Set up an approval rule for the approval level](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-rules.md).
 
 **Note:**
 
@@ -29,7 +30,7 @@ For more information on the roles in the GRC: Approver Configurator application,
 
 -   **[Set up an approval configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-configurator.md)**  
 Set up an approval configuration record to enable multiple levels of approvals and select approvers for each level based on approval rules.
--   **[Assign an approval level for the approval configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-levels.md)**  
+-   **[Assign approval level for approval configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-levels.md)**  
 Assign one or more approval levels for the approval configuration record to support each step of approval.
 -   **[Set up an approval rule for the approval level](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/set-up-approval-rules.md)**  
 Set up an approval rule for the approval level. You can define the source, filter conditions on the source table to which the approval rule is applied, approver type, and approvers in the record.

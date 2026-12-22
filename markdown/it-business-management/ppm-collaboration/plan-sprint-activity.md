@@ -7,9 +7,11 @@ release: brazil
 product: PPM Collaboration
 classification: ppm-collaboration
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Agile Development 2.0 integration with Project Portfolio Management, Explore Project Portfolio Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Plan sprints
@@ -32,15 +34,15 @@ Role required: scrum\_admin, scrum\_master, or scrum\_sprint\_planner
 
 4.  Use either of options to view all the active stories assigned to the team, but not assigned to any sprint in the Backlog section.
 
-<table id="choicetable_pgt_smy_p1b"><thead><tr><th align="left" id="d128240e96">
+<table id="choicetable_pgt_smy_p1b"><thead><tr><th align="left" id="d130409e98">
 
 Action
 
-</th><th align="left" id="d128240e99">
+</th><th align="left" id="d130409e101">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d128240e105">
+</th></tr></thead><tbody><tr><td id="d130409e107">
 
 **Using the drag feature**
 
@@ -48,7 +50,7 @@ Description
 
 This option can be used to move stories within the backlog, move stories from the backlog to any sprint, or move stories from one sprint to another. Point to a story in the backlog and drag it to the required location.
 
-</td></tr><tr><td id="d128240e117">
+</td></tr><tr><td id="d130409e119">
 
 **Using the keyboard**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Multicurrency, Configure, Demand Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Upgrade existing demands
@@ -34,15 +36,15 @@ Run these scheduled jobs on demand to upgrade your existing active and inactive 
 
 2.  Execute a scheduled job to upgrade your existing active and inactive demands.
 
-<table id="choicetable_ndl_hwg_2nb"><thead><tr><th align="left" id="d364018e84">
+<table id="choicetable_ndl_hwg_2nb"><thead><tr><th align="left" id="d374226e86">
 
 Demand type
 
-</th><th align="left" id="d364018e87">
+</th><th align="left" id="d374226e89">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d364018e93">
+</th></tr></thead><tbody><tr><td id="d374226e95">
 
 **Active demands**
 
@@ -52,7 +54,7 @@ Steps
 2.  Select **Execute Now**
  Executing the job copies all amounts in the cost-related fields of the demands in demand currency. The Baseline, Cost Plan, Cost Plan Breakdown, Benefit Plan, Benefit Plan Breakdown fields are also changed to the demand currency. You can’t edit the demand currency after the values in the functional currency fields are copied to the demand currency fields since the financial costs exist.
 
-</td></tr><tr><td id="d364018e119">
+</td></tr><tr><td id="d374226e121">
 
 **Inactive demands**
 

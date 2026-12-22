@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Oracle API credentials]
 breadcrumb: [Set up Oracle Cloud infrastructure \(OCI\) service accounts, Set up a cloud service account, Access to cloud environments for ITOM products, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create Oracle API credentials

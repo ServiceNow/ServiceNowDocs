@@ -8,6 +8,9 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Virtual Agent Designer interface reference, NLU reference, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Create a topic form
@@ -16,7 +19,7 @@ The Create a topic form is used to set the properties for a new conversational t
 
 The Create a topic form layout is similar to the Edit topic properties form layout found in the [Topic Properties tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-properties-tab.md). When you finish creating a topic using this form, the model type and topic types are locked in the Properties tab.
 
-\[Omitted image "vad-create-topic-form-nlu.png"\] Alt text:
+\[Omitted image "vad-create-topic-form-nlu.png"\] Alt text: Create a topic form for the NLU/Keyword model type, showing basic properties, NLU model and intent fields, and collapsed advanced properties sections.
 
 <table id="table_dzy_15h_cmb"><thead><tr><th>
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-01"
 reading_time_minutes: 1
 breadcrumb: [Configure, Task Mining, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create event filters to capture or exclude activity

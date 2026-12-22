@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use generative AI skills, Using AI in Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate recommended actions for products by using ServiceNow Otto for Software Asset Management \(SAM\)
@@ -93,15 +97,15 @@ When you run reconciliation with grouping, product summarization and recommended
 
 7.  You can perform the following actions on the generated recommended actions.
 
-<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d303038e290">
+<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d310085e292">
 
 Action
 
-</th><th align="left" id="d303038e293">
+</th><th align="left" id="d310085e295">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d303038e299">
+</th></tr></thead><tbody><tr><td id="d310085e301">
 
 **Regenerate icon**
 
@@ -111,7 +115,7 @@ Regenerates the list of recommended actions.
 
  You can find this icon in the top right corner of the Recommended actions box.
 
-</td></tr><tr><td id="d303038e314">
+</td></tr><tr><td id="d310085e316">
 
 **Feedback**
 

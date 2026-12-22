@@ -11,6 +11,12 @@ last_updated: "2026-09-10"
 reading_time_minutes: 9
 keywords: [smartsheet, integration profile, saas]
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Smartsheet
@@ -76,7 +82,6 @@ The Smartsheet integration supports two licensing models:
     -   Contributor \(free\)
     -   Guest \(free\)
     -   Provisional member \(free\)
-    -   Viewer \(free\)
 
 After the first subscription data is pulled, the integration determines which licensing model is in use. If the API returns the seat type data, the integration uses the USM model. If no seat type data is returned, the integration uses the legacy subscription model.
 
@@ -86,15 +91,15 @@ If you’re using Software Asset Workspace, the option to create the Smartsheet 
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d313589e422">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d320899e425">
 
 Interface
 
-</th><th align="left" id="d313589e425">
+</th><th align="left" id="d320899e428">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d313589e431">
+</th></tr></thead><tbody><tr><td id="d320899e434">
 
 **Core UI**
 
@@ -105,7 +110,7 @@ Action
 3.  Select **Smartsheet Integration Profile**.
 
 
-</td></tr><tr><td id="d313589e473">
+</td></tr><tr><td id="d320899e476">
 
 **Software Asset Workspace**
 
@@ -166,7 +171,7 @@ Type of integration profile. This field is automatically set to **Smartsheet Sub
         The Download Subscriptions subflow retrieves subscription data based on the licensing model in use:
 
         -   Legacy subscription model: Retrieves users classified as paid or free.
-        -   USM: Retrieves users for each supported seat type by iterating through the seat type subscription identifiers. Only Member users consume paid entitlements. Contributor, Guest, Provisional member, and Viewer users are classified as free.
+        -   USM: Retrieves users for each supported seat type by iterating through the seat type subscription identifiers. Only Member users consume paid entitlements. Contributor, Guest, Provisional, and member users are classified as free.
         If the USM subscription identifiers aren't present in your instance, the integration falls back to the legacy model behavior. Subscription identifiers are updated automatically by a scheduled job. If you experience issues with subscription data, verify that the scheduled job has run successfully.
 
     2.  In the Calculate Activity Subflow section, verify that the **Subflow** field is set to **Smartsheet Update User Activity**.

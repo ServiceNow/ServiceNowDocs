@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Explore, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Questionnaires in Field Service Management
@@ -29,6 +31,8 @@ Field Service Management supports the following two types of questionnaires.
 |----|-----------|--------------|
 |Survey-based questionnaire|Uses the Survey Designer to create a list of questions associated with a work order or task.|Survey Designer|
 |Smart Assessment questionnaire|Uses the Smart Assessment Engine template designer, with support for conditional questions, offline execution, and enhanced mobile integration via Now Mobile Agent.|Smart Assessment Engine \(Template Designer\)|
+
+**Note:** If you set a task to **Work in progress** while offline, the questionnaire doesn't appear until you go online and update the app cache.
 
 For more information on the questionnaire workflow and when to use survey-based v/s Smart Assessment questionnaires, see [Field Service Management questionnaires](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-management-questionnaires.md).
 

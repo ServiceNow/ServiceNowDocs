@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create or update list view for EAP work items
@@ -38,15 +40,15 @@ Configuration for EAP List View determines the columns that are displayed for a 
 
 5.  Create the EAP List View or update its configuration.
 
-<table id="choicetable_ap3_sy1_f1c"><thead><tr><th align="left" id="d288240e120">
+<table id="choicetable_ap3_sy1_f1c"><thead><tr><th align="left" id="d296385e122">
 
 Option
 
-</th><th align="left" id="d288240e123">
+</th><th align="left" id="d296385e125">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d288240e129">
+</th></tr></thead><tbody><tr><td id="d296385e131">
 
 **Create EAP List View**
 
@@ -59,7 +61,7 @@ Steps
 
 You can also rearrange them in the order of your choice.
 
-</td></tr><tr><td id="d288240e173">
+</td></tr><tr><td id="d296385e175">
 
 **Edit EAP List View**
 

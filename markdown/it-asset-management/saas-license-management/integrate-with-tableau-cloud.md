@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Tableau Cloud
@@ -104,15 +110,15 @@ If you’re using the Software Asset Workspace, the option to create the integra
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d39961e494">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d40398e500">
 
 Interface
 
-</th><th align="left" id="d39961e497">
+</th><th align="left" id="d40398e503">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d39961e503">
+</th></tr></thead><tbody><tr><td id="d40398e509">
 
 **Core UI**
 
@@ -123,7 +129,7 @@ Action
 3.  Select **Tableau Cloud**.
 
 
-</td></tr><tr><td id="d39961e545">
+</td></tr><tr><td id="d40398e551">
 
 **Software Asset Workspace**
 

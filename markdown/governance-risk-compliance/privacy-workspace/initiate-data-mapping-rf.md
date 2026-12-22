@@ -9,7 +9,9 @@ classification: privacy-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [RadarFirst configuration, Integrate with RadarFirst, Privacy Case Management, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [RadarFirst configuration, RadarFirst integration, Privacy Case Management, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Map breach assessment data to RadarFirst data elements and risk factors
@@ -18,7 +20,7 @@ Map the data elements and breach factors linked to the breach assessment regions
 
 ## Before you begin
 
-Role required: sn\_privacy.admin or sn\_privacy\_case.privacy\_case\_admin
+Role required: System administrator
 
 Map the regions in your instance with those of RadarFirst to proceed. For steps, see [Map regions and jurisdictions to RadarFirst regions and jurisdictions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/map-regions-to-rf.md).
 

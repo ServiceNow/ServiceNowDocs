@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Maintaining Digital resilience third-party registers, Manage, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an assessment and enhance digital resilience data
@@ -64,15 +66,15 @@ It's required that you review your contracts and third parties annually. You can
 
 7.  To export the record, select **Export**.
 
-<table id="choicetable_zpm_dmr_xcc"><thead><tr><th align="left" id="d208848e249">
+<table id="choicetable_zpm_dmr_xcc"><thead><tr><th align="left" id="d211499e251">
 
 Step
 
-</th><th align="left" id="d208848e252">
+</th><th align="left" id="d211499e254">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d208848e258">
+</th></tr></thead><tbody><tr><td id="d211499e260">
 
 **Select __File Type__.**
 
@@ -84,7 +86,7 @@ File type selected for the export. Available choices are:-   **Excel**
 -   **PDF**
 
 
-</td></tr><tr><td id="d208848e288">
+</td></tr><tr><td id="d211499e290">
 
 **Select __Delivery Type__.**
 
@@ -94,7 +96,7 @@ Delivery type selected for the export. Available choices are:-   **Download**
 -   **Email**
 
 
-</td></tr><tr><td id="d208848e310">
+</td></tr><tr><td id="d211499e312">
 
 **Select __Export.__**
 

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Dealer landing page
@@ -32,7 +34,7 @@ Campaigns
 
 </td><td>
 
-Displays the campaigns created for sales promotion and recall.
+Displays the campaigns created for sales promotion and recall.**Note:** Dealer service advisors and dealer sales agents of a non-operational dealership can't view active sales promotion and recall campaigns.
 
 </td></tr><tr><td>
 
@@ -85,7 +87,7 @@ Browse Services
 
 </td><td>
 
-Lists all the features supported by MCO.
+Lists all the features supported by MCO.**Note:** If the dealership status is non-operational, this section appears without any services for dealer service advisors and dealer sales agents.
 
 </td></tr><tr><td>
 
@@ -101,7 +103,7 @@ Active campaigns
 
 </td><td>
 
-Displays the list of all campaigns that are in active state.
+Displays the list of all campaigns that are in active state.**Note:** Dealer service advisors and dealer sales agents of a non-operational dealership can't view active campaigns.
 
 </td></tr><tr><td>
 

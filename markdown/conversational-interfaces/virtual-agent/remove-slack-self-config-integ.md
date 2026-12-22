@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Remove, self-configured, bot, integration, Slack]
 breadcrumb: [Integrating a self-configured bot with Slack workspace, Integrate Virtual Agent with Slack, Slack, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Remove the self-configured bot integration with Slack
@@ -31,7 +34,7 @@ Roles required: virtual\_agent\_admin or admin
 
 4.  In the Manage Slack Channel page, find the self-configured bot integration to remove from your ServiceNow instance.
 
-5.  Select the manage bot icon \[Omitted image "manage-bot-icon.png"\], and then select **Remove integration**.
+5.  Select the manage bot icon \[Omitted image "manage-bot-icon.png"\] Alt text:, and then select **Remove integration**.
 
     \[Omitted image "remove-self-bot-integration.png"\] Alt text: Remove integration option with self-configured bot.
 

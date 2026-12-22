@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [edit record, Lists, Collaborative Work Management]
-breadcrumb: [Manage lists in CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Manage lists in CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit a record from a list in CWM

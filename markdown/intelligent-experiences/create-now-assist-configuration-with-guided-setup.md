@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use ServiceNow Otto context menu for custom skill deployment, ServiceNow Otto context menu, ServiceNow Otto Experiences, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create ServiceNow Otto context menu configuration
@@ -46,11 +48,11 @@ Role required: sn\_skill\_builder.admin
 
     -   Record form field: Select this option to add the trigger on UI16 form.
     -   Custom location: Select this option to add the trigger on any other desired location.
-8.  If you select Record form fields, add the form fields where you want the ServiceNow Otto context menu icon.
+8.  Select Record form fields, add the form fields where you want the ServiceNow Otto context menu icon.
 
     **Note:** ServiceNow Otto context menu can only be set up at the table level. Filtering or configuring options based on specific record conditions is not supported.
 
-9.  Select **Custom location**, choose the context menu display type.
+9.  Select **Custom location** and choose the context menu display type.
 
     Choose between the following options of display:
 

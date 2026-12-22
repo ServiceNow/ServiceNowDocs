@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-11-16"
 reading_time_minutes: 2
 keywords: [MCP tools, quote details, quote header, quote lines, Advanced Approval Management AI, ServiceNow Otto for Advanced Approval Management]
-breadcrumb: [Advanced Approval Management AI, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+breadcrumb: [ServiceNow Otto for Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Get quote details in an MCP client
@@ -19,7 +21,7 @@ Retrieve quote header and line-level information using natural language in a Mod
 
 The following applications must be installed and configured on your ServiceNow instance:
 
--   Advanced Approval Management AI
+-   ServiceNow Otto for Advanced Approval Management
 -   Quote Management
 
 Input required: Number of an active quote.
@@ -49,8 +51,17 @@ The Get Quote Details tool enables you to retrieve information from a quote head
 
     For header-level requests, the MCP client returns information such as:
 
+    -   Account and contact.
+    -   Quote state, type, channel, and deal type.
+    -   Payment terms and term.
+    -   Total amount, monthly recurring revenue \(MRR\), annual recurring revenue \(ARR\), discount, and margin.
+    -   Quote version.
     For line-level requests, the MCP client returns information such as:
 
+    -   Product offerings, with bundle components nested under the bundle line.
+    -   Line type, quantity, and unit of measure.
+    -   List price, net price, and adjustment.
+    -   Recurring periodicity and contracted monthly and annual prices.
 
 ## Get quote details
 
@@ -65,5 +76,5 @@ For example:
 -   If you're a requester and the quote has not been submitted for approval, the MCP client asks if you want to preview the approval routing for the quote. If the quote is in a rejected state, the MCP client asks if you want to see the approval history. You can see who rejected the quote. The rejection reason appears on the Approvals tab of the quote in CRM Workspace. Update the quote accordingly before you resubmit it for approval.
 -   If you're an approver, the MCP client asks if you want to see your pending approvals so that you can take action on your approval requests.
 
-**Parent Topic:**[Using Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-advanced-approval-mgmt-ai.md)
+**Parent Topic:**[Using ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-advanced-approval-mgmt-ai.md)
 

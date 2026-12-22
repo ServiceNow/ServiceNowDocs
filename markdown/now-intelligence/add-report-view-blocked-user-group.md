@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-22"
 reading_time_minutes: 2
 breadcrumb: [Manage report view ACL assessments, ACL Assessment for Data Visualizations, Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Add report\_view ACL blocked user to authorized group

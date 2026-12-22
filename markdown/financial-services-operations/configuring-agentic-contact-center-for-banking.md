@@ -8,7 +8,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [configure]
-breadcrumb: [Agentic Contact Center for Banking, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Banking, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring Agentic Contact Center for Banking
@@ -57,15 +59,4 @@ Configure Agentic Contact Center for Banking by integrating your CCaaS provider,
 
     If required, create knowledge base articles that define any business rules or knowledge you want the AI agents to use as source information.
 
-
--   **[Install Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/install-agentic-contact-center-for-banking.md)**  
-If you have the admin role, you can install the Agentic Contact Center for Banking application \(app\_fso\_csr\).
--   **[Configure banking customer profile summarization in ServiceNow Otto for FSO](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-customer-profile-summarization-fso.md)**  
-Configure the Customer Profile Summarization skill in ServiceNow Otto for FSO to enable AI-powered summaries of banking customer information in Agentic Contact Center for Banking.
--   **[Configure banking customer interaction context summary skill in ServiceNow Otto for FSO](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-customer-contextual-summarization-fso.md)**  
-Configure the customer interaction context summary skill in ServiceNow Otto for FSO to enable AI-powered summaries when initiating a banking customer interaction in Agentic Contact Center for Banking.
--   **[Configure AI indexing for Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-ai-indexing-fso-contact-center.md)**  
-Configure AI indexing to enable intelligent search capabilities across financial accounts, cases, and customer interactions in Agentic Contact Center for Banking.
-
-**Parent Topic:**[Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/agentic-contact-center-for-banking-landing.md)
 

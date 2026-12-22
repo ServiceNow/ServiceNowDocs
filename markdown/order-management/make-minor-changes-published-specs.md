@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/make-minor-changes-published-specs.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-24"
 reading_time_minutes: 1
-breadcrumb: [Minor changes to published offerings, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Minor changes to published offerings, Publishing and managing catalog entity versions, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Make minor changes to published specifications
@@ -16,18 +18,7 @@ Make minor changes to certain fields in a published specification and its relate
 
 ## Before you begin
 
-Role required: admin
-
-## About this task
-
-1.  In the CRM Workspace, select the List view. 
-2.  Navigate to  **Specifications**. 
-3.  Select the specification to be changed \(Product, Service, or Resource\) and choose the appropriate tab \(related list\) for the entity to be changed.
-4.  Repeat step 3 for each specification entity that has minor changes. 
-5.  When you finish the changes, select **Save**.
-
-    The changes to the published specification are updated immediately.
-
+Role required: sn\_prd\_pm.product\_catalog\_manager or sn\_prd\_pm\_adv.catalog\_creator
 
 ## Procedure
 
@@ -74,7 +65,9 @@ Specification Characteristics
 
 </td><td>
 
-Order
+-   Order
+-   Mandatory \(you can clear it, but you can't select it again after you save\)
+
 
 </td></tr><tr><td>
 
@@ -90,10 +83,14 @@ Specification Relationships
 
 </td><td>
 
-Order
+-   Order
+-   Quantity characteristic
+
 
 </td></tr></tbody>
-</table>5.  Add a specification characteristic.
+</table>    To change Order or Mandatory for a characteristic, on the **Specification Characteristics** tab, select the value in the **Characteristic option** or **Mandatory** column. Selecting the value in the **Characteristic** column opens the characteristic definition instead.
+
+5.  Add a specification characteristic.
 
     1.  Navigate to the **Specification Characteristics** tab.
 
@@ -103,7 +100,7 @@ Order
 
         For a description of form fields, see [Create specification characteristics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-specification-characteristic.md).
 
-        The **Mandatory** and **Default** options are disabled.
+        The **Mandatory** and **Default** options are turned off.
 
     4.  Select **Save**.
 
@@ -115,10 +112,12 @@ Order
 
     3.  On the form, fill in the fields.
 
-        For a description of form fields, see [Create specification relationships, quantity mapping, and decomposition rules for Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-specification-rels.md).
+        For a description of form fields, see [Create specification relationships and quantity mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-specification-rels.md).
 
-        The **Mandatory** and **Default** options are disabled.
+        The **Mandatory** option is turned off.
 
     4.  Select **Save**.
 
+
+**Parent Topic:**[Minor changes to published product offerings and specifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/minor-updates-published-offerings-specs.md)
 

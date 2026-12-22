@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setup Integrated Facilities Management Integration Framework, Workplace Case Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a facilities management provider
@@ -42,7 +44,7 @@ A Facilities Management Provider record represents a third-party FM vendor that 
 
     **Note:** For more information about work order flows, see [Outbound flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-case-management/outbound-flows.md).
 
-    \[Omitted image "FM\_provider.png"\] Alt text:
+    \[Omitted image "FM\_provider.png"\] Alt text: Facilities Manager provider form.
 
 4.  Select **Submit**.
 

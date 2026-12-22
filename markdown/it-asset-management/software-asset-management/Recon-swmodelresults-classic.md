@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Software license usage, Using Software Asset Management classic, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Reconciliation and product results
@@ -19,6 +21,8 @@ Field descriptions for the reconciliation results, product results, and software
 ## Reconciliation results
 
 Reconciliation results are listed in the navigation path **Software Asset** &gt; **Reconciliation** &gt; **Historical Results**
+
+**Note:** The Core UI path for running software reconciliation is available only when the Software Asset Workspace store application is not activated. After the application is activated, run reconciliation from Software Asset Workspace. For steps, see [Run software reconciliation in the workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/run-recon-workspace.md).
 
 <table id="table_lrw_slt_ty"><thead><tr><th>
 

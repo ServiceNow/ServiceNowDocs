@@ -8,6 +8,16 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Using Service Request Playbooks, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Resolving a service request case by using playbooks in Public Sector Digital Services
@@ -82,15 +92,15 @@ Role required: admin, sn\_gsm.constituent\_agent, sn\_gsm.business\_agent, sn\_g
 
 2.  Do one of the following actions depending on whether or not you have duplicate cases.
 
-<table id="choicetable_lk3_nsm_gwb"><thead><tr><th align="left" id="d28334e375">
+<table id="choicetable_lk3_nsm_gwb"><thead><tr><th align="left" id="d29757e381">
 
 Options
 
-</th><th align="left" id="d28334e378">
+</th><th align="left" id="d29757e384">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d28334e384">
+</th></tr></thead><tbody><tr><td id="d29757e390">
 
 **If there are no duplicate cases**
 
@@ -98,7 +108,7 @@ Steps
 
 Select **Request inspection**, then check the box to confirm that there are no similar service requests.
 
-</td></tr><tr><td id="d28334e396">
+</td></tr><tr><td id="d29757e402">
 
 **If there are duplicate cases**
 
@@ -120,15 +130,15 @@ In the Decision stage, the Resolution code is `Void/Cancelled, Duplicate Issue` 
 
 4.  Do one of the following actions depending on whether a field service agent must be dispatched to the service request location.
 
-<table id="choicetable_srl_gtm_gwb"><thead><tr><th align="left" id="d28334e491">
+<table id="choicetable_srl_gtm_gwb"><thead><tr><th align="left" id="d29757e497">
 
 Option
 
-</th><th align="left" id="d28334e494">
+</th><th align="left" id="d29757e500">
 
  
 
-</th></tr></thead><tbody><tr><td id="d28334e499">
+</th></tr></thead><tbody><tr><td id="d29757e505">
 
 **If a field service agent must be dispatched**
 
@@ -142,7 +152,7 @@ Option
 3.  Once the work order has been fulfilled, select **Move to process** to move to the next activity.
 
 
-</td></tr><tr><td id="d28334e528">
+</td></tr><tr><td id="d29757e534">
 
 **If no field service agent must be dispatched**
 
@@ -172,15 +182,15 @@ Role required: admin, sn\_gsm.constituent\_agent, sn\_gsm.business\_agent, sn\_g
 
 2.  Do one of the following actions depending on whether a resource approval is required to proceed.
 
-<table id="choicetable_tpm_25m_gwb"><thead><tr><th align="left" id="d28334e638">
+<table id="choicetable_tpm_25m_gwb"><thead><tr><th align="left" id="d29757e646">
 
 Options
 
-</th><th align="left" id="d28334e641">
+</th><th align="left" id="d29757e649">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d28334e647">
+</th></tr></thead><tbody><tr><td id="d29757e655">
 
 **If a resource approval is required**
 
@@ -190,7 +200,7 @@ Steps
 2.  After all approvals have been received, select **Start work** to move to the **Perform work** activity.
 
 
-</td></tr><tr><td id="d28334e677">
+</td></tr><tr><td id="d29757e685">
 
 **If a resource approval is not required**
 
@@ -203,15 +213,15 @@ If no approvals are needed, select **Start work** to bypass the **Approve resour
 
 4.  Do one of the following actions depending on whether a field service agent must be dispatched to the service request location.
 
-<table id="choicetable_tgk_p5m_gwb"><thead><tr><th align="left" id="d28334e710">
+<table id="choicetable_tgk_p5m_gwb"><thead><tr><th align="left" id="d29757e718">
 
 Options
 
-</th><th align="left" id="d28334e713">
+</th><th align="left" id="d29757e721">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d28334e719">
+</th></tr></thead><tbody><tr><td id="d29757e727">
 
 **If a field service agent must be dispatched to the request location**
 
@@ -221,7 +231,7 @@ Steps
 2.  Fill in the required information and select **Submit**.
 
 
-</td></tr><tr><td id="d28334e743">
+</td></tr><tr><td id="d29757e751">
 
 **If no field service agent must be dispatched**
 

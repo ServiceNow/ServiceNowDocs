@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Modify, adapter card, templates, styles, Virtual Agent]
 breadcrumb: [Create custom chat integrations, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Modify adapter card styles for Virtual Agent

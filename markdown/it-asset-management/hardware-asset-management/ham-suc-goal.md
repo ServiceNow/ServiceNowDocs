@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # HAM Success Goal Details
@@ -166,7 +168,7 @@ Actual Count
 
 </td><td>
 
-The actual count from the success goal.This field appears only when **Goal Type** is is set to **Count**.
+The actual count from the success goal.This field appears only when **Goal Type** is set to **Count**.
 
 </td></tr><tr><td>
 

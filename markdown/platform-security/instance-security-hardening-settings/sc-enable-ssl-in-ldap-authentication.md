@@ -1,5 +1,5 @@
 ---
-title: Enable SSL in LDAP authentication \[Updated in Security Center 1.5 and 2.0\]
+title: Enable SSL in LDAP authentication
 description: Manage the encryption of LDAP authentication requests on your instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enable-ssl-in-ldap-authentication.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Authentication, Hardening settings, Platform Security]
 ---
 
-# Enable SSL in LDAP authentication \[Updated in Security Center 1.5 and 2.0\]
+# Enable SSL in LDAP authentication
 
 Manage the encryption of LDAP authentication requests on your instance.
 

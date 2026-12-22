@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [encryption, edge encryption, field encryption, cloud encryption, database encryption, key management, certificates, encryption, edge encryption, Java 21]
-breadcrumb: [ServiceNow AI Platform security release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform security release notes, Product release notes]
 ---
 
 # Encryption release notes
@@ -30,7 +30,7 @@ The ServiceNow® Encryption application protects your sensitive data and helps y
         -   Upgrade the Java version to Java 21 or later.
         -   Ensure you're on Zurich Patch 13 \(ZP13\) or Australia Patch 6 \(AP6\) or later. If you're on an earlier version, scheduled upgrade will not work.
     -   If you're using command-line upgrade, you must upgrade the Java version to Java 21 or later.
-    -   Java 17 is required to install Edge Encryption on versions Yokohama through Australia. Prior to upgrading to Brazil, you must upgrade to Java 21. See [Installing Edge Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/c_InstallEdgeEncryptionProxy.md) for installation details.
+    -   Java 17 is required to install Edge Encryption on versions Yokohama through Australia. Prior to upgrading to Brazil, you must upgrade to Java 21. See Installing Edge Encryption for installation details.
 
 ## Brazil Early Availability
 
@@ -40,6 +40,6 @@ Encryption updates for the Brazil Early Availability release.
 
 -   **Edge Encryption proxy now supports Java 21**
 
-    Install and run the Edge Encryption proxy on systems with Java 21.0 or later. You can now use newer Java versions for enhanced security and performance benefits. Current supported versions are Java 21.0 or later in the 21.x version series, and Java 17.0.3 or later in the 17.x version series. For installation details, see [Installing Edge Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/c_InstallEdgeEncryptionProxy.md).
+    Install and run the Edge Encryption proxy on systems with Java 21.0 or later. You can now use newer Java versions for enhanced security and performance benefits. Current supported versions are Java 21.0 or later in the 21.x version series, and Java 17.0.3 or later in the 17.x version series. For installation details, see Installing Edge Encryption.
 
 

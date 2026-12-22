@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an inbound request
@@ -26,7 +30,7 @@ Roles required: sn\_si.basic role or higher
 
     For example, **All** &gt; **Security Incident** &gt; **Inbound Requests** &gt; **Assigned to Me**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Fill in the fields on the form, as appropriate.
 
@@ -45,8 +49,8 @@ Roles required: sn\_si.basic role or higher
     |Description|The full description of the request, which is visible to the requester.|
     |Work notes|Work notes, which are visible to the requester.|
 
-4.  When you have completed your entries, click **Submit**.
+4.  When you have completed your entries, select **Submit**.
 
-5.  If you must escalate the request to a security incident, click **Convert to Security Incident**.
+5.  If you must escalate the request to a security incident, select **Convert to Security Incident**.
 
 

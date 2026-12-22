@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Fallback, language, Now Assist, Virtual Agent, sys\_language]
 breadcrumb: [Translate conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Specify a fallback language for locale-specific languages and LLM prediction

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Embed Care Team Portal in Epic, Configure, Care Team Portal, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create and Configure an Identity Provider in ServiceNow to Authenticate with Epic
@@ -39,9 +41,9 @@ Role required: admin
 
     -   Name – Enter a name for your Identity Provider \(for example, Epic OIDC\)
     -   Client ID – Input the Client ID created from your FHIR app on fhir.epic.com.
-    -   Well-Known Configuration IRL – Enter `[https://fhir.epic.com/interconnect-fhir-oauth/api/FHIR/R4/.well-known/openid-configuration](https://fhir.epic.com/interconnect-fhir-oauth/api/FHIR/R4/.well-known/openid-configuration)`.
+    -   Well-Known Configuration URL – Enter `[https://fhir.epic.com/interconnect-fhir-oauth/api/FHIR/R4/.well-known/openid-configuration](https://fhir.epic.com/interconnect-fhir-oauth/api/FHIR/R4/.well-known/openid-configuration)`.
 
-        **Note:** Verify this value with Epic as it may be different for your environment. The fhir.epic.com address is Epic's vendor sandbox endpoint. For your test and production instances, use your organization's FHIR server \(Interconnect\) endpoint.
+        **Note:** Verify this value with Epic as it may be different for your environment. For your test and production instances, use your organization's FHIR server \(Interconnect\) endpoint.
 
 5.  Select **Import.**
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [create RIDAC, new risk, new issue, new decision, new action, new change]
 breadcrumb: [Using RIDAC in Portfolio Planning Workspace, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create RIDAC for a planning item

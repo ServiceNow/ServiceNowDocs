@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Sales automation, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Sales Territory Management​
@@ -86,7 +88,7 @@ Sales Territory Manager
 
 </td><td>
 
-Role for managing resources of the assigned territory and its child territories.
+Role for managing resources of the assigned territory and its child territories. Grants access to the territories where the user is currently assigned as territory manager, and to their child territories. Users can view and manage memberships, responsibilities, and groups in those territories, and view territory conditions \(read-only\). Assigning a user as territory manager doesn't grant visibility on its own; the user must also hold this role.
 
 </td><td>
 

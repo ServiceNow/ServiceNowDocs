@@ -7,7 +7,7 @@ release: brazil
 topic_type: reference
 last_updated: "2026-11-05"
 reading_time_minutes: 67
-breadcrumb: [Available patches and hotfixes, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Brazil Patch 2
@@ -18,7 +18,7 @@ The Brazil Patch 2 release contains important problem fixes.
     -   Build date: 11-03-2026\_2245
     -   Build tag: glide-brazil-08-25-2026\_\_patch2-10-22-2026
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
@@ -36,21 +36,21 @@ Brazil Patch 2 includes fixes for security-related problems that affected certai
 
 ## Changes in Brazil Patch 2
 
--   **[Available system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/r_AvailableSystemProperties.md)**
+-   ****
 
     Used to enhance cross-scope access controls for the**getRefRecord\(\)** JavaScript API method to ensure authorization rules are followed consistently when retrieving information from other another application scope via the JavaScript method **getRefRecord\(\)**
 
-    glide.sys.fencing.restricted\_caller\_access.invalidation\_mode: Controls how the system invalidates Restricted Caller Access records when a source code record, such as a script include, in a cross-scope access table is committed in an update set. For more information about RCA privileges, see [Restricted caller access privilege settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/restricted-caller-access-privilege.md)
+    glide.sys.fencing.restricted\_caller\_access.invalidation\_mode: Controls how the system invalidates Restricted Caller Access records when a source code record, such as a script include, in a cross-scope access table is committed in an update set. For more information about RCA privileges, see 
 
--   **[High-churn field detection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/high-churn-field-detection-ais.md)**
+-   ****
 
     Some indexed source fields change so frequently that repeatedly reindexing them adds load to AI Search without adding search value. AI Search automatically identifies these high-churn fields and lets an admin decide whether to continue indexing them or to exclude them from the index going forward.
 
--   **[List of AI Search Datasource Churn Audit fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/churn-audit-fields-ais.md)**
+-   ****
 
     Field descriptions for the AI Search Datasource Churn Audit table, which lists fields that AI Search has flagged as high-churn.
 
--   **[Review high-churn field audit results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/review-churn-audit-results-ais.md)**
+-   ****
 
     Review fields that AI Search flagged as high-churn and decide whether to keep indexing them or exclude them from the index.
 
@@ -3891,5 +3891,5 @@ Unless any exceptions are noted, you can safely upgrade to this release version 
 -   [Brazil security and notable fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/brazil-security-notables.md)
 -   [All other Brazil fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/brazil-all-other-fixes.md)
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/available-versions.md)
 

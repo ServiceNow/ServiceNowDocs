@@ -1,6 +1,6 @@
 ---
 title: Create a demand channel
-description: Demand channels help organize and manage work by efficiently distributing resources. When creating a reservation rule, you can allocate a specific percentage of capacity to a particular demand channel. By tagging work orders or tasks with demand channels, you ensure they are routed correctly, improving resource allocation and scheduling accuracy.
+description: Demand channels help organize and manage work by efficiently distributing resources. When creating a reservation rule, you can allocate a specific percentage of capacity to a particular demand channel.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/field-service-management/workforce-optimization-for-field-service/create-a-demand-channel.html
 release: brazil
@@ -8,29 +8,31 @@ product: Workforce Optimization for Field Service
 classification: workforce-optimization-for-field-service
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Capacity and Reservations Management, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a demand channel
 
-Demand channels help organize and manage work by efficiently distributing resources. When creating a reservation rule, you can allocate a specific percentage of capacity to a particular demand channel. By tagging work orders or tasks with demand channels, you ensure they are routed correctly, improving resource allocation and scheduling accuracy.
+Demand channels help organize and manage work by efficiently distributing resources. When creating a reservation rule, you can allocate a specific percentage of capacity to a particular demand channel.
 
 ## Before you begin
 
 Role required: wm\_admin
 
-Ensure the Field Service Territory Planning \(com.snc.fsm\_territory\_planning\) plugin is installed.
+Enable Field Service Territory Planning and Field Service Capacity and Reservations Management. For more information, see [Activate Field Service Territory Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/Activate-fsm-territory-planning.md) and [Activate Field Service Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/capacity-management-plugin.md).
 
 ## About this task
 
-The scheduling system uses demand channel attributes \(conditions and order\) for capacity reservation rules based on demand channels. For more information, see [Create a reservation rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/capacity-reservations.md)
+By tagging work orders or tasks with demand channels, you ensure they are routed correctly, improving resource allocation and scheduling accuracy. The scheduling system uses demand channel attributes \(conditions and order\) for capacity reservation rules based on demand channels. For more information, see [Create a reservation rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/capacity-reservations.md)
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Field Service** &gt; **Capacity Management** &gt; **Demand Channel**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  On the form, fill the fields.
 
@@ -43,7 +45,7 @@ The scheduling system uses demand channel attributes \(conditions and order\) fo
 |Table|Table that the demand channel applies to. This field is read-only and the default value is `wm_task`.|
 |Condition|Conditions to filter the data. For example, setting the work type as "Installation" ensures the system checks the reservation rule for capacity usage when a task is received.|
 
-5.  Click **Submit**.
+5.  Select **Submit**.
 
     The demand channel is created. You can use the demand channel in the reservation rules.
 
@@ -60,6 +62,10 @@ Let's create a demand channel named "Install":
 6.  Condition: `work_type = Installation`
 
 By defining these fields, the "Install" demand channel in the reservation rule will help route installation related tasks correctly and ensure proper capacity allocation.
+
+## What to do next
+
+[Capacity reservation rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/capacity-reservations.md)
 
 **Related topics**  
 

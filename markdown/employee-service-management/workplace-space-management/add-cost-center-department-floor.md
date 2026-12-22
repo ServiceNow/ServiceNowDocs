@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Manage, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Allocate a cost center, department, or workplace entity
@@ -183,9 +185,7 @@ You can assign the allocation to the child locations such as areas, rooms, and s
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

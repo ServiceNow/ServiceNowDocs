@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Service account, private key, Google Dialogflow ES, NLU, Virtual Agent]
 breadcrumb: [Configure Google Dialogflow ES, Configure NLU in Virtual Agent, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Create a service account and private key in Google Dialogflow ES

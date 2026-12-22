@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Extend capabilities
@@ -23,6 +25,6 @@ To extend your Customer Service Management environment, integrate additional app
 |[Configure Customer Service Platform Analytics Solutions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configure-pa-r.md)|Configure Customer Service Platform Analytics Solutions to view preconfigured dashboards with actionable data visualizations to improve your business processes.|
 |[Configure the Platform Analytics Solution for Self-Service Analytics for Customer Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ssa-solution-config.md)|Configure Platform Analytics Solution for Self-Service Analytics to run diagnostics, review and customize components, and start collecting data.|
 |[Continual Improvement Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/cim-landing-page.md)|Request improvement opportunities, and implement phases and tasks to meet performance goals, track progress, and measure success.|
-|[Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md)|Create automated business process flows from your data to help analysts and process owners to analyze and optimize their business processes.|
+|[Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md)|Create automated business process flows from your data to help analysts and process owners to analyze and optimize their business processes.|
 |[Workforce Optimization for Customer Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configurable-wfo-cs.md)|Manage and maintain the productivity of your workforce and efficiently route work to your team, manage your team's skills and schedules, and monitor their performance.|
 

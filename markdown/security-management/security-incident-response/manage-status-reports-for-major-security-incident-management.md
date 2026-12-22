@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Manage MSIM status reports, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure Major Security Incident status reports
@@ -42,6 +46,8 @@ Following are the types of report categories that can be set up and viewed:
 -   **Executive Status Report** PDF
 
 These reports are configured and available for the user to select, view, and generate the report from the Major Security Incident Management workspace.
+
+**Note:** The PDF report types require the WebKit HTML to PDF plugin \(com.snc.whtp\) to be activated. For more information, see [Get started with MSIM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/get-started-with-msim.md).
 
 ## Mobile-friendly Executive Status Reports - Email
 

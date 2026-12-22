@@ -105,8 +105,8 @@ Functional impact
 
 </td><td>
 
-This remediation modified the SessionID when user navigates from unauthenticated page to authenticated pages. -   If you are using a proxy or hardcoding the SessionID when a user first logs in, or for any purpose, then there can be a potential functionality impact.
--   If you are using the SAML 2.0 plugin for Single Sign-on authentication, it might interfere with the session information sharing between the instance and the Identity Provider. In such case, you can set this property to false.
+This remediation modified the SessionID when user navigates from unauthenticated page to authenticated pages. -   If you're using a proxy or hardcoding the SessionID when a user first logs in, or for any purpose, then there can be a potential functionality impact.
+-   If you're using the SAML 2.0 plugin for Single Sign-on authentication, it might interfere with the session information sharing between the instance and the Identity Provider. In such case, you can set this property to false.
 
 </td></tr><tr><td>
 

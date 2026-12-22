@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Managing schedules and shifts, On-Call Scheduling, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure or update an On-Call shift
@@ -44,7 +46,7 @@ You can update the calendar only for the time zone specified in your user profil
 
 5.  Select an **Action**, as appropriate.
 
-<table id="choicetable_cvj_ztc_55"><tbody><tr><td id="d388569e139">
+<table id="choicetable_cvj_ztc_55"><tbody><tr><td id="d219697e141">
 
 **Provide coverage**
 
@@ -56,7 +58,7 @@ Select details of the member who will provide on-call coverage for another roste
 -   Shift end: Select the date on which the coverage will end.
  **Note:** The coverage is created between the start and end date of the shift based on its schedule time.
 
-</td></tr><tr><td id="d388569e166">
+</td></tr><tr><td id="d219697e168">
 
 **Schedule extra time**
 
@@ -67,7 +69,7 @@ Specify extra coverage for the selected shift. The following options appear when
 -   Shift end: Select the date on which the extra time will end.
 
 
-</td></tr><tr><td id="d388569e187">
+</td></tr><tr><td id="d219697e189">
 
 **Schedule time off**
 

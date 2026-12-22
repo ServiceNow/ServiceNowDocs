@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Reference, Verifi, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Pre-dispute resolution reference, Dispute Management, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # API Subflows and Endpoints
@@ -115,5 +117,4 @@ PATCH
 Runs once when EXPORTING status is received and the merchant response is stored. Sends \{"status": "CLOSED"\} as the mandatory issuer acknowledgment handshake. Case is excluded from further polling.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Financial Services Operations Integration with Verifi reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/referring-financial-services-operations-integration-with-verifi-cdrn.md)
-
+</table>

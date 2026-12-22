@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Request ITSM Roles - Request Management, Reference, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Components installed with ITSM Roles — Request Management
@@ -50,11 +52,11 @@ sn\_request\_read
 
 </td><td>
 
-Read access to the Request \(sc\_request\) or Requested Item \(sc\_req\_item\) only for a user who is also an approver of the request or requested item.**Note:** As there are future updates expected for the sn\_request\_read role, do not assign it to users without the business\_stakeholder role.
+Read access to the Request \(sc\_request\) or Requested Item \(sc\_req\_item\) only for a user who is also an approver of the request or requested item.**Note:** Because there are future updates expected for the sn\_request\_read role, do not assign it to users without the business\_stakeholder role.
 
 </td><td>
 
-NA
+N/A
 
 </td></tr><tr><td>
 
@@ -80,11 +82,11 @@ sn\_request\_comment\_write
 
 </td><td>
 
-Write access to the comments for the Requested Item \(sc\_req\_item\).**Note:** The sn\_request\_comment\_write role alone does not give access to comments write, you will need write access for the table.
+Write access to the comments for the Requested Item \(sc\_req\_item\).**Note:** The sn\_request\_comment\_write role alone does not give access to comments write. You need write access for the table.
 
 </td><td>
 
-NA
+N/A
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Request ITSM Roles - Request Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/request-itsm-roles-rm.md)

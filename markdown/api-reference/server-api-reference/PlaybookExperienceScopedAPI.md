@@ -1,6 +1,6 @@
 ---
 title: PlaybookExperience - Scoped
-description: The PlaybookExperience API provides methods for handling playbook executions.Cancel an individual playbook.Cancels playbook executions for a given parent record.Gets a list of playbook executions for a given parent record.Checks whether a parent record has playbook executions.Restarts an execution from the beginning \(the entire playbook\) or from a specific stage or activity of a playbook.Initiates a playbook for a parent record.
+description: The PlaybookExperience API provides methods for handling playbook executions.Cancel an individual playbook.Cancels playbook executions for a given parent record.Gets a list of playbook executions for a given parent record.Launches a specified playbook and returns the sys\_id of the resulting playbook context.Checks whether a parent record has playbook executions.Restarts an execution from the beginning \(the entire playbook\) or from a specific stage or activity of a playbook.Initiates a playbook for a parent record.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/api-reference/server-api-reference/PlaybookExperienceScopedAPI.html
 release: brazil
@@ -8,7 +8,7 @@ product: Server API Reference
 classification: server-api-reference
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 17
+reading_time_minutes: 20
 breadcrumb: [Server API reference, API reference, API implementation and reference]
 ---
 
@@ -1050,6 +1050,141 @@ Output:
 
 ```
 
+## PlaybookExperience - launchPlaybookSecure\(String processDefinitionId, GlideRecord parentRecord, Object playbookInputs\)
+
+Launches a specified playbook and returns the sys\_id of the resulting playbook context.
+
+Use this method to launch a playbook through an external system callback, business rule, scheduled job, UI action, or decision inside a flow.
+
+This method performs the following actions:
+
+-   Checks that the calling user has permission to launch the playbook.
+-   Resolves the latest published snapshot for the process definition.
+-   Validates the parent record against the snapshot's parent table.
+-   Applies the playbook's run strategy.
+-   Launches the latest published version of the playbook.
+
+The calling user must have the launch permissions configured for the playbook in Playbook Designer. The user must either be signed in, or the playbook must be configured for public access. For playbooks that aren't on-demand, the user also must have write access to the parent record \(the record to run the playbook against\).
+
+**Note:** This method can only be used on playbooks authored with the multi-trigger feature \(snapshot schema version 3 or later\). The playbook must have a published version.
+
+<table id="table_lps_prm_a1k" class="parameters"><thead><tr><th>
+
+Name
+
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+processDefinitionId
+
+</td><td>
+
+String
+
+</td><td>
+
+Sys\_id of the playbook to launch.Table: Process Definition \[sys\_pd\_process\_definition\]
+
+</td></tr><tr><td>
+
+parentRecord
+
+</td><td>
+
+GlideRecord
+
+</td><td>
+
+The record to run the playbook against. The table containing the record must match the parent table defined in the playbook.Required if the playbook defines a parent table. If the playbook doesn't define a parent table, pass `null`.
+
+For on-demand \(standalone\) playbooks, this parameter is ignored and the method creates a playbook execution record to act as the parent.
+
+The sys\_id of the parent record is automatically added to the **playbookInputs**.
+
+</td></tr><tr><td>
+
+playbookInputs
+
+</td><td>
+
+Object
+
+</td><td>
+
+Optional. Playbook input values to supply when the playbook launches, as name-value pairs. Each name is a playbook input defined in Playbook Designer.```
+{
+  "<input name>": <value>
+}
+```
+
+Default: Empty object. No input values are passed.
+
+</td></tr></tbody>
+</table><table id="table_lps_ret_b2m" class="returns"><thead><tr><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+String
+
+</td><td>
+
+Sys\_id of the playbook context started by the method. Use this value to query, monitor, or reference the running playbook. Table: Process Executions \[sys\_pd\_context\]
+
+If the playbook can't be started, the method throws an exception. Possible exceptions:
+
+-   `You do not have permission to launch this playbook!`: The calling user must have the launch permissions configured for the playbook in Playbook Designer.
+-   `PlaybookExperience.launchPlaybook is not supported without multi trigger feature!`: The playbook was authored without the multi-trigger feature \(snapshot schema version 2 or earlier\). Update the playbook to use multiple triggers.
+-   `Must provide the parent record!`: The playbook defines a parent table, but **parentRecord** is `null` or isn't a valid record.
+-   `Parent record provided does not match the parent table in the snapshot!`: The **parentRecord** table is different from the parent table defined in the playbook. Pass a record from the playbook's parent table.
+-   `Parent table not found in the snapshot!`: A parent record was passed, but the playbook doesn't define a parent table. Pass `null` for **parentRecord**.
+-   `The playbook specified can't be launched because of its run strategy`: The run strategy defined in the playbook doesn't allow another execution to start for this **parentRecord**. For example, a run-once playbook already ran on this record.
+-   `UIPlaybookProviderNotFoundException`: The Playbook Experience Core plugin \(com.glide.playbook\_experience.config\) isn't active.
+
+</td></tr></tbody>
+</table>This example shows how to launch a playbook for a requested item record and pass two input values when the playbook launches.
+
+```
+// Sys_id of a published playbook in the Process Definition [sys_pd_process_definition] table
+var processDefinitionId = 'PROCESS_DEFINITION_SYS_ID';
+
+// Parent record. The table must match the parent table defined in the playbook.
+var parentRecord = new GlideRecord('sc_req_item');
+parentRecord.get('SC_REQ_ITEM_SYS_ID');
+
+// Playbook input values, keyed by playbook input name
+var playbookInputs = {
+  'priority': 'high',
+  'requested_for': gs.getUserID()
+};
+
+// Try/catch block to handle exception when the playbook can't be launched
+try {
+  var contextId = sn_playbook.PlaybookExperience.launchPlaybookSecure(processDefinitionId, parentRecord, playbookInputs);
+  gs.info('Playbook launched. Context sys_id: ' + contextId);
+} catch (e) {
+  gs.error('Unable to launch playbook: ' + e.message);
+}
+```
+
+Output:
+
+```
+Playbook launched. Context sys_id: 3f2a9c1e47d0f210a1b2c3d4e5f60718
+```
+
 ## PlaybookExperience - parentRecordContainsPlaybook\(GlideRecord parentRecord, String scopedName\)
 
 Checks whether a parent record has playbook executions.
@@ -1446,6 +1581,8 @@ Output:
 ## PlaybookExperience - triggerPlaybook\(String scopedName, GlideRecord parentRecord\)
 
 Initiates a playbook for a parent record.
+
+**Note:** This method is deprecated. Use [launchPlaybookSecure\(\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/server-api-reference/PlaybookExperienceScopedAPI.md) instead.
 
 |Name|Type|Description|
 |----|----|-----------|

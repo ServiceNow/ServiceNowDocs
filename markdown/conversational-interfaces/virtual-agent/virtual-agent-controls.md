@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Virtual Agent, Designer, controls, topic flow, read, create, update, records]
 breadcrumb: [Assistant Designer interface reference, Reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Assistant Designer controls

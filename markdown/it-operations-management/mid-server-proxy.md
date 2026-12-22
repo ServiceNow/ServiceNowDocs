@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Install and configure MID Servers to access cloud environments, Access to cloud environments for ITOM products, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Proxy server configuration for MID Servers used for Cloud Discovery and Cloud Provisioning and Governance

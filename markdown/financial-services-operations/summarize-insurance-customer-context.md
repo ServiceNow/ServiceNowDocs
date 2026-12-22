@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [insurance interaction context summary, summarize insurance customer interaction, relevant details for this call, insurance interaction page ai summary, now assist insurance interaction skill, insurance csr interaction summary, agentic contact center insurance context summary]
-breadcrumb: [Using Agentic Contact Center for Insurance, Agentic Contact Center for Insurance, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Using Agentic Contact Center for Insurance, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Summarize an insurance customer interaction in Agentic Contact Center for Insurance

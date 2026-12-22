@@ -1,5 +1,5 @@
 ---
-title: Escape JavaScript \[Updated in Security Center 1.3\]
+title: Escape JavaScript
 description: Use the glide.html.escape\_script property to force escape from JavaScript \(&lt;script&gt;&lt;/script&gt;\) tags in HTML fields during list views.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-escape-javascript.html
@@ -12,13 +12,13 @@ reading_time_minutes: 1
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
-# Escape JavaScript \[Updated in Security Center 1.3\]
+# Escape JavaScript
 
 Use the **glide.html.escape\_script** property to force escape from JavaScript \(`<script></script>`\) tags in HTML fields during list views.
 
 The glide property **glide.html.escape\_script** helps sanitize HTML fields. If **glide.html.escape\_script**is not set to the recommended value of true, then inputs will not be sanitized for HTML fields \(output encoding\) from a backend Java context by removing embedded JavaScript. Javascript in HTML fields can lead to stored and reflected XSS. The ability to have XSS can lead to easily attained privilege escalation to higher roles such as admin where more lateral movement can be taken.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

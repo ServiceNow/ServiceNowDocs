@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Playbook for Legal Request, MSIM Playbooks, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using the Legal Request playbook
@@ -32,16 +36,16 @@ Role required: sn\_msi.workspace\_manager.
 
 3.  Select the **Legal Request Playbook**.
 
-4.  Click each lane to know what tasks have been performed by this playbook.
+4.  Select each lane to know what tasks have been performed by this playbook.
 
-5.  Click **Analysis** to see the list of activities performed in the Analysis phase.
+5.  Select **Analysis** to see the list of activities performed in the Analysis phase.
 
     You have the option to change it as per your requirements.
 
-6.  Similarly, you can click Contain, Eradicate, and Review to view the list of activities that have been performed in the respective phase.
+6.  Similarly, you can select Contain, Eradicate, and Review to view the list of activities that have been performed in the respective phase.
 
     You have the option to change them as per your requirements. If there’s any remaining activity or user action that you need to perform, it’s displayed in the respective phase.
 
-7.  If there’s any remaining activity or user action required in any of the phases, click the respective phase and perform the action to complete the activity.
+7.  If there’s any remaining activity or user action required in any of the phases, select the respective phase and perform the action to complete the activity.
 
 

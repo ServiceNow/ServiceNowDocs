@@ -9,7 +9,7 @@ classification: employee-experience-foundation
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Integration for Agent Experience, Explore, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
+breadcrumb: [Employee Center \(Pro\), Employee Service Management]
 ---
 
 # Meeting Extensions for Microsoft Teams
@@ -31,11 +31,4 @@ You must perform the following activities to integrate Meeting Extensions app in
     -   [Integrate Meeting Extensions self-configured app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/setup-meeting-extensibility-single-tenant.md)
 
 To use Meeting Extensions for Microsoft Teams with ServiceNow, see [Use Microsoft Teams Meeting Extensions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/c-agent-ex-use-meet-ext.md).
-
-**Parent Topic:**[Explore Microsoft Teams integration for Agent Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/c_agent_experience.md)
-
-**Related topics**  
-
-
-[Notify connector for Microsoft Teams]()
 

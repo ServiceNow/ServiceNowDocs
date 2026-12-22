@@ -7,10 +7,12 @@ release: brazil
 product: Work Order Management
 classification: work-order-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-25"
 reading_time_minutes: 1
 keywords: [create work order, AI agent, mobile, image]
 breadcrumb: [Create a task, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a work order on ServiceNow Agent using ServiceNow Otto for Field Service Management \(FSM\)
@@ -18,6 +20,8 @@ breadcrumb: [Create a task, ServiceNow Agent mobile app, Completing work on mobi
 Create a work order on the ServiceNow Agent mobile application using ServiceNow Otto for Field Service Management \(FSM\) from a text description or an image of the issue.
 
 ## Before you begin
+
+Make sure that an admin has turned on the Create work order AI agent. It must be offered in the ServiceNow Otto® Virtual Agent for FSM assistant \(Otto chat assistants channel in AI Agent Studio\). For more information, see [Configure the Create Work Order AI Agent for the ServiceNow Otto Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-create-work-order-ai-agent.md).
 
 Role required: wm\_qualifier or wm\_dispatcher or wm\_agent
 

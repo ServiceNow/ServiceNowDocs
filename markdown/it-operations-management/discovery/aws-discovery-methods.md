@@ -11,6 +11,8 @@ last_updated: "2026-10-15"
 reading_time_minutes: 5
 keywords: [Patterns, AWS, Cloud, Discovery, Visibility, CMDB, Service Graph Connector, Configuration Item]
 breadcrumb: [Cloud discovery solutions comparison, Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS discovery solutions comparison
@@ -138,7 +140,7 @@ The CI class, in most cases, is applicable to both solutions. If it's not applic
 |AWS::ElasticLoadBalancing::LoadBalancer|Yes|Yes|cmdb\_ci\_cloud\_load\_balancer|
 |AWS::ElasticLoadBalancingV2::LoadBalancer|Yes|Yes|cmdb\_ci\_cloud\_load\_balancer|
 |Amazon::S3::Bucket|Yes|Yes|cmdb\_ci\_cloud\_object\_storage|
-|Organizations|Yes|Yes|cmdb\_ci\_cloud\_org or cmdb\_ci\_cloud\_service\_account|
+|AWS::Organizations::Organization|Yes|Yes|cmdb\_ci\_cloud\_org|
 |Organizations::AWS accounts|Yes|Yes|cmdb\_ci\_cloud\_service\_account|
 |AWS::EC2::Subnet|Yes|Yes|cmdb\_ci\_cloud\_subnet|
 |AWS SSM agents|Yes|No|cmdb\_ci\_cloud\_system\_management\_agent|

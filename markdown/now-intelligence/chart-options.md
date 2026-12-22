@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
+keywords: [chart options, KPI details, analysis options, time series options, chart type]
 breadcrumb: [Examining indicators, KPI Details, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Chart options in KPI Details

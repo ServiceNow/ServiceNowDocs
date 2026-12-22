@@ -10,6 +10,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Translate conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Language detection and dynamic machine translation in Virtual Agent in enhanced chat
@@ -18,7 +21,7 @@ Enable a combination of language detection and machine translation for Virtual A
 
 ## Why enable language detection and dynamic translation
 
-Chat users are more comfortable having conversations in their preferred language. Their preferred language is set in the user's profile language preference. For example, Virtual Agent greets users in the preferred language specified in their user profile. If a user responds in another language, Virtual Agent can detect the change. Depending on your user experience, users either receive a prompt regarding whether they'd like to switch the conversational language to the detected language or the conversational language updates automatically to the detected language. After the language is switched to the detected language, that language becomes the conversation's language for the remainder of the conversation. In many cases, users don't have control over their preferred language, particularly if they are guest users.
+Chat users are more comfortable having conversations in their preferred language. Their preferred language is set in the user's profile language preference. For example, Virtual Agent greets users in the preferred language specified in their user profile. If a user responds in another language, Virtual Agent can detect the change. Users receive a prompt regarding whether they'd like to switch the conversational language to the detected language. If they accept the prompt to switch to the detected language, that language becomes the conversational language for the remainder of the conversation. In many cases, users don't have control over their preferred language, particularly if they are guest users.
 
 Preferred language is the language set in a user's profile. Detected language is the language a user actually types in a conversation.
 
@@ -45,16 +48,7 @@ Dynamic translation is applicable to:
 
 When you enable language detection and Dynamic Translation for Virtual Agent for other languages, a variety of diverse users gain access to your Virtual Agent chat environment.
 
-Language detection is only applicable to the first utterance entered into the conversation. Conversational language switching cannot occur mid-conversation. During enhanced chat conversations, the conversational language automatically switches to the user's detected language. This automatic switch can occur when a user enters an utterance at the start of a new conversation or within the home page’s search field. If the conversational language does not automatically switch to the detected language, the preferred conversational language continues. The following list details the few exceptions in an enhanced chat conversation that would not automatically switch the conversational language:
-
--   The language plugin for the user's detected language is not installed.
--   The language plugin for the user's detected language was not installed and dynamic translation wasn't turned on.
--   The confidence level of the detected language didn't meet the threshold.
-
-    **Note:** If the conversational language does not automatically switch to the detected language, restart the conversation and try entering a more specific utterance. Entering a more specific utterance may improve the confidence score and lead to an automatic switch to the user’s detected language.
-
-
-When language detection is turned off, no conversational language switching can occur.
+Language detection is only applicable to the first utterance entered into the conversation. Conversational language switching cannot occur mid-conversation. Language detection prompts users with a question regarding whether they'd like to switch the conversational language during Virtual Agent enhanced chat conversations. When language detection is turned off, no conversational language switching can occur.
 
 The default system language sets all users’ default session language. That user's default session language is what sets the conversational language. When a user types an utterance that is not recognized as the system language, the results depend upon your configuration for that language.
 
@@ -76,7 +70,13 @@ Language detection is enabled, but not Dynamic Translation
 
 Language responses can show up differently depending on whether those topics have been translated. The conversation language may continue in the detected language if translated content for those topics already exists. If translated content doesn't exist, the conversation continues in the preferred conversational language.
 
- If the detected language is a locale or other language code that has been configured with a fallback language, the conversational language would either switch to a previously translated language, or the conversation would continue in the preferred conversational language.
+ If the detected language is a locale or other language code that has been configured with a fallback language, Virtual Agent asks the user if they want to switch the conversation to the fallback language.
+
+ For example, if the detected language is Mexican Spanish \(mx-es\), and Spanish \(es\) has been designated as the fallback language, Virtual Agent asks: `I have detected you are typing in Spanish. Would you like to switch the conversation to Spanish? (Yes/No)`
+
+ If the user selects **Yes**, the fallback language is used for topic discovery and topic display. This continues until the conversation ends.
+
+ If the user selects **No**, Virtual Agent does not prompt them again during the conversation.
 
 </td></tr><tr><td>
 
@@ -84,9 +84,13 @@ Language detection and Dynamic Translation are enabled
 
 </td><td>
 
-If the detected language is enabled for dynamic translation in Virtual Agent Chat Settings and the confidence level is met, the conversation automatically switches to the detected language.
+If the detected language is enabled for dynamic translation, Virtual Agent asks the user whether to switch the conversation to the detected language.
 
- For example, the preferred conversational language is in English but the user types a message in Spanish. The conversation language automatically switches to Spanish. The user sees the whole conversation in Spanish even though only the Virtual Agent response is dynamically translated and not the user's message. When the user starts a new chat, the preferred conversational language resumes. In this example, English would be the conversational language and the user must enter an initial message in Spanish to trigger language detection so that they can have another conversation in Spanish.
+ For example, the preferred conversational language is in English, but the user types the first utterance in Spanish. The user receives a prompt asking whether they'd like to switch the conversation to Spanish. The prompt reads, `I have detected you're typing in Spanish. Would you like to switch the conversation to Spanish? (Yes/No)`
+
+ If the user selects **No**, Virtual Agent doesn't prompt them again during the conversation and the conversation continues in English.
+
+ If the user selects **Yes**, the user's prompt is translated to the detected language. In this example, the conversation continues in Spanish and Virtual Agent expects the user to continue chatting in Spanish. After the conversation ends and the user restarts a new conversation by reloading their browser or initially navigating to a portal with no conversation in progress, the prior conversational language \(Spanish in this example\) continues.
 
 </td></tr></tbody>
 </table>The language detection and dynamic machine translation process operates according to the following principles:

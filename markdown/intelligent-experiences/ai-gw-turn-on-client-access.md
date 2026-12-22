@@ -9,6 +9,8 @@ last_updated: "2026-10-26"
 reading_time_minutes: 1
 keywords: [client access control, access management, system property]
 breadcrumb: [Control client access, Configure, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Turn on client access control for your instance

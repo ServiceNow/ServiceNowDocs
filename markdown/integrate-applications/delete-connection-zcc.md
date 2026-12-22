@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Update an established connection, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Delete a connection
@@ -34,7 +36,7 @@ A connection admin can remove an established connection from the Zero Copy Conne
 
 3.  Delete the connection immediately if it doesn't have any associated tables or delete the associated tables and then delete the connection.
 
-<table id="choicetable_wv5_lmf_w2c"><tbody><tr><td id="d685709e122">
+<table id="choicetable_wv5_lmf_w2c"><tbody><tr><td id="d682353e124">
 
 **Delete a connection without any associated tables**
 
@@ -44,7 +46,7 @@ A connection admin can remove an established connection from the Zero Copy Conne
 2.  In the confirmation dialog box, select **Delete**.
 
 
-</td></tr><tr><td id="d685709e152">
+</td></tr><tr><td id="d682353e154">
 
 **Delete a connection with associated tables**
 

@@ -1,6 +1,6 @@
 ---
 title: Language Asset Management
-description: Enhance localization in your instance with Language Asset Management in Localization Workspace. You can upload glossaries to Language Asset Management for editing and storage.
+description: Enhance localization in your instance with Language Asset Management in Language Governance Center. You can upload glossaries to Language Asset Management for editing and storage.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/localization-workspace/lw-language-asset-management.html
 release: brazil
@@ -9,16 +9,18 @@ classification: localization-workspace
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, ServiceNow AI Platform]
+breadcrumb: [Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Language Asset Management
 
-Enhance localization in your instance with Language Asset Management in Localization Workspace. You can upload glossaries to Language Asset Management for editing and storage.
+Enhance localization in your instance with Language Asset Management in Language Governance Center. You can upload glossaries to Language Asset Management for editing and storage.
 
 ## Glossaries in Language Asset Management
 
-From version 3.0.0, the Language Asset Management area of Localization Workspace enables you to upload glossaries, which are lists of terms with translations that you provide. Each source term in a glossary can have translations into multiple languages. You can create multiple glossaries. In the Australia release, glossaries are available for storage and editing only.
+From version 3.0.0, the Language Asset Management area of Language Governance Center enables you to upload glossaries, which are lists of terms with translations that you provide. Each source term in a glossary can have translations into multiple languages. You can create multiple glossaries. In the Australia release, glossaries are available for storage and editing only.
 
 From version 4.0, you can use an AI skill to generate a glossary of terms derived from Knowledge Base articles. For information see [Globalization Terminology Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-terminology-agent.md).
 
@@ -46,9 +48,9 @@ You can include self-localized languages when uploading glossaries with the spre
 To activate languages in sys\_language, [install language plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/system-localization/t_ActivateALanguage.md). To self-localize an unsupported language, see [Create a language record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/system-localization/t_CreateANewLanguageRecord.md).
 
 -   **[Globalization Terminology Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-terminology-agent.md)**  
-Generate a glossary of terms based on your English-language Knowledge Base articles. Use the glossary of terms to enhance language governance, quality, and consistency across the platform. Available from version 4.0 of Localization Workspace.
+Generate a glossary of terms based on your English-language Knowledge Base articles. Use the glossary of terms to enhance language governance, quality, and consistency across the platform. Available from version 4.0 of Language Governance Center.
 -   **[Upload glossaries to Language Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-lam-upload-glossaries.md)**  
-Upload glossaries to the Language Asset Management area of Localization Workspace. Create a glossary by entering source terms and translations in the provided spreadsheet template, then uploading the completed spreadsheet to Language Asset Management.
+Upload glossaries to the Language Asset Management area of Language Governance Center. Create a glossary by entering source terms and translations in the provided spreadsheet template, then uploading the completed spreadsheet to Language Asset Management.
 -   **[Edit a glossary in Language Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-lam-edit-glossary.md)**  
 Edit the contents of your glossary in Language Asset Management. Modify existing terms and translations or add more.
 -   **[Export a glossary from Language Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-lam-export-glossary.md)**  

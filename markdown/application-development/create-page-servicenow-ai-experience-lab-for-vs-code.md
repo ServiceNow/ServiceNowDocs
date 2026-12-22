@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/create-page-servicenow-ai-experience-lab-for-vs-code.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
 keywords: [ServiceNow AI Experience Lab for VS Code, Create page, ServiceNow AI Experience Framework]
 breadcrumb: [Create a new experience, Use, ServiceNow Lux Lab for VS Code extension, Building pro-code applications, Developing your application, Classic app development, Building applications]
@@ -20,6 +20,8 @@ Create a page using the ServiceNow Lux Lab for VS Code extension to create tailo
 This procedure describes how to create pages for new experiences. To create a page that extends an existing experience, see [Create a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-page-existing-servicenow-ai-experience-lab-for-vs-code.md).
 
 The following procedure describes how to complete this task manually. You can also complete the task using agentic development tools, such as Claude Code.
+
+When you use **Lux: Create Page**, you can start the page from a base template or clone an existing page from your connected instance. For more information, see [Clone a page or widget from an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/clone-from-instance-servicenow-ai-experience-lab-for-vs-code.md).
 
 ## Before you begin
 
@@ -98,7 +100,7 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade
 
 </td></tr></tbody>
 </table>## Procedure
@@ -109,32 +111,30 @@ ServiceNow instance
 
 2.  In your experience, create a page.
 
-    -   Create a page manually in the explorer panel.
-        1.  Select the /pages folder.
-        2.  With the /pages folder highlighted, select the create folder icon \[Omitted image "create-folder-icon.png"\] Alt text: or right click and select **New folder**.
-        3.  Enter a name for the new folder and select the Enter key.
-        4.  In the new folder, select the create file icon \[Omitted image "create-file-icon.png"\] Alt text:or right click in the folder and select **New file**.
     -   Create a page using the command palette.
         1.  Access the command palette by pressing Ctrl+Shift+P on Windows or Command+Shift+P on macOS, or by navigating to **View** &gt; **Command Palette**.
-        2.  Select **Lux: Create page**.
+        2.  Select **Lux: Create Page**.
+        3.  Enter a name for the page and select the Enter key.
+        4.  Enter a URL route for the new page and select the Enter key.
+        5.  Select how you want to start the page.
+            -   Select **Start from base template** to start from the standard page boilerplate.
+            -   Select **Clone from existing** to start from a page that already exists on your connected instance.
+        6.  If you selected **Clone from existing**, select the page that you want to clone.
+
+            Search by route, title, or tag. For more information about cloning, see [Clone a page or widget from an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/clone-from-instance-servicenow-ai-experience-lab-for-vs-code.md).
+
     -   Create a page conversationally using Claude Code or your preferred AI tool.
         1.  Open the panel for your preferred AI tool.
         2.  Enter a prompt describing the page that you want to create.
 
             For example, `Create a new page in my example-experience project.`
 
-3.  Enter a name for the page and select the Enter key.
-
-4.  Enter a URL route for the new page and select the Enter key.
-
-    After entering the URL route, the ServiceNow Lux Lab for VS Code extension creates the folder and page file using the information you provided.
-
-    \[Omitted image "servicenow-lux-lab-vs-code-page-folder.png"\] Alt text: The pages folder showing a new page subfolder containing page.js.
-
 
 ## Result
 
 Your new page is created. You can now add elements to the page and preview as needed.
+
+\[Omitted image "servicenow-lux-lab-vs-code-page-folder.png"\] Alt text: The pages folder showing a new page subfolder containing page.js.
 
 ## What to do next
 

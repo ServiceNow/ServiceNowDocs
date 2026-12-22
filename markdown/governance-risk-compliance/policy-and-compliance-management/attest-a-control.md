@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage controls, Classic UI, Use, Policy and Compliance Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Attest a control
@@ -32,7 +34,7 @@ When controls are attested, a new questionnaire is created. As a result, attesta
 
 2.  Open the attestation and review the details.
 
-<table id="choicetable_ehk_qqs_dw"><tbody><tr><td id="d439280e103">
+<table id="choicetable_ehk_qqs_dw"><tbody><tr><td id="d444328e105">
 
 **If you are unable to answer the questions**
 
@@ -44,7 +46,7 @@ When controls are attested, a new questionnaire is created. As a result, attesta
 
  The list of attestations refreshes when you reassign an attestation to another user.
 
-</td></tr><tr><td id="d439280e134">
+</td></tr><tr><td id="d444328e136">
 
 **If you are able to answer the questions**
 

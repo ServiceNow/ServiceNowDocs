@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/it-service-management/manage-in
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 keywords: [ITSM MCP Server, incident management, incidents, incident investigation, knowledge graph, SLA analysis, multi-hop queries, natural language prompts, AI workflow]
 breadcrumb: [Activate the ITSM MCP Server, ITSM MCP Server, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage incidents using the ITSM MCP Server
@@ -97,6 +99,28 @@ For information on tools, see [ITSM MCP Server tools reference](https://raw.gith
         -   "Find the user Abel Tuter."
         -   "Who is on the Network Operations team?"
         -   "List users with the itil role."
+    -   **6. incident.create: Creates an incident through a guided workflow that checks for self-service solutions such as knowledge base deflection, relevant KB articles, matching catalog items, and duplicates before creating the incident.**
+
+        **Important:**
+
+        -   This tool is turned on by default and uses the [Create incident AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/itsm-create-incident-ai-agent.md) as an MCP tool. To configure, see [Configure the Create incident AI agent as an MCP tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-ai-agent-as-mcp-tool.md).
+        -   Make sure the incident.create\_incident tool that creates incidents using REST API is turned off when you use the incident.create tool.
+        Example prompts:
+
+        -   "Create an incident. My laptop won't start."
+        -   "I need to log an issue. My VPN keeps disconnecting."
+        -   "File a ticket. I can't access my email."
+    -   **7.incident.create\_incident: Creates an incident using the REST API without invoking any additional checks or agents.**
+
+        Example prompts:
+
+        -   "Create an incident for the network issue."
+        -   "My laptop is broken"
+        -   "I can't connect to the VPN."
+        **Note:**
+
+        **Important:** This tool is turned off by default. Before you use this tool, turn off the Create Incident or Request \(incident.create\) tool that uses the Create incident AI agent as an MCP Tool to create incidents.
+
 3.  To search similar KB, get details and attach the KB to incident, use the corresponding tools and operations:
 
     -   **incident.search\_similar\_kb: Searches Knowledge Base \(KB\) articles to find existing content that documents the issue or its resolution.**

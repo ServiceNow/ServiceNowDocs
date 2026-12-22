@@ -1,13 +1,14 @@
 ---
 title: Accounts Payable Operations release notes
-description: The ServiceNow Accounts Payable Operations application helps Accounts Payable specialists to manage invoices, exceptions, inquiries, and track payments.The Brazil Early Availability release introduces case exclusion rules for AP administrators to create condition-based rules that stop unnecessary emails from opening cases. AP agents reopen closed or cancelled invoice inquiry cases with their full history intact.
+description: The ServiceNow Accounts Payable Operations application helps Accounts Payable specialists to manage invoices, exceptions, inquiries, and track payments.APO explains ERP posting errors in plain language, posts invoices to the ERP without waiting for a response, and reopens closed invoice inquiry cases when suppliers reply. New determination rules and exception rules cover more invoice checks out of the box.The Brazil Early Availability release introduces case exclusion rules for AP administrators to create condition-based rules that stop unnecessary emails from opening cases. AP agents reopen closed or cancelled invoice inquiry cases with their full history intact.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/accounts-payable-operations-static-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Source-to-Pay Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 7
+keywords: [ERP Error Interpreter, ERP posting, determination rules, exception rules, reopen case]
+breadcrumb: [Source-to-Pay Operations release notes, Product release notes]
 ---
 
 # Accounts Payable Operations release notes
@@ -24,7 +25,7 @@ The ServiceNow® Accounts Payable Operations application helps Accounts Payable 
 
 For an overview of Accounts Payable Operations capabilities, see [Accounts Payable Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/acc-pay-mgmt-landing-page.md).
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 ## Activation and other requirements
 
@@ -47,6 +48,78 @@ For an overview of Accounts Payable Operations capabilities, see [Accounts Payab
 
 
 **Parent Topic:**[Source-to-Pay Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/source-to-pay-operations-rn-landing.md)
+
+## Brazil Patch 4
+
+APO explains ERP posting errors in plain language, posts invoices to the ERP without waiting for a response, and reopens closed invoice inquiry cases when suppliers reply. New determination rules and exception rules cover more invoice checks out of the box.
+
+### What's new
+
+-   **[ERP Error Interpreter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/c-erp-error-interpreter.md)**
+
+    When the ERP rejects an invoice, the ERP Error Interpreter skill explains what failed and why in plain language, without ERP error codes. The skill classifies the error and gives numbered resolution steps. When the error comes from invoice data, the skill names the fields to correct. The application retries temporary errors automatically and sends other errors to the person who can fix them. The raw ERP error text stays available on the outbound invoice record. The skill treats failures from a posting simulation the same way as failures from a real posting.
+
+-   **[Asynchronous ERP posting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/c-ai-specialist-erp-posting.md)**
+
+    The AI Invoice worker now sends an approved invoice to the ERP and returns control immediately instead of waiting for the ERP to respond. When the ERP responds, which can take seconds or hours, the worker processes the response and records the result. Each posting carries a unique idempotency key. After a timeout, the application checks whether the ERP created the document before it retries, so it doesn't create duplicate postings.
+
+-   **[Determination rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/determination-rules.md)**
+
+    Determination rules derive key invoice attributes, such as the legal entity or the remit-to party, before validation and posting. Each rule is a record in the Determination rule table with a condition, a script, and an order. Active rules run in order, and each run is recorded in the history. A user with the admin role can add rules and extend existing ones, without deactivating an out-of-the-box rule.
+
+    New out-of-the-box rules include copying the cost center, general ledger account, and unit of measure from purchase order lines to invoice lines. Related improvements include purchase order line determination for invoice lines, configurable decimal precision for amount fields, and extended range support for price, amount, and rate fields.
+
+-   **[New exception rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/work-with-invoice-exceptions.md)**
+
+    The exception engine now covers more common invoice failures out of the box:
+
+    -   Legal entity mismatch between the invoice and the purchase order
+    -   Missing or invalid invoice currency
+    -   Missing purchase order
+    -   Missing or invalid remit-to party
+    -   Purchase order line mapping review
+    -   Confirmed or suspected duplicate invoice
+    -   Invalid bill-to details
+-   **[AI currency and amount determination](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/c-ai-currency-and-amount-determination.md)**
+
+    Invoices from different countries show currencies and amounts differently. For example, a dollar sign can mean USD, CAD, or AUD, and 1.234,56 and 1,234.56 are different formats. The AI skill determines the currency code and the amount together, using the formatting on the invoice and the supplier and buyer jurisdiction. The skill standardizes the currency to an ISO 4217 code.
+
+-   **AI duplicate invoice detection**
+
+    The AI skill finds duplicate invoices and credit memos that rule-based checks miss. Examples include an invoice number with an added suffix. Another example is an amount that changed by a few cents. The skill shows a confidence percentage to help the AP specialist decide whether the invoice is a duplicate.
+
+-   **[Automatic case reopening](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/reopen-inquiry-cases-from-email.md)**
+
+    Before this release, a reply to a closed invoice inquiry case created a duplicate case, and agents lost the earlier conversation. Now, APO matches the reply to the original case by the watermark in the email. This works whichever email in the thread the supplier replies to. The application then handles the reply as follows:
+
+    -   If the reply arrives within the reopen window, the application reopens the closed case. The case keeps its assigned agent, history, and attachments. The agent receives a notification, and the case records the reopen count.
+    -   If the reply arrives after the reopen window, or after the case reaches the maximum number of reopenings, the application creates a new linked case. The original case appears in the **Parent** field of the new case, and the original case stays closed.
+    -   The rule doesn't reopen canceled cases.
+    The rule is off by default. A user with the admin role must turn it on.
+
+-   **[Reopen rule settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/configure-inquiry-case-reopen-rule.md)**
+
+    A user with the admin role can control how the rule works by using the following settings:
+
+    -   **Reopen closed cases from email replies**: Turns the rule on or off. The default is off.
+    -   **Reopen window \(hours\)**: Sets how long after a case closes that a reply reopens the case. The default is 72 hours.
+    -   **Maximum re-openings**: Sets how many times a case can reopen before replies create a linked case. The default is 5.
+
+### What's changed
+
+-   **SLAs for reopened cases**
+
+    Reopened cases use the same service level agreement \(SLA\) policies as other invoice cases, whether an agent or the rule reopens them.
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the AI Admin Hub. To turn on AI agents, agentic workflows, or AI specialists, use .
+
+
+### What's deprecated or removed
+
+-   **Duplicate and PO matching invoice states**
+
+    The Duplicate and PO matching invoice states are removed. Customers who want the new invoice flow can run a migration script.
+
 
 ## Brazil Early Availability
 

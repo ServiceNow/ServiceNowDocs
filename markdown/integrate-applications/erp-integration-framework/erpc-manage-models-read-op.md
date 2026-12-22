@@ -7,10 +7,12 @@ release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: task
-last_updated: "2026-10-22"
-reading_time_minutes: 2
+last_updated: "2026-12-02"
+reading_time_minutes: 3
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, model, operation, create, update, read, crud]
 breadcrumb: [Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Add an operation to a model in Zero Copy Connector for ERP
@@ -45,18 +47,24 @@ This video was recorded in the Zurich release.
 
     \[Omitted image "erpc-model-operation-page-manager-ys2.png"\] Alt text: Add model operation button appears on the ERP model manager page.
 
-6.  In the **Select type** field of the **Add operation** modal, specify the type of operation you're adding.
+6.  In the **Select operation** field, specify the type of operation you're adding.
 
     -   **Update** sends data back to write to the ERP system.
     -   **Read** reads and retrieves data from the ERP system and brings it onto the ServiceNow AI Platform.
     -   **Create** is used to create a new instance of the business object in the SAP system.
     \[Omitted image "erpc-add-operation-modal.png"\] Alt text: Specify the type of operation you're adding
 
-7.  Select at least one user role or group that can read or run the model operation.
+7.  Select the user roles or user groups that can run the model operation; If you don't select any, the operation isn't restricted.
+
+    The roles and user groups control who can run the operation, not who can view, edit, or clone it. The roles and user groups are checked each time the operation runs.
 
     To prevent disruptions, all existing model operations have been assigned the admin role and the erp\_user role by default. You can edit these permissions on the existing operations at any time to suit your needs. To change the permissions, select the edit \(pencil\) icon \[Omitted image "pencil-outline-24.svg"\] Alt text: on the model operation card. For more information about model operation security, see [Operation-level security for models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erp-canvas-set-operation-level-security-on-a-model.md).
 
-8.  Select **Save and continue**.
+    If you select more roles or groups than fit on two rows, each list collapses to two rows and shows a button with the number of hidden items, for example **+3 more**. Select the button to see the full list, or select **Show less** to collapse it again. To remove a role or group, select the remove icon on its pill.
+
+    \[Omitted image "erpc-add-operation-model-roles-groups.png"\] Alt text: Specify the user roles and groups.
+
+8.  Select **Save**.
 
     The operation tile is displayed with the roles and groups you added.
 

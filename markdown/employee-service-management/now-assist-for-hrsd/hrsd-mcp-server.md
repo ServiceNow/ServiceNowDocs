@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # HRSD MCP Server
@@ -41,9 +43,4 @@ Employees can:
 -   Get direct, cited answers to HR policy questions
 -   Check eligibility and required documents for HR services
 -   Browse and search for eligible HR services
-
--   **[Configure the HRSD MCP Server Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/configure-hrsd-mcp-server.md)**  
-Activate the HRSD MCP Server to enable AI-driven case management and employee experience on your ServiceNow instance.
-
-**Parent Topic:**[Configure ServiceNow Otto for HR Service Delivery \(HRSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/configure-now-assist-hr.md)
 

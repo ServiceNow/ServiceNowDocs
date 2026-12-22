@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-13"
 reading_time_minutes: 1
 breadcrumb: [Process a change request, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Refresh impacted services and CIs for Change

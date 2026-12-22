@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Automated certificate management with ACME, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up routing policies for ACME
@@ -24,7 +26,9 @@ Role required: pki\_admin, flow\_designer, action\_designer, or admin
 
 The routing policy decides which CA must be contacted for certificate operations. It contains the CA, CA URL, Credential, Approval Group, Assignment Group, and CSR attributes. The routing policy triggers the flow for requesting certificates for specific CAs.
 
-Duplicate certificate requests aren’t allowed. However, you can override this setting by selecting the Allow duplicate requests check box. A certificate request is considered duplicate if there’s another certificate task with the same domain name that is still in progress.
+Duplicate certificate requests aren't allowed. However, you can override this setting by selecting the Allow duplicate requests check box. A certificate request is considered duplicate if there's another certificate task with the same domain name that is still in progress.
+
+**Note:** Routing policies cannot be deleted. To deactivate a routing policy, clear the **Is active** check box for the routing policy.
 
 ## Procedure
 

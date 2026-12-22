@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Workplace Space Mapping, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Workplace Space Mapping
@@ -41,26 +43,11 @@ As a system admin, you can do the following:-   Access the application completel
 
  As a Workplace Space Mapping space map admin, you can do the following:
 
--   Create, manage, and edit floor maps from Mappedin.
 -   Manage map properties and customize the map legend.
 
 </td><td>
 
-sn\_wsd\_mappedin.admin
-
-</td></tr><tr><td>
-
-Workplace Service Delivery Mappedin admin \[sn\_wsd\_mappedin.admin\]
-
-</td><td>
-
-Create, manage, and edit floor maps from Mappedin.
-
-</td><td>
-
--   flow\_operator
--   import\_admin
--   web\_service\_admin
+ 
 
 </td></tr><tr><td>
 

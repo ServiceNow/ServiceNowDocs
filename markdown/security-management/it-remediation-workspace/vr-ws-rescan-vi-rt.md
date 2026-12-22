@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, IT Remediation Workspace, Vulnerability Response Workspaces, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Rescan vulnerable items and remediation tasks in the IT Remediation Workspace
@@ -22,7 +26,7 @@ Rescan is supported for the following integrations in the IT Remediation Workspa
 
 -   [Rescan Qualys vulnerable items from the Vulnerability Response workspaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/it-remediation-workspace/ws-qualys-rescan.md)
 -   [Rescan Rapid7 vulnerable items from the Vulnerability Response workspaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/it-remediation-workspace/ws-rapid7-rescan.md)
--   [Rescan Tenable.io and Tenable.sc vulnerable items from the Vulnerability Response workspaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/it-remediation-workspace/ws-tenable-rescan.md)
+-   [Rescan Tenable Vulnerability Management and Tenable Security Center vulnerable items from the Vulnerability Response workspaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/it-remediation-workspace/ws-tenable-rescan.md)
 
 Roles required: sn\_vul.remediation\_owner for the IT Remediation Workspace.
 

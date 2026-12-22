@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Manage store inquiries, Retail]
+breadcrumb: [Create and manage store inquiries, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Resolve a store inquiry support request from CRM Workspace
@@ -38,5 +41,5 @@ Role required: sn\_rtl\_stre\_servcs.agent or sn\_rtl\_stre\_servcs.agent\_manag
     |**Resolution notes**|Note about the resolution.|
 
 
-**Parent Topic:**[Manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-manage-store-inquiries.md)
+**Parent Topic:**[Create and manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-manage-store-inquiries.md)
 

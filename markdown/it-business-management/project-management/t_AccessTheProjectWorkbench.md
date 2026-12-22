@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Project workbench - Legacy, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Access the project workbench
@@ -24,15 +26,15 @@ Role required: it\_project\_manager
 
 -   Access the project workbench in one of the following ways.
 
-<table id="choicetable_rvp_hgn_sdb"><thead><tr><th align="left" id="d322603e64">
+<table id="choicetable_rvp_hgn_sdb"><thead><tr><th align="left" id="d331958e66">
 
 Option
 
-</th><th align="left" id="d322603e67">
+</th><th align="left" id="d331958e69">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d322603e73">
+</th></tr></thead><tbody><tr><td id="d331958e75">
 
 **From Planning Console**
 
@@ -43,7 +45,7 @@ Steps
 3.  Select the **Planning Console** selection arrow on the banner and select **Project Workbench**.
 
 
-</td></tr><tr><td id="d322603e110">
+</td></tr><tr><td id="d331958e112">
 
 **From a project record**
 

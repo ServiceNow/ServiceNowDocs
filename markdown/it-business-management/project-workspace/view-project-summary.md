@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Project workspace classic - Legacy, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View project analytics in classic Project Workspace
@@ -26,7 +28,7 @@ Role required: it\_project\_user
 
 ## About this task
 
-The **Analytics** tab is a PA dashboard which displays preconfigured widgets and reports to track the progress on various aspects of a project such as open risks, actual cost, and delayed milestones. The information in the reports is rolled up from the project form fields. For information about various widgets and reports for different project types, see [Project analytics widgets and reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/project-analytics-widgets.md)
+The **Analytics** tab is a PA dashboard with preconfigured widgets and reports. Use it to track open risks, actual cost, and delayed milestones. Report data is rolled up from the project form fields. For information about widgets and reports for different project types, see [Project analytics widgets and reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/project-analytics-widgets.md)
 
 ## Procedure
 

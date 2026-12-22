@@ -1,6 +1,6 @@
 ---
 title: Create a request from Universal Request
-description: As a routing agent, create a request from a universal request and then assign it to the appropriate assignment group. The request manager handles the requested items and takes further actions to fulfill the request.
+description: As a routing agent, create a request from a universal request and assign it to the right assignment group so the request manager can fulfill it.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/create-request-from-ur.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Request Management integration with Universal Request, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a request from Universal Request
 
-As a routing agent, create a request from a universal request and then assign it to the appropriate assignment group. The request manager handles the requested items and takes further actions to fulfill the request.
+As a routing agent, create a request from a universal request and assign it to the right assignment group so the request manager can fulfill it.
 
 ## Before you begin
 
@@ -26,7 +28,7 @@ Ensure that you have the following plugins installed.
 **Note:** A request is associated with the parent Universal Request record only when you have the following conditions set:
 
 -   The **glide.sc.use\_cart\_layouts** system property is set to true.
--   The **Use Cart Layout**" check box for an individual catalog item is selected.
+-   The **Use Cart Layout** check box for an individual catalog item is selected.
 
 Role required: routing agent
 

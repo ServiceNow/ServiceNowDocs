@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [Secureworks, incident updates, event ingestion]
 breadcrumb: [View Secureworks ticket, Secureworks CTP Ticket Ingestion Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Secureworks CTP Master Ticket Closure Notice
@@ -26,7 +31,7 @@ Role required: sn\_si.admin
 
     The Secureworks CTP tickets with their corresponding security incidents are displayed.
 
-2.  Select on the security incident with the **isGlobalParent** field set to **true.**
+2.  Select the security incident with the **isGlobalParent** field set to **true.**
 
 3.  Change the security incident State to **Closed**, specify the close codes and select **Save**.
 

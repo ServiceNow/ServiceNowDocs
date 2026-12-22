@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Looker
@@ -67,15 +73,15 @@ If you’re using Software Asset Workspace, the option to create the Looker inte
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d273612e347">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d280571e353">
 
 Interface
 
-</th><th align="left" id="d273612e350">
+</th><th align="left" id="d280571e356">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d273612e356">
+</th></tr></thead><tbody><tr><td id="d280571e362">
 
 **Core UI**
 
@@ -86,7 +92,7 @@ Action
 3.  Select **Looker Integration Profile**.
 
 
-</td></tr><tr><td id="d273612e398">
+</td></tr><tr><td id="d280571e404">
 
 **Software Asset Workspace**
 

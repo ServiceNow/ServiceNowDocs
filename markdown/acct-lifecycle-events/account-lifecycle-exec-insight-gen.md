@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Executive Insight Generator, engagement brief, AI-generated insights, engagement updates, Customer Success Management]
 breadcrumb: [Engagement home page, Manage engagements, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Engagement brief
@@ -30,7 +32,7 @@ The Executive Insight Generator skill must be activated. See [Activate the Execu
 
 ## Insight categories
 
-The following categories are examples included in the base system. You can define your own categories when configuring custom triggers.
+The following categories are examples included in the base system. You can define your own categories when configuring custom triggers. See [Configure a custom trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/account-lifecycle-exec-insight-custom-trigger.md).
 
 -   **Risks**
 

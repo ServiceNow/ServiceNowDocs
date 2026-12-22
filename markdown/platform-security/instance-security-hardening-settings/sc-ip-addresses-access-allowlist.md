@@ -7,7 +7,7 @@ release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 3
 breadcrumb: [Architecture, design, and threat modeling, Hardening settings, Platform Security]
 ---
@@ -18,14 +18,9 @@ Use the **glide.ip.authenticate.strict** property to specify IP ranges that can 
 
 Use the **glide.ip.authenticate.strict** property to reduce the scope of the IP allow list of an instance and restrict the IP addresses that ServiceNow personnel can use to make inbound/outbound connections to an instance. The exact IP ranges removed from the IP allow list by this property may be adjusted over time as the ServiceNow internal network changes. When set to true, **glide.ip.authenticate.strict** always guarantees an IP allow list that is equal to or more restrictive than the default.
 
--   **When glide.ip.authenticate.strict is set to true:**
+When **glide.ip.authenticate.strict** is set to `true`, inbound requests are validated against **glide.ip.authenticate.allow.secured** instead of the default **glide.ip.authenticate.allow** list. The **glide.ip.authenticate.allow.secured** property contains a more restricted set of ServiceNow IP ranges, limited to ServiceNow's secure VPN and data center ranges. Outbound requests are validated against **glide.ip.outbound.authenticate.allow.secured** in the same way.
 
-    A strict list of ServiceNow IP ranges replaces the default IP allow lists for inbound and outbound requests. This IP allow list, which starts with a more restrictive predefined set of allowed IP ranges, is replaced by the property glide.ip.authenticate.allow.secured.self\_hosted\_list if the instance is self-hosted.
-
--   **When glide.ip.authenticate.strict is set to false:**
-
-    The default IP allow list is used which contains a wider set of ServiceNow IP ranges. The default IP allow list is replaced by the contents of glide.ip.authenticate.allow.self\_hosted\_list if the instance is self-hosted.
-
+For self-hosted instances only, if the self-hosted override is enabled \(`glide.ip.authenticate.allow.secured.self_hosted_enabled=true`\), the inbound list uses **glide.ip.authenticate.allow.secured.self\_hosted\_list** instead of **glide.ip.authenticate.allow.secured**. This override applies to inbound requests only. Outbound requests always use **glide.ip.outbound.authenticate.allow.secured**, regardless of self-hosted status.
 
 Regardless of the value of **glide.ip.authenticate.strict** or if the instance is self-hosted, the allow list includes IP addresses in the **glide.custom.ip.authenticate.allow** and **glide.custom.ip.outbound.authenticate.allow** system properties, if defined.
 
@@ -113,8 +108,8 @@ Security risk
 </td><td>
 
 -   Severity score: 4.3
--   CVSS score: Medium
--   Security Risk Details: Broader access increases the risk of unauthorized or unnecessary access to the instance by non-essential internal users, such as support or sales staff. It also reduces control over privileged access. Enforcing strict IP authentication limits connectivity to essential infrastructure, strengthening security and reducing exposure to insider threats or misconfiguration.
+-   CVSS rating: Medium
+-   Security risk details: Broader access increases the risk of unauthorized or unnecessary access to the instance by non-essential internal users, such as support or sales staff. It also reduces control over privileged access. Enforcing strict IP authentication limits connectivity to essential infrastructure, strengthening security and reducing exposure to insider threats or misconfiguration.
 
 </td></tr><tr><td>
 
@@ -122,7 +117,9 @@ Functional impact
 
 </td><td>
 
-This should have no functional impact. It may restrict non-essential ServiceNow personal from accessing an instance. However, these are individuals that don't generally require access to such instances. If access is required, you can grant it on a case by case basis using the IP Address Access Controls \[ip\_access\] table.
+This should have no functional impact. It may restrict non-essential ServiceNow personnel from accessing an instance. However, these individuals don't generally require access to such instances. If access is required, you can grant it on a case-by-case basis using the IP Address Access Controls \[ip\_access\] table.
+
+ This feature is unrelated to Adaptive Authentication and doesn't conflict with it. This property controls the network ranges that ServiceNow personnel and systems can connect from. Adaptive Authentication controls how end users authenticate to the instance. Enabling one has no effect on the other.
 
 </td></tr><tr><td>
 

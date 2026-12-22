@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [Definitions tab, Configuration, Definitions, Configuration menu, Exclusions, Preservers, Clone profiles, Multi-instance view, Cleanup scripts, Clone settings, Clone instances]
 breadcrumb: [Explore, Instance Clone, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configuration
@@ -21,8 +23,7 @@ In the Clone Admin Console, all clone-related settings are consolidated under a 
 
 **Before you begin**
 
--   You can add external email addresses to receive clone notifications.
--   Some default items can't be removed from the exclusions, preservers, or scripts list.
+Some default items can't be removed from the exclusions, preservers, or scripts list.
 
 ## Overview page
 
@@ -38,7 +39,7 @@ By default, the system excludes tables for logging, auditing, notifications, wor
 
 When you exclude a table, the clone also excludes related records, such as attachments, to prevent orphaned records on the target instance.
 
-**Warning:** If the source or target instance is on MariaDB, the clone does not automatically exclude related records when a table is excluded. Verify that related records are handled separately to avoid orphaned records on the target instance.
+**Warning:** If the source or target instance is on MariaDB, the clone does not automatically exclude related records when a table is excluded.
 
 For information on guidelines when adding exclusions, see [General guidelines for excluding a table from cloning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/clone-exclusions-guidelines.md).
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a case type, Configure, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an assignment rule
@@ -18,29 +20,34 @@ Create an assignment rule and apply it to a compliance case type or request type
 
 ## Before you begin
 
-Role required: sn\_compliance\_case\_admin
+Role required: sn\_comp\_case.compliance\_case\_admin
 
 ## About this task
 
 You can create an assignment rule to assign the case or request to a user or group by the pre-defined conditions.
 
+When you save a case type or request type, the **Assignment Rules** related list shows the default assignment rule for its table. The default rule has no conditions, so it applies to every case type or request type that uses the table. Create an assignment rule to assign cases or requests of a specific type to a particular user or group.
+
 ## Procedure
 
-1.  To define assignment rule for a case type, navigate to **All** &gt; **Compliance Case Management** &gt; **Case types**.
+1.  Define assignment rules for case types and request types.
 
-2.  To define assignment rule for a request type, navigate to **All** &gt; **Compliance Case Management** &gt; **Request types**.
+    |Option|Action|
+    |------|------|
+    |**For case types**|Navigate to **All** &gt; **Compliance Case Management** &gt; **Case types**.|
+    |**For request types**|Navigate to **All** &gt; **Compliance Case Management** &gt; **Request types**.|
 
-3.  Open a case or request type from the list.
+2.  Open a case or request type from the list.
 
-4.  On the case type or request type form, select **Assignment Rules**.
+3.  On the record, select **Assignment Rules**.
 
-5.  Select **New**.
+4.  Select **New**.
 
-6.  On the form, fill in the fields.
+5.  On the form, fill in the fields.
 
     For a description of the field values on the Assignment Rule form, see [Assignment Rule form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/assignment-rule-form.md).
 
-7.  Select **Submit**.
+6.  Select **Submit**.
 
 
 -   **[Assignment Rule form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/assignment-rule-form.md)**  

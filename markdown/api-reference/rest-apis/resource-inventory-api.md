@@ -1,14 +1,14 @@
 ---
 title: Resource Inventory Open API
-description: The Resource Inventory Open API provides endpoints to create, retrieve, and delete resources.Deletes a specified resource record.Retrieves a list of all resource records.Retrieves a specified resource record.Updates a specified resource record.Creates a resource record.Creates a resource configuration item \(CI\) and related CI hierarchy based on a template.
+description: The Resource Inventory Open API provides endpoints to create, retrieve, and delete resources.Deletes a specified resource record.Retrieves a list of all resource records.Retrieves a specified resource record.Updates a specified resource record.Creates a resource record.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/api-reference/rest-apis/resource-inventory-api.html
 release: brazil
 product: REST APIs
 classification: rest-apis
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 46
+last_updated: "2026-12-07"
+reading_time_minutes: 53
 breadcrumb: [REST API reference, API reference, API implementation and reference]
 ---
 
@@ -28,6 +28,7 @@ Use this API to manage resources in the following tables.
 -   Physical Connection \[cmdb\_ci\_ni\_physical\_link\]
 -   Strand \[cmdb\_ci\_strand\]
 -   Topology \[cmdb\_ci\_topology\]
+-   Telephone Number \[sn\_inv\_num\_mgmt\_telephone\_number\]
 -   Tables specified by the **sn\_ni\_core.equipment\_tables** sys\_property, and any tables that extend the specified tables.
 -   Tables that extend Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 -   Child tables that extend any of the following tables:
@@ -35,7 +36,9 @@ Use this API to manage resources in the following tables.
     -   Equipment Holder \[cmdb\_ci\_equipment\_holder\]
     -   Strand \[cmdb\_ci\_strand\]
 
-This API is included in the Network Inventory Core application, which is available on the ServiceNow Store.
+This API is included in the Telecommunications Network Inventory application, which is available on the ServiceNow Store.
+
+Telephone number resources also require the Number Management application \(`sn_inv_num_mgmt`\).
 
 This API is provided within the `sn_ni_core` namespace.
 
@@ -81,6 +84,8 @@ Sys\_id of the resource. Located in one of the following tables depending on the
 
 **Note:** Resources in the IP Address \[cmdb\_ci\_ip\_address\] table can't be deleted using this API.
 
+**Note:** Telephone number resources \(`sn_inv_num_mgmt_telephone_number`\) aren't supported by this endpoint. You can only retrieve and update telephone numbers.
+
 Data type: String
 
 </td></tr></tbody>
@@ -108,15 +113,57 @@ The following request and response headers apply to this HTTP action only, or ap
 
 The following status codes apply to this HTTP action. For a list of possible status codes used in the REST API, see [REST API HTTP response codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-api-explorer/c_RESTAPI.md).
 
-|Status code|Description|
-|-----------|-----------|
-|215|Request successfully received for processing. The request will be completed asynchronously.|
-|400|Bad Request. A bad request type or malformed request was detected.|
-|401|Unauthorized. The user credentials are incorrect or have not been passed.|
-|403|Forbidden. Resource deletion failed. The resource might be required by its related resources.|
-|404|Not found. The requested item wasn't found.|
+<table id="table_b4x_lrs_g5b"><thead><tr><th>
 
-### Response body parameters \(JSON\)
+Status code
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+202
+
+</td><td>
+
+Accepted. The request was successfully received for processing. The request will be completed asynchronously.
+
+</td></tr><tr><td>
+
+400
+
+</td><td id="entry-400-status-code">
+
+Bad Request. A bad request type or malformed request was detected.
+
+</td></tr><tr><td>
+
+401
+
+</td><td id="entry-401-status-code">
+
+Unauthorized. The user credentials are incorrect or have not been passed.
+
+</td></tr><tr><td>
+
+403
+
+</td><td>
+
+Forbidden. Possible reasons:-   The user doesn't have the `sn_ni_core.inventory_integrator` role.
+-   Resource deletion failed. The resource might be required by its related resources.
+
+</td></tr><tr><td>
+
+404
+
+</td><td id="entry-404-status-code">
+
+Not found. The requested item wasn't found.
+
+</td></tr></tbody>
+</table>### Response body parameters \(JSON\)
 
 |Name|Description|
 |----|-----------|
@@ -168,7 +215,7 @@ Description
 
 </td><td>
 
-Required. Table name of the type of resource to retrieve. You can only retrieve one type of resource per API call. Valid values:
+Table name of the type of resource to retrieve. You can only retrieve one type of resource per API call. Valid values:
 
 -   `cmdb_ci_cable` \(Cable\)
 -   `cmdb_ci_interface_card` \(Interface Card\)
@@ -179,8 +226,11 @@ Required. Table name of the type of resource to retrieve. You can only retrieve 
 -   `cmdb_ci_ni_physical_link` \(Physical Connection\)
 -   `cmdb_ci_strand` \(Strand\)
 -   `cmdb_ci_topology` \(Topology\)
+-   `sn_inv_num_mgmt_telephone_number` \(Telephone Number\)
 -   Name of a table specified by the **sn\_ni\_core.equipment\_tables** sys\_property, or name of a table that extends the specified tables.
 -   Name of a table that extends Equipment Holder \[cmdb\_ci\_equipment\_holder\].
+
+ Default: `cmdb_ci_ni_site` \(Network Site\)
 
  Data type: String
 
@@ -200,6 +250,7 @@ fields
 
 List of fields to return in the response. Invalid fields are ignored. Valid values:
 
+-   @type
 -   description
 -   href
 -   id
@@ -210,6 +261,7 @@ List of fields to return in the response. Invalid fields are ignored. Valid valu
 -   resourceCharacteristic
 -   resourceRelationship
 -   resourceSpecification
+-   resourceStatus
 -   startOperatingDate
 
 Data type: String
@@ -250,12 +302,15 @@ resourceSpecification.id
 
 </td><td>
 
-Resource specification sys\_id to use to filter resources. The sys\_id must be from a model in one of the following tables.-   Equipment Holder Models \[sn\_ni\_core\_equipment\_holder\_product\_model\]
--   Equipment Models \[sn\_ni\_core\_equipment\_product\_model\]
--   Interface Card Models \[sn\_ni\_core\_interface\_card\_product\_model\]
--   Logical Connection Models \[sn\_ni\_core\_logical\_connection\_product\_model\]
--   Network Interface Models \[sn\_ni\_core\_network\_interface\_product\_model\]
--   Physical Connection Models \[sn\_ni\_core\_physical\_connection\_product\_model\]
+Resource specification sys\_id to use to filter resources. The sys\_id must be from a model in one of the following tables.-   Cable Models \[sn\_ent\_cable\_model\]
+-   Equipment Holder Models \[sn\_ent\_nw\_holder\_model\]
+-   Equipment Models \[sn\_ent\_nw\_equipment\_model\]
+-   Interface Card Models \[sn\_ent\_nw\_card\_model\]
+-   Logical Connection Models \[sn\_ent\_logical\_nw\_connection\_model\]
+-   Network Interface Models \[sn\_ent\_nw\_interface\_model\]
+-   Physical Connection Models \[sn\_ent\_physical\_nw\_connection\_model\]
+-   Strand Models \[sn\_ent\_strand\_model\]
+-   Topology Models \[sn\_ent\_network\_topology\_model\]
 
 Only resources with a model matching the specified sys\_id are returned in the response.Data type: String
 
@@ -326,8 +381,18 @@ The following status codes apply to this HTTP action. For a list of possible sta
 |206|Partial content. The request was successfully processed and returned a partial range of content specified by a paginated call.|
 |400|Bad Request. A bad request type or malformed request was detected.|
 |401|Unauthorized. The user credentials are incorrect or have not been passed.|
+|403|Forbidden. The user doesn't have the `sn_ni_core.inventory_integrator` role.|
 
 ### Response body parameters \(JSON\)
+
+Telephone number resources return only the **@baseType**, **@type**, **href**, **id**, **name**, and **resourceStatus** parameters.
+
+|Number status|resourceStatus returned|
+|-------------|-----------------------|
+|New|`standby`|
+|Unassigned, Assigned, Ported in|`available`|
+|Reserved|`reserved`|
+|Quarantined, Ported out|`suspended`|
 
 <table id="table_okb_1rw_f5b"><thead><tr><th>
 
@@ -354,10 +419,19 @@ Type of resource.Valid values:
 -   `cmdb_ci_ni_physical_link` \(Physical Connection\)
 -   `cmdb_ci_strand` \(Strand\)
 -   `cmdb_ci_topology` \(Topology\)
+-   `sn_inv_num_mgmt_telephone_number` \(Telephone Number\)
 -   Name of a table specified by the **sn\_ni\_core.equipment\_tables** sys\_property, or name of a table that extends the specified tables.
 -   Name of a table that extends Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 
 Data type: String
+
+</td></tr><tr><td>
+
+@baseType
+
+</td><td>
+
+Base type of the resource. Returned only for telephone number resources. This value is always `Resource`.Data type: String
 
 </td></tr><tr><td>
 
@@ -391,6 +465,7 @@ Sys\_id of the resource. Located in one of the following tables depending on the
 -   Physical Connection \[cmdb\_ci\_ni\_physical\_link\]
 -   Strand \[cmdb\_ci\_strand\]
 -   Topology \[cmdb\_ci\_topology\]
+-   Telephone Number \[sn\_inv\_num\_mgmt\_telephone\_number\]
 -   Tables specified by the **sn\_ni\_core.equipment\_tables** sys\_property, and any tables that extend the specified tables.
 -   Tables that extend Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 -   Child tables that extend any of the following tables:
@@ -691,6 +766,23 @@ resourceRelationship.resource.href
 
 Relative link to the related resource record.Data type: String
 
+</td></tr><tr><td id="res-status-parm">
+
+resourceStatus
+
+</td><td>
+
+Status of the telephone number. Only supported for telephone number resources.
+
+Possible values:
+
+-   `available`: The number is unassigned, assigned, or ported in.
+-   `reserved`: The number is reserved.
+-   `standby`: The number is new and not yet available.
+-   `suspended`: The number is quarantined or ported out.
+
+Data type: String
+
 </td></tr><tr><td>
 
 resourceSpecification
@@ -716,7 +808,7 @@ Sys\_id of the associated model for the resource. Located in one of the followin
 -   Cable Models \[sn\_ent\_cable\_model\]
 -   Equipment Holder Models \[sn\_ent\_nw\_holder\_model\]
 -   Equipment Models \[sn\_ent\_nw\_equipment\_model\]
--   Interface Card Models \[sn\_ent\_nw\_interface\_model\]
+-   Interface Card Models \[sn\_ent\_nw\_card\_model\]
 -   Logical Connection Models \[sn\_ent\_logical\_nw\_connection\_model\]
 -   Network Interface Models \[sn\_ent\_nw\_interface\_model\]
 -   Physical Connection Models \[sn\_ent\_physical\_nw\_connection\_model\]
@@ -777,6 +869,42 @@ Response body.
 ]
 ```
 
+### cURL request
+
+This example retrieves the **id**, **name**, **@type**, and **resourceStatus** fields for the first three telephone number resource records.
+
+```
+curl "https://instance.service-now.com/api/sn_ni_core/resource?@type=sn_inv_num_mgmt_telephone_number&limit=3&fields=id%2Cname%2C%40type%2CresourceStatus" \
+--request GET \
+--header "Accept:application/json" \
+--user 'username':'password'
+```
+
+Response body.
+
+```
+[
+   {
+      "id": "03691af2ebb621102f75a73bc15228e0",
+      "name": "+14485670007",
+      "@type": "sn_inv_num_mgmt_telephone_number",
+      "resourceStatus": "standby"
+   },
+   {
+      "id": "03d2d7af995f4c2dbbd3624b56fb145e",
+      "name": "+16135550005",
+      "@type": "sn_inv_num_mgmt_telephone_number",
+      "resourceStatus": "available"
+   },
+   {
+      "id": "07691af2ebb621102f75a73bc15228e0",
+      "name": "+14485670009",
+      "@type": "sn_inv_num_mgmt_telephone_number",
+      "resourceStatus": "standby"
+   }
+]
+```
+
 ## Resource Inventory Open API - GET /sn\_ni\_core/resource/\{id\}
 
 Retrieves a specified resource record.
@@ -811,6 +939,7 @@ Sys\_id of the resource. Located in one of the following tables depending on the
 -   Physical Connection \[cmdb\_ci\_ni\_physical\_link\]
 -   Strand \[cmdb\_ci\_strand\]
 -   Topology \[cmdb\_ci\_topology\]
+-   Telephone Number \[sn\_inv\_num\_mgmt\_telephone\_number\]
 -   Tables specified by the **sn\_ni\_core.equipment\_tables** sys\_property, and any tables that extend the specified tables.
 -   Tables that extend Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 -   Child tables that extend any of the following tables:
@@ -837,6 +966,7 @@ fields
 
 List of fields to return in the response. Invalid fields are ignored. Valid values:
 
+-   @type
 -   description
 -   href
 -   id
@@ -847,6 +977,7 @@ List of fields to return in the response. Invalid fields are ignored. Valid valu
 -   resourceCharacteristic
 -   resourceRelationship
 -   resourceSpecification
+-   resourceStatus
 -   startOperatingDate
 
 Data type: String
@@ -879,9 +1010,19 @@ The following status codes apply to this HTTP action. For a list of possible sta
 |200|Successful. The request was successfully processed.|
 |400|Bad Request. A bad request type or malformed request was detected.|
 |401|Unauthorized. The user credentials are incorrect or have not been passed.|
-|404|Not found. The requested item wasn't found.|
+|403|Forbidden. The user doesn't have the `sn_ni_core.inventory_integrator` role.|
+|404|Not found. The specified **id** doesn't match a resource.|
 
 ### Response body parameters \(JSON\)
+
+Telephone number resources return only the **@baseType**, **@type**, **href**, **id**, **name**, and **resourceStatus** parameters.
+
+|Number status|resourceStatus returned|
+|-------------|-----------------------|
+|New|`standby`|
+|Unassigned, Assigned, Ported in|`available`|
+|Reserved|`reserved`|
+|Quarantined, Ported out|`suspended`|
 
 <table id="table_okb_1rw_f5b"><thead><tr><th>
 
@@ -908,10 +1049,19 @@ Type of resource.Valid values:
 -   `cmdb_ci_ni_physical_link` \(Physical Connection\)
 -   `cmdb_ci_strand` \(Strand\)
 -   `cmdb_ci_topology` \(Topology\)
+-   `sn_inv_num_mgmt_telephone_number` \(Telephone Number\)
 -   Name of a table specified by the **sn\_ni\_core.equipment\_tables** sys\_property, or name of a table that extends the specified tables.
 -   Name of a table that extends Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 
 Data type: String
+
+</td></tr><tr><td>
+
+@baseType
+
+</td><td>
+
+Base type of the resource. Returned only for telephone number resources. This value is always `Resource`.Data type: String
 
 </td></tr><tr><td>
 
@@ -945,6 +1095,7 @@ Sys\_id of the resource. Located in one of the following tables depending on the
 -   Physical Connection \[cmdb\_ci\_ni\_physical\_link\]
 -   Strand \[cmdb\_ci\_strand\]
 -   Topology \[cmdb\_ci\_topology\]
+-   Telephone Number \[sn\_inv\_num\_mgmt\_telephone\_number\]
 -   Tables specified by the **sn\_ni\_core.equipment\_tables** sys\_property, and any tables that extend the specified tables.
 -   Tables that extend Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 -   Child tables that extend any of the following tables:
@@ -1235,6 +1386,23 @@ resourceRelationship.resource.href
 
 Relative link to the related resource record.Data type: String
 
+</td></tr><tr><td id="res-status-parm">
+
+resourceStatus
+
+</td><td>
+
+Status of the telephone number. Only supported for telephone number resources.
+
+Possible values:
+
+-   `available`: The number is unassigned, assigned, or ported in.
+-   `reserved`: The number is reserved.
+-   `standby`: The number is new and not yet available.
+-   `suspended`: The number is quarantined or ported out.
+
+Data type: String
+
 </td></tr><tr><td>
 
 resourceSpecification
@@ -1260,7 +1428,7 @@ Sys\_id of the associated model for the resource. Located in one of the followin
 -   Cable Models \[sn\_ent\_cable\_model\]
 -   Equipment Holder Models \[sn\_ent\_nw\_holder\_model\]
 -   Equipment Models \[sn\_ent\_nw\_equipment\_model\]
--   Interface Card Models \[sn\_ent\_nw\_interface\_model\]
+-   Interface Card Models \[sn\_ent\_nw\_card\_model\]
 -   Logical Connection Models \[sn\_ent\_logical\_nw\_connection\_model\]
 -   Network Interface Models \[sn\_ent\_nw\_interface\_model\]
 -   Physical Connection Models \[sn\_ent\_physical\_nw\_connection\_model\]
@@ -1426,10 +1594,34 @@ Response body.
    ],
    "resourceSpecification": {
       "id": "980416b0874e8110d28eb259dabb356b",
-      "href": "/api/now/table/sn_ni_core_network_inventory_product_model/980416b0874e8110d28eb259dabb356b",
+      "href": "/api/now/table/cmdb_model/980416b0874e8110d28eb259dabb356b",
       "@referredType": "NetworkInterfaceModel"
    },
    "@type": "cmdb_ci_ni_interface"
+}
+```
+
+### cURL request
+
+This example retrieves a specified telephone number resource record.
+
+```
+curl "https://instance.service-now.com/api/sn_ni_core/resource/03691af2ebb621102f75a73bc15228e0" \
+--request GET \
+--header "Accept:application/json" \
+--user 'username':'password'
+```
+
+Response body.
+
+```
+{
+   "href": "/api/sn_ni_core/resource/03691af2ebb621102f75a73bc15228e0",
+   "id": "03691af2ebb621102f75a73bc15228e0",
+   "name": "+14485670007",
+   "resourceStatus": "standby",
+   "@type": "sn_inv_num_mgmt_telephone_number",
+   "@baseType": "Resource"
 }
 ```
 
@@ -1447,9 +1639,20 @@ The following rules apply to PATCH requests:
 
 -   To clear a characteristic, send it with `"value": null` or `"value": ""`.
 -   A characteristic sent without a **value** key is ignored and isn't changed.
--   The **relatedParty** and **resourceRelationship** arrays replace the existing set.
+-   The **relatedParty** and **resourceRelationship** arrays replace the existing set. Entries not included in the array are deleted.
+-   If the **relatedParty** or **resourceRelationship** array is omitted, the existing values are left unchanged. To remove all values, send an empty array, such as `"relatedParty": []`.
 
 If your integration relied on omitting characteristics to clear them, update it to send those characteristics with `"value": null`.
+
+### Updating telephone numbers
+
+For telephone number resources, you can only update the status of the number using the **resourceStatus** parameter. The request body can contain only the **resourceStatus**, **@type**, and **id** parameters. Any other parameter, including **name**, returns a 400 error.
+
+The **@type** parameter is optional. If you include it, set it to `sn_inv_num_mgmt_telephone_number`. Any other value returns a 400 error.
+
+**Caution:**
+
+Setting `available` changes the number to Unassigned, and setting `suspended` changes it to Quarantined, even if the number was Assigned, Ported in, or Ported out.
 
 ### URL format
 
@@ -1481,6 +1684,7 @@ Sys\_id of the resource. Located in one of the following tables depending on the
 -   Physical Connection \[cmdb\_ci\_ni\_physical\_link\]
 -   Strand \[cmdb\_ci\_strand\]
 -   Topology \[cmdb\_ci\_topology\]
+-   Telephone Number \[sn\_inv\_num\_mgmt\_telephone\_number\]
 -   Tables specified by the **sn\_ni\_core.equipment\_tables** sys\_property, and any tables that extend the specified tables.
 -   Tables that extend Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 -   Child tables that extend any of the following tables:
@@ -1520,6 +1724,7 @@ Type of resource.Valid values:
 -   `cmdb_ci_ni_physical_link` \(Physical Connection\)
 -   `cmdb_ci_strand` \(Strand\)
 -   `cmdb_ci_topology` \(Topology\)
+-   `sn_inv_num_mgmt_telephone_number` \(Telephone Number\)
 -   Name of a table specified by the **sn\_ni\_core.equipment\_tables** sys\_property, or name of a table that extends the specified tables.
 -   Name of a table that extends Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 
@@ -1646,7 +1851,9 @@ Data type: Array of Objects
 ]
 ```
 
- The related parties in the request replace the existing set of related parties for the resource.
+ The related parties in the request replace the existing list of related parties for the resource. Any related party not included in the request is deleted. To remove all related parties, send an empty array \(`"relatedParty": []`\). If the **relatedParty** parameter is omitted, the existing related parties are left unchanged.
+
+ A related party is matched by its **id** and **role** together. An entry that's missing either value is ignored, so the related party it was meant to keep is deleted.
 
 </td></tr><tr><td>
 
@@ -1765,7 +1972,15 @@ List of related resources. The following resource types require specific related
 -   For Network Interface resources, a relationship to an Equipment or Interface Card resource is required.
 -   For Equipment Holder resources where Container Type is Slot or Sub Slot, a relationship to an Equipment or Interface Card resource is required.
 
- The related resources in the request replace the existing set of related resources for the resource.
+ The related resources in the request replace the existing list of related resources for the resource. Any relationship not included in the request is deleted. To remove all relationships, send an empty array \(`"resourceRelationship": []`\). If the **resourceRelationship** parameter is omitted, the existing relationships are left unchanged.
+
+ A relationship is matched by its **resource.id** and **relationshipType** together, and the direction of the relationship type matters. For example, `Contains::Contained by` and `Contained by::Contains` are different relationships. The **relationshipType** value isn't case-sensitive.
+
+ **Caution:**
+
+An entry with an unrecognized **relationshipType** value or no **resource.id** value is ignored. If that entry was meant to keep an existing relationship, the relationship is deleted.
+
+ Not supported for telephone number resources.
 
  Data type: Array
 
@@ -1846,6 +2061,21 @@ Relative link to the related resource record.Data type: String
 
 </td></tr><tr><td>
 
+resourceStatus
+
+</td><td>
+
+Status to set for the telephone number. Only supported for telephone number resources.Valid values:
+
+-   `available`: The number is unassigned and available.
+-   `reserved`: The number is reserved.
+-   `standby`: The number is new and not yet available.
+-   `suspended`: The number is quarantined.
+
+Data type: String
+
+</td></tr><tr><td>
+
 resourceSpecification
 
 </td><td>
@@ -1869,7 +2099,7 @@ Required if the **resourceSpecification** parameter is used.Sys\_id of the assoc
 -   Cable Models \[sn\_ent\_cable\_model\]
 -   Equipment Holder Models \[sn\_ent\_nw\_holder\_model\]
 -   Equipment Models \[sn\_ent\_nw\_equipment\_model\]
--   Interface Card Models \[sn\_ent\_nw\_interface\_model\]
+-   Interface Card Models \[sn\_ent\_nw\_card\_model\]
 -   Logical Connection Models \[sn\_ent\_logical\_nw\_connection\_model\]
 -   Network Interface Models \[sn\_ent\_nw\_interface\_model\]
 -   Physical Connection Models \[sn\_ent\_physical\_nw\_connection\_model\]
@@ -1904,15 +2134,70 @@ The following request and response headers apply to this HTTP action only, or ap
 
 The following status codes apply to this HTTP action. For a list of possible status codes used in the REST API, see [REST API HTTP response codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-api-explorer/c_RESTAPI.md).
 
-|Status code|Description|
-|-----------|-----------|
-|200|Successful. The request was successfully processed.|
-|400|Bad Request. A bad request type or malformed request was detected.|
-|401|Unauthorized. The user credentials are incorrect or have not been passed.|
-|404|Not found. The requested item wasn't found.|
-|415|The request body is in an unsupported format or the Content-Type request header is set incorrectly.|
+<table><thead><tr><th>
 
-### Response body parameters \(JSON or XML\)
+Status code
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+200
+
+</td><td id="entry-200-status-code">
+
+Successful. The request was successfully processed.
+
+</td></tr><tr><td>
+
+400
+
+</td><td>
+
+Bad Request. A bad request type or malformed request was detected.For validation errors, the **reason** and **message** parameters in the response always return `Missing body field`. The **details** array identifies the specific error:
+
+-   Status value isn't accepted: **details.message** is `Invalid payload: Value is not valid for the field` and **details.datapath** is `/resourceStatus`.
+-   Field can't be updated: **details.message** is `Invalid payload: Not supported` and **details.datapath** is the field, such as `/name`.
+-   @type value isn't valid: **details.message** is `Invalid payload: Not supported` and **details.datapath** is `/@type`.
+
+</td></tr><tr><td>
+
+401
+
+</td><td id="entry-401-status-code">
+
+Unauthorized. The user credentials are incorrect or have not been passed.
+
+</td></tr><tr><td>
+
+403
+
+</td><td>
+
+Forbidden. The user doesn't have the `sn_ni_core.inventory_integrator` role.
+
+</td></tr><tr><td>
+
+404
+
+</td><td>
+
+Not found. The specified **id** doesn't match a resource.
+
+</td></tr><tr><td>
+
+415
+
+</td><td>
+
+The request body is in an unsupported format or the Content-Type request header is set incorrectly.
+
+</td></tr></tbody>
+</table>### Response body parameters \(JSON or XML\)
+
+Telephone number resources return only the **@baseType**, **@type**, **href**, **id**, **name**, and **resourceStatus** parameters.
 
 <table><thead><tr><th>
 
@@ -1922,11 +2207,11 @@ Name
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d4467e138">
+</th></tr></thead><tbody><tr><td id="d4530e145">
 
 @type
 
-</td><td id="d4467e141">
+</td><td id="d4530e148">
 
 Type of resource.Valid values:
 
@@ -1939,10 +2224,19 @@ Type of resource.Valid values:
 -   `cmdb_ci_ni_physical_link` \(Physical Connection\)
 -   `cmdb_ci_strand` \(Strand\)
 -   `cmdb_ci_topology` \(Topology\)
+-   `sn_inv_num_mgmt_telephone_number` \(Telephone Number\)
 -   Name of a table specified by the **sn\_ni\_core.equipment\_tables** sys\_property, or name of a table that extends the specified tables.
 -   Name of a table that extends Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 
 Data type: String
+
+</td></tr><tr><td>
+
+@baseType
+
+</td><td>
+
+Base type of the resource. Returned only for telephone number resources. This value is always `Resource`.Data type: String
 
 </td></tr><tr><td>
 
@@ -1976,6 +2270,7 @@ Sys\_id of the resource. Located in one of the following tables depending on the
 -   Physical Connection \[cmdb\_ci\_ni\_physical\_link\]
 -   Strand \[cmdb\_ci\_strand\]
 -   Topology \[cmdb\_ci\_topology\]
+-   Telephone Number \[sn\_inv\_num\_mgmt\_telephone\_number\]
 -   Tables specified by the **sn\_ni\_core.equipment\_tables** sys\_property, and any tables that extend the specified tables.
 -   Tables that extend Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 -   Child tables that extend any of the following tables:
@@ -2276,6 +2571,23 @@ resourceRelationship.resource.href
 
 Relative link to the related resource record.Data type: String
 
+</td></tr><tr><td id="res-status-parm">
+
+resourceStatus
+
+</td><td>
+
+Status of the telephone number. Only supported for telephone number resources.
+
+Possible values:
+
+-   `available`: The number is unassigned, assigned, or ported in.
+-   `reserved`: The number is reserved.
+-   `standby`: The number is new and not yet available.
+-   `suspended`: The number is quarantined or ported out.
+
+Data type: String
+
 </td></tr><tr><td>
 
 resourceSpecification
@@ -2301,7 +2613,7 @@ Sys\_id of the associated model for the resource. Located in one of the followin
 -   Cable Models \[sn\_ent\_cable\_model\]
 -   Equipment Holder Models \[sn\_ent\_nw\_holder\_model\]
 -   Equipment Models \[sn\_ent\_nw\_equipment\_model\]
--   Interface Card Models \[sn\_ent\_nw\_interface\_model\]
+-   Interface Card Models \[sn\_ent\_nw\_card\_model\]
 -   Logical Connection Models \[sn\_ent\_logical\_nw\_connection\_model\]
 -   Network Interface Models \[sn\_ent\_nw\_interface\_model\]
 -   Physical Connection Models \[sn\_ent\_physical\_nw\_connection\_model\]
@@ -2341,7 +2653,7 @@ Response body.
   "name": "new name",
   "note": [
     {
-      "text": "TECHNICIAN SCHECULED TO BE ONSITE THE WEEK OF APRIL 4, 2022."
+      "text": "TECHNICIAN SCHEDULED TO BE ONSITE THE WEEK OF APRIL 4, 2022."
     }
   ],
   "place": {
@@ -2568,6 +2880,605 @@ Response body.
 }
 ```
 
+### cURL request
+
+This example removes all related parties from a resource.
+
+```
+curl "https://instance.service-now.com/api/sn_ni_core/resource/583e7b95405dc910f8772175cacd7292" \
+--request PATCH \
+--header "Accept:application/json" \
+--header "Content-Type:application/merge-patch+json" \
+--user 'username':'password' \
+--data '{"relatedParty": []}'
+```
+
+Response body.
+
+```
+{
+  "href": "/api/sn_ni_core/resource/583e7b95405dc910f8772175cacd7292",
+  "id": "583e7b95405dc910f8772175cacd7292",
+  "name": "new name",
+  "note": [
+    {
+      "text": "TECHNICIAN SCHEDULED TO BE ONSITE THE WEEK OF APRIL 4, 2022."
+    }
+  ],
+  "place": {
+    "id": "c23683c54051c910f8772175cacd725c",
+    "href": "/api/now/table/cmdb_ci_ni_site/c23683c54051c910f8772175cacd725c",
+    "@referredType": "GeographicAddress"
+  },
+  "resourceCharacteristic": [
+    {
+      "name": "alarmable",
+      "valueType": "boolean",
+      "value": "true"
+    },
+    {
+      "name": "attested",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "can_hub",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "can_partitionvlans",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "can_print",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "can_route",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "can_switch",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "comments",
+      "valueType": "string",
+      "value": "ETHERNET SWITCH"
+    },
+    {
+      "name": "cost_cc",
+      "valueType": "string",
+      "value": "USD"
+    },
+    {
+      "name": "cpu_count",
+      "valueType": "integer",
+      "value": "1"
+    },
+    {
+      "name": "equipment_clli",
+      "valueType": "string",
+      "value": "DLLSTXESS01"
+    },
+    {
+      "name": "fault_count",
+      "valueType": "integer",
+      "value": "0"
+    },
+    {
+      "name": "firmware_manufacturer",
+      "valueType": "reference",
+      "value": "0c441abbc6112275000025157c651c89"
+    },
+    {
+      "name": "firmware_version",
+      "valueType": "string",
+      "value": "A09DX887"
+    },
+    {
+      "name": "hardware_status",
+      "valueType": "string",
+      "value": "installed"
+    },
+    {
+      "name": "install_status",
+      "valueType": "integer",
+      "value": "1"
+    },
+    {
+      "name": "internet_facing",
+      "valueType": "boolean",
+      "value": "true"
+    },
+    {
+      "name": "inventory_category",
+      "valueType": "string",
+      "value": "equipment"
+    },
+    {
+      "name": "last_service_date",
+      "valueType": "datetime",
+      "value": "2022-02-18T16:36:54.000Z"
+    },
+    {
+      "name": "life_cycle_stage",
+      "valueType": "reference",
+      "value": "Deploy"
+    },
+    {
+      "name": "life_cycle_stage_status",
+      "valueType": "reference",
+      "value": "Reserved"
+    },
+    {
+      "name": "managed_by",
+      "valueType": "reference",
+      "value": "46c9e158a9fe198101d44d0d22cb640d"
+    },
+    {
+      "name": "manufacturer",
+      "valueType": "reference",
+      "value": "b7e831bdc0a80169015ae101f3c4d6cd"
+    },
+    {
+      "name": "model_number",
+      "valueType": "string",
+      "value": "7450ESS-1"
+    },
+    {
+      "name": "monitor",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "network_domain",
+      "valueType": "string",
+      "value": "core"
+    },
+    {
+      "name": "ni_function",
+      "valueType": "reference",
+      "value": "2d22153940990d10f8772175cacd728b"
+    },
+    {
+      "name": "ni_role",
+      "valueType": "reference",
+      "value": "c68e3f15405dc910f8772175cacd72f1"
+    },
+    {
+      "name": "ni_type",
+      "valueType": "reference",
+      "value": "3772e8d54015c910f8772175cacd721c"
+    },
+    {
+      "name": "ram",
+      "valueType": "integer",
+      "value": "3000"
+    },
+    {
+      "name": "replaceable",
+      "valueType": "boolean",
+      "value": "true"
+    },
+    {
+      "name": "serial_number",
+      "valueType": "string",
+      "value": "7894564568225"
+    },
+    {
+      "name": "skip_sync",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "spare",
+      "valueType": "boolean",
+      "value": "true"
+    },
+    {
+      "name": "template_id",
+      "valueType": "reference",
+      "value": "49433535e5d28110f877657a33339131"
+    },
+    {
+      "name": "unit_position",
+      "valueType": "integer",
+      "value": "2"
+    },
+    {
+      "name": "unverified",
+      "valueType": "boolean",
+      "value": "false"
+    }
+  ],
+  "resourceRelationship": [
+    {
+      "relationshipType": "Contains::Contained by",
+      "resource": {
+        "id": "f5d1c429405dc910f8772175cacd723f",
+        "href": "/api/sn_ni_core/resource/f5d1c429405dc910f8772175cacd723f"
+      }
+    },
+    {
+      "relationshipType": "Contains::Contained by",
+      "resource": {
+        "id": "d6e100e5405dc910f8772175cacd72e9",
+        "href": "/api/sn_ni_core/resource/d6e100e5405dc910f8772175cacd72e9"
+      }
+    },
+    {
+      "relationshipType": "Contained by::Contains",
+      "resource": {
+        "id": "5b10e8154015c910f8772175cacd724d",
+        "href": "/api/sn_ni_core/resource/5b10e8154015c910f8772175cacd724d"
+      }
+    }
+  ],
+  "resourceSpecification": {
+    "id": "0ae34df1e5528110f877657a33339119",
+    "href": "/api/now/table/cmdb_model/0ae34df1e5528110f877657a33339119",
+    "@referredType": "EquipmentModel"
+  },
+  "@type": "cmdb_ci_ni_telco_equipment"
+}
+```
+
+### cURL request
+
+This example keeps one related party on a resource and deletes all other related parties.
+
+```
+curl "https://instance.service-now.com/api/sn_ni_core/resource/583e7b95405dc910f8772175cacd7292" \
+--request PATCH \
+--header "Accept:application/json" \
+--header "Content-Type:application/merge-patch+json" \
+--user 'username':'password' \
+--data '{
+  "relatedParty": [
+    {
+      "id": "8a4dde73c6112278017a6a4baf547aa7",
+      "role": "approval",
+      "href": "/api/now/table/sys_user_group/8a4dde73c6112278017a6a4baf547aa7",
+      "@referredType": "Organization"
+    }
+  ]
+}'
+```
+
+Response body.
+
+```
+{
+  "href": "/api/sn_ni_core/resource/583e7b95405dc910f8772175cacd7292",
+  "id": "583e7b95405dc910f8772175cacd7292",
+  "name": "new name",
+  "note": [
+    {
+      "text": "TECHNICIAN SCHEDULED TO BE ONSITE THE WEEK OF APRIL 4, 2022."
+    }
+  ],
+  "place": {
+    "id": "c23683c54051c910f8772175cacd725c",
+    "href": "/api/now/table/cmdb_ci_ni_site/c23683c54051c910f8772175cacd725c",
+    "@referredType": "GeographicAddress"
+  },
+  "relatedParty": [
+    {
+      "id": "8a4dde73c6112278017a6a4baf547aa7",
+      "role": "approval",
+      "href": "/api/now/table/sys_user_group/8a4dde73c6112278017a6a4baf547aa7",
+      "@referredType": "Organization"
+    }
+  ],
+  "resourceCharacteristic": [
+    {
+      "name": "alarmable",
+      "valueType": "boolean",
+      "value": "true"
+    },
+    {
+      "name": "attested",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "can_hub",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "can_partitionvlans",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "can_print",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "can_route",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "can_switch",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "comments",
+      "valueType": "string",
+      "value": "ETHERNET SWITCH"
+    },
+    {
+      "name": "cost_cc",
+      "valueType": "string",
+      "value": "USD"
+    },
+    {
+      "name": "cpu_count",
+      "valueType": "integer",
+      "value": "1"
+    },
+    {
+      "name": "equipment_clli",
+      "valueType": "string",
+      "value": "DLLSTXESS01"
+    },
+    {
+      "name": "fault_count",
+      "valueType": "integer",
+      "value": "0"
+    },
+    {
+      "name": "firmware_manufacturer",
+      "valueType": "reference",
+      "value": "0c441abbc6112275000025157c651c89"
+    },
+    {
+      "name": "firmware_version",
+      "valueType": "string",
+      "value": "A09DX887"
+    },
+    {
+      "name": "hardware_status",
+      "valueType": "string",
+      "value": "installed"
+    },
+    {
+      "name": "install_status",
+      "valueType": "integer",
+      "value": "1"
+    },
+    {
+      "name": "internet_facing",
+      "valueType": "boolean",
+      "value": "true"
+    },
+    {
+      "name": "inventory_category",
+      "valueType": "string",
+      "value": "equipment"
+    },
+    {
+      "name": "last_service_date",
+      "valueType": "datetime",
+      "value": "2022-02-18T16:36:54.000Z"
+    },
+    {
+      "name": "life_cycle_stage",
+      "valueType": "reference",
+      "value": "Deploy"
+    },
+    {
+      "name": "life_cycle_stage_status",
+      "valueType": "reference",
+      "value": "Reserved"
+    },
+    {
+      "name": "managed_by",
+      "valueType": "reference",
+      "value": "46c9e158a9fe198101d44d0d22cb640d"
+    },
+    {
+      "name": "manufacturer",
+      "valueType": "reference",
+      "value": "b7e831bdc0a80169015ae101f3c4d6cd"
+    },
+    {
+      "name": "model_number",
+      "valueType": "string",
+      "value": "7450ESS-1"
+    },
+    {
+      "name": "monitor",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "network_domain",
+      "valueType": "string",
+      "value": "core"
+    },
+    {
+      "name": "ni_function",
+      "valueType": "reference",
+      "value": "2d22153940990d10f8772175cacd728b"
+    },
+    {
+      "name": "ni_role",
+      "valueType": "reference",
+      "value": "c68e3f15405dc910f8772175cacd72f1"
+    },
+    {
+      "name": "ni_type",
+      "valueType": "reference",
+      "value": "3772e8d54015c910f8772175cacd721c"
+    },
+    {
+      "name": "ram",
+      "valueType": "integer",
+      "value": "3000"
+    },
+    {
+      "name": "replaceable",
+      "valueType": "boolean",
+      "value": "true"
+    },
+    {
+      "name": "serial_number",
+      "valueType": "string",
+      "value": "7894564568225"
+    },
+    {
+      "name": "skip_sync",
+      "valueType": "boolean",
+      "value": "false"
+    },
+    {
+      "name": "spare",
+      "valueType": "boolean",
+      "value": "true"
+    },
+    {
+      "name": "template_id",
+      "valueType": "reference",
+      "value": "49433535e5d28110f877657a33339131"
+    },
+    {
+      "name": "unit_position",
+      "valueType": "integer",
+      "value": "2"
+    },
+    {
+      "name": "unverified",
+      "valueType": "boolean",
+      "value": "false"
+    }
+  ],
+  "resourceRelationship": [
+    {
+      "relationshipType": "Contains::Contained by",
+      "resource": {
+        "id": "f5d1c429405dc910f8772175cacd723f",
+        "href": "/api/sn_ni_core/resource/f5d1c429405dc910f8772175cacd723f"
+      }
+    },
+    {
+      "relationshipType": "Contains::Contained by",
+      "resource": {
+        "id": "d6e100e5405dc910f8772175cacd72e9",
+        "href": "/api/sn_ni_core/resource/d6e100e5405dc910f8772175cacd72e9"
+      }
+    },
+    {
+      "relationshipType": "Contained by::Contains",
+      "resource": {
+        "id": "5b10e8154015c910f8772175cacd724d",
+        "href": "/api/sn_ni_core/resource/5b10e8154015c910f8772175cacd724d"
+      }
+    }
+  ],
+  "resourceSpecification": {
+    "id": "0ae34df1e5528110f877657a33339119",
+    "href": "/api/now/table/cmdb_model/0ae34df1e5528110f877657a33339119",
+    "@referredType": "EquipmentModel"
+  },
+  "@type": "cmdb_ci_ni_telco_equipment"
+}
+```
+
+### cURL request
+
+This example updates the status of a telephone number to reserved.
+
+```
+curl "https://instance.service-now.com/api/sn_ni_core/resource/03d2d7af995f4c2dbbd3624b56fb145e" \
+--request PATCH \
+--header "Accept:application/json" \
+--header "Content-Type:application/merge-patch+json" \
+--data "{\"resourceStatus\": \"reserved\"}" \
+--user 'username':'password'
+```
+
+Response body.
+
+```
+{
+  "href": "/api/sn_ni_core/resource/03d2d7af995f4c2dbbd3624b56fb145e",
+  "id": "03d2d7af995f4c2dbbd3624b56fb145e",
+  "name": "+16135550005",
+  "resourceStatus": "reserved",
+  "@type": "sn_inv_num_mgmt_telephone_number",
+  "@baseType": "Resource"
+}
+```
+
+### cURL request
+
+This example tries to update a telephone number with a status value that isn't accepted.
+
+```
+curl "https://instance.service-now.com/api/sn_ni_core/resource/03d2d7af995f4c2dbbd3624b56fb145e" \
+--request PATCH \
+--header "Accept:application/json" \
+--header "Content-Type:application/merge-patch+json" \
+--data "{\"resourceStatus\": \"allocated\"}" \
+--user 'username':'password'
+```
+
+Response body.
+
+```
+{
+  "code": 23,
+  "reason": "Missing body field",
+  "message": "Missing body field",
+  "details": [
+    {
+      "message": "Invalid payload: Value is not valid for the field",
+      "datapath": "/resourceStatus"
+    }
+  ]
+}
+```
+
+### cURL request
+
+This example tries to update the name of a telephone number, which can't be changed.
+
+```
+curl "https://instance.service-now.com/api/sn_ni_core/resource/03d2d7af995f4c2dbbd3624b56fb145e" \
+--request PATCH \
+--header "Accept:application/json" \
+--header "Content-Type:application/merge-patch+json" \
+--data "{\"name\": \"+16135559999\"}" \
+--user 'username':'password'
+```
+
+Response body.
+
+```
+{
+  "code": 23,
+  "reason": "Missing body field",
+  "message": "Missing body field",
+  "details": [
+    {
+      "message": "Invalid payload: Not supported",
+      "datapath": "/name"
+    }
+  ]
+}
+```
+
 ## Resource Inventory Open API - POST /sn\_ni\_core/resource
 
 Creates a resource record.
@@ -2594,11 +3505,11 @@ Name
 
 Description
 
-</th></tr></thead><tbody><tr><td id="type-entry">
+</th></tr></thead><tbody><tr><td>
 
 @type
 
-</td><td id="type-descr-entry">
+</td><td>
 
 Type of resource.Valid values:
 
@@ -2611,10 +3522,13 @@ Type of resource.Valid values:
 -   `cmdb_ci_ni_physical_link` \(Physical Connection\)
 -   `cmdb_ci_strand` \(Strand\)
 -   `cmdb_ci_topology` \(Topology\)
+-   `sn_inv_num_mgmt_telephone_number` \(Telephone Number\)
 -   Name of a table specified by the **sn\_ni\_core.equipment\_tables** sys\_property, or name of a table that extends the specified tables.
 -   Name of a table that extends Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 
-Data type: String
+ Data type: String
+
+**Note:** Telephone number resources \(`sn_inv_num_mgmt_telephone_number`\) aren't supported by this endpoint. You can only retrieve and update telephone numbers.
 
 </td></tr><tr><td>
 
@@ -2930,7 +3844,7 @@ Required if the **resourceSpecification** parameter is used.Sys\_id of the assoc
 -   Cable Models \[sn\_ent\_cable\_model\]
 -   Equipment Holder Models \[sn\_ent\_nw\_holder\_model\]
 -   Equipment Models \[sn\_ent\_nw\_equipment\_model\]
--   Interface Card Models \[sn\_ent\_nw\_interface\_model\]
+-   Interface Card Models \[sn\_ent\_nw\_card\_model\]
 -   Logical Connection Models \[sn\_ent\_logical\_nw\_connection\_model\]
 -   Network Interface Models \[sn\_ent\_nw\_interface\_model\]
 -   Physical Connection Models \[sn\_ent\_physical\_nw\_connection\_model\]
@@ -2960,7 +3874,7 @@ The following request and response headers apply to this HTTP action only, or ap
 |Header|Description|
 |------|-----------|
 |Content-Type|Data format of the response body. Only supports **application/json**.|
-|Location|URL of the created resource.|
+|Location|URL of the created resource, in the format `https://instance.service-now.com/api/sn_ni_core/resource/{id}`, where `{id}` is the sys\_id of the new resource.|
 
 ### Status codes
 
@@ -2968,9 +3882,10 @@ The following status codes apply to this HTTP action. For a list of possible sta
 
 |Status code|Description|
 |-----------|-----------|
-|215|Request successfully received for processing. The request will be completed asynchronously.|
+|201|Resource created.|
 |400|Bad Request. A bad request type or malformed request was detected.|
 |401|Unauthorized. The user credentials are incorrect or have not been passed.|
+|403|Forbidden. The user doesn't have the `sn_ni_core.inventory_integrator` role.|
 
 ### Response body parameters \(JSON\)
 
@@ -2982,11 +3897,11 @@ Name
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d4467e138">
+</th></tr></thead><tbody><tr><td id="type-entry">
 
 @type
 
-</td><td id="d4467e141">
+</td><td id="type-descr-entry">
 
 Type of resource.Valid values:
 
@@ -2999,6 +3914,7 @@ Type of resource.Valid values:
 -   `cmdb_ci_ni_physical_link` \(Physical Connection\)
 -   `cmdb_ci_strand` \(Strand\)
 -   `cmdb_ci_topology` \(Topology\)
+-   `sn_inv_num_mgmt_telephone_number` \(Telephone Number\)
 -   Name of a table specified by the **sn\_ni\_core.equipment\_tables** sys\_property, or name of a table that extends the specified tables.
 -   Name of a table that extends Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 
@@ -3036,6 +3952,7 @@ Sys\_id of the resource. Located in one of the following tables depending on the
 -   Physical Connection \[cmdb\_ci\_ni\_physical\_link\]
 -   Strand \[cmdb\_ci\_strand\]
 -   Topology \[cmdb\_ci\_topology\]
+-   Telephone Number \[sn\_inv\_num\_mgmt\_telephone\_number\]
 -   Tables specified by the **sn\_ni\_core.equipment\_tables** sys\_property, and any tables that extend the specified tables.
 -   Tables that extend Equipment Holder \[cmdb\_ci\_equipment\_holder\].
 -   Child tables that extend any of the following tables:
@@ -3129,7 +4046,7 @@ Data type: String
 
 Table: Network Site \[cmdb\_ci\_ni\_site\]
 
-</td></tr><tr><td id="d4467e405">
+</td></tr><tr><td id="d4530e435">
 
 relatedParty
 
@@ -3351,7 +4268,7 @@ Sys\_id of the associated model for the resource. Located in one of the followin
 -   Cable Models \[sn\_ent\_cable\_model\]
 -   Equipment Holder Models \[sn\_ent\_nw\_holder\_model\]
 -   Equipment Models \[sn\_ent\_nw\_equipment\_model\]
--   Interface Card Models \[sn\_ent\_nw\_interface\_model\]
+-   Interface Card Models \[sn\_ent\_nw\_card\_model\]
 -   Logical Connection Models \[sn\_ent\_logical\_nw\_connection\_model\]
 -   Network Interface Models \[sn\_ent\_nw\_interface\_model\]
 -   Physical Connection Models \[sn\_ent\_physical\_nw\_connection\_model\]
@@ -3776,220 +4693,6 @@ Response body.
       }
    ],
    "@type": "cmdb_ci_ni_site"
-}
-```
-
-## Resource Inventory Open API - POST /sn\_ni\_core/resourceinventoryviatemplate
-
-Creates a resource configuration item \(CI\) and related CI hierarchy based on a template.
-
-Before calling this endpoint, you must create an inventory template in the Inventory Template \[sn\_ni\_core\_inventory\_template\] table. You can define the entire hierarchy of related CIs in an inventory template. You can then create all of the CIs and relationships via a single API request.
-
-### URL format
-
-Default URL: `/api/sn_ni_core/resourceinventoryviatemplate`
-
-### Supported request parameters
-
-|Name|Description|
-|----|-----------|
-|None| |
-
-|Name|Description|
-|----|-----------|
-|None| |
-
-<table class="rest_api_request_body"><thead><tr><th>
-
-Name
-
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-overrides
-
-</td><td>
-
-List of columns to override and the values to use.Data type: Object
-
-```
-"overrides": {
-  "column_name": "String"
-}
-```
-
-</td></tr><tr><td>
-
-overrides.column\_name
-
-</td><td>
-
-Required if the **overrides** parameter is used. Column name and value.Data type: String
-
-</td></tr><tr><td>
-
-parentId
-
-</td><td>
-
-Required. Sys\_id of the parent CI. Located in one of the following tables depending on the type of parent CI. -   Cable \[cmdb\_ci\_cable\]
--   Equipment Holder \[cmdb\_ci\_equipment\_holder\]
--   Interface Card \[cmdb\_ci\_interface\_card\]
--   IP Address \[cmdb\_ci\_ip\_address\]
--   Logical Connection \[cmdb\_ci\_ni\_logical\_path\]
--   Network Interface \[cmdb\_ci\_ni\_interface\]
--   Network Site \[cmdb\_ci\_ni\_site\]
--   Physical Connection \[cmdb\_ci\_ni\_physical\_link\]
--   Strand \[cmdb\_ci\_strand\]
--   Topology \[cmdb\_ci\_topology\]
--   Tables specified by the **sn\_ni\_core.equipment\_tables** sys\_property, and any tables that extend the specified tables.
--   Tables that extend Equipment Holder \[cmdb\_ci\_equipment\_holder\].
--   Child tables that extend any of the following tables:
-    -   Cable \[cmdb\_ci\_cable\]
-    -   Equipment Holder \[cmdb\_ci\_equipment\_holder\]
-    -   Strand \[cmdb\_ci\_strand\]
-
-Data type: String
-
-</td></tr><tr><td>
-
-templateId
-
-</td><td>
-
-Required. Sys\_id of the template. Data type: String
-
-Table: Inventory Template \[sn\_ni\_core\_inventory\_template\]
-
-</td></tr><tr><td>
-
-templateOverrides
-
-</td><td>
-
-List of template overrides.Data type: Array of Objects
-
-```
-"templateOverrides": [
-  {
-    "overrideTemplateId": "String",
-    "templateId": "String"     
-  }
-]
-```
-
-</td></tr><tr><td>
-
-templateOverrides.overrideTemplateId
-
-</td><td>
-
-Required if the **templateOverrides** parameter is used. Available template sys\_id.Data type: String
-
-</td></tr><tr><td>
-
-templateOverrides.templateId
-
-</td><td>
-
-Required if the **templateOverrides** parameter is used. Related template sys\_id.Data type: String
-
-</td></tr></tbody>
-</table>### Headers
-
-The following request and response headers apply to this HTTP action only, or apply to this action in a distinct way. For a list of general headers used in the REST API, see [Supported REST API headers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-api-explorer/c_RESTAPI.md).
-
-|Header|Description|
-|------|-----------|
-|Accept|Data format of the response body. Only supports **application/json**.|
-|Content-Type|Data format of the request body. Only supports **application/json**.|
-
-|Header|Description|
-|------|-----------|
-|Content-Type|Data format of the response body. Only supports **application/json**.|
-|Location|URL of the created CI at the top of the hierarchy.|
-
-### Status codes
-
-The following status codes apply to this HTTP action. For a list of possible status codes used in the REST API, see [REST API HTTP response codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-api-explorer/c_RESTAPI.md).
-
-|Status code|Description|
-|-----------|-----------|
-|201|Resource created.|
-|400|Bad Request. A bad request type or malformed request was detected.|
-|401|Unauthorized. The user credentials are incorrect or have not been passed.|
-|500|Error. An error occurred with the request. For example, the request failed validation checks.|
-
-### Response body parameters \(JSON\)
-
-<table><thead><tr><th>
-
-Name
-
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-result
-
-</td><td>
-
-Result object with information about the created CIs.Data type: Object
-
-```
-"result": {
-  "sys_id": "String"
-}
-```
-
-</td></tr><tr><td>
-
-result.sys\_id
-
-</td><td>
-
-Sys\_id of the created CI at the top of the hierarchy.Data type: String
-
-</td></tr></tbody>
-</table>### cURL request
-
-This example creates a CI hierarchy using a template.
-
-```
-curl "https://instance.service-now.com/api/sn_ni_core/resourceinventoryviatemplate" \
---request POST \
---header "Accept:application/json" \
---header "Content-Type:application/json" \
---data "{
-   "templateId": "90475711ed6ec110f877d2f57b8accda",
-   "parentId": "917dd8f6870e851079c40f2d0ebb353d",
-   "overrides": {
-      "equipment_clli": "test"
-   },
-   "templateOverrides": [
-      {
-         "templateId": "ac3b679ded6ec110f877d2f57b8acc29",
-         "overrideTemplateId": "f9604efb54e18110f87749bbc4ad38d8"
-      },
-      {
-         "templateId": "171c23dded6ec110f877d2f57b8acc33",
-         "overrideTemplateId": "0f38e59187424110e14f64e73cbb35b4"
-      }
-   ]
-}" \
---user 'username':'password'
-```
-
-Response body.
-
-```
-"result": {
-   "sys_id": "00598f0aed346259f388105f29f892c4"
 }
 ```
 

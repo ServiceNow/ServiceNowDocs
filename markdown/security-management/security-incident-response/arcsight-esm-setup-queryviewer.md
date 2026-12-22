@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [ArcSight ESM, configuration, security incident response]
 breadcrumb: [Set up instance, ArcSight ESM Event Ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up the ArcSight ESM Query Viewer
@@ -32,15 +37,15 @@ Role required: ArcSight Administrator
 
     \[Omitted image "sir-arcsight-query-viewer-setup3.png"\] Alt text: ArcSight ESM: Query Viewer Setup: Create: General
 
-<table id="choicetable_xs5_bvc_c5b"><thead><tr><th align="left" id="d219762e110">
+<table id="choicetable_xs5_bvc_c5b"><thead><tr><th align="left" id="d225447e120">
 
 Field Name
 
-</th><th align="left" id="d219762e113">
+</th><th align="left" id="d225447e123">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d219762e119">
+</th></tr></thead><tbody><tr><td id="d225447e129">
 
 **Name**
 
@@ -48,7 +53,7 @@ Description
 
 Enter a name for the query.
 
-</td></tr><tr><td id="d219762e128">
+</td></tr><tr><td id="d225447e138">
 
 **Query On**
 
@@ -56,7 +61,7 @@ Enter a name for the query.
 
 Select **Event** from the drop down list.
 
-</td></tr><tr><td id="d219762e140">
+</td></tr><tr><td id="d225447e150">
 
 **Start Time**
 
@@ -64,7 +69,7 @@ Select **Event** from the drop down list.
 
 To ingest the most recent data, select the date from the events are to be ingested. Specify a date that is a day or a few days earlier than the current date. **Note:** You cannot specify a date that is more than 7 days older than the current date. If you are ingesting a large number of events, you must specify a date that is 1 or 2 days older than the current date.
 
-</td></tr><tr><td id="d219762e152">
+</td></tr><tr><td id="d225447e162">
 
 **End Time**
 
@@ -72,7 +77,7 @@ To ingest the most recent data, select the date from the events are to be ingest
 
 This is the current date.
 
-</td></tr><tr><td id="d219762e162">
+</td></tr><tr><td id="d225447e172">
 
 **Row Limit**
 

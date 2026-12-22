@@ -7,9 +7,26 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [Palo Alto WildFire, observable enrichment, security incident response, get WildFire data enrichment, Palo Alto WildFire, security incident response, SecOps integration, Palo Alto WildFire, security incident response, SecOps integration, Palo Alto WildFire, security incident response, SecOps integration, Wildfire flow actions, get XML action]
 breadcrumb: [Palo Alto Networks - WildFire integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Get WildFire Data Enrichment Flow
@@ -22,7 +39,7 @@ Role required: sn\_si.analyst
 
 ## About this task
 
-The **Security Operations Palo Alto Networks - Get WildFire Data Enrichment** flow is executed when a security incident is created from an alert received from the Palo Alto Network Firewall application. A malware hash from the email notification received from Firewall is entered on the **IoC** tab of the security incident, and the record is updated.
+The **Security Operations Palo Alto Networks - Get WildFire Data Enrichment** flow is executed when a security incident is created from an alert received from the Palo Alto Networks Firewall application. A malware hash from the email notification received from Firewall is entered on the **IoC** tab of the security incident, and the record is updated.
 
 ## Procedure
 
@@ -51,7 +68,7 @@ Input variables determine the initial behavior of the action.
 
 |Variable|Description|
 |--------|-----------|
-|FileSHA256Hash \[string\]|The hash of the file received from the Palo Alto Network Firewall application.|
+|FileSHA256Hash \[string\]|The hash of the file received from the Palo Alto Networks Firewall application.|
 |TableName \[string\]|The affected table.|
 |RecordId \[string\]|The security incident or IoC being updated.|
 
@@ -75,7 +92,7 @@ Input variables determine the initial behavior of the action.
 |Variable|Description|
 |--------|-----------|
 |TableName \[string\]|The affected table.|
-|FileSHA256Hash \[string\]|The hash of the file received from the Palo Alto Network Firewall application.|
+|FileSHA256Hash \[string\]|The hash of the file received from the Palo Alto Networks Firewall application.|
 |RecordId \[string\]|The security incident or IoC being updated.|
 
 ### Output variables
@@ -98,7 +115,7 @@ Input variables determine the initial behavior of the action.
 |Variable|Description|
 |--------|-----------|
 |TableName \[string\]|The affected table.|
-|FileSHA256Hash \[string\]|The hash of the file received from the Palo Alto Network Firewall application.|
+|FileSHA256Hash \[string\]|The hash of the file received from the Palo Alto Networks Firewall application.|
 |RecordId \[string\]|The security incident or IoC being updated.|
 
 ### Output variables

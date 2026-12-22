@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Scenario Analysis, Operational Resilience, scope, service, dependencies, resilience map]
 breadcrumb: [Building a scenario analysis using simulation, Conducting a scenario analysis, Scenario analysis, Manage, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define the scope and dependencies
@@ -22,6 +24,8 @@ Role required: **sn\_oper\_res.admin**, **sn\_oper\_res.manager**
 ## About this task
 
 The Scope step consists of two sub-steps: adding a service and adding dependencies. Both sub-steps must be completed before advancing to the next playbook step. Once the **Dependencies** sub-step is marked complete, the selected dependencies cannot be changed.
+
+If a system administrator reverses the order of the Scope and Scenarios steps, you complete the Scenarios step first. The Services list then shows only services in the pillars of the selected scenarios. If no enrolled service is in those pillars, the list is empty. For more information, see [Scenario analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/scenario-analysis-ov.md).
 
 ## Procedure
 
@@ -45,7 +49,7 @@ The Scope step consists of two sub-steps: adding a service and adding dependenci
 
     The service appears in the Services table with its Impact Tolerance columns populated. Because you can add only one service, the **Remove** button for the service becomes inactive after the service is added.
 
-    \[Omitted image "sca-scope-services-stage.png"\] Alt text: Services table on the Scope step showing one selected service with Business criticality, Impact tolerance Duration, and Financial Impact columns populated.
+    \[Omitted image "sca-scope-services-stage.png"\] Alt text: Scenario analysis to service list on the Scope step with one service, Wealth Management, its Business criticality and Impact tolerance columns, and the Continue button.
 
 6.  Select **Continue** to advance to Dependencies.
 
@@ -65,13 +69,11 @@ The Scope step consists of two sub-steps: adding a service and adding dependenci
 
     The selection pop-up is paginated and shows the columns **Name**, **Owner**, **Class**, **Appetite status**, and **Pillar**. Filter and sort controls are available. Selections made across multiple pages are retained when you select **Add**.
 
-    \[Omitted image "sca-dependencies-selection-dialog.png"\] Alt text: Dependencies selection dialog showing Name, Owner, Class, Appetite status, and Pillar columns with row checkboxes; the paginator shows 1–20 of 267 records.
-
 9.  Review the list to confirm that all critical dependencies are included.
 
-    Each row shows the **Dependency** name and its **Pillar**, for example Processes \(Account Opening Workflow, Account Closure Handling, Closure Request Handler\) or Application Services \(Core Banking Portal\). A warning banner is displayed on the Dependencies step: `Once you complete this step, the selected dependencies cannot be changed.`
+    Each row shows the **Dependency** name and its **Pillar**. A warning banner is displayed on the Dependencies step: `Once you complete this step, the selected dependencies cannot be changed.`
 
-    \[Omitted image "sca-dep-added.png"\] Alt text: Dependencies step after four dependencies are added, with two columns — Dependency and Pillar — populated. \[Omitted image "sca-dependencies-complete-state.png"\] Alt text: Dependencies sub-step in the Complete state, with the Scope badge updated to Complete in the stage panel.
+    \[Omitted image "sca-dep-added.png"\] Alt text: Dependencies step after three dependencies are added, with the Dependency and Pillar columns populated.
 
 10. Select **Mark as complete**.
 

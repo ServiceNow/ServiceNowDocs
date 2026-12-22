@@ -11,6 +11,8 @@ last_updated: "2025-11-10"
 reading_time_minutes: 4
 keywords: [Regulatory alerts, Agentic workflow, Security controls, Triggers, Channels]
 breadcrumb: [Generate regulatory action plan workflow, AI in Regulatory Change Management, Regulatory Change Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate the Generate regulatory action plan agentic workflow
@@ -21,13 +23,15 @@ Configure and activate the Generate regulatory action plan agentic workflow. Thi
 
 Install the ServiceNow Otto for IRM plugin \(sn\_irm\_gen\_ai\).
 
-The regulatory alert recommendation skill and a regulatory alert with impacted areas defined are required to generate an action plan. For more information, see [AI-generated recommendations for a regulatory alert skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/recommendations-for-a-regulatory-alert.md).
+The regulatory alert recommendation skill and a regulatory alert with impacted areas defined are required to generate an action plan. For more information, see [AI-generated recommendations for a regulatory alert skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/recommendations-for-a-regulatory-alert.md).Activate the regulatory alert recommendation skill before you activate this workflow.
 
 Role required: sn\_nowassist\_admin.nsa\_admin or sn\_aia.admin
 
 ## About this task
 
 **Important:** This agentic workflow is active by default. All fields are read-only except for the Triggers and Channels and status sections. To modify other fields, clone the workflow. Currently, you can't edit agent prompts or provide feedback for training.
+
+**Important:** Starting with IRM Compliance GenAI application version 12.0.0, this agentic workflow is inactive by default. An administrator must activate it before users can run it from the ServiceNow Otto panel. If you upgraded from an earlier release and the workflow is no longer available, check that it is active. After activation, all fields are read-only except for the Triggers and Channels and status sections. To modify other fields, clone the workflow. Currently, you can't edit agent prompts or provide feedback for training.
 
 If you have the RCM user \[sn\_grc\_reg\_change.user\] role and the sn\_grc\_comp\_genai.reg\_change\_ai\_agent\_user role, you can generate regulatory action plans using the generate regulatory action plan agentic workflow in the ServiceNow Otto panel.
 

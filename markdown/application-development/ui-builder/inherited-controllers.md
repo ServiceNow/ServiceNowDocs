@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Component Builder, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Enable configuration of components with inherited controllers in component builder
@@ -97,7 +101,7 @@ In this Component Builder example, we will create a text component and configure
 
 8.  Configure the component to use the List controller.
 
-    1.  In the configuration panel, hover over **Text** and select the bind data \[Omitted image "data-icon.png"\] Alt text: icon.
+    1.  In the configuration panel, hover over **Text** and select the bind data \[Omitted image "image.data-icon"\] Alt text: icon.
 
     2.  On the left, select the **Formulas** tab, then double-click **CONCAT**.
 

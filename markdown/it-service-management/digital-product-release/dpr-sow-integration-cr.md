@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [SOW integration, Statement of Work, change request integration, workspace integration, interoperable routes]
 breadcrumb: [Explore, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Associating change requests with releases in Service Operations Workspace

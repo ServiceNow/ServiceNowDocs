@@ -147,7 +147,7 @@ Role required: lens\_user
 **Related topics**  
 
 
-[Supporting information for ServiceNow AI Lens](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/sn-lens-supporting-info.md)
+[sn-lens-supporting-info]
 
 [ServiceNow AI Lens limitations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/sn-lens-limitations.md)
 

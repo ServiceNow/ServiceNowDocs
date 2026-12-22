@@ -1,0 +1,25 @@
+---
+title: Financial Services Deposit Operations reference
+description: Learn about the components, such as the roles, tables, plugins, and store applications, that are installed when you install the Financial Services Deposit Operations application.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/fso-deposit-ops-reference.html
+release: brazil
+topic_type: concept
+last_updated: "2026-09-10"
+reading_time_minutes: 1
+breadcrumb: [Banking, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+---
+
+# Financial Services Deposit Operations reference
+
+Learn about the components, such as the roles, tables, plugins, and store applications, that are installed when you install the Financial Services Deposit Operations application.
+
+-   **[Components installed with Financial Services Business Deposit Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/installed-with-business-deposit-ops.md)**  
+Several types of components are installed with installation of the Financial Services Business Deposit Operations application, including tables, user roles, and scheduled jobs. The application also installs related plugins and store applications if they aren’t already installed.
+-   **[Components installed with Financial Services Personal Deposit Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/installed-with-personal-deposit-ops.md)**  
+Several types of components are installed with installation of the Financial Services Personal Deposit Operations application, including tables, user roles, and scheduled jobs. The application also installs related plugins and store applications if they aren’t already installed.
+
+**Parent Topic:**[Banking applications reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/banking-apps-reference.md)
+

@@ -7,9 +7,11 @@ release: brazil
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: reference
-last_updated: "2026-10-09"
-reading_time_minutes: 7
+last_updated: "2026-12-03"
+reading_time_minutes: 8
 breadcrumb: [Storage discovery via SMI-S and CIM, Storage discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Data collected by Discovery on storage devices
@@ -180,21 +182,33 @@ Discovery creates relationships for storage CIs running on Storage Area Networks
 
 Discovery creates the following relationships for storage CIs running on Storage Area Networks.
 
-|Parent Component|Relationship|Child Component|
-|----------------|------------|---------------|
+For a Fibre Channel disk, Discovery looks for the Fibre Channel export \[cmdb\_ci\_fc\_export\] that matches the disk's LUN and the WWPN of the host port. If no export matches, it checks the exports of the array controllers that own the target ports.
+
+For an iSCSI disk, Discovery looks for the iSCSI export \[cmdb\_ci\_iscsi\_export\] that matches the target IQN, the initiator IQN, and the LUN.
+
+The export refers to the storage volume, so Discovery relates that volume to the host disk. The storage array must already be discovered, so that its exports are in the CMDB.
+
+|CI|Relationship|CI|
+|---|------------|---|
 |Storage Volume \[cmdb\_ci\_storage\_volume\]|Exports to::Imports from|Fibre Channel Disk \[cmdb\_ci\_fc\_disk\]|
-|Storage Volume \[cmdb\_ci\_storage\_volume\]|Exports to::Imports from|iSCSI \[cmdb\_ci\_iscsi\_disk\]|
+|Storage Volume \[cmdb\_ci\_storage\_volume\]|Exports to::Imports from|iSCSI Disk \[cmdb\_ci\_iscsi\_disk\]|
 
 ## NAS relationships
 
-Discovery maps NAS file shares by resolving the hostname of a remotely mounted disk on the client computer to an IP address. It then matches the IP address to the storage server that provides the exported file system.
+Discovery relates a NAS file system on a host to the file share that provides it on the storage server. The match needs an IP address and a path.
 
-Discovery extracts the hostname or IP address from the NAS path to identify the storage server. If the NAS path contains a hostname, Discovery resolves it to an IP address and stores the value in the **nas\_ip\_address** field of the NAS File System \[cmdb\_ci\_nas\_file\_system\] table.
+Discovery takes the hostname or IP address and the path from the mount path. If the mount path contains an IP address, Discovery stores it in the **nas\_ip\_address** field of the NAS File System \[cmdb\_ci\_nas\_file\_system\] table.
 
-Discovery creates the following relationships for storage CIs running on Network Attached Storage \(NAS\). These relationships are the same for Linux and Windows hosts.
+If the mount path contains a hostname, Discovery matches it against the DNS names recorded for discovered storage servers and stores the matching IP address. It doesn't query DNS.
 
-|Parent Component|Relationship|Child Component|
-|----------------|------------|---------------|
+Discovery then looks for a file share on that storage server with the same share name or path. The storage server and its file shares must already be discovered.
+
+With the Windows - Storage pattern, Discovery relates only drives that are mapped by IP address.
+
+Discovery creates the following relationships for storage CIs running on Network Attached Storage \(NAS\). These relationships are the same for Linux, Solaris, and Windows hosts.
+
+|CI|Relationship|CI|
+|---|------------|---|
 |NAS File System \[cmdb\_ci\_nas\_file\_system\]|Allocated from::Allocated to|Storage File Share \[cmdb\_ci\_storage\_fileshare\]|
 
 **Parent Topic:**[Storage discovery via SMI-S and CIM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/r_DataCollDiscoStorageviaSMISCIM.md)

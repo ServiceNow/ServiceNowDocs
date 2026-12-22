@@ -11,6 +11,8 @@ last_updated: "2026-10-28"
 reading_time_minutes: 2
 keywords: [Oracle OCI - Storage Attachment \(LP\), Storage Attachment, volume attachment, OCI discovery, Oracle patterns]
 breadcrumb: [OCI discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # OCI storage attachment pattern-based discovery

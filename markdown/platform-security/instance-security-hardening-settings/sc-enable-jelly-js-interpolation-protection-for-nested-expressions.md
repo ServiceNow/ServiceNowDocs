@@ -7,8 +7,8 @@ release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-11-23"
+reading_time_minutes: 2
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
@@ -16,11 +16,12 @@ breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platfor
 
 Manage the interpolation protection on your instance.
 
-Use the **glide.ui.jelly.js\_interpolation.protect\_nested\_expressions** system property to turn on or off interpolation protection specifically for nested Jelly expressions. Interpolation protection ensures that when Jelly expressions are used in JavaScript, they must be deemed safe by either falling under certain categories OR being marked as SAFE in the expression itself. This property was added to protect against possibly dangerous Jelly expressions which are nested in another Jelly expression.
+The **glide.ui.jelly.js\_interpolation.protect\_nested\_expressions** property controls whether a Jelly expression that is nested inside another Jelly expression is escaped before it is interpolated into server-side JavaScript on a Jelly page. When the property is set to `true`, nested expressions are escaped. When the property is set to `false`, nested expressions are interpolated without being escaped.
 
-Ensure that the **glide.ui.jelly.js\_interpolation.protect\_nested\_expressions** system property exists and is set to the value **true**. If the property does not appear in the System Properties \[sys\_properties\] table, add a new record.
+1.  Navigate to `/sys_properties_list.do` on the instance.
+2.  Ensure that the **glide.ui.jelly.js\_interpolation.protect\_nested\_expressions** property doesn't exist in the sys\_properties table or is set to `true`.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -95,8 +96,8 @@ Security risk
 </td><td>
 
 -   Severity score: 9
--   CVSS score: Critical
--   Security risk details: Unprotected interpolated jelly expression may result in a malicious actor sending a crafted GET parameter to a Jelly page and cause the contents of that parameter to be evaluated as server-side JavaScript with admin privileges.
+-   CVSS rating: Critical
+-   Security risk details: If the **glide.ui.jelly.js\_interpolation.protect\_nested\_expressions** property isn't set to `true`, a malicious actor might send a crafted GET parameter to a Jelly page. The contents of that parameter are then evaluated as server-side JavaScript with admin privileges.
 
 </td></tr><tr><td>
 
@@ -104,7 +105,18 @@ Functional impact
 
 </td><td>
 
-None
+At the default value of `true`, the **glide.ui.jelly.js\_interpolation.protect\_nested\_expressions** property is transparent to normal use. Nested `${...}` expressions in UI pages, UI macros, and Jelly templates are escaped and render as expected.
+
+ The impact falls on existing customizations. Any Jelly customization that relies on a nested expression being expanded at render time might render incorrectly with the default value. Setting the property to `false` restores the legacy expansion path. Nested expressions are escaped only when the **glide.ui.jelly.js\_interpolation.protect** property is also set to `true`.
+
+ No instance restart is needed. The value is applied when a Jelly expression is parsed, so pages that were already parsed and cached might not reflect a change until the instance cache is cleared.
+
+ To test the property:
+
+ 1.  Confirm that the **glide.ui.jelly.js\_interpolation.protect** property is set to `true`.
+2.  Find the custom UI pages, UI macros, and Jelly templates that place one `${...}` expression inside another within JavaScript.
+3.  Test each one with the nested expression both inside and outside a quoted string, using values that contain quotes and other special characters.
+4.  Confirm that the page renders, that its JavaScript runs without errors in the browser console, and that the nested expressions produce the values the page expects.
 
 </td></tr><tr><td>
 
@@ -112,7 +124,7 @@ Dependencies and prerequisites
 
 </td><td>
 
-None
+The **glide.ui.jelly.js\_interpolation.protect\_nested\_expressions** property has an effect only when the **glide.ui.jelly.js\_interpolation.protect** property is set to `true`. When **glide.ui.jelly.js\_interpolation.protect** isn't set to `true`, nested Jelly expressions aren't escaped, regardless of the value of **glide.ui.jelly.js\_interpolation.protect\_nested\_expressions**.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Validation, sanitization, and encoding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/validation-sanitization-encoding.md)

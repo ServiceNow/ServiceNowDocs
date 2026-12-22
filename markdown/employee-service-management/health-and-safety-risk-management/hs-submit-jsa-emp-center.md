@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Risk Management
 classification: health-and-safety-risk-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 2
 breadcrumb: [Job safety analysis, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a JSA from Employee Center
@@ -28,29 +30,29 @@ Employees can also submit JSAs from their mobile device using the ServiceNow® N
 
 1.  Navigate to **All** &gt; **Self-Service** &gt; **Employee Center**.
 
-2.  Select the **Health and Safety** menu.
+2.  Navigate to **Help center** &gt; **Health and Safety**.
 
 3.  Create a JSA.
 
-<table id="choicetable_uvx_3dr_dcc"><thead><tr><th align="left" id="d165398e102">
+<table id="choicetable_uvx_3dr_dcc"><thead><tr><th align="left" id="d168597e114">
 
 Option
 
-</th><th align="left" id="d165398e105">
+</th><th align="left" id="d168597e117">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d165398e111">
+</th></tr></thead><tbody><tr><td id="d168597e123">
 
-**From Health and Safety menu**
+**From the Health and Safety page**
 
 </td><td>
 
-To start a JSA from scratch:1.  Under **Health and Safety** menu, select **Job safety analysis**.
+To start a JSA from scratch:1.  On the **Health and Safety** page, select **Job safety analysis**.
 2.  Select **Submit a JSA**.
 An empty JSA form opens.
 
-</td></tr><tr><td id="d165398e139">
+</td></tr><tr><td id="d168597e151">
 
 **From a previously submitted JSA**
 
@@ -81,7 +83,7 @@ A JSA form with values copied from the previous JSA opens.
 
 ## Result
 
--   The JSA is submitted for your job or task. To view your submitted JSAs, navigate to the **Health and Safety** menu in the Employee Center and then the **View my JSAs** quick link.
+-   The JSA is submitted for your job or task. To view your submitted JSAs, navigate to **Help center** &gt; **Health and Safety** in the Employee Center and then select the **View my JSAs** quick link.
 -   The JSA is also listed in the JSAs list on Health and Safety Workspace. A risk manager \[sn\_hs\_rm.jsa\_manager\] can view all the filed JSAs by navigating to the Health and Safety Workspace and selecting the risk management icon \(\[Omitted image "icon-risk-assessment.png"\] Alt text: Risk assessment icon\) and then selecting the **JSAs** list.
 
 **Parent Topic:**[Job safety analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-risk-management/hs-job-safety-analysis.md)

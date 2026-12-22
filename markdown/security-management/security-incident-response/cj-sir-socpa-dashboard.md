@@ -9,7 +9,12 @@ classification: security-incident-response
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
+keywords: [SOC efficiency dashboard, SOC performance metrics, SOC manager dashboard, security operations efficiency]
 breadcrumb: [Security Incident Response Platform Analytics Solutions, Security Incident Response setup, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security Operations Efficiency dashboard

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [insert image, upload image, embed image, demand Docs]
 breadcrumb: [Collaborate with Docs, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add images in demand Docs or download them
@@ -35,15 +37,15 @@ Role required: it\_demand\_user, it\_demand\_manager, or demand\_approver
 
 6.  Add an image to the Doc page either by pasting it directly, uploading it from your system, or by embedding a link.
 
-<table id="choicetable_yrn_2mf_zjc"><thead><tr><th align="left" id="d251900e112">
+<table id="choicetable_yrn_2mf_zjc"><thead><tr><th align="left" id="d258656e114">
 
 Goal
 
-</th><th align="left" id="d251900e115">
+</th><th align="left" id="d258656e117">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d251900e121">
+</th></tr></thead><tbody><tr><td id="d258656e123">
 
 **Copy and paste an image from an external source or another page**
 
@@ -51,7 +53,7 @@ Actions
 
 Use your standard method to copy and paste the image.
 
-</td></tr><tr><td id="d251900e130">
+</td></tr><tr><td id="d258656e132">
 
 **Upload an image from your local system**
 
@@ -62,7 +64,7 @@ Use your standard method to copy and paste the image.
 3.  Select the image from your local system and select **Open**.
 
 
-</td></tr><tr><td id="d251900e165">
+</td></tr><tr><td id="d258656e167">
 
 **Embed a link to your image**
 

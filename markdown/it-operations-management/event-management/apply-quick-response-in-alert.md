@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [View alert information, Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Apply a quick response in an alert
@@ -38,7 +40,7 @@ If you select a remediation link when invoking a Quick Response, a workflow is e
 
     If the link that you require is not available, perform one of these actions.
 
-<table id="choicetable_ehj_lwd_lz"><tbody><tr><td id="d785764e127">
+<table id="choicetable_ehj_lwd_lz"><tbody><tr><td id="d811237e129">
 
 **For Remediation, define a remediation task using an Alert rule based on the selected alert**
 
@@ -55,7 +57,7 @@ If you select a remediation link when invoking a Quick Response, a workflow is e
 7.  Click **Update**.
  For further information, see [Migrate an alert action rule to an alert management rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/t_EMCreateAlertRule.md).
 
-</td></tr><tr><td id="d785764e206">
+</td></tr><tr><td id="d811237e208">
 
 **For Launch Application, create a web application link using an Alert rule based on the selected alert**
 

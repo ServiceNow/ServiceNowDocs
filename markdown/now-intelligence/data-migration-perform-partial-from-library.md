@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-10-02"
 reading_time_minutes: 3
-keywords: [How to migrate a few dashboards]
+keywords: [partial dashboard migration from library]
 breadcrumb: [Platform Analytics Migration Center, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Perform a partial dashboard migration from the library

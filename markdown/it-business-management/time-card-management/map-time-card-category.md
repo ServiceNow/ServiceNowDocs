@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-19"
 reading_time_minutes: 1
 breadcrumb: [Time cards, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Map a time card category with operational work types

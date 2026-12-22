@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [TISC integration within SIR Workspace, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Send data from SIR Workspace to TISC
@@ -17,7 +21,7 @@ breadcrumb: [TISC integration within SIR Workspace, Working with Security Incide
 Learn how the data is collaborated and shared between the Threat Intelligence Security Center \(TISC\) and Security Incident Response \(SIR\) Workspaces.
 
 -   **[System properties to send data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/tisc-integrations-system-properties.md)**  
-Review the system properties for TISC integrations to combine with SIRW. You can configure these properties to control how both applications manages the integrations.
+Control whether observables and enrichment results are sent from Security Incident Response to TISC manually, automatically, or not at all.
 -   **[Add security incident to TISC case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/add-incident-to-case.md)**  
 Add security incidents to TISC case records.
 -   **[Add observables to TISC Case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/observables-to-case.md)**  

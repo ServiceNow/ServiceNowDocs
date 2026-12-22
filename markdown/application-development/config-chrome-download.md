@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [configure, file download, web agent, Chrome]
-breadcrumb: [Adaptive desktop actions, Configure, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
+breadcrumb: [Adaptive desktop actions for web, Configure, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
 # Configure Chrome to download files automatically
@@ -34,7 +34,7 @@ The agent needs to detect when a download completes and capture the resulting fi
 
 The files get downloaded automatically without any prompt. The Web agent extension can now detect each download's completion and report its status and file path to the reasoning layer.
 
-**Parent Topic:**[Configuration for adaptive path desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-adaptive-path-da.md)
+**Parent Topic:**[Configuration for adaptive path desktop actions for web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-adaptive-path-da.md)
 
 **Related topics**  
 

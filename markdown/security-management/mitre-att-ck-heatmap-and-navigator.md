@@ -6,8 +6,19 @@ canonical_url: https://www.servicenow.com/docs/r/security-management/mitre-att-c
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 17
+reading_time_minutes: 18
+keywords: [MITRE ATT&amp;CK heat map, ATT&amp;CK navigator, technique coverage heat map, view MITRE matrix]
 breadcrumb: [Using MITRE-ATT&amp;CK to detect and analyze threats, MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # MITRE-ATT&amp;CK heat map and navigator
@@ -42,7 +53,7 @@ With the heat map and navigator, you can:
 
 [Perform link analysis and threat hunting using MITRE-ATT&amp;CK specific filters]()
 
-[Using the MITRE-ATT&amp;CK dashboard]()
+[Use the MITRE-ATT&amp;CK dashboard]()
 
 ## Access the MITRE-ATT&amp;CK heat map and navigator
 
@@ -77,9 +88,9 @@ You can review the heat map, use the filters to correlate, and perform link anal
     -   To clear all filters and your existing view, select **Clear all filters**.
     **Note:** The views that you save are specific for a user.
 
-6.  Click **Hide Sub-Techniques** to remove all sub-techniques from the heatmap view.
+6.  Select **Hide Sub-Techniques** to remove all sub-techniques from the heatmap view.
 
-    If a technique has sub-techniques, you can click the expand icon to view the sub-techniques.
+    If a technique has sub-techniques, you can select the expand icon to view the sub-techniques.
 
 
 ## Using the custom views

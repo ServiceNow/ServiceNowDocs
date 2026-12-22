@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Exporting and importing data via XML, Exporting data, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Export data to XML
@@ -26,15 +28,15 @@ Role required: admin
 
 2.  Export a record or a list of records to XML.
 
-<table id="choicetable_ndh_4j1_j1c"><thead><tr><th align="left" id="d311774e58">
+<table id="choicetable_ndh_4j1_j1c"><thead><tr><th align="left" id="d320395e60">
 
 Option
 
-</th><th align="left" id="d311774e61">
+</th><th align="left" id="d320395e63">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d311774e67">
+</th></tr></thead><tbody><tr><td id="d320395e69">
 
 **Export a record to XML**
 
@@ -45,7 +47,7 @@ Description
 3.  Select **Export** &gt; **XML This Record\)**.
 
 
-</td></tr><tr><td id="d311774e103">
+</td></tr><tr><td id="d320395e105">
 
 **Export a list of records to XML**
 

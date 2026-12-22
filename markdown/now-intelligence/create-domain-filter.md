@@ -7,7 +7,12 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
+keywords: [domain filter, domain separation, domain-separated instance, filter, domain filters, domain list, domain configuration, global domain]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a domain filter

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Use generative AI, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Request the generative AI capabilities in Customer Service Management by using the ServiceNow Otto panel
@@ -43,15 +45,15 @@ For more information about the Now Assist panel, see [ServiceNow Otto panel](htt
 
 4.  After you request the generative AI capabilities, you can use the following options.
 
-<table id="choicetable_tvj_cqn_xyb"><thead><tr><th align="left" id="d42233e193">
+<table id="choicetable_tvj_cqn_xyb"><thead><tr><th align="left" id="d43230e195">
 
 Option
 
-</th><th align="left" id="d42233e196">
+</th><th align="left" id="d43230e198">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d42233e202">
+</th></tr></thead><tbody><tr><td id="d43230e204">
 
 **Summarize the chat for an interaction**
 
@@ -62,7 +64,7 @@ Description
 3.  In the panel, select **Chat Summarization**. A summary of the chat conversation with the live agent is displayed.
 
 
-</td></tr><tr><td id="d42233e232">
+</td></tr><tr><td id="d43230e234">
 
 **Summarize the chat for a case that is created from an interaction**
 
@@ -73,7 +75,7 @@ Description
 3.  In the panel, select **Chat Summarization**. A summary of the chat conversation with the live agent before the case was created is displayed.
 
 
-</td></tr><tr><td id="d42233e262">
+</td></tr><tr><td id="d43230e264">
 
 **Summarize a case**
 
@@ -84,7 +86,7 @@ Description
 3.  In the panel, select **Summarize a record**.
 
 
-</td></tr><tr><td id="d42233e292">
+</td></tr><tr><td id="d43230e294">
 
 **Generate case resolution notes**
 
@@ -95,7 +97,7 @@ Description
 3.  In the panel, select **Generate resolution notes**.
 
 
-</td></tr><tr><td id="d42233e323">
+</td></tr><tr><td id="d43230e325">
 
 **Summarize a call**
 
@@ -106,7 +108,7 @@ Description
 3.  In the panel, select **Summarize conversation**. A call summary of the conversation with the live agent is generated on the details page.
 
 
-</td></tr><tr><td id="d42233e353">
+</td></tr><tr><td id="d43230e355">
 
 **Generate a knowledge article**
 
@@ -117,7 +119,7 @@ Description
 3.  In the panel, select **Generate Article**. A knowledge article is drafted for the case using task data, comments, and work notes from the activity stream.
 
 
-</td></tr><tr><td id="d42233e383">
+</td></tr><tr><td id="d43230e385">
 
 **Ask questions about a case**
 
@@ -128,7 +130,7 @@ Description
 3.  In the panel, enter a case assist topic question and select a case assist topic. Information requested about the case is shown.
 
 
-</td></tr><tr><td id="d42233e410">
+</td></tr><tr><td id="d43230e412">
 
 **Use AI agents to complete cases**
 

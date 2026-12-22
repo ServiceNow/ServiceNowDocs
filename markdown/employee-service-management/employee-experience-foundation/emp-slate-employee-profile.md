@@ -7,7 +7,7 @@ release: brazil
 product: Employee Experience Foundation
 classification: employee-experience-foundation
 topic_type: concept
-last_updated: "2025-01-27"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 keywords: [employee profile, profile information, personal details, employee directory, Employee Slate]
 breadcrumb: [Working with EmployeeWorks capabilities, Configure, ServiceNow EmployeeWorks Web App, EmployeeWorks, Employee Service Management]
@@ -60,4 +60,6 @@ AI chat enhances profile discovery by responding to natural language questions a
 ## Profile configuration
 
 Administrators can configure which fields appear in employee profiles through the Employee Center settings. This includes controlling the visibility of work details, personal information, and team relationships based on organizational requirements.
+
+**Note:** Microsites for EmployeeWorks support content creation in dark theme. To switch, select your profile avatar at the bottom left of the page, then turn on the Dark theme toggle.
 

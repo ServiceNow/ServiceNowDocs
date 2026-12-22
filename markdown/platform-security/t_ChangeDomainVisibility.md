@@ -1,6 +1,6 @@
 ---
 title: Expand domain scope
-description: By default, when a user in the global domain views a table containing a sys\_overrides column, the user sees records from only the global domain. When an admin in the global domain views a process table, that admin sees only records that are in that process table.
+description: By default, processes are limited to just the ones physically present when a user is on the 'global' domain. A user can see the processes from all the domains to understand how they are overridden. This UI action will bring in the overridden processes from all the domains.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/t\_ChangeDomainVisibility.html
 release: brazil
@@ -12,7 +12,7 @@ breadcrumb: [View domain relationships, Setup and administration, Domain separat
 
 # Expand domain scope
 
-By default, when a user in the global domain views a table containing a **sys\_overrides** column, the user sees records from only the global domain. When an admin in the global domain views a process table, that admin sees only records that are in that process table.
+By default, processes are limited to just the ones physically present when a user is on the 'global' domain. A user can see the processes from all the domains to understand how they are overridden. This UI action will bring in the overridden processes from all the domains.
 
 ## Before you begin
 

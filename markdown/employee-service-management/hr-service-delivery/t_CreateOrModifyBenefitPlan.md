@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managed lists, HR Administration, Configure, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Add or modify benefit plans
@@ -32,15 +34,15 @@ Role required: sn\_hr\_core.basic, or sn\_hr\_core.manager
 
     \(The fields you see depend on how the form is configured and what fields are selected to display.\)
 
-<table id="choicetable_i5y_xkt_hcc"><thead><tr><th align="left" id="d670773e103">
+<table id="choicetable_i5y_xkt_hcc"><thead><tr><th align="left" id="d685668e105">
 
 Field
 
-</th><th align="left" id="d670773e106">
+</th><th align="left" id="d685668e108">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d670773e112">
+</th></tr></thead><tbody><tr><td id="d685668e114">
 
 **Plan name**
 
@@ -52,7 +54,7 @@ The name of the benefit plan.
 
  After you enter a Provider and Plan type, this field fills in.
 
-</td></tr><tr><td id="d670773e136">
+</td></tr><tr><td id="d685668e138">
 
 **Provider**
 
@@ -62,7 +64,7 @@ Click and select the name of the benefit provider. For new providers, click the 
 
  This field combines with **Plan type** to create the **Plan name**.
 
-</td></tr><tr><td id="d670773e160">
+</td></tr><tr><td id="d685668e162">
 
 **Benefit type**
 
@@ -70,7 +72,7 @@ Click and select the name of the benefit provider. For new providers, click the 
 
 The type of insurance or financial services provided.
 
-</td></tr><tr><td id="d670773e169">
+</td></tr><tr><td id="d685668e171">
 
 **Plan type**
 
@@ -80,7 +82,7 @@ The name of the specific insurance or financial services plans offered by the pr
 
  The **Plan type** combined with the **Provider name** make up the **Plan name**.
 
-</td></tr><tr><td id="d670773e194">
+</td></tr><tr><td id="d685668e196">
 
 **Active**
 
@@ -88,7 +90,7 @@ The name of the specific insurance or financial services plans offered by the pr
 
 Check to make this benefit plan active and available to use.
 
-</td></tr><tr><td id="d670773e203">
+</td></tr><tr><td id="d685668e205">
 
 **Plan administrator**
 
@@ -96,7 +98,7 @@ Check to make this benefit plan active and available to use.
 
 Click and select the company representative responsible for this benefit plan. The plan administrator is the person that communicates directly with the provider, understand the details of the benefit plan, and can be a point-of-contact for questions.
 
-</td></tr><tr><td id="d670773e212">
+</td></tr><tr><td id="d685668e214">
 
 **Plan URL**
 

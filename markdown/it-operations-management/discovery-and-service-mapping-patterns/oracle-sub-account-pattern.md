@@ -11,6 +11,8 @@ last_updated: "2026-10-29"
 reading_time_minutes: 3
 keywords: [Oracle OCI - Sub Account \(LP\), sub account, compartment, OCI discovery, Oracle patterns]
 breadcrumb: [OCI discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # OCI sub account pattern-based discovery

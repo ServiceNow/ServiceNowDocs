@@ -10,7 +10,7 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [meraki extension points collection plan parser hooks field mappings tag transformation lifecycle stage status handlers reference]
-breadcrumb: [Reference, Telecommunications Service Operations Management]
+breadcrumb: [Cisco Meraki, Reference, Telecommunications Service Operations Management]
 ---
 
 # Cisco Meraki extension points
@@ -32,7 +32,7 @@ Controls which API calls the connector makes, in what order, and how each respon
 
 **Warning:**
 
-An implementation must return the `organization`, `networks`, and `devices` steps in addition to any step you add. Omitting one of these from a custom plan silently drops that collection — the connector doesn't merge your implementation with the default plan.
+An implementation must return the `organization`, `networks`, and `devices` steps in addition to any step you add. Omitting one of these from a custom plan silently drops that collection. The connector doesn't merge your implementation with the default plan.
 
 ## MerakiParserHooks
 
@@ -64,7 +64,7 @@ Controls how raw Meraki API data is mapped into CI fields. The connector uses th
 
 |Handler|Required|Controls|
 |-------|--------|--------|
-|getFieldMappings|Yes|Returns the field mappings object, keyed by resource type. The returned object must include an entry for every required resource type: `networks`, `organization`, `devices`, `device_statuses`, `networkSites`, `uplink_status`, `switch_ports`, and `device_inventory`. Add or change fields only inside a resource type's `additional_attributes` block — changing a core CI attribute such as **key**, **name**, **serial\_number**, or **company** can break CI identity resolution and deduplication.|
+|getFieldMappings|Yes|Returns the field mappings object, keyed by resource type. The returned object must include an entry for every required resource type: `networks`, `organization`, `devices`, `device_statuses`, `networkSites`, `uplink_status`, `switch_ports`, and `device_inventory`. Add or change fields only inside a resource type's `additional_attributes` block. Changing a core CI attribute such as **key**, **name**, **serial\_number**, or **company** can break CI identity resolution and deduplication.|
 |getTransforms|No|Returns an object mapping custom transform names to functions, for use with the `transform` property in a field mapping entry. Each transform function runs with the active parser instance as `this`, giving access to `this.store` and `this.log`. Return `null` if you have no custom transforms. Custom transform names can't reuse a built-in transform name.|
 
 |Property|Description|

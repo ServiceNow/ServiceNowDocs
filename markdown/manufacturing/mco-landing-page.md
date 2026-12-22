@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Explore, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manufacturing Commercial Operations landing page \(CSM/FSM configurable workspace\)
@@ -50,7 +52,7 @@ The Repair Claims list displays warranty repair claims and their AI-suggested di
 |Suggested for Rejection|Displays claims flagged for rejection based on validation failures.|
 |Suggested for Review|Displays claims that require manual review before a decision can be made.|
 |Potential fraud|Displays claims flagged as potentially fraudulent by the AI agent.|
-|All|Displays all repair claims regardless of disposition.|
+|Pending review|Displays all repair claims that are pending review.|
 
 When the Suggested for Approval filter is active, an AI-generated summary displays the total number of claims that have passed all checks and are within the approval threshold, along with a breakdown of the following amounts:
 

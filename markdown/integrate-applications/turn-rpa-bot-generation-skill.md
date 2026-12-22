@@ -1,6 +1,6 @@
 ---
 title: Turn on the RPA bot generation skill
-description: Turn on the Robotic Process Automation \(RPA\) bot generation skill to use generative AI to create automations, activities, and automation logic additions from text instructions and preview options.
+description: Turn on the Robotic Process Automation \(RPA\) bot generation skill to use generative AI to create automations, activities, and automation logic additions from text instructions and preview options. The skill is turned off by default.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/turn-rpa-bot-generation-skill.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
 breadcrumb: [Install ServiceNow Otto for RPA Hub, Configure, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Turn on the RPA bot generation skill
 
-Turn on the Robotic Process Automation \(RPA\) bot generation skill to use generative AI to create automations, activities, and automation logic additions from text instructions and preview options.
+Turn on the Robotic Process Automation \(RPA\) bot generation skill to use generative AI to create automations, activities, and automation logic additions from text instructions and preview options. The skill is turned off by default.
 
 ## Before you begin
 

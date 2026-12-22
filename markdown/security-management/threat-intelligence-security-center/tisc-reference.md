@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [domain separation, application components, reference topics, Threat Intelligence Security Center]
 breadcrumb: [Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Threat Intelligence Security Center reference

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Argo CD, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard Argo CD to DevOps Change Velocity – Workspace
@@ -26,15 +28,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard Argo CD.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d404839e82">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d447158e84">
 
 Option
 
-</th><th align="left" id="d404839e85">
+</th><th align="left" id="d447158e87">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d404839e91">
+</th></tr></thead><tbody><tr><td id="d447158e93">
 
 **Homepage**
 
@@ -44,7 +46,7 @@ Steps
 2.  On the  Connect to a tool  modal, select Argo CD from the **Orchestration** category.
 
 
-</td></tr><tr><td id="d404839e115">
+</td></tr><tr><td id="d447158e117">
 
 **Applications module**
 
@@ -56,7 +58,7 @@ Steps
 4.  On the  Connect to a tool  modal, select Argo CD from the **Orchestration** category.
 
 
-</td></tr><tr><td id="d404839e161">
+</td></tr><tr><td id="d447158e163">
 
 **Tools module**
 

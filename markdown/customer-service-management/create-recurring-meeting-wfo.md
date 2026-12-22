@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Schedule, Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create recurring meetings
@@ -38,15 +40,15 @@ Role required: sn\_shift\_planning.admin
 
 9.  Select one of the following options from the Repeats list.
 
-<table id="choicetable_mk5_vhk_bcc"><thead><tr><th align="left" id="d248957e150">
+<table id="choicetable_mk5_vhk_bcc"><thead><tr><th align="left" id="d257141e152">
 
 Option
 
-</th><th align="left" id="d248957e153">
+</th><th align="left" id="d257141e155">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d248957e159">
+</th></tr></thead><tbody><tr><td id="d257141e161">
 
 **Does not repeat**
 
@@ -54,7 +56,7 @@ Steps
 
 It is a one-time meeting only.
 
-</td></tr><tr><td id="d248957e168">
+</td></tr><tr><td id="d257141e170">
 
 **Daily**
 
@@ -64,7 +66,7 @@ It is a one-time meeting only.
 2.  Select a date in **Repeat until** field to select the date when the meeting series will end.
 
 
-</td></tr><tr><td id="d248957e192">
+</td></tr><tr><td id="d257141e194">
 
 **Weekly**
 
@@ -75,7 +77,7 @@ It is a one-time meeting only.
 3.  Select a date in **Repeat until** field to select the date when the meeting series will end.
 
 
-</td></tr><tr><td id="d248957e219">
+</td></tr><tr><td id="d257141e221">
 
 **Monthly**
 
@@ -89,7 +91,7 @@ It is a one-time meeting only.
 3.  Select a date in **Repeat until** field to select the date when the meeting series will end.
 
 
-</td></tr><tr><td id="d248957e267">
+</td></tr><tr><td id="d257141e269">
 
 **Yearly**
 

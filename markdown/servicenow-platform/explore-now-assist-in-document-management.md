@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/explore-now-assist-in-document-management.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 keywords: [explore]
 breadcrumb: [ServiceNow Otto in Document Management, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
@@ -17,13 +17,14 @@ ServiceNow Otto in Document Management uses generative AI to extract key insight
 
 ## ServiceNow Otto in Document Management overview
 
-After you activate and configure, ServiceNow Otto in Document Management uses generative AI to generate key insights from the document through conversational interactions.
+After you activate and configure, ServiceNow Otto in Document Management uses generative AI to generate key insights from the document through conversational interactions.It can also use smart redaction to identify and redact sensitive information in documents.
 
 ## ServiceNow Otto in Document Management users
 
 |User|Description|
 |----|-----------|
-|Admin|The sn\_nowassist\_admin.nsa\_admin can configure the skills for ServiceNow Otto in Document Management|
+|Admin|The sn\_nowassist\_admin.nsa\_admin can configure the skills for ServiceNow Otto in Document Management. Admins also need the now\_assist\_panel\_user role to access the ServiceNow Otto panel.|
+|User|ServiceNow Otto in Document Management users require access to the ServiceNow Otto panel, which uses the now\_assist\_panel\_user role.|
 
 ## ServiceNow Otto in Document Management benefits
 
@@ -41,7 +42,7 @@ Generate instant summaries and key document insights
 
 </td><td>
 
-[Generate a document summary by using ServiceNow Otto in Document Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/generate-document-summary-now-assist.md)
+[Generate a document summary using ServiceNow Otto in Document Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/generate-document-summary-now-assist.md)
 
 </td></tr><tr><td>
 

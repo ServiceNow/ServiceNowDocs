@@ -7,10 +7,12 @@ release: brazil
 product: Hardware Asset Management
 classification: hardware-asset-management
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-10"
 reading_time_minutes: 2
 keywords: [HAM data integrations tab, discovery pattern attribute coverage, Service Graph Connector integration status, improve HAM data coverage, data integration source breakdown]
 breadcrumb: [Use HAM advisor, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Analyzing data integrations for improving HAM data coverage
@@ -62,8 +64,8 @@ CMDB administrator
 
 |Feature|Description|
 |-------|-----------|
-|Integration overview|Displays the count of all Discovery patterns and Service Graph Connectors contributing hardware asset data to the CMDB.|
+|Integration overview|Displays a **Discovery patterns** card and a **Service Graph Connectors** card, each showing the number of suggested sources for the model categories in your scope.|
 |Status indicators|Check whether Discovery patterns are active and Service Graph Connectors are installed with active connections. For more information, see [Reviewing data integrations for HAM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/cmdb-sa-ham-integration-details.md).|
-|Attribute coverage insights|Select the **Attribute coverage** link next to the integration to review which hardware asset attributes are populated by a Discovery pattern or Service Graph Connector. For more information, see [Evaluate HAM data integration coverage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/cmdb-sa-ham-evaluate-data-integration.md).|
+|Attribute coverage insights|Select the link in the **Supported CI classes** field of a source to review which hardware asset attributes the Discovery pattern or Service Graph Connector populates. For more information, see [Evaluate HAM data integration coverage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/cmdb-sa-ham-evaluate-data-integration.md).|
 |Access integration details|Configure integrations to improve attribute coverage. For more information, see [Evaluate HAM data integration coverage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/cmdb-sa-ham-evaluate-data-integration.md).|
 

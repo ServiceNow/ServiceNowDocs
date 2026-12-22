@@ -9,6 +9,8 @@ last_updated: "2026-08-04"
 reading_time_minutes: 1
 keywords: [approve metric data tasks, reject metric data tasks, bulk approval, campaign approvals]
 breadcrumb: [Using GRC: Metrics to provide data, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Manage metric data tasks for a campaign
@@ -25,9 +27,9 @@ If bulk actions are enabled for the campaign, all tasks in a campaign cycle must
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Operational Sustainability Workspace**.
+1.  Navigate to **All** &gt; **Operational Sustainability Management** &gt; **Operational Sustainability Workspace**.
 
-2.  Select the **Metric tasks** icon.
+2.  To open your metric data tasks, select the **Metric tasks** tab.
 
 3.  Select the **Approvals** tab.
 

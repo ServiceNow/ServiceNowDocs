@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using Employee Center, Employee Center, Employee Center \(Pro\), Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Manage approvals from a Microsoft Outlook email
@@ -36,15 +38,15 @@ Role required: approver\_user
 
     **Note:** You cannot accept or reject a report if the assigned approver has been modified or the report has been updated or closed.
 
-<table id="choicetable_wnl_kjd_4xb"><thead><tr><th align="left" id="d105752e110">
+<table id="choicetable_wnl_kjd_4xb"><thead><tr><th align="left" id="d107542e112">
 
 Decision
 
-</th><th align="left" id="d105752e113">
+</th><th align="left" id="d107542e115">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d105752e119">
+</th></tr></thead><tbody><tr><td id="d107542e121">
 
 **Approve the report**
 
@@ -52,7 +54,7 @@ Action
 
 Select **Approve**.
 
-</td></tr><tr><td id="d105752e131">
+</td></tr><tr><td id="d107542e133">
 
 **Reject the report**
 

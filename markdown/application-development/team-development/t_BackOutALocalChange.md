@@ -1,39 +1,37 @@
 ---
 title: Back out a local change
-description: Back out all local changes and restore the last version reconciled with the parent instance.
+description: Revert local changes and restore the version last reconciled with the parent instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/team-development/t\_BackOutALocalChange.html
 release: brazil
 product: Team Development
 classification: team-development
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-08"
 reading_time_minutes: 1
-breadcrumb: [Explore, Team Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Classic app development, Building applications]
 ---
 
 # Back out a local change
 
-Back out all local changes and restore the last version reconciled with the parent instance.
+Revert local changes and restore the version last reconciled with the parent instance.
 
 ## Before you begin
+
+[Define a parent instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_SelectTheParentInstance.md)
+
+[Pull changes from the parent instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_PullAVersion.md)
 
 Role required: none.
 
 ## Procedure
 
-1.  [Define a parent instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_SelectTheParentInstance.md).
+1.  Navigate to **Team Development** &gt; **Team Dashboard**.
 
-2.  [Pull changes from the parent instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_PullAVersion.md).
+2.  Filter the Local Changes list to show only the changes that you plan to back out.
 
-3.  Navigate to **Team Development** &gt; **Team Dashboard**.
+3.  Back out one or more local changes.
 
-4.  Filter the Local Changes list to show only the changes that you want to back out.
-
-5.  Do one of the following actions:
-
-    -   Click **Back Out All**.
-    -   Right-click the local change you want to back out, and then click **Back Out**.
-    \[Omitted image "LocalChangesBackOutAll.png"\] Alt text: Local changes back out all
-
+    -   Select **Back Out All**.
+    -   Select and hold \(or right-click\) the local change you plan to back out, and then select **Back Out**.
 

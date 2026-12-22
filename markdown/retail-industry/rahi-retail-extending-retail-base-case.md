@@ -9,6 +9,9 @@ last_updated: "2026-06-28"
 reading_time_minutes: 2
 keywords: [extend retail case, custom case type, retail case extension]
 breadcrumb: [Retail case types, Explore, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Extending the Retail base case
@@ -18,6 +21,8 @@ Extend the Retail Case \(`sn_retail_case`\) base case to create custom case type
 For general guidelines on implementing case types, see [Best Practices to Implement Case Types](https://mynow.servicenow.com/now/best-practices/assets/best-practices-to-implement-case-types).
 
 All prebuilt Retail case types—except for Retail Customer Complaint, which extends the base CSM case \(`sn_customerservice_case`\)—extend from the Retail Case \(`sn_retail_case`\) base case, which in turn extends the CSM case. Use the Retail base case as the starting point when adding a case type.
+
+For the changes you can make to Retail, see .
 
 ## Criteria for creating a case type
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Engagement home page, Manage engagements, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Summarize an engagement using ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\)

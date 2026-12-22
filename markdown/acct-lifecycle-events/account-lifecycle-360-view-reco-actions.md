@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [recommended actions, success play, Engagement records, contextual side panel]
 breadcrumb: [Engagement home page, Manage engagements, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View and execute recommended actions for an engagement

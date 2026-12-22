@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI, Agentic workflow, Intent to action]
 breadcrumb: [Notification agent and agentic workflows in Notifications, Notifications, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Use email agentic workflow

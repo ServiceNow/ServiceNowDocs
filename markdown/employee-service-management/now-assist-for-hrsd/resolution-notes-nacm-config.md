@@ -8,8 +8,10 @@ product: Now Assist for HRSD
 classification: now-assist-for-hrsd
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Configure skills, Configure, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure resolution notes generation for ServiceNow Otto for HRSD
@@ -22,11 +24,11 @@ Role required: sn\_hr\_core.admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **ServiceNow Otto Admin** &gt; **Skills**.
+1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **Skills**.
 
 2.  Select **Employee**, then select **HRSD**.
 
-3.  Select **Activate skill** on the **Resolution notes generation** tile.
+3.  Select **Activate skill** on the **HR Resolution notes generation** tile.
 
     Each skill has a guided setup with multiple steps. A check symbol next to each step indicates whether its setup is complete, partially complete, or incomplete. After configuring a step, select **Save and continue** to move forward, or **Back** to return to a previous step.
 
@@ -64,9 +66,4 @@ Role required: sn\_hr\_core.admin
 
 16. Select **Review and activate** to examine changes, then select **Activate**.
 
-
--   **[Extend table support for resolution notes generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/table-support-resolution-notes.md)**  
-Extend table support for the resolution notes generation skill to include additional data sources.
-
-**Parent Topic:**[Configure ServiceNow Otto for HRSD skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/customize-nahr-skill.md)
 

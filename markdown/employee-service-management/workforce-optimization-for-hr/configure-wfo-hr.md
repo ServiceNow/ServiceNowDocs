@@ -9,7 +9,9 @@ classification: workforce-optimization-for-hr
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Workforce Optimization overview, HR Service Delivery, Employee Service Management]
+breadcrumb: [Workforce Optimization, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configuring Workforce Optimization for HR

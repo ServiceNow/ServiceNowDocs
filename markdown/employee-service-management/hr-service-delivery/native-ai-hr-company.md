@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-25"
 reading_time_minutes: 1
 breadcrumb: [Configuration console, AI-Native HRSD Implementation, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # HR Company

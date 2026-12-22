@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-10-24"
 reading_time_minutes: 2
 breadcrumb: [Configure, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Allow source facet filters to trigger query resubmission for multi-term search queries

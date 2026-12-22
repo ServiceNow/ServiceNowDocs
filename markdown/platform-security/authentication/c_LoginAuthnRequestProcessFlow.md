@@ -38,6 +38,8 @@ The `RelayState` token is an opaque reference to state information maintained at
 
 The integration then URL-encodes the `<samlp:AuthnRequest>` element and sends it as the `SAMLRequest` URL parameter.
 
+Apply the encoding in this order: deflate, base64-encode, then URL-encode. Encode the value once only. Encoding it a second time can cause the request to fail.
+
 The SSO service processes the `<samlp:AuthnRequest>` element by URL-decoding, base64-decoding and inflating the request, in that order. It then performs a security check. If the user does not have a valid security context, the IdP identifies the user by prompting for login credentials. If the user is already logged in, the IdP simply responds with the `SAMLResponse<tt> and <tt>RelayState` URL parameters \(see step 3\).
 
 ## Respond with an SAMLResponse and RelayState
@@ -50,7 +52,7 @@ After collecting the required login credentials, the SSO service validates the r
     <input type="submit" value="Submit" /></form>
 ```
 
-The value of the `RelayState` parameter comes from this step. The value of the `SAMLResponse` parameter is the base64 encoding of the following `<samlp:Response>` element:
+The instance sends the `RelayState` value in the AuthnRequest step, and the IdP returns that same value unchanged in this step. The value of the `SAMLResponse` parameter is the base64 encoding of the following `<samlp:Response>` element:
 
 ```
 <samlp:Responsexmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol"  ID="s2cdc74f37f923e26fe1aeec42b70a93d24230334f"  InResponseTo="90AA6073F01567BFB0DF194F596314E2"  Version="2.0"  IssueInstant="2010-04-29T23:21:51Z"  Destination="https://dloomac.service-now.com/navpage.do"><saml:Issuer xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion">http://idp.ssocircle.com</saml:Issuer><samlp:Status xmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol"><samlp:StatusCode xmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol"       Value="urn:oasis:names:tc:SAML:2.0:status:Success"></samlp:StatusCode></samlp:Status><saml:Assertion xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion"    ID="s23e536bfc51b8487d4d3299dec162d9c2e338823b"    IssueInstant="2010-04-29T23:21:51Z"    Version="2.0"><saml:Issuer>http://idp.ssocircle.com</saml:Issuer><Signature xmlns="http://www.w3.org/2000/09/xmldsig#">

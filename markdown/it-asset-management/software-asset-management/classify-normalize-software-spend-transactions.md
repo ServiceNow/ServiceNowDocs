@@ -11,6 +11,12 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Spend transaction software classification, Spend transaction software normalization, Now Assist for SAM, Software spend detection, Software spend transactions, Spend transaction import, Label spend transactions, Publisher normalization, Product normalization, Raw publisher, Raw product, Software asset workspace, License operations, AI search, Software classification]
 breadcrumb: [Use generative AI skills, Using AI in Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Classify and normalize software spend transactions by using ServiceNow Otto for Software Asset Management \(SAM\)
@@ -68,7 +74,7 @@ Role required: sam\_user
 
 ## About this task
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 The Spend transaction software classification skill first identifies whether each imported spend transaction is a software purchase. If the transaction is classified as software, then the skill extracts the raw publisher and raw product details using the vendor name, transaction description, and GL account columns. Transactions that the skill classifies as non-software skip the extraction step for raw publisher and raw product and are not passed to the Spend transaction software normalization skill.
 

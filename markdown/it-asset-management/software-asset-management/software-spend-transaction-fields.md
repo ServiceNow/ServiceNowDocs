@@ -11,6 +11,8 @@ last_updated: "2026-09-17"
 reading_time_minutes: 1
 keywords: [software spend detection, software asset management software spend detection, software spend transaction fields]
 breadcrumb: [Software Asset Management references, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software spend transaction fields

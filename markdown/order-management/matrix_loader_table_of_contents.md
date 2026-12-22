@@ -8,13 +8,17 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow CPQ Configurator, Configure, price, quote, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Matrix Loader
 
 Learn how the Matrix Loader accelerates configuration management by simplifying large-scale data creation, updates, and migrations across your ServiceNow CPQ environments.
 
-The Matrix Loader is a bulk data management utility that enables administrators to efficiently add, edit, and migrate configuration elements such as fields, field options, rules, layouts, product pickers, and tables. Instead of creating elements one by one in the Admin interface, the Matrix Loader lets you define configurations in CSV files—making it ideal for scaling complex implementations, backing up configurations, and moving data between test and production environments.
+The Matrix Loader is a bulk data management utility that helps administrators to manage and migrate elements such as fields, field options, rules, layouts, product pickers, and tables.
+
+Instead of creating elements one by one in the Admin interface, the Matrix Loader lets you define configurations in CSV files. It makes ideal for scaling complex implementations, backing up configurations, and moving data between test and production environments.
 
 The Matrix Loader ensures data integrity and consistency by automatically validating dependencies \(for example, between fields and field options\) and uploading elements in the correct order. Administrators can also use the Matrix Loader to export CSV templates and sample files, providing a quick reference for valid column structures, accepted values, and upload formats.
 
@@ -77,7 +81,7 @@ The Matrix Loader performs uploads in a controlled sequence to maintain relation
 
 [Configure the Matrix Loader](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/cpq-using-the-matrix-loader.md)
 
-[Matrix Loader CSV fields and field options upload and export](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/cpq-matrix-loader-csv-fields-and-field-options-upload-and-export.md)
+[Export fields, field options, and product pickers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/cpq-export-fields-field-options-and-product-pickers.md)
 
 [Matrix Loader: CSV rules upload](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/matrix_loader_csv_rules_upload.md)
 

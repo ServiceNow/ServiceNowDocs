@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-10-06"
 reading_time_minutes: 1
 keywords: [Advanced Risk, risk management, release notes]
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # Advanced Risk release notes
@@ -23,7 +23,7 @@ The ServiceNow® Advanced Risk application enables you to identify, analyze, eva
 -   Use the Risk Suggestion AI Agent to refine and confirm risks, by providing additional context and reviewing, updating, renaming, or removing suggested risks before they're added.
 -   Use a structured workflow to draft, review, and approve control objective updates before making them active.
 
-See [Advanced Risk Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/advanced-risk-assessment.md) for more information.
+See Advanced Risk Assessment for more information.
 
 ## Activation and other requirements
 

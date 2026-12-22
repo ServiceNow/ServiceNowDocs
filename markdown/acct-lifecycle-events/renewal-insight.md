@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage engagements, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Renewal insight engine skill in ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\)
@@ -20,7 +22,7 @@ Role required: `sn_acct_lc.customer_success_agent`
 
 ## About this task
 
-The Renewal insight engine skill evaluates individual product metrics, health metrics, health score trends, usage trends, and value scores to generate renewal assessments. The skill provides a granular analysis by evaluating data at the product level rather than using aggregated scores. It's automatically triggered by the Support renewals and expansion workflow \(see [ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\) Support renewals and expansion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/now-assist-tmt-renewal-analyzer.md)\) and runs in two modes:
+The Renewal insight engine skill evaluates individual product metrics, health metrics, health score trends, usage trends, and value scores to generate renewal assessments. The skill provides a granular analysis by evaluating data at the product level rather than using aggregated scores. It's automatically triggered by the Support renewals and expansion workflow \(see [Support renewals and expansion agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/now-assist-tmt-renewal-analyzer.md)\) and runs in two modes:
 
 -   **Engagement mode:** analyzes all products and health metrics for the overall engagement and generates renewal likelihood, expansion potential, and up to three recommended actions for the engagement.
 -   **Contract mode:** analyzes contract-specific products while also considering overall engagement health and non-contract products, generating the same outputs for the contract.

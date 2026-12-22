@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Incident Management
 classification: health-and-safety-incident-management
 topic_type: reference
-last_updated: "2026-11-12"
+last_updated: "2026-11-29"
 reading_time_minutes: 7
 breadcrumb: [Reference, Health and Safety Incident Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Injury and illness fields
@@ -227,7 +229,7 @@ Days job transfer or restriction
 
 </td><td>
 
-Number of days the injured employee is restricted in performing their tasks or transferred to another lower impact job, for example, until they are ready to return to their original job.
+Number of days the injured employee is restricted in performing their tasks or transferred to another lower impact job. For example, until they are ready to return to their original job.
 
 </td></tr><tr><td>
 
@@ -314,6 +316,17 @@ Back
 Visual injury picker where you can add injuries on the back parts of a human body.Select a body part to select **Severity** and **Affected body part**, and add **Description** about the injury or illness.
 
 To add multiple injury types to the same body part, select **Add New Injury** and fill in the fields.
+
+</td></tr><tr><td>
+
+Severity
+
+</td><td>
+
+Seriousness of the injury that you select for an injured body part in the injury picker.-   **None**: No injury present.
+-   **Minor**: Mild injury that needs minimal or no treatment.
+-   **Moderate**: Noticeable injury such as deep cuts, moderate sprain, minor fracture that may limit activity temporarily. Medical intervention may be required but not life threatening.
+-   **Severe**: Serious injury such as major fractures, head trauma, deep lacerations that impacts function or is potentially life-threatening. It requires urgent medical intervention.
 
 </td></tr><tr class="sub-head"><td class="sub-head" colspan="2">
 

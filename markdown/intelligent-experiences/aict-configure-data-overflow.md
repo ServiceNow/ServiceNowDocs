@@ -9,6 +9,8 @@ last_updated: "2026-11-02"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring data controls, Configuring ServiceNow AI settings, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Change the data overflow processing setting
@@ -27,21 +29,21 @@ If multi-instance management is configured, change this setting on the productio
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **ServiceNow AI**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **ServiceNow AI**.
 
 2.  Select the **Data controls** tab.
 
 3.  Change the data overflow processing setting for your situation.
 
-<table><thead><tr><th align="left" id="d333883e115">
+<table><thead><tr><th align="left" id="d357449e117">
 
 Scenario
 
-</th><th align="left" id="d333883e118">
+</th><th align="left" id="d357449e120">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d333883e124">
+</th></tr></thead><tbody><tr><td id="d357449e126">
 
 **Keep all traffic in ServiceNow datacenters**
 
@@ -51,7 +53,7 @@ Steps
 2.  In the confirmation dialog box, select **Opt out**.
 
 
-</td></tr><tr><td id="d333883e154">
+</td></tr><tr><td id="d357449e156">
 
 **Restore bursting to Microsoft Azure**
 

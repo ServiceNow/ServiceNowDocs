@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Monitor and track demands, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View the Demands Dashboard
@@ -32,8 +34,10 @@ Dashboards consolidate data from multiple sources into a single, easily digestib
 
 3.  Select a tab to view its data and metrics.
 
-4.  Select a widget to view more details in list view.
+4.  Select a widget to view more.
 
-    If you have edit access, you can update the details of an individual record directly from the list view.
+    -   For some widgets, a list of the records opens.
+    -   For some widgets, the record page of a record opens.
+    If you have edit access, you can update the widgets.
 
 

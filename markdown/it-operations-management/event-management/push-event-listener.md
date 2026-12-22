@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure a push connector
@@ -55,7 +57,7 @@ Listeners and connectors provided with the Event Management application:-   AWS 
 -   BMC TrueSight events, see [Event collection from BMC TrueSight and BMC TrueSight\_v2](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/event-collection-BMCTrueSight.md).
 -   Datadog events, see [Integrate Datadog platform events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/datadog-events-integration.md).
 -   Dynatrace events, see [Integrate Dynatrace platform events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/dynatrace-events-integration.md).
--   Google Cloud Platform \(GCP\) events, see [Integrate Google Cloud Platform \(GCP\) events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/gcp-events-integration.md)
+-   Google Cloud Platform \(GCP\) events, see [Integrate Google Cloud Platform \(GCP\) events using Basic Authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/gcp-events-integration.md)
 -   New Relic events, see [Integrate New Relic platform events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/new-relic-events-integration.md).
 -   Generic event collection through the MID Server.
 -   Generic event collection through the instance.

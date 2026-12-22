@@ -1,6 +1,6 @@
 ---
-title: AI portfolio tab in Control Tower
-description: The AI portfolio tab in the Home page displays all AI assets, which includes \(active, inactive, and completed\) to the workspace users.
+title: AI portfolio tab
+description: The AI portfolio tab in the Home page of Super Intelligence Control Tower displays all AI assets, which includes \(active, inactive, and completed\) to the workspace users.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-portfolio-tab.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
-breadcrumb: [Product Owner portal, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Product Owner portal, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
-# AI portfolio tab in Control Tower
+# AI portfolio tab
 
-The **AI portfolio** tab in the Home page displays all AI assets, which includes \(active, inactive, and completed\) to the workspace users.
+The **AI portfolio** tab in the Home page of Super Intelligence Control Tower displays all AI assets, which includes \(active, inactive, and completed\) to the workspace users.
 
 ## Explore AI portfolio tab
 

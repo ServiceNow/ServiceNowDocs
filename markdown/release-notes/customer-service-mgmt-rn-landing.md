@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/release-notes/customer-service-
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 2
+breadcrumb: [Product release notes]
 ---
 
 # Customer Service Management release notes
@@ -28,6 +28,8 @@ The ServiceNow® Customer Service Management \(CSM\) application enables custome
 The ServiceNow Otto for Customer Service Management \(CSM\) application is an AI-powered suite that brings generative and agentic AI to customer service channels- voice, chat, email, and web. Agents resolve issues faster with intelligent recommendations. Managers optimize team performance. Admins configure and govern AI workflows. ServiceNow Otto for CSM was enhanced and updated in the Brazil release. See the following sections for release notes by version.
 -   **[Workforce Optimization for CSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/workforce-optimization-csm-rn.md)**  
 The ServiceNow® Workforce Optimization application enables you to efficiently route work to your team, manage your team's skills and schedules, and monitor their performance. See the following sections for release notes by version.
+-   **[CRM Case Management AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/ai-specialists-for-customer-service-management-rn.md)**  
+The ServiceNow® CRM Case Management AI Specialist application adds digital workers with defined roles to ServiceNow Otto for CSM. Unlike AI agents \(task-based\) or agentic workflows \(single process-based\), AI Specialists work across multiple processes and domains. They take cases from the same queues, assignment groups, and workflows as your human agents. See the following sections for release notes by version.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

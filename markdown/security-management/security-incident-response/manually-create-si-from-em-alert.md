@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Security incident manual creation, Security incident creation, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a security incident from an Event Management alert
@@ -26,10 +30,10 @@ Role required: evt\_mgmt\_admin, evt\_mgmt\_operator, or evt\_mgmt\_user
 
 1.  Navigate to **All** &gt; **Event Management** &gt; **All Alerts**.
 
-2.  Click the alert **Number**.
+2.  Select the alert **Number**.
 
-3.  Click **Create Security incident**.
+3.  Select **Create Security incident**.
 
-4.  Click **Update**.
+4.  Select **Update**.
 
 

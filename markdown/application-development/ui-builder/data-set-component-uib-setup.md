@@ -1,6 +1,6 @@
 ---
 title: Data set component setup
-description: Data set is a list of records within a portal that offer users configurable view types and filter options.Configure the data, size, and view of the Data set component.Select event handlers to configure the actions \(events\) provided with the Data set component.
+description: is a list of records within a portal that offer users configurable view types and filter options.Configure the data, size, and view of the component.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/data-set-component-uib-setup.html
 release: brazil
@@ -8,19 +8,21 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Data set component setup
 
-Data set is a list of records within a portal that offer users configurable view types and filter options.
+ is a list of records within a portal that offer users configurable view types and filter options.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
@@ -28,14 +30,14 @@ Role required: admin or ui\_builder\_admin
 
 1.  Define a label for your data set that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "data-set-config-content-tree.png"\] Alt text: Component with label displayed in the content tree
+    \[Omitted image "image.data-set-config-content-tree"\] Alt text: Component with label displayed in the content tree
 
-2.  Select the Data set component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Data set label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,12 +45,7 @@ Role required: admin or ui\_builder\_admin
 
 ## Data Set component properties
 
-Configure the data, size, and view of the Data set component.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the data, size, and view of the  component.
 
 <table id="table_a2h_hlr_nnb"><thead><tr><th>
 
@@ -84,7 +81,7 @@ data
 
 </td><td>
 
-Data to populate the cards in the data set. You can populate the content dynamically by binding to a data resource, or you can manually enter the content in a code editor.-   To dynamically populate the content, click the data icon \(\[Omitted image "data-icon.png"\] Alt text: Data icon\) and select a data resource. This returns a response object containing metadata and an array of items.
+Data to populate the cards in the data set. You can populate the content dynamically by binding to a data resource, or you can manually enter the content in a code editor.-   To dynamically populate the content, click the data icon \(\[Omitted image "image.data-icon"\] Alt text: Data icon\) and select a data resource. This returns a response object containing metadata and an array of items.
 -   To manually enter the content, click **Edit**. In the code editor, define the information needed to render each card, including its fields and actions. For example, to populate one card, you would enter the following:
 
  ```
@@ -346,15 +343,13 @@ Option to hide pagination buttons to view the next or previous page of the data 
 </td></tr></tbody>
 </table>## Data Set component events
 
-Select event handlers to configure the actions \(events\) provided with the Data set component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Data set component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Data set actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 

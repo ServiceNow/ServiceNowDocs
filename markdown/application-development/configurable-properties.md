@@ -1,19 +1,19 @@
 ---
 title: Configurable properties for Lux experiences
-description: A property becomes configurable and visible in the props pane when you add a decorator to it. The decorator's options set the field type that the props pane renders, and also set the storage key that the resolved value is read back from.
+description: A property becomes configurable and visible in the props pane when you add a decorator to it. The decorator options set the field type that the props pane renders, and also set the storage key that the resolved value is read back from.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/configurable-properties.html
 release: brazil
 topic_type: reference
 last_updated: "2026-09-29"
-reading_time_minutes: 9
+reading_time_minutes: 10
 keywords: [Configurable properties, @config decorator, @config options, Field types, Grouping a crowded panel, Conditional fields \(dependsOn\), Configuration ids for nested components, Storage key format, Config service methods, Configuration modes, Actions \(@action\), Related]
 breadcrumb: [Configure experiences, Lux Development, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
 
 # Configurable properties for Lux experiences
 
-A property becomes configurable and visible in the props pane when you add a decorator to it. The decorator's options set the field type that the props pane renders, and also set the storage key that the resolved value is read back from.
+A property becomes configurable and visible in the props pane when you add a decorator to it. The decorator options set the field type that the props pane renders, and also set the storage key that the resolved value is read back from.
 
 ## @config decorator
 
@@ -47,13 +47,13 @@ export default class MyWidget extends AIUXElement {
 }
 ```
 
-The decorator does three things:
+The decorator does 3 things:
 
 1.  Registers metadata. The `label`, `description`, `group`, `choices`, and `type` you pass go into the component's manifest. The props pane auto-generates the settings UI from it, and AIEL reads the same manifest.
 2.  Turns the field into a getter: `get density() { return this.aiuxConfigData?.density ?? 'normal'; }`. The `this.aiuxConfigData` object is populated from the `aiux-config-data` attribute on the element, which carries the fully-resolved payload for this user.
 3.  Makes your initial value the bottom layer: the developer default, used when no other layer has a value.
 
-Two constraints that produce silent bugs if you miss them:
+2 constraints that produce silent bugs if you miss them:
 
 -   Never assign to a `@config` field. The statement `this.density = 'compact'` is a no-op, because the field is a getter. Use `this.updateConfig('density', 'compact')`, or `setPersonalization` or `setConfigValue` from the config service.
 -   Never combine `@config` with a parent-controlled `@property()`. The getter reads from `aiuxConfigData`, and a parent setting the same attribute conflicts with it. Use `@state()`, or no Lit decorator at all, for the backing field.
@@ -130,7 +130,7 @@ class MyWidget extends AIUXElement {
 }
 ```
 
-Groups render in the declared order, or in first-appearance order if you omit `configGroups`. Each group's `defaultExpanded` defaults to `true`. Properties with no group, or with a group id not listed, render ungrouped after the accordions.
+Groups render in the declared order, or in first-appearance order if you omit `configGroups`. `defaultExpanded` defaults to `true` for each group. Properties with no group, or with a group id not listed, render ungrouped after the accordions.
 
 Grouping earns its keep when the pane is crowded. What matters is how far an admin has to navigate to reach the property they configure most often, not the number of groups.
 
@@ -157,7 +157,7 @@ When a parent value changes, any field whose condition is no longer satisfied re
 
 ## Configuration ids for nested components
 
-A page's resolved payload is one flat object with dot-namespaced keys: `"other.button.density": "compact"`. A component gets its slice of that payload by carrying a configuration id.
+The resolved payload for a page is 1 flat object with dot-namespaced keys: `"other.button.density": "compact"`. A component gets its slice of that payload by carrying a configuration id.
 
 In a region template, write the attribute.
 
@@ -170,9 +170,9 @@ export default () => region`
 `;
 ```
 
-The `aiux-config-id` attribute is the one region-DSL editor attribute the runtime does not consume and drop. It compiles to exactly the binding a hand-written `elementId(host, 'stat-card-1')` on `aiux-config-data` produces, and that directive stamps `data-aiux-element-id` on the rendered element. So the widget becomes an ordinary configuration entry: stored in `sys_aix_configuration` under `<id>.<prop>`, read back by the same `@config` getter, reset by the same call.
+The `aiux-config-id` attribute is the 1 region-DSL editor attribute the runtime doesn't consume and drop. It compiles to exactly the binding a hand-written `elementId(host, 'stat-card-1')` on `aiux-config-data` produces, and that directive stamps `data-aiux-element-id` on the rendered element. So, the widget becomes an ordinary configuration entry stored in `sys_aix_configuration` under `<id>.<prop>`, read back by the same `@config` getter, resets by the same call.
 
-Three rules apply to the attribute:
+3 rules apply to the attribute:
 
 -   It must be a non-empty string. A bare `aiux-config-id` with no value throws, because the value is used both as a DOM id and as an `aiuxConfigData` key prefix.
 -   It is valid only on a widget tag, not on `row` or `column`.
@@ -199,12 +199,12 @@ class SomePage extends AIUXElement {
 }
 ```
 
-Either way, each element does exactly two things with its slice:
+Either way, each element does exactly 2 things with its slice:
 
 1.  Peels its own keys: assigns values whose key matches one of its own `@config` field names.
 2.  Forwards subtrees: for every id it declares, slices all keys prefixed `id.`, strips the prefix, and passes the rest down.
 
-So given `greeting`, `other.propA`, and `other.button.density`, the page keeps `greeting` and forwards the other two. A page author only needs to specify their direct children's ids; the child is responsible for slicing and forwarding to its own children. The id must be unique among siblings at that level, and a child absent from the payload gets an empty object, so its `@config` defaults take over.
+So given `greeting`, `other.propA`, and `other.button.density`, the page keeps `greeting` and forwards the other 2. A page author only needs to specify their direct children's ids; the child is responsible for slicing and forwarding to its own children. The id must be unique among siblings at that level, and a child absent from the payload gets an empty object, so its `@config` defaults take over.
 
 ## Storage key format
 
@@ -214,16 +214,16 @@ So given `greeting`, `other.propA`, and `other.button.density`, the page keeps `
 |Direct child \(id chain `['header']`\)|`header.propKey`|
 |Grandchild \(id chain `['header', 'badge']`\)|`header.badge.propKey`|
 
-The `tag` column on the stored row is always the top-level element's custom-element name, not the child's.
+The `tag` column on the stored row is always the custom-element name of the top-level element, not the child's.
 
 ## Config service methods
 
-The config service is a module, not a DOM element, and it works on top-level element tag names; it does not work on nested children directly.
+The config service is a module, not a DOM element, and it works on top-level element tag names; it doesn't work on nested children directly.
 
 |Method|What it does|
 |------|------------|
 |`setConfigValue(tag, key, value, options)`|Change the admin-layer value. Optimistic: applies immediately, rolls back if the save fails.|
-|`setPersonalization(tag, key, value, options)`|Change the user's own value, saved to `sys_user_preference`. Optimistic with rollback.|
+|`setPersonalization(tag, key, value, options)`|Change the user value, saved to `sys_user_preference`. Optimistic with rollback.|
 |`resetConfig(tag, key, options)`|Clear the current value, falling back to the next lower layer. `{all: true}` clears every layer down to the developer default.|
 |`resetPersonalization(tag, key)`|Clear this user's preference only.|
 
@@ -241,7 +241,7 @@ await resetConfig('itsm-incident-list', 'density', {all: true});
 
 ## Configuration modes
 
-`@config` is one of four modes a property or a whole widget can use, in increasing order of author effort.
+`@config` is 1 of 4 modes a property or a whole widget can use, in increasing order of author effort.
 
 |Order|Mode|Declared with|Editing UI|Saves to|
 |-----|----|-------------|----------|--------|
@@ -259,6 +259,8 @@ See [Inline configuration](https://raw.githubusercontent.com/ServiceNow/ServiceN
 ## Actions \(@action\)
 
 `@action`, a decorator for exposing component methods as AI-invokable, shortcut-configurable actions, is design-stage only. Nothing described for it exists in the current codebase, and it has no entry in the customer-facing configuration documentation. Don't build against it.
+
+**Parent Topic:**[Configure experiences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configure-experiences.md)
 
 **Related topics**  
 

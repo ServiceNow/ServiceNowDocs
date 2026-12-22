@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI, Otto]
 breadcrumb: [Otto in Virtual Agent, Exploring Otto, ServiceNow Otto for Mobile, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Otto AI agents for mobile

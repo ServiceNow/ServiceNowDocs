@@ -1,6 +1,6 @@
 ---
 title: Create an OT subnet mapping record
-description: Create an OT subnet mapping to associate with an equipment model entity.
+description: Create an Operational Technology \(OT\) subnet mapping to associate with an equipment model entity.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/operational-technology/industrial-process-manager/create-a-new-ot-subnet-mapping-record.html
 release: brazil
@@ -8,167 +8,46 @@ product: Industrial Process Manager
 classification: industrial-process-manager
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
+keywords: [create, OT subnet mapping]
 breadcrumb: [Automatically map all OT devices, Automated Mapping Across Zone-based IP Network Groups, Managing equipment models, Use, Industrial Process Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an OT subnet mapping record
 
-Create an OT subnet mapping to associate with an equipment model entity.
+Create an Operational Technology \(OT\) subnet mapping to associate with an equipment model entity.
 
 ## Before you begin
 
 Role required: sn\_ot\_amazing\_write or sn\_ot\_amazing\_admin
 
+Verify that the IP address of each OT device is stored in an IP Address \[cmdb\_ci\_ip\_address\] record that's related to the device. Subnet mapping matches only IP addresses stored in these records.
+
 **Note:** When creating new OT subnet mapping records, by default the new records are inactive. To automatically map records when the OT device mapping flow triggers, OT subnet mapping records must be active.
+
+If you plan to use the Discovered Subnet type, verify that the network records related to your OT devices contain the required values from the source data. For more information, see [Source data mappings for OT device network records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-process-manager/source-data-mappings-for-ot-device-network-records.md).
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Equipment Model - ISA** &gt; **Equipment Model Entities**.
 
-    Alternatively, you can navigate to **All** &gt; **Industrial Workspace Admin** &gt; **OT Subnet Mapping**. Then select **New** in the OT Subnet Mappings table. If you create an OT subnet mapping record using this method, continue from step 4.
+    Alternatively, you can navigate to **All** &gt; **Industrial Workspace Admin** &gt; **OT Subnet Mapping**. Then select **New** in the OT Subnet Mappings table. If you create an OT subnet mapping record using this method, continue with filling in the form fields.
 
-2.  Select the site or equipment model entity you want to create a new mapping for.
+2.  Select the site or equipment model entity to create a mapping for.
 
-    **Note:** Subnet mapping also supports Discovery created configuration items \(CIs\) for ISA equipment models.
+    **Note:** Subnet mapping supports configuration items \(CIs\) created by Discovery when the IP address of the CI is stored in a related IP Address \[cmdb\_ci\_ip\_address\] record. CIs created by Discovery that store the IP address only on the network adapter aren't matched.
 
-3.  Select the **Mapped OT Subnets** related list, then select **New**.
+3.  Select the Mapped OT Subnets related list.
 
-4.  On the form, fill in the fields.
+4.  Select **New**.
 
-5.  <table id="table_y3j_nmx_mtb"><thead><tr><th>
+5.  On the form, fill in the fields.
 
-Field
+    For more information, see [OT subnet to equipment model entity mapping form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-process-manager/ot-subnet-to-equipment-model-entity-mapping-form.md).
 
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-Name
-
-</td><td>
-
-Zone or VLAN name for the subnet.
-
-</td></tr><tr><td>
-
-Site
-
-</td><td>
-
-From the Lookup, select the ISA site from the list of available sites if not already populated.
-
-</td></tr><tr><td>
-
-Type
-
-</td><td>
-
-Select the subnet type from these options:-   IP Range - a subset of IP addresses in a subnet
--   IP Network - the entire subnet, in CIDR notation
--   Discovered Subnet - a discovered subnet in your OT network
-
-
-</td></tr><tr><td>
-
-Discovered subnet
-
-</td><td>
-
-Reference to the OT Discovered Subnet \[sn\_ot\_discovered\_subnet\] table. This field only appears if you select Discovered Subnet for the **Type** field.
-
-</td></tr><tr><td>
-
-Starting IP Address
-
-</td><td>
-
-Starting IP for the IP Range This field is visible when Type is IP Range.
-
-</td></tr><tr><td>
-
-Ending IP address
-
-</td><td>
-
-Ending IP for the IP Range This field is visible when Type is IP Range.
-
-</td></tr><tr><td>
-
-Source name
-
-</td><td>
-
-Name of the source, such as NetDB or Firewall.
-
-</td></tr><tr><td>
-
-Firewall Name
-
-</td><td>
-
-Name of the firewall managing the zone if applicable.
-
-</td></tr><tr><td>
-
-Description
-
-</td><td>
-
-Description for the subnet mapping.
-
-</td></tr><tr><td>
-
-Active
-
-</td><td>
-
-Select Active to include the subnet in automated mapping when the OT Subnet Mapping scheduled flow executes.
-
-</td></tr><tr><td>
-
-Equipment model entity
-
-</td><td>
-
-From the Lookup, select the equipment model entity from the list of available entities if not already populated.
-
-</td></tr><tr><td>
-
-Subnet
-
-</td><td>
-
-Enter the subnet address \(CIDR format\). This field is visible when Type is IP Network.
-
-</td></tr><tr><td>
-
-Location
-
-</td><td>
-
-Add a location to the subnet record to automatically add or update the location in the mapped OT devices.**Note:** The location is mapped based on the sn\_otsm.subnet\_mapping.location\_auto\_update system property. For more information about system properties used for OT subnet mapping, see [System properties used by the OT subnet mapping feature](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-process-manager/system-properties-used-by-automated-mapping-feature.md).
-
-</td></tr><tr><td>
-
-Interface name
-
-</td><td>
-
-Name for the firewall interface if applicable.
-
-</td></tr><tr><td>
-
-VLAN ID
-
-</td><td>
-
-Specify the VLAN ID if applicable.
-
-</td></tr></tbody>
-</table>6.  Select **Submit**.
+6.  Select **Submit**.
 
 
 **Parent Topic:**[Automatically map all OT devices to an equipment model entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-process-manager/automatedly-map-all-ot-assets.md)

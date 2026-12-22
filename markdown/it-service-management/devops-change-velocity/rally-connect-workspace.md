@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Rally, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard Rally to DevOps Change Velocity — Workspace
@@ -26,15 +28,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard Rally.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d376671e97">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d431049e99">
 
 Option
 
-</th><th align="left" id="d376671e100">
+</th><th align="left" id="d431049e102">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d376671e106">
+</th></tr></thead><tbody><tr><td id="d431049e108">
 
 **Homepage**
 
@@ -44,7 +46,7 @@ Steps
 2.  On the  Connect to a tool  modal, select Rally from the Plan category.
 
 
-</td></tr><tr><td id="d376671e130">
+</td></tr><tr><td id="d431049e132">
 
 **Applications module**
 
@@ -56,7 +58,7 @@ Steps
 4.  On the  Connect to a tool  modal, select Rally from the Plan category.
 
 
-</td></tr><tr><td id="d376671e179">
+</td></tr><tr><td id="d431049e181">
 
 **Tools module**
 

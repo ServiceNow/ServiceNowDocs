@@ -8,8 +8,10 @@ product: Enterprise Asset Management
 classification: enterprise-asset-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 4
 breadcrumb: [Completing a recall order for your enterprise assets, Managing recalled enterprise assets, Create and manage enterprise asset inventory, Managing enterprise asset inventory and contracts, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Complete the recall process for an enterprise asset through an off-site repair
@@ -77,45 +79,7 @@ Role required: sn\_eam.enterprise\_asset\_manager or enterprise\_asset\_technici
 
     4.  Close the Shipment task to return to the recalled asset record.
 
-6.  Complete and close the Off-site Repair task for the recalled enterprise asset.
-
-    To successfully complete and close this task, the asset vendor must repair the recalled enterprise asset.
-
-    1.  On the **Recall Tasks** tab of the recalled asset record, select the task number for the **Off-site Repair** task.
-
-        Alternatively, select the task number that is displayed in the **Current task** field of the recalled asset record header.\[Omitted image "current-task-recall-orders.png"\] Alt text: Current task field.
-
-        The Off-site Repair task opens.
-
-    2.  On the **Details** tab of the Off-site Repair task, fill in the fields.
-
-        |Field|Description|
-        |-----|-----------|
-        |Recall task details|
-        |Remediation action|Option that indicates how you want to proceed with the recall process for the enterprise asset. This field is automatically set to **Off-site Repair**.|
-        |Assignment group|Group to which the task is assigned.|
-        |Assigned to|User to which the task is assigned.|
-        |Scheduled date|Date and time at which the asset vendor plans to perform the off-site repair.|
-        |Notes|
-        |Short description|Brief description of the task.|
-        |Description|Detailed description of the task.|
-        |Work notes|Notes about the task that are visible to all users within your organization.|
-
-    3.  Close the Off-site Repair task.
-
-        You can either close the Off-site Repair task for only the specified enterprise asset or bulk update and close the Off-site Repair task for multiple enterprise assets.
-
-        If you want to close the Off-site Repair task for only the specified enterprise asset, select **Close Task**.
-
-        If you want to bulk update and close the Off-site Repair task for multiple enterprise assets, select **Include more assets**. When the Select assets for bulk update dialog box opens, select the check box for each enterprise asset that you want to bulk update and close the Off-site Repair task for. Select **Close Task** to close the dialog box and return to the Off-site Repair task.
-
-        **Important:** You can bulk update the Off-site Repair task only for enterprise assets that have the same task name, state, assignment group, and assigned to user.
-
-        The Off-site Repair task automatically reloads with an updated state of Closed Complete.
-
-    4.  Close the Off-site Repair task to return to the recalled asset record.
-
-7.  Complete and close the Receive task for the recalled enterprise asset.
+6.  Complete and close the Receive task for the recalled enterprise asset.
 
     To successfully complete and close this task, you must receive the repaired enterprise asset from the asset vendor.
 
@@ -153,7 +117,7 @@ Role required: sn\_eam.enterprise\_asset\_manager or enterprise\_asset\_technici
 
 ## Result
 
-The recalled asset record moves to the Completed stage. In addition, the state and substate fields change to In stock and Available in the corresponding asset record.
+The recalled asset record moves to the Completed stage. In addition, the state and substate fields in the corresponding asset record revert to their pre-recall values.
 
 ## What to do next
 

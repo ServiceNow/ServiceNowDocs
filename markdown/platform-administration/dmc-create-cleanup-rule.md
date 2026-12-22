@@ -8,6 +8,14 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Deleting older or unwanted records in Data Management Console, Manage data growth in Data Management, Data Management, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a cleanup rule
@@ -26,15 +34,15 @@ Create a cleanup rule to delete records on a recurring basis. To delete records 
 
 1.  Access the create rule wizard in the Data Management Console in one of the following ways.
 
-<table id="choicetable_snz_r2m_13c"><thead><tr><th align="left" id="d308016e73">
+<table id="choicetable_snz_r2m_13c"><thead><tr><th align="left" id="d316555e75">
 
 Option
 
-</th><th align="left" id="d308016e76">
+</th><th align="left" id="d316555e78">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d308016e82">
+</th></tr></thead><tbody><tr><td id="d316555e84">
 
 **Overview tab**
 
@@ -45,7 +53,7 @@ Steps
 3.  Select **Create rule**.
 
 
-</td></tr><tr><td id="d308016e120">
+</td></tr><tr><td id="d316555e122">
 
 **Rules tab**
 
@@ -112,15 +120,15 @@ Role required: admin
 
 1.  On the Clean up associated records page, select which associated records to delete when the cleanup rule runs.
 
-<table id="choicetable_vlk_yvs_13c"><thead><tr><th align="left" id="d308016e373">
+<table id="choicetable_vlk_yvs_13c"><thead><tr><th align="left" id="d316555e379">
 
 Associated records
 
-</th><th align="left" id="d308016e376">
+</th><th align="left" id="d316555e382">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d308016e382">
+</th></tr></thead><tbody><tr><td id="d316555e388">
 
 **Attachments**
 
@@ -128,7 +136,7 @@ Description
 
 Selected by default. Associated attachments are always deleted.
 
-</td></tr><tr><td id="d308016e391">
+</td></tr><tr><td id="d316555e397">
 
 **Journals**
 
@@ -136,7 +144,7 @@ Selected by default. Associated attachments are always deleted.
 
 If selected, related records in the Journal Entry \[sys\_journal\_field\] table are also deleted.If cleared, the system deletes records from the target table, but not any related journal records in this table.
 
-</td></tr><tr><td id="d308016e402">
+</td></tr><tr><td id="d316555e408">
 
 **Audits**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create an on-call schedule, Working with SRM teams, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set on-call team preferences in SRM
@@ -36,15 +38,15 @@ Role required: srm\_manager or srm\_admin
 
 5.  On the form, fill in the fields.
 
-<table id="choicetable_pxz_gj2_mbc"><thead><tr><th align="left" id="d367709e110">
+<table id="choicetable_pxz_gj2_mbc"><thead><tr><th align="left" id="d378090e112">
 
 Field
 
-</th><th align="left" id="d367709e113">
+</th><th align="left" id="d378090e115">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d367709e119">
+</th></tr></thead><tbody><tr><td id="d378090e121">
 
 **On-call shift managers**
 
@@ -52,7 +54,7 @@ Description
 
 Team managers for the on-call shift.
 
-</td></tr><tr><td id="d367709e128">
+</td></tr><tr><td id="d378090e130">
 
 **PTO requests**
 
@@ -64,7 +66,7 @@ Requests for Paid Time Off \(PTO\) made by team members. Choices are:-   System 
 -   Not allowed
 
 
-</td></tr><tr><td id="d367709e151">
+</td></tr><tr><td id="d378090e153">
 
 **First day of the week**
 
@@ -72,7 +74,7 @@ Requests for Paid Time Off \(PTO\) made by team members. Choices are:-   System 
 
 First day of your work week.**Note:** This option is available for Washington DC and later releases only.
 
-</td></tr><tr><td id="d367709e162">
+</td></tr><tr><td id="d378090e164">
 
 **Allow shift schedule overlap**
 
@@ -80,7 +82,7 @@ First day of your work week.**Note:** This option is available for Washington DC
 
 Option to allow schedules to overlap
 
-</td></tr><tr><td id="d367709e172">
+</td></tr><tr><td id="d378090e174">
 
 **Escalation rule on shift overlap**
 

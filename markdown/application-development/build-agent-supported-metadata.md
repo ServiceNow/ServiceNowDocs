@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [metadata, app files, development workflow, compatibility, business rules, client scripts, forms, tables, workflows, UI components, scripted REST APIs, ATF tests, LDAP, data import, JavaScript modules, application menus, record insertion, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Reference, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+category: reference
 ---
 
 # Supported metadata in Build Agent
@@ -35,7 +38,7 @@ Automated Test Framework \(ATF\) tests
 
 </td><td>
 
-Automated test cases for validating application behavior.
+Automated test cases for validating application behavior.Includes reusable tests that other tests can call.
 
 </td></tr><tr><td>
 
@@ -115,7 +118,7 @@ Configuration
 
 </td><td>
 
-System and application configuration settings.
+System and application configuration settings.Build Agent and Autonomous Engineer can update system properties in the global scope that belong to a different package.
 
 </td></tr><tr><td>
 

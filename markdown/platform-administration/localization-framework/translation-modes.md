@@ -7,9 +7,11 @@ release: brazil
 product: Localization Framework
 classification: localization-framework
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 4
 breadcrumb: [Localization Framework reference, Localization Framework, Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Translation modes
@@ -22,10 +24,10 @@ Translation modes available to localization tasks include machine translation, t
 
 As a localization admin, you can configure these modes when configuring localization tasks in the [Settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-framework/localization-settings.md) \[sn\_lf\_setting\] table's web form. The modes that you enable and configure in the **Translation Preferences** tab become options for selection in the **Workflow Preferences** tab, under **Auto translation mode**.
 
--   Before starting configuration of Translation Preferences in Settings, finish any applicable prerequisites such as setting up a machine translator service or TMS, enabling file formats for email, and so forth.
+-   Before starting configuration of Translation Preferences in Settings, finish any applicable prerequisites. These prerequisites may include setting up a machine translator service or TMS, enabling file formats for email, and so forth.
 -   Complete Translation Preferences in Settings before configuring the next tab, **Workflow Preferences**.
 
-These translation modes also constrain the methods available to translation requests in [Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/localization-workspace.md). Translation modes must be enabled in Localization Framework before they are available in the translation request wizard of Localization Workspace.
+These translation modes also constrain the methods available to translation requests in [Language Governance Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/localization-workspace.md). Translation modes must be enabled in Localization Framework before they are available in the translation request wizard of Language Governance Center.
 
 ## Machine Translation
 
@@ -49,13 +51,13 @@ Zip attachments must be supported on the instance. For details on attachment con
 
 Localization Framework provides **Send via Email** as a translation mode that can be used to send content for translation.
 
-If you have more than one requested item in a task, then the requested CSV or XLIFF items are compressed into one ZIP file and attached to the email. Either the CSV or XLIFF attachment format must be supported on the instance. For details on attachment configuration, see [Configure system attachment properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_DisablingTheDragAndDropFeature.md).
+When you have more than one requested item in a task, the requested CSV or XLIFF items are compressed into one ZIP file and attached to the email. Either the CSV or XLIFF attachment format must be supported on the instance. For details on attachment configuration, see [Configure system attachment properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_DisablingTheDragAndDropFeature.md).
 
 ## Export/Import
 
 Localization Framework supports the following translation modes:
 
--   **Export**: Export the translatable content for translation to a TMS service. If you have more than one requested item in a task, the individual CSV or XLIFF files are compressed and downloaded as one zip file.
+-   **Export**: Export the translatable content for translation to a TMS service. If you have more than one requested item in a task, the individual CSV or XLIFF files are compressed and downloaded as one ZIP file.
 -   **Import**: Import the translated content from a TMS service. If you have more than one requested item in the task, you can import individual CSV or XLIFF files or in a ZIP format. Any files unrelated to the task are skipped.
 
 Either the CSV or the XLIFF attachment format must be supported on the instance. For details on attachment configuration, see [Configure system attachment properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_DisablingTheDragAndDropFeature.md).
@@ -65,7 +67,7 @@ Either the CSV or the XLIFF attachment format must be supported on the instance.
 **Related topics**  
 
 
-[Requesting translations in Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/requesting-translations-localization-workspace.md)
+[Requesting translations in Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/requesting-translations-localization-workspace.md)
 
 [Translation Management System configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-framework/tms-configuration.md)
 

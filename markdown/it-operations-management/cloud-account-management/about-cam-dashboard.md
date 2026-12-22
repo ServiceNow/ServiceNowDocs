@@ -8,9 +8,11 @@ product: Cloud Account Management
 classification: cloud-account-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [View cloud workspace dashboard]
 breadcrumb: [Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Viewing Cloud Account Management dashboards
@@ -68,9 +70,13 @@ View account statuses and violations, actionable insights, and administrative co
 -   **[Viewing the compliance dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/viewing-compliance-dashboard.md)**  
 The Cloud Workspace compliance dashboard provides insights that help security teams identify cloud resources without ownership information and flag vulnerable or at-risk resources. This information helps team members conduct security audits and confirm compliance with industry regulations across cloud environments.
 -   **[Viewing the Cloud asset explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/viewing-cloud-asset-explorer.md)**  
-Use the cloud asset explorer dashboard to monitor compliance status and asset details across your cloud environment. As an asset viewer, you can view all cloud assets and its relationships with other Configuration Items \(CI\).
+Cloud asset explorer gives you a single, searchable view of the cloud assets that are discovered across AWS, Azure, GCP, and OCI. See asset counts by provider and category, find a specific asset, and review its details and relationships with other configuration items \(CIs\).
+-   **[Viewing cloud assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/viewing-cloud-assets.md)**  
+This page displays the Cloud assets view. It lists all compute assets across connected cloud providers such as AWS, Azure, GCP, and OCI. Details include location, cloud account, installation status, owner, discovered dates, ownership attestation, and cost center.
 -   **[Viewing the cloud accounts page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/viewing-cloud-accounts-page.md)**  
 The Cloud accounts page displays information used to access and manage the life cycle of multiple cloud subscription accounts.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/viewing-cloud-account-details.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/viewing-cloud-account-details.md)**  
+
 -   **[Viewing cloud account records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/viewing-cloud-account-records.md)**  
 The Cloud account records page is a comprehensive dashboard that provides information to help you manage a cloud account.
 

@@ -1,14 +1,14 @@
 ---
 title: Vulnerability Response release notes
-description: The ServiceNow Vulnerability Response application brings security and IT together to enable you to remediate your most critical vulnerabilities more quickly and efficiently. See the following sections for release notes by release.This release adds a Change Request approval path to scheduled patch deployments, and separates risk modification from exception requests.This release automatically re-evaluates remediation tasks when a vulnerable item's preferred solution changes.
+description: The ServiceNow Vulnerability Response application brings security and IT together to enable you to remediate your most critical vulnerabilities more quickly and efficiently. See the following sections for release notes by release.This release lets you recalculate remediation target dates when a finding is reassigned to a different assignment group.This release adds a Change Request approval path to scheduled patch deployments, and separates risk modification from exception requests.This release automatically re-evaluates remediation tasks when a vulnerable item's preferred solution changes.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/secops-vuln-resp-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-keywords: [Vulnerability Response, Patch Orchestration, Risk modification, Exception Management, Vulnerability Response, Patch Orchestration]
-breadcrumb: [Security Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+keywords: [Vulnerability Response, Remediation target date, Assignment group, Vulnerability Response, Patch Orchestration, Risk modification, Exception Management, Vulnerability Response, Patch Orchestration]
+breadcrumb: [Security Operations release notes, Product release notes]
 ---
 
 # Vulnerability Response release notes
@@ -37,7 +37,18 @@ See [Vulnerability Response](https://raw.githubusercontent.com/ServiceNow/Servic
 
 **Parent Topic:**[Security Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/security-operations-rn-landing.md)
 
-## Brazil Early Availability
+## December 2026
+
+This release lets you recalculate remediation target dates when a finding is reassigned to a different assignment group.
+
+### What's new
+
+-   **[Recalculate remediation target date on assignment group change](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-configure-remediation-target-rules.md)**
+
+    Vulnerability Managers can now configure the remediation target dates to automatically recalculate when a finding is reassigned to a different assignment group. This ensures that the newly assigned team receives an updated remediation target date based on the applicable SLA, avoiding inherited overdue or unrealistic target dates and providing sufficient time to remediate the finding.
+
+
+## October 2026
 
 This release adds a Change Request approval path to scheduled patch deployments, and separates risk modification from exception requests.
 
@@ -59,7 +70,7 @@ This release adds a Change Request approval path to scheduled patch deployments,
     Changing a risk rating is no longer available from the Request Exception dialog, or from the Bulk Edit dialog by selecting **Mitigating Control in Place** as a deferral reason. Risk rating and compensating control fields have been removed from both. Use **Modify risk** or **Request risk modification**, according to your role, to change a risk rating instead for individual records or in bulk.
 
 
-## Brazil Early Availability
+## September 2026
 
 This release automatically re-evaluates remediation tasks when a vulnerable item's preferred solution changes.
 

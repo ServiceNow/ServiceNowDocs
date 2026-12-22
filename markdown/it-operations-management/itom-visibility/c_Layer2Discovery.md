@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-11-01"
 reading_time_minutes: 8
 breadcrumb: [Network device discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Layer 2 discovery

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/create-databricks-connection-zcc.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-12"
+last_updated: "2026-12-10"
 reading_time_minutes: 3
 breadcrumb: [Databricks, Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Databricks connection
@@ -113,15 +115,15 @@ Option to enable table statistics. Optimize SQL queries using table statistics b
 </td></tr></tbody>
 </table>4.  Configure the authentication method that you want to use with Databricks.
 
-<table id="choicetable_h3q_4wg_b3c"><thead><tr><th align="left" id="d176904e271">
+<table id="choicetable_h3q_4wg_b3c"><thead><tr><th align="left" id="d176866e275">
 
 Option
 
-</th><th align="left" id="d176904e274">
+</th><th align="left" id="d176866e278">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d176904e280">
+</th></tr></thead><tbody><tr><td id="d176866e284">
 
 **Databricks Service Principal**
 
@@ -129,7 +131,7 @@ Description
 
 Option to use Databricks as the OAuth provider. Select this option if you're using a Databricks service principal for authentication. See [Databricks authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/databricks-authentication-method-fields-zcc.md) for the specific fields \(OAuth client ID, OAuth secret\).
 
-</td></tr><tr><td id="d176904e299">
+</td></tr><tr><td id="d176866e303">
 
 **Azure Service Principal**
 
@@ -137,13 +139,15 @@ Option to use Databricks as the OAuth provider. Select this option if you're usi
 
 Option to use Azure Entra ID as the OAuth provider. Select this option if you're using an Azure managed service principal for authentication. This option requires a trust relationship between Databricks and Azure Entra ID. See [Databricks authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/databricks-authentication-method-fields-zcc.md) for the specific fields \(OAuth client ID, Azure tenant ID, OAuth secret\).
 
-</td></tr><tr><td id="d176904e318">
+</td></tr><tr><td id="d176866e322">
 
 **Access Token**
 
 </td><td>
 
 Option to use a pre-configured OAuth entity profile, with either a shared \(**System**\) or per-user \(**Personal**\) integration type. See [Databricks authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/databricks-authentication-method-fields-zcc.md) for the specific fields \(OAuth entity profile, OAuth integration type\).
+
+ Before you use the Access Token credential type, create a record in the Application Registries \[oauth\_entity\] table with an OAuth entity profile for your data source or identity provider. For details, see [Use a third-party OAuth provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/t_UseAThirdPartyOAuthProvider.md).
 
 </td></tr></tbody>
 </table>5.  Select **Connect**.

@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Virtual Agent, Video, bot response, control, node]
 breadcrumb: [Assistant Designer bot responses, Assistant Designer interface reference, Reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Video bot response control

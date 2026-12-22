@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create monetary benefit plans for your planning items in Portfolio Planning, Manage financials for planning items, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit monetary benefit plan
@@ -31,15 +33,15 @@ Edit a planned monetary benefit plan to revise the benefits, dates, offset, and 
 
 3.  Update a monetary benefit plan using one of the following options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d51917e97">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d52361e99">
 
 Option
 
-</th><th align="left" id="d51917e100">
+</th><th align="left" id="d52361e102">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d51917e106">
+</th></tr></thead><tbody><tr><td id="d52361e108">
 
 **Using Monetary benefit plan related list**
 
@@ -50,7 +52,7 @@ Procedure
 3.  In the Details tab, edit the required fields and select **Save**.
 
 
-</td></tr><tr><td id="d51917e133">
+</td></tr><tr><td id="d52361e135">
 
 **Using finanicals record page**
 

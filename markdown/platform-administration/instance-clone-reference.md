@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Instance Clone, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Instance Clone reference
@@ -25,7 +27,7 @@ A reference topic that includes general guidelines to optimize your clone durati
 -   **[Troubleshooting for registering target instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/register-target-instance-troubleshooting.md)**  
 A reference topic that includes troubleshooting to try to resolve errors that occur while registering a target instance.
 -   **[General guidelines for excluding a table from cloning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/clone-exclusions-guidelines.md)**  
-A reference topic that includes general guidelines to exclude a table from cloning.
+Exclude tables safely by following the rules for workflow data, task child tables, wildcards, user tables, and required system tables.
 
 **Parent Topic:**[Instance Clone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
 

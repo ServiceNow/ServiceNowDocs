@@ -18,7 +18,7 @@ Install the Email Filter \(**com.glide.email\_filter**\) plugin to install email
 
 The Email Filter \(**com.glide.email\_filter**\) plugin installs email filtering within the instance. This filter identifies existing headers, which enables the administrator to decide what to do with the email based on the associated header. The plugin adds a header to each message, which can be used for filtering within the instance. This feature is very helpful for filtering out spam.
 
-**Note:** Please make sure prerequisite property **glide.email.read.active** is set to **true**, as this control only applies when inbound email is enabled.
+**Note:** Make sure prerequisite property **glide.email.read.active** is set to **true**, as this control only applies when inbound email is enabled.
 
 Ensure that the plugin **com.glide.email\_filter** is activated when the property **glide.email.read.active** is set to **true**.
 

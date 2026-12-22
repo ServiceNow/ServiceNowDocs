@@ -84,7 +84,7 @@ You can create a record in the ServiceNow instance in two ways:
 **Related topics**  
 
 
-[Supporting information for ServiceNow AI Lens](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/sn-lens-supporting-info.md)
+[sn-lens-supporting-info]
 
 [ServiceNow AI Lens limitations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/sn-lens-limitations.md)
 
@@ -177,15 +177,15 @@ When you select **Create with Lens** or **Update with Lens** for a form, the Ser
 
     Only the fields that are supported by ServiceNow AI Lens get auto-populated with the extracted data. If you don’t have any supported fields in your form, then ServiceNow AI Lens won’t update the record. For more information about the supported fields, see [Field types supported](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/field-types-supported.md).
 
-<table id="choicetable_jjf_zx2_s2c"><thead><tr><th align="left" id="d232649e892">
+<table id="choicetable_jjf_zx2_s2c"><thead><tr><th align="left" id="d248163e883">
 
 Option
 
-</th><th align="left" id="d232649e895">
+</th><th align="left" id="d248163e886">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d232649e901">
+</th></tr></thead><tbody><tr><td id="d248163e892">
 
 **If the auto-filled text looks good**
 
@@ -193,7 +193,7 @@ Action
 
 Save the record by selecting **Save**.
 
-</td></tr><tr><td id="d232649e913">
+</td></tr><tr><td id="d248163e904">
 
 **If the auto-filled text requires changes**
 
@@ -323,15 +323,15 @@ When you select **Create with Lens** or **Update with Lens** for a form, the Ser
 
     Only the fields that are supported by ServiceNow AI Lens get auto-populated with the extracted data. If you don’t have any supported fields in your form, then ServiceNow AI Lens won’t update the record. For more information about the supported fields, see [Field types supported](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/servicenow-lens/field-types-supported.md).
 
-<table id="choicetable_jjf_zx2_s2c"><thead><tr><th align="left" id="d232649e1549">
+<table id="choicetable_jjf_zx2_s2c"><thead><tr><th align="left" id="d248163e1540">
 
 Option
 
-</th><th align="left" id="d232649e1552">
+</th><th align="left" id="d248163e1543">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d232649e1558">
+</th></tr></thead><tbody><tr><td id="d248163e1549">
 
 **If the auto-filled text looks good**
 
@@ -339,7 +339,7 @@ Action
 
 Save the record by selecting **Save**.
 
-</td></tr><tr><td id="d232649e1570">
+</td></tr><tr><td id="d248163e1561">
 
 **If the auto-filled text requires changes**
 

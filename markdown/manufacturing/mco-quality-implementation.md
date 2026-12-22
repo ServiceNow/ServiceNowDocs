@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Quality management implementation, product non-conformance case, PNCC, product quality investigation, PQI, quality management, CAPA]
 breadcrumb: [Configure, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quality implementation

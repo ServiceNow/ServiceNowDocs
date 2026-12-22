@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/configure-billing-accounts.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-11"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
 breadcrumb: [Billing accounts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring billing accounts
@@ -34,10 +36,10 @@ Configure billing accounts by reviewing the billing account model, setting up bi
 
 ## Grant related-party access
 
-Related-party access to billing accounts runs on customer access management. Configure it with the following tasks:
+Related-party access to billing accounts runs on customer access management. The base system provides the Billing Authorized Account, Contact, and Consumer responsibilities and their responsibility access configurations. To grant different access, use the following tasks:
 
 |Task|Description|
 |----|-----------|
-|[Create a responsibility definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/t_CreateAResponsibilityDefinition.md)|Define the responsibility that grants related-party access to a billing account.|
-|[Creating a responsibility access configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/creating-responsibility-access-configuration.md)|Configure how related parties are granted access to a billing account.|
+|[Create a responsibility definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/t_CreateAResponsibilityDefinition.md)|Define a custom responsibility for related-party access to a billing account.|
+|[Creating a responsibility access configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/creating-responsibility-access-configuration.md)|Configure custom access for related parties on a billing account.|
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring guidances and decision trees, Guided Decisions configuration, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add Guided Decisions to Service Portal
@@ -32,15 +34,15 @@ These steps are intended for users with little to no coding experience.
 
 3.  From the Service Portal Designer, either select an existing page or add a new page.
 
-<table id="choicetable_bmv_x5r_c1c"><thead><tr><th align="left" id="d198718e113">
+<table id="choicetable_bmv_x5r_c1c"><thead><tr><th align="left" id="d204864e115">
 
 Option
 
-</th><th align="left" id="d198718e116">
+</th><th align="left" id="d204864e118">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d198718e122">
+</th></tr></thead><tbody><tr><td id="d204864e124">
 
 **Use an existing page**
 
@@ -48,7 +50,7 @@ Action
 
 Select the page.
 
-</td></tr><tr><td id="d198718e131">
+</td></tr><tr><td id="d204864e133">
 
 **Add a page**
 

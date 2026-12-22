@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 13
 breadcrumb: [Device details pages, DEX Application and Device Health reference, Reference, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Device health page
@@ -484,7 +486,7 @@ ServiceNow Otto for Boot time issues
 
 </td><td>
 
-In the **ServiceNow Otto for Boot time issues** banner, select the **Investigate** button to automatically analyze boot time performance and identify factors causing slow startup. Also find recommendations to fix Boot time issues. For more information, see .
+In the **ServiceNow Otto for Boot time issues** banner, select the **Investigate** button to automatically analyze boot time performance and identify factors causing slow startup. Also find recommendations to fix Boot time issues. For more information, see [Investigate boot time issues](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/investigate-and-resolve-boot-time-issues.md).
 
 </td></tr></tbody>
 </table><table id="table_nvx_xh1_zdc"><thead><tr><th>

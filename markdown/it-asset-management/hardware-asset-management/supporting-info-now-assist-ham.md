@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [AI Agents, Agentic AI]
 breadcrumb: [AI in Hardware Asset Management, Explore, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Supporting information for ServiceNow Otto for Hardware Asset Management \(HAM\)
@@ -38,7 +40,6 @@ This store application has the following dependencies:
 Activate the applications in the following order:
 
 -   Hardware Asset Management \(com.sn\_hamp\)
--   ServiceNow Otto for Platform \(com.sn\_genai\_platform\)
 -   AI Agents for IT Asset Management \(com.sn\_itam\_aia\)
 -   ServiceNow Otto for Hardware Asset Management \(HAM\) \(sn\_now\_assist\_ham\)
 

@@ -34,6 +34,7 @@ Accelerator outputs and formats have common standardized features, but may diffe
 |[Health Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/health-assessment.md)| | |\[Omitted image "dark-green-checks.png"\] Alt text: Green check mark icon|\[Omitted image "blueplus.png"\] Alt text: Blue plus sign icon|\[Omitted image "blueplus.png"\] Alt text: Blue plus sign icon| |
 |[Integration Strategy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/integration-strategy.md)| |✓|✓|\[Omitted image "dark-green-checks.png"\] Alt text: Green check mark icon|\[Omitted image "green-checkmark.png"\] Alt text: Green check mark icon| |
 |[Multi-instance Topologies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/multi-instance-topologies.md)| |✓|✓|✓|✓| |
+|[Product Activation Demo](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/product-activation-demo.md)| |✓|✓|✓|✓| |
 |[Release and Deployment Advisory for Pro-code Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/release-deployment-advisory-pro-code-development.md)| |✓|✓|✓|✓| |
 |[Technical Governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/technical-governance.md)| |✓|✓|✓|✓| |
 

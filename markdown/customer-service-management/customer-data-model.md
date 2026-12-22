@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/customer-data-model.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-09"
+reading_time_minutes: 4
 breadcrumb: [Customer Data Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer data model
@@ -25,6 +27,7 @@ The customer data model depends on the following platform components and applica
 |Component|Dependency identifier|
 |---------|---------------------|
 |ServiceNow AI Platform|Provides `sys_user`, `core_company`, `cmn_location`, `task`|
+|CRM Base Entities|com.snc.cs\_base \(delivers `customer_account`, `customer_contact`, `account_relationship`, `account_address_relationship`, `sn_csm_account_access`, `csm_consumer`, `csm_consumer_user`, `sn_csm_consumer_profile`, `sn_csm_consumer_profile_location`, and `csm_household`\)|
 |Customer Service Management \(CSM\)|com.sn\_customerservice|
 |Expanded model and asset classes|com.sn\_ent \(verify\)|
 |Install Base|com.snc.install\_base \(verify\)|
@@ -64,14 +67,15 @@ This table defines the platform and shared CSM tables. Each sub-model topic list
 
 |Table|Description|Application|
 |-----|-----------|-----------|
-|sys\_user|Platform user record. Contact, Consumer, and other person entities extend this table.|AI Platform|
-|core\_company|Platform company record. Account and Household extend this table.|AI Platform|
+|sys\_user|Platform user record. Contact and other person entities extend this table. A consumer links to a user through its optional **User** field.|AI Platform|
+|core\_company|Platform company record.|AI Platform|
 |cmn\_location|Platform location record. Customer addresses reference this table.|AI Platform|
 |task|Platform task record. Cases, Case Tasks, and Work Orders extend this table.|AI Platform|
-|customer\_account|B2B organization. Both Account and Partner Account use this table, distinguished by the Account type field. Extends `core_company`.|CSM|
+|customer\_account|B2B organization. Both Account and Partner Account use this table, distinguished by the **Customer** and **Partner** fields. An account can be both. Extends `core_company`.|CSM|
 |customer\_contact|Individual at a B2B account. Both Contact and Partner Contact use this table. Extends `sys_user`.|CSM|
-|csm\_consumer|Individual B2C customer. Both Consumer and Household Member use this table. Extends `sys_user`.|CSM|
-|csm\_household|B2C customers grouped under a shared address. Extends `core_company`.|CSM|
+|csm\_consumer|Individual B2C customer. Standalone table; doesn't extend `sys_user`. Links to a platform user only through the optional **User** field.|CSM|
+|csm\_household\_member|Links a consumer to a household, with start and end dates. A consumer can belong to several households. For more information, see [B2C - Customer and household data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/b2c-customer-and-household-data-model.md).|CSM|
+|csm\_household|A group of consumers who share an address or service arrangement, such as a family that shares products, services, and cases. A household can have one head of household and multiple members.|CSM|
 |sn\_csm\_consumer\_profile|A distinct context under a single consumer.|CSM|
 
 **Related topics**  

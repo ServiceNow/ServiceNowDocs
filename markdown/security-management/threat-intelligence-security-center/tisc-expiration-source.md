@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [expiration rules, source record expiration, aggregate record]
 breadcrumb: [Defining Expiration Rules, About Rules Engine in TISC, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Expiration rules for source records

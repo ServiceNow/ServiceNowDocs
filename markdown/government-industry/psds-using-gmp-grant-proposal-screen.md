@@ -8,7 +8,9 @@ topic_type: concept
 last_updated: "2026-06-24"
 reading_time_minutes: 3
 keywords: [grants management, document verification, document resubmission, screen proposal]
-breadcrumb: [Grants Management Proposal Playbook, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Grants Management Proposal Playbook, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Screen a grant proposal in the Grants Proposal Playbook
@@ -24,7 +26,7 @@ The Screening stage of the Grants proposal playbook consists of the following ta
 -   Approving new contacts
 -   Verifying documents submitted by the applicants
 
-As the grants program manager or the grants program director, you can review the proposal details and the required documents from the proposal. After verifying the documents, you can assign the proposal to yourself, and either reject the proposal or move it to the Evaluation stage. The case details entered by the applicant in the intake stage are displayed to the grant program manager or the grant program director in an accordion view for a comprehensive review experience.
+As the grants program manager or the grants program director, you can review the proposal details and the required documents from the proposal. After verifying the documents, you can assign the proposal to yourself, and either reject the proposal or move it to the Evaluation stage. Applicant case details from the intake stage appear in an accordion view. The grant program manager or grant program director can review all details in one place.
 
 ## Document verification
 
@@ -32,7 +34,7 @@ During the Verify documents activity, you can flag documents and request resubmi
 
 -   Flag documents: When you flag a document, the document remains in the system and is visible in the Flagged section. Flagged documents retain all metadata including file name, size, applicant name, and document type. Prior to Grants management version 1.41, flagged documents were simply deleted and there wasn’t any options to undo it.
 -   Reset status: You can reverse a flagged document by selecting the reset status icon on the flagged document row. The document moves back to the Requires verification section. No confirmation is required, and no file content or metadata is lost.
--   Request documents from applicant: You can request updated documents from the applicant by selecting **Request Documents** at the bottom of the Verify documents screen. This action permanently deletes the flagged document, creates a case task for the applicant to re-upload a new document, and sends a notification to the applicant in the applicant portal.
+-   Request documents from applicant: You can request updated documents from the applicant by selecting **Request Documents** at the bottom of the Verify documents screen. This action permanently deletes the flagged document and creates a case task for the applicant to re-upload a new document. The applicant also receives a notification in the applicant portal.
 
 ## How document verification works
 
@@ -46,11 +48,11 @@ From Grants management version 1.41, the document verification capability provid
 
 ## Document verification states
 
-From Grants management version 1.141, documents in the Verify documents activity can have the following states:
+From Grants management version 1.41, documents in the Verify documents activity can have the following states:
 
 |State|Description|
 |-----|-----------|
-|Requires verification|The document has been uploaded by the applicant and is waiting for review by the grant program manager or grant program manager.|
+|Requires verification|The document has been uploaded by the applicant and is waiting for review by the grant program manager or grant program director.|
 |Verified|The grant program manager has confirmed that the document meets the application requirements.|
 |Flagged|The document does not meet the requirements and requires resubmission. Flagged documents remain in the system and retain all metadata.|
 |Pending resubmission|A document resubmission request has been sent to the applicant. The original flagged document has been deleted and the applicant has a case task to upload a replacement.|

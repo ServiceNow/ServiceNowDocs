@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Kubernetes, Kubernetes Visibility, ITOM Visibility, Discovery, Kubernetes, Kubernetes Visibility, ITOM Visibility, Discovery]
-breadcrumb: [ITOM Visibility release notes, IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ITOM Visibility release notes, IT Operations Management release notes, Product release notes]
 ---
 
 # Kubernetes Visibility Agent \(KVA\) release notes
@@ -21,7 +21,7 @@ The ServiceNow® Kubernetes Visibility Agent \(KVA\) provides comprehensive disc
 -   Visualize Kubernetes resource relationships and dependencies through integrated dashboards and dependency views.
 -   Maintain an up-to-date inventory of containerized applications and infrastructure to support service mapping and incident management.
 
-See [ITOM Visibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility-landing-page.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 

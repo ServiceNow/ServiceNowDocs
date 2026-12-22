@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Collaborate using Docs, Use, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage pages and subpages within a Doc in EAP
@@ -26,15 +28,15 @@ Role required: sn\_apw\_advanced.eap\_user
 
 2.  Navigate to your Doc.
 
-<table id="choicetable_wz1_jq3_bcc"><thead><tr><th align="left" id="d156167e81">
+<table id="choicetable_wz1_jq3_bcc"><thead><tr><th align="left" id="d159301e83">
 
 Type
 
-</th><th align="left" id="d156167e84">
+</th><th align="left" id="d159301e86">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d156167e90">
+</th></tr></thead><tbody><tr><td id="d159301e92">
 
 **Team Doc**
 
@@ -44,7 +46,7 @@ Actions
 2.  Select the Docs tab and open your Doc.
 
 
-</td></tr><tr><td id="d156167e108">
+</td></tr><tr><td id="d159301e110">
 
 **Planning item Doc**
 

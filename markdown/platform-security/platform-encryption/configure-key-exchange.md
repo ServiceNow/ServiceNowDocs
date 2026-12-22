@@ -18,28 +18,32 @@ Key Management Framework \(KMF\) generates automatic key exchange requests for s
 
 ## Before you begin
 
-A cryptographic module with a key must be created in both the target and source instances before using Key Exchange.
+A targeted cryptographic module/specification with one or more module keys on the source instance.
 
-Role required: sn\_kmf.cryptographic\_manager
+Role required: sn\_kmf.admin or sn\_kmf.cryptographic\_manager
 
 ## About this task
 
+Ad hoc Key Exchange is the primary use case for configuration. Other types of Key Exchange usually don't need manual configuration.
+
+This procedure shows how to configure ad hoc key exchange.
+
 Key Exchange requests are initiated from the target instance.
 
-Automatic Key Exchange is active by default when cloning an instance, where the property is cloned to the target instance. Along with KMF, configure system properties to manage how keys are handled during an instance clone:
+Key Exchange is a pull model protocol, thus Key Exchange request messages are initiated from the target instance.
+
+Automated Key Exchange is a feature that triggers post clone, where the target clone instance performs a series of key exchanges \(in an automated fashion\) for all cryptographic modules/specifications that are enrolled for Key Exchange. Automated Key Exchange is enabled by default. This feature is governed by the following property:
 
 -   **Turn off automatic key exchange:** Set the **glide\_encryption.auto\_key\_exchange.enabled** property to **false** for recurring clone requests.
 -   **Send auto key exchange requests**: Set this property to **true**.
 
-**Warning:** The base system property is set to **true** by default, meaning that automatic key exchange is activated when cloning an instance. Set this value to **false** if you're using the [Rekey ciphertext with Key Exchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/platform-encryption/rekey-keyexchange.md) or the recurring Key Exchange functionality. See [Recurring Key Exchange walkthrough](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/platform-encryption/key-exchange-walkthrough.md) for additional details.
+**Warning:** The base system property is set to **true** by default, meaning that automatic key exchange is activated when cloning an instance. Set this value to **false** if you're using the recurring Key Exchange functionality. See [Recurring Key Exchange walkthrough](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/platform-encryption/key-exchange-walkthrough.md) for additional details.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Key Management** &gt; **Resource Exchange Requests** &gt; **New**.
 
 2.  On the form, fill in the fields.
-
-    Ad hoc is the most common way to exchange keys. You request keys from a source instance as needed.
 
 <table id="table_inh_bsr_b4b"><thead><tr><th>
 
@@ -85,7 +89,7 @@ Crypto Specifications
 
 </td><td>
 
-The keys from the crypto specification in a crypto module define the keys to clone. Only crypto specifications with Enroll module for resource exchange selected appear in the list. Select this option on the crypto specification in both the source and target instances. For both one-time and recurring clone requests, your instance automatically creates a **Resource Exchange** module access policy. It's not required to configure a policy manually.**Note:** Select the lookup using list icon \(\[Omitted image "IconUI15GlobalTextSearch.png"\] Alt text: Lookup using list icon.\) to browse the available cryptographic specifications.
+The module keys from the cryptographic module/specification define the keys to exchange. Only specifications with Enroll module for resource exchange enabled appear in the configuration list. Select this option on the crypto specification in both the source and target instances. For both one-time and recurring clone requests, your instance automatically creates a **Resource Exchange** module access policy. It's not required to configure a policy manually.**Note:** Select the lookup using list icon \(\[Omitted image "IconUI15GlobalTextSearch.png"\] Alt text: Lookup using list icon.\) to browse the available cryptographic specifications.
 
 </td></tr><tr><td>
 
@@ -112,7 +116,7 @@ Option to enable auto rekeying.
 
     -   **Adhoc**
 
-        Manually approve each pending request in the source instance:
+        Manually approve the pending request in the source instance:
 
         1.  Log in to the source instance and navigate to **All** &gt; **Key Management** &gt; **Resource Exchange Requests**.
         2.  Open a request with a status of **Request Pending**.
@@ -121,7 +125,6 @@ Option to enable auto rekeying.
 
             **Warning:** Select **Update Request**, not the standard **Update** button. Using the standard Update button does not complete the approval.
 
-        5.  Repeat for each remaining **Request Pending** entry.
         **Note:** Not all crypto specifications requested may exist in the source instance. Requests for specifications not found in the source instance do not require approval.
 
     \[Omitted image "request-record.png"\] Alt text: Request Approved appears in the Status field on the Request record.

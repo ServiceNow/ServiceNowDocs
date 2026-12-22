@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # ServiceNow Otto for Threat Intelligence Security Center \(TISC\)
@@ -34,7 +36,7 @@ For more information, see [ServiceNow product tiers](https://raw.githubuserconte
 
 </td><td>
 
-[Configure \[Omitted image "bus-sdlc.svg"\] Alt text: Configure the skills for ServiceNow Otto for Threat Intelligence Security Center \(TISC\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/configuring-now-assist-tisc.md)
+[Configure \[Omitted image "bus-sdlc.svg"\] Alt text: Configure the skills for ServiceNow Otto for Threat Intelligence Security Center \(TISC\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/threat-intelligence-security-center/configuring-now-assist-tisc.md)
 
 </td><td>
 

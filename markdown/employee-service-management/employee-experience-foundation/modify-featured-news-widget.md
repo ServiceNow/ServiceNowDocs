@@ -30,7 +30,7 @@ Learn more about the news widgets: [News articles](https://raw.githubusercontent
 
 2.  Select **News Center**.
 
-3.  Press and hold the control key, right-select the Featured News widget, and then select **Instance Options**.
+3.  Press and hold the control key, and right-click the Featured News widget, and then select **Instance Options**.
 
 4.  Configure the widget:
 

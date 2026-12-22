@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Adjuster tasks, Use, Personal Lines Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Adjuster tasks, Manage personal lines claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on personal claim adjuster tasks
@@ -30,15 +32,15 @@ Update and close the adjuster tasks of the claim case.
 
 2.  Open the task one of the following ways.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d120950e83">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d124223e85">
 
 Option
 
-</th><th align="left" id="d120950e86">
+</th><th align="left" id="d124223e88">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d120950e92">
+</th></tr></thead><tbody><tr><td id="d124223e94">
 
 **From the landing page**
 
@@ -46,7 +48,7 @@ Steps
 
 Select a task from the All open claims list.
 
-</td></tr><tr><td id="d120950e101">
+</td></tr><tr><td id="d124223e103">
 
 **From the Personal auto claim adjuster tasks list**
 
@@ -62,15 +64,15 @@ Select a task from the All open claims list.
 
 4.  Work on the adjuster task by completing various actions from the claim workspace.
 
-<table id="claim-workspace-actions-table"><thead><tr><th align="left" id="d120950e152">
+<table id="claim-workspace-actions-table"><thead><tr><th align="left" id="d124223e154">
 
 Claim task
 
-</th><th align="left" id="d120950e155">
+</th><th align="left" id="d124223e157">
 
 Claim workspace actions
 
-</th></tr></thead><tbody><tr><td id="d120950e164">
+</th></tr></thead><tbody><tr><td id="d124223e166">
 
 **To add a document verification task**
 
@@ -81,7 +83,7 @@ Claim workspace actions
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d120950e194">
+</td></tr><tr><td id="d124223e196">
 
 **To verify a document**
 
@@ -89,7 +91,7 @@ Claim workspace actions
 
 Select **Verify** to verify the document or **Reject** to reject the submitted document for verification.
 
-</td></tr><tr><td id="d120950e209">
+</td></tr><tr><td id="d124223e211">
 
 **To add claim coverage**
 
@@ -102,7 +104,7 @@ Select **Verify** to verify the document or **Reject** to reject the submitted d
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d120950e245">
+</td></tr><tr><td id="d124223e247">
 
 **To add a reserve or payment**
 
@@ -115,7 +117,7 @@ Select **Verify** to verify the document or **Reject** to reject the submitted d
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d120950e279">
+</td></tr><tr><td id="d124223e281">
 
 **To add an ad-hoc claim task**
 
@@ -126,7 +128,7 @@ Select **Verify** to verify the document or **Reject** to reject the submitted d
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d120950e306">
+</td></tr><tr><td id="d124223e308">
 
 **To submit a reserve or payment amount for approval**
 
@@ -136,7 +138,7 @@ Select **Approve** to approve or **Reject** to reject the reserve or payment amo
 2.  Select **Submit**.
 
 
-</td></tr><tr><td id="d120950e335">
+</td></tr><tr><td id="d124223e337">
 
 **To refer a claim for fraud evaluation**
 
@@ -144,7 +146,7 @@ Select **Approve** to approve or **Reject** to reject the reserve or payment amo
 
 Select **Send to SIU**.
 
-</td></tr><tr><td id="d120950e347">
+</td></tr><tr><td id="d124223e349">
 
 **To submit a claim settlement decision**
 

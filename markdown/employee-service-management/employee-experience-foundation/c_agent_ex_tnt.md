@@ -18,8 +18,6 @@ Allow the agents to work and manage the major incidents from Major Incident Mana
 
 -   **[Integrate Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)**  
 Set up the Notify connector for Microsoft Teams using the pre-published app. You can use the Microsoft Azure apps instead of creating a separate Microsoft Azure app for the integration.
--   **[Integrate Meeting Extensions pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/setup-meeting-extensibility-multi-tenant.md)**  
-Configure the Meeting Extensions for Microsoft Teams using the pre-published app.
 
 **Parent Topic:**[Setup for integrating pre-published apps with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/setup-multi-tenant.md)
 

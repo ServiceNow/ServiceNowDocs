@@ -1,96 +1,90 @@
 ---
 title: Install Partner Relationship Management
-description: Install the Partner Relationship Management plugin \(com.snc.partner\_relationship\_management\), along with the demo data and installations that are related to ServiceNow Store applications and plugins.
+description: Install Partner Relationship Management \(sn\_prm\) to enable enterprises and channel partners to manage the complete partner sales life cycle, from deal registration through order fulfillment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/install-partner-relationship-management.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 2
-breadcrumb: [Configure Partner Relationship Management, Configure, Sales Customer Relationship Management]
+last_updated: "2026-12-22"
+reading_time_minutes: 3
+breadcrumb: [Partner Relationship Management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Partner Relationship Management
 
-Install the Partner Relationship Management plugin \(com.snc.partner\_relationship\_management\), along with the demo data and installations that are related to ServiceNow Store applications and plugins.
+Install Partner Relationship Management \(sn\_prm\) to enable enterprises and channel partners to manage the complete partner sales life cycle, from deal registration through order fulfillment.
 
 ## Before you begin
 
 -   Ensure that the application and all of its associated ServiceNow Store applications have valid ServiceNow entitlements. For more information, see [Get entitlement for a ServiceNow product or application](https://store.servicenow.com/$appstore.do#!/store/help?article=KB0030186).
-
-Depending on your entitlements, you must install demo data after installation. Demo data comprises the sample records that describe application features for the common use cases.
+-   Business Location \(sn\_bus\_loc\) and its dependent applications must be available for installation. They are installed with Partner Relationship Management \(sn\_prm\).
+-   The Partner Relationship Management listing in the ServiceNow Store has been reviewed for information on dependencies and release compatibility.
 
 Role required: admin
 
 ## About this task
 
-The following items are installed with Partner Relationship Management:
+Install Partner Relationship Management \(sn\_prm\) using the Application Manager. The sales applications are optional. Install them only if you need sales functionality for your partners.
+
+**Note:** Installing Partner Relationship Management also installs Business Location \(sn\_bus\_loc\). Dependent plugins and applications are listed in the Review Installation Details dialog box. Any dependencies that require installation must be installed before proceeding.
+
+-   Quote Management for Channel Partners \(sn\_prm\_qm\)
+-   Order Management for Channel Partners \(sn\_prm\_orm\)
+-   Opportunity Management for Channel Partners \(sn\_prm\_opptym\)
+
+The following items are installed with the Partner Relationship Management plugin \(sn\_prm\):
 
 -   Plugins
 -   Store applications
 -   Roles
 -   Tables
 
-For more information on viewing components that are installed with an application, see [Find components installed with an application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/find-components.md).
+For more information, see [Roles and components installed with Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/roles-and-components-of-partner-relationship-management.md).
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **All Available Applications** &gt; **All**.
 
-2.  Find the Partner Relationship Management application \(com.snc.partner\_relationship\_management\) using the filter criteria and search bar.
+2.  Find Partner Relationship Management \(sn\_prm\) using the filter criteria and search bar.
 
-3.  In the Application installation dialog box, review the application dependencies.
+    You can search by application name or ID. If you cannot find the application, request it from the ServiceNow Store.
 
-    Dependent plugins and applications appear if they're installed, or are currently installed, or must be installed. If any plugins or applications require installation, you must install them before you can install Partner Relationship Management.
+    A list of available versions appears.
 
-4.  If you want to install demo data, do one of the following depending on your entitlements.
+3.  Select a version from the list, then select **Install**.
 
-<table id="choicetable_t11_3lj_21c"><thead><tr><th align="left" id="d187238e147">
+4.  In the **Review Installation Details** dialog box, review the dependent plugins and applications.
 
-Demo data install task
+    If any dependencies require installation, install them before installing the application. If prompted, follow the links to the ServiceNow Store to get any additional entitlements for dependencies.
 
-</th><th align="left" id="d187238e150">
+5.  If demo data is available and you want to install it, select the **Load demo data** check box, then select **Install**.
 
-Description
+    Demo data are sample records that describe application features for common use cases. Load demo data when you first install the application on a development or test instance.
 
-</th></tr></thead><tbody><tr><td id="d187238e156">
+    **Warning:** If you don't load the demo data during installation, it's unavailable to load later. If the **Load Demo Data** option isn't available but you want demo data, load it after installing Partner Relationship Management.
 
-**If demo data is available and you want to install it**
+6.  Select **Install**.
 
-</td><td>
-
-1.  Select the **Partner Relationship Management** application. If the application is installed, it appears in the **Installed** tab.
-2.  Select the **Load Demo Data** option in **Quick Actions**.
-
-You get a prompt to confirm whether you want to continue with the loading of demo data.
-
-3.  Select **OK**.
- **Important:** If you don't load the demo data during installation, it's unavailable to load later.
-
-</td></tr><tr><td id="d187238e203">
-
-**If the Load Demo Data option isn't available but you want demo data**
-
-</td><td>
-
-Load the demo data after installing Partner Relationship Management.1.  Install Partner Relationship Management \(com.snc.partner\_relationship\_management\).
-2.  Navigate to **All** and in the Filter, type `v_plugin.list`.
-3.  In the **System Plugin** list, search for Partner Relationship Management plugin.
-4.  In the System **Plugin Partner Relationship Management data model** window, under Related Links, select **Install Demo Data Only**.
+7.  If you need sales functionality, repeat steps 2–6 for each optional application: Quote Management \(sn\_prm\_qm\), Order Management \(sn\_prm\_orm\), or Opportunity Management for Channel Partners \(sn\_prm\_opptym\).
 
 
-</td></tr></tbody>
-</table>
-## Result
+## What to do next
 
-You have successfully installed the Partner Relationship Management application.
+After installing Partner Relationship Management, complete the following configuration tasks:
 
-**Parent Topic:**[Configure Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-partner-relationship-management.md)
+-   To set up partner programs, segments, and role-based access, see [Configuring Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-prm.md).
+-   To set up the deal registration workflow, approval rules, and conflict-resolution logic, see [Exploring Deal Registration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-deal-registration.md).
+
+**Parent Topic:**[Configuring Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-prm.md)
 
 **Related topics**  
 
 
-[Roles and components of Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/roles-and-components-of-partner-relationship-management.md)
+[Roles and components installed with Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/roles-and-components-of-partner-relationship-management.md)
 
 [Data model for Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/data-model-for-partner-relationship-management.md)
+
+[Use Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-prm.md)
 

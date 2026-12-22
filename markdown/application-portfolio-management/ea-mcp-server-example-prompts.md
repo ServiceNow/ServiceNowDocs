@@ -9,6 +9,8 @@ last_updated: "2026-10-12"
 reading_time_minutes: 3
 keywords: [EA MCP server, example prompts]
 breadcrumb: [Reference, MCP for Enterprise Architecture, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Example prompts for MCP for Enterprise Architecture

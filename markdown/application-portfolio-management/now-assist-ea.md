@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ServiceNow Otto for Enterprise Architecture \(EA\)
@@ -79,8 +81,6 @@ For more information, see the [ServiceNow AI documentation](https://raw.githubus
 With the ServiceNow Otto for EA features, you can use generative AI skills to summarize and refine content, generate and compare diagrams, gather insights into business applications, and query your enterprise architecture portfolio using natural language in the Enterprise Architecture Workspace.
 -   **[Using ServiceNow Otto for Enterprise Architecture \(EA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/using-now-assist-for-ea.md)**  
 With the ServiceNow Otto for Enterprise Architecture \(EA\) application, you can use generative AI skills to summarize and refine content, generate and compare diagrams, and gather insights into business applications. You can also query your enterprise architecture portfolio using natural language in the Enterprise Architecture Workspace.
--   **[ServiceNow Otto for Enterprise Architecture reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/now-assist-ea-reference.md)**  
-Reference information to provide additional information about tables, roles, and properties installed with ServiceNow Otto for Enterprise Architecture \(EA\).
 
 **Parent Topic:**[Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/application-portfolio-management-landing-page.md)
 

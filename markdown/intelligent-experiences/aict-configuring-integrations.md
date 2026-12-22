@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, integrations, connectors, traces, multi-instance, security]
 breadcrumb: [Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configuring integrations
@@ -31,7 +33,7 @@ Trace connections are the recommended route for collecting observability data fr
 
 Multi-instance setup lets a production \(manager\) instance control, manage, and communicate with multiple sub-prod \(managed\) instances for Control Tower. When multi-instance management is configured, the production instance synchronizes AI asset data, governance rules, and configuration preferences across connected sub-prod instances so that governance stays consistent across your ServiceNow environment.
 
-**Note:** Verify that both the prod and sub-prod instances are running the same Control Tower core version \(6.2.4\), which is the minimum supported version.
+**Note:** Verify that both the prod and sub-prod instances are running the same Super Intelligence Control Tower Core version \(6.2.4\), which is the minimum supported version.
 
 If there’s any upgrade to version 6.2.4 in a sub-prod, then it’s advisable to upgrade the prod instance to 6.2.4 to confirm Multi-instance functions correctly.
 
@@ -70,14 +72,14 @@ Supported connectors include:
 
 The supported identity provider is Okta.
 
-To set up a new connector, select an identity provider or platform from the Available connectors view and follow the guided setup wizard. Each connector has provider-specific prerequisites, which are linked from the first step of the wizard. For more information, see [Configure AI agent containment using kill switch protocol manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-ai-agent-containment.md).
+To set up a new connector, select an identity provider or platform from the Available connectors view and follow the guided setup wizard. Each connector has provider-specific prerequisites, which are linked from the first step of the wizard. For more information, see [Configure manual AI agent containment using kill switch protocol](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-ai-agent-containment.md).
 
 -   **[Configuring connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring-connectors.md)**  
 Discover AI assets running on external platforms and hyperscaler environments to populate your AI asset inventory, apply consistent governance, and report on usage in Super Intelligence Control Tower.
 -   **[Configuring trace connections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring-trace-connections.md)**  
 Collect trace data from AI agents running on supported cloud platforms and monitoring services to generate evaluation metrics, populate AI inventory, and support security monitoring in Super Intelligence Control Tower.
 -   **[Multi-instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-multi-instance.md)**  
-The Multi-instance Framework enables a prod \(manager\) instance to manage multiple sub-prod \(managed\) instances and facilitate communication for Control Tower.
+The Multi-instance Framework enables a prod \(manager\) instance to manage multiple sub-prod \(managed\) instances and facilitate communication for Super Intelligence Control Tower.
 -   **[Configuring security connections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring-security-connections.md)**  
 Connect Super Intelligence Control Tower to the platforms where your AI agents run and to your identity provider so that policies and AI agent containment using kill switch protocol can act on agents wherever they're hosted.
 

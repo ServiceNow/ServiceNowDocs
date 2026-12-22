@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setting up data privacy consent settings for Contact Tracing, Setting up Contact Tracing, Contact Tracing, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Generate location-based privacy configurations for Contact Tracing
@@ -38,15 +40,15 @@ You can generate a location-based, default privacy configuration for each countr
 
 4.  Configure the privacy consent text if necessary.
 
-<table id="choicetable_w2c_2lg_gmb"><thead><tr><th align="left" id="d417191e103">
+<table id="choicetable_w2c_2lg_gmb"><thead><tr><th align="left" id="d425166e105">
 
 Privacy consent status
 
-</th><th align="left" id="d417191e106">
+</th><th align="left" id="d425166e108">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d417191e112">
+</th></tr></thead><tbody><tr><td id="d425166e114">
 
 **Consent is not required for the location**
 
@@ -54,7 +56,7 @@ Action
 
 Clear the **Needs privacy consent** check box.
 
-</td></tr><tr><td id="d417191e124">
+</td></tr><tr><td id="d425166e126">
 
 **Consent is required for the location**
 

@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Activate Badge Reader Integration, Badge Reader Integration for Walk-up Experience, Configure, Walk-up Experience, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Installed with Badge Reader Integration

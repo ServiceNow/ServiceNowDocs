@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Problem Management in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Problem Management in Service Operations Workspace reference
@@ -17,9 +19,9 @@ breadcrumb: [Problem Management in Service Operations Workspace, Managing IT ser
 Find additional information about Problem Management in Service Operations Workspace.
 
 -   **[Problem form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/problem-form-sow.md)**  
-Description of the field values for the problem form in Service Operations Workspace.
+The problem form in Service Operations Workspace contains fields for describing, categorizing, prioritizing, and assigning a problem.
 -   **[Problem task form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/problem-task-form-sow.md)**  
-Description of the field values for the problem task form in Service Operations Workspace.
+The problem task form in Service Operations Workspace contains fields for describing, assigning, and tracking a problem task.
 
 **Parent Topic:**[Problem Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/problem-sow.md)
 

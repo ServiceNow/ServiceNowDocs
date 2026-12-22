@@ -7,9 +7,13 @@ release: brazil
 product: AI Search
 classification: ai-search
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 4
 breadcrumb: [Configure, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Search application configurations
@@ -25,6 +29,8 @@ AI Search includes search application configurations for use in the following Se
 -   [Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-center-landing-page.md)
 -   [Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent-landing-page.md)
 -   [Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_ServicePortal.md)
+
+In a portal that uses the dynamic window enhanced chat experience, the search application configuration for the chat assistant replaces the one mapped to the portal in the Portal \[sp\_portal\] table. To keep portal search and chat assistant configurations separate, see [Separating portal search and chat assistant search application configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/portal-search-separate-config-ais.md).
 
 You can modify existing search application configurations, or create and configure your own search application configurations with AI Search specified as the search engine.
 
@@ -50,8 +56,10 @@ Use scripted post-processors to modify search result records for display in a se
 A search result sort option enables users to display search results in an order determined by their field values. Applying a search result sort option overrides the default AI Search relevancy-based result order. You can define custom search result sort options for your AI Search applications.
 -   **[Grouping attachment search results with their parent search results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/grouping-attachment-srch-results-ais.md)**  
 Search application administrators can control whether attachment search results appear grouped with their parent search results or whether they display on their own. By default, AI Search displays attachments grouped with their parent search results.
--   **[Display search result links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/display-search-result-links-standard-html-anchors.md)**  
-Increase search flexibility by configuring AI Search to display search result links as standard HTML anchors. You can open these search result links in new browser tabs using your browser's right-click or long-press functionality.
+-   **[Specify which browser tab to open a search application's search result links in](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/specify-link-browser-tab-search-application.md)**  
+Configure your search application's search result links to open in the existing browser tab where its search results appear, instead of opening in a new browser tab. This setting overrides the global setting that controls where search result links open, but can be overridden for individual Search Result EVAM cards.
+-   **[Separating portal search and chat assistant search application configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/portal-search-separate-config-ais.md)**  
+By default, the search application configuration specified for a chat assistant overrides the search application configurations for portal apps that use the dynamic window enhanced chat experience and that are configured as display experiences for that assistant. You can configure portal search and the chat assistant to use separate search application configurations.
 
 **Parent Topic:**[Configuring AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/configuring-ais.md)
 

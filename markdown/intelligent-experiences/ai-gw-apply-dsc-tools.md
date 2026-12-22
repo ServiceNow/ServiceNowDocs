@@ -1,6 +1,6 @@
 ---
 title: Apply the Data Sensitivity Check to a server's tools
-description: Choose which of an MCP server's tools the Data Sensitivity Check inspects.
+description: In Super Intelligence Control Tower, choose which of an MCP server's tools the Data Sensitivity Check inspects.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-apply-dsc-tools.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [Data Sensitivity Check, MCP tools]
 breadcrumb: [Govern tools and data, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Apply the Data Sensitivity Check to a server's tools
 
-Choose which of an MCP server's tools the Data Sensitivity Check inspects.
+In Super Intelligence Control Tower, choose which of an MCP server's tools the Data Sensitivity Check inspects.
 
 ## Before you begin
 

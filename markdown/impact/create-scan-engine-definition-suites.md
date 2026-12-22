@@ -1,5 +1,5 @@
 ---
-title: Customize Scan Engine definition suites
+title: Scan Engine definition suites
 description: Follow these steps to create or modify Scan Engine definition suites.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/create-scan-engine-definition-suites.html
@@ -7,16 +7,17 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Customize Scan Engine definitions, Scan Engine properties, Activate Scan Engine and review settings, Configuring Impact, Impact]
+keywords: [Scan Engine suite scan]
+breadcrumb: [Customize Scan Engine definitions, Scan Engine properties, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
-# Customize Scan Engine definition suites
+# Scan Engine definition suites
 
 Follow these steps to create or modify Scan Engine definition suites.
 
 ## About this task
 
-Definition suites are useful as they allow scanning of the entire instance or all definitions. Admins can focus on a suite that represents a logical category and improve efficiency and precision in code quality checks.
+Definition suites are useful as they can scan the entire instance or all definitions. Admins can focus on a suite that represents a logical category and improve efficiency and precision in code quality checks.
 
 By default, the following suites are available:
 

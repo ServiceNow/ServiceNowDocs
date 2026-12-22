@@ -1,5 +1,5 @@
 ---
-title: Copy Automated quality assurance skill
+title: Copy the automated quality assurance skill
 description: Copy the Automated quality assurance skill to experiment with settings and configure it for your business needs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/now-assist-for-csm/copy-quality-assurance-management-skill.html
@@ -8,18 +8,20 @@ product: Now Assist for CSM
 classification: now-assist-for-csm
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [Generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
-breadcrumb: [Automated quality assurance, Activate ServiceNow Otto Skills, Configure, ServiceNow Otto for CSM, Customer Service Management]
+breadcrumb: [Activate the automated quality assurance skill, Use Automated Quality Assurance for CSM, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Copy Automated quality assurance skill
+# Copy the automated quality assurance skill
 
 Copy the Automated quality assurance skill to experiment with settings and configure it for your business needs.
 
 ## Before you begin
 
-Role required: Admin
+Role required: admin, now assist admin
 
 ## About this task
 
@@ -39,9 +41,11 @@ The skills that come with the AI applications have default configurations that a
 
 4.  Select **Make a copy**.
 
+    You can edit the name and description of the copy of the skill.
+
     **Note:**
 
-    -   For skill copy, admin can edit the name and description. Once the skill is copied, by default you see \(Copy\) as a suffix. Only one version of a skill can be active at a time. If you create and activate a copy of the skill, any previously activated version of the skill is deactivated.
+    -   For a skill copy, admin can edit the name and description. After the skill is copied, by default you see \(Copy\) as a suffix. Only one version of a skill can be active at a time. If you create and activate a copy of the skill, any previously activated version of the skill is deactivated.
     -   [Cloning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/now-assist-for-csm/clone-the-now-assist-for-csm-skills.md) can also be done from AI Skill Kit.
 
 ## Result
@@ -50,5 +54,5 @@ A copy of the Automated quality assurance skill is generated, and you're taken t
 
 ## What to do next
 
-Continue the steps in the guided setup to activate the skill. For more information, see [Activate Automated quality assurance skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/now-assist-for-csm/quality-assurance-management.md).
+Continue the steps in the guided setup to activate the skill. For more information, see [Activate Automated quality assurance skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown).
 

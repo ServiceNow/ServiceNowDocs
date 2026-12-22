@@ -7,8 +7,8 @@ release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-11-23"
+reading_time_minutes: 2
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
@@ -16,11 +16,14 @@ breadcrumb: [Access control, Hardening settings, Platform Security]
 
 Use the **glide.security.strict.updates** property to enable double-checking of security on inbound transactions during form submission. When you set this property to **true**, it adds an extra layer of table validation before a form renders in the browser.
 
-The **glide.security.strict.updates** system property provides an extra layer of security on form submission / field updates by ensuring only users with the proper permissions are allowed to update a form. If **glide.security.strict.updates** is not set to the recommended value of **true**, then updates are not strict meaning they are able to modify fields visible to them regardless of whether they have the appropriate permissions.
+The **glide.security.strict.updates** system property provides an extra layer of security on form submission/field updates by ensuring only users with the proper permissions are allowed to update a form. If **glide.security.strict.updates** is not set to the recommended value of **true**, then updates aren't strict meaning they can modify fields visible to them regardless of whether they have the appropriate permissions.
 
-Ensure that the property **glide.security.strict.updates** exists in the System Properties \[sys\_properties\] table and is set to "true".
+To configure this property:
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+1.  Navigate to `/sys_properties_list.do` on the instance.
+2.  Confirm that the **glide.security.strict.updates** property exists in the sys\_properties table and is set to `true`.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -104,7 +107,9 @@ Functional impact
 
 </td><td>
 
-None
+When set to `true`, the platform checks access control rules for every column included in a form submission before applying any of the changes to the record. If the current user lacks write permission on any single column in that submission, the entire update is rejected, including columns the user was otherwise permitted to change.
+
+ Confirm that workflows, UI actions, and client scripts that update multiple fields in one submission don't depend on the permitted columns being saved when an unpermitted column is present in the same submission, since that partial-success behavior no longer occurs when this property is set to `true`.
 
 </td></tr><tr><td>
 

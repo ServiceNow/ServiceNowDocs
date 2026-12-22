@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create or update a processing activity
@@ -31,15 +33,15 @@ You can create a processing activity in two ways:
 
 1.  Navigate to one of the following.
 
-<table id="choicetable_kjs_yc1_sqb"><thead><tr><th align="left" id="d423616e83">
+<table id="choicetable_kjs_yc1_sqb"><thead><tr><th align="left" id="d428488e85">
 
 Action
 
-</th><th align="left" id="d423616e86">
+</th><th align="left" id="d428488e88">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d423616e92">
+</th></tr></thead><tbody><tr><td id="d428488e94">
 
 **To create a new processing activity**
 
@@ -49,7 +51,7 @@ Procedure
 2.  Click **New**.
 
 
-</td></tr><tr><td id="d423616e128">
+</td></tr><tr><td id="d428488e130">
 
 **To update a processing activity**
 

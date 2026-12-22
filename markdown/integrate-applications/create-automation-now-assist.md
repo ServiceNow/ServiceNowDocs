@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Now Assist, generative AI]
 breadcrumb: [Build, RPA Desktop Design Studio, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an automation with AI
@@ -67,15 +69,15 @@ To create an automation project manually, see [Create an automation project manu
 
     \[Omitted image "text-bot-preview-options.png"\] Alt text: Build with AI window displays options to regenerate a preview, clear the workflow, stop creating an automation, or select next if you like the automation preview.
 
-<table id="choicetable_tkm_2nn_4dc"><thead><tr><th align="left" id="d208733e322">
+<table id="choicetable_tkm_2nn_4dc"><thead><tr><th align="left" id="d208310e324">
 
 Option
 
-</th><th align="left" id="d208733e325">
+</th><th align="left" id="d208310e327">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d208733e331">
+</th></tr></thead><tbody><tr><td id="d208310e333">
 
 **Regenerate preview**
 
@@ -83,7 +85,7 @@ Procedure
 
 If the generated automation preview doesn’t meet your needs, you can update the AI instructions, and select **Regenerate preview**.Each time you build or rebuild an automation, the operation counts as an assist tracked by your AI subscription. To track your AI usage, see [Monitoring Now Assist usage in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/monitoring-now-assist-usage.md).
 
-</td></tr><tr><td id="d208733e349">
+</td></tr><tr><td id="d208310e351">
 
 **Clear**
 
@@ -91,7 +93,7 @@ If the generated automation preview doesn’t meet your needs, you can update th
 
 If you want to clear the workflow that was created by AI and the AI instruction, select **Clear** and then select **Yes** in the Confirm clear automation window.
 
-</td></tr><tr><td id="d208733e364">
+</td></tr><tr><td id="d208310e366">
 
 **Cancel**
 
@@ -99,7 +101,7 @@ If you want to clear the workflow that was created by AI and the AI instruction,
 
 If you want to stop creating an automation and return to the RPA Desktop Design Studio home page, select **Cancel**. In the Confirm cancel window, select **Yes** to return to the previous screen.The generated automation workflows, if any, aren’t saved.
 
-</td></tr><tr><td id="d208733e384">
+</td></tr><tr><td id="d208310e386">
 
 **Next**
 

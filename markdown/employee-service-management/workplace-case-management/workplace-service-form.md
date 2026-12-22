@@ -7,9 +7,11 @@ release: brazil
 product: Workplace Case Management
 classification: workplace-case-management
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-29"
 reading_time_minutes: 4
 breadcrumb: [Reference, Workplace Case Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Workplace Service form
@@ -144,7 +146,7 @@ Record producers
 
 </td><td>
 
-Record producer through which users can request the workplace service. You can select one or more record producers for a workplace service. The record producer must be created in the Workplace Case Management application.
+Record producer through which users can request the workplace service. You can select one or more record producers for a workplace service. The record producer must be created in the Workplace Case Management application. For more information, see [Configure a Record producer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-case-management/wsd-create-record-producer.md) and [Configuring a record producer for request edit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-case-management/config-case-edit-rp.md).
 
 </td></tr><tr><td>
 

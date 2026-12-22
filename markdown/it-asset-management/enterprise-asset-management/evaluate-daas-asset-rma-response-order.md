@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Completing an RMA response order, Managing RMA response orders for defective DaaS assets, Enterprise Asset Management for Providers, Industry-specific EAM solutions, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Complete the Evaluate RMA asset task for a defective Device as a Service DaaS asset
@@ -31,15 +33,15 @@ Role required: sn\_eam\_provider.provider\_asset\_technician
 
 2.  Open the Asset tasks list.
 
-<table id="choicetable_lxc_pcp_bhc"><thead><tr><th align="left" id="d376877e114">
+<table id="choicetable_lxc_pcp_bhc"><thead><tr><th align="left" id="d386105e116">
 
 Navigation option
 
-</th><th align="left" id="d376877e117">
+</th><th align="left" id="d386105e119">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d376877e123">
+</th></tr></thead><tbody><tr><td id="d386105e125">
 
 **Provider RMA response order**
 
@@ -55,7 +57,7 @@ Procedure
 5.  On the RMA response order line record, select the **Asset tasks** tab.
 
 
-</td></tr><tr><td id="d376877e167">
+</td></tr><tr><td id="d386105e169">
 
 **Provider RMA response order line**
 
@@ -69,7 +71,7 @@ Procedure
 3.  On the RMA response order line record, select the **Asset tasks** tab.
 
 
-</td></tr><tr><td id="d376877e202">
+</td></tr><tr><td id="d386105e204">
 
 **Provider asset tasks**
 

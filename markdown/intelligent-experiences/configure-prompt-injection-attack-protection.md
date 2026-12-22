@@ -9,6 +9,8 @@ last_updated: "2026-11-16"
 reading_time_minutes: 2
 keywords: [Now Assist, prompt injection attack prevention, Generative AI, GenAI, Guardian, Admin, Detection impact]
 breadcrumb: [AI Guardian, AI Admin Hub Settings, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure prompt injection attack protection

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-16"
 reading_time_minutes: 3
 breadcrumb: [Nested Playbooks, Playbooks patterns, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a nestable child playbook
@@ -56,11 +58,11 @@ To define a launch playbook permission for the child playbook:
 
 5.  Select the stage to define the stage details and runtime permissions in the properties panel.
 
-    For more information, see [Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
+    For more information, see [Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
 
 6.  Select the **Start** node, and then on the **Inputs &amp;Outputs** tab, add the inputs that the parent playbook passes to the child and the outputs that the child returns to the parent.
 
-    For more information about playbook inputs, see [Create a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-process-definition.md).
+    For more information about playbook inputs, see [Create a playbook manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-process-definition.md).
 
     1.  Select **Add input** or **Add output**.
 
@@ -86,7 +88,7 @@ To define a launch playbook permission for the child playbook:
 
 10. Select **Save and close**.
 
-    For more information about creating a playbook, see [Create a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-process-definition.md).
+    For more information about creating a playbook, see [Create a playbook manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-process-definition.md).
 
 
 ## What to do next

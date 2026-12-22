@@ -8,6 +8,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Implementing Unified Security Exposure Management
@@ -47,7 +51,7 @@ Once you install USEM, you must configure rules, email notifications, dashboards
 
     Customize the Findings view page by selecting the columns and widgets you want to display, and manage their activation status and conditions.
 
-5.  [Configure Exception Management for Security Exposure Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-configure-exp-mngmt-vr.md)
+5.  [Configure Exception Management for Unified Security Exposure Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-configure-exp-mngmt-vr.md)
 
     Manage requests for exceptions and review, approve, or reject exceptions for findings or remediation tasks.
 

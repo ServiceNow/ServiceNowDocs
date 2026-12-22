@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure matrix validation rules, Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a custom validation definition
@@ -20,21 +22,23 @@ Role required: admin
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Context Rule Management** &gt; **Validation Definitions**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select **New**.
+3.  Navigate to **Context Rule Management** &gt; **Validation Definitions**.
 
-4.  In the **Script** field, enter the custom script that defines the error check, warning messages, and error messages for the validation.
+4.  Select **New**.
 
-5.  If the decision condition won’t be active by default, select **Inactivate decision condition**.
+5.  In the **Script** field, enter the custom script that defines the error check, warning messages, and error messages for the validation.
 
-6.  Enter the **Name** of the validation definition.
+6.  If the decision condition won’t be active by default, select **Inactivate decision condition**.
 
-7.  Select **Save**.
+7.  Enter the **Name** of the validation definition.
 
-8.  Associate the custom definition to a rule matrix.
+8.  Select **Save**.
+
+9.  Associate the custom definition to a rule matrix.
 
     1.  Navigate to **Context Rule Management** &gt; **Matrix Validations**.
 
@@ -42,6 +46,6 @@ Role required: admin
 
     3.  In the **Matrix type** field, select the rule matrix to which this custom validation definition applies.
 
-9.  Select **Save**.
+10. Select **Save**.
 
 

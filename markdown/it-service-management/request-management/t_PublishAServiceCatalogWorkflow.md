@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service catalog workflows, Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Publish a catalog workflow
@@ -26,9 +28,9 @@ After adding activities to your workflow, publish it to make it available for us
 
 ## Procedure
 
-1.  Open the workflow actions menu on the left beside the workflow name.
+1.  Open the workflow actions menu beside the workflow name.
 
-2.  Click **Publish** to publish the workflow.
+2.  Select **Publish** to publish the workflow.
 
     \[Omitted image "image.ServiceCatalogWorkflowFormFullExample"\] Alt text: Screenshot for workflow
 

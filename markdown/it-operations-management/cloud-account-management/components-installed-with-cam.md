@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Components installed with Cloud Account Management
@@ -37,7 +39,7 @@ Requester\[sn\_itom\_cam.cw\_requester\]
 </td><td>
 
 Team lead or representative of the application.-   Initiates cloud account creation requests.
--   Create requests for suspension or reactivation of their own accounts.
+-   Create requests for suspension or reactivation of their respective cloud accounts.
 
 </td><td>
 

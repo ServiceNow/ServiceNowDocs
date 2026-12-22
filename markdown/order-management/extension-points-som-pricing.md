@@ -1,16 +1,18 @@
 ---
-title: Use extension points in Pricing Management
+title: Extension points in Pricing Management
 description: Use extension points to call custom scripts from external sources that control pricing logic used in the Pricing Management feature of the Sales Customer Relationship Management \(Sales CRM\) applications.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/extension-points-som-pricing.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-05"
-reading_time_minutes: 3
+last_updated: "2026-11-25"
+reading_time_minutes: 4
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Use extension points in Pricing Management
+# Extension points in Pricing Management
 
 Use extension points to call custom scripts from external sources that control pricing logic used in the Pricing Management feature of the Sales Customer Relationship Management \(Sales CRM\) applications.
 
@@ -142,7 +144,7 @@ sn\_csm\_pricing.PricingAdjustmentsExtensionPoint
 
 </td><td>
 
-Customize the logic that determines price adjustments for a product offering. Enables administrators to extend the pricing engine logic by not relying on the Standard and Component Configuration Rule matrix to fetch the adjustment values. This extension point is available only when the Product and Pricing Rules \(sn\_csm\_price\_mtrx\) application is installed.
+Customize the logic that determines price adjustments for a product offering, such as adjustments that you can't support with a pricing matrix or that come from another system. Use this extension point in addition to, or instead of, the Standard Price Adjustment Matrix and the Configuration Component Price Adjustment Matrix. No default implementation is provided. The pricing engine runs your implementation only from a pricing plan step that uses the Apply Custom Adjustments action. The default pricing plan includes a Custom adjustments step \(sequence 70\) that runs after the matrix adjustment steps. To add the step to a custom pricing plan, see [Add or change a pricing plan step](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/add-pricing-step.md). The pricing engine rounds the result according to your currency settings, so your implementation can return raw values. This extension point is available only when the Product and Pricing Rules \(sn\_csm\_price\_mtrx\) application is installed.
 
 </td></tr><tr><td>
 

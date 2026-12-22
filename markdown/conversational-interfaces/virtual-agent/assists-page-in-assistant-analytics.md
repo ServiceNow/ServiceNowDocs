@@ -10,32 +10,35 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Analyze and optimize, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Assists page in Assistant analytics
 
 View usage of assists across assistants and optimize their consumption for improved outcomes.
 
-The Assists dashboard page aggregates metrics related to conversational assists, including total assists consumed, usage breakdown by assistant, usage trends, and features which used the most number of assists.
+The Assists dashboard page aggregates metrics related to conversational assists, including total assists consumed, usage breakdown by assistant, usage trends, and features with the highest assist consumption.
 
 \[Omitted image "NAinVA-assistant-designer-analytics-assists.png"\] Alt text: Assists dashboard page in Assistant analytics.
 
 Assist and action counts include those charged to conversational assistants and to agentic executions, at both the execution plan and execution task levels. Charts can list AI agents and agentic workflows alongside assistants.
 
-The visualizations on the Assists page help you with the following.
+The visualizations on the Assists page help you in the following ways:
 
 -   Track overall consumption of assists and the usage breakdown by assistants.
 -   Identify the most popular AI features and usage patterns across assistants.
 
 -   **Sum of all Conversational Assists**
 
-    This area of the dashboard shows the total number of assists consumed across all assistants in the selected date range. Use this metric to track growth in conversational assist usage from time to time.
+    This area of the dashboard shows the total number of assists consumed across all assistants in the selected date range. Use this metric to track growth in conversational assist usage over time.
 
     \[Omitted image "NAinVA-assistant-designer-analytics-assists-sum-conv.png"\] Alt text: Sum of all Conversational Assists.
 
 -   **Assist Consumption**
 
-    This area of the dashboard shows the distribution of assist usage across different assistants. Reveals which assistants are driving most usage.
+    This area of the dashboard shows the distribution of assist usage across different assistants. This metric reveals which assistants drive the highest usage.
 
     \[Omitted image "NAinVA-assistant-designer-analytics-assists-assist-consumption.png"\] Alt text: Assist Consumption.
 

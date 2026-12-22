@@ -1,6 +1,6 @@
 ---
 title: Exploring Recommended Actions for ITSM in Service Operations Workspace
-description: Recommended Actions for ITSM lets you set up and apply real-time actionable recommendations for speeding up the triaging process. You can resolve issues quickly across various records in the Service Operations Workspace, including incidents, incident tasks, problems, problem tasks, change requests, change tasks, interactions, and requests.
+description: Recommended Actions for ITSM provides real-time recommendations that speed up triage for incidents, problems, change requests, and requests in Service Operations Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/exploring-recommended-actions-for-itsm-in-service-operations-workspace.html
 release: brazil
@@ -11,11 +11,13 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [recommended actions, ITSM recommended actions, Service Operations Workspace, incident management, problem management, change management, triaging, actionable recommendations, incident task, problem task, change request, change task, interaction, ServiceNow Store]
 breadcrumb: [Exploring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring Recommended Actions for ITSM in Service Operations Workspace
 
-Recommended Actions for ITSM lets you set up and apply real-time actionable recommendations for speeding up the triaging process. You can resolve issues quickly across various records in the Service Operations Workspace, including incidents, incident tasks, problems, problem tasks, change requests, change tasks, interactions, and requests.
+Recommended Actions for ITSM provides real-time recommendations that speed up triage for incidents, problems, change requests, and requests in Service Operations Workspace.
 
 ## Recommended Actions for ITSM overview
 

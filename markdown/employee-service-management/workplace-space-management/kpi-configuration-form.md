@@ -7,9 +7,11 @@ release: brazil
 product: Workplace Space Management
 classification: workplace-space-management
 topic_type: reference
-last_updated: "2026-10-22"
+last_updated: "2026-12-07"
 reading_time_minutes: 2
 breadcrumb: [Reference, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # KPI Configuration form
@@ -114,13 +116,15 @@ Field on the Space \[sn\_wsd\_core\_space\] table on which the selected operatio
 **Related topics**  
 
 
-[Allocation - types, setting, and impact]()
+[Allocation types and their impact]()
 
 [Components installed with Workplace Space Management]()
+
+[User roles for Space Planning in Workplace Space Management Workplace Space Management]()
 
 [Properties installed with Workplace Space Management]()
 
 [View by Configuration form]()
 
-[]()
+[Default KPIs installed with Workplace Space Management]()
 

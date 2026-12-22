@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integration with KeyFactor EJBCA, Automated certificate management with ACME, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create routing policies for EJBCA ACME certificates
@@ -24,6 +26,8 @@ Role required: discovery\_admin, Public Key infrastructure \(PKI\) admin, admin
 
 Streamline your certificate life-cycle workflow by filling out a routing policy form. This form configures your routing policy fields to make sure your Certificate Signing Request \(CSR\) aligns with the correct Certificate Authority \(CA\) routing policy.
 
+**Note:** Routing policies cannot be deleted. To deactivate a routing policy, clear the **Is active** check box for the routing policy.
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **Certificate Management** &gt; **Certificate Routing Policies**.
@@ -34,7 +38,7 @@ Streamline your certificate life-cycle workflow by filling out a routing policy 
 
     For a description of the field values, see [Certificate routing policy form for EJBCA ACME](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/certificate-routing-policy-form-table.md).
 
-    **Warning:** For your automated workflow to work, you must fill in every field in your routing policy form. If you don’t, your CSR requires manual steps. You can see all the fields and values at the [Certificate routing policy form for EJBCA ACME](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/certificate-routing-policy-form-table.md).
+    **Warning:** For your automated workflow to work, you must fill all required fields in your routing policy form. If you don't, your CSR requires manual steps. You can see all the fields and values at the [Certificate routing policy form for EJBCA ACME](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/certificate-routing-policy-form-table.md).
 
 4.  Select **Submit**.
 

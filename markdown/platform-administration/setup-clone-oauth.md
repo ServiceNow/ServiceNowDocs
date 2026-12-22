@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Register instance for cloning, Configure, Instance Clone, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Set up OAuth authentication for a clone target
@@ -99,7 +103,7 @@ Basic authentication requires specific role and identity configuration on the ta
 
 2.  On the user record, set **identity\_type** to **machine**.
 
-    **Warning:** The **identity\_type** field may not appear on the User form by default. If it isn't visible, add it temporarily using Form Layout. Users with **identity\_type** set to **machine** can no longer log in to the instance UI. This configuration supports Basic Auth for automated and integration traffic only.
+    **Warning:** Users with **identity\_type** set to **machine** can no longer log in to the instance UI. This configuration supports Basic Auth for automated and integration traffic only.The **identity\_type** field may not appear on the User form by default. If it isn't visible, add it temporarily using Form Layout.
 
 
 ### Result

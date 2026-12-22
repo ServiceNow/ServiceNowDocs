@@ -11,6 +11,8 @@ last_updated: "2026-08-21"
 reading_time_minutes: 5
 keywords: [oncall\_roster\_template.xlsx, on-call roster template, bulk create schedules]
 breadcrumb: [Create on-call schedules for multiple groups, Configuring On-Call Scheduling in Service Operations Workspace, On-Call Scheduling in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # On-call bulk roster template Excel file
@@ -72,7 +74,7 @@ Copy one member name per row from the **Group Members** list.
 
 </td><td>
 
-Structural boundary row that marks the end of each roster's member list. The upload parser uses this row to determine where the member list ends. **Important:** Don't delete, modify, or type in this row. Deleting or altering this row breaks parsing for all roster data below it on that sheet.
+Structural boundary row that marks the end of each roster's member list. The upload parser uses this row to determine where the member list ends. **Important:** Don't delete, modify, or enter data in this row. Deleting or altering this row breaks parsing for all roster data below it on that sheet.
 
 </td></tr></tbody>
 </table>## File requirements
@@ -88,15 +90,15 @@ If validation flags an issue, refer to the following tables for the cause and re
 |Message|Cause|Fix|
 |-------|-----|---|
 |No groups detected|The workbook has no recognizable group sheets.|Re-download the template instead of removing all the sheets.|
-|Group name is missing|The **Group** cell is empty.|Don't clear the pre-filled group name.|
+|Group name is missing|The **Group** cell is empty.|Don't clear the prefilled group name.|
 |Duplicate group|Two sheets list the same group name.|Verify that each sheet's **Group** cell matches only its own group.|
-|Unknown group|The group named in the **Group** cell wasn't selected in Team selection step of the wizard.|Go back to the wizard and add the group.|
+|Unknown group|The group named in the **Group** cell wasn't selected in the Team selection step of the wizard.|Go back to the wizard and add the group.|
 |No shifts on a sheet|Every shift block was removed from a group's sheet.|Keep at least one shift block, even if its rosters are empty.|
-|Shift name is missing|The **Shift** cell is empty.|Don't clear the pre-filled shift name.|
+|Shift name is missing|The **Shift** cell is empty.|Don't clear the prefilled shift name.|
 |Duplicate shift|The same shift name appears twice on one sheet.|Each shift should appear only once per group.|
-|Shift name doesn't match the template|The **Shift** cell was edited to a name that isn't on the group's shift template.|Use the exact shift name the wizard pre-filled. The error message lists the shift names it expects.|
+|Shift name doesn't match the template|The **Shift** cell was edited to a name that isn't on the group's shift template.|Use the exact shift name the wizard prefilled. The error message lists the shift names it expects.|
 |No rosters on a shift|Both the Primary and Secondary roster blocks were removed.|Keep at least one roster block per shift.|
-|Roster name is missing|The **Roster Name** cell is empty.|Don't clear the pre-filled **Primary** or **Secondary** label.|
+|Roster name is missing|The **Roster Name** cell is empty.|Don't clear the prefilled **Primary** or **Secondary** label.|
 |Duplicate roster|Two rosters under the same shift are both named Primary, or both Secondary.|Keep one of each.|
 |Member row contains placeholder text|A label such as Members or Roster Name was left in a member row.|Replace it with a person's name, or leave the row empty.|
 |Member not found|The name doesn't match any active user.|Check the spelling, or copy the exact name from the Group Members list.|

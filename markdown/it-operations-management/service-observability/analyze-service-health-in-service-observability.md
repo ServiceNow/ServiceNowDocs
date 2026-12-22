@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Generative AI for IT Operations Management, Generative AI for ITOM, Service Observability dashboard analysis, Now Assist panel]
 breadcrumb: [Monitoring and investigating, Service Observability, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Analyze service health in Service Observability
@@ -27,7 +29,7 @@ When you ask the skill to analyze a service's health, it generates an optimized 
 
 The skill's results remain available for an hour and don't automatically refresh. You need to rerun the skill to view a new analysis.
 
-Once the skill is [activated](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-observability/activate-the-analyze-service-health-skill.md), it automatically runs for you in incident investigation from the **Investigate** tab in Incident Management. See  for more information.
+Once the skill is [activated](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-observability/activate-the-analyze-service-health-skill.md), it automatically runs for you in incident investigation from the **Investigate** tab in Incident Management. See [Digital End-User Experience and Service Observability UI experience on investigate tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/dex-so-metric-views-investigate-tab.md) for more information.
 
 Note the following:
 

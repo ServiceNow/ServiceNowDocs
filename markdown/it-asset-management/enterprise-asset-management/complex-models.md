@@ -8,8 +8,10 @@ product: Enterprise Asset Management
 classification: enterprise-asset-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Model types, Enterprise Asset Management data model, Explore, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Multi-component models and assets in Enterprise Asset Management
@@ -22,15 +24,47 @@ An enterprise model that is associated with one or more model components is defi
 
 You can add model components to a parent multi-component model only when it has a status of Build. In addition, each model component must have a status of In Production.
 
-Every model component has three mutually-exclusive properties that define its relationship with the parent multi-component model. You can configure these properties for each model component on the **Model Components** tab of the parent multi-component model record.
+Every model component has three mutually-exclusive properties that define the relationships between the parent multi-component assets that are associated with the parent multi-component models and the child assets of each parent multi-component asset. You can configure these properties for each model component on the **Model Components** tab of the parent multi-component model record.
 
-|Property|Description|
-|--------|-----------|
-|Required|If this property is set to **true**, the model component is essential for the multi-component model to function and cannot be removed permanently.|
-|Hot swappable|If this property is set to **true**, the model component can be replaced while the multi-component model is operational.|
-|Repairable|If this property is set to **true**, the model component can be repaired when it fails.|
+**Note:** For more information on the relationship between multi-component models and assets, refer to the [Multi-component asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/complex-models.md) section of this topic.
 
-The Enterprise Asset Management application supports two types of multi-component models: pre-assembled and user-assembled. You can convert a pre-assembled or user-assembled model to a simple model by removing all of its associated model components while it is in the Build state. For more information about pre-assembled and user-assembled models, see [Model types in Enterprise Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/eam-model-types.md).
+<table id="table_bv3_2xz_hjcf"><thead><tr><th>
+
+Property
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Required
+
+</td><td>
+
+Indicates if the child assets that are associated with the given model component are required for the parent multi-component asset to function.-   If you set this property to **true**, the child assets are required and can't be removed. The parent multi-component asset can move to the In Use state only after you add all required child assets to it.
+-   If you set this property to **false**, the child assets are optional and can be removed.
+
+</td></tr><tr><td>
+
+Hot swappable
+
+</td><td>
+
+Indicates if the child assets that are associated with the given model component can be swapped while the parent multi-component asset is operational.-   If you set this property to **true**, the child assets can be swapped when the state of the parent multi-component asset is set to In Use.
+-   If you set this property to **false**, the child asset can be swapped only when the state of the parent multi-component asset isn't set to In Use.
+
+</td></tr><tr><td>
+
+Repairable
+
+</td><td>
+
+Indicates if the child assets that are associated with the given model component can be repaired when they fail.-   If you set this property to **true**, the child assets can be repaired and reused.
+-   If you set this property to **false**, the child assets can't be repaired.
+
+</td></tr></tbody>
+</table>The Enterprise Asset Management application supports two types of multi-component models: pre-assembled and user-assembled. You can convert a pre-assembled or user-assembled model to a simple model by removing all of its associated model components while it is in the Build state. For more information about pre-assembled and user-assembled models, see [Model types in Enterprise Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/eam-model-types.md).
 
 ## Multi-component asset
 

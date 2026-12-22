@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Manage work orders, Prepare work orders, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a work order
@@ -36,15 +38,15 @@ Ensure to install the following plugins
 
 1.  Create the work order.
 
-<table id="choicetable_psz_bkq_v1b"><thead><tr><th align="left" id="d48004e105">
+<table id="choicetable_psz_bkq_v1b"><thead><tr><th align="left" id="d48784e107">
 
 Option
 
-</th><th align="left" id="d48004e108">
+</th><th align="left" id="d48784e110">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d48004e114">
+</th></tr></thead><tbody><tr><td id="d48784e116">
 
 **Create a new work order**
 
@@ -58,7 +60,7 @@ Optionally, you can click the search knowledge icon \(\[Omitted image "SearchKno
 3.  Click **Submit**.
 
 
-</td></tr><tr><td id="d48004e161">
+</td></tr><tr><td id="d48784e163">
 
 **Create a work order from an incident, problem, change, project task, or another work order.**
 

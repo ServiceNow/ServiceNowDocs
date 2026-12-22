@@ -5,9 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/retail-industry/breakfix-resolve-workspace.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Create and manage Break-Fix cases, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Resolve Cases in CRM Workspace through HQ Agents
@@ -33,15 +36,13 @@ The CRM Workspace provides your case queue. Service issue type is mandatory befo
 
 2.  Navigate to **Retail Break-fix case** list
 
-    **Note:** List displays all cases assigned to your queue.
-
 3.  Open the break-fix case you want to resolve
 
-    **Note:** Review: Case Number, Opened at, State, Requested by, Priority, Requesting store, Affected device \(Install base\), Short description, Description.
+    Review these fields: Case Number, Opened at, State, Requested by, Priority, Requesting store, Affected device \(Install base\), Short description, and Description.
 
 4.  In the **Service issue type** field, select **Break-fix Hardware** or **Break-fix IT**
 
-    **Note:** Mandatory. Hardware enables work order creation. IT enables incident creation. You can change this selection later if needed.
+    You can change this selection later if needed.
 
 5.  Propose resolution using one of three methods:
 
@@ -57,11 +58,9 @@ The CRM Workspace provides your case queue. Service issue type is mandatory befo
 
         If the button does not appear, verify the FSM integration plugin is installed. Verify details carry forward. Monitor the work order state and comments—they are added as work notes on the case.
 
-        **Note:** The Create Work Order button appears if the FSM integration plugin is installed. Role access is based on the break-fix agent role. Contact your administrator if the button is missing and you need to create work orders.
-
 6.  Click **Propose Solution**
 
-    **Note:** Case state changes to "Resolution Proposed". Requestor receives notification and can Accept or Reject.
+    The case state changes to "Resolution Proposed". The requestor receives a notification and can accept or reject the resolution.
 
 
 ## Result

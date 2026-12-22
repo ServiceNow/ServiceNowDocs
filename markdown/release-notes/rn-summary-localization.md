@@ -1,16 +1,16 @@
 ---
-title: Product localization information in Brazil
+title: Localization information
 description: Cumulative release notes summary on new Brazil features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-localization.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-15"
 reading_time_minutes: 4
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Release summaries]
 ---
 
-# Product localization information in Brazil
+# Localization information
 
 Cumulative release notes summary on new Brazil features and products.
 
@@ -62,7 +62,7 @@ AI Search
 
 -   ****
 
-AI Search supports indexing and search in all languages offered by the ServiceNow AI Platform. Search features, such as stop words and synonyms, are available in many supported languages. For details of language support by feature, see [Internationalization support for AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/international-language-support-ais.md).
+AI Search supports indexing and search in all languages offered by the ServiceNow AI Platform. Search features, such as stop words and synonyms, are available in many supported languages. For details of language support by feature, see .
 
 
 </td></tr><tr><td>
@@ -84,7 +84,7 @@ Autonomous Workforce
 
 -   ****
 
-AI specialist supports multiple languages for user interaction. Because language detection and generation are based on an underlying large language model, not all languages have the same level of fluency. See [Multilingual support for AI specialists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/lang-support-aiw.md) for more information.
+AI specialist supports multiple languages for user interaction. Because language detection and generation are based on an underlying large language model, not all languages have the same level of fluency. See Multilingual support for AI specialists for more information.
 
 
 </td></tr><tr><td>
@@ -238,7 +238,7 @@ ServiceNow Otto for Virtual Agent
 
 -   ****
 
-Dynamic Translation is supported for non-streaming ServiceNow Otto for Virtual Agent conversations. For more information, see [Dynamic Translation in Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/dynamic-translation-va.md).
+Dynamic Translation is supported for non-streaming ServiceNow Otto for Virtual Agent conversations. For more information, see .
 
 
 </td></tr><tr><td>
@@ -265,17 +265,6 @@ Strings in AI asset security score details, AI agent containment, and configurat
 
 </td></tr><tr><td>
 
-Telecommunications Service Operations Management \(TSOM\)
-
-</td><td>
-
--   ****
-
-Telecommunications Service Operations Management does not include dedicated language packs. Language support relies on the base system language plugins active on your instance.
-
-
-</td></tr><tr><td>
-
 Zing text indexing and search engine
 
 </td><td>
@@ -286,5 +275,5 @@ Zing text indexing and search engine supports all languages offered by the Servi
 
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

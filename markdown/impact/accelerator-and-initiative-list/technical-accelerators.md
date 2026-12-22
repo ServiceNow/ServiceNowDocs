@@ -39,8 +39,8 @@ Accelerator outputs and formats have common standardized features, but may diffe
 |[Introduction to ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/introduction-to-servicenow-studio.md)|✓|✓|✓|✓|✓|✓| |
 |[Introduction to ServiceNow Vault](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/introduction-to-servicenow-vault.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your AI Agent Advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-ai-agent-advisor.md)|✓|✓|✓|✓|✓|✓| |
-|[Jumpstart your AI Control Tower: Foundations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-control-tower.md)|✓|✓|✓|✓|✓|✓| |
-|[Jumpstart Your AI Control Tower: AI Lifecycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-ai-control-tower-ai-lifecycle.md)|✓|✓|✓|✓|✓|✓| |
+|[Jumpstart your Super Intelligence Control Tower: Foundations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-control-tower.md)|✓|✓|✓|✓|✓|✓| |
+|[Jumpstart Your Super Intelligence Control Tower: AI Lifecycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-ai-control-tower-ai-lifecycle.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your AI Control Tower: Observe Your AI Value](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-ai-control-tower-observe-your-ai-value.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-data-explorer.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-ai-search.md)|✓|✓|✓|✓|✓|✓| |
@@ -86,7 +86,6 @@ Accelerator outputs and formats have common standardized features, but may diffe
 |[Jumpstart Your Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-service-operations-workspace.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your ServiceNow AI Journey](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-snow-ai-journey.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your ServiceNow Otto for Creator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-now-assist-creator.md)|✓|✓|✓|✓|✓|✓| |
-|[Jumpstart Your ServiceNow Otto for Document Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-now-assist-document-intelligence.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your ServiceNow Otto for Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-now-assist-virtual-agent.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-software-asset-management.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your Strategic Portfolio Management - Collaborative Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-spm-collaborative-work-management.md)|✓|✓|✓|✓|✓|✓| |
@@ -100,7 +99,7 @@ Accelerator outputs and formats have common standardized features, but may diffe
 |[Jumpstart Your Walk-up Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-walkup-experience.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your Workflow Automation: Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-your-workflow-automation-playbooks.md)|✓|✓|✓|✓|✓|✓| |
 |[Jumpstart Your Zero Copy Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-zero-copy-connectors.md)|✓|✓|✓|✓|✓|✓| |
-||✓|✓|✓|✓|✓|✓| |
+|[Setup Your Impact App](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/setup-your-impact-app.md)|✓|✓|✓|✓|✓|✓| |
 |[TuneUp Your AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/tuneup-ai-search.md)|✓|✓|✓|✓|✓|✓| |
 |[TuneUp Your CMDB​](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/tuneup-your-cmdb.md)|✓|✓|✓|✓|✓|✓| |
 |[TuneUp Your Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/tuneup-employee-center.md)| |✓|✓|✓|✓|✓| |

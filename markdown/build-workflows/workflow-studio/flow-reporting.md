@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-11-13"
 reading_time_minutes: 5
 breadcrumb: [Flow administration, Configure flows, Flows, subflows, and actions, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Flow execution details retention

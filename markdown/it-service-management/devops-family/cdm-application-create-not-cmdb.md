@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Create an application in DevOps Config, Configuring DevOps Config, DevOps Config, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a CDM application that generates a new service in the CMDB

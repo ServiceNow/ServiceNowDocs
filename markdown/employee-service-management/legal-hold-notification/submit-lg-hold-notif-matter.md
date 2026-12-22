@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Legal Hold Notification, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit a Legal Hold Notification matter
@@ -26,15 +28,15 @@ Role required: sn\_lg\_hold.legal\_hold\_fulfiller or sn\_lg\_ops.legal\_fulfill
 
 1.  Access the Legal Hold Notification matter intake form through either the Employee Center or the Legal Counsel Center.
 
-<table id="choicetable_gcx_sb4_qfc"><thead><tr><th align="left" id="d707975e98">
+<table id="choicetable_gcx_sb4_qfc"><thead><tr><th align="left" id="d724027e100">
 
 Option
 
-</th><th align="left" id="d707975e101">
+</th><th align="left" id="d724027e103">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d707975e107">
+</th></tr></thead><tbody><tr><td id="d724027e109">
 
 **Using Employee Center \(sn\_lg\_hold.legal\_hold\_fulfiller\)**
 
@@ -45,7 +47,7 @@ Description
 3.  In the **Ethics and compliance** category, select **Legal Hold Notification**.
 
 
-</td></tr><tr><td id="d707975e155">
+</td></tr><tr><td id="d724027e157">
 
 **Using Legal Counsel Center \(sn\_lg\_ops.legal\_fulfiller\)**
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Managing workplace locations
@@ -37,7 +39,7 @@ The following features are available in the Space Management view on the workpla
     The push down functionality depends on the following conditions:
 
     -   If the child location has an existing allocation, the child location's allocation is either replaced or not replaced based on the **Push down** option specified in the parent location.
-    -   The accessibility of the spaces assigned with an allocation depends on whether the user workplace profile configuration and the Space type configuration match. For more information, see [Allocation - types, setting, and impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
+    -   The accessibility of the spaces assigned with an allocation depends on whether the user workplace profile configuration and the Space type configuration match. For more information, see [Allocation types and their impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
 -   **Space usability**
 
     Specify whether a space type is usable. If a space type is usable, the spaces assigned to that space type are included in reservation-related activities and the usable size calculation of the parent location. If a space type isn’t set as usable, then the spaces assigned to that type aren’t included in reservation-related activities or the usable size calculation of the parent location.
@@ -81,10 +83,8 @@ Using Workplace Space Management, map a space type that you created using Workpl
 Define a space recommender rule using which the qualifying spaces must be calculated when a user raises a space assistance request using Workplace Service Portal. You must have Workplace Central plugin.
 -   **[Raise a space assistance request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/raise-a-space-recommendation-request.md)**  
 Submit a workplace service request to get space allocation recommendations using the Workplace Service Portal. The Workplace Service Delivery space assistance provides you with the best space allocation plan options based on the space quantity and the department that you specify. You can select the most suitable allocation or none. Depending on your selection, the Space planner deploys the plan to use.
--   **[Create a view-by configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/create-view-by-config.md)**  
-Create a configuration to filter the view of the scenario planner or building overview.
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/configurable-kpis-space-planning.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/configurable-kpis-space-planning.md)**  
-
+-   **[KPI configuration for Space Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/configurable-kpis-space-planning.md)**  
+Key performance indicators \(KPIs\) are the metrics on the Space Planning details panel in Workplace Central. Edit KPIs to control their display and calculation.
 -   **[Reviewing allocation changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/reviewing-allocation-changes.md)**  
 Review allocation changes in the Space Allocation Type Change Tracker table to plan changes for your scenarios.
 

@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Working with Technology Reference Model \(TRM\) in EA Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Technology Reference Model \(TRM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request a TRM product lifecycle from the service catalog
@@ -26,13 +28,13 @@ Role required: sn\_apm.apm\_user
 
 3.  Fill in the fields on the form.
 
-    For field information, see [Request TRM Product Lifecycle form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md).
 
 4.  In the **TRM product lifecycles** section, select **Add** to add lifecycle records.
 
     1.  In the **Add Row** dialog, fill in the lifecycle fields.
 
-        For field information, see [Request TRM Product Lifecycle form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md).
+        For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md).
 
     2.  Select **Add** to save the lifecycle row.
 
@@ -48,7 +50,7 @@ A confirmation message appears with the request number, for example: `Request fo
 **Related topics**  
 
 
-[Request TRM Product Lifecycle form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md)
+[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md)
 
 [Request a TRM product from the service catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/add-edit-trm-prod-req.md)
 

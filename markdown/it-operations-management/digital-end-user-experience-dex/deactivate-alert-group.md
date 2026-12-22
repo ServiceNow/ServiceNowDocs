@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 keywords: [deactivate alert grouping, alert correlation rule, individual alert visibility, alert grouping]
 breadcrumb: [DEX alerts, Monitor application performance, Manage employee experience, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Deactivate DEX alert grouping
@@ -25,15 +27,15 @@ Role required: sn\_dex.admin
 
 1.  Perform one of the following options.
 
-<table id="choicetable_hm4_cgv_1bc"><thead><tr><th align="left" id="d244913e64">
+<table id="choicetable_hm4_cgv_1bc"><thead><tr><th align="left" id="d250384e66">
 
 Options
 
-</th><th align="left" id="d244913e67">
+</th><th align="left" id="d250384e69">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d244913e73">
+</th></tr></thead><tbody><tr><td id="d250384e75">
 
 **System Properties \[sys\_properties\] table**
 
@@ -41,7 +43,7 @@ Actions
 
 Open the property **sn\_dex.alert.correlation\_rule.device.period** and in the **Value** field, enter `0`.
 
-</td></tr><tr><td id="d244913e91">
+</td></tr><tr><td id="d250384e93">
 
 **Alert Correlation Rules**
 

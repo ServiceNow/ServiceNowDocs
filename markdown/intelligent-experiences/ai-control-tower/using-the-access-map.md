@@ -1,6 +1,6 @@
 ---
 title: Using the access map
-description: Learn how to use the Access map in Control Tower.
+description: Learn how to use the Access map in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/using-the-access-map.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Using Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Using \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Using the access map
 
-Learn how to use the **Access map** in Control Tower.
+Learn how to use the **Access map** in Super Intelligence Control Tower.
 
 ## Before you begin
 

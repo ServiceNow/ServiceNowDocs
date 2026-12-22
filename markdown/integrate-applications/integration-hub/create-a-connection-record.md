@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-08-13"
 reading_time_minutes: 1
 breadcrumb: [Set up the Asana spoke, Asana Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a connection record for the Asana spoke

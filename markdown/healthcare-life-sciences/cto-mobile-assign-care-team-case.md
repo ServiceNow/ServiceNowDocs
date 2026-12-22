@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-24"
 reading_time_minutes: 1
 breadcrumb: [Manage care team cases and tasks using Care Team Mobile, Care Team Mobile, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign a care team case in Care Team Mobile
@@ -40,7 +42,7 @@ The **Assignment** action is available only on care team cases that don't have a
 
     **Note:** The list shows all users, not only members of the selected group. If you select someone who isn't an active member of the group, the assignment is rejected when you submit it.
 
-6.  Select **Assign case**.
+6.  Submit the form.
 
 
 ## Result

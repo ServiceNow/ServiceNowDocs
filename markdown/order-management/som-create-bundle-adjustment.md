@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/som-create-bundle-adjustment.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-24"
 reading_time_minutes: 1
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create pricing adjustments for bundled products
@@ -16,7 +18,7 @@ Define price adjustments for a product when it is sold as part of a product bund
 
 ## Before you begin
 
-Role required: sn\_csm\_pricing\_pricelist\_administrator, sn\_csm\_pricing\_pricelist\_manager
+Role required: sn\_csm\_pricing.pricelist\_administrator, sn\_csm\_pricing.pricelist\_manager
 
 ## About this task
 
@@ -24,17 +26,19 @@ A pricing adjustment can be a markup or markdown percentage, amount, or a pricin
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Pricing** &gt; **Pricing Matrices**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  In the Pricing Matrices list, select Configuration Component Price Adjustment Matrix.
+3.  Navigate to **Pricing** &gt; **Pricing Matrices**.
 
-4.  Select **Edit Rule**.
+4.  In the Pricing Matrices list, select Configuration Component Price Adjustment Matrix.
+
+5.  Select **Edit Rule**.
 
     The Decision Table for the Configuration Component Price Adjustment Matrix opens in Workflow Studio and displays the inputs, which include the parent product offering and its child product offerings that comprise the bundle, and the decision table section that contains the columns for setting the conditions and the pricing adjustments to be applied to the child product offerings in the bundle.
 
-5.  In the decision table set the pricing rule for the child product offerings in the bundle:
+6.  In the decision table set the pricing rule for the child product offerings in the bundle:
 
     1.  In the Conditions section, select **Add new decision row**.
 

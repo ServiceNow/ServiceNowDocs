@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Run a scheduled job to generate TLM lifecycle data
@@ -41,11 +43,11 @@ The scheduled job **Populate TPM Discovered Technologies and Lifecycles** is cre
 
 ## Result
 
-After executing the scheduled job, the engine automatically stores the technologies and lifecycle values in the TPM Technology Lifecycle \[sn\_apm\_tpm\_technology\_lifecycle\] table. It updates the values in the table each time after you run the job.
+After executing the scheduled job, the engine automatically stores the technologies and lifecycle values in the TPM technology lifecycle \[sn\_apm\_tpm\_technology\_lifecycle\] table. It updates the values in the table each time after you run the job.
 
 ## What to do next
 
-To know the status of the scheduled job, refer to the TPM Discovered Technology Run Logs \[sn\_apm\_tpm\_discovered\_technology\_run\_log\] table. To view the technology lifecycle information, refer to the TPM Technology Lifecycle \[sn\_apm\_tpm\_technology\_lifecycle\] table. You can view the results in the Portfolio &gt; Technology Portfolio Management &gt; Logs page.
+To know the status of the scheduled job, refer to the TPM discovered technology run logs \[sn\_apm\_tpm\_discovered\_technology\_run\_log\] table. To view the technology lifecycle information, refer to the TPM technology lifecycle \[sn\_apm\_tpm\_technology\_lifecycle\] table. You can view the results in the Portfolio &gt; Technology Portfolio Management &gt; Logs page.
 
 **Parent Topic:**[Working with Technology Lifecycle Management \(TLM\) in EA Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-work-with-tpm.md)
 

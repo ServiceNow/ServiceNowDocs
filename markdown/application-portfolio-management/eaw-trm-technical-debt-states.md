@@ -8,7 +8,9 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [technical debt, state]
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # TRM technical debt states and transitions
@@ -25,7 +27,7 @@ Each TRM technical debt record has a **State** field that shows one of the follo
 |-----|-----------|
 |Active|Technical debt that is active and needs attention. This is the default state when a technical debt record is first created.|
 |Resolved|Active technical debt that no longer applies because the underlying discovered technology is still in use but no longer violates a TRM standard.|
-|Archived|Technical debt for which the underlying discovered technology no longer exists in the TPM Discovered Technology \[sn\_apm\_tpm\_discovered\_technology\] table \(typically because the server association was removed\). Alternatively, the reason associated with the active debt is turned off in the technical debt configuration.|
+|Archived|Technical debt for which the underlying discovered technology no longer exists in the TPM Discovered Technology \[sn\_apm\_tpm\_discovered\_technology\] table. This typically happens because the server association was removed. Alternatively, the reason associated with the active debt is turned off in the technical debt configuration.|
 
 ## State transitions
 
@@ -41,8 +43,6 @@ The **Populate TRM technical debts in the EA Workspace** scheduled job evaluates
 **Note:**
 
 A **Resolved** record is terminal. The **Created** timestamp on a new record reflects when that new record was created, not the original detection date of the resolved record it replaced.
-
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-reference.md)
 
 **Related topics**  
 

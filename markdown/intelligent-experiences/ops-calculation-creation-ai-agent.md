@@ -105,7 +105,7 @@ Used in agentic workflows
 Generate carbon calculations for metrics
 
 </td></tr></tbody>
-</table>Learn more about Operational Sustainability Management at [Operational Sustainability Management \(formerly Environmental, Social, and Governance\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/esg-landing-page.md).
+</table>Learn more about Operational Sustainability Management at [Operational Sustainability Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/esg-landing-page.md).
 
 **Parent Topic:**[Operational Sustainability Management AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ops-ai-agents-overview.md)
 

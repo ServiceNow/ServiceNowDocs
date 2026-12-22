@@ -1,6 +1,6 @@
 ---
 title: Incident Management in Service Operations Workspace
-description: You can create and manage your incidents in Service Operations Workspace.
+description: Create and manage incidents in Service Operations Workspace, and use the tabs of the incident record page to review incident details and investigate affected CIs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/incident-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Incident Management in Service Operations Workspace
 
-You can create and manage your incidents in Service Operations Workspace.
+Create and manage incidents in Service Operations Workspace, and use the tabs of the incident record page to review incident details and investigate affected CIs.
 
 \[Omitted video\] Description: Introduction to incident management
 

@@ -9,7 +9,9 @@ classification: work-order-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Customizing a skill, Configure, Set up work orders and tasks, Configure, Field Service Management]
+breadcrumb: [Customizing a skill, Configure ServiceNow Otto for Field Service Management \(FSM\), Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customize an FSM KB generation skill in AI Admin Hub
@@ -60,11 +62,19 @@ The out-of-the-box \(OOB\) KB is generated for the following states: Close Compl
 
     2.  Select **Save and continue** to go to the next step.
 
-7.  Configure where to display the KB generation.
+7.  Define which users who can access the skill and what roles are applied to the skill.
+
+    1.  In the User access - Access Control List \(ACL\) section, specify the roles that can access the skill.
+
+    2.  In the Role restrictions to skill section, specify what roles are used to restrict access to resources.
+
+        For example, entering `wm_read` restricts the skill to resources \(like tables and APIs\) that the wm\_read role can access.
+
+8.  Configure where to display the KB generation.
 
     1.  Select either **In-product**, or **Now Assist panel**.
 
-        -   **In-product**: When selected, the Now Assist KB generation skill is displayed on the forms and workspaces.
+        -   **In-product desktop**: When selected, the Now Assist KB generation skill is displayed on the forms and workspaces.
 
             For the skill to appear in the product, select the down arrow to identify the roles that can use the skill. The only supported roles are `wm_manager` and `wm_dispatcher`.
 
@@ -74,7 +84,7 @@ The out-of-the-box \(OOB\) KB is generated for the following states: Close Compl
 
     2.  Select **Save and continue** to go to the next step.
 
-8.  Review and activate the skill.
+9.  Review and activate the skill.
 
     Review your choices and select **Activate** to complete the skill customization.
 

@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Manage store inquiries, Retail]
+breadcrumb: [Create and manage store inquiries, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a store inquiry case from the Retail portal
@@ -44,5 +47,5 @@ Store Inquiry Case \(sn\_rtl\_stre\_servcs\_inquiry\_case\) is extended from the
 3.  Select **Submit**.
 
 
-**Parent Topic:**[Manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-manage-store-inquiries.md)
+**Parent Topic:**[Create and manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-retail-manage-store-inquiries.md)
 

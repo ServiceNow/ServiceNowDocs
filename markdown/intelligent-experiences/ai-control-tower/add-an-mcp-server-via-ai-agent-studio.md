@@ -1,6 +1,6 @@
 ---
 title: Add an MCP server from ServiceNow AI Agent studio
-description: Add an external MCP server from ServiceNow AI Agent studio.
+description: Add an external MCP server from ServiceNow AI Agent studio so that it syncs to Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/add-an-mcp-server-via-ai-agent-studio.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Process flow of MCP servers via AI Gateway, AI Gateway, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Process flow of MCP servers via AI Gateway, AI Gateway, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Add an MCP server from ServiceNow AI Agent studio
 
-Add an external MCP server from ServiceNow AI Agent studio.
+Add an external MCP server from ServiceNow AI Agent studio so that it syncs to Super Intelligence Control Tower.
 
 ## Before you begin
 
@@ -26,7 +26,7 @@ Role required: sn\_ai\_governance.ai\_steward
 -   \(AIG admin\) aig\_admin
 -   \(MCP Client admin\) sn\_mcp\_client.admin
 
-For more information on the AI Steward role and its responsibilities, see [Control Tower roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/roles-installed-with-ai-control-tower.md)
+For more information on the AI Steward role and its responsibilities, see [Roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/roles-installed-with-ai-control-tower.md)
 
 ## Procedure
 
@@ -64,7 +64,7 @@ For more information on the AI Steward role and its responsibilities, see [Contr
 
 10. Select **Save** to create an MCP server record.
 
-    **Note:** A scheduled job named **AI Agent Studio to AICT-MCP server sync** runs every 15 minutes to synchronize the MCP servers from AI Agent Studio to Control Tower.
+    **Note:** A scheduled job named **AI Agent Studio to Control Tower - MCP Server Sync** runs every 15 minutes to synchronize the MCP servers from AI Agent Studio to Control Tower.
 
 
 ## Result

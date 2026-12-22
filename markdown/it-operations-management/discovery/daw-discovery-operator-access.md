@@ -11,6 +11,8 @@ last_updated: "2026-10-21"
 reading_time_minutes: 3
 keywords: [Discovery, Admin, Workspace, discovery\_operator]
 breadcrumb: [Discovery Admin Workspace reference, Discovery reference, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery Operator role access in Discovery Admin Workspace

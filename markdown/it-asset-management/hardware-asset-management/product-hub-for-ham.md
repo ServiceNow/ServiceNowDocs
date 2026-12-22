@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Installing Hardware Asset Management, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Hardware Asset Management on Product Hub
@@ -45,7 +47,7 @@ Product Hub is accessible from the Admin Home page through the **Hardware Asset 
 
 **Important:** The **Hardware Asset Management** card is available only after you install one of the following applications on your ServiceNow instance:
 
--   AI Native SKUs: ServiceNow Otto for Setup \(sn\_ia\), version 5.0.10 or later.
+-   AI Native SKUs: Setup Agent \(sn\_ia\), version 5.0.10 or later.
 -   Non-AI Native SKUs: Setup Hub \(sn\_ia\_base\), version 3.0.4 or later.
 
 -   **First-time installation**

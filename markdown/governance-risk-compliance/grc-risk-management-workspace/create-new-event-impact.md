@@ -8,8 +8,10 @@ product: GRC: Risk Management Workspace
 classification: grc-risk-management-workspace
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Use Risk Events, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a risk event entry

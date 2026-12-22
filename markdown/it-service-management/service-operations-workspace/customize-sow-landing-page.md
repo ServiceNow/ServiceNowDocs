@@ -1,6 +1,6 @@
 ---
 title: Customizing Service Operations Workspace for ITSM to align with your requirements
-description: You can align with your organization's individual requirements by customizing Service Operations Workspace.
+description: Customize Service Operations Workspace to fit your organization's requirements. Upgrades skip customized objects, so your changes aren't overwritten.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/customize-sow-landing-page.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customizing Service Operations Workspace for ITSM to align with your requirements
 
-You can align with your organization's individual requirements by customizing Service Operations Workspace.
+Customize Service Operations Workspace to fit your organization's requirements. Upgrades skip customized objects, so your changes aren't overwritten.
 
 **Important:** To help prevent customizations from being overwritten by system upgrades, the upgrade process automatically skips changes to objects that have been customized.
 

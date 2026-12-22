@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Explore, CMDB Workspace, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Explore and Search view in CMDB Workspace
@@ -58,7 +60,6 @@ Select the Search tab to search through the service graph data. Search provides 
 
     -   Role: sn\_cmdb\_user and now\_assist\_panel\_user
     -   This skill is available starting with the [ServiceNow Otto for CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-landing-cmdb.md) version 3.0 store app, which must be installed
-    -   The ServiceNow Otto skill Search result classifier, must be activated
     For more information, see [Search the Service Graph database using natural language](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-skill-search-result-classfy.md).
 
 -   **Intelligent Search**
@@ -66,7 +67,7 @@ Select the Search tab to search through the service graph data. Search provides 
     Lets you use Natural Language Query \(NLQ\) search capabilities provided by [Intelligent Search for CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/intelligent-search-cmdb.md).
 
 
-If the ServiceNow Otto store app and the Search result classifier skill requirements for AI search aren't met, the system defaults to using Intelligent Search to search service graph data.
+If the ServiceNow Otto store app requirements for AI search aren't met, the system defaults to using Intelligent Search to search service graph data.
 
 ## Intelligent Search
 

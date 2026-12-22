@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/channel-specific-availability.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-16"
+last_updated: "2026-12-12"
 reading_time_minutes: 4
-breadcrumb: [Specifications and product offerings, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Releasing product offerings by distribution channel
@@ -41,10 +43,12 @@ An optional child product offering also carries its own effective date on the re
 
 Use channel overrides to control when a product offering becomes available in each distribution channel.
 
+-   Release to every distribution channel by default. A product offering with no channel overrides is available on every channel. When you add the first override, every channel is evaluated. Channels that have an override follow the override dates, and all other channels follow the offering's own start and end dates.
 -   Add channel overrides while the product offering is in Draft. After publication, you can adjust only the end date on an existing override, and only to a future date.
 -   Control visibility until the release date. The offering remains hidden from the specified channel in catalog search and AI Search until the override date.
 -   Adjust a published offering safely. After publication, you can change the date on an existing override only to a future date.
 -   Keep availability current automatically. A nightly scheduled job applies channel availability as release dates arrive. You don't need to refresh the catalog manually.
+-   Remove an override only by deleting the product offering. You can't delete a channel override on its own.
 
 For more information, see [Set a channel-specific release date for a product offering](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/set-channel-release-date.md).
 
@@ -67,7 +71,7 @@ You can use the same approach for a regional or partner rollout. For example, se
 -   **[Set a channel-specific release date for a product offering](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/set-channel-release-date.md)**  
 Add a channel override to a product offering so it becomes available on a specific sales channel on the date you choose.
 
-**Parent Topic:**[Setting up specifications and product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-product-catalog.md)
+**Parent Topic:**[Configuring product offerings and catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-managing-product-catalogs.md)
 
 **Related topics**  
 

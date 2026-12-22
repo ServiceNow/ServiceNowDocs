@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [verify acc agent registration, agent registered, host data collection status, check acc agent status, agents list, verify agent deployment, acc agent verification, digital end-user experience]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Verify that an Agent Client Collector agent is registered
@@ -37,12 +39,12 @@ Verify agent registration after installing the agent on a single device and afte
 
 3.  Verify the agent status.
 
-    Confirm that the agent is registered and that the host data collection status shows **Collected** or **Collecting**.
+    Confirm that the agent is registered and that the **Host data collection** field shows **Collected** or **Collecting...**.
 
     An agent that is registered and collecting is ready to report DEX metrics.
 
 
-If the agent doesn't appear in the agents list within 5 minutes, or if the host data collection status doesn't show **Collected** or **Collecting**, test the agent's connectivity to your instance. To troubleshoot connectivity issues, see [Test Agent Client Collector connectivity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/test-acc-connectivity.md).
+If the agent doesn't appear in the agents list within 5 minutes, or if the **Host data collection** field doesn't show **Collected** or **Collecting...**, test the agent's connectivity to your instance. To troubleshoot connectivity issues, see [Test Agent Client Collector connectivity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/test-acc-connectivity.md).
 
 **Related topics**  
 

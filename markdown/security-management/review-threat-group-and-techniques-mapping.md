@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [MITRE-ATT&amp;CK administration, MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Review threat group and MITRE-ATT&amp;CK techniques mapping
@@ -23,9 +25,9 @@ Role required:
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **MITRE ATT&amp;CK Administration** &gt; **Threat Group-MITRE ATT&amp;CK Techniques**.
+1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **MITRE ATT&amp;CK Administration** &gt; **Threat Group-MITRE ATT&amp;CK Technique Mapping**.
 
-2.  Right click the **Source Object** and select **Group By Source Object** to view all the attack patterns associated with a threat group.
+2.  Select and hold \(or right-click\) **Source Object** and select **Group By Source Object** to view all the attack patterns associated with a threat group.
 
 
 **Parent Topic:**[MITRE-ATT&amp;CK administration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/mitre-att-ck-administration.md)

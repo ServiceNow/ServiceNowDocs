@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [asset put away task, put away asset]
 breadcrumb: [Explore, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing inventory by putting away assets in the stockroom drop-off location

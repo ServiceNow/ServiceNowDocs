@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-11"
 reading_time_minutes: 1
-keywords: [Bookmark a visualization, Favorite a visualization]
+keywords: [visualization bookmark, favorite visualization]
 breadcrumb: [Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Bookmark a visualization in the Visualization Designer

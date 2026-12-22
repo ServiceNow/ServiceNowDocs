@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # Request Management release notes
@@ -19,7 +19,7 @@ The ServiceNow® Request Management application enables catalog items to be requ
 -   Request Management streamlines fulfillment workflows, reduces manual effort, and improves visibility into request status for both users and agents.
 -   Request Management allows employees to submit requests for services, products, or information through a self-service portal.
 
-See [Request Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/c_RequestManagement.md) for more information.
+See  for more information.
 
 ## Activation information
 

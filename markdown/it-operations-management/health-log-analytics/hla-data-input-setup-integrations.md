@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [ServiceNow, Health Log Analytics, HLA, data input setup, integration, Integrations Launchpad]
 breadcrumb: [Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up integrations for Health Log Analytics from the Integrations Launchpad

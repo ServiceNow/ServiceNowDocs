@@ -9,6 +9,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [data asset details]
 breadcrumb: [Finding and accessing data assets, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # View data asset details

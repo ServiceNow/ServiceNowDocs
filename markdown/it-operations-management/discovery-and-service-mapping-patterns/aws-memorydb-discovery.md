@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS MemoryDB for Redis discovery with Patterns
@@ -68,7 +70,7 @@ Discovery populates the data in the CMDB when running the Amazon AWS MemoryDB pa
 |Fully qualified domain name \[fqdn\]|The Fully Qualified Domain Name of the cluster.|
 |TCP port\(s\) \[tcp\_port\]|The TCP port that the cluster is getting traffic from.|
 
-## CI relationships
+## CI relationships and references
 
 The AWS MemoryDB for Redis pattern creates the following relationships and references to support AWS MemoryDB for Redis discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -77,8 +79,8 @@ The AWS MemoryDB for Redis pattern creates the following relationships and refer
 |Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|Cluster of::Cluster|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
 |Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
 
 ## AWS tag discovery

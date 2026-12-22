@@ -1,6 +1,6 @@
 ---
-title: ServiceNow Otto for Setup \(SPM\)
-description: ServiceNow Otto for Setup \(SPM\) centralizes administration of your Strategic Portfolio Management applications in one workspace. The console brings together setup items for Common configuration, Financials, Project and Demand Management, Strategic Planning and Portfolio Planning, and Enterprise-Wide Deployment.
+title: Setup Agent \(SPM\)
+description: Setup Agent \(SPM\) centralizes administration of your Strategic Portfolio Management applications in one workspace. The console brings together setup items for Common configuration, Financials, Project and Demand Management, Strategic Planning and Portfolio Planning, and Enterprise-Wide Deployment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-business-management/spm-config-console-landing.html
 release: brazil
@@ -8,17 +8,19 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# ServiceNow Otto for Setup \(SPM\)
+# Setup Agent \(SPM\)
 
-ServiceNow Otto for Setup \(SPM\) centralizes administration of your Strategic Portfolio Management applications in one workspace. The console brings together setup items for Common configuration, Financials, Project and Demand Management, Strategic Planning and Portfolio Planning, and Enterprise-Wide Deployment.
+Setup Agent \(SPM\) centralizes administration of your Strategic Portfolio Management applications in one workspace. The console brings together setup items for Common configuration, Financials, Project and Demand Management, Strategic Planning and Portfolio Planning, and Enterprise-Wide Deployment.
 
 ## Get started
 
 <table id="table_spm-config-console-landing-nav" class="nav-card presentation"><tbody><tr><td>
 
-[Explore\[Omitted image "bus-explore.svg"\] Alt text:Learn about ServiceNow Otto for Setup \(SPM\) and how it enables your SPM rollout.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/spm-config-console-explore.md)
+[Explore\[Omitted image "bus-explore.svg"\] Alt text:Learn about Setup Agent \(SPM\) and how it enables your SPM rollout.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/spm-config-console-explore.md)
 
 </td><td>
 
@@ -56,7 +58,7 @@ Some ServiceNow resources that can provide helpful information:
 **Related topics**  
 
 
-[ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-landing.md)
+[Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-landing.md)
 
-[Explore ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-explore.md)
+[Explore Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-explore.md)
 

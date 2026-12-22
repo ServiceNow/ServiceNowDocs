@@ -9,6 +9,8 @@ last_updated: "2026-11-13"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, explore]
 breadcrumb: [Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Exploring security
@@ -40,15 +42,15 @@ Use the security area of Control Tower to monitor and improve your security post
 
 To learn more about configuring and using Control Tower, see:
 
--   [Configuring security metrics in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configuring.md)
+-   [Configuring security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configuring.md)
 -   [Discover your agent network with the map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-use-map.md)
 -   [Monitor AI asset security events and recommendations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-use-events.md)
 -   [Managing AI asset security reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-reference.md)
 
 -   **[Basic concepts for AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-basic-concepts.md)**  
-Learn more about the AI asset security score, agent map, AI asset security events, and internal and external agents.
+Learn more about the AI asset security score, agent map, AI asset security events, and internal and external agents in Super Intelligence Control Tower.
 -   **[AI agent containment using kill switch protocol manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-exploring-ai-agent-containment.md)**  
-Explore how deactivating AI agents works to enforce guardrails and help improve your security posture.
+Explore how deactivating AI agents in Super Intelligence Control Tower works to enforce guardrails and help improve your security posture.
 
 **Parent Topic:**[Managing AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-landing.md)
 

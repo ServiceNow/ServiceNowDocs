@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Scenario Planning for PPM, Portfolio Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Confirm a planning scenario
@@ -26,15 +28,15 @@ Role required: it\_portfolio\_manager
 
 1.  Navigate to Portfolio Planning Workbench from either of two starting points.
 
-<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d178668e68">
+<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d182300e70">
 
 Location
 
-</th><th align="left" id="d178668e71">
+</th><th align="left" id="d182300e73">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d178668e77">
+</th></tr></thead><tbody><tr><td id="d182300e79">
 
 **From application navigator**
 
@@ -44,7 +46,7 @@ Steps
 2.  From the **Portfolio** list, select the portfolio that you want to perform the planning for.
 
 
-</td></tr><tr><td id="d178668e110">
+</td></tr><tr><td id="d182300e112">
 
 **From the portfolio list**
 

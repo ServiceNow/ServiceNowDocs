@@ -1,13 +1,13 @@
 ---
 title: ReleaseOps release notes
-description: The ServiceNow ReleaseOps application enables you to deploy and validate code from development to production in your ServiceNow environments. See the following sections for release notes by version.ReleaseOps was enhanced and updated in the October 2026 release to enable the assessment of deployment requests independently of a release.
+description: The ServiceNow ReleaseOps application enables you to deploy and validate code from development to production in your ServiceNow environments. See the following sections for release notes by version.ReleaseOps was updated in the December 2026 release to address issues and defects.ReleaseOps was enhanced and updated in the October 2026 release to enable the assessment of deployment requests independently of a release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/releaseops-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # ReleaseOps release notes
@@ -23,7 +23,7 @@ The ServiceNow® ReleaseOps application enables you to deploy and validate code 
 -   Schedule releases for routine updates or trigger on-demand releases to fast-track patches and hotfixes.
 -   Resolve deployment issues efficiently with auto-generated deployment tasks that are assigned to the right stakeholders.
 
-See [ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops-landing.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -38,7 +38,29 @@ See [ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/bra
 
 **Parent Topic:**[App development and low-code release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/build-automate-rn-landing.md)
 
-## Version 3.0.2
+## December 2026
+
+ReleaseOps was updated in the December 2026 release to address issues and defects.
+
+### What's new
+
+-   **Banner indicating ReleaseOps configuration issue detected**
+
+    ReleaseOps now displays a banner on the deployment controller when Mutual Transport Layer Security protocol \(mTLS\) is disabled on the controller or on any connected deployment instances. To resolve the issue, enable mTLS on each affected instance in your ReleaseOps pipeline.
+
+
+### What's changed
+
+-   ****
+
+    Work notes for preview problems display correctly. This issue is related to PRB2082193.
+
+-   ****
+
+    Trust profiles are maintained for deployment instances after upgrades. This issue is related to PRB2141883.
+
+
+## October 2026
 
 ReleaseOps was enhanced and updated in the October 2026 release to enable the assessment of deployment requests independently of a release.
 

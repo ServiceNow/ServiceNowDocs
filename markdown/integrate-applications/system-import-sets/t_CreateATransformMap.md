@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Importing data using import sets, Import sets, Imports, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a transform map
@@ -143,7 +145,7 @@ Option to use a secondary database to look up reference fields.
 
  A secondary database is always slightly out of date compared to the primary database. If your import requires completely up-to-date data, don't use secondary storage.
 
- This field appears only when the Secondary Database Pools \[com.glide.secondary\_db\_pools\] plugin has been activated, and the import\_reference\_resoultion secondary database category has been configured and enabled. For more information, see [Large data imports with many reference fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/system-import-sets/c_TroubleshootImportSetPerformance.md).
+ This field appears only when the Secondary Database Pools \[com.glide.secondary\_db\_pools\] plugin has been activated, and the import\_reference\_resoultion secondary database category has been configured and enabled. For more information, see .
 
 </td></tr><tr><td>
 

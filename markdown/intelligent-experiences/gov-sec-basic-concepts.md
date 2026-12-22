@@ -1,25 +1,29 @@
 ---
 title: Basic concepts for AI asset security
-description: Learn more about the AI asset security score, agent map, AI asset security events, and internal and external agents.
+description: Learn more about the AI asset security score, agent map, AI asset security events, and internal and external agents in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-sec-basic-concepts.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-09"
+reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Explore, Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Basic concepts for AI asset security
 
-Learn more about the AI asset security score, agent map, AI asset security events, and internal and external agents.
+Learn more about the AI asset security score, agent map, AI asset security events, and internal and external agents in Super Intelligence Control Tower.
 
 ## AI asset security events
 
 An AI asset security event is an occurrence that involves a potential threat to your environment's security. For example, if a credit card number is detected in LLM output \(output PII violation\). Or, if a user replaces an LLM prompt with a malicious prompt designed to obtain a user's password \(prompt injection\). Each AI asset security event has a threat type assigned. For more information, see [Managing AI asset security reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-reference.md) and [Monitor AI asset security events and recommendations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-use-events.md).
 
 On the Post-runtime tab, the top AI asset security events are organized by threat category to help you prioritize areas to focus on and address. Selecting a cell in the heat map shows a corresponding list of AI asset security events below it.
+
+You can choose how security event severity and insights are determined. For more information, see [Configure security event severity and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configure-security-analyzer-agent.md).
 
 ## AI asset security score
 

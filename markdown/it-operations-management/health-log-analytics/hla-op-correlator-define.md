@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [add log correlator, define log correlator, create log correlator, custom log correlators, log correlator configuration, correlator setup]
 breadcrumb: [Use log correlators to find related alerts, Analyzing and resolving alerts, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add a log correlator to identify related alerts
@@ -29,15 +31,15 @@ For information about the types and functions of log correlators, see [Log corre
 
 1.  Use one of the following methods to add a log correlator.
 
-<table id="choicetable_aks_4jj_dpb"><thead><tr><th align="left" id="d394661e107">
+<table id="choicetable_aks_4jj_dpb"><thead><tr><th align="left" id="d405601e109">
 
 Option
 
-</th><th align="left" id="d394661e110">
+</th><th align="left" id="d405601e112">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d394661e116">
+</th></tr></thead><tbody><tr><td id="d405601e118">
 
 **Add a log correlator for a specific log source**
 
@@ -48,7 +50,7 @@ Procedure
 3.  Select **New**.
 
 
-</td></tr><tr><td id="d394661e155">
+</td></tr><tr><td id="d405601e157">
 
 **Add a log correlator that applies either to all log sources or to only those log sources that become active after you define this log correlator**
 

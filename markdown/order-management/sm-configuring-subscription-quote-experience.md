@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/sm-configuring
 release: brazil
 topic_type: concept
 last_updated: "2026-09-20"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quote Experience configuration for subscriptions
@@ -15,6 +17,8 @@ breadcrumb: [Configure, price, quote apps, Configure, Sales Customer Relationshi
 Subscription workflows provide the data that Quote Experience uses to process amendments and renewals. A system-provided blueprint defines the fields and rules that Quote Experience uses to populate, represent, and validate the data.
 
 The system-provided blueprint components work together to enable Quote Experience to process amendments and renewals accurately. Subscription workflows provide and assign the data, while Quote Experience uses the blueprint to populate the quote, apply business rules, and prevent invalid changes.
+
+**Note:** The following sections apply to subscriptions. Entitlement workflows aren't supported in Quote Experience.
 
 ## Transaction fields
 
@@ -40,11 +44,15 @@ Business rules define how Quote Experience processes the data that subscription 
 
 Business rules work with the transaction fields, line type, and line action to support consistent and accurate quote processing and valid downstream workflows.
 
+These business rules must be imported into the transaction blueprint. See the [CPQ Subscription Business Rules \[KB3230725\]](https://support.servicenow.com/kb?sys_kb_id=124d33e697d4db980ed83bbe2153af66&id=kb_article_view) article in the Now Support knowledge base.
+
 ## Guardrails
 
 Quote Experience applies guardrails to prevent changes that would make an amendment or renewal invalid. For example, a guardrail resets an upsell line quantity to `1` if it was set to less than `1`. It also resets the line end date if it is earlier than the start date.
 
 Guardrails work with the transaction fields, line type, line action, and business rules to maintain the validity of the quote.
+
+These guardrails must be imported into the transaction blueprint. See the [CPQ Subscription Business Rules \[KB3230725\]](https://support.servicenow.com/kb?sys_kb_id=124d33e697d4db980ed83bbe2153af66&id=kb_article_view) article in the Now Support knowledge base.
 
 ## Quote Experience and subscription workflow integration
 

@@ -7,7 +7,7 @@ release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
@@ -19,6 +19,8 @@ Activate the **glide.email.email\_with\_no\_target\_visible\_to\_all** property 
 If the **glide.email.email\_with\_no\_target\_visible\_to\_all** system property isn't set to the recommended value of **false**, then low level users will have access to emails which are not their own.
 
 Ensure that the property **glide.email.email\_with\_no\_target\_visible\_to\_all** is set to **false**.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -68,7 +70,7 @@ Default value
 
 </td><td>
 
-FALSE
+false
 
 </td></tr><tr><td>
 

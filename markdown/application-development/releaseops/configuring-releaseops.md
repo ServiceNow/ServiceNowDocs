@@ -8,7 +8,7 @@ product: ReleaseOps
 classification: releaseops
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [ReleaseOps, deploy changes, update sets, pipeline, ATF, schedule a release, deployment request, deployment analyzer, configure releaseops, install releaseops, large scale deployment ServiceNow]
 breadcrumb: [ReleaseOps, Run, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
@@ -17,12 +17,16 @@ breadcrumb: [ReleaseOps, Run, AI Workflow Factory Prime, Agentic app development
 
 Configure ReleaseOps to move changes from development to testing to production.
 
+## Guided setup
+
 Starting with version 1.2.1 of ReleaseOps, you can complete initial configuration with ReleaseOps guided setup. Use the following procedure to complete ReleaseOps configuration using guided setup:
 
 1.  [Install ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/install-releaseops.md) on each instance that participates in your ReleaseOps ecosystem.
 2.  [Complete ReleaseOps guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/complete-guided-setup.md).
 3.  [Create a custom pipeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/create-release-ops-pipeline.md) to add additional instances and playbook activities tailored to the unique needs of your organization.
 4.  [Set Automated Test Framework \(ATF\) code coverage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/set-atf-code-coverage-threshold.md) to enhance the efficacy of your ATF test suites.
+
+## Manual setup
 
 You can also complete ReleaseOps configuration manually for more complex setup scenarios, and if you need to make additional changes to your ReleaseOps ecosystem after initial configuration. Use the following procedure to complete ReleaseOps manual setup:
 
@@ -32,8 +36,14 @@ You can also complete ReleaseOps configuration manually for more complex setup s
 4.  [Create a custom pipeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/create-release-ops-pipeline.md) to add additional instances and playbook activities tailored to the unique needs of your organization.
 5.  [Set Automated Test Framework \(ATF\) code coverage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/set-atf-code-coverage-threshold.md) to enhance the efficacy of your ATF test suites.
 
+## Mutual Transport Layer Security protocol \(mTLS\)
+
+ReleaseOps uses Mutual Transport Layer Security protocol \(mTLS\) to establish a secure connection between ServiceNow infrastructure and your instances. When you install ReleaseOps, mTLS is automatically enabled and a rolling restart of your instance's application nodes occurs. On some instances, mTLS is turned off, preventing the automatic mTLS activation and rolling restart. If your instance has mTLS turned off, you can submit a catalog item to enable mTLS. For more information, see [Enable Mutual Transport Layer Security protocol \(mTLS\) on an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/enable-mtls-on-instance.md).
+
 -   **[Install ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/install-releaseops.md)**  
 Install ReleaseOps from the ServiceNow Store for the first time.
+-   **[Enable Mutual Transport Layer Security protocol \(mTLS\) on an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/enable-mtls-on-instance.md)**  
+If your instance has mTLS disabled, you can enable mTLS using a Service Catalog item.
 -   **[Complete ReleaseOps guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/complete-guided-setup.md)**  
 Starting with version 1.2.1 of ReleaseOps, guided setup helps to make the initial configuration of ReleaseOps easier. Follow the steps in guided setup to begin using ReleaseOps quickly.
 -   **[Complete ReleaseOps manual setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/configure-new-releaseops-ecosystem.md)**  

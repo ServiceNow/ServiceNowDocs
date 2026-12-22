@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Workplace Core, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Approve employee workplace reservation requests
@@ -26,15 +28,15 @@ Role required: approver\_user
 
 1.  Navigate to a reservation approval task.
 
-<table id="choicetable_dpt_bjp_zlb"><thead><tr><th align="left" id="d718061e73">
+<table id="choicetable_dpt_bjp_zlb"><thead><tr><th align="left" id="d734302e75">
 
 Application
 
-</th><th align="left" id="d718061e76">
+</th><th align="left" id="d734302e78">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d718061e82">
+</th></tr></thead><tbody><tr><td id="d734302e84">
 
 **Now Mobile**
 

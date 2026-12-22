@@ -8,6 +8,18 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 20
 breadcrumb: [Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up Threat Intelligence
@@ -75,18 +87,6 @@ Contains roles
 
 </th></tr></thead><tbody><tr><td>
 
-Threat Administrator\[sn\_ti.admin\]
-
-</td><td>
-
-Has full control over all threat properties, SLAs, and notifications.
-
-</td><td>
-
-sn\_ti.write
-
-</td></tr><tr><td>
-
 Threat Reader\[sn\_ti.read\]
 
 </td><td>
@@ -95,7 +95,7 @@ Has read access to threat information.
 
 </td><td>
 
-sn.sec\_cmn.int\_read
+sn\_sec\_cmn.int\_read
 
 </td></tr><tr><td>
 
@@ -1005,7 +1005,7 @@ Option to define the duration until which the automated threat lookup of the obs
 
 Do not run automated threat lookup on an observable if already run. sn\_ti.enable\_threat\_lookup\_bypass
 
- **Note:** You need to define the duration in the next property \(sn\_ti.threat\_lookup\_bypass\_times\).
+ **Note:** You need to define the duration in the next property \(sn\_ti.threat\_lookup\_bypass\_time\).
 
 </td><td>
 
@@ -1294,15 +1294,15 @@ Role required: sn\_ti.admin
 
 5.  Fill in the fields in the **Collection Service Configuration** section, as appropriate.
 
-<table id="choicetable_fn4_l4l_wmb"><thead><tr><th align="left" id="d76643e2728">
+<table id="choicetable_fn4_l4l_wmb"><thead><tr><th align="left" id="d77669e2729">
 
 Field
 
-</th><th align="left" id="d76643e2731">
+</th><th align="left" id="d77669e2732">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d76643e2737">
+</th></tr></thead><tbody><tr><td id="d77669e2738">
 
 **Collection Info Service endpoint**
 
@@ -1310,7 +1310,7 @@ Description
 
 A TAXII Collection is an interface to a logical repository of CTI objects provided by a TAXII Server and is used by TAXII Clients to send information to the TAXII Server or request information from the TAXII Server. A TAXII Server can host multiple Collections per API Root, and Collections are used to exchange information in a request–response manner.
 
-</td></tr><tr><td id="d76643e2749">
+</td></tr><tr><td id="d77669e2750">
 
 **Use REST message**
 
@@ -1318,7 +1318,7 @@ A TAXII Collection is an interface to a logical repository of CTI objects provid
 
 Select this option if you require a REST message to access the TAXII profile. The **Collection Info Service REST message** and **Collection Info Service REST method** fields become required.
 
-</td></tr><tr><td id="d76643e2764">
+</td></tr><tr><td id="d77669e2765">
 
 **Collection Info Service REST message**
 
@@ -1326,7 +1326,7 @@ Select this option if you require a REST message to access the TAXII profile. Th
 
 Click the lookup icon, and select the REST message from the list or click **New** to define a new REST message.
 
-</td></tr><tr><td id="d76643e2776">
+</td></tr><tr><td id="d77669e2777">
 
 **Collection Info Service REST method**
 

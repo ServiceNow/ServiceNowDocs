@@ -1,22 +1,22 @@
 ---
 title: Edit a notification
-description: Edit notifications for Core Business Suite business units through the Now Assist conversational experience.
+description: Edit notifications for Core Business Suite business units through the ServiceNow Otto conversational experience.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/core-business-suite/edit-existing-notification-using-na.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Configure Core Business Suite using Otto, Configure, Core Business Suite]
+breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Core Business Suite]
 ---
 
 # Edit a notification
 
-Edit notifications for Core Business Suite business units through the Now Assist conversational experience.
+Edit notifications for Core Business Suite business units through the ServiceNow Otto conversational experience.
 
 ## Before you begin
 
-Ensure that Now Assist in Virtual Agent is installed. For more information, see .
+Ensure that ServiceNow Otto in Virtual Agent is installed.
 
 Role required: admin, sn\_cbs.admin
 
@@ -32,11 +32,11 @@ Role required: admin, sn\_cbs.admin
 
 4.  Select **Notifications** under the business unit you want to configure \(for example, Human Resources, Legal, Finance, Health and Safety, Workplace Services, or Source-to-Pay\).
 
-5.  Select **Configure with Now Assist**.
+5.  Select **Configure with ServiceNow Otto**.
 
-    Now Assist opens the conversational panel, detects the current page context, and invokes the Notification Agent.
+    ServiceNow Otto opens the conversational panel, detects the current page context, and invokes the Notification Agent.
 
-    **Note:** Now Assist guides you through follow‑up questions and requests confirmation before saving changes.
+    **Note:** ServiceNow Otto guides you through follow‑up questions and requests confirmation before saving changes.
 
 6.  Select **Edit an existing notification**, or enter a natural‑language prompt.
 
@@ -47,18 +47,16 @@ Role required: admin, sn\_cbs.admin
     -   `Edit/update/modify notification for managers when direct reports open an [BU name] request`.
 7.  Enter the name of the email notification when prompted.
 
-    Now Assist retrieves the notification record and displays a link for review.
+    ServiceNow Otto retrieves the notification record and displays a link for review.
 
 8.  Review the notification record.
 
 9.  Enter the changes you want to make.
 
-    Now Assist applies your updates and presents the revised notification details.
+    ServiceNow Otto applies your updates and presents the revised notification details.
 
 10. Review the updated notification details and confirm.
 
-    Now Assist saves the changes and displays a success message.
+    ServiceNow Otto saves the changes and displays a success message.
 
-
-**Parent Topic:**[ServiceNow Otto for Core Business Suite \(CBS\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/now-assist-cbs.md)
 

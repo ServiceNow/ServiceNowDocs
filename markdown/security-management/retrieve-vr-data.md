@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Retrieve Vulnerability and exposure data with generative AI
@@ -111,6 +115,6 @@ The Security Exposure Management Workspace is supported by Unified Security Expo
     -   Be sure to check the answers for accuracy.
 5.  Enter follow up questions as needed.
 
-    See  for a list of sample questions to help you get started.
+    See [Sample queries for the Retrieve Vulnerability Response data agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/now-assist-vr-retrieve-qbank.md) for a list of sample questions to help you get started.
 
 

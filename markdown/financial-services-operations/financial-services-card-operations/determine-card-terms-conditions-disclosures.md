@@ -9,7 +9,9 @@ classification: financial-services-card-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Setting up a new credit card account, Use, Card Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Setting up a new credit card account, Manage credit card service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Determine a card's Terms and Conditions and Disclosures for a customer
@@ -34,15 +36,15 @@ This credit card task is automatically created for a new credit card case when t
 
 3.  Open the task from a credit card service case or from the Credit Card Task list.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d93101e129">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d95857e131">
 
 Option
 
-</th><th align="left" id="d93101e132">
+</th><th align="left" id="d95857e134">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d93101e138">
+</th></tr></thead><tbody><tr><td id="d95857e140">
 
 **From a credit card service case**
 
@@ -53,7 +55,7 @@ Steps
 3.  In the case, click the **Tasks** tab and select the credit card task.
 
 
-</td></tr><tr><td id="d93101e171">
+</td></tr><tr><td id="d95857e173">
 
 **From the Credit Card Task list**
 

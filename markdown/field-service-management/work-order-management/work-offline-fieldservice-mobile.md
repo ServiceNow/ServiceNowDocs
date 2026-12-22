@@ -10,6 +10,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Working offline on ServiceNow Agent
@@ -47,15 +55,15 @@ You can view a list of all actions taken when your device was offline and the ti
 
 5.  Do one of the following to download data and go offline.
 
-<table id="choicetable_yld_hym_wfb"><thead><tr><th align="left" id="d51778e213">
+<table id="choicetable_yld_hym_wfb"><thead><tr><th align="left" id="d52939e217">
 
 To
 
-</th><th align="left" id="d51778e216">
+</th><th align="left" id="d52939e220">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d51778e222">
+</th></tr></thead><tbody><tr><td id="d52939e226">
 
 **Take the app offline when the data is downloaded.**
 
@@ -65,7 +73,7 @@ Do this
 2.  Tap **Download cache &amp; go offline**.
  The app takes a few minutes to download the data and then takes the app offline. You can click **cancel** if you do not want to download data and go offline.
 
-</td></tr><tr><td id="d51778e253">
+</td></tr><tr><td id="d52939e257">
 
 **Manually download the data and then choose to take the app offline.**
 
@@ -86,15 +94,15 @@ Do this
     -   To clear the cache, tap **Clear cache**.
 7.  Synchronize updated records.
 
-<table id="choicetable_ufz_wr3_zfb"><thead><tr><th align="left" id="d51778e323">
+<table id="choicetable_ufz_wr3_zfb"><thead><tr><th align="left" id="d52939e327">
 
 To
 
-</th><th align="left" id="d51778e326">
+</th><th align="left" id="d52939e330">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d51778e332">
+</th></tr></thead><tbody><tr><td id="d52939e336">
 
 **Synchronize the data when your mobile device is offline**
 
@@ -105,7 +113,7 @@ Do this
 3.  Tap **Go Online &amp; Sync**.
 
 
-</td></tr><tr><td id="d51778e363">
+</td></tr><tr><td id="d52939e367">
 
 **Synchronize the data after your mobile device is connected online**
 
@@ -166,6 +174,13 @@ With your Field Service instance on your mobile device in offline mode, you can:
 -   **Complete questionnaire**
 
     Take questionnaires when mobile is offline. For more information, see [Complete questionnaire](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/complete-questionnaire-mobile-app.md).
+
+    **Note:** The server generates a questionnaire when a work order task meets the questionnaire's trigger condition, such as a change of state to **Work in progress**. If you set a task to **Work in progress** while offline, the questionnaire isn't generated and the **Take questionnaire** button doesn't appear. To get the questionnaire:
+
+    1.  Go online so that the server can generate the questionnaire.
+    2.  Tap **Update cache**.
+    3.  Go offline again.
+    The **Take questionnaire** button then appears on the task.
 
 
 You can close work order SLAs in offline mode. The Field Service mobile application records the device timestamp when the SLA was closed. After you connect your device online and synchronize the data, the SLA admin can repair the SLA to display the actual time the SLA was closed.

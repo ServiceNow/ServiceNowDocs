@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/itsm-cr
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [AI agent, incident creation, workflow]
 breadcrumb: [IT Service Management AI agents, IT Service Management, AI agents library, AI agents and agentic workflows, Enable AI Experiences]
 ---
@@ -16,6 +16,8 @@ breadcrumb: [IT Service Management AI agents, IT Service Management, AI agents l
 Use this AI agent to log IT support requests. It responds to requests such as "create an incident," "raise an incident," "open an IT ticket," or "raise an IT support ticket."
 
 ## Workflow
+
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
 
 This agent first attempts to resolve the problem with self-service solutions. If the problem persists, it drafts a structured IT support incident, confirms the details with the user for accuracy, and creates the official record for tracking.
 

@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/test-activate-ai-specialist.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-18"
+last_updated: "2026-11-22"
 reading_time_minutes: 2
 keywords: [test, activate AI specialist, AI specialist, AIOps, NOC]
-breadcrumb: [Onboard the AIOps specialist, AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [Onboard the AIOps specialist, AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Test and activate the AIOps AI Specialist
@@ -17,7 +19,8 @@ Run the AI Specialist with a real alert to preview its output before it goes liv
 
 ## Before you begin
 
--   the AIOps Specialist has completed the onboarding. See [Onboard the AIOps specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/onboard-ai-specialist.md).
+-   All AI agents and skills that the AI Specialist uses are enabled. A system admin enables them in bulk in the Configuration Console. See [Configure AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/conf-console-ai-specialist.md).
+-   The AIOps Specialist has completed the onboarding. See [Onboard the AIOps specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/onboard-ai-specialist.md).
 -   At least one alert available that matches the configured scope.
 -   Role required: evt\_mgmt\_admin or evt\_aiops\_manager
 
@@ -26,6 +29,8 @@ Run the AI Specialist with a real alert to preview its output before it goes liv
 1.  On the AIOps AI Specialist page, select the **Test** tab.
 
     The test panel opens.
+
+    **Important:** If the AI agents and skills are disabled, **Run** is disabled for all roles. Ask a system admin to enable them in the Configuration Console.
 
 2.  Select a single alert from your environment to run the test against.
 
@@ -46,6 +51,8 @@ Run the AI Specialist with a real alert to preview its output before it goes liv
 5.  Select **Save**.
 
 6.  When you're satisfied with the results, select **Add to team**.
+
+    **Important:** If any required AI agents or skills are disabled, **Add to team** is blocked and a warning appears. Ask a system admin to enable them in the Configuration Console.
 
 
 ## Result

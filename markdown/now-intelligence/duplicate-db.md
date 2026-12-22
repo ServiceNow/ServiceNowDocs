@@ -7,8 +7,12 @@ release: brazil
 topic_type: task
 last_updated: "2025-10-27"
 reading_time_minutes: 2
-keywords: [How to copy a dashboard, How to copy inline dashboards]
+keywords: [dashboard duplication, dashboard copying, inline dashboards, dashboard tab duplication, dashboard tabs, inline editor]
 breadcrumb: [Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Duplicate a Platform Analytics dashboard

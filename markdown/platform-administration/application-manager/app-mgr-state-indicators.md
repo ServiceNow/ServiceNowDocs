@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Reference, Application Manager, Administering applications, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Application state indicators in Application Manager
@@ -66,7 +68,7 @@ The application version isn't compatible with either the family or patch version
 
 </td><td>
 
-Select a compatible application version from the version selector in the application details. If no compatible version is available, consider upgrading your ServiceNow AI Platform instance. For more information about upgrading your instance, see [Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/rn-prepare-landing-page.md).
+Select a compatible application version from the version selector in the application details. If no compatible version is available, consider upgrading your ServiceNow AI Platform instance. For more information about upgrading your instance, see .
 
 </td></tr><tr><td>
 

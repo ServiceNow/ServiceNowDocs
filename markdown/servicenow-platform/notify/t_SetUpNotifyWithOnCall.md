@@ -40,7 +40,7 @@ Set up Notify with On-Call Scheduling for the first time or migrate from On-Call
 
 5.  Select the **On-Call: Assign by Acknowledgement** workflow.
 
-6.  Click the workflow menu icon in the title bar and select **Copy** to copy the **On-Call: Assign by Acknowledgement per rota** workflow.
+6.  Select the workflow menu icon in the title bar and select **Copy** to copy the **On-Call: Assign by Acknowledgement per rota** workflow.
 
     Save the copied workflow under a different name than what it is named by default.
 
@@ -60,7 +60,7 @@ Set up Notify with On-Call Scheduling for the first time or migrate from On-Call
 
 13. In the **Trigger workflow** field, select the On-call: Assign by Acknowledgement workflow.
 
-14. Click **Update.**
+14. Select **Update.**
 
 15. Repeat the previous 3 steps for each assignment trigger rule.
 

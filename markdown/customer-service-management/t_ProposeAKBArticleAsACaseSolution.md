@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Resolve cases with knowledge and community content
@@ -42,15 +44,15 @@ Customer service case managers can use the Demand Insights for Cases dashboard t
 
 4.  Perform any of the following steps.
 
-<table id="choicetable_i5f_ckh_ndb"><thead><tr><th align="left" id="d206113e125">
+<table id="choicetable_i5f_ckh_ndb"><thead><tr><th align="left" id="d212645e127">
 
 To
 
-</th><th align="left" id="d206113e128">
+</th><th align="left" id="d212645e130">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d206113e134">
+</th></tr></thead><tbody><tr><td id="d212645e136">
 
 **Attach a knowledge article to the case**
 
@@ -64,7 +66,7 @@ The knowledge article is displayed in **Activities** as a work note and is visib
 3.  To make the article visible to customers, click **Post**.
  **Note:** You cannot attach Communities content to the Case form.
 
-</td></tr><tr><td id="d206113e175">
+</td></tr><tr><td id="d212645e177">
 
 **Mark the content as helpful for resolving the associated case**
 
@@ -72,7 +74,7 @@ The knowledge article is displayed in **Activities** as a work note and is visib
 
 Click **This helped** in the pop-up window.
 
-</td></tr><tr><td id="d206113e187">
+</td></tr><tr><td id="d212645e189">
 
 **Scroll to previous or next result**
 

@@ -17,13 +17,13 @@ Policies are governance rules on your ServiceNow instance that control what Serv
 
 ServiceNow Arc is an autonomous AI agent that runs commands, reads and writes files, and reaches external systems on behalf of users. Because the agent acts for users, your organization needs control over what the agent can do.
 
-Policies give you that control. You author policies on the ServiceNow instance, and every ServiceNow Arc client enforces them on every action before the action runs. Users work within the boundaries set and approve actions when a policy requires it. Policies are the centrally managed rules and governance components that control what the agent can and can't do, preventing it from taking actions outside the boundaries you define.
+Policies give you that control. You author policies on the ServiceNow instance, and every ServiceNow Arc client enforces them on every action before the action runs. Users work within the boundaries you set and approve actions when a policy requires it. Centrally managed policies control what the agent can and can't do, and help keep its actions within the boundaries you define.
 
 The following properties make policy a governance mechanism rather than guidance:
 
 -   **Central authoring**
 
-    Policies live in ServiceNow tables on your instance, not in local configuration that a user can edit.
+    Policies are stored in ServiceNow tables on your instance, not in local configuration that a user can edit.
 
     You can author policies in Arc tables or in Control Tower, on the **Arc policies** tab under **Govern** &gt; **Policies**. For more information, see [Manage Arc agent policies in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/manage-arc-policies-aict.md).
 
@@ -38,7 +38,7 @@ The following properties make policy a governance mechanism rather than guidance
 
 ## How policy reaches the client
 
-The instance merges every policy that applies to a user and sends the client one effective policy bundle. Clients never see the individual policy records.
+The instance merges every policy that applies to a user and sends the client one effective policy bundle. Clients don't receive the individual policy records.
 
 When you change a policy, the instance pushes the change to clients in near real time. Clients also check for changes in case they miss a push. Users can see the last policy sync time in their ServiceNow Arc application under **Settings** &gt; **Agent Sandbox**.
 
@@ -46,18 +46,18 @@ A policy bundle doesn't expire. If the instance becomes unreachable, the client 
 
 ## Default Policy
 
-Every instance includes the **Default Policy**. It's active, applies to all users, and includes values for all seven policy components. You can't edit or delete the **Default Policy**, or add rules to it. To change its behavior, create a policy with a lower priority number. For more information, see [Policy stacking and precedence in ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/policy-stacking-precedence-cowork.md).
+Every instance includes the **Default Policy**. It's active, applies to all users, and includes values for every policy component. You can't edit or delete the **Default Policy**, or add rules to it. To change its behavior, create a policy with a lower priority number. For more information, see [Policy stacking and precedence in ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/policy-stacking-precedence-cowork.md).
 
 For what each component controls, see [Policy components in ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/policy-components-cowork.md).
 
 -   **[Policy components in ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/policy-components-cowork.md)**  
-A ServiceNow Arc policy has seven components, each controlling a different part of what the agent can do.
+A ServiceNow Arc policy is made up of components, each controlling a different part of what the agent can do.
 -   **[Action approval flow in ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/action-approval-flow-cowork.md)**  
 Tool gates, approval patterns, and auto approval determine whether each action in Arc runs, requires approval, or is blocked.
 -   **[Policy stacking and precedence in ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/policy-stacking-precedence-cowork.md)**  
-When more than one policy applies to a user, ServiceNow Arc merges them and resolves conflicts by priority in a fixed order, specificity, and restrictiveness.
--   **[How policy affects ServiceNow Arc users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/policy-effect-cowork-users.md)**  
-Your administrator's policies decide what ServiceNow Arc can do for you. You see the result as approval prompts and blocked actions, and you can narrow some permissions yourself.
+When more than one policy applies to a user, ServiceNow Arc merges them and resolves conflicts by priority, then specificity, then restrictiveness.
+-   **[Policy effects on ServiceNow Arc users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/policy-effect-cowork-users.md)**  
+Your administrator's policies determine what ServiceNow Arc can do for you. You see the result as approval prompts and blocked actions, and you can narrow some permissions yourself.
 
 **Parent Topic:**[Exploring ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-cowork-exploring.md)
 

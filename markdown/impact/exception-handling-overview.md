@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/impact/exception-handling-overv
 release: brazil
 topic_type: concept
 last_updated: "2026-11-03"
-reading_time_minutes: 5
+reading_time_minutes: 6
 keywords: [exceptions, exception reasons, exception approval, findings, governance]
 breadcrumb: [Prevent technical debt with real-time code fixes, Platform Health, Using Impact, Impact]
 ---
@@ -41,6 +41,13 @@ Administrators control the approval behavior in Scan Engine Properties, such as 
 \[Omitted image "exception-lifecycle-flowchart.png"\] Alt text: The developer lifecycle for submitting an exception.
 
 An exception reason moves through four states: Not Yet Requested, Requested, Approved, and Rejected.
+
+|State|What it means|What happens next|
+|-----|-------------|-----------------|
+|Not Yet Requested|A developer saved the exception as a draft.|The developer can update the reason, save it as a draft again, or submit it for approval.|
+|Requested|The developer submitted the exception for approval, and the reason is read-only.|An exception approver approves or rejects the exception.|
+|Approved|An approver approved the exception, and the finding is excluded from technical debt.|The reason stays read-only.|
+|Rejected|An approver rejected the exception.|The developer updates the reason, and then saves it as a draft or submits it for approval again.|
 
 ## Finding levels and exception eligibility
 

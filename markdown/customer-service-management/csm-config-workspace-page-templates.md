@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-13"
 reading_time_minutes: 2
 breadcrumb: [Record pages and page templates, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace page templates

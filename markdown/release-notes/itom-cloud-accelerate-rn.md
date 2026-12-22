@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [ITOM Cloud Accelerate, release notes, RN, Cloud Services Catalog, deprecation, CSC Content Pack, Cloud Services Catalog, deprecation, Cloud Services Catalog Terraform Connector, Terraform, deprecation, Cloud Configuration Governance, CCG, deprecation, CCG Content Pack, Cloud Configuration Governance, deprecation, Cloud Action Library, CAL, deprecation, Cloud Config Management, deprecation, Cloud Provisioning and Governance, deprecation]
-breadcrumb: [IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [IT Operations Management release notes, Product release notes]
 ---
 
 # ITOM Cloud Accelerate release notes
@@ -23,7 +23,7 @@ The ServiceNow® ITOM Cloud Accelerate applications streamline cloud automation 
 -   Scan for violations of best-practice norms and remediate configuration drift with Cloud Configuration Governance.
 -   Drive hyperautomation for the cloud using the ready-to-use actions and subflows in the Cloud Action Library.
 
-See [ITOM Cloud Accelerate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-cloud-accelerate-landing-page.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 

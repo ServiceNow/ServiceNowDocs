@@ -1,6 +1,6 @@
 ---
 title: Create notification preference rule
-description: Define your preferred notification methods and delivery channels for receiving alerts whenever an escalation ticket is raised.
+description: Create a notification preference rule to choose how and when you receive alerts whenever an escalation ticket is raised.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/create-notification-preference-rule.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring On-Call Scheduling in Service Operations Workspace, On-Call Scheduling in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create notification preference rule
 
-Define your preferred notification methods and delivery channels for receiving alerts whenever an escalation ticket is raised.
+Create a notification preference rule to choose how and when you receive alerts whenever an escalation ticket is raised.
 
 ## Before you begin
 
@@ -51,7 +53,7 @@ Role required: itil, rota\_manager, rota\_admin
 
 
 -   **[Edit on-call team preferences using the Teams menu](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/oncall-team-preference-tab-in-teams.md)**  
-Use the **Teams** menu to edit the on-call preferences for a selected team.
+Set on-call shift managers, PTO requests, shift overlap, and week start day preferences for a team from the **Teams** menu.
 -   **[Manage delivery channel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/work-on-a-notification-preference-rule-in-sow.md)**  
 Add, edit, and delete delivery channels for notification preference rules in Service Operations Workspace.
 

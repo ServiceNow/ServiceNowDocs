@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure email agentic workflows, Use agentic workflows in emails, Notification agent and agentic workflows in Notifications, Notifications, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create and associate actions for intent
@@ -34,15 +36,15 @@ Subflows must be created to invoke subflows to associate an action to the intent
 
 5.  Select the **Type** based on the criteria defined for the intent.
 
-<table id="choicetable_ovz_ssv_3hc"><thead><tr><th align="left" id="d329306e114">
+<table id="choicetable_ovz_ssv_3hc"><thead><tr><th align="left" id="d338693e116">
 
 Type
 
-</th><th align="left" id="d329306e117">
+</th><th align="left" id="d338693e119">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d329306e123">
+</th></tr></thead><tbody><tr><td id="d338693e125">
 
 **Subflow Invocation**
 
@@ -50,7 +52,7 @@ Action
 
 Select the **Subflow** tab and select the subflow that must be triggered when the intent is matched. To create subflows see, [Create a subflow in Workflow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/create-subflow.md)
 
-</td></tr><tr><td id="d329306e138">
+</td></tr><tr><td id="d338693e140">
 
 **Reply Email**
 

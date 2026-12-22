@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Adding details for your bot process, Configuring a bot process record, Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Unassign an attended user or group from an attended bot process in RPA Hub
@@ -32,15 +34,15 @@ Role required: sn\_rpa\_fdn.rpa\_release\_manager, sn\_rpa\_fdn.rpa\_support\_us
 
 5.  On the **Attended Users/Groups** tab, do one of the following actions.
 
-<table id="choicetable_wh5_mgl_frb"><thead><tr><th align="left" id="d131916e149">
+<table id="choicetable_wh5_mgl_frb"><thead><tr><th align="left" id="d130879e151">
 
 Option
 
-</th><th align="left" id="d131916e152">
+</th><th align="left" id="d130879e154">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d131916e158">
+</th></tr></thead><tbody><tr><td id="d130879e160">
 
 **To delete a user**
 
@@ -50,7 +52,7 @@ Action
 2.  Select **Delete**.
 
 
-</td></tr><tr><td id="d131916e179">
+</td></tr><tr><td id="d130879e181">
 
 **To delete a group**
 

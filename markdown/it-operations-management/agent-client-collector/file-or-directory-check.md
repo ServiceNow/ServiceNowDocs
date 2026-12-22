@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-29"
 reading_time_minutes: 1
 breadcrumb: [Agent Client Collector checks – credential and permission requirements, ACC-M reference, Agent Client Collector reference, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # File or directory check

@@ -7,9 +7,11 @@ release: brazil
 product: Time Card Management
 classification: time-card-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 4
 breadcrumb: [Time Sheet Portal, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create time cards and log time through Time Sheet Portal
@@ -27,15 +29,15 @@ After you create time cards in Time Sheet Portal, log time in the time cards.
 
 2.  Create time cards in the **Logged Time Cards** section using any of the following options.
 
-<table id="choicetable_uks_jpt_vz"><thead><tr><th align="left" id="d365104e124">
+<table id="choicetable_uks_jpt_vz"><thead><tr><th align="left" id="d375332e126">
 
 Option
 
-</th><th align="left" id="d365104e127">
+</th><th align="left" id="d375332e129">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d365104e133">
+</th></tr></thead><tbody><tr><td id="d375332e135">
 
 **Generate time cards for assigned projects or project tasks**
 
@@ -51,7 +53,7 @@ Steps
     -   The **Allow time card reporting on** field on the [project form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-management/t_CreateAProject.md) determines the level at which the time cards are created for project tasks.
 
 
-</td></tr><tr><td id="d365104e191">
+</td></tr><tr><td id="d375332e193">
 
 **__Copy time cards from a previous time sheet__**
 
@@ -66,7 +68,7 @@ Steps
     -   Time cards for all the non-task categories, such as meetings and trainings, are copied from the selected time sheet. If a time card for a non-task category exists, a duplicate time card is created while copying.
 
 
-</td></tr><tr><td id="d365104e236">
+</td></tr><tr><td id="d375332e238">
 
 **Create a time card from the Tasks, Group Tasks, or Other tab**
 
@@ -77,7 +79,7 @@ Steps
 
 **Note:** **Add to Time Sheet** creates a time card with the default rate type of the user, if it exists.
 
-</td></tr><tr><td id="d365104e270">
+</td></tr><tr><td id="d375332e272">
 
 **Create multiple time cards from the Tasks tab**
 
@@ -87,7 +89,7 @@ Steps
 2.  Click **Add selected to Time Sheet**.
 
 
-</td></tr><tr><td id="d365104e295">
+</td></tr><tr><td id="d375332e297">
 
 **Create a time card for unassigned task**
 
@@ -104,15 +106,15 @@ Steps
 
 3.  In the **Logged Time Cards** section, log time in a time card.
 
-<table id="choicetable_ixh_s1h_d1b"><thead><tr><th align="left" id="d365104e374">
+<table id="choicetable_ixh_s1h_d1b"><thead><tr><th align="left" id="d375332e376">
 
 Option
 
-</th><th align="left" id="d365104e377">
+</th><th align="left" id="d375332e379">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d365104e383">
+</th></tr></thead><tbody><tr><td id="d375332e385">
 
 **Through inline editing**
 
@@ -122,7 +124,7 @@ Steps
 2.  Edit the values as required.
 
 
-</td></tr><tr><td id="d365104e404">
+</td></tr><tr><td id="d375332e406">
 
 **Through time card form**
 
@@ -134,7 +136,7 @@ Steps
 4.  Click **Save**.
 
 
-</td></tr><tr><td id="d365104e440">
+</td></tr><tr><td id="d375332e442">
 
 **Add notes to time cards**
 

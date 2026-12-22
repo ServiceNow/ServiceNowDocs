@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Walk-up Experience for Customer Service Management
@@ -18,7 +20,7 @@ Set up Walk-up Experience to match your organization's service requirements, inc
 
 ## Before you begin
 
-Role required: admin
+Role required: sn\_csm\_walkup.walkup\_admin
 
 ## About this task
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Using ServiceNow Otto for IT Service Management \(ITSM\) Generative AI skills
@@ -20,14 +22,7 @@ If you have the itil role, you can summarize the chat interactions with a reques
 **Note:**
 
 -   If you want a subset of users with itil role to access the ServiceNow Otto for IT Service Management \(ITSM\) skills, you can create a role or a group for those users. For more information, see [Create a new role or a group to access Now Assist skills](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2078019).
--   Some of the Now Assist for ITSM skills are now turned on by default. The skill will be automatically available to appropriate role users for the application.
-
-    When new customers install a Now Assist product, designated skills are turned on automatically.
-
-    **Note:** For existing users who upgrade, there will be no change to the skill activation.
-
-    For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
-
+-   Starting with the December 2026 release, the generative AI skills are turned off by default.
 -   By default, all skills exist in the global domain. When you use AI in a domain-separated environment, users are only able to access data in their domain. For example, if a user uses the summarization skill, AI only uses material that exists in the user's domain when generating that summary. Additionally, there is no co-mingling of data for domain-separated instances when using generative AI skills. The data resides only on the instance, and the shared services used for generative AI do not persist any requests \(prompts\) and responses. For more information, see [Domain separation in the AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/domain-separation-in-the-now-assist-admin-console.md). \(Note that global domain is not the same as global scope. For more information, see [Exploring Next Experience pickers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/next-experience-pickers.md).\)
 
 
@@ -35,7 +30,7 @@ If you have the itil role, you can summarize the chat interactions with a reques
 |----------|-----------|----|
 |Chat summarization|Summarizes the Virtual Agent chat conversation between a live agent and a requester in Service Operations Workspace for ITSM.|[Summarize a chat conversation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/generate-chat-summary-interaction-now-assist-itsm.md)|
 |Sidebar discussion summarization|Generates summaries of Sidebar chat discussions between agents, requesters, and subject matter experts.|[Summarize a sidebar discussion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/now-assist-itsm-sidebar-discussion.md)|
-|Incident summarization|Generates summaries of incident details to quickly understand the incident context and respond to a requester's inquiries.|[Summarize an incident by using ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/summarize-incident-now-assist.md)[Summarize an incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/summarize-incident-now-assist.md)|
+|Incident summarization|Generates summaries of incident details to quickly understand the incident context and respond to a requester's inquiries.|[Summarize an incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/summarize-incident-now-assist.md)|
 |Incident reassignment summarization|Provides information about the incident when assigning it to another agent or assignment group by summarizing all actions until hand off.|[Summarize an incident on reassignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/reassign-incident-now-assist-itsm.md)|
 |Change request summarization|Quickly captures the important details of a change request including the current status.|[Summarize a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/summarize-change-now-assist.md)|
 |Change request risk explanation|Explains the risk assessment of a change request to help agents understand potential impacts.|[Explain a change request risk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-for-it-service-management-itsm/change-risk-exp-now-assist.md)|

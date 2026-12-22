@@ -9,6 +9,8 @@ last_updated: "2026-11-16"
 reading_time_minutes: 3
 keywords: [installed components, roles, scheduled job, sync log]
 breadcrumb: [EMR Provider Directory Sync, Healthcare Integrations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with the EMR Provider Directory Sync

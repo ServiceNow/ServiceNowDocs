@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [List view in SIR Workspace, Explore, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Apply quick filters on Security Incidents and Response Tasks lists
@@ -30,7 +34,7 @@ Role required: sn\_si.analyst
 
     The Quick Filter page displays all the currently selected filters with the counts of the number of records matching each filter.
 
-4.  Select one or more filters apply on the selected view.
+4.  Select one or more filters to apply on the selected view.
 
     **Note:**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-16"
 reading_time_minutes: 2
 breadcrumb: [Issue workflows, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure approvals for a workflow

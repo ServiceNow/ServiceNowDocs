@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [Microsoft Exchange Online, security tags, security incident response]
 breadcrumb: [Microsoft Exchange Online integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Edit security tags for the Microsoft Exchange Online integration
@@ -18,7 +23,7 @@ You can edit the names and colors of the security tags in your ServiceNow AI Pla
 
 ## Before you begin
 
-By default, the security tags are enabled in your ServiceNow AI Platform® instance if you select the **Display Tags** option during the configuration step. You can edit tag colors and names, and assign tags to security tag groups to help you organize them in your ServiceNow AI Platform® instance. For example, you can change the colors of tags so that the start tag of a capability is one color, and the completion tag is another color to match the other security tags that are enabled in your ServiceNow AI Platform® instance. These different colors can help you quickly identify when workflows start and are successfully completed. If you decide that you do not need a specific tag, without disabling tagging for the integration, you can also disable a single tag from the tag record. If disabled, this tag is no longer displayed on the related security incidents. For more information on how to set up security tag groups and tags, see Set up security tag groups and tags on the [Servicenow Product Documentation website](https://www.servicenow.com/docs).
+By default, the security tags are enabled in your ServiceNow AI Platform® instance if you select the **Display Tags** option during the configuration step. You can edit tag colors and names, and assign tags to security tag groups to help you organize them in your ServiceNow AI Platform® instance. For example, you can change the colors of tags so that the start tag of a capability is one color, and the completion tag is another color to match the other security tags that are enabled in your ServiceNow AI Platform® instance. These different colors can help you quickly identify when workflows start and are successfully completed. If you decide that you do not need a specific tag, without disabling tagging for the integration, you can also disable a single tag from the tag record. If disabled, this tag is no longer displayed on the related security incidents. For more information on how to set up security tag groups and tags, see Set up security tag groups and tags on the [ServiceNow Product Documentation website](https://www.servicenow.com/docs).
 
 Role required: sn\_si.admin
 
@@ -38,15 +43,15 @@ Role required: sn\_si.admin
 
 6.  In the record that is displayed, edit the fields.
 
-<table id="choicetable_ohy_xpv_bgb"><thead><tr><th align="left" id="d177533e160">
+<table id="choicetable_ohy_xpv_bgb"><thead><tr><th align="left" id="d182052e170">
 
 Option
 
-</th><th align="left" id="d177533e163">
+</th><th align="left" id="d182052e173">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d177533e169">
+</th></tr></thead><tbody><tr><td id="d182052e179">
 
 **Name**
 
@@ -54,7 +59,7 @@ Description
 
 Unique name for the security tag.
 
-</td></tr><tr><td id="d177533e178">
+</td></tr><tr><td id="d182052e188">
 
 **Color**
 
@@ -62,7 +67,7 @@ Unique name for the security tag.
 
 Security tag color. Select a color from the choice list.
 
-</td></tr><tr><td id="d177533e187">
+</td></tr><tr><td id="d182052e197">
 
 **Security Tag Group**
 
@@ -70,7 +75,7 @@ Security tag color. Select a color from the choice list.
 
 Name of the security tag group. Click the information icon to view the available groups. Default is Metatag group.
 
-</td></tr><tr><td id="d177533e196">
+</td></tr><tr><td id="d182052e206">
 
 **Enforce restricted access**
 
@@ -78,7 +83,7 @@ Name of the security tag group. Click the information icon to view the available
 
 Select this option to assign read and write roles needed by users to read or write to records that have this security tag. Default is cleared.
 
-</td></tr><tr><td id="d177533e206">
+</td></tr><tr><td id="d182052e216">
 
 **Order**
 
@@ -86,7 +91,7 @@ Select this option to assign read and write roles needed by users to read or wri
 
 Specify the order the tag appears on forms or within a list. Default is 100.To set the order on the list, enter a value. For example, 100, 200, 300, 400. The tag with the lowest the number is displayed first on the list. The profile with the highest number is displayed last.
 
-</td></tr><tr><td id="d177533e218">
+</td></tr><tr><td id="d182052e228">
 
 **Active**
 
@@ -94,7 +99,7 @@ Specify the order the tag appears on forms or within a list. Default is 100.To s
 
 Turn this tag on or off. Default is selected \(active\)
 
-</td></tr><tr><td id="d177533e227">
+</td></tr><tr><td id="d182052e237">
 
 **Description**
 

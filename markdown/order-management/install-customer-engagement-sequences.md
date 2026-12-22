@@ -1,18 +1,20 @@
 ---
 title: Install Customer Engagement Sequences
-description: You can install the Customer Engagement Sequences application \(com.sn\_crm\_sequence\) if you have the admin role. The application includes demo data and installs related ServiceNow Store applications and plugins if they are not already installed.
+description: You can install the Customer Engagement Sequences application \(com.sn\_crm\_sequence\) if you have the admin role. The application includes demo data and installs related ServiceNow Store applications and plugins if they aren't already installed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/install-customer-engagement-sequences.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Customer Engagement Sequences, Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Customer Engagement Sequences
 
-You can install the Customer Engagement Sequences application \(com.sn\_crm\_sequence\) if you have the admin role. The application includes demo data and installs related ServiceNow® Store applications and plugins if they are not already installed.
+You can install the Customer Engagement Sequences application \(com.sn\_crm\_sequence\) if you have the admin role. The application includes demo data and installs related ServiceNow® Store applications and plugins if they aren't already installed.
 
 ## Before you begin
 
@@ -39,7 +41,7 @@ For more information, see [Components installed with Customer Engagement Sequenc
 
     You can search for the application by its name or ID. If you cannot find the application, you might have to request it from the ServiceNow Store.
 
-    A list of the versions available to you are displayed.
+    The system displays a list of available versions.
 
 3.  Select a version from the list and select **Install**.
 
@@ -53,7 +55,7 @@ For more information, see [Components installed with Customer Engagement Sequenc
 **Related topics**  
 
 
-[Using Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)
+[Use Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)
 
 [Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-customer-engagement-sequences.md)
 

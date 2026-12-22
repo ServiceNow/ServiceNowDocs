@@ -8,7 +8,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AIOps Supervisor, AIOps AI Specialist, ITOM AIOps, Service Operations Workspace, Event Management]
-breadcrumb: [Manage the AI specialist, AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [Manage the AI specialist, AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Overseeing AIOps AI Specialist in Service Operations Workspace
@@ -52,7 +54,7 @@ The **AI supervision overview** section provides information about AIOps AI Spec
 
 |Item|Description|
 |----|-----------|
-|**Time saved by AIOps AI specialist activity**|Estimated time saved by AIOps AI Specialist activity. The value is calculated by multiplying alerts closed by AIOps AI Specialist by the configured time saved per closed alert. This value is added to alerts analyzed by AIOps specialist multiplied by the configured time saved per analyzed alert.|
+|**Time saved by AIOps AI specialist activity**|Estimated time saved by AIOps AI Specialist activity. The value is calculated by multiplying alerts closed by AIOps AI Specialist by the configured time saved per closed alert. This value is added to alerts analyzed by AIOps AI Specialist multiplied by the configured time saved per analyzed alert.|
 |**Alerts processed**|Number of alerts processed by AIOps AI Specialist.|
 |**Currently in progress**|Number of alerts that AIOps AI Specialist is processing.|
 |Auto-closed alerts|Number of alerts that AIOps AI Specialist closed automatically and that are available for review.|
@@ -66,7 +68,7 @@ The **AI supervision overview** provides access to alert lists organized by AIOp
 -   **Closed by AIOps AI Specialist** contains alerts closed by AIOps AI Specialist and available for review.
 -   **Currently in progress by AIOps AI Specialist** contains alerts that AIOps AI Specialist is currently processing.
 
-The alert lists provide filters and details for the selected alert. Alert details can include **Insights**, **Info**, and **Probable cause** information generated during AIOps specialist processing.
+The alert lists provide filters and details for the selected alert. Alert details can include **Insights**, **Info**, and **Probable cause** information generated during AIOps AI Specialist processing.
 
 AIOps AI Specialist processes alerts based on its configured scope. It can assist with triage, investigation, impact analysis, and remediation recommendations. The AIOps Supervisor home page presents this activity as part of the team's operational workload.
 

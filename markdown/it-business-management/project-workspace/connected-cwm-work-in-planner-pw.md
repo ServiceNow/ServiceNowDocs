@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [CWM connected tasks, planning page, date conflict, connected work]
 breadcrumb: [Integration with CWM, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Connected CWM work on the project planning page

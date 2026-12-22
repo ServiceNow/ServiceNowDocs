@@ -7,9 +7,11 @@ release: brazil
 product: Project Workspace
 classification: project-workspace
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 2
 breadcrumb: [Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a status report or docs template in Project Workspace
@@ -18,7 +20,7 @@ Create a custom template for status reporting in Project Workspace. Use the temp
 
 ## Before you begin
 
-Role required: it\_project\_manager
+Role required: project\_manager or admin
 
 ## Procedure
 
@@ -42,9 +44,9 @@ Role required: it\_project\_manager
 
     **Note:**
 
-    In the Project Workspace, the it\_project\_manager role is required to create a document template. The option to create a document template from the Project Workspace is available only to users with the Project Manager role.
+    In the Project Workspace, the project\_manager role is required to create a document template. The option to create a document template from the Project Workspace is available only to users with the Project Manager role.
 
-    If your role has create access to document templates at the platform level, you can still create a template even without the it\_project\_manager role. While it\_project\_manager controls visibility within the Project Workspace, the ability to create templates is ultimately governed by platform-level Access Control Lists \(ACLs\).
+    If your role has create access to document templates at the platform level, you can still create a template even without the project\_manager role. While project\_manager controls visibility within the Project Workspace, the ability to create templates is ultimately governed by platform-level Access Control Lists \(ACLs\).
 
 
 ## Result

@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Group Life Servicing, Life Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Group Life Servicing, Insurance servicing, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a group life policy service case
@@ -56,15 +58,15 @@ Use the case playbook that provides the activities and tasks required to researc
 
 8.  Close the task from the playbook activity or the task form.
 
-<table><thead><tr><th align="left" id="d120655e233">
+<table><thead><tr><th align="left" id="d123924e235">
 
 Policy task
 
-</th><th align="left" id="d120655e236">
+</th><th align="left" id="d123924e238">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d120655e242">
+</th></tr></thead><tbody><tr><td id="d123924e244">
 
 **To verify a change or a document**
 
@@ -74,7 +76,7 @@ Action
 -   In the task form, in the **State** field, change the state of the task to **Closed Complete**.
 
 
-</td></tr><tr><td id="d120655e269">
+</td></tr><tr><td id="d123924e271">
 
 **To submit a review**
 

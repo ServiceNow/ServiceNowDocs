@@ -1,35 +1,38 @@
 ---
 title: Update the Tasks Page Configuration record
-description: Update the Tasks Page Configuration record in the classic user interface to display the task configurations in various workspaces. The Tasks Page Configuration record displays the configurations that an end user can view in the My Tasks landing page in each workspace.
+description: Update the Tasks Page Configuration record for a workspace to control what each workspace shows on its Tasks page.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/grc-common-functions/view-tasks-page-configurations.html
 release: brazil
 product: GRC Common Functions
 classification: grc-common-functions
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-27"
 reading_time_minutes: 4
-breadcrumb: [Landing Page Configurations module, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Tasks Page Configuration module, Landing Page Configurations module, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Update the Tasks Page Configuration record
 
-Update the Tasks Page Configuration record in the classic user interface to display the task configurations in various workspaces. The Tasks Page Configuration record displays the configurations that an end user can view in the My Tasks landing page in each workspace.
+Update the Tasks Page Configuration record for a workspace to control what each workspace shows on its Tasks page.
 
 ## Before you begin
 
-Role required: sn\_grc.admin, sn\_grc\_workspace.task\_admin
+Roles required: sn\_grc.admin, sn\_grc\_workspace.task\_admin
 
 ## About this task
 
-GRC administrators can configure the tasks that the workspace users can view in the workspace. The following tabs are used to configure the tasks and they are provided by default for each workspace:
+The Tasks Page Configuration record displays the configurations that an end user can view in the My Tasks landing page in each workspace. GRC administrators can configure the tasks that the workspace users can view in the workspace. The following tabs are used to configure the tasks and they are provided by default for each workspace:
 
 -   My pending tasks
 -   My group's tasks
 -   My items
 -   Watchlist
+-   Confidential records
 
-Depending on the workspace selection, these configurable tabs are displayed in the workspace. GRC administrators can modify these tabs using the Landing Page Configurations module.
+For detailed description of the tabs that are configured by default, see [Default tabs on the Tasks page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/task-page-config-module.md).
 
 State filters or second-level filters are available for the My pending tasks, My group's tasks, My items, and Watchlist tabs.
 
@@ -37,47 +40,34 @@ State filters or second-level filters are available for the My pending tasks, My
 
 1.  Navigate to **All** &gt; **GRC Landing Page Configurations** &gt; **Tasks Page Configuration**.
 
-    The Tasks Page Configuration record displays the configuration records for each of the following workspaces:
+    The module lists a separate configuration record for each of the following workspaces:
 
     -   Audit Workspace
-    -   Compliance Workspace: Displayed under the Policy and Compliance module.
-    -   Operational Resilience workspace
+    -   Compliance Workspace
+    -   Operational Resilience Workspace
     -   Privacy Workspace
-    -   Regulatory Change Management Workspace: Displayed under the Policy and Compliance module.
     -   Risk Workspace
     -   Risk Portal
     -   Vendor Management Workspace
-2.  Click the configuration record for the workspace that you are working in.
+2.  Select the record for the workspace that you're configuring.
 
-3.  On the form, update the fields as needed.
-
-    The tasks page configuration record for the selected workspace displays the following fields.
+3.  In the form, fill in the fields.
 
     |Field|Description|
     |-----|-----------|
-    |Name|Name of the task configuration that is displayed in the tasks page configuration record.|
-    |Description|Description of the task configuration that can be updated.|
-    |Workspace title|Title of the My Tasks page that is displayed in the workspace.|
+    |Name|Name of the configuration record.|
+    |Description|Description of the configuration record.|
+    |Workspace title|Heading of the Tasks page in the workspace. This field is mandatory and end users see this value.|
 
-    The **Tab Configurations** related list displays the following tabs in the Task Configuration record:
+4.  Select **Update**.
 
-    -   My pending tasks
-    -   My group's tasks
-    -   My items
-    -   Watchlist
-    -   Confidential records
-    The following configuration fields are displayed for all the tabs in the Task Configuration record:
+5.  Update a tab.
 
-    |Field|Description|
-    |-----|-----------|
-    |Tab name|Name of the tab that is displayed in the workspace.|
-    |Order|Order of the tab in the workspace.|
-    |Display tab|Option to display the tab in the UI. When this option is enabled, the tab is displayed in the UI. Similarly, when this option is disabled, the tab is not displayed in the UI.|
-    |Enable group selection|Option to select the groups in the filter. When this option is enabled, administrators can filter the records based on the group selection for the applicable table.|
+    1.  From the Tab Configurations related list, open the tab that you want to update.
 
-    The related list for each tab displays the following information:
+    2.  In the form, fill in the fields.
 
-<table id="table_lph_qhd_tqb"><thead><tr><th>
+<table id="table_on5_gnm_wsb"><thead><tr><th>
 
 Field
 
@@ -87,73 +77,101 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-Applicable tables
+Tab name
 
 </td><td>
 
-List of the tables that are displayed in the workspace and that are shipped with the release. These tables are the records that the user can act upon based on the matching conditions.
-
- You can create a new applicable table or click an existing applicable table from the list to update its configuration record.
-
- -   The table configuration record displays the fields that are related to the selected applicable table.
--   The Map states related list displays the states that are applicable to the selected applicable table. You can select a state and update its filter condition so that it is correctly displayed in the tab in the workspace.
-
+Name of the tab as it appears on the Tasks page.**Note:** Each tab name must be unique within the Tasks Page Configuration record.
 
 </td></tr><tr><td>
 
-Applicable states
+Order
 
 </td><td>
 
-List of the states that are applicable to the tab. These states are displayed in the workspace with the Overridden label column. You can configure and update the name of the state by adding the updated state name in the Overridden label column.
+Position of the tab on the Tasks page. Tabs that have the same value appear in alphabetical order.
+
+</td></tr><tr><td>
+
+Display tab
+
+</td><td>
+
+Option to display the tab on the Tasks page. When this option is cleared, the tab is hidden from the Tasks page and its configuration is retained.
+
+</td></tr><tr><td>
+
+Enable group selection
+
+</td><td>
+
+Option to let users group the records in the tab. When this option is selected, the **Select group fields** field becomes available on each applicable table of the tab.
 
 </td></tr></tbody>
-</table>4.  If needed, in the Applicable tables related list, update an existing table by doing the following:
+</table>        **Note:** For each tab, the Tab Configurations related list displays a **Tab constant** column. The column shows a read-only identifier that is set from the tab name when you submit the record.
 
-    1.  Click a table to open its configuration record.
+    3.  Select **Update**.
 
-    2.  Configure the **Task title**, **Table**, **Tab level filter**, and **Displayed columns** fields and click **Update**.
+6.  Define the records that the tab displays.
 
-        The updated fields for the selected table are displayed to the end user in the workspace.
+    A tab displays no records until it has at least one applicable table.
 
-    3.  Configure the name of the state by adding the updated state name in the Overridden label column.
+    1.  From the Applicable tables related list, open the applicable table record that you want to update.
 
-5.  Click the **My pending tasks** tab and update the configuration fields if necessary.
+    2.  In the form, fill in the fields.
 
-    The My pending tasks tab configuration displays the available configuration and the list of the tasks configured within the tab.
+        |Field|Description|
+        |-----|-----------|
+        |Name|Name of the applicable table configuration.|
+        |Table|Table whose records the tab displays.|
+        |Table filter|Conditions that a record must match to appear in the tab. This condition always applies, whichever state filter the user selects.|
+        |Select columns|Columns that the tab displays for the records from this table.|
+        |Select group fields|Fields that users can group the records by. This field appears when the **Enable group selection** option is selected for the tab.|
 
-6.  Click the **My group's tasks** tab and update the configuration fields if necessary.
+7.  For each applicable table, define which records appear under each state filter.
 
-    The My group's tasks tab configuration displays the list of the tasks assigned to your group.
+    A tab that has several applicable tables needs a state mapping for each table, because the same state can require a different condition on each table.
 
-    **Note:** You can configure the tab name for the My group's tasks tab and its associated fields similar to the My pending tasks tab.
+    1.  From the Map states related list of the applicable table record, open a state mapping.
 
-7.  Click the **My items** tab and update the fields if necessary.
+    2.  In the form, fill in the fields.
 
-    The My items tab configuration displays the list of items that are either created by you or opened by you.
+        |Field|Description|
+        |-----|-----------|
+        |Related table|Applicable table that the state mapping belongs to.|
+        |Table|Table whose records the condition applies to. The value is set from the applicable table.|
+        |Task page state|State filter on the Tasks page that this mapping applies to.|
+        |Condition|Conditions that a record must match to appear under this state filter. This condition applies in addition to the **Table filter** of the applicable table, and only when the user selects that state filter.|
+        |Overridden label|Label that the state filter has on the Tasks page. Set this label in the **Applicable states** related list of the tab.|
 
-    **Note:** You can configure the tab name for the My items tab and its associated fields similar to the My pending tasks tab.
+    3.  Select **Update**.
 
-8.  Click **Watchlist** and update the fields if necessary.
+8.  Define the state filters that the tab offers.
 
-    The My watchlist tab configuration displays the list of the tasks for which you are in the watchlist.
+    1.  From the Applicable states related list of the tab, open a state.
 
-    **Note:** You can configure the tab name for the Watchlist tab and its associated fields similar to the My pending tasks tab.
+    2.  In the form, fill in the fields.
 
-9.  Click **Confidential records** and update the configuration fields if necessary.
+        |Field|Description|
+        |-----|-----------|
+        |State|State filter that the tab offers.|
+        |Overridden label|Label that the state filter has on the Tasks page. This field the only place where you set the label of a state filter.|
 
-    The Confidential records tab configuration displays the confidential records for the selected table.
-
-10. Click **New** in the **Tab Configurations** related list to add a new tab in the Task Configuration record.
-
-    1.  Fill in the fields on the form.
-
-    2.  Click **Submit**.
-
-    The new tab is displayed in the UI with the information for the selected groups.
-
-11. Click **Update** to update the task configuration record.
+        **Note:** A state that is mapped on an applicable table but isn't added to the Applicable states related list doesn't appear as a filter on the Tasks page.
 
 
-**Parent Topic:**[Landing Page Configurations module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/admin-config-using-grc-common.md)
+## Result
+
+The tab appears on the Tasks page in the workspace when the **Display tab** option is selected for it.
+
+## What to do next
+
+To add more tabs to the Tasks page, select **New** in the Tab Configurations related list and complete the same sequence that you follow to update a tab.
+
+**Parent Topic:**[Tasks Page Configuration module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/task-page-config-module.md)
+
+**Related topics**  
+
+
+[Monitor tasks in the Tasks page in the workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/configure-my-tasks-in-ws.md)
 

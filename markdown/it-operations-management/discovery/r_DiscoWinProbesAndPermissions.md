@@ -7,9 +7,11 @@ release: brazil
 product: Discovery
 classification: discovery
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 14
+last_updated: "2026-12-14"
+reading_time_minutes: 16
 breadcrumb: [List of Discovery probes, Discovery probes and sensors, Using Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Windows probes and permissions
@@ -26,7 +28,228 @@ Windows administrative shares are hidden server resources that Discovery uses to
 
 With the New York release, all Windows probes using the WMI protocol call the **LaunchProc.psm1** script file and write to the admin$ share folder as default. If another network share is mounted on each Windows target, the folder could be changed by updating the [MID Server property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/r_MIDServerProperties.md) **mid.powershell.target\_base\_dir**.
 
-## Windows Classes
+## Windows Commands
+
+Windows probes use the following commands and scripts to collect data. Some scripts run on the MID Server and start processes on the target device. Variables in a command, such as `${configPath}` or `$SNC_cmdPath`, are replaced with values at run time.
+
+<table id="table_c7q_mwd_k3c"><thead><tr><th>
+
+Probe
+
+</th><th>
+
+Command
+
+</th></tr></thead><tbody><tr><td>
+
+Windows - Active Connections
+
+</td><td>
+
+`WMI_ActiveConnections.js`
+
+</td></tr><tr><td>
+
+Windows - Active Connections
+
+</td><td>
+
+`launchProcess -computer $computer -cred $cred -command 'netstat.exe -ano'`
+
+</td></tr><tr><td>
+
+Windows - Active Connections Multiple
+
+</td><td>
+
+`WMI_ActiveConnections.js`
+
+</td></tr><tr><td>
+
+Windows - Active Connections Multiple
+
+</td><td>
+
+`WMI_ActiveConnections.ps1`
+
+</td></tr><tr><td>
+
+Windows - ADM Enhanced
+
+</td><td>
+
+`launchADME.ps1`
+
+</td></tr><tr><td>
+
+Windows - AWS Relationship
+
+</td><td>
+
+`AWS_InstanceID.ps1`
+
+</td></tr><tr><td>
+
+Windows - Azure
+
+</td><td>
+
+`is.azure.ps1`
+
+</td></tr><tr><td>
+
+Windows - Cleanup SMB Sessions
+
+</td><td>
+
+`Get-SmbSession -ClientComputerName '${midIPAddress}' | Close-SmbSession -Force`**Note:** This probe runs only when the MID Server property **mid.smb.enable\_force\_close** is set to `true`.
+
+</td></tr><tr><td>
+
+Windows - File discovery
+
+</td><td>
+
+`filebaseddiscovery.ps1`
+
+</td></tr><tr><td>
+
+Windows - JBoss Find web.xml List
+
+</td><td>
+
+`findwebxml.ps1`
+
+</td></tr><tr><td>
+
+Windows - JBoss Get jboss-service.xml
+
+</td><td>
+
+`findjbossservicexml.ps1`
+
+</td></tr><tr><td>
+
+Windows - JBoss Get web.xml
+
+</td><td>
+
+`findwebxml.ps1`
+
+</td></tr><tr><td>
+
+Windows - MongoDB Configuration
+
+</td><td>
+
+`type "$SNC_confFilePath"`
+
+</td></tr><tr><td>
+
+Windows - MongoDB Version
+
+</td><td>
+
+`"$SNC_cmdPath" -version`
+
+</td></tr><tr><td>
+
+Windows - MSSQL
+
+</td><td>
+
+`sqlinfo.ps1`
+
+</td></tr><tr><td>
+
+Windows - MySQL Configuration
+
+</td><td>
+
+`mysqlconfig.ps1`
+
+</td></tr><tr><td>
+
+Windows - MySQL Version
+
+</td><td>
+
+`mysqlinfo.ps1`
+
+</td></tr><tr><td>
+
+Windows - Network ARP Table
+
+</td><td>
+
+`arp -a`
+
+</td></tr><tr><td>
+
+Windows - SAN Storage 2012 - PS
+
+</td><td>
+
+`san.storage.2012.ps1`
+
+</td></tr><tr><td>
+
+Windows - Storage 2008 - PS
+
+</td><td>
+
+`storage.ps1`
+
+</td></tr><tr><td>
+
+Windows - Storage 2012 - PS
+
+</td><td>
+
+`storage.2012.ps1`
+
+</td></tr><tr><td>
+
+Windows - Weblogic - Find config.xml
+
+</td><td>
+
+`findconfig.ps1`
+
+</td></tr><tr><td>
+
+Windows - Weblogic - Get web.xml
+
+</td><td>
+
+`findwebxml.ps1`
+
+</td></tr><tr><td>
+
+Windows - WebSphere - Cell
+
+</td><td>
+
+`type "${configPath}\cells\${cellName}\cell.xml"`
+
+</td></tr><tr><td>
+
+Windows - WebSphere - Web Applications
+
+</td><td>
+
+`type "${configPath}\cells\${cellName}\nodes\${nodeName}\serverindex.xml"`
+
+</td></tr><tr><td>
+
+Windows - WebSphere - Web Services
+
+</td><td>
+
+`type "${configPath}\cells\${cellName}\nodes\${nodeName}\servers\${serverName}\server.xml"`
+
+</td></tr></tbody>
+</table>## Windows Classes
 
 Most Windows probes access Windows classes and properties contained in those classes. Some Windows classes don’t specify a file namespace path. If an explicit path isn’t specified, ServiceNow uses `root\cimv2\<Class>` by default.
 
@@ -439,6 +662,10 @@ Several Windows Registry entries are available for Discovery Windows probes.
 |Windows - Installed Software|`HKEY_LOCAL_MACHINE/SOFTWARE/WOW6432Node/Microsoft/InetStp/SetupString`|
 |Windows - Installed Software|`HKEY_LOCAL_MACHINE/SOFTWARE/WOW6432Node/Microsoft/InetStp/VersionString`|
 |Windows - Installed Software|`HKEY_LOCAL_MACHINE/Software/Wow6432Node/Microsoft/Windows/CurrentVersion/Uninstall/*/InstallLocation`|
+|Windows - Installed Software|`HKEY_CURRENT_USER/SOFTWARE/Microsoft/Windows/CurrentVersion/Uninstall/*/DisplayName`|
+|Windows - Installed Software|`HKEY_CURRENT_USER/SOFTWARE/Microsoft/Windows/CurrentVersion/Uninstall/*/DisplayVersion`|
+|Windows - Installed Software|`HKEY_CURRENT_USER/SOFTWARE/Microsoft/Windows/CurrentVersion/Uninstall/*/Publisher`|
+|Windows - Installed Software|`HKEY_CURRENT_USER/SOFTWARE/Microsoft/Windows/CurrentVersion/Uninstall/*/UninstallString`|
 |Windows - Installed Software|`HKEY_USERS/*/SOFTWARE/Adobe/Adobe Acrobat/DC/AVEntitlement/iEntitlementLevel`|
 |Windows - Installed Software|`HKEY_USERS/*/SOFTWARE/Microsoft/Windows/CurrentVersion/Uninstall/*/DisplayName`|
 |Windows - Installed Software|`HKEY_USERS/*/SOFTWARE/Microsoft/Windows/CurrentVersion/Uninstall/*/DisplayVersion`|

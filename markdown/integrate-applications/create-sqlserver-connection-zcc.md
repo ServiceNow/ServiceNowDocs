@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/create-sqlserver-connection-zcc.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-30"
+last_updated: "2026-12-10"
 reading_time_minutes: 3
 keywords: [Microsoft SQL Server connection, zero-copy connector, JDBC connector, data fabric connection, relational database]
 breadcrumb: [Microsoft SQL Server, Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Microsoft SQL Server connection
@@ -104,15 +106,15 @@ Option to enable or disable SSL for the connection. When **Enabled**, additional
 </td></tr></tbody>
 </table>4.  Configure the authentication method that you want to use with Microsoft SQL Server.
 
-<table id="choicetable_sqlserver_auth"><thead><tr><th align="left" id="d143676e279">
+<table id="choicetable_sqlserver_auth"><thead><tr><th align="left" id="d142888e283">
 
 Option
 
-</th><th align="left" id="d143676e282">
+</th><th align="left" id="d142888e286">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d143676e288">
+</th></tr></thead><tbody><tr><td id="d142888e292">
 
 **Basic**
 
@@ -124,7 +126,7 @@ Option to use a Microsoft SQL Server login username and password. Compatible wit
 2.  Enter the password associated with the username.
 
 
-</td></tr><tr><td id="d143676e309">
+</td></tr><tr><td id="d142888e313">
 
 **OAuth**
 
@@ -139,6 +141,7 @@ Option to authenticate using OAuth.
  -   **Azure Service Principal**: option to enter OAuth credentials directly from Azure AD \(Entra ID\). See [Microsoft SQL Server authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/sqlserver-authentication-method-fields-zcc.md) for the specific fields \(Azure tenant ID, Azure client ID, Azure client secret, Azure token scope\).
 -   **Access Token**: option to use an existing OAuth entity profile, with either a shared \(System\) or per-user \(Personal\) integration type. See [Microsoft SQL Server authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/sqlserver-authentication-method-fields-zcc.md) for the specific fields \(OAuth entity profile, Select OAuth integration type\).
 
+Before you use the Access Token credential type, create a record in the Application Registries \[oauth\_entity\] table with an OAuth entity profile for your data source or identity provider. For details, see [Use a third-party OAuth provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/t_UseAThirdPartyOAuthProvider.md).
 
 </td></tr></tbody>
 </table>5.  Select **Connect**.

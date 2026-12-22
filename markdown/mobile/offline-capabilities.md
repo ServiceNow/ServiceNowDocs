@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Offline mode, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Mobile experience components available in offline mode
@@ -218,6 +220,30 @@ The location of the button within the screen, for example the footer area, top m
 
 </td></tr><tr><td>
 
+Execution
+
+</td><td>
+
+Access Control Lists \(ACL\)
+
+</td><td>
+
+n/a
+
+</td><td>
+
+n/a
+
+</td><td>
+
+ACLs are evaluated only when the offline cache is generated. When the data is downloaded and the user is offline, the ACL no longer runs.
+
+</td><td>
+
+Enforce data security both when generating the initial local cache and when synchronizing offline actions back to the server. For example, a field-service organization can configure a record-level read ACL so technicians only download assigned work orders to their device cache before entering a dead zone. This setup prevents unauthorized sensitive data from being stored locally.
+
+</td></tr><tr><td>
+
 Execution of operations on records while offline
 
 </td><td>
@@ -230,13 +256,12 @@ n/a
 
 </td><td>
 
--   An offline step must be configured to support offline local database modifications that affect button conditions, displayed list records, or similar logic.
+-   An offline step must be configured to support offline local database modifications.
 -   If an offline step is configured, an online step must also be configured to apply local database changes to the instance once the device returns online.
 
 </td><td>
 
--   Scripted write-back action step is not supported.
--   The offline step supports declarative configuration only and can modify only the record currently used as context by the write-back action.
+n/a
 
 </td><td>
 
@@ -385,6 +410,30 @@ May fail if reference data is missing.
 </td><td>
 
 Forms pre-populated with data downloaded from the instance.
+
+</td></tr><tr><td>
+
+Input form
+
+</td><td>
+
+Reference qualifiers
+
+</td><td>
+
+n/a
+
+</td><td>
+
+n/a
+
+</td><td>
+
+Reference qualifiers are evaluated only when the offline cache is generated. When the data is downloaded and the user is offline, the reference qualifier no longer runs. When the user is offline, the reference qualifier doesn't run. Instead, only the filter that an admin enters in the input form's settings applies: OfflineConditions, or Conditions if OfflineConditions is empty.
+
+</td><td>
+
+On the Incident table, set the **Assigned To** field, which references the sys\_user table, to show users who are currently active.
 
 </td></tr><tr><td>
 

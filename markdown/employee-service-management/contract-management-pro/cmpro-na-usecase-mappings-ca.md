@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [Contract analysis, Contract use case mapping, Contract analysis use case mapping, Now Assist use case mapping, Now Assist in contract management pro, ServiceNow Otto for contract management pro, AI for contract management pro]
 breadcrumb: [Configure contract analysis, Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Map a use case for contract analysis
@@ -123,6 +125,8 @@ The use case is mapped to specific tables and conditions. AI applies the use cas
 
 **Related topics**  
 
+
+[Activate the Contract Analysis skill]()
 
 [Create use cases for contract analysis]()
 

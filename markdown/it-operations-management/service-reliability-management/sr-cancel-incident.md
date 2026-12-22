@@ -9,7 +9,9 @@ classification: service-reliability-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Working with incidents in SRM, Working with SRM reliability tasks, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Working with incidents in SRM, Working with SRM reliability activity, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cancel an SRM incident
@@ -28,21 +30,21 @@ Role required: srm\_manager, srm\_responder, or srm\_admin
 
     **Note:** If you use other Service Operations Workspace \(SOW\) applications, you may see the SOW Home page instead of the SRM Home page. The SOW Home page includes SRM alerts and incidents in its metrics.
 
-2.  From the primary navigation, select **Reliability tasks** \(\[Omitted image "icon-sr-reliability-tasks.png"\] Alt text: Reliability tasks icon\).
+2.  From the primary navigation, select **Reliability activity** \(\[Omitted image "icon-sr-reliability-tasks.png"\] Alt text: Reliability activity icon\).
 
 3.  Open the incident you want to cancel.
 
 4.  You have two options.
 
-<table id="choicetable_llb_1fq_vyb"><thead><tr><th align="left" id="d73005e103">
+<table id="choicetable_llb_1fq_vyb"><thead><tr><th align="left" id="d74456e105">
 
 Option
 
-</th><th align="left" id="d73005e106">
+</th><th align="left" id="d74456e108">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d73005e112">
+</th></tr></thead><tbody><tr><td id="d74456e114">
 
 **In the incident list view**
 
@@ -52,7 +54,7 @@ Steps
 2.  Select **OK**.
  **Tip:** If you have the srm\_admin role, you can update multiple incidents at once. First, select the relevant incidents and select **Edit**. Then use the **State** drop-down to choose the appropriate value and select **Update**.
 
-</td></tr><tr><td id="d73005e148">
+</td></tr><tr><td id="d74456e150">
 
 **In the incident form**
 

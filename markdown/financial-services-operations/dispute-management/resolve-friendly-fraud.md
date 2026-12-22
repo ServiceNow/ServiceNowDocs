@@ -8,8 +8,10 @@ product: Dispute Management
 classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
-breadcrumb: [Investigation, Resolving disputes without network integration, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+reading_time_minutes: 4
+breadcrumb: [Investigate, Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Detect friendly fraud
@@ -87,15 +89,15 @@ For information on modifying the agentic workflow, see [Configure agentic workfl
 
     -   If you're working with the AI agent, in the chat, enter the number corresponding to your decision.
     -   If you're not working with the AI agent, select one of the following options directly on the form.
-<table id="choicetable_z24_15n_52c"><thead><tr><th align="left" id="d112370e325">
+<table id="choicetable_z24_15n_52c"><thead><tr><th align="left" id="d114740e327">
 
 Action
 
-</th><th align="left" id="d112370e328">
+</th><th align="left" id="d114740e330">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d112370e334">
+</th></tr></thead><tbody><tr><td id="d114740e336">
 
 **Decline dispute transaction**
 
@@ -105,7 +107,7 @@ Result
 2.  The next activity **Customer communication** is displayed. See [Manage customer communication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/resolve-fraud-customer-communication.md).
 
 
-</td></tr><tr><td id="d112370e364">
+</td></tr><tr><td id="d114740e366">
 
 **Issue credit and write-off**
 
@@ -119,7 +121,7 @@ The **Issue credit** activity is displayed.
 3.  Provide the final credit and select **Close task**. The task is marked as **Closed Complete.**
 .
 
-</td></tr><tr><td id="d112370e400">
+</td></tr><tr><td id="d114740e402">
 
 **Proceed with dispute**
 
@@ -137,5 +139,5 @@ The **Report fraud** activity is displayed. Follow the further steps to resolve 
 
 Based on the resolution option selected, either directly on the form or through the Friendly fraud AI agent chat, the friendly fraud is resolved. The case proceeds to the next activity.
 
-**Parent Topic:**[Investigating a dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/investigate-a-dispute.md)
+**Parent Topic:**[Investigate stage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/investigate-stage.md)
 

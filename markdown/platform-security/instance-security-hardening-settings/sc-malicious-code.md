@@ -22,7 +22,7 @@ This includes ensuring secure and proper handling for malicious activity, no tim
 Configure static analysis to examine scripts from both authenticated and unauthenticated users rather than limiting analysis to guest users only.
 -   **[Block rooted or jailbroken mobile devices](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-block-rooted-or-jailbroken-mobile-devices.md)**  
 Secure your instance by preventing unauthorized access from jailbroken devices.
--   **[Enable Code Signing for application configuration data and scripts \[Removed in Security Center 1.3\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-enable-code-signing-for-application-configuration-data-and-scripts.md)**  
+-   **[Enable Code Signing for application configuration data and scripts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-enable-code-signing-for-application-configuration-data-and-scripts.md)**  
 Manage Code Signing for application configuration data and scripts on your instance.
 -   **[Enable static analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-enable-static-analysis.md)**  
 Enable static analysis to provide compile-time security checks for JavaScript code in the scripting sandbox.

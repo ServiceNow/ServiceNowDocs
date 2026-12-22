@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/csm-data-model-roles.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 6
-breadcrumb: [Service Model Foundation overview, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Configure Service Model Foundation, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Service Model Foundation roles
@@ -174,7 +176,7 @@ Manage service organizations and create cases for accounts, households, or consu
 -   sn\_bus\_loc.business\_org\_account\_contributor
 -   sn\_bus\_loc.business\_org\_consumer\_contributor
 
- **Note:** The Location manager contributor reflects the role's containment after the **Remove Legacy Roles from Loc Mgr Contrib** job has been run. For upgrade customers who haven't run this job yet, this role still contains sn\_customerservice.account\_contributor and sn\_customerservice.consumer\_contributor instead. For more information, see [Enable restricted customer access for Business Organizations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/remove-legacy-contributor-roles-from-loc-mgr-contrib.md).
+ **Note:** The Location manager contributor reflects the role's containment after the **Remove Legacy Roles from Loc Mgr Contrib** job has been run. For upgrade customers who haven't run this job yet, this role still contains sn\_customerservice.account\_contributor and sn\_customerservice.consumer\_contributor instead. For more information, see [Enable restricted customer access for Business Organizations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown).
 
 </td></tr><tr><td>
 
@@ -334,6 +336,10 @@ This role restricts an agent's access to only those cases for the accounts, cont
 -   sn\_fsm\_servicedesk\_agent
 -   sn\_customerservice.csm\_workspace\_user
 -   sn\_templated\_snip.template\_snippet\_reader
+-   sn\_customerservice.cust\_data\_resp\_granular
+-   sn\_install\_base.resp\_granular
+-   sn\_customerservice.case\_mgmt\_resp\_granular
+-   sn\_customerservice.contract\_entitlement\_resp\_granular
 
 </td></tr><tr><td>
 

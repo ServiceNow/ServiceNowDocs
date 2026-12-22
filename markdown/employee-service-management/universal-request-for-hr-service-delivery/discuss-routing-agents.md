@@ -86,8 +86,8 @@ Option to create a private discussion accessible only to chosen participants. Us
 
 ## What to do next
 
-1.  Select Sidebar discussions \[Omitted image "sidebar-discussions.png"\] Alt text:.
-2.  Review all the discussions that you are part of.
+1.  Select Sidebar discussions \[Omitted image "sidebar-discussions.png"\] Alt text: Sidebar Discussion icon.
+2.  Review all the discussions that you're part of.
 3.  To begin another conversation with routing agents, select **New Discussion**.
 
 **Parent Topic:**[Using Universal Request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/universal-request-for-hr-service-delivery/using-ur.md)

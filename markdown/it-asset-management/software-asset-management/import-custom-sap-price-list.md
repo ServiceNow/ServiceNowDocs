@@ -9,7 +9,10 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
+keywords: [import custom SAP price list, SAP price list, SAP custom price list data, imp\_samp\_sap\_custom\_price\_list, SAP named user types, Excel spreadsheet template, SAP license management]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Import custom SAP price lists
@@ -22,7 +25,7 @@ Role required: admin
 
 ## Procedure
 
-1.  Go to [KB1299127](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1299127) to download the Microsoft Excel spreadsheet template \(imp\_samp\_sap\_custom\_price\_list.xlsx\) that you can use to import custom SAP price list data into your ServiceNow instance.
+1.  Go to [KB1299127](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1299127) to download the Microsoft Excel spreadsheet template \(`imp_samp_sap_custom_price_list.xlsx`\) that you can use to import custom SAP price list data into your ServiceNow instance.
 
 2.  Fill in the spreadsheet with all the custom SAP price list data that you want to import.
 
@@ -40,7 +43,7 @@ Role required: admin
 
         The SAP Custom Price List Data \[imp\_samp\_sap\_custom\_price\_list\] table opens.
 
-4.  Right-click the table header and then select **Import**.
+4.  Select and hold \(or right-click\) the table header and then select **Import**.
 
 5.  On the form, fill in the fields.
 
@@ -107,7 +110,7 @@ Microsoft Excel spreadsheet that contains the data that you want to insert or up
 
     The Imp Tmpl Imp Samp Sap Custom Price Lists page opens.
 
-8.  Verify that the correct number of entries were uploaded for your custom SAP price list and then select **Complete Import**.
+8.  Verify that the correct number of entries was uploaded for your custom SAP price list and then select **Complete Import**.
 
     The data for your custom SAP price list is imported into your ServiceNow instance. The price list is then added to the Price Lists \[samp\_price\_list\] table.
 
@@ -125,7 +128,7 @@ Microsoft Excel spreadsheet that contains the data that you want to insert or up
 
         The Price List record opens.
 
-    4.  In the **Named User Types** related list, select **New**.
+    4.  In the Named User Types related list, select **New**.
 
     5.  On the form, fill in the fields.
 
@@ -135,7 +138,7 @@ Microsoft Excel spreadsheet that contains the data that you want to insert or up
         |Price List|Price list that you want to associate the named user type with. This field populates automatically.|
         |Is developer|Option that indicates if users with this named user type have a developer role.|
         |Grants access to|Applications that the named user type has access to.|
-        |Value|Alphanumerical value that identifies the named user type.|
+        |Value|Alphanumeric value that identifies the named user type.|
         |Rank|Priority of the named user type during reconciliation. Lower rank values correlate with a higher priority during reconciliation.|
         |Is licensable|Option that indicates if the named user type can be licensed.|
         |Active|Option that indicates if the named user type is active.|
@@ -154,7 +157,9 @@ Microsoft Excel spreadsheet that contains the data that you want to insert or up
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[Transform maps for the SAP publisher pack]()
+
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -177,8 +182,6 @@ Microsoft Excel spreadsheet that contains the data that you want to insert or up
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

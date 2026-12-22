@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
-breadcrumb: [Chargeback, Processing a Mastercard dispute, Resolving disputes with Mastercard, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Chargeback, Mastercard transaction processing, Mastercard disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review and respond to collaboration
@@ -73,15 +75,15 @@ If Card Data Security is installed and configured, **Attachments** in the contex
 
     **Note:** In case of integration with Mastercard's Mastercom APIs, the **Merchant's Response to Collaboration** drop-down list automatically shows the merchant response and you can't edit it.
 
-<table id="choicetable_kzh_rp5_vfc"><thead><tr><th align="left" id="d82348e366">
+<table id="choicetable_kzh_rp5_vfc"><thead><tr><th align="left" id="d84734e368">
 
 Option
 
-</th><th align="left" id="d82348e369">
+</th><th align="left" id="d84734e371">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d82348e375">
+</th></tr></thead><tbody><tr><td id="d84734e377">
 
 **__Refund__**
 
@@ -106,7 +108,7 @@ The [Review chargeback response and decide on pre-arbitration or arbitration](ht
     -   **No** if there’s no second presentment from the merchant. The case goes in the favor of the cardholder and the transaction moves to Financial adjustments 1 and the dispute life cycle ends. For more information, see [About Financial adjustments in Mastercard disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/financial-adjustments.md).
 
 
-</td></tr><tr><td id="d82348e475">
+</td></tr><tr><td id="d84734e477">
 
 **__Voucher__**
 
@@ -131,7 +133,7 @@ The [Review chargeback response and decide on pre-arbitration or arbitration](ht
     -   Select **No** if there’s no second presentment from the merchant. The case goes in the favor of the cardholder and the transaction moves to Financial adjustments 1 and the dispute life cycle ends.
 
 
-</td></tr><tr><td id="d82348e575">
+</td></tr><tr><td id="d84734e577">
 
 **__First-Party Trust__**
 

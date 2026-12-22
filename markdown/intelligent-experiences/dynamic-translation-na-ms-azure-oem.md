@@ -1,29 +1,31 @@
 ---
-title: Microsoft Azure OEM for Dynamic Translation in Now Assist
-description: Support multi-language input in Now Assist applications with the Microsoft Azure OEM translator service included in Generative AI Controller.
+title: Microsoft Azure OEM for Dynamic Translation in AI Applications
+description: Support multi-language input in AI applications with the Microsoft Azure OEM translator service included in Generative AI Controller.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/dynamic-translation-na-ms-azure-oem.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-25"
 reading_time_minutes: 3
 keywords: [Microsoft Azure OEM, Dynamic Translation, Now Assist, multi-language input, generative AI controller, translator configurations]
 breadcrumb: [Configure multilingual service for ServiceNow Otto applications, AI Admin Hub Settings, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# Microsoft Azure OEM for Dynamic Translation in Now Assist
+# Microsoft Azure OEM for Dynamic Translation in AI Applications
 
-Support multi-language input in Now Assist applications with the Microsoft Azure OEM translator service included in Generative AI Controller.
+Support multi-language input in AI applications with the Microsoft Azure OEM translator service included in Generative AI Controller.
 
-## Multi-language support for Now Assist applications
+## Multi-language support for AI applications
 
 \[Omitted image "dynamic-translation-na-ms-azure-oem-X1.png"\] Alt text: In the Translator Configurations table, the Microsoft Azure OEM record
 
 When dynamic translation in the Generative AI Controller is enabled, your users' input text is handled by Microsoft Azure OEM \(com.snc.microsoft\_oem\_translation\_spoke\) as follows:
 
 1.  The language of the text is detected.
-2.  The text is dynamically translated to English, then provided to Now Assist.
-3.  Now Assist returns a response in English.
+2.  The text is dynamically translated to English, then provided to the AI model.
+3.  The AI model returns a response in English.
 4.  The English response is translated to the user's preferred language and displayed in the UI.
 
 For more information about enabling dynamic translation in this context, see [Configure multilingual service for ServiceNow Otto applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/enable-dynamic-translation-for-now-assist-applications.md) and [Enable Dynamic Translation for capabilities in Generative AI Controller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/generative-ai-controller/enable-dynamic-translation-for-generative-ai-capabilities.md).
@@ -81,5 +83,5 @@ Alternatively, you can deactivate Dynamic Translation in this context using anot
 
 [Generative AI Controller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/generative-ai-controller/generative-ai-controller.md)
 
-[Multilingual service for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/translation-for-now-assist.md)
+[Multilingual service for AI applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/translation-for-now-assist.md)
 

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/csm-account-code-account-path.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-09"
+reading_time_minutes: 2
 breadcrumb: [Import accounts and contacts with guided setup, Configure accounts and contacts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Account codes and account paths
@@ -16,7 +18,7 @@ An account code is a unique identifier for an account, while an account path est
 
 ## Account codes
 
-An account code is a unique key that identifies an account in a ServiceNow instance. This code is stored in the **Account Code** field on the Account form.
+An account code is a unique key that identifies an account in a ServiceNow instance. The system generates the code automatically, and it's stored in the **Account Code** field on the Account form.
 
 An account code must be unique. Attempting to insert a new record with previously existing account code in the Account \[customer\_account\] table, the value for the code results in the following error:
 
@@ -26,7 +28,7 @@ An account code must be unique. Attempting to insert a new record with previousl
 
 An account path establishes the hierarchy among different accounts. This path is stored in the **Account Path** on the Account form.
 
-An account path is a combination of the account codes for each account in the hierarchy. For example, let's use the following accounts to demonstrate account paths.\[Omitted image "csm-config-workspace-account-hierarchy-example.png"\] Alt text: Account hierarchy example with three levels of parent and child companies
+An account path is a combination of the account codes for each account in the hierarchy, separated by a slash \(/\). A top-level account's path is its own account code. A child account's path is its parent's account path followed by its own account code. When an account's parent, account code, or account path changes, the account paths of all its child accounts are regenerated. For example, let's use the following accounts to demonstrate account paths.\[Omitted image "csm-config-workspace-account-hierarchy-example.png"\] Alt text: Account hierarchy example with three levels of parent and child companies
 
 <table id="table_mxm_dst_jyb"><thead><tr><th>
 

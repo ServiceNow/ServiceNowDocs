@@ -7,9 +7,11 @@ release: brazil
 product: Discovery
 classification: discovery
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 15
 breadcrumb: [PowerShell for Discovery and Service Mapping, Advanced Discovery configuration, Configuring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # PowerShell commands run by Discovery
@@ -142,7 +144,7 @@ ForEach-Object - process
 </td><td>
 
 Performs an operation against each item in a collection of input objects. The input objects can be piped to the cmdlet or specified by using the InputObject parameter.-   **Probes**
-    -   Windows - JBoss Find web.xml List \(indwebxml.ps1\)
+    -   Windows - JBoss Find web.xml List \(findwebxml.ps1\)
     -   Windows - MSSQL \(sqlinfo.ps1\)
 -   **MID Server script**
     -   CollectConnectionsAndProcessesInfo.ps1
@@ -236,7 +238,7 @@ Get-ItemProperty-   Path
 Gets the properties of the specified items. For example, you can use this cmdlet to get the value of the LastAccessTime property of a file object. You can also use this cmdlet to view registry entries and their values.-   **MID Server script**
     -   RegistryAPI.psm1
     -   ScriptAPI.psm1
-    -   NmapInstallation.psm1
+    -   NmapInstallation.ps1
 
 </td></tr><tr><td>
 
@@ -335,7 +337,7 @@ Get-WSManInstance - ResourceURI
 
 </td><td>
 
-Retrieves an instance of a managemenet resource that is specified by a resource Uniform Resource Identifier \(URI\). The information that is retrieved can be a complex XML information set, which is an object, or a simple value.-   **MID Server script**
+Retrieves an instance of a management resource that is specified by a resource Uniform Resource Identifier \(URI\). The information that is retrieved can be a complex XML information set, which is an object, or a simple value.-   **MID Server script**
 
 ScriptAPI.psm1
 
@@ -463,7 +465,8 @@ Creates an instance of a Microsoft .NET Framework or COM object.-   **Probes**
     -   Credentials.psm1
     -   Get-PEB.psm1
     -   LaunchProc.psm1
-    -   WMIFetch.psm1 XMLUtil.psm1
+    -   WMIFetch.psm1
+    -   XMLUtil.psm1
     -   ExecuteRemote.psm1
 
 </td></tr><tr><td>
@@ -483,7 +486,7 @@ Creates temporary and persistent drives that are mapped to or associated with a 
 
 </td></tr><tr><td>
 
-New-Variable-   Namer
+New-Variable-   Name
 -   Value
 -   Force
 
@@ -845,7 +848,7 @@ Write-Error-   Message
 </td><td>
 
 Declares a non-terminating error. By default, errors are sent in the error stream to the host program to be displayed, along with output.-   **Probes**
-    -   Windows - MySQL Configuration \(mysqlconfig.ps1ps1\)
+    -   Windows - MySQL Configuration \(mysqlconfig.ps1\)
     -   Windows - MySQL Version \(mysqlinfo.ps1\)
     -   Oracle - Instance Pfile \(oraclepfile.ps1\)
     -   Oracle - Instance Version \(oracleversion.ps1\)
@@ -864,14 +867,11 @@ Write-Host - NoNewLine
 </td><td>
 
 Writes customized output to a host. You can specify the color of text by using the ForegroundColor parameter, and you can specify the background color by using the BackgroundColor parameter. The Separator parameter lets you specify a string to use to separate displayed objects. The particular result depends on the program that is hosting Windows PowerShell.-   **Probes**
-    -   Windows - Network ARP Table \(arpTable.ps1\)
     -   Windows - Weblogic - Find \(findconfig.ps1\)
-    -   Windows - JBoss Get \(findjbossservicexml.ps1\)
-    -   Windows - WebSphere - Web Services \(\)
-    -   Windows - JBoss Find \(findwebxml.ps1\)
-    -   Windows - Weblogic - Get \(\)
-    -   Windows - WebSphere - Cell \(getcellxml.ps1\)
-    -   Windows - WebSphere - Web Applications \(getserverindexxml.ps1\)
+    -   Windows - JBoss Get jboss-service.xml \(findjbossservicexml.ps1\)
+    -   Windows - JBoss Find web.xml List \(findwebxml.ps1\)
+    -   Windows - JBoss Get web.xml \(findwebxml.ps1\)
+    -   Windows - Weblogic - Get web.xml \(findwebxml.ps1\)
     -   Oracle - Instance PFile \(oraclepfile.ps1\)
     -   Oracle - Instance Version \(oracleversion.ps1\)
     -   Windows - MSSQL \(sqlinfo.ps1\)

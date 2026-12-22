@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-24"
 reading_time_minutes: 1
 breadcrumb: [Explore, AI Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Views in AI Cost Management
@@ -26,4 +28,6 @@ The AI Cost Management application contains the following views:
 -   [Spend view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/spend-view.md)
 -   [Alerts center view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/alerts-center-view.md)
 -   [Settings view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/settings-view.md)
+
+If you have the AICM user role, you see the Home, Spend, and Alerts center views, each limited to spend for you and everyone who reports to you. The Settings view is available only to AI cost administrators.
 

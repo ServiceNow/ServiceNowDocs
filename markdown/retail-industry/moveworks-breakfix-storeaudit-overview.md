@@ -5,9 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/retail-industry/moveworks-breakfix-storeaudit-overview.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Otto for Retail Service Management \(RSM\), Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Otto for Break-Fix and Store Audit overview
@@ -110,15 +113,12 @@ Store staff use their preferred channel for all case operations.
 ## Related topics
 
 -   [Submit and track Break-Fix cases via ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/moveworks-breakfix-case-operations.md)
--   [Track Store Audit progress via ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/moveworks-storeaudit-tracking.md)
 -   [ServiceNow Otto integration technical reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/moveworks-breakfix-storeaudit-reference.md)
 -   [Break-Fix Case Management overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/breakfix-overview.md)
 -   [Store Audit Plans overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/rahi-store-audit-overview.md)
 
 -   **[Submit and track break-fix cases via Moveworks Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/moveworks-breakfix-case-operations.md)**  
 Use Moveworks as an alternative to the RSM portal to submit, troubleshoot, and track break-fix cases using natural language in chat.
--   **[Track Store Audit Progress Using Moveworks Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/moveworks-storeaudit-tracking.md)**  
-After Store Audit plans are published and audit cases are created in RSM, auditors can ask Moveworks about plan progress, task completion status, and Pass/Fail results without accessing the RSM portal.
 -   **[Configure the ServiceNow Otto webhook connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/t_configure-moveworks-webhook.md)**  
 Configure the otto\_webhook Connection &amp; Credential Alias so ServiceNow can deliver webhook events to the ServiceNow Otto listener.
 -   **[ServiceNow Otto integration overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/retail-industry/c_moveworks-integration-overview.md)**  

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software Asset Management publisher pack for Adobe
@@ -68,10 +70,8 @@ Adobe Cloud reports can be accessed by navigating to **Reports** &gt; **View/Run
 -   Adobe Cloud Users without Installations
 -   Underused Adobe Cloud Installations
 
-You can view Adobe subscriptions, compliance, and cost using the [Office 365 &amp; Adobe Cloud dashboard in Software Asset Management classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sam-saas-subscription-dash.md) or [Publisher overview for Adobe Systems in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/publisher-overview-adobe.md).
+You can view Adobe subscriptions, compliance, and cost using the [Publisher overview for Adobe Systems in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/publisher-overview-adobe.md).
 
--   **[Office 365 &amp; Adobe Cloud dashboard in Software Asset Management classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sam-saas-subscription-dash.md)**  
-View compliance analysis results related to Microsoft Office 365 and Adobe Cloud License Management in Software Asset Management classic.
 -   **[Publisher overview for Adobe Systems in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/publisher-overview-adobe.md)**  
 View license usage information related to Adobe in the publisher overview for Adobe Systems in the Software Asset Workspace.
 

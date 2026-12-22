@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Capacity and Reservations Management, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Capacity reservation rules
@@ -38,7 +44,7 @@ Role required: wm\_admin, wm\_manager, and wm\_internal\_contractor\_manager
 |-----|-----------|
 |Name|Name of the reservation \(e.g., "Daily Task Allocation"\).|
 |Description|Description of the reservation category \(e.g., "Reservation for daily Install and Breakfix tasks"\).|
-|Table|wm\_task table on which the condition applies. This field is read only.|
+|Table|Table on which the condition applies. This field is read only and the value is set to wm\_task.|
 
 5.  In the **Exclude** field, click **Add Filter Condition** or **Add "Or" Clause** to define a condition that excludes the existing capacity reservation rule.
 

@@ -6,15 +6,17 @@ canonical_url: https://www.servicenow.com/docs/r/application-portfolio-managemen
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-breadcrumb: [Exploring the application portfolio, Exploring Portfolio list view, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 4
+breadcrumb: [Exploring the application portfolio, Exploring Portfolio list view, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring business applications
 
 A business application is software used by business users to perform a business function. Classify the applications to maintain an inventory and consolidate the business applications. Analyze, assess, and evaluate the applications across various dimensions and determine the action that you can take for each application.
 
-You can record the details of a business application manually or import the list of applications from a spreadsheet or a third-party tool. To [import data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/c_ImportDataUsingImportSets.md), define a data source and transform map, and run or schedule an import.
+You can record the details of a business application manually or import the list of applications from a spreadsheet or a third-party tool. To import data, define a data source and transform map, and run or schedule an import.
 
 ## Assessment of Business applications
 

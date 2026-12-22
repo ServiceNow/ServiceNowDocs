@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/na-ai-w
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 8
 keywords: [AI Agents, Agentic AI]
 breadcrumb: [Execute desktop actions, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
@@ -17,9 +17,21 @@ Trigger an AI agent that uses adaptive desktop actions from the ServiceNow Otto 
 
 ## Before you begin
 
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default. To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
 -   Confirm that the **ServiceNow Web Automation** Google Chrome extension is installed and connected to your ServiceNow® instance. For more information, see [Install the Google Chrome extension for adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/na-ai-wa-install-browser-extension.md).
 -   Confirm that you're logged in to your ServiceNow instance and it is in the active state in the browser window.
--   Verify that enhanced chat is available in ServiceNow Otto panel. The Web view pane is available only when enhanced chat is enabled. For more information see .
+-   At least one AI agent that uses one or more adaptive desktop actions must exist in the ServiceNow® instance you plan to connect to.
+
+    **Note:** Verify that you open only one tab with active ServiceNow® instance.
+
+-   Make sure the ServiceNow Otto experience is turned on in AI Admin Hub.
+
+    You can use standard chat or enhanced chat. The Web view pane is available only when enhanced chat is enabled.
+
+    For information on activating the standard chat, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-now-assist-panel.md). For information on activating enhanced chat, see [Activate ServiceNow Otto panel enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-panel-enhanced-activate.md).
+
+-   Make sure the AI Search is activated and its status is ready. For more information, see [Enable and configure AI Search in Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/enable-ais-sp.md).
 -   Adaptive desktop actions can handle a broader range of user interactions beyond custom UI, such as triple-click, double-click, right-click, native prompts, dialogues, and alerts.
 
 Role required: now\_assist\_panel\_user for the user and sn\_naa.web\_agent\_runtime for the service account the agent runs as
@@ -52,6 +64,8 @@ Here are tips for writing successful requests for the LLM:
 
     Use the same instance that the **ServiceNow Web Automation** extension is connected to and has at least one AI agent that uses adaptive desktop actions.
 
+    **Note:** If you want to create reusable skills from this task and reuse them for a new task, you must use the reusable skills feature. For more information, see [Reusable skills for adaptive desktop actions for web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/wa-reusable-skills.md).
+
 2.  Type your request.
 
     ServiceNow Otto panel asks for details about your request.
@@ -59,6 +73,12 @@ Here are tips for writing successful requests for the LLM:
     \[Omitted image "chat-panel.png"\] Alt text: ServiceNow Otto panel
 
 3.  Enter details about the task you want the AI agent to execute for you.
+
+    **Note:** When you log out of the instance, the message `Disconnected` appears in the browser extension. This message also appears when any browser window to your instance is inactive. The extension must be connected for AI agents to interact with the web applications.
+
+    Check the status before you run a goal after a long period of inactivity, such as several hours, or after you log out of your instance.
+
+    After you log out of the instance, the extension reconnects when you log in to the instance, refresh the browser window, and open the extension panel. You don't need to save the instance URL again.
 
     Examples of tasks you can request:
 
@@ -74,7 +94,7 @@ Here are tips for writing successful requests for the LLM:
 
             For more information, see [Credential and dynamic parameter management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/credential-storage.md).
 
-    In your conversations with AI agents, the actual wording of the questions and answers may be different from the given examples. For more information about ServiceNow Otto panel, see .
+    In your conversations with AI agents, the actual wording of the questions and answers may be different from the given examples. For more information about ServiceNow Otto panel, see [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-panel-overview.md).
 
 4.  Review the execution plan proposed by the AI agent and confirm your approval.
 
@@ -88,7 +108,7 @@ Here are tips for writing successful requests for the LLM:
 
     You can see the following:
 
-    -   AI agent opens a concurrent browser tab to your target website, labeled "Opened for you".\[Omitted image "image.na-ai-wa-test-opened-for-youZ"\] Alt text: The browser tab opened by the AI agent, with the message "Opened for you."
+    -   AI agent opens a concurrent browser tab to your target website, labeled "Opened for you".\[Omitted image "na-ai-wa-test-opened-for-youZ.png"\] Alt text: The browser tab opened by the AI agent, with the message "Opened for you."
 
         **Note:** Each browser session starts on a blank page instead of a search engine homepage, and the same browser tab is reused for every action within a chat session instead of opening a new tab each time. If the previous tab no longer exists, or is no longer part of a tab group, a new tab opens.
 
@@ -112,6 +132,10 @@ Here are tips for writing successful requests for the LLM:
 
     If the AI agent doesn't take the expected steps, you can take over and complete them manually.
 
+    **Troubleshooting**
+
+    -   If a task fails to continue, clear the **ServiceNow Web Automation** Google Chrome extension data, then connect the extension to the instance URL again, and then reload the instance. For information on clearing the extension data, see [Clear Chrome extension data for adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/na-ai-wa-clear-browser-extension-data.md). For information on connecting the extension to the instance URL, see Step 9 of [Install the Google Chrome extension for adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/na-ai-wa-install-browser-extension.md).
+    -   If the extension loses its connection while a goal is running, then the goal doesn't complete. Log in to the instance again, and then start the goal again.
 
 ## Result
 
@@ -120,9 +144,4 @@ The browser tabs opened during goal execution in adaptive desktop actions stay o
 ## What to do next
 
 You can delete the chat log in ServiceNow Otto panel if any sensitive information was captured. For detailed instructions, see [Delete an AI agent chat log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/na-ai-wa-delete-chat-log.md).
-
--   **[Delete an AI agent chat log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/na-ai-wa-delete-chat-log.md)**  
-After you close an AI agent session, you can delete its chat if any sensitive information was captured. Deleting your chat log permanently erases the chat history of that session, including screenshots.
-
-**Parent Topic:**[Examples of executing desktop actions using AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/use-agentic-desktop.md)
 

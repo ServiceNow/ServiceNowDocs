@@ -1,5 +1,5 @@
 ---
-title: Enable script sandbox \[Updated in Security Center 1.3\]
+title: Enable script sandbox
 description: Use the glide.script.use.sandbox property to enable script sandboxing.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-client-generated-scripts-sandbox.html
@@ -8,11 +8,11 @@ product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 2
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
-# Enable script sandbox \[Updated in Security Center 1.3\]
+# Enable script sandbox
 
 Use the **glide.script.use.sandbox** property to enable script sandboxing.
 
@@ -22,7 +22,7 @@ Without the script sandbox, unauthorized/unauthenticated users can execute privi
 
 Enable the script sandbox feature on your instance by setting the **glide.script.use.sandbox** system property to **true**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 There are two cases in the ServiceNow AI Platform that enable the client to send scripts to the server for evaluation:
 

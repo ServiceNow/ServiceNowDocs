@@ -20,13 +20,11 @@ Enter help information for a variable to help users determine what info they mus
 
 Role required: admin
 
-## About this task
-
 ## Procedure
 
-1.  Navigate to **All** &gt; **Service Catalog** &gt; **Catalog Definitions** &gt; **Maintain Items** and click the catalog item with the variable that you want to provide help for.
+1.  Navigate to **All** &gt; **Service Catalog** &gt; **Catalog Definitions** &gt; **Maintain Items** and select the catalog item with the variable that you want to provide help for.
 
-2.  In the **Variables** related list, click the variable.
+2.  In the **Variables** related list, select the variable.
 
 3.  In the **Annotation** section of the Variable form, select the **Show help** check box.
 
@@ -36,11 +34,9 @@ Role required: admin
 
     For example, **Click here for help** or **Preview**.
 
-5.  In the **Help text** field, enter the help text that displays for users who clicks the **Help tag** on the page for the catalog item.
+5.  In the **Help text** field, enter the help text that displays for users who selects the **Help tag** on the page for the catalog item.
 
-    **Note:** The **Help** and **Help text** fields do not support HTML tags.
-
-    \[Omitted image "DefineHelpInfoG.png"\] Alt text: screenshot for help text
+    **Note:** The **Help** and **Help text** fields don't support HTML tags.
 
 
 **Parent Topic:**[Create a service catalog variable](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/t_CreateAVariableForACatalogItem.md)

@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Agentic Contact Center for Banking, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use Agentic Contact Center for Banking, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Summarize banking customer interaction context with AI
@@ -42,15 +44,15 @@ The customer interaction context summary skill provides a structured, context-aw
 
 3.  After the summary is generated, you can perform additional actions.
 
-<table id="choicetable_ybr_pjr_mbc"><thead><tr><th align="left" id="d55532e146">
+<table id="choicetable_ybr_pjr_mbc"><thead><tr><th align="left" id="d56817e148">
 
 Option
 
-</th><th align="left" id="d55532e149">
+</th><th align="left" id="d56817e151">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d55532e155">
+</th></tr></thead><tbody><tr><td id="d56817e157">
 
 **Provide feedback for the summary**
 
@@ -58,7 +60,7 @@ Procedure
 
 If you think the summary was helpful, select the helpful icon \(\[Omitted image "icon-helpful.png"\] Alt text:\). If you think the summary wasn't helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text:\).This feedback improves the generative AI model and can help improve future versions of this skill. The system gathers the feedback on each generated summary and stores it in the generative AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d55532e176">
+</td></tr><tr><td id="d56817e178">
 
 **View the information about the case summary**
 
@@ -66,7 +68,7 @@ If you think the summary was helpful, select the helpful icon \(\[Omitted image 
 
 To review details about the summary, select the more info icon \(\[Omitted image "icon-more-info.png"\] Alt text:\).
 
-</td></tr><tr><td id="d55532e190">
+</td></tr><tr><td id="d56817e192">
 
 **Expand or collapse the summary**
 
@@ -80,7 +82,7 @@ Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text:\) or
 
 Engage with an AI agent to get further analysis and suggested responses for this interaction. For more information, see [Request AI agent support in the Interaction page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/request-ai-agent-interaction-workspace.md).
 
-**Parent Topic:**[Using Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-agentic-contact-center-for-banking.md)
+**Parent Topic:**[Using Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-fso-applications.md)
 
 **Related topics**  
 

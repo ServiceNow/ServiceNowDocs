@@ -11,6 +11,8 @@ last_updated: "2026-11-16"
 reading_time_minutes: 1
 keywords: [Discovery, Admin, Workspace]
 breadcrumb: [Exploring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery Admin Workspace
@@ -42,7 +44,7 @@ Installing Discovery Admin Workspace \(sn\_disco\_workspace\) activates or insta
 -   ITOM Guided Setup - New \(sn\_sow\_guide\_setup\)
 -   CMDB CI Class Models \(sn\_cmdb\_ci\_class\)
 
-**Note:** For on-premises deployments, dependencies aren't installed or updated automatically. For more information, see .
+**Note:** For on-premises deployments, dependencies aren't installed or updated automatically. For more information, see [Getting apps as an on-premise customer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/getting-apps-on-prem.md).
 
 For a list of Discovery Admin Workspace application dependencies, see [Plugins or applications installed with ITOM Visibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/plugin-app-itom-visibility.md).
 

@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring needs analysis
@@ -33,6 +35,8 @@ When agents create a lead in the Lead Management application or an opportunity i
     The product offerings suggested for an opportunity or lead, based on the results of the needs questionnaire.
 
 
+Agents save one need for each needs template on a lead or opportunity. When an agent completes the same needs template again, the new answers replace the saved answers.
+
 ## Working with decision trees
 
 You configure decision trees by adding nodes, defining paths, and attaching guidances in Decision Tree Builder. This tool is a canvas for diagramming the basic elements in a decision tree, such as the question nodes and decision paths. Needs analysis provides a default guidance, the Product Offering Recommendation guidance, which references information from the Needs Based Offering Recommendation \[sn\_prd\_pm\_product\_offering\_recommendation\] table as you create the question nodes and guidances in the decision tree.
@@ -52,10 +56,21 @@ Follow these steps to configure needs analysis:
 3.  [Build a needs decision tree](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/build-needs-decision-tree.md).
 4.  [Create a needs template and set the catalog relationship](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-publish-needs-template.md).
 
+-   **[Create a needs-based product offering recommendation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-product-recommendations.md)**  
+Set the product offering to be used as a product recommendation for a needs template.
+-   **[Create a decision tree for a needs template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-needs-decision-tree.md)**  
+Create a decision tree that defines the questions that agents answer to determine customer needs and get product recommendations.
+-   **[Build a needs decision tree](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/build-needs-decision-tree.md)**  
+Define the decision tree question nodes, decision paths, and guidance for each decision path using Decision Tree Builder.
+-   **[Create a needs template and set the catalog relationship](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-publish-needs-template.md)**  
+Define a needs template for a decision tree and associate the template with the product catalog to which it belongs.
+
+**Parent Topic:**[Configuring product offerings and catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-managing-product-catalogs.md)
+
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

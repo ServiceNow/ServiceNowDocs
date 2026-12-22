@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Certificate alerts and notifications, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Receive certificate notifications via email
@@ -55,11 +57,11 @@ Certificate Inventory and Management sends email notifications for certificate l
         The available notification types in the **Certificate notification policy** \[sn\_disco\_certmgmt\_notification\_policy\] table are:
 
         -   Auto-Renewal Failed notification
-        -   Certificate Completed Failed notification
+        -   Certificate Completed \| Failed notification
         -   Certificate Expired notification
         -   Certificate Expiring notification
         -   Certificate Renewal Task Created notification
-        -   Certificate Task Creation notification
+        -   Certificate Task Created notification
     3.  Select the Edit form icon \[Omitted image "edit-icon-workspace.png"\] Alt text: for the relevant notification type.
 
     4.  Verify the **Email enabled** check box is selected.

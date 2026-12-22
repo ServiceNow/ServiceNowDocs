@@ -7,9 +7,11 @@ release: brazil
 product: System Localization
 classification: system-localization
 topic_type: reference
-last_updated: "2026-10-20"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
 breadcrumb: [Exploring System Localization, System Localization, Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # User specific language
@@ -27,5 +29,5 @@ The **Language** field in the User \[sys\_user\] table overrides the default glo
 
 \[Omitted image "UserLanguage.png"\] Alt text: Selection of languages in a User record.
 
-**Note:** Defining the system default language using the glide.sys.language property sets the language for both the login page and all users without a user role.
+**Note:** Defining the system default language using the glide.sys.language property sets the language for both the login page and all users without a user role. For more information, see [Best Practice: Configuring Login Page Language for Unauthenticated Users](https://www.servicenow.com/community/international-localization/best-practice-configuring-login-page-language-for/ta-p/3568168) on ServiceNow Community.
 

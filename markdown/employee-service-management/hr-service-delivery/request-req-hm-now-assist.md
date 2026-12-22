@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create job requisition, Use, Hiring tab, Hiring Experiences, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Use Now Assist to open a job requisition
@@ -34,15 +36,15 @@ Role required: sn\_ta\_hiring\_core.hiring\_manager, sn\_ta\_hiring\_core.recrui
     -   Enter a request in the chat to open a new job requisition.
 4.  Select one of the following options and follow the Virtual Agent prompts.
 
-<table id="choicetable_qsl_dmg_21c"><thead><tr><th align="left" id="d427111e149">
+<table id="choicetable_qsl_dmg_21c"><thead><tr><th align="left" id="d435322e151">
 
 Option
 
-</th><th align="left" id="d427111e152">
+</th><th align="left" id="d435322e154">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d427111e158">
+</th></tr></thead><tbody><tr><td id="d435322e160">
 
 **Create a new job requisition**
 
@@ -50,7 +52,7 @@ Action
 
 Create a job requisition by answering the prompts, which are used to fill the Job requisition form.For a description of the field values, see [Job requisition form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/recruitment-workspace/new-job-form.md).
 
-</td></tr><tr><td id="d427111e176">
+</td></tr><tr><td id="d435322e178">
 
 **Duplicate a job requisition**
 

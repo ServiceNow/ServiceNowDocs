@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ACC upgrade supported platforms, ACC upgrade operating systems, MSI RPM DEB PKG upgrade]
 breadcrumb: [ACC-F reference, Agent Client Collector reference, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Supported platforms for Agent Client Collector auto-upgrade

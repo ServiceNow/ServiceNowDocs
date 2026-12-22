@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
+keywords: [MITRE ATT&amp;CK import, TAXII collection, Execute Now, scheduled import, revoked objects, manual deactivation overwritten]
 breadcrumb: [MITRE-ATT&amp;CK administration, MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up the MITRE-ATT&amp;CK framework
@@ -80,6 +83,7 @@ Describes the actions that an adversary takes while operating within an Industri
     5.  Updates to existing collections can be retrieved from the MITRE server by scheduling the ‘run’ frequency in each collection.
     6.  The customizations that you make to the MITRE-ATT&amp;CK repository data \(Malware, Group, Mitigation, and Tool objects to a technique\) are saved during scheduled updates.
     7.  MITRE updates the MITRE-ATT&amp;CK knowledge base where some objects are identified as revoked or deprecated, new objects are added, or existing objects are modified. If MITRE revokes any tactic or technique, then these objects are marked as revoked in the ServiceNow AI Platform. The revoked objects are kept in the repository but are not available for use in the ServiceNow AI Platform.
+    8.  Each import of the MITRE collection, whether scheduled or started by selecting **Execute Now**, sets all objects that are present in the MITRE data to active and not revoked. Manual deactivations are overwritten. Objects that are no longer in the MITRE data are marked as revoked and inactive. You can't exclude MITRE objects permanently, so you might need to redo your customizations, such as deactivations, after each import.
 
 ## What to do next
 

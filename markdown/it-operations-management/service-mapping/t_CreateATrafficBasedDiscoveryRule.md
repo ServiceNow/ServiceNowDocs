@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Advanced Service Mapping configuration, Configuring Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable traffic-based discovery for CI types or specific CIs
@@ -23,7 +25,7 @@ If your ServiceNow instance uses domain separation and you have access to the gl
 Role required: service\_mapping\_admin
 
 -   Ensure that the traffic-based discovery is enabled at the Service Mapping product level: navigate to **Service Mapping** &gt; **Administration** &gt; **Properties** and verify that the **Traffic based discovery** check box is selected.
--   Enable traffic-based discovery for a specific service instance as described in [Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_DefineNewBusinessService.md).
+-   Enable traffic-based discovery for a specific service instance as described in [Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_DefineNewBusinessService.md).
 
 ## About this task
 

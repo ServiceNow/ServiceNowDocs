@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Entity filters, Explore entities, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Entity filters, Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure automatic updates for entity owner and class
@@ -38,7 +40,7 @@ If multiple entity filters can derive owner and class values for the same entity
 
 4.  Select the **Assignment** tab.
 
-5.  Select **Auto-update owner**.
+5.  To keep the owner and class current, select **Auto update owner and class**.
 
 6.  Configure the fields as needed.
 

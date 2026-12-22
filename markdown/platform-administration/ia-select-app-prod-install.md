@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Mandatory and optional app selection modal, Administer, ServiceNow Otto for Setup, Get started, ServiceNow AI Platform]
+breadcrumb: [Mandatory and optional app selection modal, Administer, Setup Agent, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Select apps during product installation

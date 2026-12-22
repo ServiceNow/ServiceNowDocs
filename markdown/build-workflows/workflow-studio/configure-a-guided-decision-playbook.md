@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Playbooks patterns, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure a Guided Decision Playbook
@@ -55,7 +57,7 @@ This workflow spans two interfaces. You build the playbook itself in Workflow St
 
     Guided Decision Playbooks are single-stage playbooks. A typical Guided Decision Playbook is composed of questionnaire activities to gather user input, decisions to branch based on responses, and guidance activities to deliver the recommended outcome at the end of each branch.
 
-    For more information, see [Create a playbook variant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-playbook-variant.md) and [Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
+    For more information, see [Create a playbook variant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-playbook-variant.md) and [Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
 
 3.  Add a decision from the mini-picker on the canvas to branch the flow based on the user's responses.
 
@@ -121,15 +123,15 @@ This workflow spans two interfaces. You build the playbook itself in Workflow St
 
     All playbooks require a parent table and sysId to be hardcoded on the controller or provided through a URL. The configuration depends on the execution type you selected in step 1.
 
-<table id="choicetable_obq_nn3_jjc"><thead><tr><th align="left" id="d74889e577">
+<table id="choicetable_obq_nn3_jjc"><thead><tr><th align="left" id="d75607e579">
 
 Type
 
-</th><th align="left" id="d74889e580">
+</th><th align="left" id="d75607e582">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d74889e586">
+</th></tr></thead><tbody><tr><td id="d75607e588">
 
 **Standalone**
 
@@ -140,7 +142,7 @@ Action
 3.  Select the activated playbook you want to render.
 
 
-</td></tr><tr><td id="d74889e613">
+</td></tr><tr><td id="d75607e615">
 
 **Record-driven**
 

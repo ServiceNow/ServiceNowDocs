@@ -1,6 +1,6 @@
 ---
 title: Filter component setup
-description: The Filter component provides a unified filter experience for all other components in a workspace, including data visualization components that show data from either tables or indicators.Select the source tables and fields that you want to use for this Filter component. The Config tab then populates automatically with different configuration options depending on the type of field you selected.The following configuration options are available for filters that filter on one or multiple values from a set of choices. This filter type includes cascading filters.The following configuration options are available when you select a true/false type for the filter.The following configuration options are available when you select a Date type field for the filter. Date filters apply to Time Series visualizations for indicators and to Bar, Pie, Donut, and Single Score visualizations for tables.Select event handlers to configure the actions \(events\) provided with the Filter component.On UI Builder pages, create a custom event handler for Filter components to apply to any List or Data Visualization components.
+description: The component provides a unified filter experience for all other components in a workspace, including data visualization components that show data from either tables or indicators.Select the source tables and fields that you want to use for this component. The Config tab then populates automatically with different configuration options depending on the type of field you selected.The following configuration options are available for filters that filter on one or multiple values from a set of choices. This filter type includes cascading filters.The following configuration options are available when you select a true/false type for the filter.The following configuration options are available when you select a Date type field for the filter. Date filters apply to Time Series visualizations for indicators and to Bar, Pie, Donut, and Single Score visualizations for tables.Select event handlers to configure the actions \(events\) provided with the component.On UI Builder pages, create a custom event handler for Filter components to apply to any List or Data Visualization components.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/filter-component-uib-setup.html
 release: brazil
@@ -8,38 +8,48 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 14
+reading_time_minutes: 10
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Filter component setup
 
-The Filter component provides a unified filter experience for all other components in a workspace, including data visualization components that show data from either tables or indicators.
+The  component provides a unified filter experience for all other components in a workspace, including data visualization components that show data from either tables or indicators.
 
 ## Before you begin
 
 The dashboard in-line editor lets you add filters to dashboard tabs. You do not need to configure an event for filters added in this way. These instructions still apply if you work on a dashboard in the technical editor. For more information, see [Dashboards in configurable workspaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/analytics-center-dashboards.md).
 
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
-
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Filter component that differentiates it from other components in the content tree.
+1.  Define a label for your  component that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    This component label is visible only on the UI Builder. Do not confuse it with the Filter label, which is visible to the runtime user.
+    This component label is visible only on the UI Builder. Do not confuse it with the  label, which is visible to the runtime user.
 
-    \[Omitted image "filter-content-tree.png"\] Alt text: Content tree showing three Filter components with custom labels indicating the filter type
+    \[Omitted image "image.filter-content-tree"\] Alt text: Content tree showing three Filter components with custom labels indicating the filter type
 
-2.  Select the Filter component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Filter label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The **Filter type** and **FIlter label** fields appear in the Config tab.
 
 3.  In the **Filter label** field, type a meaningful name for the filter.
@@ -71,12 +81,7 @@ function resetFilter ({ api }) {
 
 ## Filter component properties
 
-Select the source tables and fields that you want to use for this Filter component. The Config tab then populates automatically with different configuration options depending on the type of field you selected.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Select the source tables and fields that you want to use for this  component. The Config tab then populates automatically with different configuration options depending on the type of field you selected.
 
 **Note:** Select the filter type and label. All other properties are specific to the filter type.
 
@@ -152,11 +157,7 @@ Show values in pill \[isShowSelectedValueInPill\]
 
 </td></tr><tr><td>
 
-Filter label \[filterName\]
-
-</td><td>
-
-A meaningful name for the filter. This name is visible to users.
+ 
 
 </td></tr><tr><td>
 
@@ -168,11 +169,7 @@ Max number of buttons \[fallbackLimit\]
 
 </td></tr><tr><td>
 
-Layout \[filterElementLayout\]
-
-</td><td>
-
-\(Radio buttons and checkboxes\) How the filter elements to choose from are displayed. For example, radio buttons can be laid out horizontally or vertically.
+ 
 
 </td></tr><tr><td class="sub-head" colspan="2">
 
@@ -421,15 +418,13 @@ Option to give users a control to clear the filter values.
 </td></tr></tbody>
 </table>## Filter component events
 
-Select event handlers to configure the actions \(events\) provided with the Filter component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Filter component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Filter actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 When you click **Add a new event handler**, the event handler preview opens. The event requires you to create a custom event handling script. The scripts differ depending on whether you are filtering a List or a Data visualization component. Browse the event handler preview for the client script that you created. Instructions for creating the script follow.
 
@@ -440,65 +435,4 @@ When you click **Add a new event handler**, the event handler preview opens. The
 ### Connect the filter to List and Data Visualization components
 
 On UI Builder pages, create a custom event handler for Filter components to apply to any List or Data Visualization components.
-
-#### Before you begin
-
-This procedure assumes that the following tasks are complete:
-
-1.  You have added the Filter component to the UI Builder page, as well as at least one Data Visualization or List component. The Filter can apply to multiple Data Visualizations or Lists.
-2.  You have configured the filter to source and the data to filter, if applicable, for the Filter component. If the Filter component is supposed to filter a List, you have specified the table that the List component shows as data to filter.
-3.  You have configured data sources for any Data Visualization components.
-4.  You have specified a table for any List components.
-
-Role required: ui\_builder\_admin, admin
-
-#### Procedure
-
-1.  Open the relevant UI Builder page.
-
-    This page may be a technical dashboard.
-
-2.  Navigate to the UI Builder State section and add a state variable named *parFilters* of type JSON with a simple array initial value `[]`.
-
-    For more information, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
-
-    \[Omitted image "add-parFilters.png"\] Alt text: Adding the parFilters client state parameter to a UIB page.
-
-3.  Add a second JSON state variable named *encodedQueries* of type Object with initial value `{}`.
-
-4.  Navigate to the Client Scripts section and create a custom script with a name such as "Apply PAR Filters" and the following content or a functional equivalent thereof:
-
-    ```javascript
-    function handler({ api, event, helpers, imports }) {
-    	const mergePARFiltersV2 = imports["global.mergePARFilters"]().v2;
-    	const { appliedFilters } = event.payload;
-    	api.setState("parFilters", ({ currentValue, api }) => {
-    		const { parFilters, encodedQueries } = mergePARFiltersV2(
-    			currentValue,
-    			appliedFilters
-    		);
-    		api.setState("encodedQueries", encodedQueries);
-    		return parFilters;
-    	});
-    }
-    ```
-
-5.  In the Client Scripts section, open the **Client Script Includes** tab.
-
-    \[Omitted image "client-script-includes.png"\] Alt text: The Client Script Includes tab of the Client Scripts pane on a UIB page.
-
-6.  In the **Add a script include** field, select `mergePARFilters` and click **Add**.
-
-    \[Omitted image "add-mergePARFilters.png"\] Alt text: Adding the mergePARFilters script include.
-
-7.  Close the window for configuring data, client state, and client scripts.
-
-8.  In the UI Builder, select the Filter component.
-
-9.  Select the **Events** tab in the configuration panel and add the page script you have created, which in this example is Apply PAR Filters, as an event handler.
-
-    \[Omitted image "add-apply-par-filters.png"\] Alt text: Adding the Apply PAR Filters script as the Filter applied event handler.
-
-10. Save the page.
-
 

@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aict-configure-okta-security-connection.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring security connections, Configuring integrations, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Add an Okta connection
@@ -29,7 +31,7 @@ Confirm the following:
 |Deactivate AI agent|Deactivate the agent as a containment action.|`POST /api/v1/agentregistration/{id}/deactivate`|
 |Get all agents|Discover agent inventory for targeting.|`GET /api/v1/agentregistration`|
 
-Role required: Creating the Connection Alias, credential, and HTTP connection in steps 1–3 below typically requires an instance admin or integration admin role. Creating the security connector in steps 4–6 requires sn\_ai\_governance.ai\_steward.
+Role required: Creating the Connection Alias, credential, and HTTP connection in steps 1–3 below typically requires an instance admin or integration admin role. Creating the security connector in steps 4–6 requires sn\_ai\_governance.workspace\_admin.
 
 ## About this task
 
@@ -92,7 +94,7 @@ When Okta is configured and the agent's identity is federated through Okta, deac
 
     Select **Submit**.
 
-4.  Navigate to **Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
+4.  Navigate to **Super Intelligence Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
 
 5.  On the **Available security connectors** sub-tab, select **Okta**.
 

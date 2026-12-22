@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing IT services in your organization
@@ -28,13 +30,13 @@ You can use a few Service Operations Workspace integrations to promptly investig
 -   **[Knowledge Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/knowledge-articles-sow.md)**  
 Knowledge articles provide agents with information such as self-help, troubleshooting, and task resolution.
 -   **[Major Incident Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/mim-in-sow.md)**  
-Create and manage major incidents in Service Operations Workspace.
+Create and manage major incidents, which have shorter timescales and higher priorities than regular incidents, in Service Operations Workspace.
 -   **[On-Call Scheduling in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/on-call-scheduling-in-sow.md)**  
 Use On-Call Scheduling in Service Operations Workspace to view and manage your shifts and schedules.
 -   **[Problem Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/problem-sow.md)**  
-When you have recurring incidents or a major incident, you can create a problem to identify the root cause of the incidents and help prevent them from happening again. Use Service Operations Workspace to manage problems through their life cycle, share workarounds or fixes with related incidents, and create known error articles to help deflect incidents.
+Create a problem to find the root cause of recurring or major incidents, and manage problems, workarounds, and known error articles in Service Operations Workspace.
 -   **[Recommendation Framework in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/recommendation-framework-sow.md)**  
-An agent can view dynamic and contextual recommendations and perform a relevant action.
+Recommendation Framework is deprecated and unavailable for new activation. Use Recommended Actions for ITSM for the latest recommendations.
 -   **[Recommended Actions for ITSM in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/recommended-actions-for-itsm-in-service-operations-workspace.md)**  
 Get guidance-based or field-level recommendations for records in Service Operations Workspace.
 -   **[ServiceNow integrations with Microsoft Teams in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/msteams-sow.md)**  
@@ -44,15 +46,15 @@ You can access the service level agreement \(SLA\) information for an incident o
 -   **[Walk-up Experience management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/walkup-sow.md)**  
 Manage your walk-up interactions and queues in Service Operations Workspace.
 -   **[Collaboration in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/collaboration-sow.md)**  
-Collaboration services provide a way to communicate and collaborate in real time to resolve the incidents. You can initiate a chat or make conference calls using a service provider to communicate with stakeholders.
+Start chats or make conference calls with stakeholders through a service provider to collaborate in real time and resolve incidents.
 -   **[Computer Telephony Integration in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/configure-cti-sow.md)**  
-Service Operations Workspace enables agents with the sn\_openframe\_user role to receive inbound calls and place outbound calls using the Computer Telephony Integration \(CTI\) interface.
+Agents with the sn\_openframe\_user role receive and place calls in Service Operations Workspace through the Computer Telephony Integration \(CTI\) interface.
 -   **[Universal Request in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/using-ur-sow.md)**  
 The Universal Request is a task that a requester creates from sources such as Agent Workspace, Service Operations Workspace, or using a Virtual Agent chat.
 -   **[Universal Task in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/using-ut-sow.md)**  
 Agents can use the Universal Task application to create tasks for employees and to manage the request resolution.
 -   **[Resetting password using Service-desk assisted Password Reset in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/resetting-password-pr-sow.md)**  
-The Password Reset for Service Operations Workspace application enforces strong and secure passwords by enabling end users to reset or change their passwords by requesting the service desk agent.
+Reset or change a password through a service desk agent so passwords stay strong and secure in Service Operations Workspace.
 
 **Parent Topic:**[Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/sow-landing-page.md)
 

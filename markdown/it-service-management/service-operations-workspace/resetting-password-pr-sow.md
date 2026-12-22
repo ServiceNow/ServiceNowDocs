@@ -1,6 +1,6 @@
 ---
 title: Resetting password using Service-desk assisted Password Reset in Service Operations Workspace
-description: The Password Reset for Service Operations Workspace application enforces strong and secure passwords by enabling end users to reset or change their passwords by requesting the service desk agent.
+description: Reset or change a password through a service desk agent so passwords stay strong and secure in Service Operations Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/resetting-password-pr-sow.html
 release: brazil
@@ -10,18 +10,20 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Resetting password using Service-desk assisted Password Reset in Service Operations Workspace
 
-The Password Reset for Service Operations Workspace application enforces strong and secure passwords by enabling end users to reset or change their passwords by requesting the service desk agent.
+Reset or change a password through a service desk agent so passwords stay strong and secure in Service Operations Workspace.
 
 -   **[Reset password using service-desk assistance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/reset-password-sd-pr-sow.md)**  
 Reset a user password so that the user can log in to their system and resume work.
 -   **[Unlock the user account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/unlock-user-account-pr-sow.md)**  
 Unlock a locked user account so that the user can log in to their system.
 -   **[Password Reset in Service Operations Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/pr-sow-reference.md)**  
-This reference topic provides additional information about the lists and forms that you use to configure and administer Password Reset.
+Password Reset displays error messages during identification and verification, and each description explains the cause and the next step.
 
 **Parent Topic:**[Managing IT services in your organization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/managing-services-operations-in-organization.md)
 

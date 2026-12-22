@@ -7,9 +7,12 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-03"
 reading_time_minutes: 5
 breadcrumb: [Configuring Virtual Agent notifications, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Define Virtual Agent notification contents
@@ -35,19 +38,21 @@ You can personalize Virtual Agent notifications by using parameter substitution 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **System Notification** &gt; **Provider** &gt; **Notifications** and select the notification for which you're defining or updating content.
+1.  Navigate to **All** &gt; **System Notification** &gt; **Provider** &gt; **Notifications**.
 
-2.  Do one of the following:
+2.  Select the notification for which you're defining or updating content.
 
-    -   If you're defining new content, navigate to the **Notification Contents** related list, select **New Provider Content**, and go to step 3.
+3.  Do one of the following:
+
+    -   If you're defining new content, navigate to the **Contents** related list, select **New Provider Content**, and go to step 3.
     -   If you're updating content, navigate to the **Notification Contents** related list, select the content to be updated, and go to step 4.
-3.  Select the Virtual Agent content type:
+4.  Select the Virtual Agent content type.
 
-    -   **Virtual Agent Content - Chat**: The notification is for chat channels.
-    -   **Virtual Agent Content - Messaging**: The notification is for a messaging channel, such as SMS.
-4.  Provide or update the notification content:
+5.  Provide or update the notification content.
 
-    1.  On the form, fill in the fields for the chat or messaging notification:
+    1.  In the form, fill in the fields.
+
+        **Note:** Fields available depends on the content type you selected.
 
 <table id="table_chk_33w_znb"><thead><tr><th>
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-12"
 reading_time_minutes: 1
 breadcrumb: [Configure, Health and Safety Incident Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Disable the safety incident playbook

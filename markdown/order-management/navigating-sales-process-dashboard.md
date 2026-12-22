@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Lead-to-Cash Process Management, Order operations apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Navigating the sales process dashboard
@@ -58,5 +60,5 @@ Related lists configured in the Sales cockpit view in Next Experience UI govern 
 
 [Linking, delinking, and link conversion conditions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/conditions-link-delink-toggle-records.md)
 
-[bundle-convint.using-sidebar]
+[Using Sidebar](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/using-sidebar.md)
 

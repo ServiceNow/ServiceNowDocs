@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-16"
 reading_time_minutes: 2
 breadcrumb: [CI deletion strategies for pattern discovery, Advanced Discovery configuration, Configuring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set a deletion strategy

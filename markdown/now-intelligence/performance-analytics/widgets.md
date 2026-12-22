@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Responsive dashboards in the Core UI, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Widgets
@@ -20,7 +22,7 @@ Each widget type enables you to do something different on a dashboard. Follow th
 
 Widgets are not available for Platform Analytics experience dashboards. Widgets are iframed on Core UI dashboards that are migrated to Platform Analytics experience.
 
-**Note:** Responsive dashboards do not support the Sticky Notes widget.
+**Note:** Responsive dashboards don't support the Sticky Notes widget.
 
 Widget types include:
 

@@ -6,8 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/conversational-interfaces/explo
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Conversational IVR with Amazon Connect, Integrate VA for NLU with voice channels, Virtual Agent channel integrations, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Exploring Conversational IVR with Amazon Connect
@@ -49,6 +52,9 @@ The system is designed to provide warnings when you pick an unsupported control 
 \[Omitted image "ivr-unsupported-topic-control-wrng.png"\] Alt text: Warning messages for unsupported controls used in creating topic flows for IVR enabled topics.
 
 For information about supported controls, see [Input Collector user input control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/va-ai-data-collector.md).
+
+-   **[Conversational IVR with Amazon Connect roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/call-center-roles-parent.md)**  
+Certain roles are required to use Conversational IVR with Amazon Connect functionality. The base admin \(sys\_admin\) role does not automatically grant or include the following roles, so assign these directly to users who require them.
 
 **Parent Topic:**[\(Legacy\) Conversational IVR with Amazon Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/va-ivr-voice.md)
 

@@ -8,9 +8,11 @@ product: Hardware Asset Management
 classification: hardware-asset-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 8
 keywords: [AI Agents, agentic AI]
 breadcrumb: [Repair order fulfillment in the Hardware Asset Workspace, Manage repair of defective assets in your stockroom in the Hardware Asset Workspace, Repair and maintenance, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ServiceNow Otto for Hardware Asset Management \(HAM\) AI agent collection Help repair hardware assets agentic workflow
@@ -19,7 +21,7 @@ Use the Help repair hardware assets agentic workflow, driven by AI agents, to ha
 
 ## Help repair hardware assets agentic workflow overview
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Starting with the December 2026 release \(ServiceNow Otto for HAM version 5.3.0, Brazil Patch 4\), this agentic workflow is inactive by default. Administrators with the system administrator or sn\_aia.admin role must activate it, along with its triggers, AI agents, and any dependencies, before use. Activate all related components together. To activate AI agents or agentic workflows, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
 The AI agents in the Help repair hardware assets agentic workflow offers these benefits:
 
@@ -124,6 +126,8 @@ Agentic workflows and their AI agents use [role masking](https://raw.githubuserc
 ## AI agents used in the Help repair hardware assets agentic workflow
 
 The Help repair hardware assets agentic workflow uses specific AI agents to validate repair tasks, handle troubleshooting and repair tasks, and complete the tasks autonomously.
+
+**Important:** Starting with the December 2026 release \(ServiceNow Otto for HAM version 5.3.0, Brazil Patch 4\), these AI agents are inactive by default. Administrators with the system administrator or sn\_aia.admin role must activate them before use. To activate AI agents, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
 |AI agent|AI agent role|
 |--------|-------------|

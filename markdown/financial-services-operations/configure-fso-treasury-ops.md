@@ -1,0 +1,108 @@
+---
+title: Configure Financial Services Treasury Operations
+description: Review the components that are installed with the Financial Services Treasury Operations application and modify as needed for your organization's business needs.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/configure-fso-treasury-ops.html
+release: brazil
+topic_type: task
+last_updated: "2026-09-10"
+reading_time_minutes: 2
+breadcrumb: [Banking, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+---
+
+# Configure Financial Services Treasury Operations
+
+Review the components that are installed with the Financial Services Treasury Operations application and modify as needed for your organization's business needs.
+
+## Before you begin
+
+Make sure that the Financial Services Treasury Operations application is installed. For more information, see [Install Financial Services Treasury Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/install-fso-treasury-operations.md).
+
+Role required: sn\_bom\_treasury.admin and admin
+
+## Procedure
+
+1.  Import your financial accounts, financial products, financial institutions, and transactions data into ServiceNow tables.
+
+    For more information, see [Import your financial data using import sets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/import-financial-accounts-products-institutions.md).
+
+2.  Review the installed components.
+
+    Modify them or add new ones as applicable.
+
+<table id="choicetable_ajc_kk5_z4b"><thead><tr><th align="left" id="d116199e136">
+
+Task
+
+</th><th align="left" id="d116199e139">
+
+Description
+
+</th></tr></thead><tbody><tr><td id="d116199e145">
+
+**Configure service definitions**
+
+</td><td>
+
+[Configure service definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-service-definitions.md) to enable unique flows and views for treasury service cases and tasks. You can add new case types and configure service definitions for each type.
+
+</td></tr><tr><td id="d116199e167">
+
+**Edit or create flows**
+
+</td><td>
+
+[Edit or create flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-flow-designer-flows-fso-apps.md) using Workflow Studio.
+
+</td></tr><tr><td id="d116199e189">
+
+**Configure playbook**
+
+</td><td>
+
+[Edit or create a new playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-playbooks-fso-apps.md) using Playbooks.
+
+</td></tr><tr><td id="d116199e211">
+
+**Configure CRM Workspace**
+
+</td><td>
+
+[Configure CRM Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-csm-workspace-fso-apps.md) to enable agents to interact with customers and create and work on cases.
+
+</td></tr><tr><td id="d116199e239">
+
+**Configure Service Level Agreements \(SLAs\)**
+
+</td><td>
+
+[Configure the installed SLAs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-sla-definitions-fso-cases.md) to configure SLA timings for treasury service cases and tasks.
+
+</td></tr><tr><td id="d116199e258">
+
+**Configure user groups**
+
+</td><td>
+
+[Configure user groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-groups-fso.md) for assignment of cases and tasks. You can also assign roles to groups and users.
+
+</td></tr><tr><td id="d116199e277">
+
+**Configure assignment rules**
+
+</td><td>
+
+[Configure assignment rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-assignment-rules-fso-applications.md) to identify cases that meet certain conditions and then route those cases to agents.
+
+</td></tr><tr><td id="d116199e293">
+
+**Configure Document Processor**
+
+</td><td>
+
+[Configure Document Processor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configuring-fso-document-processor.md) for document categories, document types, inbound and outbound document rules, and approval rules for document deferments and exceptions.
+
+</td></tr></tbody>
+</table>

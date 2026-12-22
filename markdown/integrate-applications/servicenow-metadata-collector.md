@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 6
 breadcrumb: [Configuring metadata collectors, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # ServiceNow metadata collector
@@ -131,14 +133,6 @@ Vault Data Classification
 </td><td>
 
 Classification Name, Description, Classification Type, Parent Classification \(for hierarchical relationships\), Source Table
-
-</td></tr><tr><td>
-
-Vault Data Classification Assignment​
-
-</td><td>
-
-Created, Created by
 
 </td></tr><tr><td>
 

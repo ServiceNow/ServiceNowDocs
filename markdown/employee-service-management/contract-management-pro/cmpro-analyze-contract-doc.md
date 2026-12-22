@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Contract review using AI, Review contract documents, Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Analyze a contract document
@@ -35,15 +37,15 @@ Role required: sn\_cm\_gen\_ai.ai\_contract\_fulfiller
 
 1.  Open the contract request from the workspace that you’re using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d543067e110">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d553896e112">
 
 Method
 
-</th><th align="left" id="d543067e113">
+</th><th align="left" id="d553896e115">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d543067e119">
+</th></tr></thead><tbody><tr><td id="d553896e121">
 
 **Contract Workspace listing**
 
@@ -55,7 +57,7 @@ Steps
 4.  Select a contract request.
 
 
-</td></tr><tr><td id="d543067e166">
+</td></tr><tr><td id="d553896e168">
 
 **Workspace used by your application**
 
@@ -79,15 +81,15 @@ Steps
 
     The latest versions of the documents are automatically selected for analysis.
 
-<table id="choicetable_p3s_2gn_zcc"><thead><tr><th align="left" id="d543067e234">
+<table id="choicetable_p3s_2gn_zcc"><thead><tr><th align="left" id="d553896e236">
 
 Method
 
-</th><th align="left" id="d543067e237">
+</th><th align="left" id="d553896e239">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d543067e243">
+</th></tr></thead><tbody><tr><td id="d553896e245">
 
 **Run analysis on a single contract document**
 
@@ -97,7 +99,7 @@ Steps
 2.  From the contextual side panel, select **Analyze with AI**.
 
 
-</td></tr><tr><td id="d543067e267">
+</td></tr><tr><td id="d553896e269">
 
 **Run analysis on multiple contract documents**
 

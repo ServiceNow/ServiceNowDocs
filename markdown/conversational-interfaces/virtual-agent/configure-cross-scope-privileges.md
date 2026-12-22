@@ -7,10 +7,13 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
 keywords: [Virtual Agent, Cross-scope, privileges, topic block, custom control]
 breadcrumb: [Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure cross-scope access privileges for topic blocks and custom controls
@@ -27,13 +30,15 @@ Developers and topic authors may need to access [topic blocks](https://raw.githu
 
 ## Procedure
 
-1.  Activate the Virtual Agent conversation plugins for the applications that are the source and target scopes, for example the CSM \(com.sn\_csm.virtualagent\) or ITSM Virtual Agent \(com.snc.itsm.virtualagent\) plugins.
+1.  Activate the Virtual Agent conversation plugins for the applications that are the source and target scopes.
+
+    **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
 2.  Set your application scope \(the Source scope requesting access\) using the [application picker](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_ApplicationPicker.md).
 
 3.  Navigate to **All** &gt; **System Applications** &gt; **Application Cross-Scope Access** and select **New**.
 
-4.  On the Cross scope privilege form, complete the following fields.
+4.  In the Cross scope privilege form, complete the following fields.
 
     |Field|Value|
     |-----|-----|

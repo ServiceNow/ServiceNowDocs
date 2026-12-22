@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Batches and scopes, Schedule Optimization, Setting up a Field Service scheduling method, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a scope for Schedule Optimization
@@ -50,7 +52,7 @@ When the Territory Planning plugin is installed and the Territory Model is activ
 
 9.  In the **Qualifiers** related list, add assignment groups or territories to the scope.
 
-    **Note:** Each assignment group must have a unique set of technicians. A technician can't belong to more than one assignment group. Territory-based optimization supports overlapping technicians; assignment group-based optimization does not.
+    **Note:** A technician can belong to only one assignment group, so each assignment group must have a unique set of technicians. Territory-based optimization supports overlapping technicians, but assignment group-based optimization does not.
 
 10. Select **Submit**.
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [User privacy, tracking, and consent, Configuring Usage Insights, Usage Insights, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # How users consent to tracking in Usage Insights
@@ -28,15 +30,15 @@ You can opt in or opt out of advanced tracking on a mobile device, in the Servic
 
 1.  Access a platform to configure Usage Insights advanced tracking settings either via your mobile application, the Service Portal, or the web-based UI.
 
-<table id="choicetable_nwq_zlv_hsb"><thead><tr><th align="left" id="d108705e79">
+<table id="choicetable_nwq_zlv_hsb"><thead><tr><th align="left" id="d111578e81">
 
 Platform type
 
-</th><th align="left" id="d108705e82">
+</th><th align="left" id="d111578e84">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d108705e88">
+</th></tr></thead><tbody><tr><td id="d111578e90">
 
 **Mobile application**
 
@@ -48,7 +50,7 @@ Action
 4.  Either enable the **Enable Analytics** button to opt in to advanced tracking, or turn off the **Enable Analytics** button to opt out of advanced tracking.
 
 
-</td></tr><tr><td id="d108705e133">
+</td></tr><tr><td id="d111578e135">
 
 **Web-based UI**
 
@@ -59,7 +61,7 @@ Action
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d108705e172">
+</td></tr><tr><td id="d111578e174">
 
 **Service Portal**
 

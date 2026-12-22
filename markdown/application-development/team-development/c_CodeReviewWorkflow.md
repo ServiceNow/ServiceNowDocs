@@ -9,7 +9,7 @@ classification: team-development
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Code reviews, Administer, Team Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Code reviews, Administer, Team Development, Application planning, Classic app development, Building applications]
 ---
 
 # Code review workflow

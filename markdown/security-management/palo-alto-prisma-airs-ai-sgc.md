@@ -9,6 +9,10 @@ last_updated: "2026-10-05"
 reading_time_minutes: 1
 keywords: [Palo Alto Prisma AIRS, AI Service Graph Connector, AI models, vulnerability scans, red teaming]
 breadcrumb: [Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Palo Alto Prisma AIRS AI Service Graph Connector

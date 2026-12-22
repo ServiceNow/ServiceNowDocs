@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Calendly
@@ -139,15 +145,15 @@ If you’re using Software Asset Workspace, the option to create the Calendly in
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d234218e531">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d239867e537">
 
 Interface
 
-</th><th align="left" id="d234218e534">
+</th><th align="left" id="d239867e540">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d234218e540">
+</th></tr></thead><tbody><tr><td id="d239867e546">
 
 **Core UI**
 
@@ -158,7 +164,7 @@ Action
 3.  Select **Calendly Integration Profile**.
 
 
-</td></tr><tr><td id="d234218e582">
+</td></tr><tr><td id="d239867e588">
 
 **Software Asset Workspace**
 

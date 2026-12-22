@@ -80,3 +80,5 @@ The SDK's own documentation covers the commands `now.config.json` and the Fluent
 |npm package|`https://www.npmjs.com/package/@servicenow/sdk`|
 |Release notes|`https://github.com/servicenow/sdk/releases`|
 
+**Parent Topic:**[Development tooling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/development-tooling.md)
+

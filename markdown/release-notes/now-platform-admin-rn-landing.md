@@ -7,7 +7,7 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Product release notes]
 ---
 
 # ServiceNow AI Platform administration release notes
@@ -24,14 +24,16 @@ The ServiceNow® AI Search application provides a consumer-grade search experien
 The ServiceNow® Clone Admin Console application copies data and metadata from one ServiceNow instance to another ServiceNow instance to easily synchronize your instances.
 -   **[External Content Connectors release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/external-content-connectors-rn.md)**  
 The ServiceNow® External Content Connectors applications make content and metadata from external content repositories such as Atlassian Confluence Cloud and Microsoft SharePoint Online searchable using AI Search. See the following sections for release notes by version.
--   **[Localization Workspace release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/localization-workspace-rn.md)**  
-The ServiceNow® Localization Workspace application is a targeted translation management experience for content owners and translation requesters. See the following sections for release notes by version.
+-   **[Language Governance Center release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/localization-workspace-rn.md)**  
+The ServiceNow® Language Governance Center application is a targeted translation management experience for content owners and translation requesters. See the following sections for release notes by version.
 -   **[MCP Server Console release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/mcp-server-console-rn.md)**  
 The ServiceNow® MCP Server Console application enables secure and governed access to functionality on a ServiceNow instance for AI applications with Model Context Protocol \(MCP\) servers. MCP servers extend ServiceNow AI Platform® functionality into any external MCP client and employee experience over the Model Context Protocol. MCP Server Console is a new application in the Brazil release.
 -   **[Notifications release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/notifications-rn-static.md)**  
 The ServiceNow® Notifications application enables you to create, manage, and send custom notifications in workflows for important events, actions, and alerts. See the following sections for release notes by version.
 -   **[ServiceNow AI Platform core feature release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/core-platform-rn.md)**  
 The ServiceNow AI Platform® core features provide configurations for global ServiceNow AI Platform behavior and behavior in some ServiceNow AI Platform applications. See the following sections for release notes by version.
+-   **[Setup Agent release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/setup-agent-rn.md)**  
+The ServiceNow® Setup Agent application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. Setup Agent is a new application in the Brazil release.
 -   **[Subscription Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/subscription-management-rn.md)**  
 The ServiceNow® Subscription Management application enables you to manage your subscriptions proactively and monitor subscription usage on your instances. See the following sections for release notes by version.
 -   **[System Localization release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/system-localization-rn.md)**  
@@ -39,5 +41,5 @@ The ServiceNow® System Localization application enables users to interact with 
 -   **[Zing text indexing and search engine release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/zing-rn.md)**  
 The ServiceNow® Zing text indexing and search engine application is a legacy search engine that you can use to search ServiceNow AI Platform® record data. See the following sections for release notes by version.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

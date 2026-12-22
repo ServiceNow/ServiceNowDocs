@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [sales promotion bulk upload, sales promotion claim, dealer portal, manufacturing commercial operations, bulk upload template]
 breadcrumb: [Sales promotion for the dealer, Dealer portal, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Upload a bulk sales promotion claim

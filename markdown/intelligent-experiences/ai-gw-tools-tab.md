@@ -9,6 +9,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [AI Gateway, MCP tools, vulnerable tools]
 breadcrumb: [Explore, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # AI Gateway Tools tab

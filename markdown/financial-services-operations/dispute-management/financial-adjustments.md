@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Processing a Mastercard dispute, Resolving disputes with Mastercard, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Mastercard transaction processing, Mastercard disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # About Financial adjustments in Mastercard disputes
@@ -86,5 +88,5 @@ No credit
 The **Issue final credit and write off** drop-down is displayed. If the option selected is **Yes** then the next task [Provide final credit to customer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/provide-final-credit-mc.md) and the dispute life cycle ends for the transaction. If the option selected is **No**, then the chargeback is denied and the dispute life cycle ends for the transaction.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Processing a Mastercard dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/processing-mastercard-dispute-case.md)
+</table>**Parent Topic:**[Managing disputes integrated with Mastercard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-on-disputes-integrated-with-mc.md)
 

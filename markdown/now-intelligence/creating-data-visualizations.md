@@ -7,8 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
-keywords: [Create visualization, Create data visualization]
+keywords: [visualization creation, data visualization creation]
 breadcrumb: [Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Creating data visualizations
@@ -17,7 +19,7 @@ See how to create data visualizations using different data sources.
 
 \[Omitted video\] Description: How to create a data visualization in the Visualization Designer.
 
-**Note:** In the Brazil release, visualizations are based on Highcharts version 12.3.0.
+**Note:** Since the Australia release, visualizations have been based on Highcharts version 12.3.0.
 
 Anyone with access to data can create a visualization of that data on any dashboard that they can edit. Users with the itil, report\_user, admin, or viz\_creator role can create a visualization in the Visualization Designer. When you create a visualization in the Visualization Designer, it is saved to the Library. For more information on access, see [Report\_view access control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/report-view-access-control.md) and [Platform Analytics roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/platform-analytics-roles.md).
 

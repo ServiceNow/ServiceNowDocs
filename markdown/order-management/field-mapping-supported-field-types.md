@@ -8,7 +8,9 @@ topic_type: reference
 last_updated: "2026-03-26"
 reading_time_minutes: 1
 keywords: [field mapping, supported field types, source field, target field]
-breadcrumb: [ServiceNow CPQ, Configure, price, quote, Reference, Sales Customer Relationship Management]
+breadcrumb: [Define field mappings, Setting up Solution configuration, ServiceNow CPQ Configurator, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Field mapping supported field types
@@ -30,12 +32,10 @@ Field types that are supported as source and target fields in solution configura
 |System fields — as source|Yes|System fields can be used as source fields.|
 |System fields — as target|No|System fields cannot be set as target fields.|
 
-**Parent Topic:**[ServiceNow CPQ reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
-
 **Related topics**  
 
 
 [Define field mappings for a solution configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/define-field-mappings-sol-config.md)
 
-[Solution configuration limits](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
+[Solution configuration limits for buyers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/cpq-solution-configuration-limits.md)
 

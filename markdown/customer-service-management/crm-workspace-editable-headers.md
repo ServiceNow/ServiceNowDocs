@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/crm-workspace-editable-headers.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-16"
+last_updated: "2026-12-11"
 reading_time_minutes: 2
 breadcrumb: [Form features, CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace editable record headers
@@ -17,11 +19,12 @@ Customer service agents can edit the short description \(primary field\) of a re
 The editable record header feature includes the following benefits:
 
 -   The system validates the text entered in the record header field.
+-   Agents can enter up to 160 characters in the record header field.
 -   The **Short description** field \(primary field\) automatically updates with the changes made in the record header field.
--   Changes to the record header field are saved when the agent saves the record.
+-   Changes to the record header field are saved only when the agent saves the record.
 -   Empty record header fields display placeholder text. For example, default placeholder text such as **Enter short description here** is displayed for new record forms.
 -   The text in the record header field is truncated if it is longer than the field width. Hovering over the field displays the full text.
--   Editing permissions for the record header field are restricted to authorized agent roles.
+-   Agents can edit the record header field on the record pages that they can access. For example, the Front-line case page is available to users with the front-line agent role \(sn\_cwf\_wrkspc.frontline\_agent\), and the CSM default record page is available to users with agent or manager roles.
 
 **Note:** The record header is not editable if the form field used as the record header is either read-only or not present on the form.
 

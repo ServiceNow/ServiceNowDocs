@@ -20,7 +20,7 @@ Role required: sn\_ind\_tmt\_orm.service\_order\_manager
 
 ## About this task
 
-To learn more about product specifications, see .
+To learn more about product specifications, see [Create and publish service specifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-create-service-specification.md).
 
 ## Procedure
 

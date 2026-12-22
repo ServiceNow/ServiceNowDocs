@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2023-08-03"
 reading_time_minutes: 6
 breadcrumb: [Integrating with Adobe Experience Manager, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Display ServiceNow cases on an Adobe Experience Manager page

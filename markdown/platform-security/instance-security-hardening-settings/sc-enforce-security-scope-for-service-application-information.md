@@ -1,5 +1,5 @@
 ---
-title: Enforce Security Scope for Service Application Information \[New in Security Center 2.0\]
+title: Enforce Security Scope for Service Application Information
 description: Use the glide.enforce\_security\_scope.sn\_svc\_appl property to ensure that the data in master scope tables is secured.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-security-scope-for-service-application-information.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Enforce Security Scope for Service Application Information \[New in Security Center 2.0\]
+# Enforce Security Scope for Service Application Information
 
 Use the **glide.enforce\_security\_scope.sn\_svc\_appl** property to ensure that the data in master scope tables is secured.
 

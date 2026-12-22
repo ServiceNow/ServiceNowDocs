@@ -1,6 +1,6 @@
 ---
 title: Configure the Emergency change model
-description: Configure the Emergency change model to define who can submit emergency changes, set up stakeholder notifications, configure approvals, and control automatic change task creation.
+description: Configure the Emergency change model to define who can submit emergency changes, notifications, approvals, and automatic change task creation.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/configure-emergency-change-model-scm.html
 release: brazil
@@ -8,12 +8,14 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Emergency change model, emergency change submitters, change notifications]
-breadcrumb: [Configure change models, Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure integrations and ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+breadcrumb: [Configure change models, Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure the Emergency change model
 
-Configure the Emergency change model to define who can submit emergency changes, set up stakeholder notifications, configure approvals, and control automatic change task creation.
+Configure the Emergency change model to define who can submit emergency changes, notifications, approvals, and automatic change task creation.
 
 ## Before you begin
 

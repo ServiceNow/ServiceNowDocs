@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring Problem Management, Problem Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Applying CSDM guidelines to Problem Management
@@ -47,7 +49,7 @@ Consider these points while implementing the CSDM framework.
 
 **Parent Topic:**[Configuring Problem Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/configuring-problem-mgmt.md)
 
-**Previous topic:**[Create a problem task model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/create-problem-task-model.md)
+**Previous topic:**[Test a problem state](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/test-new-problem-state.md)
 
 **Next topic:**[Problem Management and CSDM tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-management/pm-use-case.md)
 

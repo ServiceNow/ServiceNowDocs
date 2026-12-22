@@ -120,6 +120,8 @@ Under **App Settings**, the ServiceNow SDK version Lux Lab uses for a project de
 
 Lux Lab collects only installation status, a signal used to count active installations. It doesn't collect or transmit code, project files, prompts, agent conversations, or instance credentials. To opt out, open **App Settings** &gt; **Advanced** and turn off the installation status telemetry toggle.
 
+**Parent Topic:**[Development tooling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/development-tooling.md)
+
 **Related topics**  
 
 

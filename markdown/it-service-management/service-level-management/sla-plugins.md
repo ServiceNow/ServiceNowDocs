@@ -1,6 +1,6 @@
 ---
 title: Service Level Management plugins
-description: You can activate one or more of the Service Level Management plugins if they are not already active. Some plugins include demo data.
+description: You can activate one or more of the Service Level Management plugins if they aren't already active. Some plugins include demo data.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-level-management/sla-plugins.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring Service Level Management, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Level Management plugins
 
-You can activate one or more of the Service Level Management plugins if they are not already active. Some plugins include demo data.
+You can activate one or more of the Service Level Management plugins if they aren't already active. Some plugins include demo data.
 
 You can activate one or more of the following Service Level Management plugins.
 

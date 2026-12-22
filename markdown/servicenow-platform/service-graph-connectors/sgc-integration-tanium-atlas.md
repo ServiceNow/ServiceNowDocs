@@ -34,6 +34,9 @@ The following examples describe how you can use the Service Graph Connector for 
 -   Identify and assess dependencies between CIs discovered by Tanium Atlas.
 -   Identify data quality issues, reconcile inconsistencies, and manage incidents and changes on discovered CIs.
 -   Schedule periodic synchronization of Tanium Atlas data to keep your CMDB up to date.
+-   Detect delta changes for efficient incremental imports from Tanium to the ServiceNow AI Platform.
+-   Perform detailed hardware and software inventory tracking, with or without Software Asset Management \(SAM\) installed.
+-   Track software usage and reclaim licenses by detecting removed software with SAM installed.
 
 ## Configuring a connection for the connector
 
@@ -43,10 +46,20 @@ Use the SGC Central view in the Service Graph Workspace or CMDB Workspace to ins
 
 The Integration Commons for CMDB store app provides a dashboard with a central view of the status, processing results, and processing errors of all installed integrations. You can see metrics for all integration runs. You can filter the view to a specific CMDB integration, a specific time duration, or a specific integration run. For more details about monitoring Tanium Atlas integrations in the CMDB Integrations Dashboard, see [Using the CMDB Integrations Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/cmdb-integration-commons/integration-commons-for-cmdb.md).
 
+## Additional resources
+
+See the following resources for additional information on the Tanium set up:
+
+-   [Service Graph Connector for Tanium Atlas](https://help.tanium.com/bundle/ug_itam/page/servicenow/itam/sgc_atlas.html)
+-   [Service Graph Connector for Tanium Atlas requirements](https://help.tanium.com/bundle/ug_itam/page/servicenow/itam/sgc_atlas_requirements.html)
+-   [Creating API tokens for ServiceNow](https://help.tanium.com/bundle/ug_itam/page/servicenow/itam/create_api_key_endpoints.html#create_api_key_endpoints_it_asset_management)
+
 **Related topics**  
 
 
 [Service Graph Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/cmdb-sgc-available.md)
+
+[Configure the Tanium environment for the Service Graph Connector for Tanium Atlas](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgc-cmdb-tanium-atlas-configure-task.md)
 
 [Configure Service Graph Connector for Tanium Atlas using SGC Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-graph-connectors/sgcc-configure-tanium-atlas.md)
 

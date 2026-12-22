@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Employee Health Screening, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Screen a visitor for entry to the workplace
@@ -39,15 +41,15 @@ A visitor must be invited before they can be screened for entry. If an uninvited
 
 3.  Take one of the following actions to perform the health screen.
 
-<table id="choicetable_pjf_l3s_zlb"><thead><tr><th align="left" id="d590763e166">
+<table id="choicetable_pjf_l3s_zlb"><thead><tr><th align="left" id="d602479e168">
 
 Option
 
-</th><th align="left" id="d590763e169">
+</th><th align="left" id="d602479e171">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d590763e175">
+</th></tr></thead><tbody><tr><td id="d602479e177">
 
 **Smartphone or tablet**
 
@@ -55,7 +57,7 @@ Action
 
 Tap **Screening** &gt; **Request Visitor Entry**.
 
-</td></tr><tr><td id="d590763e193">
+</td></tr><tr><td id="d602479e195">
 
 **Computer**
 

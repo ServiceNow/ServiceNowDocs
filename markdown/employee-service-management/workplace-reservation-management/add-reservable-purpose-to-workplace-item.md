@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure a reservable purpose, Configure, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a reservable purpose to a workplace item
@@ -26,15 +28,15 @@ Role required: sn\_wsd\_rsv.manager
 
 2.  Based on the type of workplace item that you want to add a reservable purpose to, do one of the following.
 
-<table id="choicetable_j22_wth_5nb"><thead><tr><th align="left" id="d361453e71">
+<table id="choicetable_j22_wth_5nb"><thead><tr><th align="left" id="d368523e73">
 
 Workplace item
 
-</th><th align="left" id="d361453e74">
+</th><th align="left" id="d368523e76">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d361453e80">
+</th></tr></thead><tbody><tr><td id="d368523e82">
 
 **Workplace space**
 
@@ -44,7 +46,7 @@ Navigation
 2.  Select the space that you are adding the purpose to.
 
 
-</td></tr><tr><td id="d361453e101">
+</td></tr><tr><td id="d368523e103">
 
 **Workplace room**
 

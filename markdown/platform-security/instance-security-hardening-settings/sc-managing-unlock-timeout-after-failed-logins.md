@@ -1,5 +1,5 @@
 ---
-title: Maximize failed login unlock timeout duration \[Updated in Security Center 1.3\]
+title: Maximize failed login unlock timeout duration
 description: A script action is available that enables site administrators to manage the number of times a user can provide an incorrect password before being locked out from the ServiceNow AI Platform. You can enable this script action to manage failed login attempts.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-managing-unlock-timeout-after-failed-logins.html
@@ -12,7 +12,7 @@ reading_time_minutes: 2
 breadcrumb: [Authentication, Hardening settings, Platform Security]
 ---
 
-# Maximize failed login unlock timeout duration \[Updated in Security Center 1.3\]
+# Maximize failed login unlock timeout duration
 
 A script action is available that enables site administrators to manage the number of times a user can provide an incorrect password before being locked out from the ServiceNow AI Platform. You can enable this script action to manage failed login attempts.
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Log Viewer, alert logs, anomaly frequency, root cause analysis, time filtering, log data visualization, search queries, log analysis, alert investigation, log filtering]
 breadcrumb: [Analyzing and resolving alerts, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Review alert-related logs on the Log Viewer

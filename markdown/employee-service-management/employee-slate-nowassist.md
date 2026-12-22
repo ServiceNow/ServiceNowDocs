@@ -1,5 +1,5 @@
 ---
-title: Employee Slate \(built for Now Assist\)
+title: Now Assist Virtual Agent Web App
 description: Employees use Now Assist to start any request from one chat bar and finish in the same panel.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/employee-service-management/employee-slate-nowassist.html
@@ -7,19 +7,19 @@ release: brazil
 topic_type: concept
 last_updated: "2026-05-27"
 reading_time_minutes: 3
-keywords: [Employee Slate for Now Assist, Employee Slate \(built for Now Assist\), Now Assist, conversational catalog, AI widget builder, conversational announcements, notifications]
+keywords: [Now Assist Virtual Agent Web App, Now Assist Virtual Agent Web App, Now Assist, conversational catalog, AI widget builder, conversational announcements, notifications]
 breadcrumb: [Employee Service Management]
 ---
 
-# Employee Slate \(built for Now Assist\)
+# Now Assist Virtual Agent Web App
 
 Employees use Now Assist to start any request from one chat bar and finish in the same panel.
 
-Employee Slate \(built for Now Assist\) combines the Now Assist AI assistant with key EmployeeWorks Web App features. These features include the conversation-first home page, the conversational catalog, the AI widget builder, and conversational authoring for announcements. You start any request from one chat bar and complete the request in the same panel.
+Now Assist Virtual Agent Web App combines the Now Assist AI assistant with key EmployeeWorks Web App features. These features include the conversation-first home page, the conversational catalog, the AI widget builder, and conversational authoring for announcements. You start any request from one chat bar and complete the request in the same panel.
 
 ## Quick features overview
 
-Employee Slate \(built for Now Assist\) provides:
+Now Assist Virtual Agent Web App provides:
 
 -   Intelligent content recommendations across knowledge, catalog, and tasks
 -   Automated form completion and data-entry assistance
@@ -30,11 +30,11 @@ Employee Slate \(built for Now Assist\) provides:
 
 ## Administrator setup tasks
 
-Administrators complete the following tasks to enable Employee Slate \(built for Now Assist\):
+Administrators complete the following tasks to enable Now Assist Virtual Agent Web App:
 
 |Task|Description|
 |----|-----------|
-|[Configure the admin console for Employee Slate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/eslate-config-admin-console.md)|Set the portal name, URL suffix, logos, favicon, and palette colors for the Now Assist deployment.|
+|[Configure the admin console for Employee Slate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/eslate-config-admin-console.md)|Set the portal name, URL suffix, logos, favicon, and palette colors for the Now Assist deployment.|
 |[Configure notifications for Employee Slate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/eslate-configure-notifications.md)|Set the content, the trigger conditions, and the recipients for the 14 default notifications shipped with Now Assist.|
 |[Configure the AI widget builder for Employee Slate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/eslate-configure-ai-widget-builder.md)|Set the scope, the role access, and the chat panel that drives widget generation.|
 

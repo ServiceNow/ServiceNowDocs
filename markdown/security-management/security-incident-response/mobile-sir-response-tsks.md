@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Mobile Experience for Security Incident Response, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View, edit, and assign open response tasks with the Security Incident Response Mobile app
@@ -42,15 +46,15 @@ From the list of records, assign an open, unassigned response task to yourself o
 
 5.  Choose one to continue.
 
-<table id="choicetable_er2_4pf_thb"><thead><tr><th align="left" id="d287371e154">
+<table id="choicetable_er2_4pf_thb"><thead><tr><th align="left" id="d296701e158">
 
 Option
 
-</th><th align="left" id="d287371e157">
+</th><th align="left" id="d296701e161">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d287371e163">
+</th></tr></thead><tbody><tr><td id="d296701e167">
 
 **Assign to Me**
 
@@ -58,7 +62,7 @@ Description
 
 Assign the response task to yourself. If the task is already assigned to you, this option is not displayed.
 
-</td></tr><tr><td id="d287371e172">
+</td></tr><tr><td id="d296701e176">
 
 **Reassign**
 
@@ -79,15 +83,15 @@ To assign or reassign the assignment group:1.  Tap **Assignment group**
 
 7.  With the tabs on the response task record displayed, choose one in the following table to continue.
 
-<table id="choicetable_yfw_cgw_lhb"><thead><tr><th align="left" id="d287371e235">
+<table id="choicetable_yfw_cgw_lhb"><thead><tr><th align="left" id="d296701e239">
 
 Option
 
-</th><th align="left" id="d287371e238">
+</th><th align="left" id="d296701e242">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d287371e244">
+</th></tr></thead><tbody><tr><td id="d296701e248">
 
 **Details tab**
 
@@ -97,7 +101,7 @@ With the Details tab selected, review the fields on the response task. To edit f
 -   To reassign the task, tap **Reassign** or **Assign to Me**.
  After you complete your edits, tap **Submit** to save your changes and update the record. The Security Incident Response Task on the parent security incident in your ServiceNow AI Platform instance is updated.
 
-</td></tr><tr><td id="d287371e280">
+</td></tr><tr><td id="d296701e284">
 
 **Activity Stream tab**
 
@@ -109,7 +113,7 @@ With the Activity Stream tab selected, choose one to continue.
 -   Tap the menu icon to edit or reassign the task.
 
 
-</td></tr><tr><td id="d287371e301">
+</td></tr><tr><td id="d296701e305">
 
 **Screen icons at the bottom of the screen.**
 

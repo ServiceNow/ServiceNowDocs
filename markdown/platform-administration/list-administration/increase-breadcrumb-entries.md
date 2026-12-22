@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-09"
 reading_time_minutes: 1
 breadcrumb: [Restrict filters and breadcrumbs, Administer, List administration, Forms, fields, and lists, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Increase the allowed number of breadcrumb entries

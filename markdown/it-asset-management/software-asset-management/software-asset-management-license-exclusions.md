@@ -11,6 +11,8 @@ last_updated: "2026-10-19"
 reading_time_minutes: 1
 keywords: [Software Asset Management, license exclusions, license calculations, license compliance, configuration items, subscription exclusions]
 breadcrumb: [Configuring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # License exclusions

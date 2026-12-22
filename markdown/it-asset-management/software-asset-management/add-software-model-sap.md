@@ -9,7 +9,10 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
+keywords: [create SAP software model, SAP software model, SAP named user type, SAP license metric, SAP engine, is relevant threshold, SAP license management]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create software models for SAP
@@ -18,9 +21,9 @@ Create software models to record SAP product information.
 
 ## Before you begin
 
-Role required: sam\_user
-
 **Important:** You can create software models in both the Software Asset Management Core UI and Software Asset Workspace. These steps provide details on creating software models in the Software Asset Management Core UI application. For details on creating software models in Software Asset Workspace, see [Create a software model in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/create-swmodels-workspace.md).
+
+Role required: sam\_user
 
 ## About this task
 
@@ -34,15 +37,15 @@ The following steps describe information that is specific to SAP. For general in
 
 1.  Navigate to the software model.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d352038e139">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d360641e166">
 
 Interface
 
-</th><th align="left" id="d352038e142">
+</th><th align="left" id="d360641e169">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d352038e148">
+</th></tr></thead><tbody><tr><td id="d360641e175">
 
 **Core UI**
 
@@ -52,7 +55,7 @@ Action
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d352038e184">
+</td></tr><tr><td id="d360641e212">
 
 **Software Asset Workspace**
 
@@ -105,7 +108,7 @@ Is relevant
 
 </td><td>
 
-Some SAP engines don't require additional licensing. Select the check box if the engine requires additional licensing. Software models with **Is relevant** set to false will always be considered compliant by reconciliation.**Note:** This field appears only when an SAP engine is selected from the **Product** field.
+Some SAP engines don't require additional licensing. Select the check box if the engine requires additional licensing. Software models with **Is relevant** set to false are considered compliant by reconciliation.**Note:** This field appears only when an SAP engine is selected from the **Product** field.
 
 </td></tr><tr><td>
 
@@ -113,7 +116,7 @@ Threshold
 
 </td><td>
 
-Some SAP engines allow a certain amount of unlicensed usage before your licence position becomes not compliant. The threshold defines the allowed usage and is specific to each engine and license metric. If your engine usage exceeds your licensed amount but is less than the threshold value, the software model is still considered compliant by reconciliation.**Note:** This field appears only when an SAP engine is selected from the **Product** field.
+Some SAP engines allow a certain amount of unlicensed usage before your license position becomes not compliant. The threshold defines the allowed usage and is specific to each engine and license metric. If your engine usage exceeds your licensed amount but is less than the threshold value, the software model is still considered compliant by reconciliation.**Note:** This field appears only when an SAP engine is selected from the **Product** field.
 
 </td></tr></tbody>
 </table>3.  Select **Submit**.
@@ -132,7 +135,9 @@ Some SAP engines allow a certain amount of unlicensed usage before your licence 
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[Transform maps for the SAP publisher pack]()
+
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -155,8 +160,6 @@ Some SAP engines allow a certain amount of unlicensed usage before your licence 
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

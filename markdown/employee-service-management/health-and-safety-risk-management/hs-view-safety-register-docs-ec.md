@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Risk Management
 classification: health-and-safety-risk-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 1
 breadcrumb: [Safety registers, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Access a safety register document in Employee center
@@ -30,7 +32,7 @@ For information on viewing these SDSs through Now Mobile app, see [View a safety
 
 1.  Navigate to **All** &gt; **Self-Service** &gt; **Employee Center**.
 
-2.  In the Employee Center, select the **Health and Safety** menu.
+2.  In the Employee Center, navigate to **Help center** &gt; **Health and Safety**.
 
 3.  Under **Quick links**, select **View safety register documents**.
 

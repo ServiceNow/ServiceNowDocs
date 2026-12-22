@@ -1,113 +1,137 @@
 ---
-title: Configuring ServiceNow Otto for Security Incident Response \(SIR\)
-description: The ServiceNow Otto for Security Incident Response \(SIR\) application is supported in the Security Incident Response Workspace and in the legacy Core UI \(UI16\). Use the guided setup in the AI Admin Hub console to configure ServiceNow Otto for Security Incident Response \(SIR\).
+title: Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)
+description: Use AI Admin Hub to activate AI skills and AI Agent Studio to activate agentic workflows and AI agents for ServiceNow Otto for Security Incident Response \(SIR\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/security-incident-response/configuring-now-assist-for-security-operations.html
 release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-12-09"
+reading_time_minutes: 6
+keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Configuring ServiceNow Otto for Security Incident Response \(SIR\)
+# Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)
 
-The ServiceNow Otto for Security Incident Response \(SIR\) application is supported in the Security Incident Response Workspace and in the legacy Core UI \(UI16\). Use the guided setup in the AI Admin Hub console to configure ServiceNow Otto for Security Incident Response \(SIR\).
+Use AI Admin Hub to activate AI skills and AI Agent Studio to activate agentic workflows and AI agents for ServiceNow Otto for Security Incident Response \(SIR\).
 
-## Configuration overview
-
-AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aia-role-masking.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/define-sec-controls-aia.md).
-
-**Important:** Some generative AI skills, AI agents, and agentic workflows are turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
-
-By sharing data with the ServiceNow® AI development program, you provide relevant data to help improve prediction accuracy, user experience, tailor products to your business needs, and reduce hallucinations for your activated ServiceNow Otto skills.
-
-You can opt out of a ServiceNow instance from sharing data from the AI Admin Hub console. See [Opt out of data sharing for Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/opt-out-of-data-sharing-for-now-assist.md). Repeat the opt-out process for all instances that use the ServiceNow Otto functionality.
-
-Use the AI Admin Hub console to configure ServiceNow Otto for Security Incident Response \(SIR\). This console contains everything to install the applications and configure the generative AI skills. For additional information, see [Configuring plugins and skills in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-na-landing.md).
-
-**Note:** When you update the ServiceNow Otto for Security Incident Response \(SIR\) applications, its dependency applications are automatically updated.
-
-The following table lists the features and skills that you can access from the AI Admin Hub console.
+## Licensing, security controls, and data sharing
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
-<table id="table_igy_kpc_1cc"><thead><tr><th>
+The ServiceNow Otto for Security Incident Response \(SIR\) application is supported in the Security Incident Response Workspace and in the legacy Core UI \(UI16\).
 
-ServiceNow Otto product
+For the supported versions and required applications, see [Supporting information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/now-assist-for-security-incident-response-sir/supporting-information-now-assist-security-incident.md).
+
+Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aia-role-masking.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/define-sec-controls-aw.md).
+
+By sharing data with the ServiceNow® AI development program, you provide relevant data to help improve prediction accuracy, improve user experience, tailor products to your business needs, and reduce hallucinations for your activated ServiceNow Otto skills.
+
+You can opt an ServiceNow instance out of data sharing in AI Admin Hub. See [Opt out of data sharing for Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/opt-out-of-data-sharing-for-now-assist.md). Repeat the opt-out process for all instances that use the ServiceNow Otto functionality.
+
+## AI assets activation
+
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
+Activate generative AI skills in AI Admin Hub. Activate agentic workflows and their AI agents in AI Agent Studio.
+
+If you upgrade from an earlier release, the skills, AI agents, and agentic workflows that were active on your instance remain active after the upgrade. After a new installation, you must activate each skill, AI agent, and agentic workflow that you need to use.
+
+## AI assets configuration
+
+To configure ServiceNow Otto for Security Incident Response \(SIR\), complete the following tasks:
+
+1.  [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
+
+    Install the ServiceNow Otto for Security Incident Response \(SIR\) application \(sn\_sec\_gen\_ai\) and the Security Incident Response Core \(sn\_si\) application.
+
+    **Note:** When you update the ServiceNow Otto for Security Incident Response \(SIR\) application, its dependency applications are automatically updated.
+
+2.  [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-now-assist-panel.md).
+
+    The ServiceNow Otto for Security Incident Response \(SIR\) agentic workflows run in the ServiceNow Otto panel.
+
+3.  Activate the generative AI skills in AI Admin Hub.
+
+    For the procedure, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md).
+
+4.  Activate the agentic workflows and their AI agents in AI Agent Studio.
+
+    For the procedure, see [Activate an agentic AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-aia-new.md). After you activate an agentic workflow, add the ServiceNow Otto panel as a channel. See [Select channels for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/channels-access-aw-new.md).
+
+    **Important:** By default, agentic workflows and AI agent records are read-only. To modify an agentic workflow, duplicate it and activate the duplicate. See [Duplicate an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/clone-aia-usecase.md).
+
+5.  Configure the actions to be available in the ServiceNow Otto context menu from AI Admin Hub &gt; AI Experiences.
+
+<table id="table_sir_ai_asset_map"><thead><tr><th>
+
+AI asset type
 
 </th><th>
 
-Security incident skills
+AI assets
 
-</th></tr></thead><tbody><tr><td rowspan="9">
+</th><th>
 
-ServiceNow Otto for Security Incident Response \(SIR\)
+Where to activate
+
+</th></tr></thead><tbody><tr><td>
+
+Generative AI skills
 
 </td><td>
 
-Security incident summarization**Note:** The incident summarization supports security incidents in any state other than **Draft**.
+-   Security incident summarization
+-   Resolution notes generation
+-   Security operations metrics analysis
+-   Security incident recommended actions
+-   Correlation insights generation
+-   Post incident analysis
+-   Generate content for shift handover
+-   Security incident resolution plan
+-   Security incident quality assessment
+
+ **Note:** The following skill configurations set up the available actions in the context menu of a security incident or quality assessment form:
+
+-   Security Incident Resolution Notes NACM Config
+-   Post incident analysis NACM config
+-   Quality Assessment Report NACM
+
+</td><td>
+
+AI Admin Hub &gt; AI Skills**Note:** Activate the context menu configurations from AI Admin Hub &gt; AI Experiences.
 
 </td></tr><tr><td>
 
-Resolution notes generation.
+Agentic workflows and their AI agents
 
-</td></tr><tr><td>
+</td><td>
 
-Security operations metrics analysis
+-   Wrap up security incident
+-   Resolve security incident
+-   Security Incident 360
+-   Analyze security operations metrics
+-   Generate SIR Shift Handover Report
 
-</td></tr><tr><td>
+ For the AI agents in each agentic workflow, see [Using agentic AI workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/using-now-assist-ai-agents-sir.md).
 
-Security incident recommended actionsThe security incident recommended actions skill supports security incidents in any state other than **Closed** and **Cancelled**.
+</td><td>
 
-**Note:**
-
-The AI Search application must be enabled so that the Recommended Actions skill works for security incidents. To verify AI Search is enabled on your instance, navigate to **All** &gt; **AI Search** &gt; **AI Search Status**. Contact support if the page indicates that AI Search is not enabled.
-
-Correlation insights support security incidents in all states.
-
-</td></tr><tr><td>
-
-Post-incident analysis
-
-</td></tr><tr><td>
-
-Generate content for shift handover
-
-</td></tr><tr><td>
-
-Security incident resolution plan
-
-</td></tr><tr><td>
-
-Security incident quality assessment
-
-</td></tr><tr><td>
-
-SIR data analysis
+AI Agent Studio
 
 </td></tr></tbody>
-</table>1.  [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
-
-    Install the ServiceNow Otto for Security Incident Response \(SIR\) application \(sn\_sec\_gen\_ai\) and Security Incident Response Core \[sn\_si\] applications.
-
-    **Note:**
-
-    When you update the ServiceNow Otto for Security Incident Response \(SIR\) application, its dependency applications are automatically updated.
-
-2.  [Configure a skill for ServiceNow Otto for Security Incident Response \(SIR\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/activate-skills-for-now-assist-security-incident.md)
-
-    You can deactivate, configure, and reactivate generative AI skills and agentic workflows in the Guided Setup.
-
-
--   **[Configure a skill for ServiceNow Otto for Security Incident Response \(SIR\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/activate-skills-for-now-assist-security-incident.md)**  
-Configure and review the details for a skill in the Guided Setup. You can edit and reactivate a skill from the Guided Setup.
--   **[Customize a skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/cust-now-assist-security-incident-skill.md)**  
-Customize some of the input fields of a generative AI skill to suit the requirements of your environment.
--   **[Inputs and triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/input-triggers-now-assist-security-incident.md)**  
+</table>-   **[Inputs and triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/input-triggers-now-assist-security-incident.md)**  
 You can configure some of the inputs or triggers for a generative AI skill. Inputs or triggers permit you to determine how and when a skill is used.
+-   **[Configure the Security incident quality assessment skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/config-quality-assessment-skill.md)**  
+Add natural language rule sets to the Security incident quality assessment skill. Security analysts use these rules to generate a quality assessment report for security incidents.
+-   **[Configure the Security incident resolution plan skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/config-resolution-plan-skill.md)**  
+Add your existing runbooks to the resolution plan generation skill. The runbooks provide additional context to the resolution plan generation skill.
 
 **Parent Topic:**[Configuring SIR Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/configuring-security-incident-response-workspace.md)
 

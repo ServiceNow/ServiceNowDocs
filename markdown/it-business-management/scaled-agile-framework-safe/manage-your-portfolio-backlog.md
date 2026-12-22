@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [SAFe Board—Portfolio level, Portfolio SAFe, Scaled Agile Framework \(SAFe\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage your portfolio backlog
@@ -48,15 +50,15 @@ Role required: sn\_portfolio\_safe.safe\_portfolio\_user
 
 7.  To arrange epics within the backlog, use either of the following options.
 
-<table id="choicetable_pgt_smy_p1b"><thead><tr><th align="left" id="d200975e163">
+<table id="choicetable_pgt_smy_p1b"><thead><tr><th align="left" id="d205807e165">
 
 Action
 
-</th><th align="left" id="d200975e166">
+</th><th align="left" id="d205807e168">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d200975e172">
+</th></tr></thead><tbody><tr><td id="d205807e174">
 
 **Using the drag feature**
 
@@ -64,7 +66,7 @@ Description
 
 Point to an epic and drag it to the required position.
 
-</td></tr><tr><td id="d200975e181">
+</td></tr><tr><td id="d205807e183">
 
 **Using the keyboard**
 

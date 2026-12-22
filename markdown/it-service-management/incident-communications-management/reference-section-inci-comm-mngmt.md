@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Incident Communications Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Incident Communications Management reference
@@ -22,6 +24,8 @@ Activating the Incident Communications Management plugin \(com.snc.iam\) install
 Incident Communications Management supports domain separation. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
 -   **[Incident Communications Management integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-communications-management/inci-commu-mgmt-integrations.md)**  
 Incident Communications Management integrates with other applications, such as Notify, to improve the communication process.
+-   **[Incident Communications Management glossary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-communications-management/glossary-landing-itsm-icm.md)**  
+Definitions of the terms and concepts used in Incident Communications Management, grouped alphabetically.
 
 **Parent Topic:**[Incident Communications Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/incident-communications-management/c_IncidentAlertManagement.md)
 

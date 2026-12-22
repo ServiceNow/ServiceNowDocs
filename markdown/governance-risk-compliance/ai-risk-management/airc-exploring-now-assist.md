@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [Now Assist, generative AI]
 breadcrumb: [Explore, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # ServiceNow Otto for AI Risk and Compliance
@@ -62,7 +64,7 @@ Report a GRC issue
 
 Flag GRC issues to the Virtual Agent through utterances. Catalog the issue with completed form fields and simplify reporting across development, data science, and operations teams. For example, an AI Steward discovers anomalous results in a customer segmentation model affecting a specific demographic. With Report a GRC Issue, the concern is immediately escalated with structured context rather than waiting for scheduled audits. This enables the compliance team to address the issue within hours of discovery.
 
-For more information, see [Report a GRC issue AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/issue-submission-ai-agent.md).
+For more information, see .
 
 </td><td>
 
@@ -76,7 +78,7 @@ Issue Summarization
 
 Automatically generates concise summaries of issues, highlighting key details, impact scope, and required actions to accelerate triage and response. For example, an AI Risk and Compliance Manager receives numerous issue reports about an AI-powered fraud detection system within a week. With Issue Summarization, these reports are distilled into a ranked list of concerns by category: data privacy gaps, performance degradation, and model drift. This enables the manager to focus resolution efforts on high-impact categories, reducing triage time from four hours to thirty minutes.
 
-For more information, see [Issue Summarization skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/issue-summarization-skill.md).
+For more information, see .
 
 </td><td>
 

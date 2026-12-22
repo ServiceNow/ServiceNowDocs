@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Resource assignments in Project Workspace, Resource planning with Project Workspace, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Access, assign, and approve unassigned work in Project Workspace
@@ -47,15 +49,15 @@ In Project Workspace, when you select **Resources** page from the left menu, you
 
 5.  You can assign work using one of the following ways.
 
-<table id="choicetable_qth_yqy_khc"><thead><tr><th align="left" id="d259290e172">
+<table id="choicetable_qth_yqy_khc"><thead><tr><th align="left" id="d266212e174">
 
 Assign work choices
 
-</th><th align="left" id="d259290e175">
+</th><th align="left" id="d266212e177">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d259290e181">
+</th></tr></thead><tbody><tr><td id="d266212e183">
 
 **Auto Assign**
 
@@ -63,7 +65,7 @@ Description
 
 The system automatically identifies all resources based on the selected primary attributes and distributes the work equally among the resources.In the Assign resources window, select **Assign resources automatically** from the Assign resources list.
 
-</td></tr><tr><td id="d259290e195">
+</td></tr><tr><td id="d266212e197">
 
 **Manual Assign**
 

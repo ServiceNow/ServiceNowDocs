@@ -32,11 +32,11 @@ Defined desktop actions are categorized into two categories.
 
     Automatically runs desktop actions in an isolated desktop session during testing or execution. You don't open this workspace directly.
 
--   ****
+-   **[AI Agent Studio overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-agent-studio.md)**
 
     Create, manage, and test AI agents that run desktop actions.
 
--   ****
+-   **[ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-panel-overview.md)**
 
     Trigger desktop actions from within ServiceNow.
 

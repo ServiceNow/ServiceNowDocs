@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-10-18"
 reading_time_minutes: 1
 breadcrumb: [Manage Unified Security Exposure Management integrations, Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure a scanner integration using the unified exposure pipeline

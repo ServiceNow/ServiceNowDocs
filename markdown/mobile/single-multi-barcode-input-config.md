@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Input form screen, Mobile screen types, Mobile screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure input form screens with single and multi-scan barcode inputs
@@ -52,15 +54,15 @@ Barcode inputs are available [offline](https://raw.githubusercontent.com/Service
 
 6.  Depending on the type of barcode scan input you want to configure.
 
-<table id="choicetable_dwz_qrl_zvb"><thead><tr><th align="left" id="d51786e251">
+<table id="choicetable_dwz_qrl_zvb"><thead><tr><th align="left" id="d52245e253">
 
 Option
 
-</th><th align="left" id="d51786e254">
+</th><th align="left" id="d52245e256">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d51786e260">
+</th></tr></thead><tbody><tr><td id="d52245e262">
 
 **Single scan barcode inputs**
 
@@ -68,7 +70,7 @@ Description
 
 When you finish configuring all the fields you want, select **Update**.
 
-</td></tr><tr><td id="d51786e272">
+</td></tr><tr><td id="d52245e274">
 
 **Multi-scan barcode inputs**
 

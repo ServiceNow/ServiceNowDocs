@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Insurance claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use the insurance claims workflow, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on Insurance claims adjuster tasks
@@ -32,15 +34,15 @@ This procedure references service definitions and products that are used in the 
 
 2.  Open the task in one of the following ways.
 
-<table id="choicetable_kfd_jfb_vcc"><thead><tr><th align="left" id="d92554e95">
+<table id="choicetable_kfd_jfb_vcc"><thead><tr><th align="left" id="d95298e97">
 
 Option
 
-</th><th align="left" id="d92554e98">
+</th><th align="left" id="d95298e100">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d92554e104">
+</th></tr></thead><tbody><tr><td id="d95298e106">
 
 **From the landing page**
 
@@ -48,7 +50,7 @@ Steps
 
 From the All open claims list, select a task.
 
-</td></tr><tr><td id="d92554e113">
+</td></tr><tr><td id="d95298e115">
 
 **From the Insurance claim adjuster task list**
 
@@ -62,15 +64,15 @@ From the All open claims list, select a task.
 </td></tr></tbody>
 </table>3.  Work on the adjuster task by completing actions from the claim workspace.
 
-<table id="choicetable_ozd_rgb_vcc"><thead><tr><th align="left" id="d92554e158">
+<table id="choicetable_ozd_rgb_vcc"><thead><tr><th align="left" id="d95298e160">
 
 Claim task
 
-</th><th align="left" id="d92554e161">
+</th><th align="left" id="d95298e163">
 
 Claim workspace actions
 
-</th></tr></thead><tbody><tr><td id="d92554e167">
+</th></tr></thead><tbody><tr><td id="d95298e169">
 
 **Add a document verification task**
 
@@ -81,7 +83,7 @@ Claim workspace actions
 -   Select **Save**.
 
 
-</td></tr><tr><td id="d92554e194">
+</td></tr><tr><td id="d95298e196">
 
 **Verify a document**
 
@@ -89,7 +91,7 @@ Claim workspace actions
 
 In a Submitted document task, select **Verify** to verify the submitted document.
 
-</td></tr><tr><td id="d92554e206">
+</td></tr><tr><td id="d95298e208">
 
 **Reject a document**
 
@@ -97,7 +99,7 @@ In a Submitted document task, select **Verify** to verify the submitted document
 
 In a Submitted document task, select **Reject** to reject the submitted document.
 
-</td></tr><tr><td id="d92554e218">
+</td></tr><tr><td id="d95298e220">
 
 **Add claim coverage**
 
@@ -108,7 +110,7 @@ In a Submitted document task, select **Reject** to reject the submitted document
 -   Select **Save**.
 
 
-</td></tr><tr><td id="d92554e246">
+</td></tr><tr><td id="d95298e248">
 
 **Add a reserve or payment**
 
@@ -121,7 +123,7 @@ In a Submitted document task, select **Reject** to reject the submitted document
 -   Select **Save**.
 
 
-</td></tr><tr><td id="d92554e280">
+</td></tr><tr><td id="d95298e282">
 
 **Add an ad-hoc claim task**
 
@@ -132,7 +134,7 @@ In a Submitted document task, select **Reject** to reject the submitted document
 -   Select **Save**.
 
 
-</td></tr><tr><td id="d92554e307">
+</td></tr><tr><td id="d95298e309">
 
 **Submit a reserve or payment amount for approval**
 
@@ -140,7 +142,7 @@ In a Submitted document task, select **Reject** to reject the submitted document
 
 If the reserve or payment amount is above your approval threshold, an approval task is created and assigned to your manager when you submit the amount.
 
-</td></tr><tr><td id="d92554e319">
+</td></tr><tr><td id="d95298e321">
 
 **Submit a claim settlement decision**
 

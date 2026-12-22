@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring DEX Self-service, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable issue configurations for DEX Self-service
@@ -26,15 +28,15 @@ Role required: sn\_dex.admin
 
     The base system issue configurations are displayed.
 
-    The default value for the **Enabled in EC self-service** and **Enabled in DEX Now Assist topic** columns is false.
+    The default value for the **Enabled in EC self-service** and **Enabled in DEX now assist topic** columns is false.
 
 2.  Open an issue configuration record.
 
 3.  Select the **Enabled in EC self-service** check box to enable the issue in the Employee Center portal and Desktop Assistant.
 
-4.  Select the **Enabled in DEX Now Assist topic** check box to enable the issue in ServiceNow Otto for ITSM.
+4.  Select the **Enabled in DEX now assist topic** check box to enable the issue in ServiceNow Otto for ITSM.
 
-    The ITSM Virtual Agent enables you to check your device's health using a prebuilt large language model \(LLM\) topic conversation. For more information, see .
+    The ITSM Virtual Agent enables you to check your device's health using a prebuilt large language model \(LLM\) topic conversation. For more information, see [ITSM Virtual Agent pre-built LLM topics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-va-prebuilt-topics.md).
 
 5.  Verify that the issue code in the **Resolution** field is active.
 

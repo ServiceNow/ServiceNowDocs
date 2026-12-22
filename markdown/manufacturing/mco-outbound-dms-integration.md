@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [outbound DMS integration, DMS, SOAP message, WSDL, repair claim, OEM instance, dealer record, business rule, claim adjudication, outbound integration]
 breadcrumb: [DMS integration, Integrate, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up outbound DMS integration

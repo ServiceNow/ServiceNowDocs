@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [ITSM, Use agentic AI in IT Service Management, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # IT Service Management AI agent collection Manage Microsoft 365 group members agentic workflow
@@ -20,6 +22,8 @@ Use the Microsoft 365 group membership AI agent to manage users in the Microsoft
 ## Manage Microsoft 365 group members agentic workflow overview
 
 Using the Manage Microsoft 365 group members agentic workflow, add or remove names and their email address from the Microsoft 365 email distribution list.
+
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 **Important:**
 

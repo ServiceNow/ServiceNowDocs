@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [LogRhythm, scheduled retrieval, event ingestion]
 breadcrumb: [Create an alarm profile, LogRhythm Overview, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Schedule and retrieve LogRhythm alarms
@@ -32,15 +37,15 @@ Scheduling permits you to modify the scheduling and the types of alarms selected
 
 2.  Choose from the following options to configure your alarm retrieval.
 
-<table id="choicetable_lvr_kdr_f2b"><thead><tr><th align="left" id="d138149e87">
+<table id="choicetable_lvr_kdr_f2b"><thead><tr><th align="left" id="d140679e97">
 
 Option
 
-</th><th align="left" id="d138149e90">
+</th><th align="left" id="d140679e100">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d138149e96">
+</th></tr></thead><tbody><tr><td id="d140679e106">
 
 **Enable incremental alarm retrieval**
 
@@ -48,7 +53,7 @@ Description
 
 Default is selected. Select this option to retrieve incremental alarms.
 
-</td></tr><tr><td id="d138149e105">
+</td></tr><tr><td id="d140679e115">
 
 **Polling interval \(in minutes\)**
 
@@ -58,7 +63,7 @@ The ServiceNow AI Platform instance pulls from the LogRhythm Client Console for 
 
  This setting can be changed, however, the default setting balances alarm ingestion against server load and retrieves the most current data.
 
-</td></tr><tr><td id="d138149e126">
+</td></tr><tr><td id="d140679e136">
 
 **Next Alarm ingestion time \(estimated\)**
 
@@ -66,7 +71,7 @@ The ServiceNow AI Platform instance pulls from the LogRhythm Client Console for 
 
 Displays when the next scheduled ingestion would occur for the current alarm profile. This is only an estimated time.
 
-</td></tr><tr><td id="d138149e135">
+</td></tr><tr><td id="d140679e145">
 
 **Enable historical alarm retrieval**
 
@@ -97,7 +102,7 @@ Enter specific alarm IDs. You pull the specified alarms, and you can enter multi
 
     1.  Select **Enable pulling start date**, and then select **Pulling start date**.
 
-    2.  In the **Pulling start date** field, click on the calender that is displayed, select the date followed by the green check mark to save your entry.
+    2.  In the **Pulling start date** field, click on the calendar that is displayed, select the date followed by the green check mark to save your entry.
 
         \[Omitted image "logrhythm-scheduling-ingestion.gif"\] Alt text: Task: Select the date in the calendar and save it with green check mark.
 

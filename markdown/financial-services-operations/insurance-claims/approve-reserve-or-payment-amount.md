@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Individual Life Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage individual life claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Approve a reserve or payment amount
@@ -32,7 +34,7 @@ If an assigned reserve or created payment amount by an adjuster is higher than t
 
 3.  On the **Lists** tab, under Individual death claims approvals, select the item that you need to approve.
 
-<table id="choicetable_sbb_pcs_dcc"><tbody><tr><td id="d39738e116">
+<table id="choicetable_sbb_pcs_dcc"><tbody><tr><td id="d41250e118">
 
 **List name**
 
@@ -40,7 +42,7 @@ If an assigned reserve or created payment amount by an adjuster is higher than t
 
 Description
 
-</td></tr><tr><td id="d39738e125">
+</td></tr><tr><td id="d41250e127">
 
 **My approvals - Reserves**
 
@@ -48,7 +50,7 @@ Description
 
 Presents a list of approval tasks for reserve requests.
 
-</td></tr><tr><td id="d39738e134">
+</td></tr><tr><td id="d41250e136">
 
 **My approvals - Payments**
 
@@ -61,15 +63,15 @@ Presents a list of approval tasks for payment requests.
 
 5.  Submit your decision from the Claim reserve or Claim payment task form.
 
-<table id="choicetable_dhz_trz_pbc"><thead><tr><th align="left" id="d39738e158">
+<table id="choicetable_dhz_trz_pbc"><thead><tr><th align="left" id="d41250e160">
 
 Approval task
 
-</th><th align="left" id="d39738e161">
+</th><th align="left" id="d41250e163">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d39738e167">
+</th></tr></thead><tbody><tr><td id="d41250e169">
 
 **To approve an amount**
 
@@ -77,7 +79,7 @@ Action
 
 Approve the reserve or payment amount by selecting **Approve**.
 
-</td></tr><tr><td id="d39738e179">
+</td></tr><tr><td id="d41250e181">
 
 **To reject an amount**
 

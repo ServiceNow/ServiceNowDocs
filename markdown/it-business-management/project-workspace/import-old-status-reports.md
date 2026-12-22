@@ -8,8 +8,10 @@ product: Project Workspace
 classification: project-workspace
 topic_type: task
 last_updated: "2026-09-12"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Create a status report in Project Workspace, Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Import old project status report to Project Workspace

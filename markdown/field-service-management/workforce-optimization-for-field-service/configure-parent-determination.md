@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Map locations, Service Locations, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create parent determination rules for service locations
@@ -29,6 +31,8 @@ Role required: wm\_admin
 2.  On the Parent Determination Configuration page, click **New**.
 
 3.  Choose the determining factor for the rule to use and provide the value.
+
+    For more information, see [Mapping a service location to a parent location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/determining-parent-location.md).
 
     |Criterion|Rule action|
     |---------|-----------|
@@ -57,4 +61,8 @@ Role required: wm\_admin
 ## Result
 
 The parent location is configured and can be associated with a service location.
+
+## What to do next
+
+[Set the default validation option for service locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/set-default-validation-option-for-service-locations.md)
 

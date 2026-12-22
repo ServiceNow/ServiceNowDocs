@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Opportunity Management, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add and view the details of an opportunity
@@ -20,20 +22,20 @@ Role required: sales\_agent
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: icon.
 
 2.  Navigate to **Opportunity** &gt; **All** and select your opportunity.
 
-3.  Fill in the information on the Details tab.
+3.  On the **Details** tab, fill in the fields.
 
-    For more information, see [Opportunity details form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/opportunity-details-form-fields.md).
+    For a description of field values, see [Opportunity details form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/opportunity-details-form-fields.md).
 
 4.  Select **Save**.
 
 
 ## What to do next
 
-Use the Product Catalog tab to add products to your opportunity.
+Use the **Catalog** tab to add product offerings to the opportunity.
 
 **Related topics**  
 

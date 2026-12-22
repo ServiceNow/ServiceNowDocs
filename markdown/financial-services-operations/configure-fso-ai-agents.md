@@ -10,6 +10,9 @@ reading_time_minutes: 2
 keywords: [Financial Services Operations, AI agents, AI Agent Studio, Knowledge Graph, agentic AI, ACH dispute, banking CSR, insurance CSR, agent configuration, triggers, access controls]
 audience: administrator
 breadcrumb: [Enable AI capabilities, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+category: AI agents
 ---
 
 # Configure Financial Services Operations AI agents

@@ -9,6 +9,10 @@ last_updated: "2026-09-15"
 reading_time_minutes: 3
 keywords: [Prisma AIRS field mapping]
 breadcrumb: [Palo Alto Prisma AIRS Integration for AI Security Exposure Management, Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Field mapping for the Prisma AIRS integration

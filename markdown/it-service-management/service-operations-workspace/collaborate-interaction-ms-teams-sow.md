@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Interaction Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Collaborate using Microsoft Teams from an interaction record in Service Operations Workspace
@@ -54,15 +56,15 @@ Role required: itil or admin
 
 10. To import a chat conversation, perform one of the following actions.
 
-<table id="choicetable_tnl_jfr_vsb"><thead><tr><th align="left" id="d102185e241">
+<table id="choicetable_tnl_jfr_vsb"><thead><tr><th align="left" id="d285504e243">
 
 Option
 
-</th><th align="left" id="d102185e244">
+</th><th align="left" id="d285504e246">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d102185e250">
+</th></tr></thead><tbody><tr><td id="d285504e252">
 
 **Import a chat from any conversation**
 
@@ -73,7 +75,7 @@ Description
 3.  Select the chat and then select **Import**.
 
 
-</td></tr><tr><td id="d102185e280">
+</td></tr><tr><td id="d285504e282">
 
 **Import a chat from a conversation in which you are a member**
 

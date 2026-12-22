@@ -8,7 +8,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [reference]
-breadcrumb: [ServiceNow Otto for Workflow Data Fabric \(WDF\), Workflow Data Fabric Home, Workflow Data Fabric]
+breadcrumb: [ServiceNow Otto for WDF, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # ServiceNow Otto for Workflow Data Fabric \(WDF\) Reference

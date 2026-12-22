@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-11-05"
 reading_time_minutes: 3
 breadcrumb: [General administration setup for BCM, Configure, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Properties installed with BCM

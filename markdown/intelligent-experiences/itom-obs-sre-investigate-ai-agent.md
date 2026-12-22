@@ -23,7 +23,7 @@ This AI agent coordinates investigation activities across multiple observability
 2.  Invoke the vendor agents that are relevant to the alert source, such as Dynatrace, New Relic, Kentik, and Splunk, and correlate their findings.
 3.  Save the investigation report to the alert and display it.
 
-For more information about the supported vendor agents, see [Configure observability agents for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
+For more information about the supported vendor agents, see [Configure observability tool connections for ITOM AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
 
 <table><thead><tr><th>
 

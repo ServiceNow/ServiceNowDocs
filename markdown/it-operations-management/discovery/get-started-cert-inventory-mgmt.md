@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Get started with Certificate Inventory and Management
@@ -33,6 +35,7 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
     -   ITOM Visibility \[com.snc.itom.vis.license\] plugin
     -   Discovery \[com.snc.discovery\] plugin
     -   Configuration Management for Scoped Apps \(CMDB\) \[com.snc.cmdb.scoped\] plugin
+    -   com.sn\_cmdb\_ci\_class
 2.  Confirm that your system has been upgraded to Brazil or a later version.
 
     During the upgrade process, the Certificate Inventory and Management \[com.sn\_disco\_certmgmt\] plugin is automatically installed if the ITOM Visibility \[com.snc.itom.vis.license\] and Discovery \[com.snc.discovery\] plugins are already installed.

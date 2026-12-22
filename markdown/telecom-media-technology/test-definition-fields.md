@@ -63,7 +63,7 @@ Role
 
 </td><td>
 
-Role associated with the test definition. Select a role from the list.
+Role associated with the test definition. Select a role from the list. If you leave this field empty, users need the `sn_st_mgmt.test_creator` role instead.
 
 </td></tr><tr><td>
 

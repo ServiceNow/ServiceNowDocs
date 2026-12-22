@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Now Mobile, Virtual Agent, notifications, Android, iOS]
 breadcrumb: [Configure Virtual Agent for a mobile application, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Now Mobile notification of unread chat and Virtual Agent messages

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring Service Operations Workspace for ITSM
@@ -23,9 +25,9 @@ Set up Service Operations Workspace by procuring the required license, configuri
 -   **[Setting up integrations in Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/setting-up-sow-itsm.md)**  
 You can set up multiple integrations in Service Operations Workspace for ITSM to use its complete capabilities.
 -   **[Admin Center in Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/admin-center-sow.md)**  
-The Admin Center provides centralized control of the instance to admins. It provides quick access to manage all customizations in Service Operations Workspace \(SOW\) for IT Service Management \(ITSM\), and additional plugins that extend the Service Operations Workspace for ITSM capabilities.
+The Admin Center gives admins one page to access and manage customizations, plugins, and help for Service Operations Workspace and ITSM.
 -   **[Configuring Service Operations Workspace for ITSM to improve your experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/configuring-sow-to-improve-experience.md)**  
-Besides the configurations that are part of the essential setup for implementing Service Operations Workspace for ITSM, you can still improve your Service Operations Workspace for ITSM experience with a few configurations.
+Improve your Service Operations Workspace for ITSM experience with configurations beyond the essential setup.
 
 **Parent Topic:**[Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/sow-landing-page.md)
 

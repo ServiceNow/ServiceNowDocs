@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create monetary benefit plans, Manage financials for demands, Use, Next Experience for Demand Management in Portfolio Planning, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit monetary benefit plans for a demand
@@ -32,15 +34,15 @@ Role required: it\_demand\_manager
 
 4.  Edit a monetary benefit plan using one of the following options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d285233e103">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d293199e105">
 
 Option
 
-</th><th align="left" id="d285233e106">
+</th><th align="left" id="d293199e108">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d285233e112">
+</th></tr></thead><tbody><tr><td id="d293199e114">
 
 **Using the __Monetary Benefit Plans__ tab**
 
@@ -55,7 +57,7 @@ Procedure
 4.  Edit the required fields and select **Save**.
 
 
-</td></tr><tr><td id="d285233e162">
+</td></tr><tr><td id="d293199e164">
 
 **Using the __Financials__ page**
 

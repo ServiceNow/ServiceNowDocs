@@ -40,8 +40,6 @@ Role required: admin, sn\_cbs.admin
     -   Notifications \(preconfigured by default\)
     **Note:** By default, the CBS admin role cannot configure Manage Groups or Role assignment. To complete these tasks, assign the User admin role \(user\_admin\) to the CBS admin \(sn\_cbs.admin\).
 
-    for more information, see .
-
 5.  Customize existing intake form or create new ones to collect Health and Safety requests.
 
     The following intake form is preconfigured by default:

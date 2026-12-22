@@ -7,9 +7,11 @@ release: brazil
 product: Cloud Account Management
 classification: cloud-account-management
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Reference, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cloud account details
@@ -30,7 +32,7 @@ Account name
 
 </td><td>
 
-The name of the cloud account.
+Name of the cloud account.
 
 </td></tr><tr><td>
 
@@ -64,7 +66,7 @@ Last month spend
 
 </td><td>
 
-The actual cloud spend of the account for the previous month. This column appears only if the Cloud Cost Management workspace plugin is enabled.
+The actual cloud spend of the account for the previous month. This column appears only if the Cloud Cost Management workspace plugin is activated.
 
 </td></tr><tr><td>
 

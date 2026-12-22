@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create monetary benefit plans for your planning items in Portfolio Planning, Manage financials for planning items, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Capture actual monetary benefits
@@ -33,15 +35,15 @@ Capture the actual benefit from the planned benefits to measure revenue and calc
 
 4.  Capture actual monetary benefits using one of the following options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d62428e103">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d63083e105">
 
 Option
 
-</th><th align="left" id="d62428e106">
+</th><th align="left" id="d63083e108">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d62428e112">
+</th></tr></thead><tbody><tr><td id="d63083e114">
 
 **Using Monetary benefit plan related list**
 
@@ -52,7 +54,7 @@ Procedure
 3.  Select the value from the **Entered benefit** field.
 
 
-</td></tr><tr><td id="d62428e142">
+</td></tr><tr><td id="d63083e144">
 
 **Using finanicals record page**
 

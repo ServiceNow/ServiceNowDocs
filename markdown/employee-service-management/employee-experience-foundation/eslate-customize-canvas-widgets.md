@@ -7,7 +7,7 @@ release: brazil
 product: Employee Experience Foundation
 classification: employee-experience-foundation
 topic_type: task
-last_updated: "2026-04-29"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 keywords: [customize canvas, add widgets, resize widgets, arrange widgets]
 breadcrumb: [Personalized canvas, Working with EmployeeWorks capabilities, Configure, ServiceNow EmployeeWorks Web App, EmployeeWorks, Employee Service Management]
@@ -24,6 +24,8 @@ Role required: none
 ## About this task
 
 Canvas enables you to personalize your workspace by adding widgets from the library, resizing them, and arranging them according to your preferences. Canvas saves automatically when you update widget positions.
+
+**Note:** Microsites for EmployeeWorks support content creation in dark theme. To switch, select your profile avatar at the bottom left of the page, then turn on the Dark theme toggle.
 
 ## Procedure
 

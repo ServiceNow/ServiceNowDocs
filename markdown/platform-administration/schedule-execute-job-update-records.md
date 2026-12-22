@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Updating records safely in Core UI, Manage data growth in Core UI, Data Management, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Schedule or execute a job to update records
@@ -30,15 +32,15 @@ Consider scheduling the update job to run during non-business hours to minimize 
 
 3.  Determine whether to schedule the update job for a later time or run it right away.
 
-<table id="choicetable_vjl_krf_vtb"><thead><tr><th align="left" id="d268305e90">
+<table id="choicetable_vjl_krf_vtb"><thead><tr><th align="left" id="d275710e92">
 
 Option
 
-</th><th align="left" id="d268305e93">
+</th><th align="left" id="d275710e95">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d268305e99">
+</th></tr></thead><tbody><tr><td id="d275710e101">
 
 **Schedule the update job**
 
@@ -49,7 +51,7 @@ Description
 3.  Select **Update**. Note that you must select **Update** to successfully schedule the job.
 
 
-</td></tr><tr><td id="d268305e129">
+</td></tr><tr><td id="d275710e131">
 
 **Run the update job now**
 

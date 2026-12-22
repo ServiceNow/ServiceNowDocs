@@ -1,18 +1,20 @@
 ---
-title: Create a remediation action plan
-description: Create a remediation action plan for product quality investigation case.
+title: Create a correction plan
+description: Create a correction plan for product quality investigation case.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/manufacturing/mco-create-remediation-action-plan.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Remediation action plans, MCO workspace, Use, Manufacturing Commercial Operations]
+breadcrumb: [Correction plans, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Create a remediation action plan
+# Create a correction plan
 
-Create a remediation action plan for product quality investigation case.
+Create a correction plan for product quality investigation case.
 
 ## Before you begin
 
@@ -20,16 +22,16 @@ Role required: admin
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **CRM Workspace** &gt; **List** &gt; **Remediation Action Plan**.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace** &gt; **List** &gt; **Correction Plan**.
 
 2.  Select **New**.
 
-3.  On the Remediation Action Plan form, fill in the fields.
+3.  On the Correction Plan form, fill in the fields.
 
-    For a description of the field values, see [Remediation action plan form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plan-form.md).
+    For a description of the field values, see [Correction plan form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plan-form.md).
 
 4.  Select **Save**.
 
 
-**Parent Topic:**[Remediation action plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plans.md)
+**Parent Topic:**[Correction plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plans.md)
 

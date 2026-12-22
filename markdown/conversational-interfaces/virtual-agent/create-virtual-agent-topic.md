@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Create, Virtual Agent, topic, topic, designer, conversations, LLM, Large language model]
 breadcrumb: [Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Creating a Virtual Agent topic
@@ -54,7 +57,7 @@ The topic is in the Inactive state until you publish it. Publishing a topic chan
 
 6.  On the form, fill in the fields.
 
-    For a description of the field values, see [Create a topic form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-creation-form.md).
+    For a description of the field values, see [Topic creation form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-creation-form.md).
 
 7.  After filling the topic creation form, select **Create**.
 

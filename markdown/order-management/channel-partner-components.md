@@ -1,18 +1,20 @@
 ---
 title: Channel Partner components on workspace
-description: View the various components on the channel partner form to get a consolidated overview of all the entities associated with the channel partner.
+description: The components on the channel partner form provide a consolidated overview of all the entities associated with the channel partner.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/channel-partner-components.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Partner Relationship Management, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Channel Partner components on workspace
 
-View the various components on the channel partner form to get a consolidated overview of all the entities associated with the channel partner.
+The components on the channel partner form provide a consolidated overview of all the entities associated with the channel partner.
 
 <table id="table_cpb_tg5_kkc"><thead><tr><th>
 
@@ -28,7 +30,7 @@ Business Profile
 
 </td><td>
 
-Details associated with the channel partner.To learn more information about the details, see .
+Details associated with the channel partner.To learn more information about the details, see [Create Channel Partner record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-channel-partner-record.md).
 
 </td></tr><tr><td>
 
@@ -62,7 +64,7 @@ Register Partner Staff
 
 </td><td>
 
-Register staff to an enterprise.To learn more about registering partner staff, see .
+Register staff to an enterprise.To learn more about registering partner staff, see [Register Partner Staff on CRM Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/register-partner-staff-on-workspace.md).
 
 </td></tr></tbody>
 </table>|UI component|Description|
@@ -73,10 +75,11 @@ Register staff to an enterprise.To learn more about registering partner staff, s
 |Child Channel Partners|Channel partners that have the current channel partner as their parent.|
 |Sold Products|Products and services that have been sold to an account or a consumer. A sold product can have child and parent sold items in a hierarchical structure.|
 |Install Base Items|Install base items associated with the channel partner.|
-|Deal registrations|Deal registrations associated with the channel partner.|
+|Deal Registrations|Deal registrations associated with the channel partner.|
 |Opportunities|Opportunities associated with the channel partner.|
 |Quotes|Quotes associated with the channel partner.|
-|Customer Orders| |
+|Customer Orders|Customer orders associated with the channel partner.|
+|Orders|Orders associated with the channel partner.|
 |Partner Criteria|Filtering rules for accounts and consumers that partners can access when raising deals, orders, quotes, and opportunities.|
 
 **Parent Topic:**[Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/partner-relationship-management-reference.md)

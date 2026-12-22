@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Cloud Functions, GCP Cloud Functions, Google Cloud Platform Cloud Functions, Google Cloud Platform \(GCP\) Cloud Functions, Cloud Functions pattern, GCP Cloud Functions pattern, Google Cloud Platform Cloud Functions pattern, Google Cloud Platform \(GCP\) Cloud Functions pattern]
 breadcrumb: [GCP discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Google Cloud Platform \(GCP\) Cloud Functions discovery using patterns
@@ -128,16 +130,19 @@ Operational status of the function. Default value is Operational.
 
 \[Omitted image "gcp-cloud-functions-dependency-view.png"\] Alt text: GCP Cloud Functions CIs and connections on a Dependency Views map
 
-## CI relationships
+## CI relationships and references
 
-Discovery creates these relationships to support the GCP Cloud Functions discovery.
+Discovery creates these relationships and references to support the GCP Cloud Functions discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Google Datacenter \[cmdb\_ci\_google\_datacenter\]|Contains::Contained by|Availability Zone \[cmdb\_ci\_availability\_zone\]|
 |Google Datacenter \[cmdb\_ci\_google\_datacenter\]|Hosted on::Hosts|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]|
 |Cloud Function \[cmdb\_ci\_cloud\_function\]|Hosted on::Hosts|Google Datacenter \[cmdb\_ci\_google\_datacenter\]|
-|Key Value \[cmdb\_key\_value\]|References|Cloud Function \[cmdb\_ci\_cloud\_function\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Function \[cmdb\_ci\_cloud\_function\]|
 
 ## Tag discovery
 

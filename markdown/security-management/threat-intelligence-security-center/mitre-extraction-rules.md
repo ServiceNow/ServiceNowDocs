@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [MITRE ATT&amp;CK, extraction rules, observables, threat lookup, techniques]
 breadcrumb: [About Rules Engine in TISC, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # MITRE ATT&amp;CK Technique Extraction Rules
@@ -37,15 +39,15 @@ Role required: sn\_sec\_tisc.admin
 
 4.  On the form, fill in the fields in the **Extraction Rule** and **Extraction Method** sections.
 
-<table id="choicetable_vcd_cj4_zbc"><thead><tr><th align="left" id="d515187e131">
+<table id="choicetable_vcd_cj4_zbc"><thead><tr><th align="left" id="d535097e133">
 
 Field
 
-</th><th align="left" id="d515187e134">
+</th><th align="left" id="d535097e136">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d515187e140">
+</th></tr></thead><tbody><tr><td id="d535097e142">
 
 **Name**
 
@@ -53,7 +55,7 @@ Description
 
 Name of the MITRE ATT&amp;CK Technique Extraction rule.
 
-</td></tr><tr><td id="d515187e149">
+</td></tr><tr><td id="d535097e151">
 
 **Description**
 
@@ -61,7 +63,7 @@ Name of the MITRE ATT&amp;CK Technique Extraction rule.
 
 Description of the MITRE ATT&amp;CK Technique Extraction rule.
 
-</td></tr><tr><td id="d515187e158">
+</td></tr><tr><td id="d535097e160">
 
 **Integration Type**
 
@@ -80,7 +82,7 @@ MITRE ATT&amp;CK Technique Extraction rule scope, based on data sources or threa
 -   **Observable Enrichment integrations**: The rule applies to all observable enrichment integrations.
 
 
-</td></tr><tr><td id="d515187e207">
+</td></tr><tr><td id="d535097e209">
 
 **Threat Feed Type**
 
@@ -91,7 +93,7 @@ For **Data Sources - Threat Intel Feeds**, select one of the following options:-
 -   **Custom feed**: Filters threat feeds of the custom feed type. Search for associated feeds using the lookup icon.
 
 
-</td></tr><tr><td id="d515187e237">
+</td></tr><tr><td id="d535097e239">
 
 **Feeds**
 
@@ -99,7 +101,7 @@ For **Data Sources - Threat Intel Feeds**, select one of the following options:-
 
 For **RSS Feeds Only**, select one or more threat feed integrations.**Note:** If this field is blank, all threat feed integrations for the selected feed type are used for extraction.
 
-</td></tr><tr><td id="d515187e251">
+</td></tr><tr><td id="d535097e253">
 
 **Method to extract MITRE ATT&amp;CK tactics and techniques**
 
@@ -110,7 +112,7 @@ Method for extracting MITRE ATT&amp;CK tactics and techniques. Available methods
 -   **Script**:Runs a custom script to handle extraction with full control over the logic.
 
 
-</td></tr><tr><td id="d515187e277">
+</td></tr><tr><td id="d535097e279">
 
 **Combined Tactic-Technique Regex**
 
@@ -118,7 +120,7 @@ Method for extracting MITRE ATT&amp;CK tactics and techniques. Available methods
 
 Regex pattern that matches a MITRE ATT&amp;CK tactic ID and its associated technique or sub-technique ID, so that they are extracted as a linked pair. Applies when the extraction method is set to Tactic and Technique Regex.
 
-</td></tr><tr><td id="d515187e286">
+</td></tr><tr><td id="d535097e288">
 
 **Technique Regex**
 
@@ -126,7 +128,7 @@ Regex pattern that matches a MITRE ATT&amp;CK tactic ID and its associated techn
 
 Regex pattern that matches MITRE ATT&amp;CK technique or sub-technique IDs, extracting them independently without tactic association. Applies when the extraction method is set to Technique Regex.
 
-</td></tr><tr><td id="d515187e295">
+</td></tr><tr><td id="d535097e297">
 
 **Tactic Regex**
 
@@ -134,7 +136,7 @@ Regex pattern that matches MITRE ATT&amp;CK technique or sub-technique IDs, extr
 
 Regex pattern that matches MITRE ATT&amp;CK tactic IDs. Used alongside the combined tactic-technique regex to identify tactic IDs within the matched tactic-technique pairs.
 
-</td></tr><tr><td id="d515187e304">
+</td></tr><tr><td id="d535097e306">
 
 **Script**
 

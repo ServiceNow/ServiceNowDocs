@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure Major Security Incident status reports, Manage MSIM status reports, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a Report Subsection Template
@@ -38,15 +42,15 @@ Role required: sn\_msi.workspace\_manager
 
 6.  On the Report subsection form, fill in the fields.
 
-<table id="choicetable_mmr_gym_ysb"><thead><tr><th align="left" id="d170988e132">
+<table id="choicetable_mmr_gym_ysb"><thead><tr><th align="left" id="d174933e136">
 
 Field
 
-</th><th align="left" id="d170988e135">
+</th><th align="left" id="d174933e139">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d170988e141">
+</th></tr></thead><tbody><tr><td id="d174933e145">
 
 **Name**
 
@@ -59,7 +63,7 @@ Name of the Report template subsection. For example, Scope.**Note:** The existin
 -   **Progress**: Displays the visualization elements within the report such as the Linked Security Incidents Graphs, Response Tasks Graph, and Collaboration Graphs.
 
 
-</td></tr><tr><td id="d170988e170">
+</td></tr><tr><td id="d174933e174">
 
 **Type**
 
@@ -70,7 +74,7 @@ The report subsection type. The available types are:-   **Primary**: This subsec
 -   **Text side panel**: This subsection accompanies the secondary panel and only supports the text.
 
 
-</td></tr><tr><td id="d170988e197">
+</td></tr><tr><td id="d174933e201">
 
 **Table**
 
@@ -78,7 +82,7 @@ The report subsection type. The available types are:-   **Primary**: This subsec
 
 Name of the report template table.
 
-</td></tr><tr><td id="d170988e206">
+</td></tr><tr><td id="d174933e210">
 
 **MSI report section template**
 
@@ -86,7 +90,7 @@ Name of the report template table.
 
 The MSI Report Template name for which you’re dividing the report into sections.
 
-</td></tr><tr><td id="d170988e216">
+</td></tr><tr><td id="d174933e220">
 
 **Order**
 
@@ -94,7 +98,7 @@ The MSI Report Template name for which you’re dividing the report into section
 
 The order in which the report subsections will be rendered.
 
-</td></tr><tr><td id="d170988e225">
+</td></tr><tr><td id="d174933e229">
 
 **Icon**
 
@@ -102,7 +106,7 @@ The order in which the report subsections will be rendered.
 
 Use the icon to indicate or highlight the section container on the report runtime configuration form.
 
-</td></tr><tr><td id="d170988e234">
+</td></tr><tr><td id="d174933e238">
 
 **Active**
 
@@ -110,7 +114,7 @@ Use the icon to indicate or highlight the section container on the report runtim
 
 Select the check box to create a report subsection for the selected template in the MSIM workspace.**Note:** If the check box is unselected, the MSI Manager can’t create a report subsection for this template in the MSIM workspace.
 
-</td></tr><tr><td id="d170988e246">
+</td></tr><tr><td id="d174933e250">
 
 **Editor - Content**
 

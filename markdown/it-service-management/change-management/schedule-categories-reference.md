@@ -11,6 +11,8 @@ last_updated: "2026-10-14"
 reading_time_minutes: 1
 keywords: [schedule category, hard freeze, soft freeze, information schedule]
 breadcrumb: [Schedule types in conflict detection, Conflict detection, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Schedule categories

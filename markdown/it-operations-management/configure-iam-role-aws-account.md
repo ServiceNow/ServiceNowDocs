@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Setup AWS service accounts, Set up a cloud service account, Access to cloud environments for ITOM products, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure temporary credential access for trusted AWS accounts
@@ -84,15 +86,15 @@ During this configuration, you create an IAM role for the trusting account, and 
 
 4.  On the ServiceNow AI Platform, assign the AWS IAM role to the trusting account, using the relevant form, based on the relationship to the trusted account.
 
-<table id="choicetable_g1z_335_zfc"><thead><tr><th align="left" id="d734743e426">
+<table id="choicetable_g1z_335_zfc"><thead><tr><th align="left" id="d758357e428">
 
 Trusted account type
 
-</th><th align="left" id="d734743e429">
+</th><th align="left" id="d758357e431">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d734743e435">
+</th></tr></thead><tbody><tr><td id="d758357e437">
 
 **Management account**
 
@@ -137,7 +139,7 @@ Name of the trusting account for which you are providing access using the IAM ro
 </table>4.  Select **Submit**.
 
 
-</td></tr><tr><td id="d734743e552">
+</td></tr><tr><td id="d758357e554">
 
 **Member or discrete account**
 

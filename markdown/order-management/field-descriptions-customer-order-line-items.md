@@ -6,8 +6,22 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/field-descript
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 9
+reading_time_minutes: 10
 breadcrumb: [Order Management reference, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer and service order line items forms
@@ -68,7 +82,7 @@ Product model
 
 </td><td>
 
-Product offering purchased by the customer.
+Product offering purchased by the customer. To learn more, see [Create product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-product-offering.md).
 
 </td></tr><tr><td>
 

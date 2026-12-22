@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Use generative AI, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Summarize a Sidebar discussion by using ServiceNow Otto for Customer Service Management \(CSM\)
@@ -55,15 +57,15 @@ You can do these actions by using Sidebar discussion summarization:
     -   Select the quick action icon \[Omitted image "now-assist-sidebar-lightning-bolt-icon.png"\] Alt text: Quick action icon..
 4.  After summarizing the Sidebar discussion, you can add it to the case work notes, and provide feedback about it.
 
-<table id="choicetable_vzl_myv_bcc"><thead><tr><th align="left" id="d40895e233">
+<table id="choicetable_vzl_myv_bcc"><thead><tr><th align="left" id="d41666e235">
 
 Option
 
-</th><th align="left" id="d40895e236">
+</th><th align="left" id="d41666e238">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d40895e242">
+</th></tr></thead><tbody><tr><td id="d41666e244">
 
 **Save the summary information by adding it to the case work notes**
 
@@ -74,7 +76,7 @@ Procedure
 3.  Select **Save to Work notes**.
 
 
-</td></tr><tr><td id="d40895e269">
+</td></tr><tr><td id="d41666e271">
 
 **Provide feedback for the summary**
 

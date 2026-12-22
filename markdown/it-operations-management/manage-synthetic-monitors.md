@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Synthetic monitoring, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage synthetic monitors
@@ -24,15 +26,15 @@ Role required: sn\_sow\_synthetics.synthetics\_editor
 
 2.  Follow these instructions to edit a monitor.
 
-<table id="choicetable_wmz_vv2_h2c"><thead><tr><th align="left" id="d346630e83">
+<table id="choicetable_wmz_vv2_h2c"><thead><tr><th align="left" id="d356693e85">
 
 Option
 
-</th><th align="left" id="d346630e86">
+</th><th align="left" id="d356693e88">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d346630e92">
+</th></tr></thead><tbody><tr><td id="d356693e94">
 
 **Edit multiple monitor configurations**
 
@@ -42,7 +44,7 @@ From the synthetic monitoring landing page, select one or more monitors and sele
 
 If you want to edit properties other than credentials, location, or alert settings, you must edit a single monitor at a time from the **Details** tab.
 
-</td></tr><tr><td id="d346630e121">
+</td></tr><tr><td id="d356693e123">
 
 **Edit a single monitor configuration**
 
@@ -50,7 +52,7 @@ If you want to edit properties other than credentials, location, or alert settin
 
 From the synthetic monitoring landing page, select a monitor to open it and then select the **Details** tab to edit. See [Create and edit a synthetic monitor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/create-synthetic-monitor.md) for more information.
 
-</td></tr><tr><td id="d346630e143">
+</td></tr><tr><td id="d356693e145">
 
 **Delete monitors**
 

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow CPQ Configurator, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuration linking overview
@@ -18,12 +20,12 @@ Whenever a configuration session is saved, a collection of Configuration Line It
 
 \[Omitted image "cpq-salesforce-configuration-id-1.png"\] Alt text: Quote line details
 
-When you save the quote, the quote line for the parent level configurable product will have a similar Configuration Id field, which should be populated with the same value.
+When you save a quote, the parent configurable product's quote line gets its own Configuration Id field. That field should hold the same value as the configuration's Configuration Id.
 
 \[Omitted image "cpq-salesforce-configuration-id-2.png"\] Alt text: Quote line details
 
 A Salesforce admin can leverage the fact that these values match to pull information from the Configuration Line Items to the quote \(or its associated opportunity/account\). For more information about pulling information to the quote line, see:
 
 -   [Use case: Configuration line item to quote line flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-case-configuration-line-item-to-quote-line-flow.md) \(if your CPQ Extension for Salesforce CPQ Package is version 1.8 or later\)
--   [Integrate configuration data with Quote Calculator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/integrate_config_data_from_productlist_extended_to_salesforce_quote_and_quote_lines_using_quote_calculator_pluginqcp.md) \(for ServiceNow CPQ Extension Package version 1.7 or earlier\)
+-   [ServiceNow Quote Experience Integration - POST](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/transaction-manager-integration-post.md) \(for ServiceNow CPQ Extension Package version 1.7 or earlier\)
 

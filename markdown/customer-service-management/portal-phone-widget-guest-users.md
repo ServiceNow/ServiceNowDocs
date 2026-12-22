@@ -9,6 +9,8 @@ last_updated: "2026-10-28"
 reading_time_minutes: 1
 keywords: [guest user, unauthenticated user, voice call widget, WebRTC, portal, rate limit]
 breadcrumb: [Voice call widget, Configure voice, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Guest user support for portal voice calls
@@ -32,5 +34,5 @@ A user who declines to authenticate or can't authenticate stays on the call as a
 
 [Dial pad for voice calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/portal-phone-widget-dial-pad.md)
 
-[bundle-crapiref.cookieauth-api]
+[Cookie Auth API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/cookieauth-api.md)
 

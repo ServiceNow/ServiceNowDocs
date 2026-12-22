@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 3
 breadcrumb: [Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring Grants Management

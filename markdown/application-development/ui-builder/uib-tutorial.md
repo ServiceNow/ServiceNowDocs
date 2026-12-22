@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Exploring UI Builder, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # UI Builder tutorial
@@ -46,15 +48,15 @@ In this UI Builder tutorial, you perform the following tasks to build a [page](h
 
 3.  Create a page.
 
-<table id="choicetable_n3q_gmd_jjb"><thead><tr><th align="left" id="d101593e244">
+<table id="choicetable_n3q_gmd_jjb"><thead><tr><th align="left" id="d80175e246">
 
 To do this task
 
-</th><th align="left" id="d101593e247">
+</th><th align="left" id="d80175e249">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d101593e253">
+</th></tr></thead><tbody><tr><td id="d80175e255">
 
 **Create a page**
 
@@ -93,15 +95,15 @@ Do the following
 
     For more information about layouts, see [Organize components in UI Builder pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-layouts.md).
 
-<table id="choicetable_hgv_b1x_d4b"><thead><tr><th align="left" id="d101593e428">
+<table id="choicetable_hgv_b1x_d4b"><thead><tr><th align="left" id="d80175e430">
 
 To do this task
 
-</th><th align="left" id="d101593e431">
+</th><th align="left" id="d80175e433">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d101593e437">
+</th></tr></thead><tbody><tr><td id="d80175e439">
 
 **Change the layout of the page to two columns**
 
@@ -123,15 +125,15 @@ Do the following
 </td></tr></tbody>
 </table>5.  Add a **Heading** component, and a **Button** component to the left column.
 
-<table id="choicetable_q1g_4fl_vnb"><thead><tr><th align="left" id="d101593e506">
+<table id="choicetable_q1g_4fl_vnb"><thead><tr><th align="left" id="d80175e508">
 
 To do this task
 
-</th><th align="left" id="d101593e509">
+</th><th align="left" id="d80175e511">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d101593e515">
+</th></tr></thead><tbody><tr><td id="d80175e517">
 
 **Add a heading component to your left-column container**
 
@@ -149,7 +151,7 @@ You can add components to the page in different ways. For more information on th
     -   Leave the Level as **1**.
 
 
-</td></tr><tr><td id="d101593e603">
+</td></tr><tr><td id="d80175e605">
 
 **Add and configure a button component to your left-column container**
 
@@ -197,15 +199,15 @@ For more information about event handlers, see [Manage actions in UI Builder pag
 
     A data visualization component contains data that you display in a visual manner. Configure the data visualization component parameters. Then, add a data resource to it.
 
-<table id="choicetable_j31_whl_vnb"><thead><tr><th align="left" id="d101593e816">
+<table id="choicetable_j31_whl_vnb"><thead><tr><th align="left" id="d80175e818">
 
 To do this task
 
-</th><th align="left" id="d101593e819">
+</th><th align="left" id="d80175e821">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d101593e825">
+</th></tr></thead><tbody><tr><td id="d80175e827">
 
 **Add and configure a data visualization component to your right-column container**
 
@@ -232,15 +234,15 @@ You can add components to the page in different ways. For more information on th
 
 7.  Save the new page one last time.
 
-<table id="choicetable_md1_c5m_vnb"><thead><tr><th align="left" id="d101593e948">
+<table id="choicetable_md1_c5m_vnb"><thead><tr><th align="left" id="d80175e950">
 
 To do this task
 
-</th><th align="left" id="d101593e951">
+</th><th align="left" id="d80175e953">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d101593e957">
+</th></tr></thead><tbody><tr><td id="d80175e959">
 
 **Save your page**
 
@@ -253,15 +255,15 @@ Do the following
 </td></tr></tbody>
 </table>8.  Now preview your page to see what it looks like in a browser.
 
-<table id="choicetable_cyg_qg2_24b"><thead><tr><th align="left" id="d101593e990">
+<table id="choicetable_cyg_qg2_24b"><thead><tr><th align="left" id="d80175e992">
 
 To do this task
 
-</th><th align="left" id="d101593e993">
+</th><th align="left" id="d80175e995">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d101593e999">
+</th></tr></thead><tbody><tr><td id="d80175e1001">
 
 **Preview your page**
 

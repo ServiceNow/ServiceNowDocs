@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-10"
 reading_time_minutes: 8
 breadcrumb: [Entity Management, Investigative Case Management, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure link analysis for entity records in Investigative Case Management

@@ -22,20 +22,20 @@ The Code Editor is the central workspace in Lux Lab. It provides syntax highligh
 Each open file is represented by a tab in the tab bar. Tabs support the following interactions:
 
 -   Dragging to reorder
--   Right-click for tab-specific actions, such as close, close others, close to the right, pin, and copy path
+-   Select and hold \(or right-click\) for tab-specific actions, such as close, close others, close to the right, pin, and copy path
 -   Middle-click to close a tab
 -   Pinned tabs, which stay in the tab bar and cannot be closed accidentally
 
 ## Preview mode
 
-Files you open with a single click in the Project Explorer open in preview mode, with the tab title in italics. The next file you open replaces a preview tab. Double-click the tab or start typing to promote it to a permanent tab.
+Files you open with a single click in the Explorer panel open in preview mode, with the tab title in italics. The next file you open replaces a preview tab. Double-click the tab or start typing to promote it to a permanent tab.
 
 ## Tab groups and split views
 
 You can split the editor to view multiple files side by side in the following ways:
 
 -   Split Right: Select and hold \(or right-click\) a tab and select **Split Editor Right**, or press Cmd+\\ \(macOS\) / Ctrl+\\ \(Windows/Linux\).
--   Split Down: Right-click a tab and select **Split Editor Down**.
+-   Split Down: Select and hold \(or right-click\) a tab and select **Split Editor Down**.
 
 You can open as many editor groups as you need, and there's no enforced limit. Each group maintains its own tab list and scroll position. Drag tabs between groups to reorganize them. To close a split group, close all its tabs or drag the remaining tabs to another group.
 
@@ -104,7 +104,7 @@ Folding indicators, shown as chevrons, appear in the gutter when you hover over 
 
 ## Minimap
 
-The minimap in the editor gives a condensed view of the entire file. Select anywhere on the minimap to jump to that position. To hide the minimap, right-click it and select **Hide Minimap**, or toggle it in **App Settings** &gt; **Editor** &gt; **Show Minimap**.
+The minimap in the editor gives a condensed view of the entire file. Select anywhere on the minimap to jump to that position. To hide the minimap, right-click it and select **Hide Minimap**, or toggle it in **Settings** &gt; **Editor** &gt; **Minimap**.
 
 ## Multi-cursor and multi-selection
 
@@ -175,9 +175,14 @@ The following table lists the essential editor shortcuts for macOS and Windows/L
 
 You can compare two files or check changes against the last committed version in the following ways:
 
--   Compare with saved: Right-click a modified file in the Explorer and select **Compare with Saved**.
--   Compare with branch: Right-click and select **Compare with Branch…** to diff against any Git ref.
+-   Compare with saved: Select and hold \(or right-click\) a modified file in the Explorer panel and select **Compare with Saved**.
+-   Compare with branch: Select and hold \(or right-click\) and select **Compare with Branch** to diff against any Git ref.
 -   Source control diff: Select a changed file in the Source Control panel to open an inline diff.
 
 In the diff view, use F7 / Shift+F7 to jump between changed hunks.
+
+-   **[Split the editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/split-the-editor.md)**  
+Split the Code Editor into editor groups to work with multiple files side by side. Each group keeps its own tabs, so you can compare or edit related files without switching back and forth.
+
+**Parent Topic:**[Exploring Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/exploring-lux-lab.md)
 

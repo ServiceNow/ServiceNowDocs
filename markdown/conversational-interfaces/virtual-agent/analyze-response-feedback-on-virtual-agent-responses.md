@@ -11,6 +11,9 @@ last_updated: "2026-11-12"
 reading_time_minutes: 4
 keywords: [Virtual Agent Feedback Analysis, response feedback, Accepted, Rejected, free text feedback]
 breadcrumb: [Analyze and optimize, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Analyze response feedback on Virtual Agent responses
@@ -19,7 +22,7 @@ Review the response feedback, reasons, and comments that users give on ServiceNo
 
 The Virtual Agent Feedback Analysis dashboard shows how users rate the responses that their assistants return. It reports the number of conversations and requests, the thumbs-up and thumbs-down ratings that users give, the reasons that they select, and the comments that they enter.
 
-\[Omitted image "image.NAinVA-virtual-agent-feedback-analysis-dashboard"\] Alt text: Virtual Agent Feedback Analysis dashboard in Platform Analytics.
+\[Omitted image "NAinVA-virtual-agent-feedback-analysis-dashboard.png"\] Alt text: Virtual Agent Feedback Analysis dashboard in Platform Analytics.
 
 The visualizations on the dashboard provide the following insights.
 
@@ -31,7 +34,7 @@ The visualizations on the dashboard provide the following insights.
 
 When a user selects thumbs-up or thumbs-down on a response, the user can also select one or more reasons and enter an optional comment of up to 300 characters.
 
-\[Omitted image "image.NAinVA-response-feedback-form"\] Alt text: Response feedback form with reasons, a comment box, and the Submit feedback button.
+\[Omitted image "NAinVA-response-feedback-form.png"\] Alt text: Response feedback form with reasons, a comment box, and the Submit feedback button.
 
 Feedback is recorded for a single response item, not for the whole request. Each feedback action is logged as a separate event. If a user changes their feedback on a response, only the most recent feedback is considered. Earlier records remain available, depending on your data retention settings.
 
@@ -47,7 +50,7 @@ The dashboard reports on feedback that is stored in the Now Assist analytics tab
 
 -   AI Analytics version 5.2.5 or later is installed.
 -   The `sn_nowassist_va.analytics.persistence_strategy` system property is set to `table` or `both`. Set the property to `both` to keep the data already stored in the legacy table while also writing to the Now Assist analytics tables. If the property is set to `event`, the dashboard shows no data. For more information about the property and the tables that store feedback, see [Virtual Agent feedback data tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/virtual-agent-feedback-analysis-dashboard.md).
--   Response feedback is turned on for your assistant. For more information, see [Manage response feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/manage-sentiment-survey.md). To change the feedback options that users see, see [Configure response feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/nava-configure-response-feedback-manually.md).
+-   Response feedback is turned on for your assistant. For more information, see [Manage response feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/manage-sentiment-survey.md).
 
 The dashboard supports standard chat, enhanced chat, premium chat, and the full-page experience.
 

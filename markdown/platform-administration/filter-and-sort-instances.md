@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage Multi-Instance View, Manage, Instance Clone, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Filter and sort instances
@@ -16,7 +18,9 @@ Filter and sort the instance list to find specific instances and customize the d
 
 ## Before you begin
 
-Role required: clone\_admin. [Multi-Instance view is enabled.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/setup-multi-instance-view.md)
+[Multi-Instance view is enabled.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/setup-multi-instance-view.md)
+
+Role required: clone\_admin.
 
 ## Procedure
 

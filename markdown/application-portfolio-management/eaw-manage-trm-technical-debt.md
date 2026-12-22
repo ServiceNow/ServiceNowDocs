@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/eaw-manage-trm-technical-debt.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-04"
+last_updated: "2026-11-19"
 reading_time_minutes: 2
-breadcrumb: [Technology Reference Model in Enterprise Architecture Workspace, Exploring Technology Portfolio view, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Technology Reference Model in Enterprise Architecture Workspace, Exploring Technology Portfolio view, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # TRM technical debt
@@ -16,7 +18,7 @@ Manage the TRM technical debts that are created for the products that aren’t a
 
 \[Omitted image "trm-tech-debt-list.png"\] Alt text: TRM technical debt page displaying a list of active technical debts.
 
-A scheduled job **Populate TRM technical debts in the EA Workspace** runs and creates an entry in the TRM Technical Debt \[sn\_apm\_trm\_standards\_technical\_debt\] table for Enterprise Architecture Workspace. The table shows a reference to the software in any business application that is not aligned with the TRM software phases. The table shows a reference to the software in any business application that either isn’t defined in TRM or has TRM product lifecycles that restrict the usage of the software. To know how the technical debts are calculated, see [Technical debt calculation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-trm-technical-debt-calc.md).
+A scheduled job **Populate TRM technical debts in the EA Workspace** runs and creates an entry in the TRM \[sn\_apm\_trm\_standards\_technical\_debt\] table for Enterprise Architecture Workspace. The table shows a reference to the software in any business application that is not aligned with the TRM software phases. The table shows a reference to the software in any business application that either isn’t defined in TRM or has TRM product lifecycles that restrict the usage of the software. To know how the technical debts are calculated, see [Technical debt calculation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-trm-technical-debt-calc.md).
 
 **Note:** The **Populate TRM technical debts in the EA Workspace** scheduled job is available only when the Software Asset Management \(SAM\) Foundation or Software Asset Management \(SAM\) Professional plugin is installed.
 

@@ -1,6 +1,6 @@
 ---
 title: Activate the Data Sensitivity Check
-description: Activate the Data Sensitivity Check so that AI Gateway helps filter personally identifiable information in transactions with the MCP servers that you choose.
+description: Activate the Data Sensitivity Check so that AI Gateway in Super Intelligence Control Tower helps filter personally identifiable information in transactions with the MCP servers that you choose.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-activate-dsc.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [Data Sensitivity Check, sensitive data]
 breadcrumb: [AI Gateway settings, Configure, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Activate the Data Sensitivity Check
 
-Activate the Data Sensitivity Check so that AI Gateway helps filter personally identifiable information in transactions with the MCP servers that you choose.
+Activate the Data Sensitivity Check so that AI Gateway in Super Intelligence Control Tower helps filter personally identifiable information in transactions with the MCP servers that you choose.
 
 ## Before you begin
 

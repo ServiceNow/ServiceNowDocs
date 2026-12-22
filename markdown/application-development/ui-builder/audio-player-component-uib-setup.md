@@ -1,6 +1,6 @@
 ---
 title: Audio Player component setup
-description: The Audio Player component to embed sound content into a web page document.Configure the audio file location and player behavior such as looping with these properties.Enable the user to mute, autoplay, or loop audio on the Audio Player component.Select event handlers to configure the actions \(events\) provided with the Audio Player component.
+description: The component to embed sound content into a web page document.Configure the audio file location and player behavior such as looping with these properties.Enable the user to mute, autoplay, or loop audio on the component.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/audio-player-component-uib-setup.html
 release: brazil
@@ -8,34 +8,38 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Audio Player component setup
 
-The Audio Player component to embed sound content into a web page document.
+The  component to embed sound content into a web page document.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Audio Player that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "audio-player-content-tree.png"\] Alt text: Audio Player in content tree.
+    \[Omitted image "image.audio-player-content-tree"\] Alt text: in content tree.
 
-2.  Select the Audio Player component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Audio Player label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -44,11 +48,6 @@ Role required: admin or ui\_builder\_admin
 ## Audio Player component properties
 
 Configure the audio file location and player behavior such as looping with these properties.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
 
 <table id="table_hqk_1hf_yrb"><thead><tr><th>
 
@@ -119,11 +118,11 @@ When true, the audio content automatically repeats when it reaches the end. To g
 </td></tr></tbody>
 </table>## Set up UI controls for mute, autoplay, and loop
 
-Enable the user to mute, autoplay, or loop audio on the Audio Player component.
+Enable the user to mute, autoplay, or loop audio on the  component.
 
 ### Before you begin
 
-You configure a Checklist component as part of this procedure. Consider opening the reference for that component in another browser tab.
+You configure a  component as part of this procedure. Consider opening the reference for that component in another browser tab.
 
 Role required: ui\_builder\_admin
 
@@ -133,17 +132,17 @@ Role required: ui\_builder\_admin
 
 2.  On that page, set the Muted, Autoplay, and Loop client state parameters.
 
-    \[Omitted image "audio-player-client-state-parms.png"\] Alt text: The Muted, Autoplay, and Loop client state parameters.
+    \[Omitted image "image.audio-player-client-state-parms"\] Alt text: The Muted, Autoplay, and Loop client state parameters.
 
-3.  Bind the client state parameters to the Mute, Autoplay, and Loop properties of the Audio Player component.
+3.  Bind the client state parameters to the Mute, Autoplay, and Loop properties of the  component.
 
-    \[Omitted image "audio-player-data-bindings.png"\] Alt text: Data bindings for the Muted, Autoplay, and Loop properties.
+    \[Omitted image "image.audio-player-data-bindings"\] Alt text: Data bindings for the Muted, Autoplay, and Loop properties.
 
     For more information, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
 
-4.  Add a Checklist component to the page.
+4.  Add a  component to the page.
 
-5.  In the **check box items** property of the Checklist, add an item for each of the Audio Player properties.
+5.  In the **check box items** property of the Checklist, add an item for each of the  properties.
 
     The following JSON defines a check box for the Mute and Loop properties, but not Autoplay.
 
@@ -172,30 +171,28 @@ Role required: ui\_builder\_admin
 
 7.  Select the client script as the NOW\_CHECKLIST\#ITEM\_CLICKED event handler.
 
-    \[Omitted image "audio-player-checklist-event-handler.png"\] Alt text: The ITEM\_CLICKED event on a Checklist component showing a client script selected.
+    \[Omitted image "image.audio-player-checklist-event-handler"\] Alt text: The ITEM\_CLICKED event on a component showing a client script selected.
 
 
-### Audio Player in runtime
+###  in runtime
 
-The following Next Experience runtime page shows an Audio Player component. The component opens a file at a full URL. There is a Checklist component under the Audio Player. A user can use the Checklist component to mute or loop the audio.
+The following Next Experience runtime page shows an  component. The component opens a file at a full URL. There is a  component under the . A user can use the  component to mute or loop the audio.
 
-\[Omitted image "audio-player-with-buttons.png"\] Alt text: Audio Player in runtime.
+\[Omitted image "image.audio-player-with-buttons"\] Alt text: in runtime.
 
-**Note:** The Audio Player does not begin to autoplay until a user interacts with it.
+**Note:** The  does not begin to autoplay until a user interacts with it.
 
 ## Audio Player component events
 
-Select event handlers to configure the actions \(events\) provided with the Audio Player component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Loader component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Audio Player actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
-
-The Audio Player events are only meant to notify that an event has happened. They do not have payloads.
+The  events are only meant to notify that an event has happened. They do not have payloads.
 
 ### Event descriptions
 

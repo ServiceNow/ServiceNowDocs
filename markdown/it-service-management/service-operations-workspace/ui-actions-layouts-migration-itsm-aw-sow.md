@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure and customize the migration to SOW, Migrate from ITSM Agent Workspace to Service Operations Workspace for ITSM, Migration from ITSM Agent Workspace to Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Migration of UI actions and layouts from ITSM Agent Workspace to Service Operations Workspace for ITSM
@@ -22,13 +24,13 @@ UI actions appear either as form buttons or as list items in the UI action menu.
 
 The form header shows a group of UI actions under a single menu button or a split button.
 
-To group UI actions, a layout is required, which acts as a container to the group.
+To group UI actions, you must use a layout, which acts as a container for the group.
 
 ## Tables used for migration
 
 |Table name|Description|
 |----------|-----------|
-|UI Action \[sys\_ui\_action\]|Contains UI action and layouts configurations to migrate.|
+|UI Action \[sys\_ui\_action\]|Contains UI action and layout configurations to migrate.|
 |UI Action Layout \[sys\_aw\_form\_uiaction\_layout\]|Contains a set of records \(base system or custom\) associated with the agent workspace. The migration utility considers these records as eligible for migration. All the group UI actions specified in such UI Action Layout \[sys\_aw\_form\_uiaction\_layout\] record are migrated.|
 
 ## How the migration utility identifies UI actions and layouts for migration

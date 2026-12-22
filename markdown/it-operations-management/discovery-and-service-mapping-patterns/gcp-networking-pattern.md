@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [GCP networking pattern, GCP discovery, GCP patterns, GCP VPC discovery, GCP subnet discovery, GCP network ACL, GCP firewall rules, Google Cloud networking]
 breadcrumb: [GCP discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # GCP Networking pattern-based discovery

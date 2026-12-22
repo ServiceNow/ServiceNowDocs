@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setup Integrated Facilities Management Integration Framework, Workplace Case Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure provider routing rules
@@ -85,9 +87,9 @@ The criteria that must be met for this routing rule to match and apply to a work
 
 ## Example
 
-\[Omitted image "FM-provider-routing-rule.png"\] Alt text:
+\[Omitted image "FM-provider-routing-rule.png"\] Alt text: Facilities Management Provider Routing rule form.
 
 ## Route the case to Provider B when the workplace service is Heating &amp; Cooling and the location is Building A
 
-\[Omitted image "Routing-rule-exmpl2.png"\] Alt text:\[Omitted image "Routing-rule-exple1.png"\] Alt text:
+\[Omitted image "Routing-rule-exmpl2.png"\] Alt text: Facilities Management Provider Routing rule form.\[Omitted image "Routing-rule-exple1.png"\] Alt text: Facilities Management Provider Routing rule form.
 

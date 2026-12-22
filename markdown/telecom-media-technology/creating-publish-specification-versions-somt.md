@@ -18,6 +18,8 @@ Your product catalogs define the products, services, and resources available to 
 
 By creating new specification and product offering versions for your products, you enable your agents to work with the latest versions. Agents can then sell more expensive, complementary, upgraded, or related products to your customers.
 
+**Note:** Customers who already own a product can move to a product offering that's built on a newer specification version through a change of offer. The move is supported only when the newer specification version adds characteristics or characteristic options. To learn more, see [Changing a product offering within the same product family](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/change-offer-same-product-family-somt.md).
+
 ## Creating specification versions for use in product offerings
 
 As a product catalog manager, you do the following actions when you create a version of a specification for use in a product offering:
@@ -60,12 +62,12 @@ When you create a version for a currently published specification, the system co
     -   **Display Name**. The display name is the system-assigned concatenation of the specification name and its current version number. You can overwrite this field.
     -   **Initial Version**. The name of the base version of the specification appears but can't be changed.
     -   **Previous Version**. The name of the specification is as it was in the previous version.
-4.  Copies the associated characteristic and characteristic options. To learn more, see [Create the characteristics and characteristic options for your product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-characteristics.md).
+4.  Copies the associated characteristic and characteristic options. .
 5.  Copies the associated specification relationships, attribute mapping, decomposition rules, and quantity mappings when you use extension point scripts. When copied, the source specifications in the associated specification relationship and decomposition rule records are automatically updated to the current versions of the source specifications.
 
-    **Note:** To learn more about these rules, see [Create specification relationships, quantity mapping, and decomposition rules for Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-specification-rels.md).
+    **Note:** To learn more about these rules, see [Create specification relationships and quantity mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-specification-rels.md).
 
-6.  Copies the associated quantity mappings and attribute propagation rules. The source specifications in the quantity mappings and attribute propagation rules are also updated to the current versions. To learn more about these rules, see .
+6.  Copies the associated quantity mappings and attribute propagation rules. The source specifications in the quantity mappings and attribute propagation rules are also updated to the current versions. To learn more about these rules, see [Defining mappings for attribute value propagation to domain orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-define-propagate-domain-order-attributes.md).
 
 When you publish the updated specification version, the ServiceNow AI Platform® performs validations on your edits. These validations ensure that all rules are valid with the characteristic and characteristic options that are available for the new specification version. An error might occur if you modify the characteristics referenced by the other rules that are associated with the new specification version. If an error occurs, a message similar to this example appears.
 

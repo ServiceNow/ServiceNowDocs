@@ -10,6 +10,20 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assigning work order tasks to agents manually
@@ -44,15 +58,15 @@ Role required: wm\_dispatcher, wm\_initiator\_qualifier\_dispatcher, or wm\_admi
 
 3.  Assign task to an agent or a crew.
 
-<table id="choicetable_rqt_352_vtb"><thead><tr><th align="left" id="d99331e240">
+<table id="choicetable_rqt_352_vtb"><thead><tr><th align="left" id="d102604e244">
 
 Option
 
-</th><th align="left" id="d99331e243">
+</th><th align="left" id="d102604e247">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d99331e249">
+</th></tr></thead><tbody><tr><td id="d102604e253">
 
 **If Territory Planning is not enabled**
 
@@ -65,7 +79,7 @@ Description
 
 A warning message appears if the assigned task is outside the radius between the task location and the agent's location.
 
-</td></tr><tr><td id="d99331e281">
+</td></tr><tr><td id="d102604e285">
 
 **If Territory Planning is enabled**
 

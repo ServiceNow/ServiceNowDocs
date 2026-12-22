@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Commercial Lines Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage commerical lines claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add an ad-hoc task
@@ -28,15 +30,15 @@ Role required: sn\_ins\_claim\_cml.auto\_processor, sn\_ins\_claim\_cml.auto\_ad
 
 2.  Open the claim one of the following ways.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d140882e84">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d144420e86">
 
 Option
 
-</th><th align="left" id="d140882e87">
+</th><th align="left" id="d144420e89">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d140882e93">
+</th></tr></thead><tbody><tr><td id="d144420e95">
 
 **From the landing page**
 
@@ -44,7 +46,7 @@ Steps
 
 From a claims list, select the claim case you want to create a new task for.
 
-</td></tr><tr><td id="d140882e102">
+</td></tr><tr><td id="d144420e104">
 
 **From the applicable case/tasks list**
 
@@ -87,4 +89,9 @@ After a task is created, the task can move to the following statuses depending o
     -   After a task assignee selects Open task to continue working on the task.
 -   Awaiting info- A task assignee selects Awaiting info.
 -   Closed complete- A task assignee selects Close to close the task.
+
+**Related topics**  
+
+
+[View ad-hoc and system generated tasks for a claim](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-claims/search-view-task.md)
 

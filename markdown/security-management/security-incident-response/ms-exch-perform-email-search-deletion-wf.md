@@ -7,9 +7,34 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
+keywords: [Microsoft Exchange on-premises, email security, security incident response, Microsoft Exchange - Perform Email Search and Deletion flow, Microsoft Exchange on-premises, security incident response, SecOps integration, Microsoft Exchange on-premises, security incident response, SecOps integration, Microsoft Exchange on-premises, response actions, security incident response, Microsoft Exchange on-premises, response actions, security incident response, Microsoft Exchange on-premises, security incident response, SecOps integration]
 breadcrumb: [Microsoft Exchange On-Premises integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Microsoft Exchange - Perform Email Search and Deletion flow

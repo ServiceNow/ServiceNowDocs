@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/or-w
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [Landing page and dashboard views, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Task page and List view

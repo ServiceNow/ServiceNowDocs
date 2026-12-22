@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up Proactive Engagement, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure engagement settings
@@ -22,7 +24,7 @@ Role required: admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **SOW** &gt; **DEX Administration** &gt; **Metric rules** &gt; **Create metric rule**.
+1.  Navigate to **All** &gt; **SOW** &gt; **DEX Administration** &gt; **Alert rules** &gt; **Create new rule** &gt; **Metric rule**.
 
 2.  Select the CI and alert action.
 

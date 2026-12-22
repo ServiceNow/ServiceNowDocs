@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Customer Service forms, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Internal Business Location form
@@ -240,7 +242,7 @@ Available Services
 
 </td><td>
 
-List of services supported by the business location.For more information, see [Setting up products and available services at a business location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/products-services-at-bus-loc.md).
+List of services supported by the business location.For more information, see [Setting up products and available services at a business organization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/products-services-at-bus-loc.md).
 
 </td></tr><tr><td>
 
@@ -248,7 +250,7 @@ Organization Customer Criteria
 
 </td><td>
 
-List of customers that are supported by an internal business location.For more information, see [Define the configuration type for customers or business locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/associate-customer-criteria-to-service-organization.md).
+List of customers that are supported by an internal business location.For more information, see [Define the configuration type for customers or business organizations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/associate-customer-criteria-to-service-organization.md).
 
 </td></tr><tr><td>
 

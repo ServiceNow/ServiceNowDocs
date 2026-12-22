@@ -11,6 +11,8 @@ last_updated: "2026-10-04"
 reading_time_minutes: 3
 keywords: [standalone contract request, record producer]
 breadcrumb: [Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Standalone contract requests

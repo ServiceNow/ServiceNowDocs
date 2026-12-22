@@ -1,6 +1,6 @@
 ---
 title: Customer Service Management roles
-description: The Customer Service Management \(CSM\) application uses roles to provide access to information, identify internal and external users, maintain data security, and establish different types of relationships between users. CSM is installed with certain basic and primary roles.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.Use this role to create cases, view and edit cases, and work with customers and subject matter experts to resolve cases. This role helps agents assist customers and partners with questions, issues, and problems.Use this role with the additional responsibility for managing agents or agent groups and overriding agent actions. A customer service agent can also use this role with the additional capability of this role.Use this role to create cases, view and edit cases, and work with customers and subject matter experts to resolve cases. This role helps agents assist consumers with questions, issues, and problems.Assign this role to customers for researching questions, issues, or problems. Customers can create cases, and view and edit existing cases. They can also view a list of assets belonging to their accounts.Use this Administrator role for a customer account. This user has access to data within the account.Assign this Customer role for managing the cases in an account and any related child accounts.Assign this role to create a case for the partner's own account or on behalf of a customer account.Assign this administrator role to a user with a partner account.Assign this Consumer role to users for researching questions, issues, or problems.Can create, view, update and delete records in the following table:​ ​ Customer Service Case \[sn\_customerservice\_case\]​The recipients list user can create and view recipient lists.Can create, view, update and delete records in the following table:​ ​ Case type \[sn\_case\_type\]​Can delete records in the following table:​ ​ Case Digest \[sn\_csm\_case\_digest\_task\]​. ​ Can create, view, update and delete records in the following table:​ ​ Case Digest Configuration \[sn\_csm\_case\_digest\_config\]​.Can read records in the following table:​ ​ Case Action Summary \[sn\_csm\_case\_digest\_cas\],​ Post Case Review \[sn\_csm\_case\_digest\_pcr\]​. ​ Can create, view, update and delete records in the following table:​ ​ CS Document Template \[sn\_csm\_doctemplate\_template\]​Can read records in the following table:​ ​Customer Project Task \[customer\_project\_task\]​Can read records in the Customer Project \[customer\_project\] table, and read and write records in the Customer Project Task \[customer\_project\_task\] table \(without delete\).Has read-only access to Customer Project \[customer\_project\] table and the Customer Project Task \[customer\_project\_task\] table.Can create, view, update and delete records in the following table:​ ​ Task Plan Category \[sn\_task\_plan\_category\]​, Task Plan Template Configuration \[sn\_task\_plan\_config\]​, Task Plan Configuration Category \[sn\_task\_plan\_config\_category\]​, Task Plan Template \[sn\_task\_plan\_template\]​, Task Plan Template Access \[sn\_task\_plan\_template\_access\]​, Task Plan Template Category \[sn\_task\_plan\_template\_category\]​, Task Plan Template Execution \[sn\_task\_plan\_template\_execution\]​, Template Item \[sn\_task\_plan\_template\_item\]​, Template Item Condition \[sn\_task\_plan\_template\_item\_condition\]​, Template Item Configuration \[sn\_task\_plan\_template\_item\_config\]​Can create, view, update and delete records in the following tables:​ ​ Related Record Definition \[sn\_related\_record\_definition\]​, Related Record Context \[sn\_related\_record\_context\]​, Context Related Record Definition \[sn\_m2m\_context\_related\_record\_defn\]​
+description: The Customer Service Management \(CSM\) application uses roles to provide access to information, identify internal and external users, maintain data security, and establish different types of relationships between users. CSM is installed with certain basic and primary roles.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.Use this role to create cases, view and edit cases, and work with customers and subject matter experts to resolve cases. This role helps agents assist customers and partners with questions, issues, and problems.Use this role with the additional responsibility for managing agents or agent groups and overriding agent actions. A customer service agent can also use this role with the additional capability of this role.Use this role to create cases, view and edit cases, and work with customers and subject matter experts to resolve cases. This role helps agents assist consumers with questions, issues, and problems.Assign this role to customers for researching questions, issues, or problems. Customers can create cases, and view and edit existing cases. They can also view a list of assets belonging to their accounts.Use this Administrator role for a customer account. This user has access to data within the account.Assign this Customer role for managing the cases in an account and any related child accounts.Assign this role to create a case for the partner's own account or on behalf of a customer account.Assign this administrator role to a user with a partner account.Assign this Consumer role to users for researching questions, issues, or problems.Can create, view, update and delete records in the following table:​ ​ Customer Service Case \[sn\_customerservice\_case\]​The recipients list user can create and view recipient lists.Can create, view, update and delete records in the following table:​ ​ Case type \[sn\_case\_type\]​Can delete records in the following table:​ ​ Case Digest \[sn\_csm\_case\_digest\_task\]​. ​ Can create, view, update and delete records in the following table:​ ​ Case Digest Configuration \[sn\_csm\_case\_digest\_config\]​.Can read records in the following table:​ ​ Case Action Summary \[sn\_csm\_case\_digest\_cas\],​ Post Case Review \[sn\_csm\_case\_digest\_pcr\]​. ​ Can create, view, update and delete records in the following table:​ ​ CS Document Template \[sn\_csm\_doctemplate\_template\]​Can read records in the following table:​ ​Customer Project Task \[customer\_project\_task\]​Can read records in the Customer Project \[customer\_project\] table, and read and write records in the Customer Project Task \[customer\_project\_task\] table \(without delete\).Has read-only access to Customer Project \[customer\_project\] table and the Customer Project Task \[customer\_project\_task\] table.Can create, view, update and delete records in the following table:​ ​ Task Plan Category \[sn\_task\_plan\_category\]​, Task Plan Template Configuration \[sn\_task\_plan\_config\]​, Task Plan Configuration Category \[sn\_task\_plan\_config\_category\]​, Task Plan Template \[sn\_task\_plan\_template\]​, Task Plan Template Access \[sn\_task\_plan\_template\_access\]​, Task Plan Template Category \[sn\_task\_plan\_template\_category\]​, Task Plan Template Execution \[sn\_task\_plan\_template\_execution\]​, Template Item \[sn\_task\_plan\_template\_item\]​, Template Item Condition \[sn\_task\_plan\_template\_item\_condition\]​, Template Item Configuration \[sn\_task\_plan\_template\_item\_config\]​Can create, view, update and delete records in the following tables:​ ​ Related Record Definition \[sn\_related\_record\_definition\]​, Related Record Context \[sn\_related\_record\_context\]​, Context Related Record Definition \[sn\_m2m\_context\_related\_record\_defn\]​
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/customer-service-management-roles.html
 release: brazil
@@ -9,6 +9,60 @@ last_updated: "2026-09-10"
 reading_time_minutes: 15
 keywords: [Customer Service Management Base roles, Customer Service Management Base roles, Customer Service Management Base roles, Customer Service Management Base roles, Customer Service Management Base roles, Customer Service Management Base roles, Customer Service Management Base roles, Customer Service Management Primary roles, Customer Service Management Primary roles, Customer Service Management Primary roles, Customer Service Management Primary roles, Customer Service Management Primary roles, Customer Service Management Primary roles, Customer Service Management Primary roles, Customer Service Management Primary roles, Customer Service Management Primary roles, Customer Service Management Base roles]
 breadcrumb: [Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer Service Management roles
@@ -35,7 +89,7 @@ To learn more about managing Customer Service Management roles, see [Components 
 
 ## Service management agent \[sn\_esm\_agent\]
 
-Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.
+Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.
 
 ### Contains Roles
 
@@ -60,7 +114,7 @@ For more information see [Roles installed with Customer Service Management](http
 
 ## Service management partner \[sn\_esm\_partner\]
 
-Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.
+Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.
 
 ### Contains Roles
 
@@ -80,7 +134,7 @@ For more information see [Roles installed with Customer Service Management](http
 
 ## Service management user admin \[sn\_esm\_user\_admin\]
 
-Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.
+Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.
 
 ### Contains Roles
 
@@ -100,7 +154,7 @@ For more information see [Roles installed with Customer Service Management](http
 
 ## Service management admin \[sn\_esm\_admin\]
 
-Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.
+Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.
 
 ### Contains Roles
 
@@ -120,7 +174,7 @@ For more information see [Roles installed with Customer Service Management](http
 
 ## Service management user \[sn\_esm\_user\]
 
-Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.
+Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.
 
 ### Contains Roles
 
@@ -141,7 +195,7 @@ For more information see [Roles installed with Customer Service Management](http
 
 ## Service management partner admin \[sn\_esm\_partner\_admin\]
 
-Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.
+Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.
 
 ### Contains Roles
 
@@ -162,7 +216,7 @@ For more information see [Roles installed with Customer Service Management](http
 
 ## Role for REST APIs related to CSM web services \[csm\_ws\_integration\]
 
-Use this Base role to access all features available within Customer Service Management. This role is available and installed with the Customer Service Base Entities plugin.
+Use this Base role to access all features available within Customer Service Management. This role is available and installed with the CRM Base Entities plugin.
 
 ### Contains Roles
 

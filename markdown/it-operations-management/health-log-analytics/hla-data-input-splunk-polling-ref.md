@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-11-11"
 reading_time_minutes: 3
 breadcrumb: [Data input configuration fields, Health Log Analytics reference, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Splunk Polling data input configuration fields

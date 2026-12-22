@@ -1,20 +1,22 @@
 ---
-title: Restricted Caller Access for Localization Workspace
-description: Give Localization Workspace access to your content by setting Restricted Caller Access privileges. Setting these privileges is required only when target tables or scripts are restricted.
+title: Restricted Caller Access for Language Governance Center
+description: Give Language Governance Center \(formerly Localization Workspace\) access to your content by setting Restricted Caller Access privileges. Setting these privileges is required only when target tables or scripts are restricted.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/localization-workspace/lw-restricted-caller-access.html
 release: brazil
 product: Localization Workspace
 classification: localization-workspace
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 2
-breadcrumb: [Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, ServiceNow AI Platform]
+breadcrumb: [Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# Restricted Caller Access for Localization Workspace
+# Restricted Caller Access for Language Governance Center
 
-Give Localization Workspace access to your content by setting Restricted Caller Access privileges. Setting these privileges is required only when target tables or scripts are restricted.
+Give Language Governance Center \(formerly Localization Workspace\) access to your content by setting Restricted Caller Access privileges. Setting these privileges is required only when target tables or scripts are restricted.
 
 ## Before you begin
 
@@ -24,7 +26,7 @@ Role required: admin. The localization\_admin role can't complete this procedure
 
 ## About this task
 
-Localization Workspace uses artifact records in the \[sn\_lf\_config\] table to make content types available for translation. If your target resources have Caller Restriction set, you must configure Restricted Caller Access to allow access from Localization Workspace.
+Language Governance Center uses artifact records in the \[sn\_lf\_config\] table to make content types available for translation. If your target resources have Caller Restriction set, you must configure Restricted Caller Access to allow access from Language Governance Center.
 
 Each artifact record contains two resources that might have Caller Access set to Caller Restriction:
 
@@ -54,7 +56,7 @@ For further information see **Related Content** on this page.
 
 3.  Add the following conditions to the filter:
 
-    -   `Source Scope is Localization Workspace`
+    -   `Source Scope is Language Governance Center`
     -   `Target Scope is same as Application`
     -   `Status is Requested`
 4.  Select **Run** to execute the query.\[Omitted image "lw-restricted-caller-access1.png"\] Alt text: The list view of Restricted Caller Access Privileges table, displaying three rows having a Source Scope of Localization Workspace.
@@ -72,7 +74,7 @@ For further information see **Related Content** on this page.
 
 ## What to do next
 
-Continue with setup of Localization Workspace. See [Configuring Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/configuring-localization-workspace.md).
+Continue with setup of Language Governance Center. See [Configuring Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/configuring-localization-workspace.md).
 
 **Parent Topic:**[Configuring Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/configuring-localization-workspace.md)
 

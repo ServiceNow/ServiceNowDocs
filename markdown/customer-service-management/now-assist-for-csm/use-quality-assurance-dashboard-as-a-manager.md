@@ -8,9 +8,11 @@ product: Now Assist for CSM
 classification: now-assist-for-csm
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
-breadcrumb: [Use generative AI, ServiceNow Otto for CSM, Customer Service Management]
+breadcrumb: [Use Automated Quality Assurance for CSM, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use automated quality assurance dashboard as a manager
@@ -19,7 +21,7 @@ Access the automated quality assurance dashboard from the CRM Workspace to view 
 
 ## Before you begin
 
-Role required: Manager
+Role required: sn\_customerservice\_manager
 
 Before you begin, confirm you have:
 
@@ -32,53 +34,50 @@ The automated quality assurance \(QA\) dashboard provides managers with detailed
 
 The automated quality assurance widget serves as an entry point to access the quality assurance supervisor dashboard and is available on the CRM Workspace.
 
+If you're using a custom variant of the CRM dashboard, you must add a custom Auto QA widget. To learn how to add a custom widget, see [Now Support article](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241426).
+
 ## Procedure
 
 1.  Log in to CRM Workspace.
 
-2.  Navigate to the dashboard.
+    On the homepage, you can view your active cases, your team' cases, and the Quality Assurance dashboard. The dashboard displays various widgets and tools relevant to your management responsibilities.
 
-    The dashboard displays various widgets and tools relevant to your management responsibilities.
+2.  Locate the Quality Assurance \(QA\) widget.
 
-3.  Locate the **Quality assurance \(QA\)** widget on your dashboard.
+    The widget shows a summary, such as average quality scores and evaluation counts.
 
-    The widget typically displays a summary of recent quality assessment data, including key metrics such as average quality scores and evaluation counts.
-
-4.  Select **View dashboard** in the widget to access the detailed quality reports.
+3.  Select **View dashboard**.
 
     The automated quality assurance dashboard opens, providing access to comprehensive quality assurance tools and reports.
 
-5.  Review the quality reports for your agents.
+4.  Review the quality reports for your agents.
 
     You can perform the following actions on the dashboard.
 
     -   View individual agent quality scores and evaluations
-    -   Filter reports by date range, agent, or quality parameters
-    -   Analyze trends in quality performance over time
-    -   Identify coaching opportunities based on quality assessment results
-    -   Export reports for further analysis or documentation
+    -   Filter reports by date range, agent, and assignment group. Select **Clear** to remove all filters. When you apply an assignment group filter, the trends, breakdowns, agent list, and case list are updated.
+    -   Analyze trends in quality performance over time. Select any date on the **Trends** graph to see case information for that date. You can also select **Category** on the trends tab.
+    -   View the Auto QA score breakdown by category for a selected date range.
 
 ## Result
 
 From the quality assurance dashboard, you can monitor team performance, review quality metrics, and manage quality assurance processes.
 
-The Agent's table presents average Auto QA scores and category scores for each agent. Each category score represents the average of all parameters within that category.
-
-You can use the following features to manage data:
-
--   **Filters:** Use the condition builder to filter by any column
--   **Group By:** Organize data by any column
--   **Sort:** Arrange data by any column
--   **Search:** Find specific information across columns
--   **Export:** Download data as PDF, JPG, or CSV
+The Agent and Case tables present average Auto QA scores and category scores for each agent. Each category score represents the average of all parameters within that category.
 
 **Note:**
 
 -   Agent performance is rated on a 1-5 scale with color-coded visual indicators. Managers can modify any parameter score as needed.
 -   When AI-generated content is present, an alert indicator and AI tagline appear at the top of the review. When you manually edit parameter scores or feedback, the AI tagline is removed and the card component switches to a standard card.
--   When navigating from the dashboard to the case-level view, managers can perform actions such as viewing detailed feedback for a specific case and editing QA parameters to adjust scores for individual evaluation parameters.
--   The Category Trend Analysis view includes a drop down where one category is selected by default. Managers can choose any category from the drop down to view its performance trends. Once selected, the trend data updates to display the chosen category’s score over time.
+-   When navigating from the dashboard to the case-level view, managers can perform several actions. They can view detailed feedback for a specific case and editing QA parameters to adjust scores for individual evaluation parameters.
+-   The Category Trend Analysis view includes a drop down where one category is selected by default. Managers can choose any category from the drop down to view its performance trends. After a category is selected, the trend data updates to display the chosen category’s score over time.
 -   AI alert with AI gradient color theme highlights that the pages are fully generated by AI. You can dismiss the alert by selecting the X on the alert banner.
+-   When a case is being scored or evaluated, the user can set a language as the preferred language. There is a known limitation, that the case feedback is provided in the same language that a user has set as preferred at the time of case closure.
 
-**Parent Topic:**[Using ServiceNow Otto for Customer Service Management \(CSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/now-assist-for-csm/now-assist-csm-using.md)
+**Related topics**  
+
+
+[Use automated quality assurance dashboard as a live agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/now-assist-for-csm/use-quality-assurance-dashboard-as-an-agent.md)
+
+[Use Automated Quality Assurance for CSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
 

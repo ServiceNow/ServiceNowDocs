@@ -8,7 +8,7 @@ product: Authentication
 classification: authentication
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Web service security, Authentication, Access Management]
 ---
 
@@ -18,7 +18,7 @@ Mutual authentication establishes trust by exchanging secure sockets layer \(SSL
 
 During the SSL handshake, the server presents its certificate to the client. Subsequently, depending on the server's configuration, it may request a certificate from the client. Both server and client perform certificate validation procedures to ensure the authenticity and integrity of the presented certificates.
 
-Following a successful validation, acknowledgments are exchanged before the initiating the HTTPS connection.
+Following a successful validation, acknowledgments are exchanged before initiating the HTTPS connection.
 
 **Note:** For information about using a custom HTTPS protocol profile to enable mutual authentication, see [Create a protocol profile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/t_CreateAProtocolProfile.md).
 
@@ -26,9 +26,11 @@ Administrators do the preliminary work of setting up the client Key Store and ge
 
 **Warning:** This feature only enables mutual authentication on outbound https connections.
 
+**Note:** Mutual authentication is not available when making outbound web service calls through a MID Server when using REST Message V2. Instead, use Integration Hub, which requires a paid subscription.
+
 ## Creating the Key Store
 
-The instance currently supports uploading a Java Key Store file, which contain a private key and a public certificate pair, the public certificate includes complete chain including the root certificate.
+The instance currently supports uploading a Java Key Store file, which contains a private key and a public certificate pair, the public certificate includes complete chain including the root certificate.
 
 To set up your client Key Store:
 

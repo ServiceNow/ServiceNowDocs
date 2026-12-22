@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aict-configure-aws-bedrock-security-connection.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-15"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring security connections, Configuring integrations, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Add an AWS Bedrock or AWS Bedrock Agent Core connection
@@ -20,11 +22,11 @@ Connect AWS Bedrock or AWS Bedrock Agent Core to Super Intelligence Control Towe
 Confirm the following:
 
 -   You have an AWS Identity and Access Management \(IAM\) service account with the permissions required for the connector you're configuring:
-    -   For **AWS Bedrock Agent Core**, in the `bedrock-agentcore:` namespace on `runtime/*` resources: `GetResourcePolicy`, `PutResourcePolicy`, `DeleteResourcePolicy`.
+    -   For **AWS Bedrock Agent Core**, in the `bedrock-agentcore:` namespace on `runtime/*` resources: `GetAgentRuntime`, `GetResourcePolicy`, `PutResourcePolicy`, `DeleteResourcePolicy`.
     -   For **AWS Bedrock Agent** \(classic\), in the `bedrock:` namespace on `agent/*` and `agent-alias/*` resources: `ListAgentAliases`, `UpdateAgentAlias`, `TagResource`, `UntagResource`, `ListTagsForResource`.
 -   The AWS access key ID and secret access key for that service account are available.
 
-Role required: sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_governance.workspace\_admin
 
 ## About this task
 
@@ -49,7 +51,7 @@ Adding this connection has two parts: first you create a Connection &amp; Creden
 
     The Connection &amp; Credential Alias record now has this credential attached.
 
-5.  Navigate to **Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
+5.  Navigate to **Super Intelligence Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
 
 6.  On the **Available connectors** sub-tab, select **AWS Bedrock Agent Core** or **AWS Bedrock**, matching the auth algorithm you selected earlier.
 

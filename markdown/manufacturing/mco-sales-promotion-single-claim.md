@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Sales promotion for the dealer, Dealer portal, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a sales promotion claim
@@ -17,6 +19,8 @@ As a dealer, submit a single sales promotion claim request.
 ## Before you begin
 
 Role required: manufacturing operations admin \(sn\_mfg\_cmn.manufacturing\_operations\_admin\) or dealer sales agent \(sn\_dealer\_mgmt.dealer\_sales\_agent\)
+
+If you're a dealer sales agent, your dealership must be operational.
 
 ## Procedure
 

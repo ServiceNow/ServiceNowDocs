@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Create a baseline of a demand, Create a demand, Use, Demand Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Compare financial baselines of a demand
@@ -30,15 +32,15 @@ With the PPM Standard Multicurrency \(com.snc.ppm\_multicurrency\) plugin activa
 
 1.  To compare financial baselines of a demand, perform one of the following options.
 
-<table id="choicetable_ydr_q2x_xfb"><thead><tr><th align="left" id="d324147e99">
+<table id="choicetable_ydr_q2x_xfb"><thead><tr><th align="left" id="d333520e101">
 
 Option
 
-</th><th align="left" id="d324147e102">
+</th><th align="left" id="d333520e104">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d324147e108">
+</th></tr></thead><tbody><tr><td id="d333520e110">
 
 **From the Demand form**
 
@@ -51,7 +53,7 @@ Steps
 5.  On the Demand Workbench, select the baseline information icon \( \[Omitted image "new-baseline-info-icon.png"\] Alt text: \) and then select **Compare Baselines**.
 
 
-</td></tr><tr><td id="d324147e167">
+</td></tr><tr><td id="d333520e169">
 
 **From the Baseline form**
 

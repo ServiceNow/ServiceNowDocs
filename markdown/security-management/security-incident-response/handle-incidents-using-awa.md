@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Handle security incidents using Advanced Work Assignment
@@ -19,6 +23,8 @@ Handle security incidents assigned to you in SIR Workspace using Advanced Work A
 ## Before you begin
 
 Role required: sn\_si.analyst and awa\_agent
+
+The sn\_si.analyst role doesn’t include awa\_agent. Ask your admin to assign it to you.
 
 ## Procedure
 

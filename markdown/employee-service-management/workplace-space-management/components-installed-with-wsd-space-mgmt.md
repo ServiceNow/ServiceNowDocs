@@ -7,9 +7,11 @@ release: brazil
 product: Workplace Space Management
 classification: workplace-space-management
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-09"
+reading_time_minutes: 3
 breadcrumb: [Reference, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Workplace Space Management
@@ -38,7 +40,7 @@ sn\_wsd\_spcmgmt.admin
 
 </td><td>
 
-As a Workplace Space Management admin, you can access the application completely and perform any task that require other space management roles.
+As a Workplace Space Management admin, you can access the application completely and perform any task that requires other space management roles.
 
 </td><td>
 
@@ -50,11 +52,11 @@ sn\_wsd\_spcmgmt.manager
 
 </td><td>
 
-As a Workplace Space Manager, you can access the application completely and perform any task that require other space management roles.
+As a Workplace Space Manager, you can access the application completely and perform any task that requires other space management roles.
 
 </td><td>
 
-None
+sn\_wsd\_spcmgmt.space\_planner
 
 </td></tr><tr><td>
 
@@ -62,17 +64,15 @@ sn\_wsd\_spcmgmt.space\_planner
 
 </td><td>
 
-As a workplace space planner, you can create a scenario and deploy it
+Workplace space planners can create and update spaces, manage allocations and scenarios, deploy scenarios, browse buildings and stack plans, and monitor KPIs, space capacity and unassigned counts.
 
 </td><td>
 
 -   sn\_wsd\_core.task\_reader
 -   sn\_wsd\_move.reader
--   sn\_wsd\_core.task\_reader
 -   sn\_wsd\_core.profile\_writer
 -   sn\_wsd\_central.workspace\_user
 -   view\_changer
--   sn\_wsd\_spcmgmt.manager
 -   sn\_wsd\_core.location\_writer
 
 </td></tr><tr><td>
@@ -81,7 +81,7 @@ sn\_wsd\_spcmgmt.scenario\_reader
 
 </td><td>
 
-As a workplace scenario reader, you can view scenarios in a read-only mode.
+As a workplace scenario reader, you can view scenarios in read-only mode.
 
 </td><td>
 
@@ -95,7 +95,7 @@ sn\_wsd\_spcmgmt.schedule\_plan\_reader
 
 </td><td>
 
-As a Schedule Plan reader, you can view schedule plans in the read-only mode.
+As a Schedule Plan reader, you can view schedule plans in read-only mode.
 
 </td><td>
 
@@ -134,7 +134,7 @@ As a Project Owner, you can create and manage Schedule Plans.
 </td></tr></tbody>
 </table>## Tables installed with Workplace Space Management
 
-**Note:** Neighborhood is moved from Workplace Space Management \[version\] to Workplace Core \[version\]. For more information, see [Components installed with Workplace Core](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/components-installed-with-workplace-service-delivery.md).
+**Note:** Neighborhood is moved from Workplace Space Management version 1.17.0 to Workplace Core version 2.23.2. For more information, see [Components installed with Workplace Core](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/components-installed-with-workplace-service-delivery.md).
 
 <table id="table_t5k_1kj_qpb"><thead><tr><th>
 
@@ -166,7 +166,7 @@ Neighborhood\[sn\_wsd\_spcmgmt\_neighborhood\]
 
 </td><td>
 
-Stores information about a neighborhood allocated to a cost center, department, or a group.This table is deprecated from Workplace Space Management version 1.17.0.
+Stores information about a neighborhood allocated to a cost center, department, or group.This table is deprecated from Workplace Space Management version 1.17.0.
 
 </td></tr><tr><td>
 
@@ -174,7 +174,7 @@ Neighborhood user assignment rule\[sn\_wsd\_spcmgmt\_neighborhood\_user\_assignm
 
 </td><td>
 
-Stores information about neighborhood user assignment rule to create and add new users to a neighborhood.This table is deprecated from Workplace Space Management version 1.17.0.
+Stores information about a neighborhood user assignment rule to create and add new users to a neighborhood.This table is deprecated from Workplace Space Management version 1.17.0.
 
 </td></tr><tr><td>
 
@@ -198,7 +198,7 @@ Schedule Plan\[sn\_wsd\_spcmgmt\_schedule\_plan\]
 
 </td><td>
 
-Stores information such as the start date, end date, and the selected schedule for Schedule Plans.
+Stores information such as the start date, the end date, and the selected schedule for Schedule Plans.
 
 </td></tr><tr><td>
 
@@ -222,7 +222,7 @@ Schedule Plan User Space\[sn\_wsd\_spcmgmt\_schedule\_plan\_user\_space\]
 
 </td><td>
 
-Stores information about the user to space mapping and validation issues for Schedule Plans.
+Stores information about the user-to-space mapping and validation issues for Schedule Plans.
 
 </td></tr><tr><td>
 
@@ -246,7 +246,9 @@ Stores information about the KPIs that are configured for Workplace Space Manage
 **Related topics**  
 
 
-[Allocation - types, setting, and impact]()
+[Allocation types and their impact]()
+
+[User roles for Space Planning in Workplace Space Management Workplace Space Management]()
 
 [Properties installed with Workplace Space Management]()
 
@@ -254,5 +256,5 @@ Stores information about the KPIs that are configured for Workplace Space Manage
 
 [KPI Configuration form]()
 
-[]()
+[Default KPIs installed with Workplace Space Management]()
 

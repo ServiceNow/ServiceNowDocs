@@ -103,7 +103,7 @@ Standardize and automate how agents handle chat interactions with VIP users.
 
 </td><td>
 
--   [Create a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/create-process-definition.md)
+-   [Create a playbook manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/create-process-definition.md)
 -   [Edit a process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/app-engine-studio/edit-process.md)
 
 </td></tr></tbody>

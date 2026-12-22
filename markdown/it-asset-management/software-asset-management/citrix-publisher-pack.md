@@ -8,8 +8,10 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software Asset Management publisher pack for Citrix
@@ -54,12 +56,8 @@ Licensing for third-party applications that are delivered through Citrix virtual
 
 Refer to the [Citrix product documentation](https://docs.citrix.com/) for more information on Citrix deployment guidelines and recommendations. Use this information to determine whether you should map your users at the Delivery Group level or at the Application Group level. If you map users at both levels, Software Asset Management considers mappings at only the Application Group level.
 
-You can view your Citrix license usage data from the [Software Publisher Analytics dashboard for Citrix](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/dashboard-citrix.md). Use this data to optimize your license position by reclaiming any unused or unauthorized licenses.
-
 -   **[Create entitlements for Citrix](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/create-entitlement-citrix.md)**  
 Software entitlements enable you to define license details that are matched to software models. You can add an entitlement individually or import a list from a spreadsheet.
--   **[Software Publisher Analytics dashboard for Citrix in Software Asset Management classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/dashboard-citrix.md)**  
-View compliance analysis results for Citrix on the Software Publisher Analytics dashboard in the Software Asset Management classic application.
 -   **[Publisher overview for Citrix Systems in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/publisher-overview-citrix.md)**  
 View license usage information related to Citrix in the publisher overview for Citrix Systems in the Software Asset Workspace.
 

@@ -1,6 +1,6 @@
 ---
 title: Install ServiceNow Otto for Cloud Cost Management \(CCM\)
-description: If you have the admin role, you can install the ServiceNow Otto for Cloud Cost Management \(CCM\) application. ServiceNow Otto for CCM enables cloud resource managers and users to use the capabilities of generative AI skills in Cloud Cost Management.
+description: If you have the admin role, you can install the Cloud Cost Management \(CCM\) Advanced parent application. ServiceNow Otto for CCM enables cloud resource managers and users to use the capabilities of generative AI skills in Cloud Cost Management.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-asset-management/cloud-cost-management/install-otto-ccm.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure ServiceNow Otto for CCM, Configure, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install ServiceNow Otto for Cloud Cost Management \(CCM\)
 
-If you have the admin role, you can install the ServiceNow Otto for Cloud Cost Management \(CCM\) application. ServiceNow Otto for CCM enables cloud resource managers and users to use the capabilities of generative AI skills in Cloud Cost Management.
+If you have the admin role, you can install the Cloud Cost Management \(CCM\) Advanced parent application. ServiceNow Otto for CCM enables cloud resource managers and users to use the capabilities of generative AI skills in Cloud Cost Management.
 
 ## Before you begin
 
@@ -24,16 +26,16 @@ Role required: admin
 
 1.  Go to the [ServiceNow Store](https://store.servicenow.com/store).
 
-2.  In the search bar, enter ServiceNow Otto for Cloud Cost Management \(CCM\) and then select **Search**.
+2.  In the search bar, enter `Cloud Cost Management Advanced` and then select the search icon \[Omitted image "search-icon.png"\].
 
-3.  Select the ServiceNow Otto for Cloud Cost Management \(CCM\) widget and then select **Get** to make this application available for installation on your ServiceNow instance.
+3.  Select the Cloud Cost Management Advanced widget and install this application on your ServiceNow instance.
 
-4.  On your ServiceNow instance, navigate to **All** &gt; **System Definitions** &gt; **Plugins**.
+    Downloading this application automatically installs these dependent applications:
 
-5.  Search for the ServiceNow Otto for Cloud Cost Management \(CCM\) application.
-
-6.  Select **Install**.
-
+    -   Cloud Cost Management Infra Stack 11.0
+    -   Cloud Cost Management 11.0
+    -   ServiceNow Otto for Cloud Cost Management 1.0
+    -   ServiceNow Otto® for Platform Advanced 3.0.0
 
 ## Result
 

@@ -1,36 +1,43 @@
 ---
 title: Configure ServiceNow Otto for Field Service Management \(FSM\)
-description: If you have the admin role, you can configure ServiceNow Otto for Field Service Management \(FSM\) application so that users can generate work order summaries and knowledge articles, or summarize Sidebar discussions.
+description: Configure ServiceNow Otto for Field Service Management \(FSM\) to turn on the generative AI skills, AI agents, and agentic workflows. Enable work order summaries, knowledge articles, Sidebar summaries, parts validation, and work order creation.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/field-service-management/work-order-management/configure-now-assist-fsm.html
 release: brazil
 product: Work Order Management
 classification: work-order-management
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-11-25"
+reading_time_minutes: 3
 breadcrumb: [Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure ServiceNow Otto for Field Service Management \(FSM\)
 
-If you have the admin role, you can configure ServiceNow Otto for Field Service Management \(FSM\) application so that users can generate work order summaries and knowledge articles, or summarize Sidebar discussions.
+Configure ServiceNow Otto for Field Service Management \(FSM\) to turn on the generative AI skills, AI agents, and agentic workflows. Enable work order summaries, knowledge articles, Sidebar summaries, parts validation, and work order creation.
 
 ## Before you begin
 
-Role required: wm\_admin
+The ServiceNow Otto® panel must be turned on for the instance. The ServiceNow Otto Virtual Agent for FSM assistant must be active for mobile access. For more information, see [Create an Assistant for Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/mobile-experience-for-field-service-management-glide-family/activate-virtual-agent-for-field-service-management.md).
+
+Role required: wm\_adminand sn\_aia.admin
 
 ## About this task
 
-Use the AI Admin Hub console to configure ServiceNow Otto for FSM. This console contains everything that you need to install the plugins and configure the generative AI skills. For more information, [Overview tab in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-now-assist.md).
+Use AI Admin Hub to configure ServiceNow Otto for FSM. AI Admin Hub contains everything that you must install the plugins and configure the generative AI skills. For more information, see [Overview tab in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-now-assist.md).
 
-The following table lists the features and skills that you can access from the AI Admin Hub console.
+Starting with the December 2026 release, the FSM skills, AI agents, and agentic workflows are inactive after a first install. Turn them on in this order: skills, then the AI agent in AI Agent Studio, then the agentic workflow in AI Agent Studio. Turning on one does not turn on the others. Upgrading an instance keeps the current settings.
+
+The following table lists the features and skills that you can access from AI Admin Hub.
 
 |FSM feature|Skills|
 |-----------|------|
 |Work Order Task|Work Order Task Summarization|
 |Knowledge|KB generation|
 |Chat|Sidebar summarization|
+|Parts validation|Usable asset matching, Removable asset matching|
 
 The ServiceNow® large language model \(Now LLM Service\) is currently the only provider for ServiceNow Otto for FSM skills.
 
@@ -40,9 +47,9 @@ The ServiceNow® large language model \(Now LLM Service\) is currently the only 
 
     For information about the installation process, see [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
 
-2.  Navigate to **All** &gt; **AI Admin hub** &gt; **Skills**.
+2.  Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Skills**.
 
-3.  In the Customer dropdown, select **FSM**.
+3.  Select **Customer**, then select **FSM**.
 
 4.  Activate and configure the skills for the ServiceNow Otto for FSM features.
 
@@ -87,4 +94,10 @@ The ServiceNow® large language model \(Now LLM Service\) is currently the only 
 [Overview tab in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-now-assist.md)
 
 [Configuring plugins and skills in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-na-landing.md)
+
+[Configure the Create Work Order AI Agent for the ServiceNow Otto Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-create-work-order-ai-agent.md)
+
+[Configure the Create work order AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-the-create-work-order-agentic-workflow.md)
+
+[Parts audit AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/fsm-parts-audit-agent-ai-agent.md)
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-24"
 reading_time_minutes: 3
 keywords: [MCP tools, Enterprise Architecture, business application insights, capability mapping, EA MCP server]
 breadcrumb: [Use MCP server, MCP for Enterprise Architecture, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Access Enterprise Architecture data using MCP tools
@@ -58,7 +60,7 @@ When you send a message, the AI assistant selects the relevant MCP tool from the
 **Related topics**  
 
 
-[Working with Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-qna-use.md)
+[Use the Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-qna-use.md)
 
 [Generate insights into business applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/generate-insights-into-ba.md)
 

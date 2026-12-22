@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Otto for Mobile, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Exploring ServiceNow Otto for Mobile

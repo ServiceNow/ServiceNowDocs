@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [create an audit record]
 breadcrumb: [Manage enterprise asset inventory audit using the ServiceNow Agent app, Managing enterprise assets and tasks using the Mobile Agent application, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an enterprise audit record using the ServiceNow Agent app
@@ -29,15 +31,15 @@ Role required: sn\_eam.enterprise\_admin, sn\_eam.enterprise\_asset\_manager, sn
 
 3.  Select the audit that you want to perform.
 
-<table id="choicetable_bpk_mvc_whc"><thead><tr><th align="left" id="d60427e80">
+<table id="choicetable_bpk_mvc_whc"><thead><tr><th align="left" id="d61577e82">
 
 Audit type
 
-</th><th align="left" id="d60427e83">
+</th><th align="left" id="d61577e85">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d60427e89">
+</th></tr></thead><tbody><tr><td id="d61577e91">
 
 **To perform stockroom audits**
 
@@ -48,7 +50,7 @@ Action
 3.  Tap **New stockroom audit**.
 
 
-</td></tr><tr><td id="d60427e118">
+</td></tr><tr><td id="d61577e120">
 
 **To perform location audits**
 

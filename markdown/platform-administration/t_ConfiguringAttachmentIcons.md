@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Attachments, Administer, Form administration, Forms, fields, and lists, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure attachment icons
@@ -32,15 +34,15 @@ Role required: admin
 
 4.  Enter the rule details.
 
-<table id="choicetable_py2_kyw_t1b"><thead><tr><th align="left" id="d77655e147">
+<table id="choicetable_py2_kyw_t1b"><thead><tr><th align="left" id="d78760e149">
 
 Field
 
-</th><th align="left" id="d77655e150">
+</th><th align="left" id="d78760e152">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d77655e156">
+</th></tr></thead><tbody><tr><td id="d78760e158">
 
 **Select icon by**
 
@@ -48,7 +50,7 @@ Description
 
 Select **MIME Type** or **File Extension**.**Note:** If a file type has an icon specified by **MIME Type** and a different icon specified by **File Extension**, the **MIME Type** icon takes precedence.
 
-</td></tr><tr><td id="d77655e183">
+</td></tr><tr><td id="d78760e185">
 
 **MIME type**
 
@@ -56,7 +58,7 @@ Select **MIME Type** or **File Extension**.**Note:** If a file type has an icon 
 
 If **Select icon by** is **MIME Type**, enter the MIME type and subtype to associate with the icon, separated by a slash \(example: `application/pdf`\).
 
-</td></tr><tr><td id="d77655e201">
+</td></tr><tr><td id="d78760e203">
 
 **File extension**
 
@@ -64,7 +66,7 @@ If **Select icon by** is **MIME Type**, enter the MIME type and subtype to assoc
 
 If **Select icon by** is **FIle Extension**, enter the file extension to associate with the icon beginning with the period \(example: `.pdf`\).
 
-</td></tr><tr><td id="d77655e219">
+</td></tr><tr><td id="d78760e221">
 
 **Icon**
 

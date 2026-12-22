@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [KPI signals, process behavior charts, signals, anomaly detection]
 breadcrumb: [Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # KPI Signals
@@ -36,6 +39,6 @@ KPI Signals notifies you when the behavior of a process changes significantly. T
 </table>## Troubleshoot and get help
 
 -   [Ask questions and explore other resources for indicators, KPI Signals, and Platform Analytics in general in the ServiceNow Community](https://www.servicenow.com/community/)
--   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597477)
+-   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=known_error_portal)
 -   [Contact Customer Service and Support](https://support.servicenow.com/now)
 

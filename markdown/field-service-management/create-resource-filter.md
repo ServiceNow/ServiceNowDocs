@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring advanced resource filters for Dispatcher Workspace, Dispatcher Workspace, CRM Workspace, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an advanced resource filter for dispatchers
@@ -40,15 +42,15 @@ When administrators create an advanced resource filter for dispatchers they show
 
 7.  Fill in the fields on the form.
 
-<table id="choicetable_s3x_q1x_vfc"><thead><tr><th align="left" id="d33850e157">
+<table id="choicetable_s3x_q1x_vfc"><thead><tr><th align="left" id="d34203e159">
 
 Field
 
-</th><th align="left" id="d33850e160">
+</th><th align="left" id="d34203e162">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d33850e166">
+</th></tr></thead><tbody><tr><td id="d34203e168">
 
 **Table**
 
@@ -60,7 +62,7 @@ Select the view. The choices are:-   agent\_filter\_config\_view
 -   contractor\_filter\_config\_view
 
 
-</td></tr><tr><td id="d33850e189">
+</td></tr><tr><td id="d34203e191">
 
 **Filter**
 

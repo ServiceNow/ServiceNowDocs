@@ -7,9 +7,11 @@ release: brazil
 product: Agent Client Collector
 classification: agent-client-collector
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-08"
 reading_time_minutes: 1
 breadcrumb: [ACC deployment - endpoints, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate a Pattern allow list
@@ -21,7 +23,7 @@ Generate an allow list for a selection of patterns, to configure the patterns pe
 Ensure that the following plugins are installed on your instance:
 
 -   Discovery \(com.snc.discovery\)
--   Pattern Designer Enhancements \(com.sn\_itom\_pde\)
+-   Pattern Designer Enhancements \(com.sn\_itom\_pde\); version 3.9.1 or above
 -   **Pattern Allowlist Generator** available as part of Agent Client Collector for Visibility Content 1.5.0 \(202512\)
 
 Role required: discovery\_admin or agent\_client\_collector\_admin
@@ -49,10 +51,12 @@ Role required: discovery\_admin or agent\_client\_collector\_admin
 
     The allow list's default location is:
 
-    -   Windows: `C:\ProgramData\ServiceNow\Agent Client Collector\check-allow-list.json`
+    -   Windows: `C:\ProgramData\ServiceNow\agent client collector\config\check-allow-list.json`
     -   Linux: `/etc/servicenow/agent-client-collector/check-allow-list.json`
-    **Note:** To generate allow list for commands nested within EVAL\(\) in a pattern step, ensure the Pattern Designer Enhancements plugin is v3.9.1 or above.
+    **Note:**
 
+    -   The location of the allow list file is set by the `allow-list` parameter in the `acc.yml` file. If you changed this parameter, use the path specified there. Add your custom allow list entries to this file. If a check fails with the error "check command denied by the agent allow list", confirm that your entries are in the file that the `allow-list` parameter points to.
+    -   To generate allow list for commands nested within EVAL\(\) in a pattern step, ensure the Pattern Designer Enhancements plugin is v3.9.1 or above.
 
 -   **[Define temporary variables for a pattern allowlist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/define-temp-variables.md)**  
 Define temporary variables by assigning values such as executable paths, config file paths, and so forth. Defining temporary variables ensures that runtime commands are successful.

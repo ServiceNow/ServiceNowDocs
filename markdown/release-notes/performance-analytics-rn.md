@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-25"
 reading_time_minutes: 2
 keywords: [Performance analytics, Platform analytics, indicator, KPI, data snapshots, indicators, KPI]
-breadcrumb: [Platform Analytics release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Platform Analytics release notes, Product release notes]
 ---
 
 # Performance Analytics release notes
@@ -22,7 +22,7 @@ The ServiceNow® Performance Analytics application is an in-platform process opt
 -   Identify process patterns and potential bottlenecks before they occur.
 -   Continually visualize historical and real-time process statistics in role-based dashboards. The dashboards enable individual stakeholders to make informed decisions.
 
-See [Performance Analytics \(Indicator data sources\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/pa-overview.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -41,26 +41,26 @@ Data snapshots indicators now support bucket groups and calculated date fields.
 
 ### What's new
 
--   **[Use bucket groups to break down Data Snapshots indicators by continuous data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/map-bucket-group-to-ds-source.md)**
+-   **Use bucket groups to break down Data Snapshots indicators by continuous data**
 
     To filter Data snapshots scores by a numeric field on the source table, you can now map a bucket group to that field. The bucket group splits that field into value ranges.
 
--   **[Use calculated fields to break down Data Snapshots indicators by date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/create-a-calculated-field.md)**
+-   **Use calculated fields to break down Data Snapshots indicators by date**
 
     Create calculated fields to show the length of time that has passed between two date/time fields on a Data snapshots source table. For example, calculate Age as the difference between Created and Updated.
 
 
 ### What's changed
 
--   **[Create indicators on Workflow Data Fabric tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/data-fabric-tables-zcc.md)**
+-   **Create indicators on Workflow Data Fabric tables**
 
     Create classic automated indicators on external data via Workflow Data Fabric. Use Workflow Data Fabric tables in indicator sources just as you would any other facts tables.
 
--   **[Intraday scores supported on indicators with Data snapshots enabled](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/ds-score-collection-enabled-indicators.md)**
+-   **Intraday scores supported on indicators with Data snapshots enabled**
 
     If you enable Data snapshots on an existing classic automated indicator, you can collect intraday scores on the data snapshots indicator.
 
--   **[Manage and troubleshoot your Data snapshots jobs more easily](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/data-snapshots-logs.md)**
+-   **Manage and troubleshoot your Data snapshots jobs more easily**
 
     You now are provided with new estimates and more log information:
 
@@ -70,7 +70,7 @@ Data snapshots indicators now support bucket groups and calculated date fields.
 
 ### What's deprecated or removed
 
--   **[KPI Composer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/designing-pa-solution.md)**
+-   **KPI Composer**
 
     KPI Composer is deprecated starting in the Brazil release. Removal is expected in the D release, and no replacement is planned. KPI Composer will be hidden and no longer activated on new instances but will continue to be supported. For details, see the [Deprecation Process \[KB0867184\]](https://support.servicenow.com/kb_view.do?sysparm_article=KB0867184) article in the Now Support Knowledge Base.
 

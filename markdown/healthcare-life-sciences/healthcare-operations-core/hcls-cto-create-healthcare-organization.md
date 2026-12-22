@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Organizations and locations overview, Configure, Healthcare Operations Core, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a healthcare organization
@@ -18,7 +20,9 @@ Create a healthcare organization, such as a healthcare provider, healthcare depa
 
 ## Before you begin
 
-Role required: admin
+Role required: sn\_hcls.admin, sn\_hco.admin, or admin
+
+If you have the sn\_hco.admin role, you must be a member of the parent organization with the Location Manager Fulfiller responsibility. You can create organizations only within the organization chain that you're a member of. Otherwise, the organization isn't created, and the error "Healthcare organization not created as Business organization record creation failed" appears. The sn\_hcls.admin role doesn't require organization membership.
 
 ## About this task
 

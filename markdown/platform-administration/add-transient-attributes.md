@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Working with attributes transiently, Dynamic Schema, Administer, Field administration, Forms, fields, and lists, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add transient attributes to a record
@@ -32,15 +34,15 @@ After creating a dynamic attribute store field on a table, you can immediately s
 
 3.  Add one or more attributes directly on the form using JSON or via the API.
 
-<table id="choicetable_hbk_hpf_yfc"><thead><tr><th align="left" id="d87702e80">
+<table id="choicetable_hbk_hpf_yfc"><thead><tr><th align="left" id="d88940e82">
 
 Option
 
-</th><th align="left" id="d87702e83">
+</th><th align="left" id="d88940e85">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d87702e89">
+</th></tr></thead><tbody><tr><td id="d88940e91">
 
 **Enter JSON on the form**
 
@@ -53,7 +55,7 @@ Description
 "screen_resolution":"2160p","screen_size":"75","screen_type":"OLED"
     ```
 
-</td></tr><tr><td id="d87702e109">
+</td></tr><tr><td id="d88940e111">
 
 **Call setValue\(\)**
 

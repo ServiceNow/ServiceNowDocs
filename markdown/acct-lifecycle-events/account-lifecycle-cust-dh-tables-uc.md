@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer Discovery Hub tables, Tables, Reference, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer use case
@@ -120,7 +122,7 @@ Relates this use case to supported use cases in the product catalog. -   Out of 
 -   Extended
 -   Custom
 
-**Note:** When alignment is Out of the box or Extended, the customer use case is linked to one or more supported use cases. When alignment is Custom, no supported use cases are linked.
+**Note:** When alignment is Out of the box or Extended, the customer use case is linked to one or more supported use cases. When alignment is Custom, no supported use cases are linked. You can publish a customer use case with Out of the box or Extended alignment only after at least one supported use case is linked.
 
 </td></tr><tr><td>
 

@@ -1,6 +1,6 @@
 ---
 title: Create a customer engagement sequence
-description: Drive personalized outreach by creating customer engagement sequences that automate timely, relevant interactions that are ideal for nurturing leads, onboarding clients, or re-engaging inactive customers.
+description: Drive personalized outreach by creating customer engagement sequences that automate timely, relevant interactions to nurture leads, onboard clients, or re-engage inactive customers.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/create-customer-engagement-sequence.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Customer Engagement Sequences, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a customer engagement sequence
 
-Drive personalized outreach by creating customer engagement sequences that automate timely, relevant interactions that are ideal for nurturing leads, onboarding clients, or re-engaging inactive customers.
+Drive personalized outreach by creating customer engagement sequences that automate timely, relevant interactions to nurture leads, onboard clients, or re-engage inactive customers.
 
 ## Before you begin
 
@@ -30,7 +32,7 @@ Role required: sn\_crm\_sequence.admin, sn\_crm\_sequence.writer
 
 ## About this task
 
-**Important:**
+**Note:**
 
 -   Create sequences from the Sequences module in the CRM Workspace, not from Workflow Studio. If you create a playbook of the type Sequence directly in Workflow Studio, the required Setup, Configure sequence activities, and Tear Down stages are not added automatically.
 -   Setup and Tear Down are predefined stages in the Customer Engagement Sequences playbook. Do not remove these stages or add more activities in these stages. Avoid making any other changes to the Start Sequence and End Sequence activities.
@@ -45,20 +47,22 @@ Role required: sn\_crm\_sequence.admin, sn\_crm\_sequence.writer
 
 4.  Select **Create New Sequence**.
 
-5.  On the Create new Sequence window, specify a name and optionally a description for your sequence.
+5.  On the Create new Sequence window, specify a name.
 
-6.  Select **Create**.
+6.  Add a description for your sequence.
 
-    You’re redirected to Workflow Studio and a playbook of the type sequence is created with the following predefined stages:
+7.  Select **Create**.
+
+    You're redirected to Workflow Studio and a playbook of the type sequence is created with the following predefined stages:
 
     -   Setup
     -   Configure sequence activities
     -   Tear Down
-7.  Select a source table whose records will trigger the sequence.
+8.  Select a source table whose records will trigger the sequence.
 
     1.  Select the Edit icon \[Omitted image "icon-pencil.png"\] Alt text: above the Start pill.
 
-    2.  Select a table from the **Parent table** drop-down list.
+    2.  Select a table from the **Parent table** list.
 
         For example, you might want the sequence to trigger when a record is created or updated in the Lead \[sn\_lead\_mgmt\_core\_lead\] table.
 
@@ -66,50 +70,50 @@ Role required: sn\_crm\_sequence.admin, sn\_crm\_sequence.writer
 
         The Triggers icon \[Omitted image "triggers-icon.png"\] Alt text: is activated on the left sidebar.
 
-8.  Define trigger conditions that initiate a sequence.
+9.  Define trigger conditions that initiate a sequence.
 
     For more information, see [Define trigger conditions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/define-trigger-conditions.md).
 
-9.  Change the priority with which a sequence task is created by navigating to the **Automation** tab of the Start sequence activity properties under the Setup stage.
+10. Change the priority with which a sequence task is created by navigating to the **Automation** tab of the Start sequence activity properties under the Setup stage.
 
-    When the trigger condition is met, this activity creates a sequence task with a state of Work in progress and a priority of Moderate by default.
+    When the trigger condition is met, this activity creates a sequence task with a state of **Work in progress** and a priority of **Moderate** by default.
 
-    **Note:** Do not remove this stage or add more activities to this stage. Avoid making any other changes to the Start Sequence activity.
+    **Note:** Don't remove this stage or add more activities to this stage. Avoid making any other changes to the Start Sequence activity.
 
-10. In the sequence diagram, configure sequence steps in the Configure sequence activities stage.
+11. In the sequence diagram, configure sequence steps in the Configure sequence activities stage.
 
     Use this stage to configure activities you want to make available to the sales representative as guided sequence steps during runtime. For more information, see [Add and configure an activity in a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/add-configure-activity.md).
 
     You can add any number of activities to this stage in your sequence. For example, for telesales workflows, you might want to add a schedule call activity. For more information, see [Add a schedule call activity to a telesales workflow sequence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/add-schedule-call-activity.md).
 
-11. Add decision nodes to activate the next stage in the playbook based on the outcome of the previous stage.
+12. Add decision nodes to activate the next stage in the playbook based on the outcome of the previous stage.
 
     For more information, see [Add decision nodes to a sequence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/add-decision-nodes-sequences.md).
 
-12. Add a stage for the new branch you created and repeat the steps to add more activities as needed, including the schedule call activity as needed.
+13. Add a stage for the new branch you created and repeat the steps to add more activities as needed, including the schedule call activity as needed.
 
     For information about adding new stages, see [Add and configure a stage in a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/add-configure-stage.md).
 
-13. Update the sequence task record by selecting the **Customer Engagement Sequences** &gt; **Update sequence task** activity from the activity picker.
+14. Update the sequence task record by selecting the **Customer Engagement Sequences** &gt; **Update sequence task** activity from the activity picker.
 
     You can also use the Update sequence task activity to exit early from the sequence. For more information, see [Add the Update sequence task activity to a sequence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/add-update-sequence-task-activity.md).
 
-14. Review the configuration in the Tear Down stage.
+15. Review the configuration in the Tear Down stage.
 
-    This predefined stage uses the Update sequence task activity to update the sequence task record when the sales representative completes all the sequence steps in their sequence task. By default, the system updates the state of the sequence task record as complete \(indicated by State = 3\) in the Customer Engagement Sequence Task \[sn\_crm\_sequence\_task\] table.
+    This predefined stage uses the Update sequence task activity to update the sequence task record when the sales representative completes all the sequence steps in their sequence task. By default, the system updates the state of the sequence task record as **Complete** \(indicated by `State = 3`\) in the Customer Engagement Sequence Task \[sn\_crm\_sequence\_task\] table.
 
-    **Note:** Do not remove this stage or add more activities to this stage. Avoid making any other changes to the End Sequence activity.
+    **Note:** Don't remove this stage or add more activities to this stage. Avoid making any other changes to the End Sequence activity.
 
-15. Verify the sequence by selecting **Test**.
+16. Verify the sequence by selecting **Test**.
 
-16. Publish the sequence by selecting **Activate**.
+17. Publish the sequence by selecting **Activate**.
 
-17. View the sequence in the CRM Workspace by selecting the List icon \[Omitted image "list-outline-24.svg"\] Alt text: and navigating to **Sequences** &gt; **All Sequences**.
+18. View the sequence in the CRM Workspace by selecting the List icon \[Omitted image "list-outline-24.svg"\] Alt text: and navigating to **Sequences** &gt; **All Sequences**.
 
 
 ## What to do next
 
-[Assign runtime permissions while creating sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-runtime-permission-sequence-playbooks.md).
+For information about setting up access, see [Assign runtime permissions while creating sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-runtime-permission-sequence-playbooks.md).
 
 -   **[Define trigger conditions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/define-trigger-conditions.md)**  
 Define trigger conditions that start a sequence by configuring simple triggers, or combining multiple triggers for initiating workflows from multiple record-based events.
@@ -122,14 +126,14 @@ Dynamically update the sequence task records based on predefined configuration u
 -   **[Assign runtime permissions while creating sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-runtime-permission-sequence-playbooks.md)**  
 Use permission sets to control access to sequence records such as sequence tasks and steps.
 
-**Parent Topic:**[Using Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)
+**Parent Topic:**[Use Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)
 
 **Related topics**  
 
 
-[Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/process-automation-designer-lanes-activities.md)
+[Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/process-automation-designer-lanes-activities.md)
 
-[Triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/process-automation-designer-triggers.md)
+[Defining triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/process-automation-designer-triggers.md)
 
 [Table extension and classes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/table-extension-and-classes.md)
 

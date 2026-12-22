@@ -1,20 +1,24 @@
 ---
 title: Assign Response Tasks
-description: Assign Response tasks for a security issue.
+description: Assign Response Tasks for a security issue.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/security-incident-response/assign\_response\_tasks.html
 release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [List view in SIR Workspace, Explore, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Assign Response Tasks
 
-Assign Response tasks for a security issue.
+Assign Response Tasks for a security issue.
 
 ## Before you begin
 
@@ -24,21 +28,21 @@ Role required: sn\_si.basic
 
 1.  Navigate to **Workspaces** &gt; **Security Incident Response Workspace**.
 
-2.  Click the list \(\[Omitted image "listview-icon.png"\] Alt text: list icon\) icon.
+2.  Select the list \(\[Omitted image "listview-icon.png"\] Alt text: list icon\) icon.
 
-3.  Click **Lists**.
+3.  Select **Lists**.
 
     For example, go to **Response Tasks** &gt; **All Open**.
 
 4.  Select one or more response task\(s\).
 
-5.  Click **Assign**.
+5.  Select **Assign**.
 
 6.  Fill the details such as Assignment group, Assigned to, and add Work notes if required.
 
     The incident will then be assigned to the user.
 
-7.  Click **Save**.
+7.  Select **Save**.
 
     \[Omitted image "assign-response-task.png"\] Alt text: Response Task - Assign
 

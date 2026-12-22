@@ -1,6 +1,6 @@
 ---
 title: Dashboard component setup
-description: The Dashboard component provides an inline editor for users to create dashboards in runtime. This component replaces the Dashboard viewport component that was deprecated in the Tokyo release. Pages that previously used Dashboard viewport are automatically updated to use Dashboard.Disable and enable dashboard component runtime user abilities with these properties.Select event handlers to configure the actions \(events\) provided with the dashboard component.The Delegate URL params property enables UIB pages containing dashboard components to control how URL parameter updates are handled. Doing so enables custom navigation logic for embedded or workspace scenarios.Enable URL parameter delegation for dashboard components to implement custom navigation logic in UIB pages.
+description: The component provides an inline editor for users to create dashboards in runtime. This component replaces the Dashboard viewport component that was deprecated in the Tokyo release. Pages that previously used Dashboard viewport are automatically updated to use .Disable and enable dashboard component runtime user abilities with these properties.Select event handlers to configure the actions \(events\) provided with the dashboard component.The Delegate URL params property enables UIB pages containing dashboard components to control how URL parameter updates are handled. Doing so enables custom navigation logic for embedded or workspace scenarios.Enable URL parameter delegation for dashboard components to implement custom navigation logic in UIB pages.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/dashboard-component-uib-setup.html
 release: brazil
@@ -8,22 +8,28 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 12
-keywords: [dashboard, URL parameters, UIB, delegation, dashboard, URL parameters, UIB, configuration]
+reading_time_minutes: 11
+keywords: [dashboard component properties, runtime user abilities, component properties, dashboard component events, event handlers, event mappings, dashboard, URL parameters, UIB, delegation, dashboard, URL parameters, UIB, configuration]
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Dashboard component setup
 
-The Dashboard component provides an inline editor for users to create dashboards in runtime. This component replaces the Dashboard viewport component that was deprecated in the Tokyo release. Pages that previously used Dashboard viewport are automatically updated to use Dashboard.
+The  component provides an inline editor for users to create dashboards in runtime. This component replaces the Dashboard viewport component that was deprecated in the Tokyo release. Pages that previously used Dashboard viewport are automatically updated to use .
 
 ## Before you begin
 
 The Dashboard component is only available on pages you create using the Dashboards page template. You cannot add the component to a page.
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 The dashboard includes a Dashboard data broker preset. This data broker prefetches all the static JavaScript assets that are required by the visualizations that are rendered in the dashboard. This prefetch could speed the loading of visualizations that include many such assets.
 
@@ -35,11 +41,11 @@ Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for Dashboard that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-2.  Select the Dashboard component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component on the page.
     -   Select the label you created for your component in the content tree.
@@ -82,7 +88,7 @@ Disable the whole header \[hideHeader\]
 
 </td><td>
 
-Viewers do not see the dashboard header, only the content.
+Viewers don't see the dashboard header, only the content.
 
 </td></tr><tr><td>
 
@@ -98,7 +104,7 @@ Picker Encoded Query \[pickerEncodedQuery\]
 
 </td><td>
 
-Limits the dashboards that the dashboard picker lists to those that match an encoded query for the `par_dashboard` table. The query applies in addition to workspace visibility and the viewer's permissions. Leave empty to list all the dashboards that the viewer can access.For more information, see .
+Limits the dashboards that the dashboard picker lists to those that match an encoded query for the `par_dashboard` table. The query applies and workspace visibility and the viewer's permissions. Leave empty to list all the dashboards that the viewer can access.For more information, see .
 
 Default: empty
 
@@ -126,11 +132,11 @@ Disable dashboard creation \[hideCreateNewButton\]
 
 Hides the Create Dashboard option in the 3-dot menu of the Dashboard page. Users can still create dashboards from the Analytics Center or the dashboards library \(Dashboard Overview component\).When false:
 
- \[Omitted image "hide-create-dashboard-false.png"\] Alt text: 3-dot menu of dashboards when Disable dashboard creation is off.
+ \[Omitted image "image.hide-create-dashboard-false"\] Alt text: 3-dot menu of dashboards when Disable dashboard creation is off.
 
  When true:
 
- \[Omitted image "hide-create-dashboard-true.png"\] Alt text: 3-dot menu of dashboard page when Disable dashboard creation is on.
+ \[Omitted image "image.hide-create-dashboard-true"\] Alt text: 3-dot menu of dashboard page when Disable dashboard creation is on.
 
  Default: false
 
@@ -140,7 +146,7 @@ Use as embedded \[useAsEmbedded\]
 
 </td><td>
 
-Set to true when you, as a developer, want to use the dashboard component inside your page in isolation from the page's URL parameters. Meaning, you want full control over what the dashboard renders, regardless of URL parameters. The Copy URL and Copy URL with filter options are not available on such embedded dashboards.Default: false
+Set to true when you, as a developer, want to use the dashboard component inside your page in isolation from the page's URL parameters. Meaning, you want full control over what the dashboard renders, regardless of URL parameters. The Copy URL and Copy URL with filter options aren't available on such embedded dashboards.Default: false
 
 </td></tr><tr><td>
 
@@ -178,7 +184,7 @@ Global filters \[globalFilters\]
 
 </td><td>
 
-Filters for the visualizations within the dashboard. These filters apply to all relevant data visualizations. The format of the value passed to globalFilter is the stringified form of \{encodedQueries: 'encoded-queries-string', filters: 'PAR-Filter'\}. Both encodedQueries and filters are transformed into PAR filters internally and merged with existing filters in the dashboard.Either `encodedQueries`, `filters`, or both can be specified. In the following example, equivalent `encodedQueries` and `filters` values both filter visualizations that show records from the Incident \[incident\] table based on a State field value of 1 or 2:
+Filters for the visualizations within the dashboard. These filters apply to all relevant data visualizations. The format of the value passed to globalFilter is the stringified form of \{encodedQueries: 'encoded-queries-string', filters: 'PAR-Filter'\}. Both encodedQueries and filters are transformed into PAR filters internally and merged with existing filters in the dashboard.Either `encodedQueries`, `filters`, or both can be specified. In the following example, equivalent `encodedQueries` and `filters` values both filter visualizations that show records from the incident \[incident\] table based on a State field value of 1 or 2:
 
 ```
 JSON.stringify({

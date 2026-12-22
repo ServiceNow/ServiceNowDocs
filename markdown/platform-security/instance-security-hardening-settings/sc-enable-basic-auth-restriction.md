@@ -115,6 +115,8 @@ When set to `true` for the first time, the basic authentication restriction star
 
  Setting this property to `false` after enforcement has begun immediately restores unrestricted basic-auth access for every account including previously-restricted accounts. Set it back to `true` as soon as any investigation is complete.
 
+ When this property is `true`, only users with the snc\_basic\_auth\_api\_access role can access REST APIs with basic auth.
+
 </td></tr><tr><td>
 
 Dependencies and prerequisites

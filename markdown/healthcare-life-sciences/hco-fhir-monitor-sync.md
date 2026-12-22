@@ -9,6 +9,8 @@ last_updated: "2026-11-16"
 reading_time_minutes: 1
 keywords: [monitor, sync log, troubleshoot, correlation id]
 breadcrumb: [Run the initial load, EMR Provider Directory Sync, Healthcare Integrations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Monitor and troubleshoot FHIR sync runs

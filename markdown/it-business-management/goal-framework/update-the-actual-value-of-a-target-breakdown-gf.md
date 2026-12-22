@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Target breakdowns, Manage goals, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update the actual value of a target breakdown
@@ -30,15 +32,15 @@ Role required: sn\_gf.goal\_user
 
 1.  Open the target record of the goal using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d289887e79">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d298066e81">
 
 Option
 
-</th><th align="left" id="d289887e82">
+</th><th align="left" id="d298066e84">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d289887e88">
+</th></tr></thead><tbody><tr><td id="d298066e90">
 
 **From the Targets related list**
 
@@ -49,7 +51,7 @@ Steps
 3.  From the Quantitative Targets related list, open the required target record.
 
 
-</td></tr><tr><td id="d289887e118">
+</td></tr><tr><td id="d298066e120">
 
 **From the Targets module**
 

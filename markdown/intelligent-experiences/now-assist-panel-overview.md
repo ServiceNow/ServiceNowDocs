@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/now-ass
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 7
 keywords: [Now Assist panel, Gen AI, Generative AI, Next Experience, chat summarization, Incident summarization]
 breadcrumb: [ServiceNow Otto Experiences, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # ServiceNow Otto panel
@@ -18,7 +20,7 @@ With the ServiceNow Otto panel, you can get assistance from generative AI experi
 You must fulfill the following conditions to use the ServiceNow Otto panel:
 
 -   Next Experience must be enabled. For more information, see [Considerations for activating Next Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/next-experience-adoption-paths.md).
--   You must have the now\_assist\_panel\_user role.
+-   You must have the now\_assist\_panel\_user role. Note that removing the now\_assist\_panel\_user role from a user record doesn't always remove access to the ServiceNow Otto panel. If the user has another role that contains the now\_assist\_panel\_user role, they will still have access to the panel. See [KB0965712](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0965712) for more information about role management.
 -   Your role must be applied to at least one active ServiceNow Otto skill to use skills in the ServiceNow Otto panel.
 
 There are three versions of ServiceNow Otto panel chats: standard, enhanced, and premium. Select one of the versions to learn more:

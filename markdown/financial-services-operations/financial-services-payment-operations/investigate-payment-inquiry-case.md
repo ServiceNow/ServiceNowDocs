@@ -9,7 +9,9 @@ classification: financial-services-payment-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Managing payment inquiries, Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Managing payment inquiries, Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Investigate a payment inquiry case
@@ -36,7 +38,7 @@ Role required: sn\_bom\_payment.inquiry\_agent or sn\_bom\_payment.inquiry\_agen
     -   To work on a case that is not assigned to you yet, assign it to yourself by clicking **Assign to me**.
     The state of the case updates to Work in Progress.
 
-    For information on Payment inquiry form field descriptions, see [Field descriptions for a payment inquiry case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/payment-inquiry-case-form-fields.md).
+    For information on Payment inquiry form field descriptions, see [Field descriptions for a payment inquiry case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/payment-inquiry-case-form-fields.md).
 
 5.  Review the inquiry type in the **Inquiry type** field.
 

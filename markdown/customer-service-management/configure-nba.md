@@ -8,13 +8,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Recommended Actions
 
 Use Recommended Actions to display relevant actions to agents based on a context of a record or recommend a value for a field.
 
-## Action types in Recommended Actions
+## Use cases for action types in Recommended Actions
 
 <table id="table_bdn_g3y_zyb"><thead><tr><th>
 
@@ -93,9 +95,9 @@ An agent handling a complex billing dispute is recommended a playbook that walks
 
 Actions of the type **Field Recommendation** are auto-filled in the fields or appear as messages under the fields on a record form. Agents can follow the recommendations and select these field values.
 
-\[Omitted image "ra-field-recommendations-short-desc.png"\] Alt text: Case form showing highlighted field recommendations under the appropriate fields. For example, based on short description, service desk is the recommended field for assignment group.
+\[Omitted image "ra-field-recommendations-short-desc.png"\] Alt text: Incident form showing highlighted field recommendations under the appropriate fields. For example, based on short description, service desk is the recommended field for assignment group.
 
-For more information, see [Creating guidance and field recommendation in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-config-recommendations.md).
+For more information, see [Creating guidance in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-config-recommendations.md).
 
 ## Elements for configuring recommended actions
 
@@ -117,11 +119,11 @@ Configuring a recommended action is a multi-step process that involves:
 
     A recommendation is a way to suggest an action to an agent. You can create recommendations with action types of guidance, field recommendation, and playbook. For more information, see [Recommendations in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-recommendations.md).
 
--   **Resource generator**
+-   **Resource generators**
 
     Resource generators provide helpful information for guidance and field recommendations. The resource generators use decision table, flow, scripts, Predictive Intelligence framework, or AI search capabilities to generate resources. For example, a resource generator can provide a knowledge article link that can then be used as a recommended action for a case. For more information, see [Resource generators in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-resource-generators.md).
 
--   **Arbitration parameter**
+-   **Arbitration parameters**
 
     Arbitration parameters determine the frequency of issues or the priority order of the recommended actions so that agents get the guidance that they must help resolve customer issues.
 

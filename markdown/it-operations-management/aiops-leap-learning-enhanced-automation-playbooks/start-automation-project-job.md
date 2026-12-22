@@ -7,10 +7,12 @@ release: brazil
 product: AIOps LEAP \(Learning-Enhanced Automation Playbooks\)
 classification: aiops-leap-learning-enhanced-automation-playbooks
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 keywords: [automation project, analysis job, LEAP configuration]
 breadcrumb: [Manage automation projects, Use, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Start the analysis job
@@ -23,7 +25,9 @@ Role required: LEAP admin \(`sn_itom_leap.leap_admin`\)
 
 ## About this task
 
-After creating an Automation project, you must start the analysis job to activate the scheduled analysis and begin generating automation opportunities. The project configuration is locked once the job starts.
+After creating an Automation project, you must start the analysis job to activate the scheduled analysis and begin generating automation opportunities. The project configuration is locked after the job starts.
+
+**Note:** When you start analysis on an Automation Project other than the Default project, the Start analysis dialog box asks for your consent to clone and activate the required AI skills for that project. The **Start analysis** button is available only when you provide the consent. Start analysis and Restart don't run unless the LEAP Installer skill is active.
 
 ## Procedure
 

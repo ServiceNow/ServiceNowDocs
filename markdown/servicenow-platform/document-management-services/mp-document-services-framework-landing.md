@@ -32,7 +32,7 @@ Enable your team to collaborate in real time and add versions, store, copy, dele
 
 </td></tr><tr><td>
 
-[Use \[Omitted image "bus-integration-and-apis.svg"\] Alt text: Use Multi Provider Document Services Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/use-mp-document-services-framework.md)
+[Configure \[Omitted image "bus-integration-and-apis.svg"\] Alt text: Configure permissions for Multi Provider Documents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/document-management-services/configure-permissions-mp.md)
 
 </td><td>
 

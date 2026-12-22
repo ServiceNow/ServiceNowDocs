@@ -8,6 +8,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Setting up a user as a Unified Consumer, Configuring a user as a Unified Consumer, Configuring a Unified User, User management, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Creating and associating a Unified Consumer user to a consumer record
@@ -57,7 +63,7 @@ Associate a user with a consumer record in the Customer Service Management \(CSM
 
 ### Before you begin
 
-Role required: sn\_crm\_consumer\_data\_manager, sn\_crm\_consumer\_relationship\_data\_manager, sn\_crm\_household\_data\_manager or sn\_crm\_household\_relationship\_data\_manager or sn\_crm\_foundation\_data\_manager, sn\_crm\_foundation\_admin or admin
+Role required: sn\_crm\_consumer\_data\_manager, sn\_crm\_consumer\_relationship\_data\_manager, sn\_crm\_household\_data\_manager, sn\_crm\_household\_relationship\_data\_manager, sn\_crm\_foundation\_data\_manager, sn\_crm\_foundation\_admin, sn\_crm\_account\_relationship\_data\_manager, sn\_crm\_acct\_consumer\_relationship\_data\_manager, csm\_admin, or admin
 
 ### Procedure
 
@@ -69,7 +75,7 @@ Role required: sn\_crm\_consumer\_data\_manager, sn\_crm\_consumer\_relationship
 
 4.  On the Users form, select the user to associate with the consumer record.
 
-    **Note:** If the unified consumer is activated, you can select the user type from the interceptor form.
+    **Note:** If the unified consumer is activated, you can select the user type from the interceptor form. Only administrators can associate a user with a consumer, and each user can be associated with only one consumer.
 
 5.  Select **Save**.
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Review request policies, Configure, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Automate General Approval policy process
@@ -30,9 +32,13 @@ This procedure demonstrates how to approve or reject an account using the genera
 
 2.  Select **Subscription Account Creation General Approval**.
 
-3.  Customize the policy by selecting **Create copy**.
+3.  Select **Activate**
 
-4.  Under the **Policy builder** tab, in the **If** condition block, make a note of the source fields against the highlighted values.
+    The Subscription Account Creation General Approval policy is inactive by default.
+
+4.  Customize the policy by selecting **Create copy**.
+
+5.  Under the **Policy builder** tab, in the **If** condition block, make a note of the source fields against the highlighted values.
 
     \[Omitted image "pace\_general\_approval.png"\] Alt text: Customizing general approval policy
 
@@ -40,16 +46,16 @@ This procedure demonstrates how to approve or reject an account using the genera
 
     1.  Business Application = empty
     2.  Application Service = empty
-5.  Select **Mappings**.
+6.  Select **Mappings**.
 
-6.  Verify if the Document assigned is **Automation Activity: General auto approval for subscription account creation**.
+7.  Verify if the Document assigned is **Automation Activity: General auto approval for subscription account creation**.
 
     **Note:**
 
     -   If no document is linked, select **Add** and choose the **General auto approval for subscription account creation** document.
     -   Map only one policy according to automation.
     -   View or create documents in the `sn_itom_cam_automation_activity.list` table.
-7.  To remove auto-approval, go to the **Mappings** tab and delete the mapped document.
+8.  To remove auto-approval, go to the **Mappings** tab and delete the mapped document.
 
 
 ## What to do next

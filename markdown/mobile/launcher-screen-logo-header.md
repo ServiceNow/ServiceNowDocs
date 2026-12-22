@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-01"
 reading_time_minutes: 2
 breadcrumb: [Launcher screen headers, Create a launcher screen, Launcher screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure launcher screen header with logo

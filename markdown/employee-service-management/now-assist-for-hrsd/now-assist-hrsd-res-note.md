@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use generative AI skills, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Generate resolution notes using ServiceNow Otto for HRSD
@@ -24,7 +26,7 @@ Role required: sn\_hr\_core.case\_writer
 
 ## About this task
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 You can make a copy of this skill to configure it to meet your business needs. For more information, see [Make a copy of an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/make-a-copy-of-a-now-assist-skill.md).
 
@@ -38,15 +40,15 @@ You can make a copy of this skill to configure it to meet your business needs. F
 
 4.  Select one of the following in the **Add resolution notes** window.
 
-<table id="choicetable_tz3_gql_khc"><thead><tr><th align="left" id="d367509e129">
+<table id="choicetable_tz3_gql_khc"><thead><tr><th align="left" id="d374472e127">
 
 Option
 
-</th><th align="left" id="d367509e132">
+</th><th align="left" id="d374472e130">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d367509e138">
+</th></tr></thead><tbody><tr><td id="d374472e136">
 
 **Save notes**
 
@@ -54,7 +56,7 @@ Description
 
 Add resolution notes to the **Close notes** field.**Note:** Review the generated text and make sure it's accurate. You may edit the notes or delete them to provide your own.
 
-</td></tr><tr><td id="d367509e152">
+</td></tr><tr><td id="d374472e150">
 
 **Skip notes**
 

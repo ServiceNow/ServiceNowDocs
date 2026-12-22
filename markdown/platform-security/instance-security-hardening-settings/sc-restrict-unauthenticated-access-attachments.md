@@ -26,6 +26,8 @@ Use the **glide.image\_provider.security\_enabled** property restrict unauthenti
 
 Ensure that the property **glide.image\_provider.security\_enabled** is set to `true`. If the property does not exist on the System Properties \[sys\_properties\] table, the default value is `false`.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Using Stream Connect for Apache Kafka, Import and stream data, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Stream Connect Message Replication
@@ -22,9 +24,11 @@ Stream Connect Message Replication uses a MID Server or MID Server cluster to ru
 
 ## Enabling a MID Server to replicate data
 
-Stream Connect Message Replication uses a MID Server with a replicator extension to replicate data to and from your local Kafka. For instructions on how to configure the MID Server, see [Configuring MID Servers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_MIDServerConfiguration.md).
+Stream Connect Message Replication uses a MID Server with a replicator extension to replicate data to and from your local Kafka.
 
-The MID Server must be able to access Hermes endpoints through the firewall. Work with your network administrator to make sure that the following port ranges are open.
+A MID Server \(or Management, Instrumentation, and Discovery Server\) is a Java application that runs as a Windows service or UNIX daemon on a server in your local network. The MID Server enables communication and the movement of data between a ServiceNow instance and external applications, data sources, and services. For more information, see [MID Servers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-landing.md).
+
+To enable the MID Server to replicate data, it must be able to access Hermes endpoints through the firewall. Work with your network administrator to make sure that the following port ranges are open.
 
 -   Producer: 4000–4050
 -   Consumer1: 4100–4150

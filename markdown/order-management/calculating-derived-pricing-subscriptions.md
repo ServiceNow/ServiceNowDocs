@@ -9,6 +9,9 @@ last_updated: "2026-09-21"
 reading_time_minutes: 7
 keywords: [derived pricing, Percentage Price, Monthly Recurring Price, subscription pricing]
 breadcrumb: [Configuring derived pricing, Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+category: Configuration
 ---
 
 # Calculating derived pricing for subscription products

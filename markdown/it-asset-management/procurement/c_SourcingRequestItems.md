@@ -26,7 +26,7 @@ You can use the assets available in the requester’s local stockroom to fulfill
 
 ## Sourcing requested items from other stockrooms
 
-When the requested items aren’t in stock, you can create a purchase order to deliver the items from other source stockrooms to your local stockroom. You can request multiple items in a purchase order.
+When the requested items aren't in stock locally, you can create a purchase order to buy the items from a vendor for delivery to a destination stockroom. To move existing stock from another stockroom, create a transfer order instead.
 
 After creating a purchase order, you can create hardware assets and reserve it for the requester either before or after you receive the requested items. You can’t create or assign software licenses to the requester before you receive the software licenses.
 

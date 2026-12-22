@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Core
 classification: health-and-safety-core
 topic_type: reference
-last_updated: "2026-11-06"
+last_updated: "2026-11-29"
 reading_time_minutes: 10
 breadcrumb: [Reference, Health and Safety Core, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Health and Safety Core
@@ -935,7 +937,7 @@ Root cause analysis
 
 </td><td>
 
-References base Health and Safety task \[sn\_ohs\_im\_task\] so that it can be associated with any table that extends Health and Safety Task, for example, Health and Safety incident \[sn\_ohs\_im\_incident\].​ This table is the base table extended by all RCA types.
+Base table extended by all RCA types. It references Health and Safety task \[sn\_ohs\_im\_task\] so it can be associated with any table that extends Health and Safety Task, for example, Health and Safety incident \[sn\_ohs\_im\_incident\].​
 
 </td></tr><tr><td>
 

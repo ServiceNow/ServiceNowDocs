@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Plan roadmaps, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Personalize roadmap Timeline view
@@ -30,15 +32,15 @@ Any settings that you apply here are saved as preferences per roadmap. All users
 
 1.  Navigate to **Workspaces** &gt; **Strategic Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d334634e81">
+<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d344210e83">
 
 Roadmap type
 
-</th><th align="left" id="d334634e84">
+</th><th align="left" id="d344210e86">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d334634e90">
+</th></tr></thead><tbody><tr><td id="d344210e92">
 
 **Portfolio plan roadmap**
 
@@ -48,7 +50,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d334634e111">
+</td></tr><tr><td id="d344210e113">
 
 **Free-form roadmap**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configure, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Define a job in the job register
@@ -41,15 +43,15 @@ Consequently, these predefined jobs simplify the process of submitting JSAs and 
 
 4.  Create a job.
 
-<table id="choicetable_l1q_grs_dcc"><thead><tr><th align="left" id="d775736e117">
+<table id="choicetable_l1q_grs_dcc"><thead><tr><th align="left" id="d793609e119">
 
 Option
 
-</th><th align="left" id="d775736e120">
+</th><th align="left" id="d793609e122">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d775736e126">
+</th></tr></thead><tbody><tr><td id="d793609e128">
 
 **Using the New button**
 
@@ -59,7 +61,7 @@ To define a job from scratch, select **New** in the list.-   If the job has mult
 -   If the job is one step and you want to outline hazards and controls on the job level, select **Single step**.
 
 
-</td></tr><tr><td id="d775736e152">
+</td></tr><tr><td id="d793609e154">
 
 **Copying an existing job**
 
@@ -99,15 +101,15 @@ Use details from an existing job to create a new one in the job register. Copyin
 
 8.  Associate hazards and controls with the job.
 
-<table id="choicetable_k4d_sw3_dcc"><thead><tr><th align="left" id="d775736e332">
+<table id="choicetable_k4d_sw3_dcc"><thead><tr><th align="left" id="d793609e334">
 
 Job type
 
-</th><th align="left" id="d775736e335">
+</th><th align="left" id="d793609e337">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d775736e341">
+</th></tr></thead><tbody><tr><td id="d793609e343">
 
 **For multi-step job**
 
@@ -118,7 +120,7 @@ Add hazards and controls for each step.1.  Navigate to **Job steps** tab.
 3.  In the **Hazards and controls** tab, select **New**.
 
 
-</td></tr><tr><td id="d775736e370">
+</td></tr><tr><td id="d793609e372">
 
 **For single-step job**
 

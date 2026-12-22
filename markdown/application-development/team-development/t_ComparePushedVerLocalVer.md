@@ -7,9 +7,9 @@ release: brazil
 product: Team Development
 classification: team-development
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
-breadcrumb: [Explore, Team Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Classic app development, Building applications]
 ---
 
 # Compare a pushed version to a local version
@@ -26,11 +26,11 @@ Role required: none
 
 2.  Navigate to **Team Development** &gt; **Code Review Requests**.
 
-3.  Select a change in the Awaiting Code Review stage.
+3.  Select a change in the **Awaiting Code Review** stage.
 
 4.  Review the changes in the Push or Pull Versions related list.
 
-5.  Right-click a row in the list and click **Compare to Current**.
+5.  Press and hold \(or right-click\) a row in the list and select **Compare to Current**.
 
     A comparison of the differences between the pushed and local versions appears.
 

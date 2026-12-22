@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create and manage enterprise asset inventory, Managing enterprise asset inventory and contracts, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request a loaner asset in Enterprise Asset Workspace
@@ -18,7 +20,7 @@ Request a temporary or loaner asset or a consumable and use it for a specified p
 
 ## Before you begin
 
-Role required: sys\_admin
+Role required: none
 
 ## About this task
 
@@ -32,20 +34,16 @@ While requesting a loaner asset, ensure that the start date is within three mont
 
 2.  Select the **Enterprise Asset Lifecycle** catalog.
 
-    The sys \_admin role needs to add the Enterprise Asset Lifecycle catalog. For more details, see Service Catalog documentation.
-
 3.  Select **Enterprise Asset Loaner Request**.
-
-    The Enterprise Asset Loaner Request page opens.
 
 4.  On the form, fill in the fields.
 
     |Field|Description|
     |-----|-----------|
-    |Requested for|Person for who you are requesting the asset. You can make a request for yourself, for another employee of your organization, or for a third-party vendor.|
-    |Requested for user|User for who you requested the asset. This field appears only when **For company user** is selected in the **Requested for** field.|
+    |Requested for|Person that you're requesting the asset for. You can make a request for yourself, for another employee of your organization, or for a third-party vendor.|
+    |Requested for user|User who you requested the asset for. This field appears only when **For company user** is selected in the **Requested for** field.|
     |Location|Location where the requested asset needs to be provided.|
-    |Model|Model of the asset that you are requesting.|
+    |Model|Model of the asset that you're requesting.|
     |Start date|Date when you want to start using the asset.|
     |Return date|Date when you want to return the asset.|
     |Justification|Reason why you need the asset.|

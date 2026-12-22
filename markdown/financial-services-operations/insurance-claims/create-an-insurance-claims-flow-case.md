@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Insurance claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use the insurance claims workflow, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Initiate an Insurance claims case
@@ -46,15 +48,15 @@ This procedure references service definitions and products that are used in the 
 
 10. In the Add claim participant form, enter the details of the participant, and then select **Save**.
 
-<table id="choicetable_x5k_v1y_tcc"><thead><tr><th align="left" id="d39956e179">
+<table id="choicetable_x5k_v1y_tcc"><thead><tr><th align="left" id="d41472e181">
 
 Reporter status
 
-</th><th align="left" id="d39956e182">
+</th><th align="left" id="d41472e184">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d39956e188">
+</th></tr></thead><tbody><tr><td id="d41472e190">
 
 **Is a policy participant**
 
@@ -66,7 +68,7 @@ Steps
 -   Enter how the participant is related to the insured in the **Relationship to insured** field.
 
 
-</td></tr><tr><td id="d39956e227">
+</td></tr><tr><td id="d41472e229">
 
 **Is not a policy participant**
 

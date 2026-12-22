@@ -1,20 +1,23 @@
 ---
 title: Revert app changes with Build Agent
-description: Restore your development to a previous state when you want to undo recent changes. Use checkpoints created during Build Agent conversations to revert both code and chat history.
+description: Restore your development to a previous state when you want to undo recent changes. Use checkpoints created during Build Agent chats to revert both code and chat history.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/revert-app-changes-using-build-agent.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-02"
 reading_time_minutes: 1
 keywords: [revert app changes, build agent checkpoint, restore checkpoint, undo changes build agent, chat history revert, build agent ServiceNow Studio, app development rollback, checkpoint restore, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 audience: administrator
 breadcrumb: [Use, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+category: App development
 ---
 
 # Revert app changes with Build Agent
 
-Restore your development to a previous state when you want to undo recent changes. Use checkpoints created during Build Agent conversations to revert both code and chat history.
+Restore your development to a previous state when you want to undo recent changes. Use checkpoints created during Build Agent chats to revert both code and chat history.
 
 ## Before you begin
 
@@ -26,7 +29,7 @@ Role required: admin
 
     You can also open Build Agent in the ServiceNow IDE if you prefer a more code-centric experience.
 
-2.  Select the Conversations icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel to open Build Agent.
+2.  Select the Chats icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel to open Build Agent.
 
 3.  Select the chat that contains checkpoints you can revert to.
 

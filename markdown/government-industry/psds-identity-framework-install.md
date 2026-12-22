@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-01"
 reading_time_minutes: 1
 breadcrumb: [Identity Provider Integration, Integrate, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Identity Provider Integration

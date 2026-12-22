@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Managing data interfaces, Data Products, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Edit a data interface
@@ -18,7 +20,7 @@ Update a published data interface in place when source data or consumer requirem
 
 The data interface must be in the Published state.
 
-Role required: data\_product\_admin, delegated\_developer, df\_data\_steward, and delegatedadmin \(scope admin\)
+Role required: data\_interface\_author, delegated\_developer, and delegatedadmin \(scope admin\)
 
 ## Procedure
 

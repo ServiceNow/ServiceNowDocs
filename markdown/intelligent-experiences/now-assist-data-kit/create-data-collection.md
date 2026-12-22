@@ -19,7 +19,7 @@ Combine one or more datasets into a data collection, choosing the columns and re
 
 ## Before you begin
 
-At least one dataset must exist. To learn more, see .
+At least one dataset must exist. For details, see [Add a dataset from an instance table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/add-dataset-instance-table.md) or [Add a dataset from a file](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/add-dataset-file.md).
 
 Role required: sn\_data\_kit.admin
 

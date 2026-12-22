@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Audit your hardware assets by using Asset Attestation, Attestation and conformance, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Complete the remediation task for asset attestation in the Hardware Asset Workspace
@@ -24,15 +26,15 @@ Role required: asset or inventory\_admin
 
 1.  View the list of asset attestations.
 
-<table id="choicetable_z4q_vfz_rfc"><thead><tr><th align="left" id="d337608e58">
+<table id="choicetable_z4q_vfz_rfc"><thead><tr><th align="left" id="d345430e60">
 
 UI option
 
-</th><th align="left" id="d337608e61">
+</th><th align="left" id="d345430e63">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d337608e67">
+</th></tr></thead><tbody><tr><td id="d345430e69">
 
 **Inventory view**
 
@@ -42,7 +44,7 @@ Action
 2.  Select the **Asset attestations** tab.
 
 
-</td></tr><tr><td id="d337608e100">
+</td></tr><tr><td id="d345430e102">
 
 **Asset operations view**
 

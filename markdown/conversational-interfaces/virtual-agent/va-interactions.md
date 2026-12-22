@@ -7,10 +7,13 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 11
 keywords: [Virtual Agent, interaction, records, interactions, table]
 breadcrumb: [Virtual Agent technical reference, Reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Virtual Agent interaction records
@@ -145,6 +148,9 @@ State
 Conversation states: -   In Progress: Conversation between requester and virtual agent is in progress.
 -   Closed Complete: Virtual agent ends the conversation.
 -   Closed Abandoned: Requester ends the conversation before completing the conversation with the virtual agent.
+
+**Note:** An agent can't set the interaction state to Closed Abandoned. To end a conversation, the agent closes the interaction. The system sets the Closed Abandoned state when the conversation is abandoned, as described in [Reasons for Closed Complete and Closed Abandoned states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/va-interactions.md).
+
 
  **Note:** There are different State Reasons for the Closed Complete and Closed Abandoned states, depending on whether you're using Virtual Agent only, Virtual Agent with Live Agent, or Live Agent only. For details on the State Reasons, see [Reasons for Closed Complete and Closed Abandoned states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/va-interactions.md).
 

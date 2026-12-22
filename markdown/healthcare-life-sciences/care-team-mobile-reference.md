@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-10-20"
 reading_time_minutes: 1
 breadcrumb: [Care Team Mobile, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Care Team Mobile reference

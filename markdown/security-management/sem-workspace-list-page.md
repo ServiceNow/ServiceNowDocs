@@ -8,6 +8,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 11
 breadcrumb: [Security Exposure Management Workspace, Explore, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security Exposure Management Workspace List view
@@ -331,7 +335,7 @@ Contains the following lists:-   **Active**: List of active Penetration Test Ass
 -   **Assigned to me**: List of Penetration Test Assessment Requests raised by you.
 -   **Assigned to my group**: List of Penetration Test Assessment Requests raised by the users in your assignment groups.
 
-For information on how to create a penetration test assessment request, see [Create a penetration testing assessment request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/application-vulnerability-response/create-new-pen-test-assesment-req.md).
+For information on how to create a penetration test assessment request, see [Create a new penetration testing assessment request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/application-vulnerability-response/create-new-pen-test-assesment-req.md).
 
 </td><td>
 

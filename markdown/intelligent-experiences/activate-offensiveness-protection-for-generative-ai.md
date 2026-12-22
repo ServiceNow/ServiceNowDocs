@@ -9,6 +9,8 @@ last_updated: "2026-11-16"
 reading_time_minutes: 2
 keywords: [Generative AI, Gen AI, Now Assist, Admin, Guardian, offensiveness protection]
 breadcrumb: [AI Guardian, AI Admin Hub Settings, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Activate offensiveness protection for generative AI

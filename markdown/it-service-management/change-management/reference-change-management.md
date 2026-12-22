@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Reference section for Change Management
@@ -25,9 +27,9 @@ After you create a change request, you can assess and analyze the risk and impac
 -   **[Success Probability definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/success-probability-definition.md)**  
 Success Probability definition is a configuration that defines the probability and the matching conditions of a change request.
 -   **[Calculated Risk Score](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/risk-lookup.md)**  
-Risk lookup table is to get the risk value corresponding to the success probability value and impact value.
+The risk lookup table maps each combination of success probability value and impact to a risk value for the change request.
 -   **[Change management integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/change-mgmt-integrations.md)**  
-You can integrate Change Management with other ServiceNow applications such as Discovery, Software Asset Management, and Hardware Asset Management.
+You can integrate Change Management with other ServiceNow applications such as Discovery, Software Asset Management, Hardware Asset Management, and Vulnerability Response.
 -   **[Domain separation and Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/domain-separation-change-mgt.md)**  
 Change Management supports domain separation. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
 -   **[Tutorial: add a new change management state](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/t_AddNewStateTutorial.md)**  

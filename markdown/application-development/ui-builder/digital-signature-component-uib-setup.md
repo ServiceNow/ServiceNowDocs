@@ -1,6 +1,6 @@
 ---
 title: Digital Signature component setup
-description: The Digital Signature component requires users to sign documents digitally to agree to terms in the document.Provide the terms and conditions that the user agrees to with their signature. Configure the Digital Signature properties and reusability preference.Select event handlers to configure the actions \(events\) provided with the Digital Signature component.
+description: The component requires users to sign documents digitally to agree to terms in the document.Provide the terms and conditions that the user agrees to with their signature. Configure the properties and reusability preference.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/digital-signature-component-uib-setup.html
 release: brazil
@@ -8,36 +8,38 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 4
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Digital Signature component setup
 
-The Digital Signature component requires users to sign documents digitally to agree to terms in the document.
+The  component requires users to sign documents digitally to agree to terms in the document.
 
 ## Before you begin
 
-Verify that your instance has the Digital Signature API \(com.glide.digital\_signature\_api\) plugin. This plugin is active by default. This plugin includes a data resource that page authors can call to process the signature event and either generate a new document or only save the signature.
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
+Verify that your instance has the  API \(com.glide.digital\_signature\_api\) plugin. This plugin is active by default. This plugin includes a data resource that page authors can call to process the signature event and either generate a new document or only save the signature.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Digital Signature that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "digital-signature-label.png"\] Alt text: Digital signature component in tree.
+    \[Omitted image "image.digital-signature-label"\] Alt text: Digital signature component in tree.
 
-2.  Select the Digital Signature component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Digital Signature label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -45,12 +47,7 @@ Role required: admin or ui\_builder\_admin
 
 ## Digital signature component properties
 
-Provide the terms and conditions that the user agrees to with their signature. Configure the Digital Signature properties and reusability preference.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Provide the terms and conditions that the user agrees to with their signature. Configure the  properties and reusability preference.
 
 <table id="table_mdl_zpd_xrb"><thead><tr><th>
 
@@ -143,15 +140,13 @@ When true, hides the submit button.Default: False
 </td></tr></tbody>
 </table>## Digital signature component events
 
-Select event handlers to configure the actions \(events\) provided with the Digital Signature component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Digital Signature component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Digital Signature actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 
@@ -205,9 +200,9 @@ User finishes updating their digital signature.Payload:
 </td></tr></tbody>
 </table>### HR Agent Workspace digital signature
 
-If you are using Case and Knowledge Management, you likely have the HR Agent Workspace. This Workspace Experience includes a Digital Signature component. For information about how this component is used in runtime, see E-signature in HR Service Delivery Agent Workspace. In this example, you see the component's event handlers.
+If you are using Case and Knowledge Management, you likely have the HR Agent Workspace. This Workspace Experience includes a  component. For information about how this component is used in runtime, see E-signature in HR Service Delivery Agent Workspace. In this example, you see the component's event handlers.
 
-The Digital Signature component and data resource don't dictate where the data for the document comes from, or even if there is a document. Therefore, the creators of the workspace added a data resource on the digital signature page's parent page. The data resource fetches details of the document to be signed and passes them down in a **documentDetail** property. You need to create an equivalent solution for your own data.
+The  component and data resource don't dictate where the data for the document comes from, or even if there is a document. Therefore, the creators of the workspace added a data resource on the digital signature page's parent page. The data resource fetches details of the document to be signed and passes them down in a **documentDetail** property. You need to create an equivalent solution for your own data.
 
 The **documentDetail** property is added to the page configuration. The page also has the required `table` and `sysId` parameters. You can see this property and these parameters in the client script that serves as the **Submit** button clicked event handler:
 

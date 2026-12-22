@@ -1,17 +1,17 @@
 ---
-title: Explore AI Agent Studio
+title: AI Agent Studio overview
 description: Create, manage, and test AI agents and agentic workflows in one centralized space to build self-executing solutions that help you achieve your business goals.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-agent-studio-new.html
 release: brazil
 topic_type: concept
-last_updated: "2026-10-05"
-reading_time_minutes: 4
-keywords: [Agentic AI, AI agents, Agentic workflows]
-breadcrumb: [AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
+last_updated: "2026-12-08"
+reading_time_minutes: 5
+keywords: [agentic AI, AI agents, Agentic workflows]
+breadcrumb: [Explore, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
-# Explore AI Agent Studio
+# AI Agent Studio overview
 
 Create, manage, and test AI agents and agentic workflows in one centralized space to build self-executing solutions that help you achieve your business goals.
 
@@ -31,7 +31,7 @@ Cost and time saving estimates are derived from the number of records analyzed f
 
 If you select **View all automation opportunities**, you can sort the list by column and filter it by estimated cost saving and estimated time saving.
 
-Selecting an opportunity displays a preview that summarizes the AI agent, including a count of possible tools. This count is the number of tools the opportunity is expected to require, not the number that already exist on your instance. The preview also lists resolution steps for the task being automated. These are evidence that the task can be automated. They are not an implementation plan, and they are not the full AI agent instructions. You can edit the instructions during the build process.
+Selecting an opportunity displays a preview that summarizes the AI agent, including a count of possible tools. This count is the number of tools the opportunity is expected to require, not the number that already exist on your instance. The preview also lists resolution steps for the task being automated. These are evidence that the task can be automated. They aren't an implementation plan, and they aren't the full AI agent instructions. You can edit the instructions during the build process.
 
 Building from an opportunity opens the guided setup with the opportunity context applied.
 
@@ -47,13 +47,13 @@ The tabs are scoped by type: **AI agents** lists individual agents, **Agentic wo
 
 When you select an AI agent or agentic workflow from the Agentic solutions list, the node map view opens. In the node map, you can see the structure of your agentic AI asset. For agentic workflows, the node map displays all the AI agents that make up the workflow. For AI agents, the node map displays all the tools configured for that agent.
 
-From the node map, you can select the edit icon on any node to configure that agentic workflow, AI agent, or tool individually. You can also edit the name and description of your agentic AI asset by selecting the more options icon. You can also use the more options icon to add AI agents to agentic workflows and tools to AI agents to extend their capabilities.
+From the node map, you can select **View** on any node to configure that agentic workflow, AI agent, or tool individually. You can also edit the name and description of your agentic AI asset by selecting the more options icon. You can also use the more options icon to add AI agents to agentic workflows and tools to AI agents to extend their capabilities.
 
 \[Omitted image "ai-agent-studio-new-node-map.png"\] Alt text: AI Agent Studio node map view showing Major Incident Detection Agent with three tools connected as child nodes.
 
 ## Activity tracking
 
-From the Activity section in AI Agent Studio, you can view execution logs for both AI agents and agentic workflows. On the activity page, you can track trends in how your agentic AI assets perform. You can filter executions and automated evaluations by various fields to analyze performance patterns. For comprehensive insights into AI agent and agentic workflow usage and performance, access the AI Agent Analytics dashboard.
+From the Activity section in AI Agent Studio, you can view execution logs for both AI agents and agentic workflows. On the activity page, you can track trends in how your agentic AI assets perform. You can filter executions and automated evaluations by various fields to analyze performance patterns. For comprehensive insights into AI agent and agentic workflow usage and performance, access the [AI Agent Analytics dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-agent-dashboard.md).
 
 Runs that are still in progress, including queued test runs, appear here with their current status. Use this section to check which runs are still in progress.
 
@@ -61,14 +61,14 @@ Runs that are still in progress, including queued test runs, appear here with th
 
 You can manually test individual AI agents and agentic workflows from their guided setup, or use automated evaluations to assess performance across multiple executions. Manual tests are suited to verifying that an AI agent or agentic workflow behaves as expected on a single test record. Automated evaluations are better at identifying underlying patterns and trends that might not be visible in individual executions.
 
-An automated evaluation runs the asset against test scenarios you select and returns a result for each scenario plus an aggregate view across the run. Decide what you are measuring, and what score you would accept, before configuring one.
+An automated evaluation runs the asset against test scenarios you select and returns a result for each scenario plus an aggregate view across the run. Decide what you're measuring, and what score you would accept, before configuring one.
 
 ## AI Agent Studio settings
 
 From the Settings section in AI Agent Studio, you can configure AI Guardian and manage AI agent capabilities. The following settings are available:
 
--   Offensiveness detection and Prompt injection protection
--   [Long-term memory for AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/long-term-memory-aia.md)
+-   [Offensiveness detection and Prompt injection protection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aia-guardian-new.md)
+-   [Long-term memory for AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/long-term-memory-aia-new.md)
 -   User facts and preferences for knowledge retention
 -   External AI agent settings for discoverability and communication
 -   Model provider configuration for large language model \(LLM\) selection

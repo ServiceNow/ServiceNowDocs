@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Instance Clone, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configuring Instance Clone
@@ -32,8 +34,8 @@ Register your instance for cloning and create a custom clone profile.
 
     Exclude a table to create an empty but usable table on the target instance.
 
-5.  [Create cleanup scripts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/create-cleanup-script-latest.md).
+    [Create cleanup scripts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/create-cleanup-script-latest.md)
 
-    Use cleanup scripts to automate post-clone steps or to modify data after your clone.
+5.  Use cleanup scripts to automate post-clone steps or to modify data after your clone.
 
 

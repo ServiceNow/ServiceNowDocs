@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Service Graph Connector for Microsoft Defender for IoT \(Azure\), Integrate, Operational Technology Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Attribute mapping and classification for Service Graph Connector for Microsoft Defender for IoT \(Azure\)
@@ -162,7 +164,7 @@ name, mac\_address
 
 </td><td>
 
-MAC address of the sensor.
+MAC address of the sensor. The sensor MAC is imported without a certainty check.
 
 </td></tr><tr><td>
 
@@ -282,11 +284,11 @@ String format: /subscriptions/subscription-id&gt;/providers/&lt;providers-id&gt;
 </td><td>
 
 -   snk in sys\_object\_source
--   discovery\_source\_id in cmdb\_ot\_entity
+-   ot\_correlation\_id in cmdb\_ot\_entity
 
 </td><td>
 
-Unique ID for the device.
+Unique ID for the device. The OT Asset \[cmdb\_ot\_entity\] record is created only when the network type of the sensor site of the device is OT.
 
 </td></tr><tr><td>
 
@@ -744,11 +746,11 @@ cmdb\_ci\_network\_adapter
 
 </td><td>
 
-name, mac
+name, mac\_address
 
 </td><td>
 
-MAC Address
+MAC address. A network adapter record is created only when the MAC address certainty in Microsoft Azure is Certain. MAC addresses with any other certainty value are ignored.
 
 </td></tr><tr><td>
 
@@ -911,7 +913,20 @@ vendor
 Hardware vendor of the slot.
 
 </td></tr></tbody>
-</table><table id="table_gth_v4f_d1c"><thead><tr><th>
+</table>## Device import and classification
+
+The `device_sub_types`, `device_tags`, and `custom_query` filter properties are empty by default, so no device filters are applied.
+
+**Note:** By default, the `get_all_devices` property is set to false, so only devices seen since the last complete import run are imported. To import all devices, set `get_all_devices` to true.
+
+Each device is processed in two separate steps:
+
+-   A CMDB class is assigned to the device based on the device subtype, as mapped in the sn\_msftd4iotazsgc\_azure\_sgc\_class\_mapping table. Where the mapping allows it, the class is based on the device operating system instead. If the subtype has no mapping, the class is assigned through keyword matching. If no keyword matches, the device is assigned the Operational Technology \(OT\) \[cmdb\_ci\_ot\] base class.
+-   An OT Device \[cmdb\_ot\_entity\] record is created for the device only when the network type of the sensor site of the device is OT.
+
+All devices that pass the import filters are imported, including devices classified as computers or servers. A CI is created for these devices, but no OT Asset record.
+
+<table id="table_gth_v4f_d1c"><thead><tr><th>
 
 Microsoft Azure device sub type name
 
@@ -930,10 +945,6 @@ NOW class
 </th><th>
 
 NOW table
-
-</th><th>
-
-NOW OT type
 
 </th></tr></thead><tbody><tr><td>
 
@@ -955,10 +966,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Alarm System
@@ -978,10 +985,6 @@ OT Control System
 </td><td>
 
 cmdb\_ci\_ot\_control
-
-</td><td>
-
-OT Control System
 
 </td></tr><tr><td>
 
@@ -1003,10 +1006,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Backup Server
@@ -1026,10 +1025,6 @@ Server
 </td><td>
 
 cmdb\_ci\_server
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1051,10 +1046,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 DB Server
@@ -1074,10 +1065,6 @@ Server
 </td><td>
 
 cmdb\_ci\_server
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1099,10 +1086,6 @@ DCS
 
 cmdb\_ci\_ot\_dcs
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Domain Controller
@@ -1122,10 +1105,6 @@ Server
 </td><td>
 
 cmdb\_ci\_server
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1147,10 +1126,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 DVR
@@ -1170,10 +1145,6 @@ IoT device
 </td><td>
 
 cmdb\_ci\_iot
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1195,10 +1166,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Engineering Station
@@ -1218,10 +1185,6 @@ EWS
 </td><td>
 
 cmdb\_ci\_ot\_ews
-
-</td><td>
-
-EWS
 
 </td></tr><tr><td>
 
@@ -1243,10 +1206,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Fire Detector
@@ -1266,10 +1225,6 @@ IoT device
 </td><td>
 
 cmdb\_ci\_iot
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1291,10 +1246,6 @@ IP Firewall
 
 cmdb\_ci\_ip\_firewall
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Game console
@@ -1314,10 +1265,6 @@ Game Console
 </td><td>
 
 cmdb\_ci\_game\_console
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1339,10 +1286,6 @@ Historian
 
 cmdb\_ci\_ot\_historian
 
-</td><td>
-
-Historian
-
 </td></tr><tr><td>
 
 HMI
@@ -1362,10 +1305,6 @@ HMI
 </td><td>
 
 cmdb\_ci\_ot\_hmi
-
-</td><td>
-
-HMI
 
 </td></tr><tr><td>
 
@@ -1387,10 +1326,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 HVAC
@@ -1410,10 +1345,6 @@ HVAC Equipment
 </td><td>
 
 cmdb\_ci\_hvac
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1435,10 +1366,6 @@ Network Adapter
 
 \(Empty\)
 
-</td><td>
-
-NA
-
 </td></tr><tr><td>
 
 IED
@@ -1458,10 +1385,6 @@ IED
 </td><td>
 
 cmdb\_ci\_ot\_ied
-
-</td><td>
-
-ied
 
 </td></tr><tr><td>
 
@@ -1483,10 +1406,6 @@ OT Field Device
 
 cmdb\_ci\_ot\_field\_device
 
-</td><td>
-
-OT Field Device
-
 </td></tr><tr><td>
 
 Industrial Robot
@@ -1506,10 +1425,6 @@ Industrial Robot
 </td><td>
 
 cmdb\_ci\_ot\_industrial\_robot
-
-</td><td>
-
-Industrial Robot
 
 </td></tr><tr><td>
 
@@ -1531,10 +1446,6 @@ OT Field Device
 
 cmdb\_ci\_ot\_field\_device
 
-</td><td>
-
-OT Field Device
-
 </td></tr><tr><td>
 
 Intercom
@@ -1554,10 +1465,6 @@ IoT device
 </td><td>
 
 cmdb\_ci\_iot
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1579,10 +1486,6 @@ IP Camera
 
 cmdb\_ci\_ip\_camera
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 IP Telephone
@@ -1602,10 +1505,6 @@ IP phone
 </td><td>
 
 cmdb\_ci\_ip\_phone
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1627,10 +1526,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Meter
@@ -1650,10 +1545,6 @@ Industrial Sensor
 </td><td>
 
 cmdb\_ci\_ot\_industrial\_sensor
-
-</td><td>
-
-Industrial Sensor
 
 </td></tr><tr><td>
 
@@ -1675,10 +1566,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Multicast/Broadcast
@@ -1698,10 +1585,6 @@ Netgear
 </td><td>
 
 cmdb\_ci\_netgear
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1723,10 +1606,6 @@ Server
 
 cmdb\_ci\_server
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 People Counter System
@@ -1746,10 +1625,6 @@ IoT device
 </td><td>
 
 cmdb\_ci\_iot
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1771,10 +1646,6 @@ Physical Location
 
 \(Empty\)
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 PLC
@@ -1794,10 +1665,6 @@ PLC
 </td><td>
 
 cmdb\_ci\_ot\_plc
-
-</td><td>
-
-PLC
 
 </td></tr><tr><td>
 
@@ -1819,10 +1686,6 @@ Industrial Actuator
 
 cmdb\_ci\_ot\_industrial\_actuator
 
-</td><td>
-
-Industrial Actuator
-
 </td></tr><tr><td>
 
 Printer
@@ -1842,10 +1705,6 @@ Printer
 </td><td>
 
 cmdb\_ci\_printer
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1867,10 +1726,6 @@ Netgear
 
 cmdb\_ci\_netgear
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Punch Clock
@@ -1890,10 +1745,6 @@ IoT device
 </td><td>
 
 cmdb\_ci\_iot
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1915,10 +1766,6 @@ OT Control System
 
 cmdb\_ci\_ot\_control
 
-</td><td>
-
-OT Control System
-
 </td></tr><tr><td>
 
 Router
@@ -1938,10 +1785,6 @@ IP Router
 </td><td>
 
 cmdb\_ci\_ip\_router
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -1963,10 +1806,6 @@ RTU
 
 cmdb\_ci\_ot\_rtu
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Server
@@ -1986,10 +1825,6 @@ Server
 </td><td>
 
 cmdb\_ci\_server
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -2011,10 +1846,6 @@ Industrial Actuator
 
 cmdb\_ci\_ot\_industrial\_actuator
 
-</td><td>
-
-Industrial Actuator
-
 </td></tr><tr><td>
 
 Slot
@@ -2034,10 +1865,6 @@ OT Control Module
 </td><td>
 
 cmdb\_ci\_ot\_control\_module
-
-</td><td>
-
-OT Control Module
 
 </td></tr><tr><td>
 
@@ -2059,10 +1886,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Smart Phone
@@ -2082,10 +1905,6 @@ Handheld Computing Device
 </td><td>
 
 cmdb\_ci\_handheld\_computing
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -2107,10 +1926,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Smart TV
@@ -2130,10 +1945,6 @@ Smart Television
 </td><td>
 
 cmdb\_ci\_stv
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -2155,10 +1966,6 @@ Server
 
 cmdb\_ci\_server
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Switch
@@ -2178,10 +1985,6 @@ IP Switch
 </td><td>
 
 cmdb\_ci\_ip\_switch
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -2203,10 +2006,6 @@ Handheld Computing Device
 
 cmdb\_ci\_handheld\_computing
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Terminal Station
@@ -2226,10 +2025,6 @@ Computer
 </td><td>
 
 cmdb\_ci\_computer
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -2251,10 +2046,6 @@ IoT device
 
 cmdb\_ci\_iot
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Turnstile
@@ -2274,10 +2065,6 @@ IoT device
 </td><td>
 
 cmdb\_ci\_iot
-
-</td><td>
-
- 
 
 </td></tr><tr><td>
 
@@ -2299,10 +2086,6 @@ UPS
 
 cmdb\_ci\_ups
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Variable Frequency Drive
@@ -2322,10 +2105,6 @@ Industrial Drive
 </td><td>
 
 cmdb\_ci\_ot\_industrial\_drive
-
-</td><td>
-
-Industrial Drive
 
 </td></tr><tr><td>
 
@@ -2347,10 +2126,6 @@ Netgear
 
 cmdb\_ci\_netgear
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Wifi Pineapple
@@ -2371,10 +2146,6 @@ Netgear
 
 cmdb\_ci\_netgear
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Wireless Access Point
@@ -2394,10 +2165,6 @@ Wireless Access Point
 </td><td>
 
 cmdb\_ci\_wap\_network
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -2419,10 +2186,6 @@ Wireless Access Point
 
 cmdb\_ci\_wap\_network
 
-</td><td>
-
-NULL
-
 </td></tr><tr><td>
 
 Workstation
@@ -2442,10 +2205,6 @@ Computer
 </td><td>
 
 cmdb\_ci\_computer
-
-</td><td>
-
-NULL
 
 </td></tr><tr><td>
 
@@ -2467,10 +2226,6 @@ Operational Technology \(OT\)
 
 cmdb\_ci\_ot
 
-</td><td>
-
-Operational Technology \(OT\)
-
 </td></tr><tr><td>
 
 Unclassified
@@ -2491,10 +2246,6 @@ Operational Technology \(OT\)
 
 cmdb\_ci\_ot
 
-</td><td>
-
-Operational Technology \(OT\)
-
 </td></tr><tr><td>
 
 Any other type
@@ -2514,10 +2265,6 @@ Operational Technology \(OT\)
 </td><td>
 
 cmdb\_ci\_ot
-
-</td><td>
-
-Operational Technology \(OT\)
 
 </td></tr><tr><td>
 
@@ -2546,6 +2293,7 @@ Any above type value except with designation Network and IoT
 -   windows nt 3.51 server
 -   windows nt 3.5 server
 -   windows nt 3.1 server
+-   Any other value that contains windows server
 
 </td><td>
 
@@ -2553,11 +2301,7 @@ Windows Server
 
 </td><td>
 
-cmdb\_ci\_linux\_server
-
-</td><td>
-
-Same as when the operating system isn't present.
+cmdb\_ci\_win\_server
 
 </td></tr><tr><td>
 
@@ -2588,10 +2332,6 @@ Linux Server
 
 cmdb\_ci\_linux\_server
 
-</td><td>
-
-Same as when the operating system isn't present.
-
 </td></tr><tr><td>
 
 Any above type value except with designation Network and IoT
@@ -2612,10 +2352,6 @@ AIX Server
 
 cmdb\_ci\_aix\_server
 
-</td><td>
-
-Same as when the operating system isn't present.
-
 </td></tr><tr><td>
 
 Any above type value except with designation Network and IoT
@@ -2635,10 +2371,6 @@ ESX Server
 </td><td>
 
 cmdb\_ci\_esx\_server
-
-</td><td>
-
-Same as when the operating system isn't present.
 
 </td></tr><tr><td>
 
@@ -2661,10 +2393,6 @@ HP-UX Server
 
 cmdb\_ci\_hpux\_server
 
-</td><td>
-
-Same as when the operating system isn't present.
-
 </td></tr><tr><td>
 
 Any above type value except with designation Network and IoT
@@ -2681,15 +2409,11 @@ Any above type value except with designation Network and IoT
 
 </td><td>
 
-HypverV Server
+Hyper-V Server
 
 </td><td>
 
 cmdb\_ci\_hyper\_v\_server
-
-</td><td>
-
-Same as when the operating system isn't present.
 
 </td></tr><tr><td>
 
@@ -2712,10 +2436,6 @@ Solaris Server
 </td><td>
 
 cmdb\_ci\_solaris\_server
-
-</td><td>
-
-Same as when the operating system isn't present.
 
 </td></tr><tr><td>
 
@@ -2740,10 +2460,6 @@ OSX Server
 
 cmdb\_ci\_osx\_server
 
-</td><td>
-
-Same as when the operating system isn't present.
-
 </td></tr><tr><td>
 
 Any above type value except with designation Network and IoT
@@ -2764,10 +2480,6 @@ Unix Server
 </td><td>
 
 cmdb\_ci\_unix\_server
-
-</td><td>
-
-Same as when the operating system isn't present.
 
 </td></tr><tr><td>
 
@@ -2799,10 +2511,6 @@ Base Computer class
 
 cmdb\_ci\_computer
 
-</td><td>
-
-Same as when the operating system isn't present.
-
 </td></tr><tr><td>
 
 Any above type value except with designation Network and IoT
@@ -2822,10 +2530,6 @@ Base Server Class
 </td><td>
 
 cmdb\_ci\_server
-
-</td><td>
-
-Same as when the operating system isn't present.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Service Graph Connector for Microsoft Defender for IoT \(Azure\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/integration-sgc-microsoft-defender-iot-azure.md)

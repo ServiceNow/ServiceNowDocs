@@ -6,6 +6,8 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a floor using Workplace Space Management
@@ -282,9 +284,7 @@ The floor is added to the building.
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

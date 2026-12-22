@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 2
 keywords: [sap, zero copy connector for erp, erp content pack, enterprise data foundation, hire to retire, quote to cash, source to settle, sap master data model, sap ecc, sap s/4hana, bapi, odata v2]
 breadcrumb: [Content packs, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Available Zero Copy Connector for ERP content packs for SAP

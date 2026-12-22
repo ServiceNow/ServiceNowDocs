@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure, Verifi, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Configure Financial Services Operations Integration with Verifi, Pre-dispute resolution configuration, Dispute Management, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Import the TLS Certificate
@@ -69,6 +71,4 @@ Role required: admin
 
     Expired certificates will cause all API calls to fail with a TLS handshake error. Verifi certificates are subject to periodic renewal.
 
-
-**Parent Topic:**[Configuring Financial Services Operations Integration with Verifi](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configure-financial-services-integration-with-verifi-cdrn.md)
 

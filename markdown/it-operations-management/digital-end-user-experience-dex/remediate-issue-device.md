@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [remedial actions, bulk remedial action, bulk remediation, single device remediation, remediate device issues, remedial action status, fix device issues]
 breadcrumb: [Creating DEX remedial actions, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Device issue remediation

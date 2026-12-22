@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Roles installed with Compliance Case Management
@@ -53,7 +55,7 @@ Compliance Case Analyst
 
 </td><td>
 
-Compliance case analyst work on the compliance cases assigned to them. They can review the key stakeholders, impacted areas, related areas, causes and consequences, regulations, and issues that are assigned to them.​
+Compliance case analysts work on the compliance cases assigned to them. They also triage and work on compliance requests, and send requests for approval. They can review the key stakeholders, impacted areas, related areas, causes and consequences, regulations, and issues that are assigned to them.​
 
 </td><td>
 
@@ -70,7 +72,7 @@ Compliance Case Manager
 
 </td><td>
 
-Compliance cases can be classified into groups, and for every group there can be a manager. The compliance case manager reviews and works on cases within their group and can assign or reassign cases to analysts in the same group. They can also review key stakeholders, impacted areas, related areas, causes and consequences, regulations, and issues assigned to a case analyst.​
+Compliance cases can be classified into groups, and for every group there can be a manager. The compliance case manager reviews and works on cases within their group and can assign or reassign cases to analysts in the same group. A manager can also approve or reject compliance requests that are sent to them for approval. They can also review key stakeholders, impacted areas, related areas, causes and consequences, regulations, and issues assigned to a case analyst.​
 
 </td><td>
 

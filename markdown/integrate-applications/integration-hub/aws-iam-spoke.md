@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # AWS IAM Spoke
@@ -27,6 +29,18 @@ This spoke requires an Integration Hub subscription. For more information, see [
 ## Spoke version
 
 AWS IAM spoke v1.2.0 is the latest version. For version history of the spoke, see [AWS IAM spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-aws-iam.html).
+
+## Spoke dependencies
+
+If you’re having trouble installing the app, ensure that these dependent plugins are installed:
+
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+-   Complex Object \(com.glide.cobject\)
+
+**Note:** Some of these plugins are licensable features and require an appropriate license if used outside the spoke implementation. For information on licenses, contact your account manager.
 
 ## Supported version
 

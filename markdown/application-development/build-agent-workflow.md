@@ -9,18 +9,20 @@ last_updated: "2026-09-22"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Explore, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Build Agent workflow
 
 The Build Agent workflow automates building applications, testing, and deploying update sets on the ServiceNow AI Platform. Build Agent streamlines development by handling code compilation, quality checks, and deployment steps without manual intervention.
 
-**Note:** For large or complex implementations, you can use Autonomous Engineer instead of the conversational workflow that follows. Autonomous Engineer accepts your requirements up front, interviews you to resolve ambiguity, generates a plan with work items, and builds all work items in parallel in the background. For more information, see [Autonomous Engineer in Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-autonomous-engineer.md).
+**Note:** For large or complex implementations, you can use Autonomous Engineer instead of the chat workflow that follows. Autonomous Engineer accepts your requirements up front, interviews you to resolve ambiguity, generates a plan with work items, and builds all work items in parallel in the background. For more information, see [Autonomous Engineer in Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-autonomous-engineer.md).
 
 A general workflow for using Build Agent in either ServiceNow Studio or the ServiceNow IDE is the following:
 
 1.  Make sure that everything you need is properly configured in the settings, such as supported MCP server connections. For more information, see [Build Agent configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configure-build-agent.md).
-2.  Open ServiceNow Studio.Use the central chat area on the home page to start a new conversation, or select the Conversations icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel to open an existing conversation.
+2.  Open ServiceNow Studio.Use the central chat area on the home page to start a new chat, or select the Chat icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel to open an existing chat.
 3.  Describe what to create or change in natural language.
 4.  Let Build Agent parse requirements and propose the application and files to create or modify.
 5.  Build Agent edits code or metadata or scaffolds a new application.

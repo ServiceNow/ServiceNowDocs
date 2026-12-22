@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuring AI search, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Map AI search results with guidance inputs in Recommended Actions
@@ -54,15 +56,15 @@ Role required: sn\_nb\_action.next\_best\_action\_author, admin
 
 7.  Configure the AI search result type.
 
-<table id="choicetable_dwg_dbj_zyb"><thead><tr><th align="left" id="d41988e226">
+<table id="choicetable_dwg_dbj_zyb"><thead><tr><th align="left" id="d42983e228">
 
 Option
 
-</th><th align="left" id="d41988e229">
+</th><th align="left" id="d42983e231">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d41988e235">
+</th></tr></thead><tbody><tr><td id="d42983e237">
 
 **Map genius result: No**
 
@@ -73,7 +75,7 @@ Steps
 
 This field shows all the source tables mapped to the search profile of your search application configuration.
 
-</td></tr><tr><td id="d41988e264">
+</td></tr><tr><td id="d42983e266">
 
 **Map genius result: Yes**
 
@@ -93,15 +95,15 @@ This field shows return fields of the genius result configuration that is linked
 
     Action types and actions need inputs. These parameters enable agents to complete an action. You can choose static values for action inputs or you can use the pill picker to supply dynamic values.
 
-<table id="choicetable_o2j_nbj_zyb"><thead><tr><th align="left" id="d41988e318">
+<table id="choicetable_o2j_nbj_zyb"><thead><tr><th align="left" id="d42983e320">
 
 Option
 
-</th><th align="left" id="d41988e321">
+</th><th align="left" id="d42983e323">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d41988e327">
+</th></tr></thead><tbody><tr><td id="d42983e329">
 
 **Use a static value**
 
@@ -109,7 +111,7 @@ Steps
 
 Enter a value in the input field or use the lookup icon to select a value from the list.
 
-</td></tr><tr><td id="d41988e336">
+</td></tr><tr><td id="d42983e338">
 
 **Use a pill picker**
 

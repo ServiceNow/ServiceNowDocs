@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage observables, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add multiple security incident observables
@@ -18,7 +22,7 @@ To save time, you can add multiple security incident observables to the security
 
 ## Before you begin
 
-Role required: sn\_ti\_write
+Role required: sn\_si.basic
 
 **Note:** When adding multiple security incident observables, duplicates are ignored during processing.
 

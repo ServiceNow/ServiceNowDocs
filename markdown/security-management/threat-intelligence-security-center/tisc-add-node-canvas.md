@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [investigation canvas, add node, observables, entities]
 breadcrumb: [Working with Investigation Canvas, Threat Analyst Workbench, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Adding a new node to the canvas
@@ -41,15 +43,15 @@ Role required: sn\_sec\_tisc.analyst
     -   Another option to view the **New Node** functionality is to view from the investigation canvas page directly.
 6.  To create a node, select the appropriate **Entity Category** and **Entity Type**.
 
-<table id="choicetable_y4f_vd5_zfc"><thead><tr><th align="left" id="d135320e164">
+<table id="choicetable_y4f_vd5_zfc"><thead><tr><th align="left" id="d137785e166">
 
 Field
 
-</th><th align="left" id="d135320e167">
+</th><th align="left" id="d137785e169">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d135320e173">
+</th></tr></thead><tbody><tr><td id="d137785e175">
 
 **Entity Category**
 
@@ -57,7 +59,7 @@ Description
 
 Select the entity category such as Observable, or Object.
 
-</td></tr><tr><td id="d135320e182">
+</td></tr><tr><td id="d137785e184">
 
 **Entity Type**
 

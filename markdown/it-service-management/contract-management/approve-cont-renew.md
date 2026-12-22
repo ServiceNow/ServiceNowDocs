@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Contract renewal workflow, Contract Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Approve or reject a contract renewal request
@@ -40,15 +42,15 @@ Role required: contract\_system\_admin, asset\_manager\(core UI and Hardware Ass
 
 5.  Either approve or reject the contract renewal request.
 
-<table id="choicetable_lcq_2fl_4tb"><thead><tr><th align="left" id="d270615e136">
+<table id="choicetable_lcq_2fl_4tb"><thead><tr><th align="left" id="d378598e138">
 
 Action
 
-</th><th align="left" id="d270615e139">
+</th><th align="left" id="d378598e141">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d270615e145">
+</th></tr></thead><tbody><tr><td id="d378598e147">
 
 **Approve the request by selecting Approve**
 
@@ -58,7 +60,7 @@ Result
 -   The Renewal purchase order task or the Manual purchase order task is created.
 
 
-</td></tr><tr><td id="d270615e163">
+</td></tr><tr><td id="d378598e165">
 
 **Reject the request by selecting Reject**
 

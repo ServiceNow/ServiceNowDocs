@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [delete application from monitoring, remove monitored application, delete monitored application, remove application from list]
 breadcrumb: [Application monitoring setup, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Delete an application from the monitoring list

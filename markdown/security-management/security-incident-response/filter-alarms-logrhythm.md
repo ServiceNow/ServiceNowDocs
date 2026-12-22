@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [LogRhythm, trigger conditions, event ingestion]
 breadcrumb: [Create an alarm profile, LogRhythm Overview, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Filter alarms for LogRhythm
@@ -42,15 +47,15 @@ Use the filtering conditions at the bottom of the mapping form to filter out spe
 
 4.  After you have verified that all critical LogRhythm alarm fields are mapped to the ServiceNow AI Platform security incident, and you have set filtering criteria to limit alarm ingestion, choose one to continue the configuration.
 
-<table id="choicetable_r4p_krl_f2b"><thead><tr><th align="left" id="d98614e139">
+<table id="choicetable_r4p_krl_f2b"><thead><tr><th align="left" id="d100253e149">
 
 Option
 
-</th><th align="left" id="d98614e142">
+</th><th align="left" id="d100253e152">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d98614e148">
+</th></tr></thead><tbody><tr><td id="d100253e158">
 
 **Continue or Preview**
 
@@ -58,7 +63,7 @@ Description
 
 The Preview form of the security incident with your mapping configuration is displayed.**Preview** is selected on the progress bar. The next step is to view the security incident with your mapped alarms.
 
-</td></tr><tr><td id="d98614e162">
+</td></tr><tr><td id="d100253e172">
 
 **Update**
 
@@ -66,7 +71,7 @@ The Preview form of the security incident with your mapping configuration is dis
 
 Save your data and return to the **Alarm Profiles** list.
 
-</td></tr><tr><td id="d98614e174">
+</td></tr><tr><td id="d100253e184">
 
 **Previous**
 
@@ -74,7 +79,7 @@ Save your data and return to the **Alarm Profiles** list.
 
 The alarm profile record is displayed.
 
-</td></tr><tr><td id="d98614e183">
+</td></tr><tr><td id="d100253e193">
 
 **Delete**
 

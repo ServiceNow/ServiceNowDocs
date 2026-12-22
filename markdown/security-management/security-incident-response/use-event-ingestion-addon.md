@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Splunk Enterprise Security event ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using ServiceNow Security Operations Event Ingestion Add-on for Splunk ES
@@ -36,7 +40,7 @@ Role required: sn\_sec\_splunkes.api\_account\_access
 
 6.  From the drop down, select the **Workflow action label** configured while setting up the add-on.
 
-    For more information on Workflow action label, see [Setup ServiceNow Security Operations Event Ingestion Addon for Splunk ES](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/splunk-es-addon.md)
+    For more information on Workflow action label, see [Setup ServiceNow Security Operations Event Ingestion add-on for Splunk ES](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/splunk-es-addon.md)
 
     Events will go in **Splunk ES Event Import** table followed by **Splunk ES Event to Tasks** table.
 

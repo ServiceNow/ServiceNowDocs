@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Recommended Actions for ITSM in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Get field recommendations
@@ -32,15 +34,15 @@ Role required: admin
 
 2.  Perform one of the following actions to start creating an incident.
 
-<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d435009e107">
+<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d243263e109">
 
 Option
 
-</th><th align="left" id="d435009e110">
+</th><th align="left" id="d243263e112">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d435009e116">
+</th></tr></thead><tbody><tr><td id="d243263e118">
 
 **From the List menu**
 
@@ -51,7 +53,7 @@ Description
 3.  Select **New Incident**.
 
 
-</td></tr><tr><td id="d435009e155">
+</td></tr><tr><td id="d243263e157">
 
 **From an incident list**
 
@@ -69,7 +71,7 @@ Description
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d435009e195">
+</td></tr><tr><td id="d243263e197">
 
 **From an interaction**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage Health and Safety incident using the Mobile Agent app, Mobile experience for Health and Safety, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create or modify root cause analysis of a safety incident on the Mobile Agent app

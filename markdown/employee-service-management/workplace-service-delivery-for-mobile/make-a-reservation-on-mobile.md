@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 13
 breadcrumb: [Use, Workplace Service Delivery for Mobile, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Make a reservation using the Now Mobile app
@@ -32,7 +34,7 @@ Ensure that you have the following applications installed:
 
 To view floor maps, you must have the following installed:
 
--   Workplace Space Mapping, Workplace Indoor Mapping, and Mappedin are installed
+-   Workplace Space Mapping and Workplace Indoor Mapping are installed
 -   Ensure Map view is enabled. For more information, see [Enable map view to create reservations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-service-delivery-for-mobile/enable-map-view-mobile-reservations.md).
 
 **Note:** Creating reservations for shift-based modules aren’t supported on native mobile.

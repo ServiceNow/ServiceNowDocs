@@ -8,8 +8,10 @@ product: ITOM Visibility
 classification: itom-visibility
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 3
 breadcrumb: [ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cryptographic Asset Compliance
@@ -25,7 +27,7 @@ Cryptographic Asset Compliance helps organizations in their goals to future-proo
 |Inventory the cryptographic assets that ServiceNow [Certificate Inventory and Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/cert-inventory-mgmt.md) and ServiceNow [Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/r-discovery.md) find, including certificates \(on-premises and URL-based\) and keys \(from AWS KMS, and Azure Key Vault\).|Multi-source inventory|
 |Track cryptographic assets at risk with policy-based risk indicators such as outdated algorithms, quantum vulnerability, and expiring certificates.|Risk indicator monitoring|
 |Track PQC compliance and quantum vulnerability through dashboards so you can make data-driven decisions and plan migration to quantum-resistant algorithms.|Post-quantum readiness|
-|Leverage artificial intelligence to analyze cryptographic assets and identify necessary actions.|AI-powered risk assessment|
+|Use artificial intelligence to analyze cryptographic assets and identify necessary actions.|AI-powered risk assessment|
 
 ## Get started
 
@@ -46,4 +48,17 @@ Cryptographic Asset Compliance helps organizations in their goals to future-proo
 [Reference\[Omitted image "bus-learn.svg"\] Alt text:Access field descriptions, risk indicator definitions, and technical reference information for cryptographic assets.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/CAC-reference.md)
 
 </td></tr></tbody>
-</table>
+</table>## AI limitations
+
+This application uses artificial intelligence \(AI\) and machine learning, which are rapidly evolving fields of study that generate predictions based on patterns in data. As a result, this application may not always produce accurate, complete, or appropriate information. Furthermore, there is no guarantee that this application has been fully trained or tested for your use case. To mitigate these issues, it is your responsibility to test and evaluate your use of this application for accuracy, harm, and appropriateness for your use case, employ human oversight of output, and refrain from relying solely on AI-generated outputs for decision-making purposes. This is especially important if you choose to deploy this application in areas with consequential impacts such as healthcare, finance, legal, employment, security, or infrastructure. You agree to abide by [ServiceNow’s AI Acceptable Use Policy](https://www.servicenow.com/ai-acceptable-use-policy.html), which may be updated by ServiceNow.
+
+## Data processing
+
+This application requires data to be transferred from ServiceNow customers' individual instances to a centralized ServiceNow environment, which may be located in a different data center region from the one where your instance is, and potentially to a third-party cloud provider, such as Microsoft Azure. This data is handled per ServiceNow's internal policies and procedures, including our policies available through our [CORE Compliance Portal](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0564067).
+
+## Data collection
+
+ServiceNow collects and uses the inputs, outputs, and edits to outputs of this application to develop and improve ServiceNow technologies including ServiceNow models and AI products. In addition, this application will collect case information \(for chat summarization, resolution notes generation, knowledge generation, call summarization\), chat transcripts \(for chat recommendation\), and email information \(for email response\). Customers can opt out of future data collection at any time, as described in the [AI Opt-Out page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/opt-out-of-data-sharing-for-now-assist.md).
+
+For more information, see the [ServiceNow AI documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-products.md).
+

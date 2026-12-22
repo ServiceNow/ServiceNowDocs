@@ -48,15 +48,15 @@ For example, reservation planners or space planners with the dedicated role \(sn
 
 1.  Select any of the following context menu navigation options to make a workplace reservation.
 
-<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d276573e157">
+<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d282064e157">
 
 Location
 
-</th><th align="left" id="d276573e160">
+</th><th align="left" id="d282064e160">
 
 Navigation path
 
-</th></tr></thead><tbody><tr><td id="d276573e166">
+</th></tr></thead><tbody><tr><td id="d282064e166">
 
 **From Employee Center Portal**
 

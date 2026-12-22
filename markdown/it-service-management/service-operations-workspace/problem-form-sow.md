@@ -1,6 +1,6 @@
 ---
 title: Problem form
-description: Description of the field values for the problem form in Service Operations Workspace.
+description: The problem form in Service Operations Workspace contains fields for describing, categorizing, prioritizing, and assigning a problem.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/problem-form-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Problem Management in Service Operations Workspace reference, Problem Management in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Problem form
 
-Description of the field values for the problem form in Service Operations Workspace.
+The problem form in Service Operations Workspace contains fields for describing, categorizing, prioritizing, and assigning a problem.
 
 <table id="table_un2_dyl_n3b"><thead><tr><th>
 
@@ -138,7 +140,7 @@ Assignment group
 
 </td><td>
 
-Group to which the problem is assigned.You can populate the **Assignment group** field automatically based on the support group available for the respective configuration item \(CI\). If the CI does not have any support group, then the field gets populated with the support group available for service offerings. The business rule **Populate Assignment Group based on CI/SO** triggers the functionality when an incident, problem, or change request is created or updated and when the **Assignment group** and the **Assigned to** field is empty. The following properties identify the field whose value populates the **Assignment group** field:
+Group to which the problem is assigned.You can populate the **Assignment group** field automatically based on the support group available for the respective configuration item \(CI\). If the CI doesn’t have any support group, then the field gets populated with the support group available for service offerings. The business rule **Populate Assignment Group based on CI/SO** triggers the functionality when an incident, problem, or change request is created or updated and when the **Assignment group** and the **Assigned to** field is empty. The following properties identify the field whose value populates the **Assignment group** field:
 
 -   **com.snc.problem.ci\_assignment\_group.field\_name**: This problem property identifies which CI field populates the **Assignment group** field.
 -   **com.snc.problem.service\_offering\_assignment\_group.field\_name**: This problem property identifies which service offering field populates the **Assignment group** field.

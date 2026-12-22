@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [dex insights, insights and lists, system compliance, file management, device performance visibility, Windows registry keys]
 breadcrumb: [Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Setting up DEX insights and lists

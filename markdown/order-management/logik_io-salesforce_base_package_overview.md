@@ -9,6 +9,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 7
 keywords: [Runtime APIs]
 breadcrumb: [Capturing data from a configuration when amending a subscription contract, ServiceNow CPQ with other apps, Integrate, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Runtime APIs

@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [install agentic contact center for banking, app\_fso\_csr]
-breadcrumb: [Configure, Agentic Contact Center for Banking, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Agentic Contact Center for Banking, Banking, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Agentic Contact Center for Banking
@@ -44,6 +46,4 @@ Role required: admin
 ## What to do next
 
 Configure Agentic Contact Center for Banking for your workspace. For more information, see [Configuring Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configuring-agentic-contact-center-for-banking.md).
-
-**Parent Topic:**[Configuring Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configuring-agentic-contact-center-for-banking.md)
 

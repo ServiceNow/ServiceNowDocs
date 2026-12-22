@@ -32,7 +32,7 @@ Numbers associated with a group appear on the **Notify Phone Numbers** related l
 
     \[Omitted image "NumberGroups.png"\] Alt text: Use the Notify Number Groups module to group phone numbers into groups
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Enter a **Name**, and select **Notify: \(Re\)join Conference Call** for the **Incoming call workflow** field.
 
@@ -93,7 +93,7 @@ Workflow to run when there is an outgoing SMS message for this group.**Note:** T
 
     Short codes can only be associated with SMS workflow groups. You cannot add an incoming or outgoing call to a short code group.
 
-4.  Click **Submit**.
+4.  Select **Submit**.
 
 
 ## What to do next

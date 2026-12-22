@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Client roles, Manage HR roles, HR Administration, Configure, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Client role assignment rules
@@ -46,15 +48,15 @@ To map conditions to a client role:
 
     You can also click the **Preview this record** icon to open the record.
 
-<table id="choicetable_myd_4sm_b2b"><thead><tr><th align="left" id="d386580e149">
+<table id="choicetable_myd_4sm_b2b"><thead><tr><th align="left" id="d393935e151">
 
 Field
 
-</th><th align="left" id="d386580e152">
+</th><th align="left" id="d393935e154">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d386580e158">
+</th></tr></thead><tbody><tr><td id="d393935e160">
 
 **Name**
 
@@ -62,7 +64,7 @@ Description
 
 Name of the HR condition.
 
-</td></tr><tr><td id="d386580e167">
+</td></tr><tr><td id="d393935e169">
 
 **Table**
 
@@ -70,7 +72,7 @@ Name of the HR condition.
 
 Table conditions are built on the HR profile \[sn\_hr\_core\_profile\] table only.Changing the table for client role assignment is not recommended.
 
-</td></tr><tr><td id="d386580e179">
+</td></tr><tr><td id="d393935e181">
 
 **Active**
 
@@ -78,7 +80,7 @@ Table conditions are built on the HR profile \[sn\_hr\_core\_profile\] table onl
 
 Check box for enabling condition.**Note:** Deactivate at the client role assignment level and not the conditions level.
 
-</td></tr><tr><td id="d386580e191">
+</td></tr><tr><td id="d393935e193">
 
 **User column**
 
@@ -86,7 +88,7 @@ Check box for enabling condition.**Note:** Deactivate at the client role assignm
 
 Together with the HR profile \[sn\_hr\_core\_profile\] table, filters users when evaluating a condition.
 
-</td></tr><tr><td id="d386580e201">
+</td></tr><tr><td id="d393935e203">
 
 **Condition**
 

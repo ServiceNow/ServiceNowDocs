@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring MID-less ACC, ACC deployment - endpoints, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure MID-less Agent Client Collector using a single-line command
@@ -25,15 +29,15 @@ Role required:
 
 ## About this task
 
-Running the single-line command includes flags, which indicate the options to be added to the `acc.yml` configuration file. These options dictate the configuration of the MID-less Agent Client Collector. If you don’t specify an option in the command, the existing option in the `acc.yml` file is used. If there’s no existing option, an error message indicates that the parameter is required to enable connecting to an endpoint.
+The single-line command includes flags that indicate the options to add to the `acc.yml` configuration file. These options dictate the configuration of the MID-less Agent Client Collector. If you don’t specify an option in the command, the existing option in the `acc.yml` file is used. If there’s no existing option, an error message indicates that the parameter is required to enable connecting to an endpoint.
 
-Running a command validates that a connection can be made with the specified parameter \(for example, the specified registration-key value\). However, the command doesn’t verify if the value of the parameter is valid.
+Running a command validates that a connection can be made with the specified parameter \(for example, the specified registration-key value\). However, the command doesn’t verify whether the value of the parameter is valid.
 
 ## Procedure
 
 1.  Run the following command in a terminal window: `acc gateway ics <flags>`.
 
-    The available flags appear in the following table:
+    The available flags are listed in the following table.
 
 <table id="table_my3_sgn_xfc"><thead><tr><th>
 
@@ -57,7 +61,9 @@ String
 
 </td><td>
 
-Location of the `acc.yml` being configured. Can also be used to modify and validate parameters if the file is in a different location that the default.Can also be used to modify a different file location to check if the parameters specified are valid.Optional. If no value is entered, the default location of the `acc.yml` file is used.
+Location of the `acc.yml` file being configured. Can also be used to modify and validate parameters if the file is in a different location from the default. Can also be used to modify a different file location to check if the parameters specified are valid.
+
+Optional. If no value is entered, the default location of the `acc.yml` file is used.
 
 </td></tr><tr><td>
 
@@ -108,8 +114,10 @@ N/A
 Explains what the specified command does.
 
 </td></tr></tbody>
-</table>2.  Restart the agent for the configuration settings to be entered into the `acc.yml` file.
+</table>2.  Restart the agent to apply the configuration settings in the `acc.yml` file.
 
 
 **Parent Topic:**[Configuring MID-less Agent Client Collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/acc-configuring-without-mid.md)
+
+**Parent Topic:**[DEX advanced configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/dex-advanced-configuration.md)
 

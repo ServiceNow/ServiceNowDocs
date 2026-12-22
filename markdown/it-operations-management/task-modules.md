@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/it-operations-management/task-m
 release: brazil
 topic_type: concept
 last_updated: "2026-11-01"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [task modules, AI specialist, deflect, investigate, remediate]
-breadcrumb: [Onboard the AIOps specialist, AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [Onboard the AIOps specialist, AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AIOps AI Specialist's task modules
@@ -33,6 +35,10 @@ Investigate is the AI Specialist's analysis engine. For every alert assigned to 
 
     Maps what the alert affects such as service instances, service offerings, and technical business services that the alert touches, and how far the impact reaches.
 
+-   **Investigate with observability tools**
+
+    Gathers additional observability context from the tool that generated the alert. The AIOps AI specialist uses this information to summarize findings, assess impact, and recommend next steps. To use this capability, configure your observability tools to work with the AIOps AI specialist. For more information, see [Configure observability tool connections for ITOM AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
+
 
 ## Remediate
 
@@ -50,6 +56,7 @@ You can run the test multiple times, selecting a single record each time. Adjust
 |------|------------|---------------------|
 |Noise reduction|Alert history in your instance|None- closes alerts automatically|
 |Investigate|Alert scope configured|Review and validate AI findings|
+|Investigate|Observability tools configured to work with the AIOps AI specialist.|Configure your observability tools. See [Configure observability tool connections for ITOM AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).|
 |Remediate|Existing KB articles with available automation|Activate remediation|
 |Test|At least one alert available in scope|Review output, then activate or adjust|
 

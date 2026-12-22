@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Localization Framework, Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure the Localization Framework
@@ -25,7 +27,7 @@ When you activate the Localization Framework Installer plugin \(com.glide.locali
 -   **[Artifact configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-framework/framework-configuration.md)**  
 You can configure the required artifacts and use the Localization Framework to fulfill the translation requests.
 -   **[Localization Framework settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-framework/localization-settings.md)**  
-You can define translation and workflow preferences for one or more languages and for one or all the available artifacts with Localization Framework settings.
+You can define translation and workflow preferences for languages, artifacts, and translation providers with Localization Framework settings.
 -   **[Localization Framework Hub and Spoke architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-framework/localization-framework-hub-spoke-architecture.md)**  
 Enable one central instance to fulfill translation requests submitted from other instances using the Localization Framework Hub and Spoke architecture. Install optional Localization Framework plugins to configure one of your instances as a hub and other instances as spokes.
 

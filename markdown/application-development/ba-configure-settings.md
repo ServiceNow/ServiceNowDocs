@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ba-configure-settings.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 keywords: [web search, build agent, web search tool, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure web search
@@ -19,15 +21,19 @@ Enable the web search tool so that Build Agent can search the public web and ret
 
 Role required: admin
 
+## About this task
+
+Because Autonomous Engineer is powered by Build Agent as its execution layer, both products use the same settings. The web search setting you configure here applies to both.
+
 ## Procedure
 
-1.  Navigate to **All** &gt; **App Development** &gt; **ServiceNow Studio** or **All** &gt; **App Development** &gt; **ServiceNow IDE**.
+1.  Navigate to **All** &gt; **App Development** &gt; **ServiceNow Studio**.
 
-2.  Select the Conversations icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel to open Build Agent.
+2.  Select the Chats icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel to open Build Agent.
 
 3.  Select the Settings icon \[Omitted image "ba-settings-icon.png"\] Alt text: in the Build Agent chat panel.
 
-    \[Omitted image "ba-settings-panel-1.png"\] Alt text: Build Agent panel showing the greeting message and Settings button
+    \[Omitted image "ba-settings-panel-1.png"\] Alt text: Build Agent panel showing greeting message and the Settings button
 
 4.  In the **General** tab, turn on **Enable web search**.
 

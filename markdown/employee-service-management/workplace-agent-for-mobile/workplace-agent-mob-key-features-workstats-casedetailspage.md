@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 13
 breadcrumb: [Reference, Workplace Agent for mobile, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Workplace Agent for mobile - Key features, actions, and case details

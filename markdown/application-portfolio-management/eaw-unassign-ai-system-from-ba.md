@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [AI system, business application, remove, unassign, association, portfolio]
-breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Remove an AI system from a business application
@@ -20,11 +22,11 @@ You can remove an AI system from a business application record in the Enterprise
 Role required:
 
 -   To remove an existing AI system from a business application: sn\_apm.apm\_user
--   To view the AI system details in the AI Control Tower: sn\_aig.ai\_steward or sn\_aig.ai\_asset\_owner
+-   To view the AI system details in the Super Intelligence Control Tower: sn\_aig.ai\_steward or sn\_aig.ai\_asset\_owner
 
 ## About this task
 
-Removing an AI system from a business application removes only the association. The AI system record in AI Control Tower is not deleted.
+Removing an AI system from a business application removes only the association. The AI system record in Super Intelligence Control Tower is not deleted.
 
 ## Procedure
 
@@ -56,9 +58,9 @@ Removing an AI system from a business application removes only the association. 
 
 [Add an existing AI system to a business application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-add-ai-system-to-ba.md)
 
-[AI Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
+[Super Intelligence Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
 
-[AI Control Tower Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower-home-page.md)
+[bundle-platai.ai-control-tower-home-page]
 
 [View AI system details from a business application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-view-ai-system-in-aict-from-ba.md)
 

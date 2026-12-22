@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [AWS cloud discovery, Server CI, Windows Server, Linux Server, system property, SSM]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure Server CI creation during AWS cloud discovery
@@ -19,7 +21,7 @@ Create Windows Server or Linux Server configuration items \(CIs\) during AWS clo
 
 ## Before you begin
 
--   Verify that you have at least version 1.35.1 of Discovery and Service Mapping Patterns.
+-   Verify that you have at least version 1.35.2 of Discovery and Service Mapping Patterns.
 -   Download the [Cloud Discovery patterns spreadsheet](https://downloads.docs.servicenow.com/resource/enus/api/servicenow-discovery-patterns-api-details.xlsx) so you can grant user permissions required for running the Discovery patterns.
 -   Verify that AWS Systems Manager \(AWS SSM\) is enabled on the Amazon Elastic Compute Cloud \(Amazon EC2\) instances.
 -   Verify SSM Agent execution context.
@@ -30,21 +32,23 @@ Role required: admin
 
 ## About this task
 
-Before Discovery and Service Mapping Patterns version 1.35.1, Server CIs weren't created during AWS cloud discovery. Starting with version 1.35.1, the **sn\_itom\_pattern.aws\_cloud\_discovery\_populate\_server\_ci** property controls whether Server CIs are created. The default value is false and Server CIs aren't created. You can set the property to true to create Server CIs for SSM-enabled EC2 instances.
+Before Discovery and Service Mapping Patterns version 1.35.2, Server CIs weren't created during AWS cloud discovery. Starting with version 1.35.2, the **sn\_itom\_pattern.aws\_cloud\_discovery\_populate\_server\_ci** property controls whether Server CIs are created. The default value is false and Server CIs aren't created. You can set the property to true to create Server CIs for SSM-enabled EC2 instances.
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** column, search for `sn_itom_pattern.aws_cloud_discovery_populate_server_ci`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **sn\_itom\_pattern.aws\_cloud\_discovery\_populate\_server\_ci** property.
+3.  In the **Name** column, search for `sn_itom_pattern.aws_cloud_discovery_populate_server_ci`.
 
-4.  In the **Value** field, enter `true`.
+4.  Select the **sn\_itom\_pattern.aws\_cloud\_discovery\_populate\_server\_ci** property.
+
+5.  In the **Value** field, enter `true`.
 
     To stop creating Server CIs during AWS cloud discovery, enter `false`.
 
-5.  Select **Update**.
+6.  Select **Update**.
 
 
 ## What to do next

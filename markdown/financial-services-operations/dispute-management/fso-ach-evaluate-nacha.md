@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Processing an ACH dispute, Resolving ACH disputes, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [ACH transaction processing, ACH disputes, Non-card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Evaluate Nacha operating guidelines
@@ -34,7 +36,7 @@ To access the knowledge base article:
 2.  Navigate to the knowledge base Dispute Compliance Documents.
 3.  Open the knowledge base article Nacha Operating Guidelines for Return Codes.
 
-**Note:** When the Nacha operating guidelines check AI agent is enabled, it can perform this evaluation for you, using the same knowledge article installed with the Dispute Rules Content Pack for Nacha to verify required documentation and confirm actions occur within the allowed time frames. To enable this capability, make sure that the AI Search option is turned on. See [Using Dispute Rules Content Pack for Nacha](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-rules-content-pack-nacha-use.md) for more information about the content pack. When the Nacha operating guidelines check AI agent isn't enabled, use the knowledge base article earlier to evaluate the guidelines manually.
+**Note:** When the Nacha operating guidelines check AI agent is enabled, it can perform this evaluation for you, using the same knowledge article installed with the Dispute Rules Content Pack for Nacha to verify required documentation and confirm actions occur within the allowed time frames. To enable this capability, make sure that the AI Search option is turned on. See [Exploring Dispute Rules Content Pack for Nacha](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/exploring-dispute-rules-content-pack-for-nacha.md) for more information about the content pack. When the Nacha operating guidelines check AI agent isn't enabled, use the knowledge base article earlier to evaluate the guidelines manually.
 
 ## Procedure
 
@@ -85,10 +87,10 @@ To access the knowledge base article:
 
 The **Final action** field is updated as **Eligible** or **Ineligible**. The task navigates to the next task, [Review ACH dispute return recommendation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/fso-ach-review-recommendation.md).
 
-**Parent Topic:**[Processing an ACH dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/process-dispute-ach.md)
+**Parent Topic:**[ACH transaction processing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-dispute-ach.md)
 
 **Related topics**  
 
 
-[Dispute Reason Codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/components-installed-with-dispute-rules-content-pack-for-nacha.md)
+[Dispute Reason Codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/components-installed-with-dispute-rules-content-pack-for-nacha.md)
 

@@ -1,5 +1,5 @@
 ---
-title: Limit attachment size in training and prediction flows \[New in Security Center 1.3 and updated in 1.5\]
+title: Limit attachment size in training and prediction flows
 description: The glide.platform\_ml\_di.max\_attachment\_size property controls the maximum allowed size limit for returning attachments in training and prediction flows.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-limit-attachment-size-in-tr.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [File and resources, Hardening settings, Platform Security]
 ---
 
-# Limit attachment size in training and prediction flows \[New in Security Center 1.3 and updated in 1.5\]
+# Limit attachment size in training and prediction flows
 
 The **glide.platform\_ml\_di.max\_attachment\_size** property controls the maximum allowed size limit for returning attachments in training and prediction flows.
 

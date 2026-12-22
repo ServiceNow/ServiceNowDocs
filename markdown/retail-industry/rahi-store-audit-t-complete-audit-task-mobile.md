@@ -9,6 +9,9 @@ last_updated: "2026-07-08"
 reading_time_minutes: 1
 keywords: [complete audit task mobile, retail mobile, location auditor, take questionnaire, close task]
 breadcrumb: [Manage Store Audit, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Complete an Audit Task from Retail Mobile

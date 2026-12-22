@@ -1,13 +1,13 @@
 ---
 title: Artificial Intelligence Readiness Assessment
-description: AI Readiness Assessment \(AIRA\) helps Impact customers understand their readiness to adopt AI and related products by evaluating key technical, organizational, and governance considerations.
+description: AI Readiness Assessment \(AIRA\) helps Impact customers understand their readiness to adopt AI and related systems by evaluating key technical, organizational, and governance considerations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/accelerator-and-initiative-list/artificial-intelligence-readiness-assessment-brazil.html
 release: brazil
 product: Accelerator and Initiative List
 classification: accelerator-and-initiative-list
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-08"
 reading_time_minutes: 3
 keywords: [Artificial Intelligence, AI Readiness, AIRA, Now Assist, AI Adoption, Governance, Technical Readiness]
 breadcrumb: [Technical Accelerators, Accelerator catalog, Accelerators and Initiatives, Using Impact, Impact]
@@ -15,7 +15,7 @@ breadcrumb: [Technical Accelerators, Accelerator catalog, Accelerators and Initi
 
 # Artificial Intelligence Readiness Assessment
 
-AI Readiness Assessment \(AIRA\) helps Impact customers understand their readiness to adopt AI and related products by evaluating key technical, organizational, and governance considerations.
+AI Readiness Assessment \(AIRA\) helps Impact customers understand their readiness to adopt AI and related systems by evaluating key technical, organizational, and governance considerations.
 
 ## Package Availability
 
@@ -23,9 +23,9 @@ AI Readiness Assessment \(AIRA\) helps Impact customers understand their readine
 
 ## Accelerator Overview
 
-AI Readiness Assessment provides Impact customers with an executive readout of their technical, organizational, and governance readiness to adopt up to three AI or proximal products.
+AI Readiness Assessment provides Impact customers with an executive readout of their technical, organizational, and governance readiness to adopt up to three AI or proximal systems.
 
-Through automated analysis, guided assessments, and expert recommendations, customers learn about their current readiness, identify gaps, and understand the next steps needed to accelerate AI adoption.
+Through a combination of automated analysis, guided assessments, and expert recommendations, customers learn about their current readiness, identify gaps, and understand the next steps needed to accelerate AI adoption.
 
 Activities include:
 
@@ -46,7 +46,7 @@ See [Enable AI experiences](https://www.servicenow.com/docs/access?context=ai-pr
 ## Prerequisites
 
 -   It's recommended that customers complete [Jumpstart Your ServiceNow AI Journey](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/accelerator-and-initiative-list/jumpstart-snow-ai-journey.md) before taking this accelerator.
--   Customer must select up to 3 AI or proximal products they want to adopt.
+-   Customer must select up to 3 AI or proximal systems they wish to adopt.
 
 ## What You Get
 
@@ -57,7 +57,7 @@ The Accelerator activities are led by the assigned Technical Accelerator Consult
     Impact Team:
 
     -   Provision temporary instance
-    -   Use a suite of tools and dashboards to perform the technical assessment
+    -   Leverage a suite of tools and dashboards to perform the technical assessment
 
         **Note:** If the customer has a Platform Architect, they can facilitate a deeper and broader technical assessment.
 
@@ -73,7 +73,7 @@ The Accelerator activities are led by the assigned Technical Accelerator Consult
     -   Provide results on completion
 -   **Coaching Session \#1 \(up to 1.5 hours\)**
     -   Overview of session
-    -   Review assessment results across the selected products
+    -   Review assessment results across the selected systems
         -   Technical
         -   Organizational
         -   Governance
@@ -81,7 +81,7 @@ The Accelerator activities are led by the assigned Technical Accelerator Consult
 
 ## Outputs
 
--   30-day access to the temporary instance
+-   30-day access to the instance copy
 -   Materials from all collaborative sessions:
     -   Copy of the Coaching Session Deck \(Executive readout\)
     -   Leading practices &amp; targeted recommendations
@@ -94,11 +94,11 @@ If available, we recommend including your ServiceNow Platform Architect \(PA\) a
 
 |Customer Resource|Responsibilities|Required|Recommended|
 |:----------------|:---------------|:------:|:---------:|
-|Platform Owner|Responsible for the overall accountability of the ServiceNow platform. Provides leadership and oversight to the System Administrators, ensures team alignment to business strategy and the roadmap, and is actively involved in the overarching governance of the platform.|✓| |
+|Platform Owner|Responsible for the overall accountability of the ServiceNow platform. Provides leadership and oversight to the System Administrators, ensures team alignment to business strategy and the ServiceNow roadmap, and is actively involved in the overarching governance of the platform.|✓| |
 |Instance Admin|Responsible for the day-to-day administration of the ServiceNow platform.| |✓|
 |System Admin\(s\)|Support the Instance Admin in activities.| |✓|
-|Product Owner\(s\)|Responsible for the up to 3 AI or proximal products.| |✓|
-|Subject Matter Expert\(s\)|Responsible for providing expertise where valuable and/or becoming SMEs on the up to 3 AI or proximal products.| |✓|
+|Product Owner\(s\)|Responsible for the up to 3 AI or proximal systems.| |✓|
+|Subject Matter Expert\(s\)|Responsible for providing expertise where valuable and/or becoming SMEs on the up to 3 AI or proximal systems.| |✓|
 
 ## Requested Information/Access
 

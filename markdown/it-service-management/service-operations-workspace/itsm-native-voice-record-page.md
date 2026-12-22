@@ -1,6 +1,6 @@
 ---
 title: ITSM voice interaction record page
-description: The ITSM voice interaction record page provides a component that customers can use for integration with Contact Center as a Service \(CCaaS\) providers and an interface that agents can use to handle customer phone calls.
+description: The ITSM voice interaction record page lets agents handle customer phone calls through Contact Center as a Service \(CCaaS\) provider integrations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/itsm-native-voice-record-page.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 11
 breadcrumb: [Configuring Interaction Management in Service Operations Workspace, Configuring Service Operations Workspace for ITSM to improve your experience, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ITSM voice interaction record page
 
-The ITSM voice interaction record page provides a component that customers can use for integration with Contact Center as a Service \(CCaaS\) providers and an interface that agents can use to handle customer phone calls.
+The ITSM voice interaction record page lets agents handle customer phone calls through Contact Center as a Service \(CCaaS\) provider integrations.
 
 \[Omitted image "chat-hidden-ims.png"\] Alt text:
 

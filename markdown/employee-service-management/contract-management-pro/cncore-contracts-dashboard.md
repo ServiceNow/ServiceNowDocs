@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-06"
 reading_time_minutes: 5
 breadcrumb: [Platform Analytics Solutions for Contract Management Pro, Manage, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Contracts Dashboard

@@ -9,7 +9,12 @@ classification: security-incident-response
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [create response task, SIR response tasks, add response task to security incident]
 breadcrumb: [Record creation from security incidents, Security incident creation, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create response tasks
@@ -18,7 +23,7 @@ After a security incident has been created, you can create response tasks to tra
 
 ## Before you begin
 
-**Important:** If you are unable to create a response task, verify that no custom ACLs on the task table are blocking access.
+**Important:** If you're unable to create a response task, verify that no custom ACLs on the task table are blocking access.
 
 Role required: sn\_si.basic
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Completing a recall order for your enterprise assets, Managing recalled enterprise assets, Create and manage enterprise asset inventory, Managing enterprise asset inventory and contracts, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Complete the recall process for an enterprise asset through an asset replacement
@@ -38,9 +40,7 @@ Role required: sn\_eam.enterprise\_asset\_manager or enterprise\_asset\_technici
 
 5.  Complete and close the Receive New task for the recalled enterprise asset.
 
-    To successfully complete and close this task, you must receive the new enterprise asset from the asset vendor. In addition, you must create an asset record for the new enterprise asset. See [Create enterprise assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/create-asset-eam.md) for detailed instructions.
-
-    **Note:** When you create the asset record for the new enterprise asset, you must set the **State** field to **In stock**. You must also verify that the **Acquisition method** field is set to **Recall Replacement.**
+    To successfully complete and close this task, you must receive the new enterprise asset from the asset vendor.
 
     1.  On the **Recall Tasks** tab of the recalled asset record, select the task number for the **Receive New** task.
 
@@ -57,7 +57,7 @@ Role required: sn\_eam.enterprise\_asset\_manager or enterprise\_asset\_technici
         |Assigned to|User to which the task is assigned.|
         |Scheduled date|Date and time at which you plan to receive the new enterprise asset.|
         |Replacement asset|
-        |Replacement asset|New enterprise asset that is replacing the recalled enterprise asset.|
+        |Replacement asset|Enterprise asset that is replacing the recalled enterprise asset. Select an enterprise asset that is in the In Stock state and Available substate.|
         |Notes|
         |Short description|Brief description of the task.|
         |Description|Detailed description of the task.|
@@ -150,7 +150,7 @@ Role required: sn\_eam.enterprise\_asset\_manager or enterprise\_asset\_technici
 
 ## Result
 
-The recalled asset record moves to the Completed stage. The Enterprise Asset Management application then automatically retires the recalled enterprise asset, triggering the state and substate fields to change to Retired and Vendor credit in the corresponding asset record.
+The recalled asset record moves to the Completed stage. The Enterprise Asset Management application then automatically retires the recalled enterprise asset, triggering the **State** and **Substate** fields to change to **Retired** and **Recalled** in the corresponding asset record.
 
 ## What to do next
 

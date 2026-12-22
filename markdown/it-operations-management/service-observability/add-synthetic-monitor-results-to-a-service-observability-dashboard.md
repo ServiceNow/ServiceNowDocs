@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use synthetic monitoring with Service Observability, Customize dashboard templates, Configuring Service Observability, Service Observability, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add synthetic monitor results to a Service Observability dashboard
@@ -69,5 +71,5 @@ Role required: sn\_sow\_svcobs.admin
 
 ## What to do next
 
-For detailed instructions about editing dashboards, see .
+For detailed instructions about editing dashboards, see [Edit in-line Platform Analytics dashboard elements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/edit-db-elements-in-ac.md).
 

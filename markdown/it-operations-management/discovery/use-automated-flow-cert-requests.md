@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Automated certificate management for TLS certificates, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Using automated flow for certificate management
@@ -26,7 +28,7 @@ Role required: pki\_admin or admin
 
 1.  Set the system property **sn\_disco\_certmgmt.cert\_task\_default\_approval\_group** to the default Approval Group name.
 
-    If the certificate request moves into manual mode, the approval group name is the default group used. For instance, the default group is used if there's no matching policy or more than two matching policies. You can add more than one approval group, separated by commas. The first group on the list, which belongs to the task domain, is used for approval. If no domain-specific group is found, the first name in the global domain list is used.
+    If the certificate request moves into manual mode, the approval group name is the default group used. For instance, the default group is used if there's no matching policy or more than one matching policy. You can add more than one approval group, separated by commas. The first group on the list, which belongs to the task domain, is used for approval. If no domain-specific group is found, the first name in the global domain list is used.
 
 2.  To set the validity period of the certificate order, update the system property **sn\_disco\_certmgmt.default\_cert\_order\_validity\_period**.
 

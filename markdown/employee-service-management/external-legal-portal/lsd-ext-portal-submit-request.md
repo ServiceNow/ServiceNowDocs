@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using External Legal Service Center, External Legal Service Center, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create request from External Legal Service Center
@@ -49,15 +51,15 @@ Verify you have registered with External Legal Service Center before submitting 
     -   From your local computer, copy the files that you want to attach. Click inside the Documents box and paste the files.
 7.  Submit the request or save it as a draft.
 
-<table id="choicetable_ohy_5yk_sdc"><thead><tr><th align="left" id="d550242e160">
+<table id="choicetable_ohy_5yk_sdc"><thead><tr><th align="left" id="d561166e162">
 
 Action
 
-</th><th align="left" id="d550242e163">
+</th><th align="left" id="d561166e165">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d550242e169">
+</th></tr></thead><tbody><tr><td id="d561166e171">
 
 **Save as draft**
 
@@ -65,7 +67,7 @@ Steps
 
 Select **Save as Draft**.
 
-</td></tr><tr><td id="d550242e181">
+</td></tr><tr><td id="d561166e183">
 
 **Submit the request**
 

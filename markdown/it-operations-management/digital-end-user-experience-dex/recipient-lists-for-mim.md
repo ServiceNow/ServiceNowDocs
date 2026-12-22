@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [recipient lists, major incident management \(mim\), mim notifications, customize recipient list, targeted communications]
 breadcrumb: [Administer, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize recipient list for Major Incident Management updates

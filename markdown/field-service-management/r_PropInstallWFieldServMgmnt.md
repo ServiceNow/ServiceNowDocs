@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-10-23"
 reading_time_minutes: 24
 breadcrumb: [Components installed, Reference, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Properties installed with Field Service Management
@@ -164,7 +166,7 @@ work.management.work.spacing
 
 </td><td>
 
-Amount of time \(in minutes\) to add between the end of a task and the travel start of the next. An example of a valid time value is 10.-   Type: Integer
+Amount of time \(in minutes\) to add between the end of a task and the travel start of the next. An example of a valid time value is 10. This property applies only when the next task is at a different location. It doesn't add time between tasks at the same location.-   Type: Integer
 -   Default value: 0
 -   Location: **Field Service** &gt; **Administration** &gt; **Properties**
 
@@ -294,7 +296,7 @@ Default scheduled start date added to work order task. If value set to false, th
 
 </td></tr><tr><td>
 
-sn\_fsm.wm\_weekly\_resource\_span
+sn\_fsm.use\_wm\_weekly\_resource\_span
 
 </td><td>
 
@@ -307,7 +309,7 @@ Turns table denormalization for Field Service Management on or off.-   Type: tru
 
 </td></tr><tr><td>
 
-sn\_fsm.wm\_weekly\_resource\_span.number\_of\_ weeks\_in\_past
+sn\_fsm.wm\_weekly\_resource\_span.number\_of\_weeks\_in\_past
 
 </td><td>
 
@@ -322,7 +324,7 @@ The number of weeks in past that the denormalized table stores data. If you navi
 
 </td></tr><tr><td>
 
-sn\_fsm.wm\_weekly\_resource\_span.number\_of\_weeks\_in future
+sn\_fsm.wm\_weekly\_resource\_span.number\_of\_weeks\_in\_future
 
 </td><td>
 
@@ -1272,6 +1274,16 @@ sn\_fsm\_disp\_wrkspc.dispatcher\_workspace.calendar\_display\_time\_format
 
 Sets the time format for the Dispatcher Workspace calendar, including the stacked time zone row headers. The default hides seconds. The user's platform time format is not changed.-   Type: string
 -   Default value: HH:mm
+-   Location: System Properties list \[sys\_properties\] table
+
+</td></tr><tr><td>
+
+sn\_fsm\_disp\_wrkspc.dispatcher\_workspace.task\_recommendation\_min\_drag\_minutes
+
+</td><td>
+
+Sets the minimum length of time, in minutes, that a user must select on a technician’s calendar row before task recommendations open. Selections shorter than this value do nothing. If the value is missing, empty, zero, or not a number, the default of 15 is used.-   Type: Integer
+-   Default value: 15
 -   Location: System Properties list \[sys\_properties\] table
 
 </td></tr><tr><td>

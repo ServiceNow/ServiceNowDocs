@@ -9,6 +9,8 @@ last_updated: "2026-09-29"
 reading_time_minutes: 2
 keywords: [verify, Reverse Tunnel, private relay, ports, firewall]
 breadcrumb: [Configure, Reverse Tunnel, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Verify outbound network access for a private relay
@@ -35,9 +37,9 @@ The relay connects to multiple gateway hosts, so each gateway host requires two 
 
 2.  Open the relay record.
 
-3.  Open each gateway record in the **Gateways** field and note the **Controller**, **Data Port**, and **Admin Port** values.
+3.  Open each gateway record in the **Gateways** field and note the **FQDN**, **Data Port**, and **Admin Port** values.
 
-    The Controller value is the gateway host. Use only the hostname, without the `https://` prefix.
+    The FQDN value is the gateway host to test. Don't use the **Controller** value, which is the address of the Gateway Controller that manages the gateway. Gateways in the same cluster share the same Controller value. A connection test against the Controller value doesn't check the tunnel.
 
 4.  Open a command shell on the relay host machine.
 
@@ -45,7 +47,7 @@ The relay connects to multiple gateway hosts, so each gateway host requires two 
     -   On Linux, open a terminal.
 5.  For each gateway host, test the connection on the data port and the admin port.
 
-    **Note:** Replace *gateway-host* with the hostname from a Controller value. If the data port or admin port values in the record differ from 4281 and 4290, use the values from the record.
+    **Note:** Replace *gateway-host* with the hostname from an FQDN value. If the data port or admin port values in the record differ from 4281 and 4290, use the values from the record.
 
     On Windows, run the following commands:
 
@@ -111,5 +113,5 @@ If a command doesn't report success, the connection to that hostname and port fa
 
 ## What to do next
 
-Register backend services to the relay. For details, see [Connect a private relay to the Reverse Tunnel gateway](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/connect-customer-relay.md).
+Continue with the remaining steps in [Connect a private relay to the Reverse Tunnel gateway](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/connect-customer-relay.md) to register service endpoints and set up the Zero Copy Connectors connection.
 

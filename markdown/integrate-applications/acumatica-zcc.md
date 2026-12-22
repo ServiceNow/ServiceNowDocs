@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Acumatica connector, REST connector, zero-copy connector, ERP data, data fabric]
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Acumatica \(REST\)
@@ -21,9 +23,7 @@ Connection admins set up connections to Acumatica in the Zero Copy Connector Hub
 
 This connector is available starting with Australia patch 6.
 
-**Note:**
-
-Acumatica is a **REST** connector. Before you set up this connection, review [REST connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/rest-connectors.md)for prerequisites, authentication requirements, and API consumption considerations.
+Acumatica is a REST connector. Before you set up this connection, review [REST connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/rest-connectors.md)for prerequisites, authentication requirements, and API consumption considerations.
 
 The Acumatica connector currently supports one table.
 

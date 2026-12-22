@@ -14,6 +14,8 @@ breadcrumb: [Agentic workflows, Configure, Telecommunications Customer 360, Tele
 
 Duplicate and activate the Telecommunications Customer 360 agentic workflows, and complete any additional setup a specific workflow requires.
 
+Agentic workflows are inactive when you install the application. Activate each workflow, the AI agents it uses, and its triggers in the AI Agent Studio.
+
 Agentic workflows included with the base system are read-only. Before you use one, duplicate it and activate it, along with any AI agents and triggers it depends on. See [Duplicate an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/clone-aia-usecase.md) and [Activate an agentic workflow template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-aia-use-case.md).
 
 **Parent Topic:**[Configure ServiceNow Otto for TMT](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/configure-servicenow-otto-c360.md)

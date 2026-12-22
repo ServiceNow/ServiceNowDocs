@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [ACL assessment, data visualization ACL assessment, report\_view ACL]
 breadcrumb: [Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # ACL Assessment for Data Visualizations
@@ -16,7 +19,9 @@ Use the ServiceNow® ACL Assessment for Data Visualizations to identify data vis
 
 ## Application components
 
-Use the Report ACL dashboard to identify data visualizations and Core UI reports that users aren't able to see. If the owner doesn't meet ACL constraints, ACLs can even block report creators from their own data visualizations and reports. Consider a report shared with all ITIL users. A table or table column the report is based on limits access to those users with an admin role. In this case, most users with the itil role aren’t able to view the report. The application identifies both the users and the data visualizations and reports. Using the information from the assessment, you can ignore users and visualizations and address them later.
+Use the Report ACL dashboard to identify data visualizations and Core UI reports that users aren't able to see. If the owner doesn't meet ACL constraints, ACLs can even block report creators from their own data visualizations and reports.
+
+Consider a report shared with all ITIL users. A table or table column the report is based on limits access to those users with an admin role. In this case, most users with the itil role aren’t able to view the report. The application identifies both the users and the data visualizations and reports. Using the information from the assessment, you can ignore users and visualizations and address them later.
 
 The scan evaluates all data visualizations and reports against the report\_view ACLs on the instance. It also identifies tables without report\_view ACLs and evaluates which users won’t pass the READ ACLs on a table. The ACL assessment then allows you to address users in both categories: those who don't pass report\_view ACLs, and those who don't pass read ACLs on data visualizations and reports that have no report\_view ACLs.
 

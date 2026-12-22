@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist for SPM supported versions, Now Assist for SPM licensing requirements, Now Assist for SPM application information]
 breadcrumb: [AI skills in Project Workspace, Explore, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Supporting information for ServiceNow Otto for Strategic Portfolio Management

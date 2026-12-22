@@ -1,13 +1,13 @@
 ---
 title: ServiceNow Otto for Hardware Asset Management \(HAM\) release notes
-description: The ServiceNow Otto for Hardware Asset Management \(HAM\) application brings agentic AI to Hardware Asset Management. See the following sections for release notes by version.This version includes support for Gemma, a third-party LLM model.
+description: The ServiceNow Otto for Hardware Asset Management \(HAM\) application brings agentic AI to Hardware Asset Management. See the following sections for release notes by version.Starting this version, AI agents, AI skills, triggers of agentic workflows, and agentic workflows are inactive by default. Administrators with the system administrator or sn\_aia.admin role must activate them before use.This version includes support for Gemma, a third-party LLM model.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/servicenow-otto-for-ham-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-30"
 reading_time_minutes: 1
-breadcrumb: [Asset Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Asset Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Hardware Asset Management \(HAM\) release notes
@@ -22,7 +22,7 @@ The ServiceNow Otto for Hardware Asset Management \(HAM\) application brings age
 
 See [ServiceNow Otto for Hardware Asset Management \(HAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/now-assist-ham.md) for more information.
 
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+**Important:** For Now LLM Service model updates for each release, see .
 
 ## Activation and other requirements
 
@@ -32,6 +32,17 @@ See [ServiceNow Otto for Hardware Asset Management \(HAM\)](https://raw.githubus
 
 
 **Parent Topic:**[Asset Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-asset-management-rn-landing.md)
+
+## Version 5.3.0
+
+Starting this version, AI agents, AI skills, triggers of agentic workflows, and agentic workflows are inactive by default. Administrators with the system administrator or sn\_aia.admin role must activate them before use.
+
+### What's changed
+
+-   **All generative AI skills, AI agents, and agentic workflows are inactive by default**
+
+    Starting with December 2026, all AI assets \(generative AI skills, AI agents, triggers of agentic workflows, and agentic workflows\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the AI Admin Hub. To turn on AI agents or agentic workflows, use .
+
 
 ## Version 5.1.0
 

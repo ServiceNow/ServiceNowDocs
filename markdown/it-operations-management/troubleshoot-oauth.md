@@ -8,6 +8,8 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Troubleshoot, Reference, Synthetic monitoring, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # OAuth issues
@@ -24,7 +26,7 @@ Your OAuth provider and server have different refresh time periods. Refresh time
 
 ## Remedy
 
-Refer to your OAuth provider's documentation when configuring OAuth. See  for more information.
+Refer to your OAuth provider's documentation when configuring OAuth. See [OAuth inbound and outbound authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/api-inbound-and-outbound.md) for more information.
 
 **Parent Topic:**[Troubleshoot synthetic monitors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/troubleshoot-synthetic-monitors.md)
 

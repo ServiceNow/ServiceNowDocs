@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Product Support for Technology, Proactive Service Experience Workflow, Technology product support case]
-breadcrumb: [Telecommunications, Media, and Technology release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Telecommunications, Media, and Technology release notes, Product release notes]
 ---
 
 # Product Support for Technology release notes

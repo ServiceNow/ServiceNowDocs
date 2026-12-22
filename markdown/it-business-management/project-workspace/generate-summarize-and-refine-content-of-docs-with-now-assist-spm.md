@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto skill, ServiceNow Otto, Gen AI, Generative AI, Strategic Portfolio Management, SPM]
 breadcrumb: [Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate and improve Docs content with ServiceNow Otto for Strategic Portfolio Management
@@ -35,15 +37,15 @@ This task will be explained using Project Workspace as the example.
 
 2.  From your Doc, open the page you want to work with and use ServiceNow Otto for any of your use cases.
 
-<table id="choicetable_l3j_vx2_lgc"><thead><tr><th align="left" id="d224217e130">
+<table id="choicetable_l3j_vx2_lgc"><thead><tr><th align="left" id="d229780e132">
 
 Choice
 
-</th><th align="left" id="d224217e133">
+</th><th align="left" id="d229780e135">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d224217e139">
+</th></tr></thead><tbody><tr><td id="d229780e141">
 
 **Work with content of the whole page**
 
@@ -59,7 +61,7 @@ Some examples are:
     -   For product teams: **Analyze the customer feedback comments in this Doc, group into top 5 themes, and suggest top 3 enhancements for highest impact.**
  **Note:** Now Assist uses the context from your Doc page to generate a response.
 
-</td></tr><tr><td id="d224217e187">
+</td></tr><tr><td id="d229780e189">
 
 **Refine, elaborate, or improve the existing content within the page.**
 
@@ -75,7 +77,7 @@ Some examples are:
     -   **Rewrite this in a casual tone.**
 \[Omitted image "na-inline-open-text.png"\] Alt text: Sample of a ServiceNow Otto inline prompt for selected content on the page.
 
-</td></tr><tr><td id="d224217e238">
+</td></tr><tr><td id="d229780e240">
 
 **Take assistance on a blank page.**
 
@@ -92,7 +94,7 @@ Some examples are:
 
 \[Omitted image "na-blank-page-nacm.png"\] Alt text: Sample of creating first draft for a page using Otto.
 
-</td></tr><tr><td id="d224217e292">
+</td></tr><tr><td id="d229780e294">
 
 **Answer questions in the context of this Doc.**
 

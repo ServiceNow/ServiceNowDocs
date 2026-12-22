@@ -6,8 +6,18 @@ canonical_url: https://www.servicenow.com/docs/r/customer-service-management/c\_
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Use Customer Service Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage contacts from the customer portal
@@ -141,15 +151,15 @@ Role required: sn\_customerservice.customer\_admin, sn\_customerservice.partner\
 
 3.  In the Actions list, select one of the following links.
 
-<table id="choicetable_fnc_gct_lrb"><thead><tr><th align="left" id="d254904e807">
+<table id="choicetable_fnc_gct_lrb"><thead><tr><th align="left" id="d263435e815">
 
 Choice
 
-</th><th align="left" id="d254904e810">
+</th><th align="left" id="d263435e818">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d254904e816">
+</th></tr></thead><tbody><tr><td id="d263435e824">
 
 **Disable login**
 
@@ -157,7 +167,7 @@ Description
 
 Disables the login for this contact. When the login is disabled, the contact can’t access the customer portal.This link is displayed if the login is enabled.
 
-</td></tr><tr><td id="d254904e828">
+</td></tr><tr><td id="d263435e836">
 
 **Enable login**
 

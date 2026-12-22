@@ -6,9 +6,17 @@ canonical_url: https://www.servicenow.com/docs/r/platform-administration/connect
 release: brazil
 topic_type: concept
 last_updated: "2026-09-18"
-reading_time_minutes: 4
+reading_time_minutes: 5
 keywords: [controller instance, managed instances, Multi-Instance Setup, controller instance, Multi-Instance Setup, production instance, add instance, automatic scan, managed instances, action needed, approve request, resend request]
 breadcrumb: [Multi-Instance Setup, Multi-Instance Management, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Connecting controller and managed instances
@@ -70,15 +78,15 @@ The environment type can be used by other ServiceNow applications that use Multi
 
 3.  From the pop-up window, select one of the following options for adding instances.
 
-<table><thead><tr><th align="left" id="d323432e311">
+<table><thead><tr><th align="left" id="d332675e317">
 
 Option
 
-</th><th align="left" id="d323432e314">
+</th><th align="left" id="d332675e320">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d323432e320">
+</th></tr></thead><tbody><tr><td id="d332675e326">
 
 **Run scan**
 
@@ -90,7 +98,7 @@ Run a scan to automatically discover related non-production instances. The scan 
 2.  Select **Save and request access**.
 If no instances are discovered, select **Add another instance** to add instances manually instead.
 
-</td></tr><tr><td id="d323432e347">
+</td></tr><tr><td id="d332675e353">
 
 **Skip and set up manually**
 
@@ -130,15 +138,15 @@ Role required: sn\_amf.amf\_core\_admin or admin
 
 1.  Navigate to a request in one of the following ways depending on the instance type.
 
-<table id="choicetable_rjs_qcs_lkc"><thead><tr><th align="left" id="d323432e488">
+<table id="choicetable_rjs_qcs_lkc"><thead><tr><th align="left" id="d332675e496">
 
 Option
 
-</th><th align="left" id="d323432e491">
+</th><th align="left" id="d332675e499">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d323432e497">
+</th></tr></thead><tbody><tr><td id="d332675e505">
 
 **From the non-production instance**
 
@@ -146,7 +154,7 @@ Description
 
 Navigate to **All** &gt; **Multi-Instance Management** &gt; **Instance Configuration** &gt; **Manager Instances**.
 
-</td></tr><tr><td id="d323432e521">
+</td></tr><tr><td id="d332675e529">
 
 **From the controller instance**
 

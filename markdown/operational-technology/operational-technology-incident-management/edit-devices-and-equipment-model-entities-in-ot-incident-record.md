@@ -9,7 +9,9 @@ classification: operational-technology-incident-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Operational Technology Incident Management, Operational Technology]
+breadcrumb: [Managing OT incidents, Use, Operational Technology Incident Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Edit the related devices and equipment model entities in an incident record
@@ -32,15 +34,15 @@ Role required: sn\_ot\_incident\_write or sn\_ot\_incident\_admin
 
 5.  Add or remove a related OT device.
 
-<table id="choicetable_x1v_mk5_g1c"><thead><tr><th align="left" id="d69085e132">
+<table id="choicetable_x1v_mk5_g1c"><thead><tr><th align="left" id="d70173e134">
 
 Action
 
-</th><th align="left" id="d69085e135">
+</th><th align="left" id="d70173e137">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d69085e141">
+</th></tr></thead><tbody><tr><td id="d70173e143">
 
 **Add a related OT device from the incident record**
 
@@ -52,7 +54,7 @@ Description
 4.  Select **Add**.
 
 
-</td></tr><tr><td id="d69085e171">
+</td></tr><tr><td id="d70173e173">
 
 **Remove a related OT device from the incident record**
 
@@ -70,5 +72,5 @@ Description
 6.  Add or remove an equipment model entity from an incident record by repeating steps 4 and 5 but in the Impacted Equipment Model Entities related list.
 
 
-**Parent Topic:**[Using Operational Technology Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-incident-management/using-operational-technology-incident-mgt.md)
+**Parent Topic:**[Managing OT incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-incident-management/managing-ot-incidents.md)
 

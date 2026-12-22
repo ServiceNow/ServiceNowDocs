@@ -20,6 +20,8 @@ The **glide.outbound.sslv3.disabled** system property controls the desired trans
 
 Ensure that the **glide.outbound.sslv3.disabled** system property exists in the System Properties \[sys\_properties\] table and is set to the value **true**. If the property does not appear in the System Properties \[sys\_properties\] table, add a new record.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/customer-relationships-and-access-management.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-04"
+reading_time_minutes: 4
 breadcrumb: [Customer Data Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer relationships and access management
@@ -48,7 +50,7 @@ sn\_customerservice\_responsibility\_def
 
 </td><td>
 
-Defines what a party can do \(view, comment, escalate, close, approve, and other named actions\). Declarative; actions are configured, not coded.Every relationship and team-membership entity refers to a Responsibility Definition.
+Names the role that a party plays in a relationship, such as Account Manager or Authorized Representative. A responsibility doesn't grant access by itself; the responsibility access configurations that reference it decide which records the party can read, write, or create.Every relationship and team-membership entity refers to a Responsibility Definition.
 
 </td></tr><tr><td>
 
@@ -68,7 +70,7 @@ Related party configuration
 
 </td><td>
 
- 
+sn\_customerservice\_related\_party\_configuration
 
 </td><td>
 
@@ -80,7 +82,7 @@ Sold product related party
 
 </td><td>
 
- 
+sn\_install\_base\_sold\_product\_related\_party
 
 </td><td>
 
@@ -92,7 +94,7 @@ Install base related party
 
 </td><td>
 
- 
+sn\_install\_base\_related\_party
 
 </td><td>
 
@@ -104,7 +106,7 @@ Case related party
 
 </td><td>
 
- 
+sn\_customerservice\_related\_party
 
 </td><td>
 
@@ -116,7 +118,7 @@ Service Organization Member Responsibility
 
 </td><td>
 
- 
+sn\_csm\_svc\_org\_member\_responsibility
 
 </td><td>
 
@@ -128,7 +130,7 @@ Relationship type
 
 </td><td>
 
- 
+relationship\_type
 
 </td><td>
 
@@ -138,6 +140,8 @@ Name of a relationship, such as partner, supplier, or broker.Referenced by accou
 </table>## Entities that depend on the framework
 
 Every relationship and team-membership entity in Customer Data Foundation refers to the framework. This is what makes it an umbrella: any change to a responsibility definition or a relationship type applies consistently to every entity that uses it.
+
+**Note:** Modifying or deleting a responsibility definition can affect access for every relationship that references it. For more information, see [Create a responsibility definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/t_CreateAResponsibilityDefinition.md).
 
 |Entity|Refers to|
 |------|---------|
@@ -163,7 +167,9 @@ Every relationship and team-membership entity in Customer Data Foundation refers
 
 [Create a responsibility definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/t_CreateAResponsibilityDefinition.md)
 
-[Configure access through the responsibility access configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/declarative-resposibility-framework.md)
+[Configure access through the responsibility access configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
+
+[Register a custom relationship table with CSM framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/register-custom-relationship-table-cam.md)
 
 [Create related party configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/adding-related-party-config-to-case.md)
 

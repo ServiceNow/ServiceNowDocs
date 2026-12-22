@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow CPQ integration with Salesforce B2B Commerce, ServiceNow CPQ with other apps, Integrate, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Salesforce amendments and ServiceNow CPQ
@@ -22,7 +24,7 @@ The ServiceNow CPQ Extension for Salesforce CPQ must be installed in the org.
 
 ## How the amendments feature works
 
-When an amendment is created from a contract, generating a CPQ quote and CPQ quote lines, a ServiceNow CPQ trigger on the CPQ quote line automatically populates the Committed Configuration ID from the related subscription record and sets the Action Context to Amend.
+When an amendment is created from a contract, a CPQ quote and CPQ quote lines are generated. A ServiceNow CPQ trigger on the CPQ quote line automatically populates the Committed Configuration ID from the related subscription record and sets the Action Context to Amend.
 
 When a reconfiguration of the quote line is saved, the configuration line item includes the prior quantity and price.
 
@@ -42,4 +44,6 @@ The following fields are added to facilitate this functionality.
 |SBQQ Subscription c|LGK BomData c|
 
 You can disable this functionality in Setup &gt; Custom Settings &gt; Manage ServiceNow CPQ Tenant &gt; Edit &gt; Disable Amendment Triggers.
+
+**Parent Topic:**[ServiceNow CPQ integration with Salesforce B2B Commerce](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/logik_io_integration_with_salesforce_b2b_commerce.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create an external link, Quick links, Setup Employee Center browse experience features, Configuring Employee Center, Employee Center, Employee Center \(Pro\), Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Grant or restrict access to an external link
@@ -30,15 +32,15 @@ Role required: sp\_admin, taxonomy\_admin, or taxonomy\_manager
 
 3.  To grant access to the external link, click the **Available For** tab.
 
-<table><thead><tr><th align="left" id="d596539e82">
+<table><thead><tr><th align="left" id="d608136e84">
 
 To
 
-</th><th align="left" id="d596539e85">
+</th><th align="left" id="d608136e87">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d596539e91">
+</th></tr></thead><tbody><tr><td id="d608136e93">
 
 **Add a new user criteria**
 
@@ -49,7 +51,7 @@ Do this
 3.  Click **Submit**.
 
 
-</td></tr><tr><td id="d596539e125">
+</td></tr><tr><td id="d608136e127">
 
 **Edit an existing user criteria**
 
@@ -63,15 +65,15 @@ Do this
 </td></tr></tbody>
 </table>4.  To restrict access to the external link, click the **Not Available For** tab.
 
-<table><thead><tr><th align="left" id="d596539e171">
+<table><thead><tr><th align="left" id="d608136e173">
 
 To
 
-</th><th align="left" id="d596539e174">
+</th><th align="left" id="d608136e176">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d596539e180">
+</th></tr></thead><tbody><tr><td id="d608136e182">
 
 **Add a new user criteria**
 
@@ -82,7 +84,7 @@ Do this
 3.  Click **Submit**.
 
 
-</td></tr><tr><td id="d596539e214">
+</td></tr><tr><td id="d608136e216">
 
 **Edit an existing user criteria**
 

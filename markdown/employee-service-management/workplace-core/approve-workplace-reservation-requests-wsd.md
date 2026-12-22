@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage, Workplace Core, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Approve employee workplace reservation requests
@@ -26,15 +28,15 @@ Role required: approver\_user
 
 1.  Navigate to a reservation approval task.
 
-<table id="choicetable_dpt_bjp_zlb"><thead><tr><th align="left" id="d492338e73">
+<table id="choicetable_dpt_bjp_zlb"><thead><tr><th align="left" id="d502000e75">
 
 Application
 
-</th><th align="left" id="d492338e76">
+</th><th align="left" id="d502000e78">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d492338e82">
+</th></tr></thead><tbody><tr><td id="d502000e84">
 
 **Now Mobile**
 
@@ -57,7 +59,7 @@ In the Now Mobile app, open a task from the My Tasks section.
 
 [Import your workspaces data from an Excel spreadsheet]()
 
-[]()
+[Add a space type configuration]()
 
 [Configure a workplace card]()
 

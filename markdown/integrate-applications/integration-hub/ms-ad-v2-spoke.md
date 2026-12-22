@@ -7,8 +7,8 @@ release: brazil
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 8
+last_updated: "2026-12-14"
+reading_time_minutes: 9
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
 
@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Active Directory v2 spoke v2.5.3 is the latest version. For version history of the spoke, see [Microsoft AD v2 spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-ad-v2.html).
+Microsoft Active Directory v2 spoke v2.5.4 is the latest version. For version history of the spoke, see [Microsoft AD v2 spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-ad-v2.html).
 
 ## Supported versions
 
@@ -34,7 +34,7 @@ This spoke was built for Microsoft Active Directory.
 
 ## Spoke requirements
 
-Ensure that Active Directory Web Services \(ADWS\) is deployed in the same server where Microsoft Active Directory is installed. The MID server can access the Active Directory Web Services \(ADWS\) at port 9389. For more information about ADWS deployment, see Microsoft documentation.
+Ensure that Active Directory Web Services \(ADWS\) is deployed in the same server where Microsoft Active Directory is installed. The MID server can access the Active Directory Web Services \(ADWS\) at port 9389 and the Lightweight Directory Access Protocol \(LDAP\) at port 389. For more information about ADWS deployment, see Microsoft documentation.
 
 In the MID Server and Microsoft Active Directory v2 server, run the following PowerShell commands to install the Active Directory module:
 
@@ -52,7 +52,10 @@ If you’re having trouble installing the app, ensure that these dependent plugi
 -   IHUB Spoke Util Pack \(com.snc.ihub\_spoke\_util\_pack\)
 -   ServiceNow IntegrationHub Action Step - PowerShell \(com.glide.hub.action\_step.powershell\)
 
-**Note:** If used outside the spoke implementation, some of these plugins are licensable features and require licenses.
+**Note:**
+
+-   If used outside the spoke implementation, some of these plugins are licensable features and require licenses.
+-   The spoke has a single domain controller design and hence, concurrent requests fail.
 
 ## Spoke actions
 
@@ -296,7 +299,11 @@ Delete Computer
 
 </td><td>
 
-Deletes a computer account from the Active Directory \(AD\).
+Deletes a computer account from the Active Directory \(AD\).**Note:** This action deletes only the computer account. Child objects under the computer aren't deleted. If the computer has child objects, the action doesn't delete them.
+
+To delete the child object, use the Delete Object spoke action.
+
+Set Enable Recursive to also remove every child object under the computer account. Recursive deletion removes child objects even if they're protected from accidental deletion. The action doesn't clear the protection flag, so if a protected object must be deleted, remove the protection outside first.
 
 </td></tr><tr><td rowspan="5">
 
@@ -471,9 +478,12 @@ For information about setting up the spoke, see [Set up the Microsoft Active Dir
 
 ## MID Server requirements
 
-To use these actions, your instance must have a MID Server set up and configured to use PowerShell. For more information about running actions on the MID Server, see [Integration steps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/integration-steps.md). For more information about the MID Server, see [MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-landing.md).
+To use these actions, your instance must have a MID Server set up and configured to use PowerShell. Ensure that you set up the MID Server using the MID server user role \(mid\_server\). For more information about running actions on the MID Server, see [Integration steps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/integration-steps.md). For more information about the MID Server, see [MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-landing.md).
 
 To set up the MID Server for this spoke, see [Set up MID Server for a spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/config-adv-mid-settings-for-oauth-on-mid.md).
 
-**Note:** You must install the MID Server and Microsoft Active Directory on different servers.
+**Note:**
+
+-   You must install the MID Server and Microsoft Active Directory on different servers.
+-   For information about the commonly faced issues and their workarounds, see [Knowledge Base article - KB1513725](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1513725).
 

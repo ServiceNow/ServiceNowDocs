@@ -9,7 +9,9 @@ classification: financial-services-payment-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Managing payment claims and debit approvals, Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Managing payment claims and debit approvals, Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a case for an external claim
@@ -40,7 +42,7 @@ With this procedure, you can also create cases for internal claims.
 
 6.  On the form, fill in the required fields and any other information that is related to the claim that you've received from the sender bank.
 
-    For information on the Claim form field descriptions, see [Field descriptions for a claim case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/claim-form-fields.md).
+    For information on the Claim form field descriptions, see [Field descriptions for a claim case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/claim-form-fields.md).
 
 7.  Click **Save**.
 

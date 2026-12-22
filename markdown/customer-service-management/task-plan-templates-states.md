@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/task-plan-templates-states.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-11-23"
+reading_time_minutes: 3
 breadcrumb: [Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Task plan templates states and actions
@@ -66,7 +68,7 @@ Publish
 
 </td><td>
 
-Selecting **Publish** moves an active task plan template from the Draft state to Published. When a task plan template is in the Published state, the fields on the Task Plan Template form are read-only.Publishing a task plan requires the sn\_task\_plan\_template.writer role.
+Selecting **Publish** moves an active task plan template from the Draft state to Published. When a task plan template is in the Published state, the fields on the Task Plan Template form are read-only, except for some fields such as **Owner** and **Global**.Publishing a task plan template requires the sn\_task\_plan.writer, sn\_task\_plan.creator, or sn\_task\_plan.admin role.
 
 **Note:** The system displays a confirmation message when publishing a task plan template. When the user confirms the action, the system publishes the task plan template.
 
@@ -103,7 +105,7 @@ Deactivate
 
 </td><td>
 
-Select the task plan template in the list and then select **Deactivate** to disable the **Active** field on the Task Plan Template form.Deactivating a task plan template requires the sn\_task\_plan\_template.writer role.
+Select the task plan template in the list and then select **Deactivate** to disable the **Active** field on the Task Plan Template form.Deactivating a task plan template requires the sn\_task\_plan.writer, sn\_task\_plan.creator, or sn\_task\_plan.admin role. A user with only the sn\_task\_plan.writer role can deactivate only the templates they own.
 
 **Note:** The system displays a confirmation message before deactivating a task plan template. When the user confirms the action, the system disables the **Active** field on the task plan template.
 

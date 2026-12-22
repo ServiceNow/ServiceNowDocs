@@ -33,7 +33,7 @@ Core UI is required to use Connect.
 
 **Explore**
 
- -   [Upgrade to New York](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/upgrade.md)
+ -   Upgrade to New York
 -   [Connect interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/connect/c_connect-interface.md)
 -   [Connect Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/connect/c_Collaboration.md)
 -   [Connect Support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/connect/c_ConnectSupport.md)

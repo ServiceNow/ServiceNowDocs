@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a change request, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a change request from a configuration item \(CI\)
@@ -32,7 +34,7 @@ Role required: itil, admin, or sn\_change\_write
 
 3.  Select one of the following options from the Actions list.
 
-<table id="choicetable_b3q_mzg_mw"><tbody><tr><td id="d183093e93">
+<table id="choicetable_b3q_mzg_mw"><tbody><tr><td id="d328974e95">
 
 **Add to existing Change Request**
 
@@ -40,7 +42,7 @@ Role required: itil, admin, or sn\_change\_write
 
 Select this option to associate the CIs with an existing change request.
 
-</td></tr><tr><td id="d183093e102">
+</td></tr><tr><td id="d328974e104">
 
 **Add to new Change Request**
 

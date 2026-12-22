@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [Hybrid Analysis, installation, configuration]
 breadcrumb: [Hybrid Analysis integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install and configure Hybrid Analysis
@@ -18,7 +23,7 @@ Before you run the integration on your instance, complete the installation and c
 
 ## Before you begin
 
-Complete the following setup checklist prior to installation. These setup tasks are required for a smooth installation and configuration.
+Complete the following setup checklist before installation. These setup tasks are required for a smooth installation and configuration.
 
 <table id="table_xxz_jyj_4cb"><thead><tr><th>
 
@@ -53,7 +58,7 @@ Verify that the ServiceNow core applications that are required to support the in
 
 For the Madrid release and later family releases, the com.snc.si\_dep plugin is required. This plugin automatically installs all the dependencies that are required to support the Security Incident Response product. Install and activate this plugin before installing and activating the other Security Operations applications.
 
- The following Security Operations applications must be installed and activated from the ServiceNow Store. Install and then activate one application at a time in the order listed below to ensure a smooth installation:
+ The following Security Operations applications must be installed and activated from the ServiceNow Store. Install and then activate one application at a time in the following order for a smooth installation:
 
 1.  Security Integration Framework
 2.  Security Support Common
@@ -75,11 +80,11 @@ Perform the following steps to update system properties and install and configur
 
     The **System Properties** list is displayed.
 
-2.  Click **New**.
+2.  Select **New**.
 
     A new record is displayed.
 
-3.  Fill in the fields, or select the values listed in the following table and click **Submit**.
+3.  Fill in the fields, or select the values listed in the following table and select **Submit**.
 
     |Field name|Value|
     |----------|-----|
@@ -93,11 +98,11 @@ Perform the following steps to update system properties and install and configur
 
 5.  After the installation completes, navigate to **Integrations** &gt; **Integrations Configurations** and locate the Hybrid Analysis tile.
 
-6.  Click **Configure**.
+6.  Select **Configure**.
 
     \[Omitted image "hybrid-analysis-configure-tile.png"\] Alt text: A description of the app and the button used to initiate the configuration.
 
-7.  In the **Hybrid Analysis Configuration** dialog box, enter the API key you obtained from the Hybrid Analysis website and click **Submit**.
+7.  In the **Hybrid Analysis Configuration** dialog box, enter the API key you obtained from the Hybrid Analysis website and select **Submit**.
 
     \[Omitted image "hybrid-analysis-api-key-new.png"\] Alt text: The configuration fields populated with encrypted account information.
 

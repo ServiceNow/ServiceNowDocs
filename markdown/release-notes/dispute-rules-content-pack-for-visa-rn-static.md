@@ -9,7 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Dispute Rules Content Pack for Visa, Visa disputes, chargeback eligibility, Visa Core Rules, Visa Product and Service Rules, dispute categories, transaction processing, Financial Services Card Operations, release notes, activation, installation, Visa, chargeback, dispute rules, reason codes, eligibility rules, transaction data, fraud, AVS, Address Verification Service, authorization, financial services]
 audience: [administrator, administrator]
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
+category: Financial Services
 ---
 
 # Dispute Rules Content Pack for Visa release notes
@@ -22,7 +23,7 @@ The ServiceNow® Dispute Rules Content Pack for Visa application supports the in
 -   Determine chargeback eligibility for the disputed transactions based on the Visa Core Rules and Visa Product and Service Rules.
 -   Categorize disputes for accurate transaction processing.
 
-See [Dispute Rules Content Pack for Visa](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-rules-content-pack-for-visa-landing-page-1.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -43,7 +44,7 @@ This release keeps Visa chargeback dispute evaluation accurate by updating eligi
 
 ### What's new
 
--   **[New transaction data fields for chargeback rule evaluation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-rules-content-pack-for-visa-landing-page-1.md)**
+-   **New transaction data fields for chargeback rule evaluation**
 
     Added 38 new fields to the Financial Transaction record to support the updated Visa chargeback eligibility rules for reason codes 10.4 and 11.3.
 

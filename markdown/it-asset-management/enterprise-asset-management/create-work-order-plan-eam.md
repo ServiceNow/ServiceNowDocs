@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Asset work order plans, Manage work orders for your enterprise assets, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a work order plan for enterprise assets
@@ -30,15 +32,15 @@ A work order plan can be created for individual enterprise assets and asset grou
 
 1.  Create a work order plan.
 
-<table id="choicetable_zfb_tsx_j3c"><thead><tr><th align="left" id="d355671e77">
+<table id="choicetable_zfb_tsx_j3c"><thead><tr><th align="left" id="d364365e79">
 
 Create from
 
-</th><th align="left" id="d355671e80">
+</th><th align="left" id="d364365e82">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d355671e86">
+</th></tr></thead><tbody><tr><td id="d364365e88">
 
 **Work management view**
 
@@ -52,7 +54,7 @@ A list of existing work order plans is displayed.
 3.  Select **New**.
 
 
-</td></tr><tr><td id="d355671e127">
+</td></tr><tr><td id="d364365e129">
 
 **Asset group**
 

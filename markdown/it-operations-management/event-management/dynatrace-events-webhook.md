@@ -1,30 +1,32 @@
 ---
 title: Integrate Dynatrace with basic authentication
-description: Integrate Dynatrace with Event Management by adding a standard webhook in the Dynatrace console.
+description: Integrate Dynatrace with Event Management by using basic authentication in the Dynatrace console.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/event-management/dynatrace-events-webhook.html
 release: brazil
 product: Event Management
 classification: event-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Integrate Dynatrace platform events, Integrate with push connectors, Configure a push connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate Dynatrace with basic authentication
 
-Integrate Dynatrace with Event Management by adding a standard webhook in the Dynatrace console.
+Integrate Dynatrace with Event Management by using basic authentication in the Dynatrace console.
 
 ## Before you begin
 
 Ensure that the Event Management Connectors \(sn\_em\_connector\) plugin is installed on the ServiceNow AI Platform instance.
 
-Ensure that configuration items for the hosts managed by Dynatrace exist in the ServiceNow AI Platform instance. These CIs can be physical or virtual and can be either manually created or discovered via IP discovery or Cloud Discovery.
+Complete the prerequisites in [Integrate Dynatrace platform events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/dynatrace-events-integration.md), including verifying that configuration items exist for the hosts managed by Dynatrace.
 
-Confirm you have created a user with an **Identify Type** of **Machine** and the evt\_mgmt\_integration role.
+Create a user in the Users table, or select an existing user, with the **evt\_mgmt\_integration** role.
 
-Roles required: evt\_mgmt\_integration and web\_service\_admin
+Role required: evt\_mgmt\_integration
 
 ## About this task
 
@@ -32,27 +34,18 @@ Configure the Event Management environment for the collection of events from Dyn
 
 ## Procedure
 
-1.  In your Dynatrace console, define Host Naming rules:
+1.  Set up basic authentication on the ServiceNow instance.
 
-    1.  Navigate to **Settings** &gt; **Process and contextualize** &gt; **Naming** &gt; **Host Naming**.
+    1.  Generate a basic auth user: in the authentication section of the Dynatrace integration setup, select **Generate new basic auth user**. The user name and password are shown so you can copy them. Or select an existing user from the list.
+    2.  To create the user manually instead, navigate to **All** &gt; **User Administration** &gt; **Users**, select **New**, and assign the `evt_mgmt_integration` role to the user. This is the only role required.
 
-    2.  Define the Host Naming rules for each cloud provider \(Azure/AWS/GCP\) to uniquely identify a CI from ServiceNow.
+        **Note:** To ensure proper authentication, use the least privileged user with the `evt_mgmt_integration` role, rather than a high privileged user.
 
-    This ensures the ServiceNow CIs can be uniquely identified from the payload received from Dynatrace.
-
-    **Note:** You do not need to create a Host Naming rule for VMware machines because Dynatrace manages them as physical servers.
-
-2.  Define anomaly detection rules:
-
-    1.  Navigate to **Settings** &gt; **Analyze and alert** &gt; **Alerts** &gt; **Hosts**.
-
-    2.  In the **Hosts** tab, define rules on when to create alerts on the managed hosts.
-
-3.  Define the integration settings:
+2.  Classic approach: define the integration settings in the Dynatrace console.
 
     1.  Navigate to **Settings** &gt; **Analyze and alert** &gt; **Notifications** &gt; **Problem notifications**.
 
-    2.  In the Set up custom integration form, add the Webhook URL: `https://<instance-name>.service-now.com/api/sn_em_connector/em/inbound_event?source=dynatrace`
+    2.  In the Set up custom integration form, add the Endpoint URL that you copied from the ServiceNow integration setup.
 
         **Note:**
 
@@ -85,22 +78,18 @@ Configure the Event Management environment for the collection of events from Dyn
         }
         ```
 
-4.  Define the integration settings for the Grail problem event, which ServiceNow® now supports through its new payload.
+3.  Workflow approach: create the connection and workflow in the Dynatrace console.
 
-    1.  Log in to the Dynatrace instance and, from the left-hand panel, select **Workflow**.
-    2.  On the Workflow page, select **+ Workflow** to create a new workflow.
-    3.  Create a blank workflow.
-    4.  In the Select a trigger section, select **Problem trigger**.
-    5.  In the middle workflow section, on the problem trigger tile, add the **Send ITOM event** task.
-    6.  Select **+ Create a new connection**.
-    7.  In the **Connection name** field, enter a name.
-    8.  In the **ServiceNow ITOM Event API URL** field, paste the URL in this format:`https://<instance-name>.service-now.com/api/sn_em_connector/em/inbound_event?source=dynatrace`.
-    9.  In the **Type** field, select **Basic Authentication**, and then select **Create basic authorization header**. The username and password fields appear.
-    10. Enter the user name and password of the relevant user.
+    1.  Prerequisite: the user who creates the connection needs the `settings:objects:read`, `settings:objects:write`, and `settings:schemas:read` permissions where `settings:schemaId = "app:dynatrace.servicenow:itom-event.connection"`.
+    2.  Add a host pattern: navigate to **Settings** &gt; **General** &gt; **External requests** &gt; **New host pattern**. Enter `{your-instance-name}.service-now.com`, or your custom domain if you use one. This allows Workflows to reach the ServiceNow APIs.
+    3.  Grant permissions to Workflows: navigate to **Workflows** &gt; **Settings** &gt; **Authorization settings**. Add `app-settings:objects:read` under **Primary permissions**, along with the standard Workflows permissions.
+    4.  Create the ServiceNow ITOM Event connection: navigate to **Settings** &gt; **Connections** &gt; **ServiceNow** &gt; **ITOM Events** tab, and select **Connection**. Enter a **Connection name**. In **ServiceNow ITOM Event API URL**, paste the Endpoint URL. Under **Type**, select **Basic Authentication \(User and Password\)**, enter the user name and password of the relevant user, and then select **Create**.
 
         **Note:** Ensure the `evt_mgmt_integration` role is assigned to the selected user. For proper authentication, use the least-privileged user with the `evt_mgmt_integration` role rather than a highly privileged user.
 
-    11. Save the workflow and select **Run** to execute the workflow.
+    5.  Create a workflow from the template **Send problem as ITOM event to ServiceNow**, and in the **Send ITOM Event** action, select the connection you created.
+    6.  Review the trigger. By default, it fires for problems in state ACTIVE and CLOSED, for all categories except Info, with a minimum duration of 5 minutes. The filter `isNull(event.severity) or event.severity <= 3` forwards severities 1 to 3 and problems with no severity. Edit the filter if you need severities 4 and 5.
+    7.  Save and run the workflow.
 
 ## Result
 

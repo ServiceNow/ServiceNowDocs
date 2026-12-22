@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/create-scenarios-aia.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-20"
 reading_time_minutes: 2
 keywords: [agentic evaluation, automated evaluation, automatic evaluation, batch testing, test scenarios, test objectives]
 breadcrumb: [AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
@@ -29,21 +29,21 @@ Role required: sn\_aia.admin
 
     After selecting an agentic AI asset, you're directed to the node map view that shows the components, such as AI agents or tools.
 
-3.  Select the pencil icon \[Omitted image "pencil-outline-24.svg"\] to open the guided setup for the agentic AI asset.
+3.  Select **View** to open the guided setup for the agentic AI asset.
 
 4.  Scroll to the **Test scenarios** section, then select **Add scenarios**.
 
 5.  Select an input method.
 
-<table><thead><tr><th align="left" id="d210546e131">
+<table><thead><tr><th align="left" id="d223567e130">
 
 Input method
 
-</th><th align="left" id="d210546e134">
+</th><th align="left" id="d223567e133">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d210546e140">
+</th></tr></thead><tbody><tr><td id="d223567e139">
 
 **__Table records__**
 
@@ -51,7 +51,7 @@ Description
 
 Select records from an existing table to test against. You can use table fields as variables when you craft your test objective. Continue to the next step.
 
-</td></tr><tr><td id="d210546e150">
+</td></tr><tr><td id="d223567e149">
 
 **__Manual entry__**
 

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/adding-related-party-config-to-case.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 breadcrumb: [Configuring customer access management, User management, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create related party configurations
@@ -76,7 +78,7 @@ Default Responsibility
 
 </td><td>
 
-Access level to different entities and the related information.**Note:** Whenever a related party record is created, the **Responsibility** field gets auto-populated from the default responsibility associated with the selected party type​.
+Responsibility definition that's set on new related party records of this type.**Note:** Whenever a related party record is created, the **Responsibility** field gets auto-populated from the default responsibility associated with the selected party type​.
 
 </td></tr><tr><td>
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Contract analysis, AI contract review, Otto Contract Management, Non-standard clauses, Missing clauses, Automated contract analysis, AI-powered review]
 breadcrumb: [Review contract documents, Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Contract review using ServiceNow Otto for Contract Management Pro

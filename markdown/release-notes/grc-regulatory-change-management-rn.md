@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [regulatory change management, ai data explorer, risk assessment, action tasks, alert summarization]
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # Regulatory Change Management release notes
@@ -23,7 +23,7 @@ The ServiceNow® Regulatory Change Management application enables you to check u
 -   Create and track action tasks to implement a regulatory change.
 -   Streamline regulatory alert analysis, summarization, and impact assessment with ServiceNow Otto skills and agentic workflows in Regulatory Change Management.
 
-See [Regulatory Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/reg-change-mgmt-landing-page.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -42,31 +42,31 @@ Regulatory Change Management version 23.0.3 extends AI alert summarization to ev
 
 ### What's changed
 
--   **[Entity filtering in the risk assessment modal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/impact-assessment-tasks.md)**
+-   **Entity filtering in the risk assessment modal**
 
     When you initiate a risk assessment from a regulatory alert, the Evaluate risk impact dialog box includes a **Filter by** drop-down. Use **Entities by Impacted Areas** or **Entities by Recommendations** to scope your entity selection.
 
--   **[Regulatory alert summarization in all regulatory alert states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-alert-summarization.md)**
+-   **Regulatory alert summarization in all regulatory alert states**
 
     Generate a regulatory alert summary in any state. The AI-generated summary includes new sections such as alert overview, scope, actions and outcomes, and velocity analysis. Select **Share to alert summary** to save the summary to the alert record.
 
--   **[Enhanced input data for regulatory alert summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/input-data-rcm-skill.md)**
+-   **Enhanced input data for regulatory alert summarization**
 
     The regulatory alert summarization skill uses additional input data to generate a summary. New input fields include enriched insights, coordinator details, functional domain, and alert type, among others. The skill also incorporates data from the impacted areas and regulatory change tasks related lists.
 
--   **[Regulatory alert number on the Details tab of an alert](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/reg-feed-overview-in-ws.md)**
+-   **Regulatory alert number on the Details tab of an alert**
 
     The regulatory alert number is displayed on the Details tab of a regulatory alert.
 
--   **[New column on regulatory assessment tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/respond-to-a-regulatory-assessment.md)**
+-   **New column on regulatory assessment tasks**
 
     The Regulatory assessments tab in **GRC Tasks** displays the regulatory alert for an assessment in the Record column.
 
--   **[Compliance library items traced to their corresponding regulatory action tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/action-tasks.md)**
+-   **Compliance library items traced to their corresponding regulatory action tasks**
 
     Compliance library records, including citations, control objectives, controls, and policies, feature a Regulatory action tasks tab that links the action tasks linked to these records. This enables you to navigate from the impacted area record in the compliance library directly to its action task in RCM. Similarly, from the Action tasks tab of a regulatory alert, you can navigate to the impacted citations, control objectives, controls, or policies.
 
--   **[Email notification redirection to workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/email-notifications-in-rcm.md)**
+-   **Email notification redirection to workspace**
 
     Email notification links for RCM records redirect users to the Compliance Workspace instead of the classic environment.
 
@@ -82,6 +82,6 @@ Regulatory Change Management version 23.0.3 extends AI alert summarization to ev
 
 -   **New plugins**
 
-    AI Data Explorer \(sn\_pa\_ai\_canvas\): Install the plugin to enable regulatory change managers and users to analyze regulatory data using natural language queries. On the Regulatory Change Management dashboard of the Compliance Workspace, select the Explore with AI icon \[Omitted image "icon-otto-outline-24.svg"\] on the widgets to open AI Data Explorer and gather insights about underlying regulatory data. For information on installing, configuring and using it, see [Use AI to explore data with AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/ai-data-explorer.md).
+    AI Data Explorer \(sn\_pa\_ai\_canvas\): Install the plugin to enable regulatory change managers and users to analyze regulatory data using natural language queries. On the Regulatory Change Management dashboard of the Compliance Workspace, select the Explore with AI icon \[Omitted image "icon-otto-outline-24.svg"\] on the widgets to open AI Data Explorer and gather insights about underlying regulatory data. For information on installing, configuring and using it, see .
 
 

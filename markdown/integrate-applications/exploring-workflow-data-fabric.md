@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [explore]
 breadcrumb: [Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Exploring Workflow Data Fabric Home
@@ -47,7 +49,7 @@ For more information, see [Workflow Data Fabric Home roles](https://raw.githubus
 To learn more about configuring and using Workflow Data Fabric Home, see:
 
 -   [Configuring Workflow Data Fabric Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/configuring-workflow-data-fabric.md)
--   [ServiceNow Otto for Workflow Data Fabric \(WDF\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/now-assist-for-workflow-data-fabric-landing.md)
+-   [ServiceNow Otto for WDF](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/now-assist-for-workflow-data-fabric-landing.md)
 -   [Connect to external systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
 -   [Workflow Data Fabric Home Reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/workflow-data-fabric-reference.md)
 

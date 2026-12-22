@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Renewal pricing for products with price and quantity ramps
@@ -22,7 +24,7 @@ Ramp deals may also have standard \(yearly or quarterly\) and custom segment dur
 
 -   **Price basis for calculating renewal unit prices**
 
-    The renewal unit price is the starting price for a contract renewal line. The pricing engine supports two ways to calculate the renewal unit price using the segment and term. By default, the pricing engine uses the unit price basis from the last segment and the duration of the last segment for the term.
+    The renewal unit price is the starting price for a contract renewal line. The pricing engine supports two ways to calculate the renewal unit price using the segment and term. By default, the pricing engine uses the unit price basis from the last segment and the duration of the last segment for the term. The renewal uplift is applied to a ramped line only when at least one segment of the ramp has the **Renewal adjustment basis** set to Contracted price.
 
     However, the pricing engine can use the first segment as the price basis and apply the uplift across the entire ramp term \(total ramp duration\). You can set the first segment as the price basis and entire ramp term by using the pricing system properties **sn\_csm\_pricing.ramp\_renewal\_price\_segment** and **sn\_csm\_pricing.ramp\_renewal\_term\_basis**. You set these properties by using the Customization Properties for Pricing form \(navigate to **All** &gt; **Pricing** &gt; **Administration** &gt; **Properties**\).
 
@@ -46,9 +48,11 @@ Ramp deals may also have standard \(yearly or quarterly\) and custom segment dur
 
     **Note:** Quantity is always sourced from the last segment regardless of which price basis method is selected. The price basis configuration affects only the unit price and term for the uplift calculation.
 
+    The First segment + Full term example assumes that the **sn\_csm\_pricing.renewal\_uplift\_term** property is set to per\_year. With the default value, per\_term, the uplift is applied once, so the effective uplift is 10%.
+
 -   **Non-standard segment durations**
 
-    When a ramp has non-standard segment lengths \(for example, a segment that spans 18 months rather than 12\), the pricing engine rounds up the segment duration to the nearest full year before computing the renewal price. This provides consistent year-over-year uplift behavior even when segment lengths do not align with calendar years.
+    When a ramp has non-standard segment lengths \(for example, a segment that spans 18 months rather than 12\), the pricing engine rounds up the segment duration to the nearest full year before computing the renewal price. This provides consistent year-over-year uplift behavior even when segment lengths do not align with calendar years. The duration is rounded up only when **sn\_csm\_pricing.renewal\_uplift\_term** is set to per\_year.
 
 
 ## Overriding default renewal uplift calculations

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/som-product-config-offering-relationships.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 4
-breadcrumb: [Create product offerings, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+last_updated: "2026-11-26"
+reading_time_minutes: 5
+breadcrumb: [Relating and bundling product offerings, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create product offering relationships
@@ -26,15 +28,17 @@ Create product offering relationships that bundle products together. A bundled p
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Offerings** &gt; **Product Offerings** and select the product offering you’re working with.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select the **Product Offering Relationships** tab.
+3.  Navigate to **Offerings** &gt; **Product Offerings** and select the product offering you’re working with.
 
-4.  Select **New**.
+4.  Select the **Product Offering Relationships** tab.
 
-5.  On the form, fill in the fields.
+5.  Select **New**.
+
+6.  On the form, fill in the fields.
 
 <table id="table_urm_gvt_g1c"><thead><tr><th>
 
@@ -66,7 +70,7 @@ Target product offering
 
 </td><td>
 
-The offering that is bundled with the source product offering. If the source is an entitlement offering, the target must also be an entitlement offering. A product offering can have both product and entitlement offerings as targets, for example a laptop offering bundled with an extended warranty entitlement. If the source is a transient offering, the target must be a transient offering that isn't a contract offering.
+The offering that is bundled with the source product offering. If the source is an entitlement offering, the target must also be an entitlement offering. A product offering can have both product and entitlement offerings as targets, for example a laptop offering bundled with an extended warranty entitlement. If the source is a transient offering, the target must be a transient offering that isn't a contract offering.If the source offering has **Enable ramps** selected, the target can't have a product specification, and no offering in the target's hierarchy can have one. Offerings that have a specification don't appear in the list.
 
 </td></tr><tr><td>
 
@@ -75,7 +79,7 @@ Relationship type
 </td><td>
 
 Option that identifies how the products are related:-   None - Indicates that the bundled products have no relationship.
--   Implicit - Indicates the products grouped in a bundle have an implicit relationship. The target must be a simple product offering, one with no product specification, no child offerings, and no characteristics for the agent to configure.
+-   Implicit - Indicates the products grouped in a bundle have an implicit relationship. Always includes the target offering with the source offering when the source offering is sold. Implicit targets don't appear in the product configurator, so agents don't select or configure them. Implicit targets also don't get their own quote or order line and aren't priced separately, because the price of the source offering covers them. When the order is fulfilled, a sold product is created for each implicit target under the sold product of the source offering, with the quantity set to the Default quantity value. When you create a change or renewal quote or order from the install base, implicit sold products aren't included because they follow their parent. For example, a support plan can include coverage items such as planned maintenance visits and repair parts coverage.
 
 
 </td></tr><tr><td>
@@ -116,7 +120,7 @@ Mandatory
 
 </td><td>
 
-Option indicating that the product offering relationship is mandatory.
+Option indicating that the product offering relationship is mandatory. When an order is submitted or approved, it fails validation if it has no order line for this product offering.
 
 </td></tr><tr><td>
 
@@ -151,14 +155,14 @@ Effective from
 Future date on which the product offering is available for quoting or ordering.
 
 </td></tr></tbody>
-</table>6.  Select **Save**.
+</table>7.  Select **Save**.
 
     The relationship is created. Select the relationship on the **Product Offering Relationships** tab to make further changes.
 
     If the relationship doesn't save, an error message names the problem:
 
-    -   `Source Product Offering of type "Entitlement" cannot have Target Product Offering of type "Product".`: Select an entitlement offering as the target.
-    -   `The type of source product offering is entitlement and the relationship type is implicit, the target product offering needs be simple.`: Select a simple product offering as the target, or set the Relationship type to None. This message appears for any implicit relationship with a target that isn't simple, not only for entitlement offerings.
+    -   `Source Product Offering of type "Entitlement" cannot have Target Product Offering of type "Product"`: Select an entitlement offering as the target.
+    -   `The type of source product offering is entitlement and the relationship type is implicit, the target product offering needs be simple`: Select a simple product offering as the target, or set the Relationship type to None. This message appears for any implicit relationship with a target that isn't simple, not only for entitlement offerings.
 
 ## What to do next
 
@@ -170,10 +174,12 @@ Future date on which the product offering is available for quoting or ordering.
 -   [Create a product offering version](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-create-new-version.md)
 -   [Create product offering relationship groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-relationship-groups.md)
 
+**Parent Topic:**[Relating and bundling product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/relating-bundling-product-offerings.md)
+
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Customer Engagement Sequences, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Fulfill a telesales sequence
@@ -32,7 +34,7 @@ Role required: Sequence executor \[sn\_crm\_sequence.executor\]
 
 6.  Review detailed call task information by selecting **Call task details**.
 
-7.  Select the Call icon \[Omitted image "phone-fill-24.svg"\] Alt text: next to the **Callback number** field to start an outbound call.
+7.  Start an outbound call by selecting the Call icon \[Omitted image "phone-fill-24.svg"\] Alt text: next to the **Callback number** field.
 
     **Note:** The Call icon \[Omitted image "phone-fill-24.svg"\] Alt text: does not appear on the **Callback number** field in Xanadu or in Yokohama if you created the schedule call activity using the Schedule call - Deprecated activity. For compatibility information, see [Compatibility information for Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/compatibility-matrix-upgrade-info.md).
 
@@ -80,7 +82,7 @@ Work notes
 
 </td><td>
 
-Optional field for capturing internal work notes.
+Internal notes about the call task.
 
 </td></tr></tbody>
 </table>9.  Select **Save**.
@@ -88,7 +90,7 @@ Optional field for capturing internal work notes.
 10. On the Sequence Steps tab, select **Mark Complete** to indicate you have finished all activities in the sequence task.
 
 
-**Parent Topic:**[Using Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)
+**Parent Topic:**[Use Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)
 
 **Related topics**  
 

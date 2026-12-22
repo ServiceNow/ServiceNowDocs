@@ -8,8 +8,10 @@ product: Work Order Management
 classification: work-order-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
-breadcrumb: [Customizing a skill, Configure, Set up work orders and tasks, Configure, Field Service Management]
+reading_time_minutes: 6
+breadcrumb: [Customizing a skill, Configure ServiceNow Otto for Field Service Management \(FSM\), Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customize a ServiceNow Otto for Field Service Management \(FSM\) work order task summarization skill
@@ -18,7 +20,7 @@ As an admin you can clone the Work order task summarization skill, then access t
 
 ## Before you begin
 
-Role required: wm\_admin
+Role required: admin
 
 ## About this task
 
@@ -26,13 +28,11 @@ From the AI Admin Hub console, you can select the input tables, related lists, a
 
 ## Procedure
 
-1.  Navigate to **Admin** &gt; **Now Assist Admin**.
+1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Skills**.
 
-2.  Select the **Now Assist Skills** tab.
+2.  Select **Customer**, then select **FSM** to view the skills for the ServiceNow Otto for FSM features.
 
-3.  In the **Customer** workflow group, select **FSM** to view the skills for the ServiceNow Otto for FSM features.
-
-4.  Activate and copy the ServiceNow Otto for FSM work order task summarization skill for customization.
+3.  Activate and copy the ServiceNow Otto for FSM work order task summarization skill for customization.
 
     1.  On the work order task summarization feature card, select **View details**.
 
@@ -40,17 +40,17 @@ From the AI Admin Hub console, you can select the input tables, related lists, a
 
         You can choose to make a copy of the skill before activating it.
 
-    3.  Select the more actions icon \[Omitted image "more\_actions.png"\] Alt text: for the skill in the Active skills section, and create a copy that you can customize by selecting **Make a copy**.
+    3.  Change the **Application scope** to **Global**, or to an application that you want to activate the skill in.
 
-        The copy that you make is listed in the Active skills section.
+        The copied skill in only available the selected scope. For more information about application scopes, see [Application scope](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_ApplicationScope.md).
+
+    4.  Select the more actions icon \[Omitted image "more\_actions.png"\] Alt text: More Options icon for the skill, then select **Make a copy**.
 
         **Note:** You can only duplicate a work order task summarization skill or the KB generation skill. The fields for the skills that you can’t duplicate have read-only values.
 
-    4.  Select the copied skill from the Active skills section to open it.
-
         A guided setup leads you through the configuration of the general details, input, availability, display, review, and activation of the customized skill. When you complete the entire walk-through, the skill is activated.
 
-5.  In the General details step, fill in the fields.
+4.  In the General details step, fill in the fields.
 
     For information about the inputs and triggers for each skill, see [Skill inputs for ServiceNow Otto for Field Service Management \(FSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/now-assist-fsm-skill-inputs.md).
 
@@ -58,7 +58,7 @@ From the AI Admin Hub console, you can select the input tables, related lists, a
 
     2.  Select **Save and continue** to go to the next step.
 
-6.  Choose input data.
+5.  Choose input data.
 
     Configure the base input table fields and related lists for the different input templates \(New, Work In Progress, and Closed states\) for the skill.
 
@@ -159,11 +159,13 @@ Email that is attached to the work order task in the work order task summarizati
 </td></tr></tbody>
 </table>    4.  Select **Save and continue** to go to the next step.
 
-7.  Customize the prompt.
+6.  Customize the prompt.
 
     Evaluate the prompt utilized for each input template to confirm it meets your expectations. To review and modify the prompt, you can visit the Now Assist Skill Kit.
 
-    1.  For each input template state \(New, WIP, and Closed\), select a work order task record in the Test response section, and test the prompt response output format by selecting **Run Test**
+    1.  For each input template state \(New, WIP, and Closed\), select a work order task record in the Test response section.
+
+    2.  Test the prompt response output format by selecting **Run Test**
 
         The following table lists the mandatory prompt headers.
 
@@ -205,19 +207,29 @@ Closed
 
 
 </td></tr></tbody>
-</table>    2.  Select **Edit prompt in Now Assist Skill Kit** to make necessary changes to the prompt in the Now Assist Skill Kit.\[Omitted image "now-assist-wot-summ-skill-cust-prompt.png"\] Alt text: Edit prompt screen to modify prompts in the Now Assist Skill Kit.
+</table>    3.  Select **Edit prompt in Now Assist Skill Kit** to make necessary changes to the prompt in the Now Assist Skill Kit.\[Omitted image "now-assist-wot-summ-skill-cust-prompt.png"\] Alt text: Edit prompt screen to modify prompts in the Now Assist Skill Kit.
 
-    3.  Select **Save and continue** to go to the next step.
+    4.  Select **Save and continue** to go to the next step.
 
-8.  Define availability.
+7.  Define availability.
 
     Define how the skill will be available to users.
 
-    1.  Configure the skill to be always available to users, or select the conditions that must be met before the skill is available.
+    1.  Configure the skill to be available to users, or select the conditions that must be met before the skill is available.
 
         Selecting **Customize skill availability** displays a condition builder to filter the data further.
 
     2.  Select **Save and continue** to go to the next step.
+
+8.  Define access.
+
+    Define which users who can access the skill and what roles are applied to the skill.
+
+    1.  In the User access - Access Control List \(ACL\) section, specify the roles that can access the skill.
+
+    2.  In the Role restrictions to skill section, specify what roles are used to restrict access to resources.
+
+        For example, entering `wm_read` restricts the skill to resources \(like tables and APIs\) that the wm\_read role can access.
 
 9.  Select display.
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Contracts and Entitlements Workflows, Customer Contracts and Entitlements, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add contract lines to a customer contract
@@ -54,5 +56,5 @@ Role required:
 
 ## Result
 
-The new customer contract line is added to the contract and is visible on the selected target entity. The new customer contract line is synced with auto-renewal quote or opportunity that is generated for the contract. When the associated customer contract is auto renewed, the new customer contract line is automatically renewed and added to the renewal quote or opportunity.
+The new customer contract line is added to the contract and is visible on the selected target entity. The new customer contract line is synced with auto-renewal quote or opportunity that is generated for the contract. When the customer contract is auto renewed, the new customer contract line is automatically renewed and added to the renewal quote or opportunity.
 

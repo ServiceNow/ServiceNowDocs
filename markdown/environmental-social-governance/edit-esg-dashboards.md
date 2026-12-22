@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Monitoring assessment data using Operational Sustainability Management dashboards, Configure, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Edit Operational Sustainability Management dashboards
@@ -34,15 +36,15 @@ The **More actions** menu includes the option to clear the edit lock. Use this o
 
 3.  Perform any of the following actions.
 
-<table id="choicetable_gv3_q3r_g5"><thead><tr><th align="left" id="d22707e111">
+<table id="choicetable_gv3_q3r_g5"><thead><tr><th align="left" id="d22730e113">
 
 Action
 
-</th><th align="left" id="d22707e114">
+</th><th align="left" id="d22730e116">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d22707e120">
+</th></tr></thead><tbody><tr><td id="d22730e122">
 
 **Edit dashboard details**
 
@@ -63,7 +65,7 @@ To edit the details of a dashboard created in the in-line editor:
 3.  Edit the details of the dashboard and then select **Exit editing mode**.
  For more information, see [Edit Operational Sustainability Management dashboard details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/edit-esg-dashboard-details.md).
 
-</td></tr><tr><td id="d22707e194">
+</td></tr><tr><td id="d22730e196">
 
 **Configure the dashboard layout**
 
@@ -71,7 +73,7 @@ To edit the details of a dashboard created in the in-line editor:
 
 Select and drag an element's handlebars to resize it. Select and drag an entire element to move it around the dashboard layout. Elements include data visualizations, filters, and other dashboard content.
 
-</td></tr><tr><td id="d22707e203">
+</td></tr><tr><td id="d22730e205">
 
 **Add a tab to a dashboard**
 
@@ -79,7 +81,7 @@ Select and drag an element's handlebars to resize it. Select and drag an entire 
 
 Select **Add a tab**. A tab labeled `New Tab` is added next to any existing tabs. When you add your first tab to a dashboard, there’s a new part of the layout below the title and above the tabs. Add elements above the tabs that are visible no matter which tab has focus. Select the pencil icon \[Omitted image "pencil-icon.png"\] Alt text: to rename the tab.
 
-</td></tr><tr><td id="d22707e226">
+</td></tr><tr><td id="d22730e228">
 
 **Reorder a dashboard tab**
 
@@ -92,7 +94,7 @@ You can reorder tabs by dragging and dropping them. You can also reorder dashboa
 5.  Select **Save**.
 
 
-</td></tr><tr><td id="d22707e260">
+</td></tr><tr><td id="d22730e262">
 
 **Duplicate a dashboard tab**
 
@@ -102,7 +104,7 @@ You can duplicate a tab on the current dashboard.1.  Select **Edit** to put the 
 2.  Select the More actions icon \[Omitted image "more-menu.png"\] Alt text: next to the tab's name and choose **Duplicate**.
 A new tab with the same content as the duplicated tab opens with the name `New Tab`. Choose the pencil icon \[Omitted image "pencil-icon.png"\] Alt text: to rename the tab.
 
-</td></tr><tr><td id="d22707e298">
+</td></tr><tr><td id="d22730e300">
 
 **Delete a dashboard tab**
 
@@ -112,7 +114,7 @@ A new tab with the same content as the duplicated tab opens with the name `New T
 2.  Select the More actions icon \[Omitted image "more-menu.png"\] Alt text: next to the tab's name and choose **Delete**.
  **Note:** There’s no confirmation message. The tab disappears from the dashboard.
 
-</td></tr><tr><td id="d22707e330">
+</td></tr><tr><td id="d22730e332">
 
 **Rename a tab**
 
@@ -130,7 +132,7 @@ If you rename a tab on a dashboard that has been translated, the translations ar
 3.  On the translated dashboard, rename the tab with the translation of its new name.
 
 
-</td></tr><tr><td id="d22707e369">
+</td></tr><tr><td id="d22730e371">
 
 **Configure the refresh settings**
 
@@ -143,7 +145,7 @@ Role required: admin.1.  Select **Edit** to put the dashboard into edit mode.
 
 The minimum refresh interval is 10 minutes.
 
-</td></tr><tr><td id="d22707e408">
+</td></tr><tr><td id="d22730e410">
 
 **Configure background colors**
 
@@ -156,7 +158,7 @@ The minimum refresh interval is 10 minutes.
 
 Specify Hex or RGBA values, or choose from the color picker.
 
-</td></tr><tr><td id="d22707e442">
+</td></tr><tr><td id="d22730e444">
 
 **Configure Insights**
 

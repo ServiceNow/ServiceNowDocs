@@ -28,11 +28,11 @@ Use the **glide.db.loguser** property to disable SQL error messages from renderi
 Use Identity and Access Audit to track changes to user accounts, groups, and roles.
 -   **[Enable MID audit log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-enable-mid-audit-log-plugin-applicability-mid-server.md)**  
 The MID Server command audit log records details such as the command name, command hash, name of credential used, and execution status.
--   **[Enable protected tables plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-enable-protected-tables-plugin.md)**  
+-   **[Enable the Protected Tables plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-enable-protected-tables-plugin.md)**  
 Use the **com.glide.security.protected\_table.enabled** property to prevent higher privilege users from tampering with log tables.
--   **[Log all outbound http request fields \[Removed in Security Center v1.3.2\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-log-all-outbound-http-request-fields.md)**  
+-   **[Log all outbound http request fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-log-all-outbound-http-request-fields.md)**  
 Configure the **glide.outbound\_http.security.log.allow.all.fields** property to false to prevent sensitive Outbound HTTP fields from being logged in plain text.
--   **[Log html sanitization \[Removed in Security Center 2.0\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-log-html-sanitization.md)**  
+-   **[Log html sanitization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-log-html-sanitization.md)**  
 Configure **glide.html\_sanitize.discarded\_log.enable** property to determine if HTML sanitization events will be logged in your instance.
 -   **[Log Impersonation History](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-log-impersonation-history.md)**  
 Enable impersonation history logging using a system property.

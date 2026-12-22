@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [External ID support in Sales CRM Pricing API, Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure context variables for external IDs
@@ -15,6 +17,8 @@ breadcrumb: [External ID support in Sales CRM Pricing API, Product pricing, Conf
 Set up a context variable for each external ID to be used in pricing requests and map the variable to a reference field in a ServiceNow reference table.
 
 ## Before you begin
+
+The application scope must be set to Context Rule Management. You can change the application scope using the application picker \[Omitted image "globe-outline-24.svg"\] Alt text: in the Unified Navigation bar.
 
 Role required: admin
 
@@ -33,11 +37,11 @@ For information on the pricing API, see [Sales CRM Pricing API](https://raw.gith
 
 1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Set the application scope to Context Rule Management.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
+
+3.  Set the application scope to Context Rule Management.
 
     Use the scope selection menu icon \[Omitted image "globe-outline-24.svg"\] Alt text: in the header bar to select the scope.
-
-3.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
 4.  Navigate to **Context Rule Management** &gt; **Context Variables**.
 

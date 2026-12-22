@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Understanding user criteria for event types, Scheduling your teams' work, Scheduling, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Verify access criteria for a group or a team member in Workforce Optimization for ITSM
@@ -34,15 +36,15 @@ Role required: sn\_shift\_planning.admin
 
 5.  Do any of the following.
 
-<table id="choicetable_oxp_qm1_xwb"><thead><tr><th align="left" id="d392793e121">
+<table id="choicetable_oxp_qm1_xwb"><thead><tr><th align="left" id="d221710e123">
 
 To
 
-</th><th align="left" id="d392793e124">
+</th><th align="left" id="d221710e126">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d392793e130">
+</th></tr></thead><tbody><tr><td id="d221710e132">
 
 **Verify user access for all your groups**
 
@@ -50,7 +52,7 @@ Do this
 
 Select **All my groups**.
 
-</td></tr><tr><td id="d392793e142">
+</td></tr><tr><td id="d221710e144">
 
 **Specific groups and team members**
 

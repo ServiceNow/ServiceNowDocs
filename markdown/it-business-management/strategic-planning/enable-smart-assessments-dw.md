@@ -11,6 +11,8 @@ last_updated: "2026-09-26"
 reading_time_minutes: 1
 keywords: [enable smart assessments, smart assessments property, configure smart assessments]
 breadcrumb: [Assess demands with smart assessments, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable smart assessments

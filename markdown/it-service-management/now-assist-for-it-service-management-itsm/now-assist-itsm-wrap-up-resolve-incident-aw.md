@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [Now Assist, agentic AI, generative AI, Gen AI]
 breadcrumb: [Incident Management, Use agentic AI in IT Service Management, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ITSM Wrap-up and resolve incident agentic workflow
@@ -19,13 +21,15 @@ Use the Wrap-up and resolve incident agentic workflow to generate resolution not
 
 ## Wrap-up and resolve incident agentic workflow overview
 
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
+
 Using the Wrap-up and resolve incident agentic workflow:
 
 1.  Generate resolution notes \(root cause and resolution steps\) based on the work notes and comments in the activity stream of the incident record and select a resolution code.
 2.  Update duplicate incident information to the incident record when the resolution code is Duplicate.
 3.  Check for relevant available KE articles and attach any of them to the incident record when the resolution code is Known Error.
 4.  Check for relevant available KB articles and attach any of them to the incident record.
-5.  Create a draft KB and attach it to the incident record if necessary.
+5.  Select a knowledge base \(KB\), create a draft knowledge article and attach it to the incident record if necessary.
 
 **Note:** You can use the Wrap up and resolve incident agentic workflow only for the following valid incidents where the agent has done investigation and troubleshooting, and must quickly wrap up the incident:
 
@@ -38,9 +42,9 @@ To modify the Wrap-up and resolve incident agentic workflow, [duplicate it](http
 
 ## Resolve incidents and link a KB or KE article
 
-When you make a query or a request in the  ServiceNow Otto panel,  resolution notes are generated based on the work notes and the comments from the activity stream of the incident record. You can select any resolution code from the available resolution codes. You can update the duplicate incident information to the incident record if the resolution code is selected as Duplicate.
+When you make a query or a request in the  ServiceNow Otto panel,  resolution notes are generated from the work notes and comments in the incident record's activity stream. Select any resolution code from the available resolution codes. If the resolution code is **Duplicate**, you can update the duplicate incident information to the incident record.
 
-You can also attach any of the KE articles from the similar KE article recommendations to the incident record if the resolution code is selected as Known Error and then resolve the incident. After the incident is resolved, you can attach any of the KB articles from the similar recommended KB articles to the incident record. You can also select to create a draft KB article.
+If the resolution code is **Known Error**, attach a KE article from the similar KE article recommendations to the incident record, then resolve the incident. After the incident is resolved, attach a KB article from the similar recommended KB articles to the incident record. You can also create a draft KB article.
 
 To access the agentic workflow:
 
@@ -77,8 +81,9 @@ Incident knowledge article AI agent
 
 </td><td>
 
-1.  Resolves the incident and then searches and recommends similar KB articles. You can select any of the recommended KB articles or enter any KB article irrespective of any similar KB articles found which are then attached to the incident record.
-2.  If no similar KB articles are available or you don’t want to select from the available similar KB articles, you can still choose to create a draft KB article anyway. You can provide the input as Draft in the ServiceNow Otto panel. In such a case, the AI agent drafts and recommends a KB article that you can link to the incident record.
+1.  Resolves the incident and then searches and recommends similar KB articles. Select any recommended KB article or enter one manually. The selected article is attached to the incident record.
+2.  If no similar KB articles are available, or you don’t want to select one, you can create a draft KB article instead. Enter `Draft` in the ServiceNow Otto panel. The AI agent then drafts and recommends a KB article that you can link to the incident record.
+3.  When drafting the knowledge article, a list of KBs are displayed for you to select. You can either select or enter the KB from which you want to create a knowledge article. In case, the entered KB doesn’t match the KB name, the KB configured as default in the KB generation skill level is considered.
 
 </td></tr><tr><td>
 

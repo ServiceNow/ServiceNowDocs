@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-05-08"
 reading_time_minutes: 2
 keywords: [align shapes, distribute shapes, modeling diagram, enterprise modeling]
-breadcrumb: [Working with Enterprise Modeling and Visualization, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Enterprise Modeling and Visualization, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Align and distribute shapes in a modeling diagram

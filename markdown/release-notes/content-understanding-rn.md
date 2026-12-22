@@ -7,7 +7,7 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # Content Understanding
@@ -22,7 +22,7 @@ Now Assist in Document Intelligence is now Content Understanding. The ServiceNow
 -   Enable document chat in Virtual Agent.
 -   Summarize attached files linked to records on a large scale to facilitate comprehension and decision-making.
 
-See [Content Understanding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/content-understanding-landing.md) for more information.
+See  for more information.
 
 **Important:** Content Understanding is available in the ServiceNow Store. For details, see the "Activation information" section of these release notes.
 

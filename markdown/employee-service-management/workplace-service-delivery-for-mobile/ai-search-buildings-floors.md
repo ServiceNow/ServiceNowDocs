@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Workplace Service Delivery for Mobile, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Search for a campus, building and a space using AI Search
@@ -22,7 +24,7 @@ Role required: sn\_wsd\_core.workplace\_user
 
 ## About this task
 
-Ensure that you have installed and configured AI search for Workplace Service Delivery for Mobile before searching for a campus, building, or space using AI search.
+Make sure that you have installed and configured AI search for Workplace Service Delivery for Mobile before searching for a campus, building, or space using AI search.
 
 ## Procedure
 
@@ -36,15 +38,15 @@ Ensure that you have installed and configured AI search for Workplace Service De
 
 3.  On selecting a campus, the campus details appear.
 
-4.  Click **See spaces** user is directed to select a floor.
+4.  Select **See spaces** user is directed to select a floor.
 
 5.  Select a floor to see the spaces on the floor.\[Omitted image "AI-search-campus-buildig-spaces.png"\] Alt text:
 
-6.  Select a space and click **Submit** to reserve the space.
+6.  Select a space and select **Submit** to reserve the space.
 
-7.  Click **Get Directions** for getting directions in a workplace.
+7.  Select **Get Directions** for getting directions in a workplace.
 
-    **Note:** The **Get Directions** option appears only if the workplace has a floor map and you have configured a map provider \(**Indoor Mapping** or **Mappedin**\) in the Map Properties.
+    **Note:** The **Get Directions** option appears only if the workplace has a floor map and you have configured a map provider \(**Indoor Mapping**\) in the Map Properties.
 
 
 ## Result

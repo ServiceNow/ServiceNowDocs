@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/bcm-enhanced-bia-logic.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-12"
 reading_time_minutes: 4
 breadcrumb: [Structured workflows for BIAs, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configuring dictionary, UI policy, and element variables
@@ -42,10 +44,6 @@ The BCM application automatically completes the dependency assessment when all r
 For detailed instructions on configuring the UI view \[sys\_ui\_view\] table, table list layout, and view rules for both the list view and form view, refer to [KB1645940](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1645940).
 
 ## Upgrading from the previous version to Release 6.1.x
-
-During the upgrade process from the previous version to Release 6.1.x, the required fields for the Required Recovery Timeframe are removed from the dictionary. However, it's important to note that the **Required Recovery Timeframe** field is only required for the Applications element variable and is added as part of the UI policy. No other element variables have required fields as part of the dependency assessment.
-
-As administrators, you have the flexibility to configure your own settings to make fields required or optional. Additionally, you can customize the view for the element variables and display different columns based on the element definitions.
 
 When the software is upgraded to Release 6.1.x, the state of each dependency is reevaluated for Business Impact Analyses \(BIAs\) in the **Returned**, **In review**, and **Draft** states. The system performs checks to determine if each dependency has any required fields and if all required fields are filled in. Based on these checks, the state of each dependency is then updated accordingly.
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [extend assignment, reduce assignment, resource assignment dates, resource management workspace]
 breadcrumb: [Using Resource Management Workspace, Use, Resource Management Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Extend or reduce duration of an assignment
@@ -22,6 +24,13 @@ Extend or reduce the duration of an assignment from the grid view in the Resourc
 -   Enable the com.snc.resource\_management.redistribute\_effort\_on\_extend\_reduce property from system properties. For more information, see [Resource Management properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/resource-management/r_ResourceProperties.md).
 -   Captured actual efforts aren't affected.
 -   Role required: it\_project\_manager or resource\_manager
+
+## About this task
+
+When you extend a resource assignment, the system checks the new end date against the employment dates of the resource.
+
+-   User-based resource assignment: If the new end date is after the employment end date, the system extends the assignment. It informs you that the resource is not allocated for the complete duration.
+-   Group resource assignment: The system checks each member of the group. It informs you separately about each member whose employment start or end date falls within the assignment dates.
 
 ## Procedure
 

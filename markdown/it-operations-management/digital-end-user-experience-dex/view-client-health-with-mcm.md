@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [mcm client health, microsoft configuration manager, mcm metrics, mcm versions, configuration manager \(mcm\)]
 breadcrumb: [MCM monitoring, Monitor application performance, Manage employee experience, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View client health with MCM

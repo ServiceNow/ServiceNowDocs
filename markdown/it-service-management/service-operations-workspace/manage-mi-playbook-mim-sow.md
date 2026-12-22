@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Managing major incidents using playbooks, Managing a major incident record, Major Incident Management in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage major incidents using the MI playbook
@@ -107,7 +109,7 @@ The MI playbook in Service Operations Workspace provides a guided approach to th
 
 9.  Select **Create Problem**.
 
-    **Note:** This section is visible in the playbook only if:
+    **Note:** This section is visible and works in the playbook only if:
 
     -   The incident doesn’t have a problem record associated with it.
     -   The Problem Management Best Practice - Madrid - State Model \(com.snc.best\_practice.problem.madrid.state\_model\) plugin is activated on the instance.

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-05-05"
 reading_time_minutes: 2
 breadcrumb: [With guided setup, Setting up ServiceNow CPQ, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Prerequisites for setting up ServiceNow CPQ
@@ -28,11 +30,13 @@ Set the application scope to Quote Experience \(sn\_quote\_mgmt\_adv\)
 
     Select a version and **Load demo data** as required.
 
-    -   CSM and FSM Workspace Foundation\(sn\_cwf\_wrkspc\)
+    -   CSM and FSM Workspace Foundation \(sn\_cwf\_wrkspc\)
     -   Order Management \(sn\_ind\_tmt\_orm\)
     -   Product Catalog Management Core \(sn\_prd\_pm\)
     -   Price Management \(sn\_csm\_pricing\)
     -   Quote Experience \(sn\_quote\_mgmt\_adv\)
+    -   Quote Management \(sn\_quote\_mgmt\)
+    -   Quote Management Data Model \(sn\_quote\_mgmt\_core\)
     -   Product Configurator \(sn\_prd\_config\_ui\)
     -   Customer Life Cycle Management Workflows \(sn\_l2c\_cust\_flows\)
     -   Product and pricing rules \(sn\_csm\_price\_mtrx\)
@@ -48,6 +52,7 @@ Set the application scope to Quote Experience \(sn\_quote\_mgmt\_adv\)
     -   CPQ Configurator \(sn\_cpq\_config\)
     -   Contracts and Entitlement Workflows \(sn\_contract\_ent\_wf\)
     -   Sales Quota Application \(sn\_quota\_app\)
+    -   Web embeddables core \(sn\_embeddable\_core\)
     The following are dependent plugins that are installed with the earlier mentioned plugins. Review and install the plugins if they aren't installed already.
 
     -   Product Catalog Management Core \(sn\_prd\_pm\) - installed with Price Management, Product Configurator, Product Offering Recommendations

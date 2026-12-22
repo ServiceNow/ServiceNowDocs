@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/components-ins
 release: brazil
 topic_type: reference
 last_updated: "2026-09-28"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Order Management reference, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Order Management
@@ -166,6 +168,18 @@ Granular role to grant write access to fulfillment tasks.
 
 -   sn\_ind\_tmt\_orm.fulfillment\_viewer
 -   sn\_tmt\_core.outbound\_request\_write
+
+</td></tr><tr><td>
+
+Fulfillment Viewer
+
+</td><td>
+
+A granular role created to give read access to fulfillment tasks.
+
+</td><td>
+
+sn\_ind\_tmt\_orm.fulfillment\_viewer
 
 </td></tr><tr><td>
 
@@ -501,6 +515,96 @@ Order Line Item
 </td><td>
 
 Represents the individual items in a customer order, including product, pricing, quantity, and shipping details.
+
+</td></tr><tr><td>
+
+Milestone
+
+ \[sn\_ind\_tmt\_orm\_milestone\]
+
+</td><td>
+
+Defines the milestones that can be tracked on an order line item.
+
+</td></tr><tr><td>
+
+Move ComposedOf Item Mapping
+
+ \[sn\_ind\_tmt\_orm\_move\_composedof\_item\_mapping\]
+
+</td><td>
+
+Maps the composed-of item that is ceased to the composed-of item that is provided as part of a move.
+
+</td></tr><tr><td>
+
+Move Domain Order Mapping
+
+ \[sn\_ind\_tmt\_orm\_move\_domain\_order\_mapping\]
+
+</td><td>
+
+Maps the domain order that ceases a service to the domain order that provides it as part of a move.
+
+</td></tr><tr><td>
+
+Order Associated Contact
+
+ \[sn\_ind\_tmt\_orm\_order\_associated\_contact\]
+
+</td><td>
+
+Stores a contact that is associated with a customer order. Extends the Customer Order Related Party table.
+
+</td></tr><tr><td>
+
+Order Line Milestone
+
+ \[sn\_ind\_tmt\_orm\_order\_line\_milestone\]
+
+</td><td>
+
+Tracks the status of a milestone on an order line item, including its sequence and the date the milestone was reached.
+
+</td></tr><tr><td>
+
+Order Line Ramp
+
+ \[sn\_ind\_tmt\_orm\_order\_line\_ramp\]
+
+</td><td>
+
+Defines a pricing ramp for a customer order, including the start and end dates, the term in months, the ramp type, and the annual percentage increase.
+
+</td></tr><tr><td>
+
+Order Line Related Party Address
+
+ \[sn\_ind\_tmt\_orm\_order\_line\_related\_party\_address\]
+
+</td><td>
+
+Stores the account address of a related party on an order line item. Extends the Customer Order Related Party table.
+
+</td></tr><tr><td>
+
+Order Related Party Address
+
+ \[sn\_ind\_tmt\_orm\_order\_related\_party\_address\]
+
+</td><td>
+
+Stores the account address of a related party on a customer order. Extends the Customer Order Related Party table.
+
+</td></tr><tr><td>
+
+Order Task
+
+ \[sn\_ind\_tmt\_orm\_order\_task\]
+
+</td><td>
+
+Represents a fulfillment task for a customer order, including its schedule, jeopardy settings, and order version details.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Order Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-reference.md)

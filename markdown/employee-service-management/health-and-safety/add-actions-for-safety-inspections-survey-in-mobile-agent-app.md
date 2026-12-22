@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage the safety inspection and audit surveys through mobile app, Manage safety inspections and audits through the mobile apps, Mobile experience for Health and Safety, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add actions for safety inspections survey in Mobile Agent app
@@ -42,15 +44,15 @@ For more information on how an admin configures which survey field type should d
 
 3.  To open surveys,
 
-<table id="choicetable_adf_tqn_lfc"><thead><tr><th align="left" id="d807609e148">
+<table id="choicetable_adf_tqn_lfc"><thead><tr><th align="left" id="d826255e150">
 
 Section
 
-</th><th align="left" id="d807609e151">
+</th><th align="left" id="d826255e153">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d807609e157">
+</th></tr></thead><tbody><tr><td id="d826255e159">
 
 **My Surveys**
 
@@ -58,7 +60,7 @@ Steps
 
 Tap **My Assessments and Surveys**.All surveys that were downloaded before you went offline are listed.
 
-</td></tr><tr><td id="d807609e171">
+</td></tr><tr><td id="d826255e173">
 
 **Inspections**
 

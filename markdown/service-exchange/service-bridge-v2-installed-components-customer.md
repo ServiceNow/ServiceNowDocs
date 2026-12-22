@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Reference, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Service Exchange for Consumers
@@ -50,6 +52,7 @@ Service Exchange admin \[sn\_sb.admin\]
 -   sn\_sb.remote\_task\_creator
 -   flow\_designer
 -   catalog
+-   sn\_fds.admin \(when FDS is installed\)
 
 </td></tr><tr><td>
 
@@ -908,4 +911,6 @@ The following flow actions are installed with the Service Exchange for Consumers
 |Create Record Producer and Remote Choice Dependent Variables \[create\_record\_producer\_and\_entities\]|Creates a remote record producer and the associated remote choice dependent variables from a synced entitlement.|
 |Create Remote Task \[create\_remote\_task\]|Creates a remote task for a given parent and remote task definition.|
 |Repair RPS Provider Connection \[repair\_rps\_provider\_connection\]|Attempts to fix Remote Process Sync errors on Provider Connection.|
+
+**Parent Topic:**[Service Exchange reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-reference.md)
 

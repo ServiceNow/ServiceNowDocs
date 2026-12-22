@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer Engagement Sequences, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Complete predefined customer engagement tasks
@@ -16,11 +18,11 @@ Execute predefined sequence steps in your sequence tasks in the CRM Workspace to
 
 ## Before you begin
 
-Role required: Sequence executor \[sn\_crm\_sequence.executor\]
+Role required: sn\_crm\_sequence.executor
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
+1.  Navigate to **Workspaces** &gt; ****.
 
 2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
@@ -46,10 +48,10 @@ Role required: Sequence executor \[sn\_crm\_sequence.executor\]
 
 7.  After completing an activity, select an appropriate option to move to the next activity.
 
-    The sequence is marked as Completed when you finish all activities in the sequence task.
+    The sequence is marked as **Completed** when you finish all activities in the sequence task.
 
 
-**Parent Topic:**[Using Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)
+**Parent Topic:**[Use Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)
 
 **Related topics**  
 

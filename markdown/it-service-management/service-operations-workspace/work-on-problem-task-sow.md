@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Problem Management in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Work on a problem task in Service Operations Workspace
@@ -34,15 +36,15 @@ Role required: itil or problem\_task\_analyst \(for changing the state of the pr
 
 3.  Perform any of the following actions on the problem task record page.
 
-<table id="choicetable_sj2_3wq_cbc"><thead><tr><th align="left" id="d294758e106">
+<table id="choicetable_sj2_3wq_cbc"><thead><tr><th align="left" id="d391023e108">
 
 Option
 
-</th><th align="left" id="d294758e109">
+</th><th align="left" id="d391023e111">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d294758e115">
+</th></tr></thead><tbody><tr><td id="d391023e117">
 
 **Assign a problem task to yourself**
 
@@ -50,7 +52,7 @@ Description
 
 Select **Assign to me**.
 
-</td></tr><tr><td id="d294758e127">
+</td></tr><tr><td id="d391023e129">
 
 **Assess a problem task**
 
@@ -58,7 +60,7 @@ Select **Assign to me**.
 
 Select **Assess** and fill in the required fields.
 
-</td></tr><tr><td id="d294758e139">
+</td></tr><tr><td id="d391023e141">
 
 **Start work on a problem task**
 
@@ -66,7 +68,7 @@ Select **Assess** and fill in the required fields.
 
 Select **Start work**.
 
-</td></tr><tr><td id="d294758e151">
+</td></tr><tr><td id="d391023e153">
 
 **Cancel a problem task**
 
@@ -74,7 +76,7 @@ Select **Start work**.
 
 Select **Cancel task** and fill in the required fields.
 
-</td></tr><tr><td id="d294758e164">
+</td></tr><tr><td id="d391023e166">
 
 **Delete a problem task**
 
@@ -82,7 +84,7 @@ Select **Cancel task** and fill in the required fields.
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Delete**.
 
-</td></tr><tr><td id="d294758e181">
+</td></tr><tr><td id="d391023e183">
 
 **Attach knowledge articles or records that help a quick resolution of a problem task**
 
@@ -92,7 +94,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 2.  Search for a resource and perform the required action.
 The knowledge articles attached here are displayed in the **Related records** tab.
 
-</td></tr><tr><td id="d294758e206">
+</td></tr><tr><td id="d391023e208">
 
 **Add an attachment to a problem task**
 
@@ -100,7 +102,7 @@ The knowledge articles attached here are displayed in the **Related records** ta
 
 From the contextual side panel, select the attachments icon \(\[Omitted image "attachment-icon.png"\] Alt text:\).
 
-</td></tr><tr><td id="d294758e220">
+</td></tr><tr><td id="d391023e222">
 
 **Copy the record page URL to easily access the record**
 
@@ -108,7 +110,7 @@ From the contextual side panel, select the attachments icon \(\[Omitted image "a
 
 Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and select **Copy URL**.
 
-</td></tr><tr><td id="d294758e237">
+</td></tr><tr><td id="d391023e239">
 
 **Complete a problem task**
 
@@ -116,7 +118,7 @@ Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt tex
 
 Select **Complete** and fill in the required fields.
 
-</td></tr><tr><td id="d294758e249">
+</td></tr><tr><td id="d391023e251">
 
 **Create templates for reuse**
 
@@ -124,7 +126,7 @@ Select **Complete** and fill in the required fields.
 
 From the contextual side panel, select the templates icon \(\[Omitted image "template-icon.png"\] Alt text:\).
 
-</td></tr><tr><td id="d294758e264">
+</td></tr><tr><td id="d391023e266">
 
 **Re-assess a problem task**
 

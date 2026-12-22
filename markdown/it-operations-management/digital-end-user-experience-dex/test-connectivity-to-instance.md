@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [test instance connectivity, network connectivity, curl test, mtls, mutual transport layer security \(mtls\), test connection to instance]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Test connectivity to the ServiceNow instance
@@ -40,7 +42,7 @@ Role required: agent\_client\_collector\_admin
     -   With a proxy: `curl --verbose –-proxy <HOST_NAME>:<PORT> -L https://<servicenow instance>/api/sn_agent/agents/install_agent -o install_script.sh`
     The command downloads a script written into `install_script.sh`.
 
-2.  From the All menu, navigate to the Agent scripts \[sn\_agent\_script\] table.
+2.  From the All menu, navigate to the Agent Script \[sn\_agent\_script\] table.
 
 3.  Select the install\_script record and confirm that its content matches the content of the `install_script.sh` file.
 

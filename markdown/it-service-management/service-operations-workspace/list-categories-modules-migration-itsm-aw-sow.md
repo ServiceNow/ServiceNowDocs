@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Configure and customize the migration to SOW, Migrate from ITSM Agent Workspace to Service Operations Workspace for ITSM, Migration from ITSM Agent Workspace to Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # List categories and modules migration from ITSM Agent Workspace to Service Operations Workspace for ITSM
@@ -50,8 +52,8 @@ Mapping and verification
 Migrating list categories
 
 1.  Iterates over the Workspace List Category \[sys\_aw\_list\_category\] table with filter condition of `workspace` = `Agent Workspace`.
-2.  Check for the mapping between ITSM Agent Workspace and Service Operations Workspace for each list item.
-3.  If a mapping is found, update the list categories by copying the following fields from the current ITSM Agent Workspace Workspace List Category \[sys\_aw\_list\_category\] table record to the mapped Service Operations Workspace UX List Category \[sys\_ux\_list\_category\] table record:
+2.  Checks for the mapping between ITSM Agent Workspace and Service Operations Workspace for each list item.
+3.  If a mapping is found, updates the list categories by copying the following fields from the current ITSM Agent Workspace Workspace List Category \[sys\_aw\_list\_category\] table record to the mapped Service Operations Workspace UX List Category \[sys\_ux\_list\_category\] table record:
     -   active
     -   description
     -   order
@@ -87,7 +89,7 @@ Migrating list items or modules for each category
 
     2.  Migrates columnar layout for migrated or created list item:
         1.  Unifies the columnar layout in Service Operations Workspace based on the layout of the list module with a lower-order list item in the specified ITSM Agent Workspace table.
-        2.  Search for records with the following conditions in the List \[sys\_ui\_list\] table for setting columnar layout in Service Operations Workspace:
+        2.  Searches for records with the following conditions in the List \[sys\_ui\_list\] table for setting columnar layout in Service Operations Workspace:
 
             -   `conditions = table` \(with which this list item is associated\)
             -   `parent list =null`

@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 10
 breadcrumb: [Schedule Optimization components, Reference, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Schedule Optimization properties
@@ -360,6 +362,18 @@ Number of splits to distribute qualifiers across parallel optimization jobs for 
 
 </td></tr><tr><td>
 
+sn\_schedule\_optim.use\_sn\_optimizer
+
+</td><td>
+
+When enabled, Schedule Optimization uses the SN Optimizer Engine for job scheduling and solution processing. When disabled, falls back to the legacy ML Predictive Intelligence framework. Changing this property affects all optimization modes.-   Type: True/False
+-   Default value: False
+-   Location: System Properties list \[sys\_properties\] table
+
+**Note:** The 'maint' role is required to edit this property. This role is exclusive to internal users. Contact support to make changes.
+
+</td></tr><tr><td>
+
 sn\_schedule\_optim.maximum\_matrix\_size
 
 </td><td>
@@ -481,6 +495,15 @@ sn\_schedule\_optim.qualifier\_data\_agent\_entity\_split
 Indicates how many sets of agents will be processed simultaneously in an optimization run, improving performance.-   Type: Non-zero integer
 -   Default value: 2
 
+</td></tr><tr><td>
+
+sn\_schedule\_optim.max\_agent\_chunk\_size
+
+</td><td>
+
+Maximum number of agents processed per chunk when building qualifier agent data.-   Type: Integer
+-   Default value: 500
+
 </td></tr></tbody>
 </table>**Note:** The 'maint' role is required to edit any performance-related properties. This role is exclusive to internal users. Contact support to make changes.
 
@@ -520,30 +543,6 @@ sn\_schedule\_optim.event\_attr\_queue
 
 Queue registry for Schedule Optimization break \(event attribute\) processing.-   Job Configuration Type: Scale with node
 -   Default Value: 3
-
-</td></tr></tbody>
-</table>## Predictive Intelligence system properties used with Schedule Optimization
-
-The following system properties are available with the Predictive Intelligence plugin. To access these properties, navigate to **All** &gt; **System Properties** &gt; **All Properties**.
-
-<table id="simpletable_ihd_dl4_pkc"><thead><tr><th>
-
-Property
-
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-glide.platform\_ml.training.retry.limit
-
-</td><td>
-
-Controls how many times the optimization engine will retry if the machine learning service fails. Set to `0` to disable retries and prevent unexpected work reassignment.
-
--   Type: integer
--   Default value: set to 0
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Schedule Optimization components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/schedule-optimization-components.md)

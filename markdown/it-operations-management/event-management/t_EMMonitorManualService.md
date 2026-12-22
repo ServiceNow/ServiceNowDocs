@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Monitor service health, Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Monitor alerts for an application services
@@ -30,15 +32,15 @@ Role required: evt\_mgmt\_admin, evt\_mgmt\_operator, or evt\_mgmt\_user
 
 3.  Do one or more of the following.
 
-<table id="choicetable_manualservices"><thead><tr><th align="left" id="d499469e112">
+<table id="choicetable_manualservices"><thead><tr><th align="left" id="d514348e114">
 
 Option
 
-</th><th align="left" id="d499469e115">
+</th><th align="left" id="d514348e117">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d499469e121">
+</th></tr></thead><tbody><tr><td id="d514348e123">
 
 **View alert details for a CI**
 
@@ -48,7 +50,7 @@ In the service map:1.  Click a CI tile.
 2.  Below the map, click the **Alerts** tab and review the listed alerts.
 
 
-</td></tr><tr><td id="d499469e142">
+</td></tr><tr><td id="d514348e144">
 
 **View impact on the CI parent**
 
@@ -59,7 +61,7 @@ In the service map:1.  Click a CI tile.
 3.  Adjust the impact rules as necessary.
 
 
-</td></tr><tr><td id="d499469e166">
+</td></tr><tr><td id="d514348e168">
 
 **Change the map display, map layout, or map indicators**
 
@@ -69,7 +71,7 @@ In the service map header:1.  Click the menu icon.
 2.  Configure the appropriate settings.
 
 
-</td></tr><tr><td id="d499469e184">
+</td></tr><tr><td id="d514348e186">
 
 **Navigate to another application services**
 
@@ -85,7 +87,7 @@ In the service map header:1.  Click the down arrow next to the service name or t
 -   **Warning**: Blue \(lowest severity\).
 
 
-</td></tr><tr><td id="d499469e234">
+</td></tr><tr><td id="d514348e236">
 
 **View properties for a CI**
 

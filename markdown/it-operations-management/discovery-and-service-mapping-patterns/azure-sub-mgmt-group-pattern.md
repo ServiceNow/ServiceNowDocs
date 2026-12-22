@@ -8,9 +8,11 @@ product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [Azure Subscriptions Discovery For Management Group, Azure Subscriptions, Azure Management Groups, Azure discovery, Azure patterns]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Azure Subscriptions Discovery For Management Group pattern-based discovery
@@ -101,15 +103,58 @@ Object ID \[object\_id\]
 Subscription name or account ID.-   Subscription account: The Azure subscription name
 -   Management account: The management group account ID
 
+</td></tr><tr><td>
+
+Life Cycle Stage \[life\_cycle\_stage\]
+
+</td><td>
+
+Life cycle stage of the account.Subscription account: Derived from the subscription state in Azure.
+
+-   **Operational**: The subscription state is Enabled or Past Due.
+-   **End of Operation**: The subscription state is Warned or Disabled.
+-   **End of Life**: The subscription state is Expired.
+
+ Management account: **Operational**
+
+</td></tr><tr><td>
+
+Life Cycle Stage Status \[life\_cycle\_stage\_status\]
+
+</td><td>
+
+Life cycle stage status of the account.Subscription account: Derived from the subscription state in Azure.
+
+-   **In Use**: The subscription state is Enabled.
+-   **Billing Past Due**: The subscription state is Past Due.
+-   **Action Required**: The subscription state is Warned.
+-   **On Hold**: The subscription state is Disabled.
+-   **Retired**: The subscription state is Expired.
+
+ Management account: **In Use**
+
+</td></tr><tr><td>
+
+Operational status \[operational\_status\]
+
+</td><td>
+
+Operational status of the account.Subscription account: Derived from the subscription state in Azure.
+
+-   **Operational**: The subscription state is Enabled or Past Due.
+-   **Non-Operational**: The subscription state is Warned, Disabled, or Expired.
+
+ Management account: **Operational**
+
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI references
 
-The Azure Subscriptions Discovery For Management Group pattern creates these references to support Azure Subscriptions Discovery For Management Group discovery.
+The Azure Subscriptions Discovery For Management Group pattern creates these references to support Azure Subscriptions Discovery For Management Group discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
-|CI|Relationship|CI|
-|---|------------|---|
-|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(Subscription account\)|References|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(Management account\)|
-|Key Value \[cmdb\_key\_value\]|References|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(Subscription account\)|
+|CI/Table|Field|Referenced CI|
+|--------|-----|-------------|
+|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(Subscription account\)|Parent account \[parent\_account\]|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(Management account\)|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(Subscription account\)|
 
 ## Azure Tag discovery
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing appointments in the CRM Workspace, Managing appointments on behalf of a customer, Managing appointments, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Cancel work order appointment in CSM Agent Workspace

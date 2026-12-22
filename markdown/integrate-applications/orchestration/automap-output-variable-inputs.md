@@ -7,9 +7,11 @@ release: brazil
 product: Orchestration
 classification: orchestration
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Create custom activities using custom activity designer templates, Orchestration activity designer, Classic Orchestration, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Auto-map activity output variables
@@ -36,7 +38,7 @@ Role required: admin
 
 4.  Select an auto-mapping option.
 
-<table id="choicetable_wkc_2t4_sz"><tbody><tr><td id="d491531e112">
+<table id="choicetable_wkc_2t4_sz"><tbody><tr><td id="d488977e114">
 
 **Auto-Map to Local**
 
@@ -48,7 +50,7 @@ Translates the entire payload into a JSON object and places it in the data bus. 
 -   eccSysId
 
 
-</td></tr><tr><td id="d491531e136">
+</td></tr><tr><td id="d488977e138">
 
 **Auto-Map to Output**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2025-07-19"
 reading_time_minutes: 3
 breadcrumb: [Integration Hub Usage Dashboard, Configure, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Get insights from the Integration Hub Usage Dashboard

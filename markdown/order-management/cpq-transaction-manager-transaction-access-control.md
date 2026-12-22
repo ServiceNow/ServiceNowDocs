@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Quote Experience, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Quote Experience: Access Control
@@ -29,7 +31,7 @@ Regardless of the record-level approach you use, field access is managed in CPQ 
 
 When ServiceNow Quote Experience is deployed with Sales CRM, record access is managed through standard ServiceNow AI Platform table access controls \(ACLs\). The access controls on the quote tables determine whether a user can create, read, update, or delete a quote record, and ServiceNow Quote Experience validates access based on those permissions.
 
-For more information on the roles that govern quote access, see [Components Installed with Quote Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/components-installed-quote-management.md).
+For more information on the roles that govern quote access, see [Components installed with Quote Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/components-installed-quote-management.md).
 
 **Note:** On the opportunity record, the fields shown in the quote list are governed by the quote table ACLs.
 

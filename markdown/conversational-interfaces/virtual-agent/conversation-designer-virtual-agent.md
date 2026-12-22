@@ -8,9 +8,12 @@ product: Virtual Agent
 classification: virtual-agent
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 10
+reading_time_minutes: 11
 keywords: [virtual agent, designer, topic, controls]
 breadcrumb: [Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Build conversations in the Asset library in Assistant Designer

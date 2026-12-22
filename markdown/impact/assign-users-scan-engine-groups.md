@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Assign roles, Configuring Impact, Impact]
+breadcrumb: [Assign roles, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Assign users to Platform Health groups
@@ -24,13 +24,21 @@ Role required: impact app admin or admin
 
 ## Procedure
 
-1.  [Assign roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/assign-roles.md).
+1.  Select the group name from the Groups list.
 
-2.  Select the checkbox next to each role you want to assign.
+    See [Roles installed with Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/impact-roles.md) for the roles that each group includes.
 
-3.  Select **Assign users**.
+2.  Select the **Group Members** tab.
 
-4.  [Create a development team](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/create-development-team.md).
+3.  Select **Edit**.
+
+4.  In the **Collection** list, select each user you want to add, then select the right arrow to move them to the **Group Members List**.
+
+5.  Select **Save**.
+
+    Group members inherit the roles assigned to the group.
+
+6.  [Create a development team](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/create-development-team.md).
 
     Development teams are necessary so each persona can access the relevant Platform Health dashboard.
 

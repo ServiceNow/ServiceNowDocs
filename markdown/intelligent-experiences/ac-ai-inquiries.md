@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [AI inquiry, question, request for information]
 breadcrumb: [Managing tasks and approvals, Address action items, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # AI inquiries
@@ -23,5 +25,5 @@ An AI steward or asset owner submits an inquiry, and it's triaged and moved into
 
 ## Where AI inquiries appear
 
-AI inquiries appear on the **Inquiries** sub-tab of the **Team**, **Assigned to you**, **Unassigned**, and **Submitted by you** tabs in Activity Center, depending on assignment.
+AI inquiries appear on the **Inquiries** sub-tab of the **Team**, **Assigned to you**, and **Submitted by you** tabs in Activity Center, depending on assignment.
 

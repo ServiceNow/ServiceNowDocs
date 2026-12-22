@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2025-01-30"
 reading_time_minutes: 13
 breadcrumb: [Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a change request
@@ -39,7 +41,7 @@ To modify fields after saving, verify that the change request is still in an edi
 
 1.  Create the change request with one of these options.
 
-<table id="choicetable_agp_ckc_3t"><tbody><tr><td id="d332090e100">
+<table id="choicetable_agp_ckc_3t"><tbody><tr><td id="d188123e102">
 
 **From the Change application**
 
@@ -58,7 +60,7 @@ You can create all three types of change from the **Change** application. This i
 -   **All**: All models are available to select.
 
 
-</td></tr><tr><td id="d332090e202">
+</td></tr><tr><td id="d188123e204">
 
 **From an incident or a problem**
 
@@ -68,7 +70,7 @@ As a user with the sn\_change\_write role, you can create a standard, normal, or
 2.  Select and hold \(or right-click\) the form header and select **Create Normal Change**, **Create Standard Change**, or **Create Emergency Change**.
 
 
-</td></tr><tr><td id="d332090e229">
+</td></tr><tr><td id="d188123e231">
 
 **From an existing change record**
 

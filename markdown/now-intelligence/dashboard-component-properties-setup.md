@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [dashboard component properties, runtime user abilities, component properties]
 breadcrumb: [Add a dashboard to a page, Creating Platform Analytics pages, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Dashboard component properties
@@ -44,7 +47,7 @@ Disable the whole header \[hideHeader\]
 
 </td><td>
 
-Viewers do not see the dashboard header, only the content.
+Viewers don't see the dashboard header, only the content.
 
 </td></tr><tr><td>
 
@@ -60,7 +63,7 @@ Picker Encoded Query \[pickerEncodedQuery\]
 
 </td><td>
 
-Limits the dashboards that the dashboard picker lists to those that match an encoded query for the `par_dashboard` table. The query applies in addition to workspace visibility and the viewer's permissions. Leave empty to list all the dashboards that the viewer can access.For more information, see .
+Limits the dashboards that the dashboard picker lists to those that match an encoded query for the `par_dashboard` table. The query applies and workspace visibility and the viewer's permissions. Leave empty to list all the dashboards that the viewer can access.For more information, see .
 
 Default: empty
 
@@ -102,7 +105,7 @@ Use as embedded \[useAsEmbedded\]
 
 </td><td>
 
-Set to true when you, as a developer, want to use the dashboard component inside your page in isolation from the page's URL parameters. Meaning, you want full control over what the dashboard renders, regardless of URL parameters. The Copy URL and Copy URL with filter options are not available on such embedded dashboards.Default: false
+Set to true when you, as a developer, want to use the dashboard component inside your page in isolation from the page's URL parameters. Meaning, you want full control over what the dashboard renders, regardless of URL parameters. The Copy URL and Copy URL with filter options aren't available on such embedded dashboards.Default: false
 
 </td></tr><tr><td>
 
@@ -140,7 +143,7 @@ Global filters \[globalFilters\]
 
 </td><td>
 
-Filters for the visualizations within the dashboard. These filters apply to all relevant data visualizations. The format of the value passed to globalFilter is the stringified form of \{encodedQueries: 'encoded-queries-string', filters: 'PAR-Filter'\}. Both encodedQueries and filters are transformed into PAR filters internally and merged with existing filters in the dashboard.Either `encodedQueries`, `filters`, or both can be specified. In the following example, equivalent `encodedQueries` and `filters` values both filter visualizations that show records from the Incident \[incident\] table based on a State field value of 1 or 2:
+Filters for the visualizations within the dashboard. These filters apply to all relevant data visualizations. The format of the value passed to globalFilter is the stringified form of \{encodedQueries: 'encoded-queries-string', filters: 'PAR-Filter'\}. Both encodedQueries and filters are transformed into PAR filters internally and merged with existing filters in the dashboard.Either `encodedQueries`, `filters`, or both can be specified. In the following example, equivalent `encodedQueries` and `filters` values both filter visualizations that show records from the incident \[incident\] table based on a State field value of 1 or 2:
 
 ```
 JSON.stringify({

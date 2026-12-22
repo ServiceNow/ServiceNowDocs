@@ -1,6 +1,6 @@
 ---
 title: Conference calls with Twilio in Service Operations Workspace
-description: Use Twilio to schedule conference calls with stakeholders to resolve incidents in Service Operations Workspace.
+description: Hold conference calls with stakeholders to resolve incidents in Service Operations Workspace after you configure Twilio for conference calls.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/telephony-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Notify in Service Operations Workspace, Collaboration in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Conference calls with Twilio in Service Operations Workspace
 
-Use Twilio to schedule conference calls with stakeholders to resolve incidents in Service Operations Workspace.
+Hold conference calls with stakeholders to resolve incidents in Service Operations Workspace after you configure Twilio for conference calls.
 
 Ensure that Twilio is configured to make conference calls from Service Operations Workspace. To configure Twilio, see [Configure Notify with Twilio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_ConfigureNotifyWithTwilio.md).
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Classic assessments, Configure, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Event-driven management — automate assessment processes
@@ -181,7 +183,7 @@ This field appears only if you select the **Recurring** run type.
 
 4.  Specify how the Third-party Risk \(TPR\) assessor \[sn\_vdr\_risk\_asmt.vendor\_assessor\], owner, and contract risk negotiator \[sn\_vdr\_risk\_asmt.contract\_negotiator\] are selected for the engagements or third parties that match the filter conditions.
 
-<table id="choicetable_esz_psj_vzb"><tbody><tr><td id="d382770e471">
+<table id="choicetable_esz_psj_vzb"><tbody><tr><td id="d386998e473">
 
 **Use last**
 
@@ -189,7 +191,7 @@ This field appears only if you select the **Recurring** run type.
 
 Assign the user that most recently performed the function for the engagement.
 
-</td></tr><tr><td id="d382770e480">
+</td></tr><tr><td id="d386998e482">
 
 **Use onboarding**
 
@@ -197,7 +199,7 @@ Assign the user that most recently performed the function for the engagement.
 
 Assign the user that most recently performed the function during onboarding for the engagement.
 
-</td></tr><tr><td id="d382770e489">
+</td></tr><tr><td id="d386998e491">
 
 **Specify now**
 
@@ -205,7 +207,7 @@ Assign the user that most recently performed the function during onboarding for 
 
 When you select this option, a selection box opens to enable you to specify the user.
 
-</td></tr><tr><td id="d382770e498">
+</td></tr><tr><td id="d386998e500">
 
 **Specify later**
 

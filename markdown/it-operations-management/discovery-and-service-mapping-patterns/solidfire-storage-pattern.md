@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # NetApp SolidFire storage system discovery
@@ -113,7 +115,7 @@ The Dependency Views map shows all discovered SolidFire storage system clusters 
 
 \[Omitted image "storage-system-dependency.jpg"\] Alt text: SolidFire storage system dependency view
 
-## CI relationships
+## CI relationships and references
 
 The NetApp SolidFire Storage System pattern creates the following relationships and references to support storage system discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -128,8 +130,8 @@ The NetApp SolidFire Storage System pattern creates the following relationships 
 |Storage Server \[cmdb\_ci\_storage\_server\]|Owns::Owned by|Network Adapter \[cmdb\_ci\_network\_adapter\]|
 |Storage Server \[cmdb\_ci\_storage\_server\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|CI/Table|Field|Referenced CI|
+|--------|-----|-------------|
 |Storage Cluster Node \[cmdb\_ci\_storage\_cluster\_node\]|Cluster \[cluster\]|Storage Cluster \[cmdb\_ci\_storage\_cluster\]|
 |Disk \[cmdb\_ci\_disk\]|Computer \[computer\]|Storage Server \[cmdb\_ci\_storage\_server\]|
 |Network Adapter \[cmdb\_ci\_network\_adapter\]|Configuration Item \[cmdb\_ci\]|Storage Server \[cmdb\_ci\_storage\_server\]|

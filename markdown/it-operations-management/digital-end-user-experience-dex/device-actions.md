@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [dex self service device actions, issue configurations, fix device issues, create device action, device action components]
 breadcrumb: [Configuring DEX Self-service, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Device actions

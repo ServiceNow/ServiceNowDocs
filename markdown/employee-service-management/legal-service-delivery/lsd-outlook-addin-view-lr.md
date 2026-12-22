@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Microsoft Outlook Add-In for Legal Service Delivery, Microsoft Outlook Add-In for Legal Service Delivery, Integration with Third-party applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # View legal request from the Outlook add-in
@@ -32,15 +34,15 @@ Role required: sn\_lg\_ops.request\_fulfiller or sn\_lg\_matter.matter\_fulfille
 
 3.  View the legal request.
 
-<table id="choicetable_spn_5bq_bcc"><thead><tr><th align="left" id="d345204e124">
+<table id="choicetable_spn_5bq_bcc"><thead><tr><th align="left" id="d351829e126">
 
 Method
 
-</th><th align="left" id="d345204e127">
+</th><th align="left" id="d351829e129">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d345204e133">
+</th></tr></thead><tbody><tr><td id="d351829e135">
 
 **Using search**
 
@@ -53,7 +55,7 @@ Legal requests and matters matching the search criteria will be displayed.
 2.  Select the legal request or matter.
 
 
-</td></tr><tr><td id="d345204e167">
+</td></tr><tr><td id="d351829e169">
 
 **For an email**
 

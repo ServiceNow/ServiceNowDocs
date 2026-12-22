@@ -172,3 +172,5 @@ src/extensions/<parentScope>/<parentRouteId>/pages/<page-slug>/page.js
 
 For the decorators, ordering, and record-level mechanics behind what this flow generates, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/supported-extension-points.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/supported-extension-points.md). The guided flow does not expose decorators, layout contribution, or per-host lifecycle modules; use the CLI path in [Extend existing ServiceNow experiences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/extend-existing-servicenow-experiences.md) for those.
 
+**Parent Topic:**[Extend experiences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/extend-experiences.md)
+

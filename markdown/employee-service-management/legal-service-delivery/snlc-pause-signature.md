@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Signature workflow for a request, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Modify signatories
@@ -49,15 +51,15 @@ Use the **Modify signatories** option to pause the signature process to add, mod
 
 6.  Modify signatories.
 
-<table id="choicetable_pq3_jkd_wfc"><thead><tr><th align="left" id="d554472e164">
+<table id="choicetable_pq3_jkd_wfc"><thead><tr><th align="left" id="d565589e166">
 
 Action
 
-</th><th align="left" id="d554472e167">
+</th><th align="left" id="d565589e169">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d554472e173">
+</th></tr></thead><tbody><tr><td id="d565589e175">
 
 **Add signatories**
 
@@ -69,7 +71,7 @@ Steps
 4.  Select **Add**.
  **Note:** The **Add** option is not available for self-served contract requests using contract templates with participant-based signatories.
 
-</td></tr><tr><td id="d554472e215">
+</td></tr><tr><td id="d565589e217">
 
 **Edit signatory**
 
@@ -83,7 +85,7 @@ The Signatory details page opens.
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d554472e241">
+</td></tr><tr><td id="d565589e243">
 
 **Reorder signatories**
 
@@ -97,7 +99,7 @@ To group two or more signatories to sign at the same time, assign them the same 
 3.  Select outside the field, or select **Save**.
 
 
-</td></tr><tr><td id="d554472e270">
+</td></tr><tr><td id="d565589e272">
 
 **Remove signatories**
 

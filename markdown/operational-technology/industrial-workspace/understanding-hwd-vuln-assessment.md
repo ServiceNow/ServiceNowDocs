@@ -8,8 +8,10 @@ product: Industrial Workspace
 classification: industrial-workspace
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Explore, Industrial Workspace, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Operational Technology Hardware Vulnerability Assessment
@@ -27,7 +29,7 @@ Also, HVA uses the range information provided by NVD to assess vulnerabilities m
 -   In case there’s a version information unavailable for a CPE, the range information available for a specific OT device publisher and model is used to perform a hardware vulnerability assessment.
 -   For versions, a comparison algorithm is used to determine if the input version is in range.
 
-**Important:** If you’re already using HVA, rerun the NVD Integrations to use the range information feature. For more information, see [Run NVD Integrations for Hardware Vulnerability Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/jobs-hwd-nvd-integration.md).
+**Important:** If you’re upgrading Operational Technology Vulnerability Response Pro from a version earlier than version 1.0.3 , you must rerun the NVD Integrations to use the range information feature for HVA. For more information, see [Run NVD Integrations for Hardware Vulnerability Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/jobs-hwd-nvd-integration.md).
 
 You must activate and schedule the following scheduled jobs to perform hardware vulnerability assessment automatically and periodically:
 

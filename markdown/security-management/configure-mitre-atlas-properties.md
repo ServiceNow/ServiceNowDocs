@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [MITRE ATLAS framework, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Review the MITRE ATLAS system properties
@@ -40,7 +42,7 @@ Roll up MITRE ATLAS information automatically from child security incidents to p
 
 Roll up MITRE ATLAS information automatically from child security incidents to parent security incident.
 
- Default value: No
+ Default value: Yes
 
 </td></tr></tbody>
 </table>3.  Select **Save**.

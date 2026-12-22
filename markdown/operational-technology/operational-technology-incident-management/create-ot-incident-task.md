@@ -9,7 +9,9 @@ classification: operational-technology-incident-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Operational Technology Incident Management, Operational Technology]
+breadcrumb: [Managing OT incidents, Use, Operational Technology Incident Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create tasks to fulfill an OT incident
@@ -164,5 +166,5 @@ You can view incident tasks in the Industrial Workspace list view in the followi
 -   Incident tasks assigned to your group: **OT Tasks** &gt; **Assigned to My Groups**
 -   Unassigned incident tasks: **OT Tasks** &gt; **Unassigned**
 
-**Parent Topic:**[Using Operational Technology Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-incident-management/using-operational-technology-incident-mgt.md)
+**Parent Topic:**[Managing OT incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-incident-management/managing-ot-incidents.md)
 

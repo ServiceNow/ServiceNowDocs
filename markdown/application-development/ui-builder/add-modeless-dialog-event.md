@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Create modeless dialogs in UI Builder, Customize UI Builder pages using components, Working in UI Builder, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add modeless dialog event to a UI Builder page
@@ -56,15 +58,15 @@ Role required: ui\_builder\_admin
 
     **Note:** For any of the event handlers, select **Script** in the **Mode** drop-down if you prefer to work in the script editor.
 
-<table id="choicetable_dzv_llh_wnb"><thead><tr><th align="left" id="d356578e213">
+<table id="choicetable_dzv_llh_wnb"><thead><tr><th align="left" id="d316223e215">
 
 To add a modeless dialog event handler
 
-</th><th align="left" id="d356578e216">
+</th><th align="left" id="d316223e218">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d356578e222">
+</th></tr></thead><tbody><tr><td id="d316223e224">
 
 **Open Modeless Dialog**
 
@@ -79,7 +81,7 @@ Opens a modeless dialog. For example, add a button labeled Compose email and con
 -   **When to trigger** \(Advanced option\): Select **Always** to have the component \(in this example, the button\) always open the modeless dialog. Select **Conditionally** to add an event handler condition. For more information about event handler conditions, see [Supported functions in the UI Builder component formula editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-components.md).
 
 
-</td></tr><tr><td id="d356578e300">
+</td></tr><tr><td id="d316223e302">
 
 **Close Modeless Dialog**
 
@@ -89,7 +91,7 @@ Closes a modeless dialog. Use this option if you want to configure a component, 
 -   **When to trigger** \(Advanced option\): Select **Always** to have the component \(in this example, the button\) always close the modeless dialog. Select **Conditionally** to add an event handler condition. For more information about event handler conditions, see [Supported functions in the UI Builder component formula editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-components.md).
 
 
-</td></tr><tr><td id="d356578e337">
+</td></tr><tr><td id="d316223e339">
 
 **Minimize Modeless Dialog**
 
@@ -99,7 +101,7 @@ Minimizes an open modeless dialog. Use this option if you want to configure a co
 -   **When to trigger** \(Advanced option\): Select **Always** to have the component \(in this example, the button\) always minimize the modeless dialog. Select **Conditionally** to add an event handler condition. For more information about event handler conditions, see [Supported functions in the UI Builder component formula editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-components.md).
 
 
-</td></tr><tr><td id="d356578e374">
+</td></tr><tr><td id="d316223e376">
 
 **Update Modeless Dialog**
 
@@ -114,7 +116,7 @@ Updates the specified fields on a modeless dialog. For example, add a button lab
 -   **When to trigger** \(Advanced option\): Select **Always** to have the component \(in this example, the button\) always update the modeless dialog. Select **Conditionally** to add an event handler condition. For more information about event handler conditions, see [Supported functions in the UI Builder component formula editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-components.md).
 
 
-</td></tr><tr><td id="d356578e438">
+</td></tr><tr><td id="d316223e440">
 
 **Dirty Modeless Dialog**
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [change lockdown, conflict detection, Inside Change Lockdown, on hold]
 breadcrumb: [Change lockdown, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change lockdown conflict detection

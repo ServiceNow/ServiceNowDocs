@@ -10,6 +10,18 @@ reading_time_minutes: 5
 keywords: [AI specialist, work assignment, assignment rules, Advanced Work Assignment, AWA, manual assignment, assignment group, service channels, work item queues, routing conditions, assignment criteria, Service Desk, AI specialist, manual assignment, assign work, assigned to field, task assignment, work assignment, AI agent assignment, assignment rules, AI specialist, work assignment, automated routing, assignment rule admin, system policy, filter conditions, task routing, Advanced Work Assignment, AWA, AI specialist, assignment rule, auto-assign, work item queue, AI agent, service channel, agent capacity, prioritize AI agents]
 audience: [administrator, user, administrator, administrator]
 breadcrumb: [Configure, L1 IT Service Desk AI Specialist, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+category: Work Assignment
+solution_area: IT
+solution_area_id: SOLU055
+category: AI specialist assignment
+solution_area: IT
+solution_area_id: SOLU055
+category: Configuration
+solution_area: IT
+solution_area_id: SOLU055
+category: Configuration
 ---
 
 # Assigning work to the L1 IT Service Desk AI Specialist

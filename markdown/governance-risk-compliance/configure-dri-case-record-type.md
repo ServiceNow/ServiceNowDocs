@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/conf
 release: brazil
 topic_type: task
 last_updated: "2026-11-11"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Configure, Using Digital resilience incident reporting, Manage, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure the Digital Resilience Incident Case record type

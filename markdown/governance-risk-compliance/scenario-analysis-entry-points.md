@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/scen
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 keywords: [Scenario Analysis, Operational Resilience, entry points, legacy flow, advanced flow, sn\_oper\_res\_scenario\_analysis\_advance, sn\_oper\_res\_scenario\_analysis]
 breadcrumb: [Scenario analysis, Manage, Operational Resilience, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Scenario analysis entry points and flow configuration
@@ -27,8 +29,6 @@ The advanced scenario analysis flow is active by default on these entry points:
 -   Scenario analysis widget in the Home page
 -   Vertical page layout
 -   Source field on the Operational vulnerability record
-
-To enable the legacy flow on any of these entry points, see [Enable the legacy scenario analysis flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/activate-scenario-analysis-legacy-flow.md).
 
 ## Scenario analysis list
 
@@ -82,7 +82,5 @@ When configured for the legacy flow, the Source drop-down on an Operational vuln
 
 ## Default flow
 
-The advanced scenario analysis flow is active across all four entry points by default. For information on building an advanced scenario analysis using simulation or manual method, see [Building a scenario analysis using simulation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/scenario-analysis-playbook-experience.md). For legacy scenario analysis, see [Legacy scenario analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/legacy-scenario-analysis-ov.md).
-
-To enable the legacy scenario analysis, see [Enable the legacy scenario analysis flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/activate-scenario-analysis-legacy-flow.md).
+The advanced scenario analysis flow is active across all four entry points by default. For information on building an advanced scenario analysis using simulation or manual method, see [Building a scenario analysis using simulation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/scenario-analysis-playbook-experience.md).
 

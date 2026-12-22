@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up access to AWS billing and usage data, Configure Cloud Cost Management for AWS, Configure, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a record of AWS credentials in Cloud Cost Management
@@ -18,7 +20,7 @@ Create a record of the AWS credentials in Cloud Cost Management.
 
 ## Before you begin
 
-Role required: admin
+Role required: discovery\_admin
 
 ## Procedure
 
@@ -33,7 +35,7 @@ Role required: admin
     |Field|Description|
     |-----|-----------|
     |Name|Unique and descriptive name for the AWS credentials.|
-    |Active|Option to use the credential.|
+    |Active|Option to enable the credentials for use.|
     |Access Key ID|The Access key ID that you generated on the AWS Management Console.|
     |Secret Access Key|The Secret access key that you generated on the AWS Management Console.|
 

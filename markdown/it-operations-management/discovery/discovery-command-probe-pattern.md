@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [discovery commands, probe commands, pattern commands]
 breadcrumb: [Configuring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery commands for probes and patterns
@@ -25,14 +27,49 @@ For information about MID Server privileged commands, see [MID Server privileged
 
 Discovery runs several different types of commands during probe-based horizontal discovery. Some of these commands require elevated privileges to run.
 
-|Command/Permission|Resource|
-|------------------|--------|
-|SSH commands requiring a privileged user|[Privileged SSH commands for probe-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/discovery-ssh-command-require-priv.md)|
-|SSH commands not requiring a privileged user|[Non-privileged SSH commands during probe-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/discovery-ssh-probe-commands.md)|
-|Windows commands and permissions|[Windows probes and permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/r_DiscoWinProbesAndPermissions.md)|
-|Additional permissions|[Discovery probe permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/r_AdditionalPermissions.md)|
+<table id="table_uc1_rfz_k2c"><thead><tr><th>
 
-## Pattern-based discovery
+Command/Permission
+
+</th><th>
+
+Resource
+
+</th></tr></thead><tbody><tr><td>
+
+SSH commands requiring a privileged user
+
+</td><td>
+
+[Privileged SSH commands for probe-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/discovery-ssh-command-require-priv.md)
+
+</td></tr><tr><td>
+
+SSH commands not requiring a privileged user
+
+</td><td>
+
+[Non-privileged SSH commands during probe-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/discovery-ssh-probe-commands.md)
+
+</td></tr><tr><td>
+
+Windows commands and permissions
+
+</td><td>
+
+-   [Windows probes and permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/r_DiscoWinProbesAndPermissions.md)
+-   [PowerShell commands run by Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/powershell-cmdlets-run-by-discovery.md)
+
+</td></tr><tr><td>
+
+Additional permissions
+
+</td><td>
+
+[Discovery probe permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/r_AdditionalPermissions.md)
+
+</td></tr></tbody>
+</table>## Pattern-based discovery
 
 Discovery runs several different types of commands during pattern-based horizontal discovery. Some of these commands require elevated privileges to run. For pattern-based discovery, you can view all the commands used by a specific infrastructure or application pattern on the ServiceNow AI Platform and validate them before running discovery. For cloud resource patterns, you can view all the required permissions in the Cloud Discovery patterns spreadsheet.
 
@@ -61,7 +98,7 @@ Validate commands used by infrastructure and application patterns
 </td><td>
 
 -   [Validate commands used in pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/validate-discovery-commands.md)\*
--   [View command validation task results in pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/view-command-validation-task-results.md)
+-   [View command validation task results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/view-command-validation-task-results.md)
 -   [Command Validation Tasks form for pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/command-validation-reference.md)
 
 </td></tr><tr><td>

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use, RPA Desktop Design Studio, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Publish an automation project in RPA Desktop Design Studio
@@ -51,15 +53,15 @@ Publishing an automation project as a template makes it the framework for creati
     -   When you enable the **sn\_rpa\_fdn.code\_signing\_required** system property on the instance, it impacts the existing bot processes that are associated with the packages on the same instance because you didn't enable code signing on them earlier while you were publishing from RPA Desktop Design Studio to RPA Hub. As a result, the automations that corresponded to these bot processes failed. To run the failed automation successfully, you must publish the package again with the code signing from RPA Desktop Design Studio to RPA Hub.
 3.  Publish an automation project as a package or template.
 
-<table><thead><tr><th align="left" id="d209026e253">
+<table><thead><tr><th align="left" id="d208605e255">
 
 Option
 
-</th><th align="left" id="d209026e256">
+</th><th align="left" id="d208605e258">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d209026e262">
+</th></tr></thead><tbody><tr><td id="d208605e264">
 
 **Publish the automation project as a package**
 
@@ -85,7 +87,7 @@ Action
 7.  Select **OK**.
 
 
-</td></tr><tr><td id="d209026e344">
+</td></tr><tr><td id="d208605e346">
 
 **Publish the automation project as a template**
 

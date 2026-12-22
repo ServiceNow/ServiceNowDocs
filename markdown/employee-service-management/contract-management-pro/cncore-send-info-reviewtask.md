@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manual internal review, Review contract documents, Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Share requested information for internal review
@@ -28,15 +30,15 @@ The work notes added when requesting information are available in the Activity s
 
 1.  Open the review task from workspace that you are using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d154679e63">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d157810e65">
 
 Method
 
-</th><th align="left" id="d154679e66">
+</th><th align="left" id="d157810e68">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d154679e72">
+</th></tr></thead><tbody><tr><td id="d157810e74">
 
 **Contract Workspace listing**
 
@@ -48,7 +50,7 @@ Steps
 4.  Open the review task from the list
 
 
-</td></tr><tr><td id="d154679e119">
+</td></tr><tr><td id="d157810e121">
 
 **Contract Workspace landing page**
 
@@ -59,7 +61,7 @@ Steps
 3.  Open the review task from the list
 
 
-</td></tr><tr><td id="d154679e152">
+</td></tr><tr><td id="d157810e154">
 
 **Workspace used by your application**
 
@@ -70,7 +72,7 @@ Steps
 3.  Open the review task from the list.
 
 
-</td></tr><tr><td id="d154679e173">
+</td></tr><tr><td id="d157810e175">
 
 **Reviews tab**
 

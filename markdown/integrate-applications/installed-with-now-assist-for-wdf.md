@@ -1,18 +1,20 @@
 ---
-title: Installed with ServiceNow Otto for Workflow Data Fabric \(WDF\)
-description: Several tables are installed with activation of the ServiceNow Otto for Workflow Data Fabric \(WDF\) plugin.
+title: Installed with ServiceNow Otto for WDF
+description: Several tables are installed with activation of the ServiceNow Otto for WDF plugin.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/installed-with-now-assist-for-wdf.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
-breadcrumb: [Reference, ServiceNow Otto for Workflow Data Fabric \(WDF\), Workflow Data Fabric Home, Workflow Data Fabric]
+breadcrumb: [Reference, ServiceNow Otto for WDF, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
-# Installed with ServiceNow Otto for Workflow Data Fabric \(WDF\)
+# Installed with ServiceNow Otto for WDF
 
-Several tables are installed with activation of the ServiceNow Otto for Workflow Data Fabric \(WDF\) plugin.
+Several tables are installed with activation of the ServiceNow Otto for WDF plugin.
 
 ## Tables installed
 

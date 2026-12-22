@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Metric binding, Exploring Metric Intelligence, Metric Intelligence, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Creating an event rule to map metrics to specific CIs

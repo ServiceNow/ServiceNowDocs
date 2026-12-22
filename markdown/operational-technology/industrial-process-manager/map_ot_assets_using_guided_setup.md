@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Automated Mapping Across Zone-based IP Network Groups, Managing equipment models, Use, Industrial Process Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure Automated Mapping of OT devices using guided setup
@@ -34,15 +36,15 @@ If you have the admin role, you can use the Industrial Process Manager Guided Se
 
 4.  Select the following task tabs, then select **Configure** to complete the configuration tasks.
 
-<table><thead><tr><th align="left" id="d97465e105">
+<table><thead><tr><th align="left" id="d99401e107">
 
 Task
 
-</th><th align="left" id="d97465e108">
+</th><th align="left" id="d99401e110">
 
 Purpose
 
-</th></tr></thead><tbody><tr><td id="d97465e114">
+</th></tr></thead><tbody><tr><td id="d99401e116">
 
 **Import OT Subnets**
 
@@ -50,7 +52,7 @@ Purpose
 
 Upload a spreadsheet of OT subnets to import subnets from network management platforms.
 
-</td></tr><tr><td id="d97465e123">
+</td></tr><tr><td id="d99401e125">
 
 **Add Sites**
 
@@ -58,7 +60,7 @@ Upload a spreadsheet of OT subnets to import subnets from network management pla
 
 Add a site to each OT subnet so that OT devices with IP addresses matched with the OT subnet record can be mapped to that site automatically.
 
-</td></tr><tr><td id="d97465e132">
+</td></tr><tr><td id="d99401e134">
 
 **Add Equipment Model Entities**
 
@@ -66,7 +68,7 @@ Add a site to each OT subnet so that OT devices with IP addresses matched with t
 
 Add an equipment model entity to the OT subnet record to automatically associate an OT device with the equipment model entity.
 
-</td></tr><tr><td id="d97465e141">
+</td></tr><tr><td id="d99401e143">
 
 **Select Discovery Source\(s\)**
 
@@ -76,7 +78,7 @@ Configure the following OT subnet-mapping system properties to limit the discove
 -   sn\_otsm.map\_all\_ot\_devices.discovery\_sources
 
 
-</td></tr><tr><td id="d97465e160">
+</td></tr><tr><td id="d99401e162">
 
 **Test Mappings**
 
@@ -84,7 +86,7 @@ Configure the following OT subnet-mapping system properties to limit the discove
 
 Validate assigned mappings of individual OT devices, individual OT subnets, multiple selected OT subnets, or all active OT subnets.
 
-</td></tr><tr><td id="d97465e169">
+</td></tr><tr><td id="d99401e171">
 
 **Activate and Schedule**
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Relationships, IoC Repository, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define object-observable relationships
@@ -20,9 +22,9 @@ Role required: sn\_ti.admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **IoC Repository** &gt; **Object-Observable-Relationships**.
+1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **IoC Repository** &gt; **Object-Observable Relationships**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Complete the fields in the form as appropriate.
 
@@ -35,7 +37,7 @@ Role required: sn\_ti.admin
     |**Source**|Specifies the threat source from which this record is created.|
     |**Source ID**|Uniquely identifies the source object.|
 
-4.  Click **Submit**.
+4.  Select **Submit**.
 
 
 **Parent Topic:**[Relationships](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/stix-relationships.md)

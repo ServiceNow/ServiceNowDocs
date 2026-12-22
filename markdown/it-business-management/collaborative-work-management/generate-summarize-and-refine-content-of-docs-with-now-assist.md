@@ -9,7 +9,9 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Collaborate with Docs, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Collaborate with Docs, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate and improve Docs content with ServiceNow Otto \(CWM\)
@@ -18,13 +20,13 @@ Use ServiceNow Otto within your Docs to generate new content, summarize or expan
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
-
 Role required: sn\_cwm\_ai.cwm\_ai\_user
 
 ## About this task
 
 You can interact with ServiceNow Otto directly in your Doc to create content, add context, or improve existing sections. This helps you draft faster, refine ideas, and keep your work relevant without leaving the page.
+
+**Note:** The content that you select, together with any text that ServiceNow Otto has already drafted, must be under 15,000 tokens. If it's longer, a message says that the input exceeds the maximum limit. Select less content and try again.
 
 ## Procedure
 
@@ -36,15 +38,15 @@ You can interact with ServiceNow Otto directly in your Doc to create content, ad
 
 3.  From your Doc, open the page you want to work with and use ServiceNow Otto for any of your use cases.
 
-<table id="choicetable_l3j_vx2_lgc"><thead><tr><th align="left" id="d336398e128">
+<table id="choicetable_l3j_vx2_lgc"><thead><tr><th align="left" id="d345995e128">
 
 Choice
 
-</th><th align="left" id="d336398e131">
+</th><th align="left" id="d345995e131">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d336398e137">
+</th></tr></thead><tbody><tr><td id="d345995e137">
 
 **Work with content of the whole page**
 
@@ -60,7 +62,7 @@ Some examples are:
     -   For product teams: **Analyze the customer feedback comments in this Doc, group into top 5 themes, and suggest top 3 enhancements for highest impact.**
  **Note:** ServiceNow Otto uses the context from your Doc page to generate a response.
 
-</td></tr><tr><td id="d336398e185">
+</td></tr><tr><td id="d345995e185">
 
 **Refine, elaborate, or improve the existing content within the page**
 
@@ -76,7 +78,7 @@ Some examples are:
     -   **Rewrite this in a casual tone.**
 \[Omitted image "na-inline-open-text.png"\] Alt text: ServiceNow Otto inline prompt for selected content on the page.
 
-</td></tr><tr><td id="d336398e236">
+</td></tr><tr><td id="d345995e236">
 
 **Take assistance on a blank page**
 
@@ -93,7 +95,7 @@ Some examples are:
 
 \[Omitted image "na-blank-page-nacm.png"\] Alt text: Creating first draft for a page using ServiceNow Otto.
 
-</td></tr><tr><td id="d336398e289">
+</td></tr><tr><td id="d345995e289">
 
 **Answer questions in the context of this Doc**
 
@@ -108,7 +110,11 @@ Whether the content in the Doc is added manually or generated using ServiceNow O
 
 4.  Based on the output generated, you can further refine the result.
 
-5.  Copy the generated output by selecting the copy to clipboard icon \(\[Omitted image "icon-copy-spm.png"\] Alt text:\) to use it for purposes such as sending an email, saving to notes, and others.
+5.  To add the generated output to the page, select the copy to clipboard icon \(\[Omitted image "icon-copy-spm.png"\] Alt text:\) and paste the content at the required location.
+
+    \[Omitted image "cwm-docs-ai-output.png"\] Alt text: The copy functionality for the generated AI output.
+
+    Use the copy functionality to use the generated output for purposes such as sending an email, saving to notes, and others.
 
     **Important:** Because the output is AI-generated, review it to ensure accuracy.
 

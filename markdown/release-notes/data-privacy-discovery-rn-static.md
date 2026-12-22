@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Data Privacy, Data Discovery, anonymization, sensitive data, PII, Data Privacy, Data Discovery, anonymization, OCR, tokenization, PII detection]
-breadcrumb: [ServiceNow AI Platform security release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform security release notes, Product release notes]
 ---
 
 # Data Privacy and Discovery release notes

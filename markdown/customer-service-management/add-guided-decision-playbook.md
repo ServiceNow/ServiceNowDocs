@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring guidances and decision trees, Guided Decisions configuration, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add Guided Decisions to playbooks
@@ -40,7 +42,7 @@ For more details on playbooks for Customer Service Management, see [Playbooks fo
 
 5.  In the Details tab, fill in the basic details of your activity.
 
-<table id="choicetable_n4l_ydt_vlb"><tbody><tr><td id="d177072e138">
+<table id="choicetable_n4l_ydt_vlb"><tbody><tr><td id="d182815e140">
 
 **Label**
 
@@ -48,7 +50,7 @@ For more details on playbooks for Customer Service Management, see [Playbooks fo
 
 Unique name for your activity. This name appears in user-facing views of your playbook.
 
-</td></tr><tr><td id="d177072e147">
+</td></tr><tr><td id="d182815e149">
 
 **Description**
 
@@ -56,7 +58,7 @@ Unique name for your activity. This name appears in user-facing views of your pl
 
 Description of your activity.
 
-</td></tr><tr><td id="d177072e156">
+</td></tr><tr><td id="d182815e158">
 
 **Run condition**
 
@@ -64,7 +66,7 @@ Description of your activity.
 
 After the activity starts, the activity runs only if specific conditions are met.
 
-</td></tr><tr><td id="d177072e165">
+</td></tr><tr><td id="d182815e167">
 
 **When to start**
 

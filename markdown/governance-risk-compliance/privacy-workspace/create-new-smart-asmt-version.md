@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [template versioning, publish template, smart assessment, Smart Assessment Engine, retire template]
-breadcrumb: [Configure, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [Configure smart assessments, Configure, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Update a privacy assessment template
@@ -60,5 +62,5 @@ Only one version can be published at a time, so all new assessments use the same
 
 The new template version is the only version available for sending new privacy assessments. In the Privacy Workspace, the version is recorded on each new assessment, and on the revised assessment template configuration record.
 
-**Parent Topic:**[Configuring Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/configure-privacy-mgmt.md)
+**Parent Topic:**[Configuring smart assessments for Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/configure-smart-assessments-prm.md)
 

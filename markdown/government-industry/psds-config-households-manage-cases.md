@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure households, Customer data, Set up your environment, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create and manage cases for a constituent or household in Public Sector Digital Services
@@ -45,7 +47,7 @@ When a constituent case is created or updated, the constituent receives an email
 
 4.  Perform one of the following actions.
 
-<table id="choicetable_cyw_rnc_gmb"><tbody><tr><td id="d65879e140">
+<table id="choicetable_cyw_rnc_gmb"><tbody><tr><td id="d75020e142">
 
 **Add a constituent.**
 
@@ -56,7 +58,7 @@ Select a constituent in the **Constituent** field. -   If the constituent belong
 -   If the constituent does not belong to a household, you can leave the **Household** field empty.
 
 
-</td></tr><tr><td id="d65879e173">
+</td></tr><tr><td id="d75020e175">
 
 **Add a household.**
 

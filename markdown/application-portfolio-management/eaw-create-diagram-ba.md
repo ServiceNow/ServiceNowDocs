@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a diagram for a business application
@@ -28,7 +30,7 @@ For creating the diagram using the Lucidchart, you must activate the following S
 -   Lucidchart Integration \[sn\_lcdchart\_int\] \(v 2.3.0 or later\)
 -   Personal Authentication \[sn\_ihub\_personal\_auth\] \(v 27.0.0 or later\)
 
-To establish a connection with Lucid, see [Create OAuth 2.0 Client in Lucidchart](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/set-up-lucidchart.md) and [Create a connection and credential alias for the Lucidchart diagramming spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/create-conn-cred-lucidchart.md).
+To establish a connection with Lucid, see Create OAuth 2.0 Client in Lucidchart and Create a connection and credential alias for the Lucidchart diagramming spoke.
 
 Role required: Member of the Enterprise Architect group
 

@@ -1,6 +1,6 @@
 ---
 title: Recommendation Framework in Service Operations Workspace
-description: An agent can view dynamic and contextual recommendations and perform a relevant action.
+description: Recommendation Framework is deprecated and unavailable for new activation. Use Recommended Actions for ITSM for the latest recommendations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/recommendation-framework-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Recommendation Framework in Service Operations Workspace
 
-An agent can view dynamic and contextual recommendations and perform a relevant action.
+Recommendation Framework is deprecated and unavailable for new activation. Use Recommended Actions for ITSM for the latest recommendations.
 
 Recommendation Framework is deprecated and no longer supported or available for new activation. Recommended Actions for ITSM feature provides the latest experience for this functionality. To get the advanced version, you must install the Advanced Recommended actions for ITSM \(com.snc.uib.sow\_itsm\_ra\_advanced\) plugin and you must procure ITSM Pro package subscription.
 

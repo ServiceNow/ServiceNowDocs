@@ -8,15 +8,21 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring derived pricing, Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable the Account scope option for derived pricing
 
-Enable the **Account** option so that it is available for selection in the **Scope** column of the Derived Pricing Matrix. By default, this option in the Choice List table is not enabled.
+Enable the Account option so that it is available for selection in the Scope column of the Derived Pricing Matrix. By default, this option in the Choice List table is not enabled.
 
 ## Before you begin
 
 Role required: admin
+
+## About this task
+
+The Account option is inactive when Pricing Management is installed. Activate it only if you use account-level derived pricing.
 
 ## Procedure
 

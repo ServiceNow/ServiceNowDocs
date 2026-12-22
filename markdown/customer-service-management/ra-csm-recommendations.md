@@ -8,13 +8,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Recommended Actions, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Recommendations in Recommended Actions
 
 A recommendation is a way to suggest a helpful action to an agent. A recommendation includes the action and any relevant resources and inputs.
 
-There are three types of recommendations that are provided to agents:
+There are four types of recommendations that are provided to agents:
 
 -   **Guidance**: An action that an agent can take or information that they can share.
 -   **Decision tree**: A guided flow to troubleshoot an issue and provide a solution.
@@ -111,11 +113,13 @@ Resource generator
 
 </td><td>
 
-The resource generator to select from the Resource generators list. You can also create a resource generator.
+The resource generator to select from the Resource generators list. You can also [create a resource generator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-resource-generators-create.md).
 
- Guidances and field recommendations can use resource generators to find relevant resources for the action inputs.
+ Guidances, field recommendations, and playbooks can use resource generators to find relevant resources for the action inputs.
 
  If you change the value in the **Resource generator** field, you must save the recommendation to use the resource generator.
+
+ For more information on the resource generators, see [Resource generators in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-resource-generators.md).
 
 </td></tr><tr><td>
 

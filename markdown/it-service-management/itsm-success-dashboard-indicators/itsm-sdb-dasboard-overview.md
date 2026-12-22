@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Explore, ITSM Success Dashboard indicators, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ITSM Success Dashboard indicators components
@@ -46,6 +48,8 @@ As an admin, you see the role-specific variant of the landing page. Admin landin
 Measure the key performance indicators \(KPIs\) like Self-solved percentage, Call deflection percentage, Requests completed, and Successful predictions on the **Performance overview** tab. For more information, see [ITSM Success Dashboard KPI definitions and formulas](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-success-dashboard-indicators/sd-kpi-formulae.md).
 
 \[Omitted image "itsm-sd-landing-page-nov23.png"\] Alt text: Success Dashboard showing the Performance overview tab.
+
+**Note:** The ITSM Success Dashboard is configured in the Global domain and does not support domain separation. As a result, data collected in a custom domain is not displayed.
 
 ## Service quality in the ITSM Success Dashboard indicators
 

@@ -9,7 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Financial Services Operations Integration with Visa, Visa Resolve Online, dispute resolution, card operations, dispute management, fraud reporting, dispute questionnaire, financial services, workflow integration, release notes, Visa, dispute questionnaire, IES, Interface Elements Specification, subflows, field labels, validation, Spoke actions, financial services]
 audience: [administrator, developer]
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
+category: Financial Services
 ---
 
 # Financial Services Operations Integration with Visa release notes
@@ -21,7 +22,7 @@ The ServiceNow® Financial Services Operations Integration with Visa application
 -   Provides the framework for supporting dispute resolution use cases on ServiceNow which requires integration with VROL.
 -   Use predefined subflows to address primary integrations such as creating a dispute case, reporting fraud, and submitting a dispute questionnaire.
 
-See [Financial Services Operations Integration with Visa](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-operations-integration-with-visa-landing-page.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 

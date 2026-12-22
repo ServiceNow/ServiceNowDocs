@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/create-approval-rule-form.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-13"
-reading_time_minutes: 2
+last_updated: "2026-12-15"
+reading_time_minutes: 4
 breadcrumb: [Advanced Approval Management reference, Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create Approval Rule form
@@ -44,7 +46,7 @@ Approval chain
 
 </td><td>
 
-Optional sequence of approval rules that an approval request must meet before the request is fully approved.
+Optional sequence of approval rules that an approval request must meet before the request is fully approved. A rule belongs to an approval chain. If you leave this field empty, the rule is in the General chain, which starts when the request is submitted and runs in parallel with other chains.
 
 </td></tr><tr><td>
 
@@ -52,7 +54,7 @@ Order
 
 </td><td>
 
-Sequence in which the approval rule is triggered within a set of rules. Order is mandatory or relevant when an approval chain is provided.
+Sequence in which the approval rule is triggered within a set of rules. Order is mandatory or relevant when an approval chain is provided. Rules in a chain run one at a time, starting with the lowest Order. The default is 1.
 
 </td></tr><tr><td>
 
@@ -60,7 +62,20 @@ Advanced rule
 
 </td><td>
 
-Option, when selected, for entering a script that identifies the functional approver. Only admins can enter an approver using a script.
+Option, when selected, for entering a script that identifies the functional approver. Only users with the sn\_adv\_appr\_mgmt.approval\_rule\_admin role can enter an approver using a script.
+
+</td></tr><tr><td>
+
+Scripted approver
+
+</td><td>
+
+Script that returns the approvers for this approval rule. The script receives `headerGr`, the record being approved, and `ruleGr`, this approval rule. Set `answer` to an array of sys\_ids: users from the User \[sys\_user\] table when **Approver type** is User, or groups from the Group \[sys\_user\_group\] table when **Approver type** is Group. This field appears only when **Advanced rule** is selected. Only users with the approval rule admin role can enter a scripted approver.**Note:**
+
+-   Return sys\_ids, not names.
+-   Return active users. Inactive users that the script returns aren't removed from the approval plan.
+-   If the script returns an empty array, no valid sys\_ids, or a value that isn't an array, such as a single string or a comma-separated string, the rule is left out of the approval plan. No message appears.
+-   When **Approver type** is Dynamic, the script isn't used, even if **Advanced rule** is selected.
 
 </td></tr><tr><td>
 
@@ -86,7 +101,7 @@ Approver type
 
 Type of approver:-   User: Specific approval user who can approve a request, such as Contract Manager.
 -   Group: A group that can approve a request, such as the Contracts group.
--   Dynamic: An approver determined by the advanced approval engine when an approval request is submitted, based on relationships, roles, or rules provided in the **Dynamic approver** field.
+-   Dynamic: An approver read from a field on the record being approved, such as a user or group field on the quote. You specify the field in the **Dynamic approver** field.
 
 </td></tr><tr><td>
 
@@ -102,8 +117,10 @@ Approval criteria
 
 </td><td>
 
-Option that determines how approval requests are handled:-   All: Indicates all designated approvers must approve the request.
--   Anyone: Indicates that only one approver from multiple approvers must approve the request.
+Option that determines how approval requests are handled:-   All: All designated approvers must approve the request. For a group, every member of the group must approve. This is the default.
+-   Anyone: Indicates that only one approver from multiple approvers must approve the request. The first approval from any designated approver completes the step, and the other approvers no longer need to act.
+
+With either option, one rejection rejects the step.
 
 </td></tr><tr><td>
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Create and manage a safety audit, Safety inspections and audits, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a finding for a review item in a safety audit
@@ -38,15 +40,15 @@ Safety auditors create actions for specific questions while completing a smart a
 
 4.  Create a finding from the **Findings** tab or directly from within an item for review.
 
-<table id="choicetable_omn_fqz_l3c"><thead><tr><th align="left" id="d266078e133">
+<table id="choicetable_omn_fqz_l3c"><thead><tr><th align="left" id="d271531e135">
 
 Option
 
-</th><th align="left" id="d266078e136">
+</th><th align="left" id="d271531e138">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d266078e142">
+</th></tr></thead><tbody><tr><td id="d271531e144">
 
 **From the Findings tab**
 
@@ -54,7 +56,7 @@ Steps
 
 In the **Findings** tab of the audit, select **New**.
 
-</td></tr><tr><td id="d266078e157">
+</td></tr><tr><td id="d271531e159">
 
 **From within an item for review**
 

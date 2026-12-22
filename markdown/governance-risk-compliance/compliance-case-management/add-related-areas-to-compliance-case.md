@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add a related area to a compliance case
@@ -26,7 +28,7 @@ You can specify the related areas for a compliance case or reported event. Relat
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Policy and Compliance** &gt; **Compliance Workspace**.
+1.  Navigate to **Workspaces** &gt; **Compliance Workspace**.
 
 2.  Select the list \[Omitted image "ws-list-icon.png"\] Alt text: List icon.
 

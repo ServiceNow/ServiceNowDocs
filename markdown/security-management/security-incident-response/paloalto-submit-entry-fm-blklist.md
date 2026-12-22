@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
+keywords: [Palo Alto Networks NGFW, file analysis, response actions]
 breadcrumb: [Palo Alto Networks Next-Generation Firewall integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Submit EDL entries from the blocklist for Palo Alto Networks Next-Generation Firewall
@@ -52,15 +57,15 @@ When you want to block an observable that you have determined is malicious, or a
 
 7.  If a message is displayed that requests you to fill in the rest of the information manually, fill in the fields.
 
-<table id="choicetable_r4s_ryh_vdb"><thead><tr><th align="left" id="d343871e158">
+<table id="choicetable_r4s_ryh_vdb"><thead><tr><th align="left" id="d355427e168">
 
 Field
 
-</th><th align="left" id="d343871e161">
+</th><th align="left" id="d355427e171">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d343871e167">
+</th></tr></thead><tbody><tr><td id="d355427e177">
 
 **Observable type**
 
@@ -68,7 +73,7 @@ Description
 
 Observable type that is supported from the dialog.
 
-</td></tr><tr><td id="d343871e176">
+</td></tr><tr><td id="d355427e186">
 
 **EDL name**
 
@@ -76,7 +81,7 @@ Observable type that is supported from the dialog.
 
 EDL you want to attach the entry to. **Note:** Select the EDL want to attach the entry to before setting the Expiration period.
 
-</td></tr><tr><td id="d343871e188">
+</td></tr><tr><td id="d355427e198">
 
 **Enable override \(default is selected\)**
 
@@ -84,7 +89,7 @@ EDL you want to attach the entry to. **Note:** Select the EDL want to attach the
 
 Lookup result or source. When configured, permits you to enter a **Lookup result** and the source used to find the results. These fields are typically populated when a security incident record is created. In this case, there is no lookup result or source, and you fill in these fields in manually.
 
-</td></tr><tr><td id="d343871e200">
+</td></tr><tr><td id="d355427e210">
 
 **Lookup result**
 
@@ -92,7 +97,7 @@ Lookup result or source. When configured, permits you to enter a **Lookup result
 
 Select **Unknown** or **Malicious**.
 
-</td></tr><tr><td id="d343871e216">
+</td></tr><tr><td id="d355427e226">
 
 **Source**
 
@@ -100,7 +105,7 @@ Select **Unknown** or **Malicious**.
 
 Source that performs a threat lookup on the EDL entry, for example, ThreatCrowd, etc.
 
-</td></tr><tr><td id="d343871e225">
+</td></tr><tr><td id="d355427e235">
 
 **Expiration period**
 
@@ -119,15 +124,15 @@ The expiration period inherited from the EDL by default. You can override this v
 
 9.  Choose one option to configure the expiration period.
 
-<table id="choicetable_mrw_213_vdb"><thead><tr><th align="left" id="d343871e272">
+<table id="choicetable_mrw_213_vdb"><thead><tr><th align="left" id="d355427e282">
 
 Option
 
-</th><th align="left" id="d343871e275">
+</th><th align="left" id="d355427e285">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d343871e281">
+</th></tr></thead><tbody><tr><td id="d355427e291">
 
 **Yes**
 
@@ -135,7 +140,7 @@ Description
 
 Confirms your expiration override, saves the record, and returns you to the **Palo Alto Networks Firewall External Dynamic List Entries** list. If you have email approval configured in your workflow, an approval email request is sent.
 
-</td></tr><tr><td id="d343871e293">
+</td></tr><tr><td id="d355427e303">
 
 **No**
 

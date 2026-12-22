@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing tables and indexes, Table admin, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a table index
@@ -30,15 +32,15 @@ Creating an index on a large table can significantly affect system performance. 
 
 1.  Access the Index creator in one of the following ways.
 
-<table id="choicetable_vmm_bj2_kyb"><thead><tr><th align="left" id="d291403e71">
+<table id="choicetable_vmm_bj2_kyb"><thead><tr><th align="left" id="d299560e73">
 
 Option
 
-</th><th align="left" id="d291403e74">
+</th><th align="left" id="d299560e76">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d291403e80">
+</th></tr></thead><tbody><tr><td id="d299560e82">
 
 **Tables &amp; Columns module**
 
@@ -49,7 +51,7 @@ Steps
 3.  Navigate to the Index creator.
 
 
-</td></tr><tr><td id="d291403e113">
+</td></tr><tr><td id="d299560e115">
 
 **Database Indexes related list**
 

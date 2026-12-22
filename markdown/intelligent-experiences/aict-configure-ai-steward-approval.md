@@ -9,6 +9,8 @@ last_updated: "2026-11-02"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring builder controls, Configuring ServiceNow AI settings, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Require AI steward approval for AI assets
@@ -25,21 +27,21 @@ Each change takes effect as soon as you select **Activate** or confirm **Deactiv
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **ServiceNow AI**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **ServiceNow AI**.
 
 2.  Select the **Builder controls** tab.
 
 3.  In the **AI steward approval for AI assets** section, set the approval requirement for each asset type.
 
-<table><thead><tr><th align="left" id="d95296e115">
+<table><thead><tr><th align="left" id="d98915e117">
 
 Scenario
 
-</th><th align="left" id="d95296e118">
+</th><th align="left" id="d98915e120">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d95296e124">
+</th></tr></thead><tbody><tr><td id="d98915e126">
 
 **Require approval**
 
@@ -47,7 +49,7 @@ Steps
 
 On the **AI systems**, **MCP servers**, or **AI models** row, select **Activate**.
 
-</td></tr><tr><td id="d95296e148">
+</td></tr><tr><td id="d98915e150">
 
 **Stop requiring approval**
 
@@ -62,15 +64,15 @@ On the **AI systems**, **MCP servers**, or **AI models** row, select **Activate*
 
 4.  In the **Automated requests** section, set whether approval requests are triggered automatically for AI assets.
 
-<table><thead><tr><th align="left" id="d95296e190">
+<table><thead><tr><th align="left" id="d98915e192">
 
 Scenario
 
-</th><th align="left" id="d95296e193">
+</th><th align="left" id="d98915e195">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d95296e199">
+</th></tr></thead><tbody><tr><td id="d98915e201">
 
 **Start approval requests automatically**
 
@@ -78,7 +80,7 @@ Steps
 
 On the **Automatically trigger playbooks** row, select **Activate**.
 
-</td></tr><tr><td id="d95296e217">
+</td></tr><tr><td id="d98915e219">
 
 **Start approval requests manually**
 

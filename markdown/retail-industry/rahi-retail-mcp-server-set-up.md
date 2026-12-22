@@ -9,6 +9,9 @@ last_updated: "2026-09-23"
 reading_time_minutes: 2
 keywords: [Retail MCP Server, install, OAuth, MCP client, roles]
 breadcrumb: [Retail MCP Server, ServiceNow Otto for Retail Service Management \(RSM\), Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up the Retail MCP Server

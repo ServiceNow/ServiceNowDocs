@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [RadarFirst, import, data elements, breach factors]
-breadcrumb: [RadarFirst configuration, Integrate with RadarFirst, Privacy Case Management, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [RadarFirst configuration, RadarFirst integration, Privacy Case Management, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Import RadarFirst data
@@ -19,7 +21,7 @@ Import jurisdictions, risk factors, and data elements from RadarFirst to map the
 
 ## Before you begin
 
-Role required: sn\_privacy.admin
+Role required: System administrator
 
 Ensure that a connection with RadarFirst was established and validated. See [Set up the RadarFirst connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/set-up-radarfirst-connection.md).
 

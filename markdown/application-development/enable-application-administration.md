@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/enable-
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Application administration, Contextual development environment, Learning about developing on the ServiceNow AI Platform, Classic app development, Building applications]
 ---
 
@@ -33,6 +33,8 @@ If an application-specific admin role does not already exist, create it before b
 3.  Configure the form to add the **Application Administrator** field.
 
     **Note:** The **Application Administrator** check box replaces the **Assignable by** field. By default, when you upgrade from a Jakarta or earlier release to a Kingston or later release, any role that was in the **Assignable by** field is defined as the application-specific admin role, and the **Application Administrator** check box is selected.
+
+    **Note:** If Application Administrator is selected for a role and the Assignable by value is empty, no user can grant that role. Users who need a role that inherits it can then fail the IAccessHandler check. To find the affected roles in a group's role inheritance chain, run an IAccessHandler check script against the group. To check whether the current user passes the check, set the user to the sys\_id of the logged-in session user \(`gs.getUserID()`\).
 
 4.  In the role record, select the **Application Administrator** check box, and then click **Update**.
 

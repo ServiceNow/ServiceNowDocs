@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [JFrog, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard JFrog to DevOps Change Velocity — Workspace
@@ -28,15 +30,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard JFrog.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d301610e123">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d394333e125">
 
 Option
 
-</th><th align="left" id="d301610e126">
+</th><th align="left" id="d394333e128">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d301610e132">
+</th></tr></thead><tbody><tr><td id="d394333e134">
 
 **Homepage**
 
@@ -46,7 +48,7 @@ Steps
 2.  On the  Connect to a tool  modal, select JFrog from the **Artifact** category.
 
 
-</td></tr><tr><td id="d301610e159">
+</td></tr><tr><td id="d394333e161">
 
 **Applications module**
 
@@ -58,7 +60,7 @@ Steps
 4.  On the  Connect to a tool  modal, select JFrog from the **Artifact** category.
 
 
-</td></tr><tr><td id="d301610e208">
+</td></tr><tr><td id="d394333e210">
 
 **Tools module**
 

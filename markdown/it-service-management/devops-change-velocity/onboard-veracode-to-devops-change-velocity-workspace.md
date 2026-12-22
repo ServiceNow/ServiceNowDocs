@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Veracode, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard Veracode to DevOps Change Velocity - Workspace
@@ -26,15 +28,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard Veracode.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d109912e95">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d288978e97">
 
 Option
 
-</th><th align="left" id="d109912e98">
+</th><th align="left" id="d288978e100">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d109912e104">
+</th></tr></thead><tbody><tr><td id="d288978e106">
 
 **Homepage**
 
@@ -44,7 +46,7 @@ Steps
 2.  On the  Connect to a tool  modal, select Veracode from the **Security** category.
 
 
-</td></tr><tr><td id="d109912e131">
+</td></tr><tr><td id="d288978e133">
 
 **Applications module**
 
@@ -56,7 +58,7 @@ Steps
 4.  On the  Connect to a tool  modal, select Veracode from the **Security** category.
 
 
-</td></tr><tr><td id="d109912e180">
+</td></tr><tr><td id="d288978e182">
 
 **Tools module**
 

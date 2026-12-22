@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define agile structure in EAP
@@ -52,7 +54,7 @@ Based on your configuration, add entities such as Portfolios, Solutions Trains, 
     -   To a Solution Train, add Agile Release Trains \(ART\).
     -   To an ART, add Agile Teams.
 
-        The teams that you add as Agile Teams must be of the type **Agile**. If you need new teams or cannot find any existing teams, contact your admin. For more information, see [Assignment groups in Agile Development 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/agile-development/manage-groups-agile-dev.md).
+        The teams that you add as Agile Teams must be groups of the type **Agile Team**. If you need new teams or cannot find any existing teams, contact your admin.If you have the sn\_apw\_advanced.eap\_admin role, you can create a group by navigating to **All** &gt; **Strategic Planning** &gt; **Enterprise Agile Planning** &gt; **Create Agile Group**, entering a name, and selecting **Submit**. If you don't have that role, or you can't find existing teams, contact your admin. For more information, see [Assignment groups in Agile Development 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/agile-development/manage-groups-agile-dev.md).
 
 5.  To add Agile Teams to an ART, select the + icon \(\[Omitted image "eap-add-icon.png"\] Alt text: Add icon.\) next to the ART.
 

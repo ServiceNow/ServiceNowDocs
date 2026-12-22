@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Learning path and course item discovery in Service Operations Workspace, Service Operations Workspace - Learning, Workforce Optimization for ITSM in the Service Operations Workspace, Optimizing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Complete learning tasks using the Service Operations Workspace
@@ -38,15 +40,15 @@ Role required: sn\_wfo\_cfg\_itsm.employee
     -   Select the **Completed** tab to view the list of tasks sorted by the date they were completed.
 4.  Complete a learning task.
 
-<table id="choicetable_pjd_rgc_d5b"><thead><tr><th align="left" id="d130333e129">
+<table id="choicetable_pjd_rgc_d5b"><thead><tr><th align="left" id="d298945e131">
 
 If
 
-</th><th align="left" id="d130333e132">
+</th><th align="left" id="d298945e134">
 
 Then
 
-</th></tr></thead><tbody><tr><td id="d130333e138">
+</th></tr></thead><tbody><tr><td id="d298945e140">
 
 **The task is associated with a learning path**
 
@@ -56,7 +58,7 @@ You can do any of the following:-   Select the task and view details of the task
 -   Select a task that's in progress and complete it.
 **Note:** You must complete the courses in the path in the given order to complete the learning task. After you complete all learning tasks in a path, the course items associated with the path display the status as **Complete** in the **Discover** tab.
 
-</td></tr><tr><td id="d130333e166">
+</td></tr><tr><td id="d298945e168">
 
 **The task is associated with a course item**
 
@@ -68,7 +70,7 @@ You can view the course description and the skills associated with the course it
 
 **Note:** After you complete an external course item, it is automatically marked as complete.
 
-</td></tr><tr><td id="d130333e186">
+</td></tr><tr><td id="d298945e188">
 
 **The task is a quiz associated with a learning path**
 

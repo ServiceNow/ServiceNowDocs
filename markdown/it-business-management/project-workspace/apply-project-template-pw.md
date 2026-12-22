@@ -11,6 +11,8 @@ last_updated: "2026-10-15"
 reading_time_minutes: 1
 keywords: [project template, apply template, Project Workspace]
 breadcrumb: [Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Apply a template to a project

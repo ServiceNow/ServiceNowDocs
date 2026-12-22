@@ -1,5 +1,5 @@
 ---
-title: Enforce device encryption and passcode requirements \[New in Security Center 1.3\]
+title: Enforce device encryption and passcode requirements
 description: The glide.sg.device\_encryption\_enabled property enforces the Federal Information Processing Standard \(FIPS 140-2\) Encryption. Mobile device encryption and passcode ensure that an unauthorized user can't access the content of a device even if the device is physically obtained.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-device-encryption-and-passcode-requirements.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Authentication, Hardening settings, Platform Security]
 ---
 
-# Enforce device encryption and passcode requirements \[New in Security Center 1.3\]
+# Enforce device encryption and passcode requirements
 
 The **glide.sg.device\_encryption\_enabled** property enforces the Federal Information Processing Standard \(FIPS 140-2\) Encryption. Mobile device encryption and passcode ensure that an unauthorized user can't access the content of a device even if the device is physically obtained.
 
@@ -68,7 +68,7 @@ Default value
 
 </td><td>
 
-FALSE
+false
 
 </td></tr><tr><td>
 
@@ -102,7 +102,7 @@ Functional impact
 
 </td><td>
 
-When this property is set to true, the mobile app will verify if device encryption is enabled. If encryption is not enabled, users will not be allowed to log into the current instance on mobile.
+When this property is set to true, the mobile app will verify if device encryption is enabled. If encryption is not enabled, users will not be allowed to log in to the current instance on mobile.
 
  Users are logged out and see the following warning message, suggesting that they set a device pin or encrypt the device and to try to login again.
 

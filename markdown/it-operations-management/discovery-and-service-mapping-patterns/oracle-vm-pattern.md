@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Oracle OCI Virtual Machine, Oracle discovery, Oracle patterns, virtual machine pattern]
 breadcrumb: [OCI discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # OCI virtual machine pattern-based discovery
@@ -168,7 +170,7 @@ The Oracle OCI - Virtual Machine \(LP\) pattern collects tags and populates them
 
 ## OCI BYOL discovery
 
-Starting with Discovery and Service Mapping Patterns version 1.35.1, the pattern extension section discovers the following license types for Windows VMs:
+Starting with Discovery and Service Mapping Patterns version 1.35.2, the pattern extension section discovers the following license types for Windows VMs:
 
 -   Bring Your Own License \(BYOL\)
 -   License included

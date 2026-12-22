@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Export the portfolio plan status or roadmap to Microsoft PowerPoint
@@ -45,15 +47,15 @@ You can customize the type of the data to be shown in the generated report by up
 
 2.  Export the status of goals, work items, roadmap, and key metrics of your portfolio plan and free-form roadmap into a Microsoft PowerPoint file.
 
-<table id="choicetable_qzs_rly_zbc"><thead><tr><th align="left" id="d320133e169">
+<table id="choicetable_qzs_rly_zbc"><thead><tr><th align="left" id="d329323e171">
 
 For exporting this data
 
-</th><th align="left" id="d320133e172">
+</th><th align="left" id="d329323e174">
 
 Perform these steps
 
-</th></tr></thead><tbody><tr><td id="d320133e178">
+</th></tr></thead><tbody><tr><td id="d329323e180">
 
 **Portfolio plan, goals, or roadmap with default settings**
 
@@ -70,7 +72,7 @@ Perform these steps
 
 **Note:** The **Roadmap Template - default** option appears only when you select **Export to PowerPoint** from the Scoring or Planning page.
 
-</td></tr><tr><td id="d320133e240">
+</td></tr><tr><td id="d329323e242">
 
 **Roadmap or free-form roadmap with customized settings**
 

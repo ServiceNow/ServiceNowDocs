@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Monitoring an AI system
@@ -24,11 +26,13 @@ Assess the quality and safety performance of a specific AI system by reviewing i
 
 The **Monitor** tab on the AI system asset page focuses on a single AI system. While the monitoring overview shows portfolio-wide scores and rankings, the **Monitor** tab shows scores, trends, and sessions for the selected system only. Use the **Monitor** tab when you already know which system needs attention and want to understand its performance in detail.
 
-To start monitoring scores for an AI system, you must activate evaluation scoring for the relevant system type \(ServiceNow AI or external AI\) and then enable evaluation for the AI system from the inventory.
+To start monitoring scores for an AI system, complete the following tasks in order:
 
--   [Activate evaluation scoring for ServiceNow AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-monitor-servicenow-ai-system.md)
--   [Activate evaluation scoring for external AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-monitor-external-ai-system.md)
--   [Enable evaluation for an AI system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-enable-evaluation.md)
+1.  Activate evaluation scoring for the relevant system type.
+    -   [Activate evaluation scoring for ServiceNow AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-monitor-servicenow-ai-system.md)
+    -   [Activate evaluation scoring for external AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-monitor-external-ai-system.md)
+2.  Move the AI system to managed. Only managed AI systems are evaluated. See [Move AI assets to managed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-move-assets-to-managed.md).
+3.  Enable evaluation for the AI system. See [Enable evaluation for an AI system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-enable-evaluation.md).
 
 \[Omitted image "mon-ai-asset-monitor.png"\] Alt text: The Monitor tab showing quality and safety score cards, asset monitoring details, a trend chart, and a list of recent evaluated sessions for a single AI system.
 
@@ -36,9 +40,9 @@ To start monitoring scores for an AI system, you must activate evaluation scorin
 
 Access monitoring details for an AI system in one of the following ways:
 
--   Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory**. Select the AI system asset and then select the **Monitor** tab.
--   Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and select a system name in the **AI systems ranked by score** widget.
--   Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** &gt; **Evaluated sessions** and select the AI system name in the **AI system** column.
+-   Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory**. Select the AI system asset and then select the **Monitor** tab.
+-   Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and select a system name in the **AI systems ranked by score** widget.
+-   Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** &gt; **Evaluated sessions** and select the AI system name in the **AI system** column.
 
 ## Quality and safety score cards
 
@@ -78,7 +82,7 @@ View every metric currently scored for this AI system, whether the metric comes 
     Percentage of eligible sessions that this metric evaluates. This value is set at the metric level and applies wherever the metric is used.
 
 
-AI stewards can add or remove metrics for any AI system. Asset owners can do the same, but only for the AI systems they manage. For details on adding or removing metrics, see [Configure metrics evaluated for an AI system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-configure-ai-system-metrics.md).
+AI stewards can add or remove metrics for any AI system. AI product owners can do the same, but only for the AI systems that they manage. For details on adding or removing metrics, see [Configure metrics evaluated for an AI system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-configure-ai-system-metrics.md).
 
 ## Avg latency per session
 

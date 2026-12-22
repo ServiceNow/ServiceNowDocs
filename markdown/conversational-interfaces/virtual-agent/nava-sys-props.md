@@ -7,9 +7,12 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-10"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Otto for Virtual Agent reference, Reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # ServiceNow Otto for Virtual Agent system properties
@@ -42,6 +45,42 @@ Legacy
 
 </td></tr><tr><td>
 
+com.glide.cs.doc\_qna.offglide\_attachment.max\_attachments
+
+</td><td>
+
+Set the maximum number of files that can be uploaded to a conversation. The default value is `10`.
+
+</td><td>
+
+Premium
+
+</td></tr><tr><td>
+
+com.glide.cs.doc\_qna.offglide\_attachment.total\_max\_size
+
+</td><td>
+
+Set the maximum combined size, in MB, of the files uploaded to a conversation. The default value is `50`.
+
+</td><td>
+
+Premium
+
+</td></tr><tr><td>
+
+com.glide.cs.doc\_qna.offglide\_attachment.types
+
+</td><td>
+
+Specify the file types that users can upload, as a comma-separated list of file extensions. The default value is `pdf,jpeg,jpg,png,xlsx,csv,txt,doc,docx,ppt,pptx`.
+
+</td><td>
+
+Premium
+
+</td></tr><tr><td>
+
 com.glide.cs.nass.synthesized\_response.disabled\_popover.hide
 
 </td><td>
@@ -63,6 +102,18 @@ Open an interactive side panel view next to the chat window. The default value i
 </td><td>
 
 Legacy
+
+</td></tr><tr><td>
+
+enable\_nsc\_premium\_chat
+
+</td><td>
+
+Use premium chat on National Security Cloud \(NSC\) instances by setting the system property value to `true`.
+
+</td><td>
+
+Premium
 
 </td></tr><tr><td>
 

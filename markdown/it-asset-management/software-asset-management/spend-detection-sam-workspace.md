@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [software spend detection, software asset workspace, software asset management spend detection, transaction imports, all transactions]
 breadcrumb: [Software Spend Detection, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing software spend in the Software Asset Workspace

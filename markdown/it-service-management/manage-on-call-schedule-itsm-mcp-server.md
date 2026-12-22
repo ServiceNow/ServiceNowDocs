@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [ITSM MCP Server, on-call schedule, on-call rotation, who is on call, on-call shift, time off request, on-call coverage, rota, roster, natural language prompts, AI workflow]
 breadcrumb: [Activate the ITSM MCP Server, ITSM MCP Server, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage on-call schedule using the ITSM MCP Server

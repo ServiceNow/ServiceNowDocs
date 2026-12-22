@@ -8,8 +8,10 @@ product: Health and Safety Incident Management
 classification: health-and-safety-incident-management
 topic_type: reference
 last_updated: "2026-11-11"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Reference, Health and Safety Incident Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Health and Safety Incident Management
@@ -309,5 +311,17 @@ Injury and illness
 Stores all logged injuries and illness records. Information tracked in this table can be used for generating reports such as OSHA forms​.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Health and Safety Incident Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-incident-management/hs-incident-mgmt-reference.md)
+</table>## Scheduled jobs installed
+
+Installing the Health and Safety Incident Management also installs the Health and Safety Incident Management PA Content Pack, which installs these Performance Analytics data collection jobs. The jobs are active by default. Metrics that are calculated from the collected data, such as the frequency rate metrics on the Health and Safety dashboard don't show any data until the jobs have run.
+
+|Scheduled job|Description|
+|-------------|-----------|
+|\[OHS\] Safety Metrics|Collects the injury and illness counts and the total hours worked that the frequency rate metrics, such as TCIR, LTIR, and DART, are calculated from. This job runs daily by default.|
+|\[OHS\] Total Hours Worked|Collects the total hours worked for each establishment, which the frequency rate metrics use. This job runs daily by default.|
+|\[OHS\] Days Since Last Injury|Collects the number of days since the last injury and illness report was opened. This job runs daily by default, and also runs when an injury and illness record is created, updated, or deleted.|
+|\[Health &amp; Safety\] Daily Data Collection Job|Collects the incident, observation, and action counts, such as open incidents and near miss incidents, that the dashboard cards and trend charts use. This job runs daily by default.|
+|\[Health &amp; Safety\] Historic Data Collection Job|Collects the incident, observation, and action counts for the previous three weeks. This job runs on demand.|
+
+**Parent Topic:**[Health and Safety Incident Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-incident-management/hs-incident-mgmt-reference.md)
 

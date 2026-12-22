@@ -26,7 +26,18 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Box spoke v3.7.0 is the latest version. For version history of the spoke, see [Box Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-box.html).
+Box spoke v3.7.3 is the latest version. For version history of the spoke, see [Box Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-box.html).
+
+## Spoke dependencies
+
+If you’re having trouble installing the app, ensure that these dependent plugins are installed:
+
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow IntegrationHub External Trigger \(com.glide.ih.external\_trigger\)
+
+**Note:** Some of these plugins are licensable features and require an appropriate license if used outside the spoke implementation. For information on licenses, contact your account manager.
 
 ## Supported versions
 
@@ -462,7 +473,7 @@ Creates a retention policy.
 
 </td></tr><tr><td>
 
-Look up Retention Policies
+Look up Retention Policies Stream
 
 </td><td>
 

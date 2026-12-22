@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [HR Knowledge Management, HR Administration, Configure, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Attach knowledge articles to an HR case
@@ -39,15 +41,15 @@ Role required: hr\_basic or hr\_case\_writer
 
 4.  Review the list of suggested knowledge articles.
 
-<table id="choicetable_pgl_nkt_hcc"><thead><tr><th align="left" id="d148521e139">
+<table id="choicetable_pgl_nkt_hcc"><thead><tr><th align="left" id="d151500e141">
 
 Action
 
-</th><th align="left" id="d148521e142">
+</th><th align="left" id="d151500e144">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d148521e148">
+</th></tr></thead><tbody><tr><td id="d151500e150">
 
 **Preview the article**
 
@@ -55,7 +57,7 @@ Description
 
 Click the article title. After reviewing the article in the pop-up window, click **Attach to HR Case** if it is relevant, or click **\(X\)** to close the article.
 
-</td></tr><tr><td id="d148521e163">
+</td></tr><tr><td id="d151500e165">
 
 **Attach the article without previewing it**
 

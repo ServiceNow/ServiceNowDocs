@@ -11,6 +11,8 @@ last_updated: "2026-09-28"
 reading_time_minutes: 4
 keywords: [CI class recommendations, principal class suggestions, Set principal classes dialog box, recommended CI class groups, incident problem change activity ranking, recommended CI class removals]
 breadcrumb: [Use Data Foundations advisor, CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # CI class recommendations

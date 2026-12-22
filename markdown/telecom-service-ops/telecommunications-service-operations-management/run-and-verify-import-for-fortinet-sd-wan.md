@@ -1,54 +1,59 @@
 ---
-title: Run and verify an import schedule for Fortinet SGC
-description: Manually run a configured import schedule for the Fortinet Service Graph Connector \(SGC\) to verify that data from Fortinet was successfully imported or updated in the Configuration Management Database \(CMDB\). You can also perform the import to validate the connector setup, run one-off imports, or test newly configured connection aliases.
+title: Run Fortinet SD-WAN import
+description: Manually run an import schedule to verify that data from Fortinet was imported or updated in the Configuration Management Database \(CMDB\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-service-ops/telecommunications-service-operations-management/run-and-verify-import-for-fortinet-sd-wan.html
 release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-24"
 reading_time_minutes: 1
 breadcrumb: [Run SGC imports, Use, Telecommunications Service Operations Management]
 ---
 
-# Run and verify an import schedule for Fortinet SGC
+# Run Fortinet SD-WAN import
 
-Manually run a configured import schedule for the Fortinet Service Graph Connector \(SGC\) to verify that data from Fortinet was successfully imported or updated in the Configuration Management Database \(CMDB\). You can also perform the import to validate the connector setup, run one-off imports, or test newly configured connection aliases.
+Manually run an import schedule to verify that data from Fortinet was imported or updated in the Configuration Management Database \(CMDB\).
 
 ## Before you begin
 
-Role required: TSOM Visibility admin
+Role required: `sn_tsom_core.tsom_visibility_admin`
 
-If you have configured multiple Fortinet connection aliases for different environments or filters, confirm that the import schedule is set up correctly for each alias.
+-   A MID Server that is Up and validated.
+-   The TSOM Core release that includes the duplicate-CI fix \(version TBC\). Without it, devices with more than 50 interfaces can be created twice.
+
+If multiple Fortinet connection aliases are configured for different environments or filters, each alias must be set in the schedule's connection override.
 
 ## About this task
 
 **Note:**
 
--   If the Concurrent Import option is enabled in the import schedule, records are imported into the Concurrent Import Set table instead of the standard Import Set table.
--   Each concurrent job creates its own import set and log entry. The structure of the execution records remains the same.
+-   Schedules created from Guided Setup \(Bulk Discovery and Filtered Discovery\) have the **Concurrent Import** option selected by default, so records are imported into the Concurrent Import Set \[sys\_concurrent\_import\_set\] table. Schedules created with **New** from Import Schedules, and existing schedules, run serially. To run a schedule serially, clear the **Concurrent Import** option. Records are then imported into the Import Set \[sys\_import\_set\] table.
+-   Each concurrent job creates its own import set and log entry.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Service Graph Connectors** &gt; **Fortinet** &gt; **Import Schedules**.
 
-2.  Select the import schedule to run.
+2.  From the list of import schedules, select the schedule to run.
 
-3.  From the list of scheduled data imports, select the scheduled data import.
+3.  Select **Execute Now**.
 
-4.  If the import needs to be run manually rather than having run automatically on a specified schedule, select **Execute now**.
+4.  In the Executions related list, open the most recent execution.
 
-5.  In the Executions related list, verify the import results by selecting the most recent Import Set record created by the execution of the import.
+    For a concurrent run, the execution opens a concurrent import set. Open each import set that it lists.
 
-6.  Review the import set log to verify the number of rows read, the number of rows inserted or updated, or the transformation success status.
+5.  Review the row counts on the Transform History and the messages in the Import Log to verify the number of rows read, the number of rows inserted or updated, and the transformation success status.
 
-    These values in the CMDB indicate that the CIs exist. If you delete existing CIs and rerun the import, the log might show multiple inserts and updates, validating end-to-end functionality.
+    To confirm that the CIs exist, check the CMDB filtered on **Discovery source** = `SG-TSOM-Fortinet`.
 
 
 ## Result
 
-If configured correctly, the connector brings in the network inventory data from Fortinet into your ServiceNow AI Platform® instance.
+If configured correctly, the connector imports the network inventory data from Fortinet into your instance, including SD-WAN devices, interface cards, ports, slots, and logical connections as CIs.
+
+Large environments can take several hours to import. Concurrent import speeds up only the transform phase.
 
 **Parent Topic:**[Using Telecommunications Service Operations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/using-tsom.md)
 

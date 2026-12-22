@@ -7,9 +7,11 @@ release: brazil
 product: Resource Management
 classification: resource-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Resource Management reports, Resource Management classic, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit a resource management report
@@ -34,15 +36,15 @@ You can update the report settings like the aggregation type, request type, and 
 
     The following reports are displayed.
 
-<table id="choicetable_x5n_c1w_mbb"><thead><tr><th align="left" id="d76857e112">
+<table id="choicetable_x5n_c1w_mbb"><thead><tr><th align="left" id="d77901e114">
 
 Report
 
-</th><th align="left" id="d76857e115">
+</th><th align="left" id="d77901e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d76857e121">
+</th></tr></thead><tbody><tr><td id="d77901e123">
 
 **Resource — Group Allocation Details — Monthly \(Hrs\)**
 
@@ -50,7 +52,7 @@ Description
 
 Stack bar chart shows the breakdown of allocated time and available time of a group.
 
-</td></tr><tr><td id="d76857e130">
+</td></tr><tr><td id="d77901e132">
 
 **Resource — Group Member Allocation Details — Monthly \(Hrs\)**
 
@@ -60,7 +62,7 @@ Pivot report shows capacity, availability, and allocated hours of all group memb
 
  Select a group and run the report.
 
-</td></tr><tr><td id="d76857e145">
+</td></tr><tr><td id="d77901e147">
 
 **Resource — Group Member Allocation Details — Weekly \(Hrs\)**
 
@@ -70,7 +72,7 @@ Pivot report shows capacity, availability, and allocated hours of all group memb
 
  Select a group and run the report.
 
-</td></tr><tr><td id="d76857e160">
+</td></tr><tr><td id="d77901e162">
 
 **Resource — Project Member Allocation Details — Monthly \(Hrs\)**
 
@@ -78,7 +80,7 @@ Pivot report shows capacity, availability, and allocated hours of all group memb
 
 Pivot report shows the list of users allocated to a project on a monthly scale. The report shows allocated and actual hours of every user. Select a project and run the report.
 
-</td></tr><tr><td id="d76857e173">
+</td></tr><tr><td id="d77901e175">
 
 **Resource — Task wise — Group Member Allocation Details — Monthly \(Hrs\)**
 
@@ -90,7 +92,7 @@ Pivot report shows the following information for every member of the group:
 -   Allocated time and actual time spent by the member on the allocated tasks, on monthly basis, for the next two quarters.
 
 
-</td></tr><tr><td id="d76857e193">
+</td></tr><tr><td id="d77901e195">
 
 **Resource — Task wise — Group Member Allocation Details — Weekly \(Hrs\)**
 

@@ -23,17 +23,21 @@ Your machine meets the minimum system requirements in [Configuring Lux Lab](http
 
 ## About this task
 
-You can also start the development server by selecting **Run** or **Preview** in the title bar, which opens the running application in the Preview panel.
+Selecting **Preview** in the title bar starts the development server and opens the running application in the Preview panel.
 
 ## Procedure
 
 1.  Open a Lux Lab project.
 
-2.  In the Explorer panel, navigate to the `/pages` folder.
+2.  In the title bar, select **Run**.
 
-3.  Hover over the file of the page to preview, or over its parent folder, to reveal the inline **View** icon \(an eye\).
+    Wait until the button changes to **Stop**, which means the development server is running.
 
-4.  Select the **View** icon.
+3.  In the Explorer panel, navigate to the `/pages` folder.
+
+4.  Next to the file of the page to preview, or next to its parent folder, find the **Preview** icon \(an eye\).
+
+5.  Select the **Preview** icon.
 
 
 ## Result
@@ -45,8 +49,15 @@ A preview of your page opens as an embedded browser tab. The preview toolbar has
 |URL bar|Path or URL editor that navigates when you press Enter|
 |Refresh|Preview page reload button|
 |Open in browser|Button that opens the current URL in your default system browser|
-|Device presets|Viewport size selector for Mobile, Tablet, and Desktop presets|
+|Device presets|Viewport size selector for Mobile, Tablet, Desktop, and Responsive presets|
 |Screenshot|Screenshot tool that captures the current preview and sends it to the Agent Chat panel|
+|Page selector|Drop-down list for choosing the page to preview|
+|Viewport size|Readout of the current viewport size, such as 819×591, with a drop-down list|
+|Zoom|Buttons that zoom the preview out and in, with the current zoom percentage|
+|Fit to view|Button that fits the preview to the visible area|
+|Drag to pan canvas|Tool for moving the preview canvas by dragging|
 
 Saving a source file triggers Hot Module Replacement \(HMR\), which updates the preview automatically without a full page reload.
+
+**Parent Topic:**[Using Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/using-lux-lab.md)
 

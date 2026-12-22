@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Cloudera Impala
@@ -37,25 +39,23 @@ The connector has been enhanced to improve the performance of the following Glid
 
 The following table lists supported Cloudera Impala data types and the default matching data types in a data fabric table.
 
-**Important:** Cloudera Impala data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
+**Note:** Cloudera Impala data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
 
-|Cloudera Impala|Data fabric table|
-|---------------|-----------------|
-|BOOLEAN|Boolean|
-|TINYINT|Long|
-|SMALLINT|Long|
-|INTEGER|Long|
-|BIGINT|Long|
-|REAL|Decimal|
-|FLOAT|Decimal|
-|DOUBLE|Decimal|
-|NUMERIC|Decimal|
-|DECIMAL|Decimal|
-|CHAR|String|
-|VARCHAR|String|
-|DATE|Date|
-|TIMESTAMP|Date/Time|
-|BINARY|File attachment|
+|Source data type|Data fabric table|
+|----------------|-----------------|
+|bigint|Long|
+|boolean|True/False|
+|char|String|
+|date|Date|
+|decimal|Decimal|
+|double|Floating Point Number|
+|float|Floating Point Number|
+|real|Floating Point Number|
+|smallint|Long|
+|time|Basic Time|
+|tinyint|Long|
+|varbinary|String|
+|varchar|String|
 
 **Related topics**  
 

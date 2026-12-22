@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Automated, Test, Virtual Agent, designer, om.glide.cs.atf]
 breadcrumb: [Automated testing for NLU topics, Testing NLU and keyword topics, Build and deploy NLU conversations, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Create an automated test in Virtual Agent Designer
@@ -53,15 +56,15 @@ As you work on a published topic, setup topic, or small talk topic, use the **Te
 
 8.  Perform one of the following actions.
 
-<table id="choicetable_ezr_zt3_w5b"><thead><tr><th align="left" id="d162316e253">
+<table id="choicetable_ezr_zt3_w5b"><thead><tr><th align="left" id="d165510e255">
 
 Option
 
-</th><th align="left" id="d162316e256">
+</th><th align="left" id="d165510e258">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d162316e262">
+</th></tr></thead><tbody><tr><td id="d165510e264">
 
 **Discard the test case**
 
@@ -72,7 +75,7 @@ Description
 
 The test case is discarded and the testing conversation restarts.
 
-</td></tr><tr><td id="d162316e285">
+</td></tr><tr><td id="d165510e287">
 
 **Save the test case**
 

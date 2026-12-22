@@ -10,6 +10,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 12
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Confluence Cloud
@@ -185,15 +193,15 @@ If you’re using Software Asset Workspace, the option to create the Confluence 
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d114943e686">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d117174e694">
 
 Interface
 
-</th><th align="left" id="d114943e689">
+</th><th align="left" id="d117174e697">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d114943e695">
+</th></tr></thead><tbody><tr><td id="d117174e703">
 
 **Core UI**
 
@@ -204,7 +212,7 @@ Action
 3.  Select **Confluence Cloud Integration Profile**.
 
 
-</td></tr><tr><td id="d114943e737">
+</td></tr><tr><td id="d117174e745">
 
 **Software Asset Workspace**
 

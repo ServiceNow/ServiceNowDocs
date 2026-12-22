@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [event rule filters, select filters, event filtering, conditional filtering]
 breadcrumb: [Creating an event rule, Managing alert rules, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Select event rule filters
@@ -33,7 +35,7 @@ Role required: sn\_dex.admin
 
 3.  Select **Create new rule** &gt; **Event rule**.
 
-    A new tab opens for the Create metric rule window, with the **Select filters** option preselected in the navigation pane.
+    A new tab opens for the Create event rule window, with the **Select filters** option preselected in the navigation pane.
 
 4.  Select an operating system under **Select OS type**.
 

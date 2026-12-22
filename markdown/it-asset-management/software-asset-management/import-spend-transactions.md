@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [software spend detection, software asset management software spend detection, import financial transaction, SAM - Label Spend Transactions, License operations]
 breadcrumb: [Software Spend Detection, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Import financial transactions

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Add targets for a goal in Strategic Planning, Manage portfolio plan goals, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update the progress of a manual target
@@ -28,15 +30,15 @@ Role required: sn\_apw\_advanced.spw\_goal\_user and sn\_align\_core.apw\_user
 
 1.  Open the target record of the goal using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d140222e63">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d142768e65">
 
 Option
 
-</th><th align="left" id="d140222e66">
+</th><th align="left" id="d142768e68">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d140222e72">
+</th></tr></thead><tbody><tr><td id="d142768e74">
 
 **From the Goals and targets tab**
 
@@ -57,7 +59,7 @@ The Check-in actuals window is displayed.
 
 \(For targets with no breakdowns\) In the Actual to date column, double click the cell for the target.
 
-</td></tr><tr><td id="d140222e125">
+</td></tr><tr><td id="d142768e127">
 
 **From the Target side panel**
 
@@ -70,7 +72,7 @@ The Check-in actuals window is displayed.
 
 The Target side panel opens with the **Details** tab.
 
-</td></tr><tr><td id="d140222e169">
+</td></tr><tr><td id="d142768e171">
 
 **From the Targets tab**
 

@@ -6,6 +6,8 @@ release: brazil
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on a contract change request
@@ -35,15 +37,15 @@ Role required: sn\_cm\_core.contract\_fulfiller
 
 6.  Access and edit the contract document.
 
-<table id="choicetable_szm_zjq_gbc"><thead><tr><th align="left" id="d273928e105">
+<table id="choicetable_szm_zjq_gbc"><thead><tr><th align="left" id="d279492e107">
 
 Choice
 
-</th><th align="left" id="d273928e108">
+</th><th align="left" id="d279492e110">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d273928e114">
+</th></tr></thead><tbody><tr><td id="d279492e116">
 
 **Download contract document from the internal storage**
 
@@ -56,7 +58,7 @@ Steps
 5.  Edit the downloaded document.
 
 
-</td></tr><tr><td id="d273928e153">
+</td></tr><tr><td id="d279492e155">
 
 **Download contract document from the external storage**
 
@@ -70,7 +72,7 @@ The document opens from the external storage.
 3.  Edit the downloaded document.
 
 
-</td></tr><tr><td id="d273928e176">
+</td></tr><tr><td id="d279492e178">
 
 **Edit the contract document directly from the external storage**
 

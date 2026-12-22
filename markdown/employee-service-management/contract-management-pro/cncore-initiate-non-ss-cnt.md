@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-20"
 reading_time_minutes: 2
 breadcrumb: [Parent-linked contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Initiate a third-party paper contract request

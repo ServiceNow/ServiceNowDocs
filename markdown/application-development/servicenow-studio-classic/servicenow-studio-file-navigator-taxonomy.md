@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 34
 breadcrumb: [Reference, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # ServiceNow Studio Navigator panel taxonomy
@@ -287,7 +289,7 @@ Playbook
 
 Playbooks are sets of automated activities that occur based on a trigger. For example, you can create a playbook for your app to send an email when a request is approved.
 
- For more information, see [Building your first playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/getting-started-processes.md).
+ For more information, see .
 
 </td><td>
 
@@ -2198,7 +2200,7 @@ Page collections
 
 </td><td>
 
-Page collections are groups of pages that can be reused in experiences within tabs or modals.For more information, see [Lux Page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/page-collections.md).
+Page collections are groups of pages that can be reused in experiences within tabs or modals.For more information, see [Page collections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/page-collections.md).
 
 </td><td>
 

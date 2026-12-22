@@ -8,6 +8,9 @@ topic_type: task
 last_updated: "2026-10-05"
 reading_time_minutes: 1
 breadcrumb: [Track and monitor store plans, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Track a store case from an HQ case

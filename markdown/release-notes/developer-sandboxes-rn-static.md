@@ -1,6 +1,6 @@
 ---
 title: Developer Sandboxes release notes
-description: The ServiceNow Developer Sandboxes application enables your administrators and delegated developers to request, access, and manage the individual sandboxes on top of the same underlying development instance. See the following sections for release notes by version.Sandboxes are retained during instance upgrades in Developer Sandboxes, sandboxes are kept during instance upgrades, and installing the com.glide.dsb plugin no longer enables sandboxes automatically.The October 2026 release of Developer Sandboxes includes fully automated self-serve license assignment from App Engine Management Center and four free sandbox licenses available on all non-production instances.The Brazil Early Availability release introduces sandbox pooling for faster provisioning and automatic update set sources between production and sandbox instances.
+description: The ServiceNow Developer Sandboxes application enables your administrators and delegated developers to request, access, and manage the individual sandboxes on top of the same underlying development instance. See the following sections for release notes by version.Sandboxes are retained during instance upgrades in Developer Sandboxes and installing the com.glide.dsb plugin no longer enables sandboxes automatically.The October 2026 release of Developer Sandboxes includes fully automated self-serve license assignment from App Engine Management Center and four free sandbox licenses available on all non-production instances.The Brazil Early Availability release introduces sandbox pooling for faster provisioning and automatic update set sources between production and sandbox instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/developer-sandboxes-rn-static.html
 release: brazil
@@ -9,7 +9,8 @@ last_updated: "2026-10-26"
 reading_time_minutes: 4
 keywords: [developer sandbox, sandbox management, isolated development environment, parallel development, sandbox release notes, com.glide.dsb.licensing, sandbox plugin, source control integration, Git sandbox, delegated developer]
 audience: administrator
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
+category: Release notes
 ---
 
 # Developer Sandboxes release notes
@@ -23,7 +24,7 @@ The ServiceNow® Developer Sandboxes application enables your administrators and
 -   Integrate with source control \(Git\), reducing merge conflicts and making co-development smoother compared to shared development instances.
 -   Safely test configurations, workflows, and integrations within your own sandbox before promoting changes, reducing rework and protecting system stability.
 
-See [Developer Sandboxes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/sandboxes-landing.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -39,17 +40,17 @@ See [Developer Sandboxes](https://raw.githubusercontent.com/ServiceNow/ServiceNo
 
 ## November 2026
 
-Sandboxes are retained during instance upgrades in Developer Sandboxes, sandboxes are kept during instance upgrades, and installing the `com.glide.dsb` plugin no longer enables sandboxes automatically.
+Sandboxes are retained during instance upgrades in Developer Sandboxes and installing the `com.glide.dsb` plugin no longer enables sandboxes automatically.
 
 ### What's changed
 
--   **[Sandboxes kept during upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/dev-sbx-clone-upgrade-info.md)**
+-   **Sandboxes kept during upgrades**
 
-    Starting with Brazil Patch 3, upgrades keep your sandboxes in Developer Sandboxes instead of deleting them, so you can continue working in a sandbox after an upgrade.
+    Starting with Brazil Patch 3, upgrades no longer delete sandboxes, so you can continue working in them after upgrading.
 
     **Note:** A retained sandbox isn't upgraded with the base instance, so it might be out of date or lose some functionality.
 
--   **[Manual sandbox enablement](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/dsb-properties-installed.md)**
+-   **Manual sandbox enablement**
 
     Starting with the Brazil Patch 2 release, installing the `com.glide.dsb` plugin no longer enables Developer Sandboxes automatically. Enable it manually by setting the following property on the instance before you add it through license management:
 
@@ -61,7 +62,7 @@ The October 2026 release of Developer Sandboxes includes fully automated self-se
 
 ### What's new
 
--   **[Fully automated setup with self-serve license assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/dsb-license-allocation-about.md)**
+-   **Fully automated setup with self-serve license assignment**
 
     Assign purchased sandbox packs to non-production instances directly from the **Developer Sandbox Management** tab in App Engine Management Center \(AEMC\), without opening a support case. Install the new licensing plugin on your license management instance, install the sandbox plugin on your non-production instances, and use the license management UI on the controller instance to distribute packs. Each pack provides 10 sandboxes, and you can assign a maximum of 3 packs to a single non-production instance.
 
@@ -69,9 +70,13 @@ The October 2026 release of Developer Sandboxes includes fully automated self-se
 
     -   A new instance allocation table \[sys\_dsb\_instance\_allocation\] is now installed with Developer Sandboxes.
     -   The new sandbox admin role \(`sn_dsb_commons.sandbox_license_admin`\) lets users distribute sandbox packs to non-production instances without full admin access.
--   **[Four free sandbox licenses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/dev-sbx-entitlements.md)**
+-   **Four free sandbox licenses**
 
-    All instances now get four free sandboxes per non-production instance to try out Developer Sandboxes. You can use the four free licenses on the same instance as purchased sandboxes, for a maximum of 34 sandboxes on an instance.
+    All instances now get four free sandboxes that you can use on one non-production instance to try out Developer Sandboxes.
+
+    **Note:** Both the production and the non-production instances must be on Brazil to use the four free sandboxes.
+
+    You can use the four free licenses on the same instance as purchased sandboxes, for a maximum of 34 sandboxes on an instance.
 
 
 ### Plugin information
@@ -87,13 +92,13 @@ The Brazil Early Availability release introduces sandbox pooling for faster prov
 
 ### What's new
 
--   **[Sandbox pooling for faster provisioning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/allocating-sandboxes.md)**
+-   **Sandbox pooling for faster provisioning**
 
     Allocate sandboxes faster using pre-pooled instances. When you allocate a sandbox, you claim one from a pre-created pool rather than waiting for a new instance to be provisioned. Sandbox URLs are randomly generated strings and no longer match the sandbox display name. The display name remains configurable, but you can't change the URL.
 
     **Note:** Because pooled sandboxes are precreated, they may be out of date from the current base instance state, but are refreshed every 24 hours.
 
--   **[Automatic update set sources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/dsb-update-sets.md)**
+-   **Automatic update set sources**
 
     Transfer update sets between production and sandbox instances without manual configuration. When a sandbox is created, an update set source pointing to the sandbox is automatically created on the base instance, and an update set source pointing to production is automatically created on the sandbox. When a sandbox is retired, both update set sources are automatically removed.
 

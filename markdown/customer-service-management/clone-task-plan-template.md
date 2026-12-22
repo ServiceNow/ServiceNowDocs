@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/clone-task-plan-template.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Clone a task plan template
@@ -28,7 +30,8 @@ The cloned template includes the following:
 -   Template item attachments.
 -   Template item conditions.
 -   Child Template Items related list.
--   Affected service organizations.
+-   Task dependencies between template items, including the dependency type and the minimum and maximum lag times.
+-   Affected business organizations.
 -   Document references.
 
 **Note:** The Clone button is disabled if more than one task plan template is selected.

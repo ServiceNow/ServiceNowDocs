@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Uploading and viewing your SBOM files in the SBOM Workspace, Software Bill of Materials, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Upload Software Bill of Materials files manually
@@ -20,7 +24,7 @@ Upload Software Bill of Materials \(SBOM\) files manually.
 
 Starting with version 4.0, SBOM Core supports:
 
--   XML and JSON in versions 1.5 - 1.6 of CycloneDX.
+-   XML and JSON in versions 1.4 - 1.6 of CycloneDX.
 -   JSON in versions 2.2 - 2.3 of SPDX.
 
 Role required: sn\_sbom\_core.sbom\_ingest
@@ -31,15 +35,15 @@ Role required: sn\_sbom\_core.sbom\_ingest
 
     The method you use to upload your files depends on whether you have the SBOM Core or SBOM Response applications installed.
 
-<table id="choicetable_xcf_543_czb"><thead><tr><th align="left" id="d145780e90">
+<table id="choicetable_xcf_543_czb"><thead><tr><th align="left" id="d148770e101">
 
 Option
 
-</th><th align="left" id="d145780e93">
+</th><th align="left" id="d148770e104">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d145780e99">
+</th></tr></thead><tbody><tr><td id="d148770e110">
 
 **If you have installed SBOM Core**
 
@@ -58,7 +62,7 @@ The file name is displayed on the Choose an attachment file page.
 5.  Select **OK**.
 
 
-</td></tr><tr><td id="d145780e157">
+</td></tr><tr><td id="d148770e168">
 
 **If you have installed SBOM Response starting with v4.0**
 

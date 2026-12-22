@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Preview and download a signed contract document
@@ -51,15 +53,15 @@ When multiple contract documents are attached, a separate contract repository re
 
 6.  View the contract document.
 
-<table id="choicetable_vxh_nwf_t1c"><thead><tr><th align="left" id="d791186e127">
+<table id="choicetable_vxh_nwf_t1c"><thead><tr><th align="left" id="d809482e129">
 
 Choice
 
-</th><th align="left" id="d791186e130">
+</th><th align="left" id="d809482e132">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d791186e136">
+</th></tr></thead><tbody><tr><td id="d809482e138">
 
 **When internal storage is configured**
 
@@ -70,7 +72,7 @@ Steps
 3.  Select download icon to download the document.
 
 
-</td></tr><tr><td id="d791186e157">
+</td></tr><tr><td id="d809482e159">
 
 **When external storage is configured**
 

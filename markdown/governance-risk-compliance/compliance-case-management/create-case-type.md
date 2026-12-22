@@ -1,6 +1,6 @@
 ---
 title: Create a case type
-description: Create a case type in the GRC: Compliance Case Management application to categorize the compliance cases by the type of occurrence. For example, you can create a case type, such as a financial case, code of conduct, or HR case.
+description: Create a case type in the GRC: Compliance Case Management application to categorize compliance cases by the type of occurrence. A case type defines which parts of your organization, and which policies, controls, and risks, analysts can connect to a case.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/compliance-case-management/create-case-type.html
 release: brazil
@@ -10,19 +10,25 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a case type
 
-Create a case type in the GRC: Compliance Case Management application to categorize the compliance cases by the type of occurrence. For example, you can create a case type, such as a financial case, code of conduct, or HR case.
+Create a case type in the GRC: Compliance Case Management application to categorize compliance cases by the type of occurrence. A case type defines which parts of your organization, and which policies, controls, and risks, analysts can connect to a case.
 
 ## Before you begin
 
-Role required: sn\_compliance\_case\_admin
+A state model for the case type exists, with its workflow states and transitions defined. For steps, see [Create a compliance state model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/create-state-model.md).
+
+Role required: sn\_comp\_case.compliance\_case\_admin
 
 ## About this task
 
-You can set up a case type to categorize the compliance cases by the type of occurrence. After you define the case type, the compliance analyst and compliance manager can select the case type on the case form. A case type is mapped with a state model that specifies the workflow states and transition conditions for the compliance case. To define the workflow states and transitions, see [Create a compliance state model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/create-state-model.md).
+After you define a case type, the compliance analyst and compliance manager can select the case type on the case form. A case type is mapped with a state model that specifies the workflow states and transition conditions for the compliance case.
+
+For example, your organization handles compliance cases for credit card operations and loan operations as separate case types. Credit card cases follow the base states, such as New, In progress and Complete. Loan cases need an additional Legal review before they can move to Complete. To set this up, you must create a Credit card operations case type and a Loan operations case type, with separate state models for each type. Each credit card case and loan case then follows the workflow of its own case type.
 
 ## Procedure
 
@@ -32,33 +38,31 @@ You can set up a case type to categorize the compliance cases by the type of occ
 
 3.  On the form, fill in the fields.
 
-    For a description of the field values on the case type form, see [Case Type form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/case-type-form.md).
-
-4.  Open the form context menu and select **Save**.
-
-    The Case subtypes related list appears.
-
-5.  On the Case subtypes related list, select **New** to define a case subtype.
-
-6.  On the form, fill in the fields.
-
     |Field|Description|
     |-----|-----------|
-    |Label|Label to be displayed for the case subtype.|
-    |Name|Name of the case subtype. For example, Conflict of interest.|
-    |Parent|Parent case type. This field is automatically set to the parent case type.|
-    |Active|Option to select the case subtype as active or inactive.|
-    |Description|Description of the purpose of the case subtype. This description is for the administrator to understand the case subtype.|
+    |Label|Label to be displayed for the case type. For example, Credit card cases.|
+    |Name|Name of the case type. Use only lowercase letters, numbers, and underscores. For example, credit\_card\_cases.|
+    |Category|Category of the case type. This field is automatically set to Compliance case \[sn\_comp\_case\_compliance\_case\].|
+    |Active|Option that shows whether the case type is active. This option is read-only. To activate the case type, select **Activate** after you save it.|
+    |Description|Description of the purpose of the case type. This description is for the administrator to understand the case type.|
 
-7.  Select **Submit**.
+4.  Define the workflow states, assessments, templates, and inbound email settings for the case type.
 
-8.  To create a view rule instead of using the default one, see [Create view rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/create-view-rule.md).
+    For a description of the fields on each tab, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/case-type-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/case-type-form.md).
 
-9.  To create an assignment rule instead of using the default one, see [Create an assignment rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/create-assignment-rule.md).
+5.  Open the form context menu and select **Save**.
+
+    The tabs to configure subtypes, area types, view and assignment rules appear on the form. For a description of the fields on each tab, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/case-type-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/case-type-form.md).
+
+6.  To activate this case type for compliance cases, select **Activate**.
+
+    The **Activate** button appears after you save the case type. The **Active** option is read-only.
+
+7.  To deactivate an active case type, open the case type and select **Deactivate**.
 
 
--   **[Case Type form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/case-type-form.md)**  
-Use the Case Type form in the Compliance Case Management application to categorize the compliance cases by their type.
+-   **[Case type and request type forms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/case-type-form.md)**  
+Use the Case type or Request type form in the Compliance Case Management application to categorize the compliance cases and requests by their type.
 -   **[Create view rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/create-view-rule.md)**  
 Define the view rules for the workspace and default view in the GRC: Compliance Case Management application. By defining the rules, you can control how the compliance case or request form appears.
 -   **[Create an assignment rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/create-assignment-rule.md)**  

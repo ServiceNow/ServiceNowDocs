@@ -1,13 +1,13 @@
 ---
 title: Threat Intelligence Security Center release notes
-description: The ServiceNow Threat Intelligence Security Center  application is built natively on the ServiceNow AI Platform to operationalize threat intelligence from feed ingestion and enrichment to investigation, response, and sharing. TISC enables security teams to act efficiently on intelligence and defend against threats.  See the following sections for release notes by version.Extract threat intelligence from unstructured documents using AI, sightings with CrowdStrike NextGen SIEM, and link TISC entities directly to security incidents in the SIR workspace.
+description: The ServiceNow Threat Intelligence Security Center  application is built natively on the ServiceNow AI Platform to operationalize threat intelligence from feed ingestion and enrichment to investigation, response, and sharing. TISC enables security teams to act efficiently on intelligence and defend against threats.  See the following sections for release notes by version.The TISC generative AI skills are inactive on new instances by default, and the Import using AI option in Import Intelligence appears only when the Extract information from documents platform skill is active.Extract threat intelligence from unstructured documents using AI, sightings with CrowdStrike NextGen SIEM, and link TISC entities directly to security incidents in the SIR workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/secops-tisc-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Security Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Security Operations release notes, Product release notes]
 ---
 
 # Threat Intelligence Security Center release notes
@@ -30,18 +30,27 @@ See [Threat Intelligence Security Center](https://raw.githubusercontent.com/Serv
 
     Install Threat Intelligence Security Center by requesting it from the [ServiceNow store](https://store.servicenow.com/sn_appstore_store.do#!/store/home). Visit the [ServiceNow store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website to view all the available apps and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
-    Install ServiceNow Otto for Threat Intelligence Security Center \(TISC\) to use the AI features.
+    Install ServiceNow Otto for Threat Intelligence Security Center \(TISC\) and activate the generative AI skills to use the AI features.
 
--   **Upgrade information**
-    -   Changes to the automated correlation rules affect which relationships are created after upgrade. Relationships created under the previous rule logic are preserved and aren't modified.
-    -   Creation of potential relationships stops once the potential relationship table reaches its configured volume threshold. Review the threshold configuration after upgrade if your instance ingests high-volume feeds.
-    -   The Relate Indicators with Objects Based on Common Observables correlation rule is removed. Relationships it created previously are preserved.
--   **Additional requirements**
-    -   The CrowdStrike vulnerability intelligence feed requires a CrowdStrike subscription that includes vulnerability intelligence, such as Falcon Adversary Intelligence or Falcon Adversary Intelligence Premium.
-    -   Sighting search with CrowdStrike NextGen SIEM requires the CrowdStrike API base URL, a client ID, and a client secret. Which log repositories you can search depends on the Falcon subscriptions enabled on your account.
-    -   The Extract information from documents skill must be enabled for the AI-powered intelligence import.
 
 **Parent Topic:**[Security Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/security-operations-rn-landing.md)
+
+## December 2026
+
+The TISC generative AI skills are inactive on new instances by default, and the Import using AI option in Import Intelligence appears only when the Extract information from documents platform skill is active.
+
+### What's changed
+
+-   **AI assets turned off by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the AI Admin Hub. To turn on AI agents, agentic workflows, or AI specialists, use .
+
+    In TISC, this applies to the TISC Report Authoring and TISC Case Summarization skills.
+
+-   **[Import data using AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/import-data-using-ai.md)**
+
+    The Import using AI option in Import Intelligence appears only when the Extract information from documents platform skill is active.
+
 
 ## Brazil Early Availability
 

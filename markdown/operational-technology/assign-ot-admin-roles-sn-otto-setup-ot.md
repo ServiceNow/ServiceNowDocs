@@ -1,5 +1,5 @@
 ---
-title: Assign OT admin roles with ServiceNow Otto for Setup
+title: Assign OT admin roles with Setup Agent
 description: Create users and assign the necessary Operational Technology \(OT\) admin roles to users managing configuration and operational control.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/operational-technology/assign-ot-admin-roles-sn-otto-setup-ot.html
@@ -8,9 +8,11 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Operational Technology Setup, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Assign OT admin roles with ServiceNow Otto for Setup
+# Assign OT admin roles with Setup Agent
 
 Create users and assign the necessary Operational Technology \(OT\) admin roles to users managing configuration and operational control.
 

@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-03-18"
 reading_time_minutes: 3
-breadcrumb: [Grants Management Proposal Playbook, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Grants Management Proposal Playbook, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Evaluate a grant proposal in the Grants Management Grants Proposal Playbook
@@ -26,8 +28,8 @@ In the **Build funding proposal** activity, the funding information is updated b
 
 **Procedure**:
 
-1.  Navigate to **All &gt;** &gt; **CSM Configurable Workspace**.
-2.  Navigate to **Lists &gt;** &gt; **Grant Proposals** and select **My grant proposals**.
+1.  Navigate to **All** &gt; **CSM Configurable Workspace**.
+2.  Navigate to **Lists** &gt; **Grant Proposals** and select **My grant proposals**.
 3.  Select the grant proposal and navigate to **Evaluation**.
 4.  In the **Conduct merit review\(s\)** task, select the reviewer group from the drop-down and select **Create Tasks**.
 

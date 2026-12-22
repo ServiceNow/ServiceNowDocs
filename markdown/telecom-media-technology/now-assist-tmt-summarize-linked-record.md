@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Investigate customer disputes, Use Customer DIspute Management, Use, Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Investigate disputes, Use, Customer Dispute Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
 # Summarize the linked records using ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\)
@@ -40,15 +40,15 @@ The service problem case summarization skill is available in CRM Workspace. In C
 
 5.  After you're finished summarizing the key findings, manage the results.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d28413e133">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d28906e133">
 
 Option
 
-</th><th align="left" id="d28413e136">
+</th><th align="left" id="d28906e136">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d28413e142">
+</th></tr></thead><tbody><tr><td id="d28906e142">
 
 **View more or less summary details**
 
@@ -58,7 +58,7 @@ Procedure
 -   To see fewer summary details, select the View less icon \(\[Omitted image "icon-collapse.png"\] Alt text: Collapse card icon.\).
 
 
-</td></tr><tr><td id="d28413e172">
+</td></tr><tr><td id="d28906e172">
 
 **Provide feedback for the summary**
 
@@ -68,7 +68,7 @@ Procedure
 -   If you think that the summary wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text: Not helpful icon.\).
  This feedback improves the generative AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated summary and stores it in the generative AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d28413e205">
+</td></tr><tr><td id="d28906e205">
 
 **Copy the case summary**
 
@@ -76,7 +76,7 @@ Procedure
 
 Select the copy to clipboard icon \(\[Omitted image "icon-copy.png"\] Alt text: Copy to clipboard icon.\) to use the comprehensive summary information for another purpose, such as pasting into an email.
 
-</td></tr><tr><td id="d28413e220">
+</td></tr><tr><td id="d28906e220">
 
 **View the information about the case summary**
 
@@ -94,5 +94,5 @@ To check some details about the summary, select the more info icon \(\[Omitted i
 
 Complete the remaining steps to execute the ADR case record. To learn more, see [Create a Customer Dispute Management case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/create-adr-case-record.md).
 
-**Parent Topic:**[Investigate customer disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/investigate-customer-dispute.md)
+**Parent Topic:**[Investigate disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/investigate-customer-dispute.md)
 

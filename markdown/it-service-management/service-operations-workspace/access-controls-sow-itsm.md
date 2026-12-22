@@ -1,6 +1,6 @@
 ---
 title: Access controls in Service Operations Workspace for ITSM
-description: You can determine which users can access Service Operations Workspace for ITSM after logging in to the ServiceNow instance or access the Service Operations Workspace for ITSM landing page.
+description: Control which users can access Service Operations Workspace for ITSM by assigning the sn\_sow.sow\_user role and enabling login redirection.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/access-controls-sow-itsm.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Getting started with Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Access controls in Service Operations Workspace for ITSM
 
-You can determine which users can access Service Operations Workspace for ITSM after logging in to the ServiceNow instance or access the Service Operations Workspace for ITSM landing page.
+Control which users can access Service Operations Workspace for ITSM by assigning the sn\_sow.sow\_user role and enabling login redirection.
 
 For a user, access to Service Operations Workspace for ITSM is based on the following criteria:
 

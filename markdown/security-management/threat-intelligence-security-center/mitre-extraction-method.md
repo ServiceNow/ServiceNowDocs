@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [MITRE ATT&amp;CK extraction, MITRE techniques, RSS feed extraction, threat lookup enrichment]
 breadcrumb: [MITRE ATT&amp;CK Technique Extraction Rules, About Rules Engine in TISC, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View extracted MITRE ATT&amp;CK Techniques

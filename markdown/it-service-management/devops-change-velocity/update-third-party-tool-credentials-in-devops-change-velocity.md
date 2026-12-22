@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update third-party tool credentials in DevOps Change Velocity
@@ -24,15 +26,15 @@ Role required: sn\_devops.admin
 
 1.  Update your tool credentials using one of the following methods.
 
-<table id="choicetable_bvm_p5l_f5b"><thead><tr><th align="left" id="d48518e68">
+<table id="choicetable_bvm_p5l_f5b"><thead><tr><th align="left" id="d44781e70">
 
 Option
 
-</th><th align="left" id="d48518e71">
+</th><th align="left" id="d44781e73">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d48518e77">
+</th></tr></thead><tbody><tr><td id="d44781e79">
 
 **From Workspace**
 
@@ -59,7 +61,7 @@ Steps
 8.  Select **Connect** to establish the connection.
 
 
-</td></tr><tr><td id="d48518e155">
+</td></tr><tr><td id="d44781e157">
 
 **From Classic**
 

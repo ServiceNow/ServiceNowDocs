@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Install the Task Mining agent, Configure, Task Mining, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Install the Task Mining Portable Windows agent
@@ -21,6 +23,8 @@ Run the Task Mining agent from a portable archive without installing it on the s
 Role required: Task Mining Agent Install
 
 **Note:** You must be a part of the Task Mining Agent Install group with roles itil, sn\_tm\_core.service\_user, and agent\_client\_collector\_admin to install the Task Mining agent. If the group doesn't exist, create a group with that name and those roles manually. For more information, see [Assign a role to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AssignRoleToGroup.md).
+
+Configure your network so the Task Mining agent can reach your instance and the Task Mining gateway. Set up these connections before you install the agent, or the agent can't connect. For more information, see [Task Mining agent network requirements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/task-mining/task-mining-agent-network-requirements.md).
 
 ## Procedure
 

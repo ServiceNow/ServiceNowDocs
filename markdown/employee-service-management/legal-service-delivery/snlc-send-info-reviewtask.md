@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Internal review overview, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Share requested information for internal review
@@ -28,15 +30,15 @@ The work notes added when requesting information are available in the Activity s
 
 1.  Open the review task.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d774449e63">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d792304e65">
 
 Method
 
-</th><th align="left" id="d774449e66">
+</th><th align="left" id="d792304e68">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d774449e72">
+</th></tr></thead><tbody><tr><td id="d792304e74">
 
 **My Work listing**
 
@@ -48,7 +50,7 @@ Steps
 4.  Open the review task from the list
 
 
-</td></tr><tr><td id="d774449e119">
+</td></tr><tr><td id="d792304e121">
 
 **Delegated to me listing**
 
@@ -60,7 +62,7 @@ Steps
 4.  Open the review task from the list
 
 
-</td></tr><tr><td id="d774449e166">
+</td></tr><tr><td id="d792304e168">
 
 **Contract Review Tasks listing**
 
@@ -72,7 +74,7 @@ Steps
 4.  Open the review task from the list
 
 
-</td></tr><tr><td id="d774449e213">
+</td></tr><tr><td id="d792304e215">
 
 **Contract Request Reviews tab**
 

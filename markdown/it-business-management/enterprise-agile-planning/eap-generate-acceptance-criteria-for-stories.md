@@ -8,8 +8,10 @@ product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Manage team backlog, Use, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate acceptance criteria for EAP stories using ServiceNow Otto
@@ -18,7 +20,7 @@ Create clear, comprehensive, and testable acceptance criteria for user stories w
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
@@ -26,6 +28,8 @@ Ensure that ServiceNow Otto is installed in your instance and that the following
 
 -   Acceptance criteria generation
 -   Refine records
+
+To activate these skills, see [Activate ServiceNow Otto skills for EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/enterprise-agile-planning/activate-ai-skills-eap.md).
 
 For more information, see [Configure AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/configuring-na-spm.md).
 
@@ -55,6 +59,8 @@ For an EAP story, you can generate acceptance criteria by selecting **Generate a
     \[Omitted image "eap-na-acc-criteria.png"\] Alt text: Options to generate acceptance criteria for an EAP story.
 
 5.  Review the generated acceptance criteria.
+
+    When you generate from the story form header, the generated criteria is added after any existing text in the **Acceptance criteria** field. Existing text is not replaced. A message reminds you to review the result and remove content you do not need.
 
 6.  You can choose to further refine the generated content using the ServiceNow Otto context menu \(\[Omitted image "icon-eap-na-context-menu.png"\] Alt text:\) or generate a new criteria.
 

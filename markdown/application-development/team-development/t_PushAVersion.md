@@ -1,20 +1,20 @@
 ---
 title: Push a version
-description: Pushing promotes changes from the development instance to the parent instance and commits the current version of a customized record on the development instance as the current version on the parent instance.
+description: Pushing promotes changes from the development instance to the parent instance. The current version of a customized record on the development instance is committed as the current version on the parent instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/team-development/t\_PushAVersion.html
 release: brazil
 product: Team Development
 classification: team-development
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 3
-breadcrumb: [Explore, Team Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Classic app development, Building applications]
 ---
 
 # Push a version
 
-Pushing promotes changes from the development instance to the parent instance and commits the current version of a customized record on the development instance as the current version on the parent instance.
+Pushing promotes changes from the development instance to the parent instance. The current version of a customized record on the development instance is committed as the current version on the parent instance.
 
 ## Before you begin
 
@@ -24,48 +24,46 @@ Role required: none
 
 Pushing adds only the current development version to the parent, not all the development versions.
 
-**Note:** Updates to records from different applications cannot be pushed/pulled in the same push/pull. To resolve the error in the case that updates to other applications are mixed in: De-queue the updates to other applications. Push for one application. Re-queue the updates to one application. Push and then repeat as needed.
+**Warning:** Updates to records from different applications cannot be pushed or pulled in the same push/pull. To resolve the error in the case that updates to other applications are mixed in: De-queue the updates to other applications. Push for one application. Re-queue the updates to one application. Push and then repeat as needed.
 
-Pushing creates a local Update Set on the parent that is marked as complete. Pushed changes are also tracked as local changes on the parent. Therefore, you can promote changes through your development and test hierarchy by transferring the Update Set or by pushing the local changes. Each push is recorded in the Push or Pull table on the development instance.
+Pushing creates a local update set on the parent that is marked as complete. Pushed changes are also tracked as local changes on the parent. Therefore, you can promote changes through your development and test hierarchy by transferring the update set or by pushing the local changes. Each push is recorded in the Push or Pull table on the development instance.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Team Development** &gt; **Team Dashboard**.
 
-2.  [Queue the local changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_QueueALocalChangeForAPush.md) that are ready to push.
+2.  Queue the local changes that are ready to push.
 
-3.  [Pull versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_PullAVersion.md) from the parent instance and [resolve any collisions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ResolveACollision.md).
+    For more information, see [Queue the local changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_QueueALocalChangeForAPush.md).
 
-    You cannot push changes to the parent instance if collisions are detected.
+3.  Pull versions from the parent instance and resolve any collisions.
 
-4.  In the control panel, click **Push**.
+    You can't push changes to the parent instance if collisions are detected. For more information, see [Pull versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_PullAVersion.md) and [Resolve a collision](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ResolveACollision.md).
 
-    The Push Changes page opens.
+4.  In the control panel, select **Push**.
 
-5.  Provide a Name for the changes.
+5.  Provide a **Name** for the changes.
 
-6.  Review the list of changes to ensure that the correct changes are included.
+6.  Review the list of changes to verify that the correct changes are included.
 
-<table id="choicetable_qtn_cmc_bq"><tbody><tr><td id="d421893e150">
+<table id="choicetable_qtn_cmc_bq"><tbody><tr><td id="d383492e156">
 
 **To remove changes that you do not want to push**
 
 </td><td>
 
-Select the check boxes beside the rows and select **Do Not Push** from the Actions choice list
+Select the check boxes beside the rows and select **Do Not Push** from the **Actions** list.
 
-</td></tr><tr><td id="d421893e165">
+</td></tr><tr><td id="d383492e171">
 
 **To add changes**
 
 </td><td>
 
-Click **Cancel** and repeat the procedure from [step 2](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_PushAVersion.md)
+Select **Cancel** and queue the local changes that are ready to push.
 
 </td></tr></tbody>
-</table>    \[Omitted image "PushVersions.png"\] Alt text: Push versions
-
-7.  Edit the name.
+</table>7.  Edit the name.
 
     The name identifies the push record on the development instance and the local Update Set record on the parent instance.
 
@@ -73,28 +71,26 @@ Click **Cancel** and repeat the procedure from [step 2](https://raw.githubuserco
 
     The comments are added to the push record on the development instance and the local Update Set record on the parent instance.
 
-9.  Click **Push Changes**.
+9.  Select **Push Changes**.
 
-    The system initiates a pull to ensure that there are no collisions before the push proceeds.
+    The system initiates a pull to verify that there are no collisions before the push proceeds.
 
-    -   If collisions are detected, the push is automatically canceled and you must repeat the procedure from [step 3](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_PushAVersion.md).
-    -   If no collisions are detected, the changes are staged on the parent instance. On the parent, each version is validated and then committed in the correct order to maintain dependencies between records. For example, a new table is committed before a field on that table to ensure the field is properly created.
-    **Note:** You cannot push if there is a version conflict between instances or the pushing instance has changes in the Awaiting Code Review stage.
+    -   If collisions are detected, the push is automatically canceled and you must pull from the parent instance and resolve any collisions.
+    -   If no collisions are detected, the changes are staged on the parent instance. On the parent, each version is validated and then committed in the correct order to maintain dependencies between records. For example, a new table is committed before a field on that table to verify the field is properly created.
+    **Note:** You can't push if there is a version conflict between instances or the pushing instance has changes in the **Awaiting Code Review** stage.
 
-10. On the completion page, click **Show Results**.
+10. On the completion page, select **Show Results**.
 
 11. Review the push record for any errors or skipped changes.
 
-    -   Changes with a state of Pushed were committed on the parent instance.
-    -   Changes with a state of Skipped were not committed on the parent instance and remain queued as local changes on the development instance.
+    -   Changes with a state of **Pushed** were committed on the parent instance.
+    -   Changes with a state of **Skipped** were not committed on the parent instance and remain queued as local changes on the development instance.
 12. For each skipped change, review the log message to determine why the change was skipped.
 
-    Develop any changes that are necessary to commit the desired version on the parent instance, and then push them. Some examples of why a change may be skipped include:
+    Make any changes that are necessary to commit the desired version on the parent instance, and then push them. Some examples of why a change may be skipped include:
 
-    -   A table does not exist on the parent because it was created when you activated a plugin on the development instance. Ensure the plugin is activated on the parent and push the change again.
+    -   A table does not exist on the parent because it was created when you activated a plugin on the development instance. Verify the plugin is activated on the parent and push the change again.
     -   An error occurred during the push. Try to push again.
-    -   The current version is invalid. Revert to a previous version and make the change again to ensure the version is valid
-    -   An error occurred on the parent during the push. The Log field on the push record contains the exception message. Review the system logs on the parent instance and troubleshoot any problems with the instance.
-    \[Omitted image "PushHistory.png"\] Alt text: Push history
-
+    -   The current version is invalid. Revert to a previous version and make the change again to confirm the version is valid.
+    -   An error occurred on the parent during the push. The **Log** field on the push record contains the exception message. Review the system logs on the parent instance and troubleshoot any problems with the instance.
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Investigating sessions, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Investigate a low-scoring session
@@ -17,7 +19,7 @@ Determine the root cause of a low quality or safety score by working through the
 
 ## Before you begin
 
-Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner, or sn\_ai\_governance.ai\_steward and sn\_ai\_observe.ai\_observability\_admin
 
 ## About this task
 
@@ -25,7 +27,7 @@ Trace and span detail for a session is available only for a limited time. To rev
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and select the **Evaluated sessions** tab.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and select the **Evaluated sessions** tab.
 
 2.  In the Evaluated sessions list, find the session that you want to investigate.
 
@@ -98,7 +100,7 @@ Trace and span detail for a session is available only for a limited time. To rev
 
 ## What to do next
 
-After identifying the root cause, coordinate with the product owner to adjust the agent's configuration, prompts, or tool access. Monitor subsequent sessions to verify that the issue is resolved.
+After identifying the root cause, coordinate with the AI product owner to adjust the agent's configuration, prompts, or tool access. Monitor subsequent sessions to verify that the issue is resolved.
 
 **Parent Topic:**[Investigating low-scoring sessions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-investigating-low-scoring-sessions.md)
 

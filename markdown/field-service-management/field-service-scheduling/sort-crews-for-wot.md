@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Crew operations, Using Dispatcher Workspace, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Identify crews and agents for crew tasks on Dispatcher Workspace
@@ -44,7 +46,7 @@ Crews are sorted in alphabetic order by default. Agents are recommended based on
 
     **Note:**
 
-    The agent panel displays a task-specific crew on the top of the list if one has been created for the selected work order task. For more information, see [Create ad hoc task-specific crews](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/create-adhoc-crew.md)
+    The agent panel displays a task-specific crew on the top of the list if one has been created for the selected work order task. For more information, see [Create task-specific crews](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/create-adhoc-crew.md)
 
 5.  Sort the crew list based on distance or skills.
 

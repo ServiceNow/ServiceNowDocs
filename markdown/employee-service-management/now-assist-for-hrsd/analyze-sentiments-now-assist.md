@@ -7,10 +7,12 @@ release: brazil
 product: Now Assist for HRSD
 classification: now-assist-for-hrsd
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-03-12"
 reading_time_minutes: 5
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Analyze sentiments in ServiceNow Otto for HR Service Delivery \(HRSD\)
@@ -20,6 +22,8 @@ HR agents can prioritize cases based on case sentiment.
 ## Before you begin
 
 Role required: sn\_hr\_core.case\_writer
+
+The Sentiment analysis for HR Case skill must be activated: [Activate skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/activate-skills.md).
 
 ## About this task
 

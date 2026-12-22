@@ -1,34 +1,38 @@
 ---
-title: Create a cost book line
+title: Create cost book lines
 description: Create a cost book line that defines the unit cost for a product offering.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/create-cost-book-lines.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-24"
 reading_time_minutes: 1
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Create a cost book line
+# Create cost book lines
 
 Create a cost book line that defines the unit cost for a product offering.
 
 ## Before you begin
 
+The product offering must have a pricing method set before you can create cost book lines for it.
+
 Role required: sn\_csm\_pricing.pricelist\_administrator, sn\_csm\_pricing.pricelist\_manager
 
 ## Procedure
 
-1.  In the CRM Workspace, access the cost book to which you're adding a cost book line.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-    1.  Select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-    2.  Navigate to **Prices** &gt; **Cost Books** and select the cost book.
+3.  Navigate to **Pricing** &gt; **Cost Books** and select the cost book.
 
-2.  In the Cost Book Lines tab, select **New**.
+4.  In the Cost Book Lines tab, select **New**.
 
-3.  In the Create New Cost Book Line tab, fill in the form.
+5.  In the Create New Cost Book Line tab, fill in the form.
 
 <table id="table_e11_gjx_y1c"><thead><tr><th>
 
@@ -123,7 +127,7 @@ Frequency of recurring pricing:-   Monthly
 **Note:** The **Periodicity** is auto-populated when the product offering is selected.
 
 </td></tr></tbody>
-</table>4.  Select **Save**.
+</table>6.  Select **Save**.
 
 
 **Related topics**  

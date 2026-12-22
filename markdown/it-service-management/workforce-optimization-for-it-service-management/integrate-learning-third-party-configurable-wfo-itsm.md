@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Setting up, Coaching, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate Coaching with Learning with third-party learning management systems
@@ -135,15 +137,15 @@ Configuration set to push a record if the previous push fails.**Note:** This fie
 </table>    7.  Click **Update**.
 2.  Integrate your ServiceNow instance with your third-party learning source accounts.
 
-<table id="choicetable_bzs_wvn_rpb"><thead><tr><th align="left" id="d293537e340">
+<table id="choicetable_bzs_wvn_rpb"><thead><tr><th align="left" id="d168307e342">
 
 To integrate with this third-party learning source
 
-</th><th align="left" id="d293537e343">
+</th><th align="left" id="d168307e345">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d293537e349">
+</th></tr></thead><tbody><tr><td id="d168307e351">
 
 **Pluralsight Skills account**
 
@@ -151,7 +153,7 @@ Do this
 
 Use an API key to authenticate the ServiceNow requests. Follow the steps in [Set up the Pluralsight spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/setup-pluralsight-spk.md) to perform the integration.
 
-</td></tr><tr><td id="d293537e365">
+</td></tr><tr><td id="d168307e367">
 
 **Cornerstone application**
 
@@ -159,7 +161,7 @@ Use an API key to authenticate the ServiceNow requests. Follow the steps in [Set
 
 Register an OAuth application in Cornerstone and authenticate requests from ServiceNow. Follow the steps in [Set up the Cornerstone spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/setup-cornerstone.md) to perform the integration.
 
-</td></tr><tr><td id="d293537e381">
+</td></tr><tr><td id="d168307e383">
 
 **Udemy application**
 
@@ -167,7 +169,7 @@ Register an OAuth application in Cornerstone and authenticate requests from Serv
 
 **Note:** You must manually configure fields such as logos and course reassignments in the learning system configuration table.
 
-</td></tr><tr><td id="d293537e393">
+</td></tr><tr><td id="d168307e395">
 
 **ServiceNow University application**
 

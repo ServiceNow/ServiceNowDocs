@@ -8,8 +8,10 @@ product: Workflow Studio
 classification: workflow-studio
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Explore, Decision tables, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Decision Builder user interface

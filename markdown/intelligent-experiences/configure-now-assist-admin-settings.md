@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-11-02"
 reading_time_minutes: 1
 breadcrumb: [Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # AI Admin Hub Settings

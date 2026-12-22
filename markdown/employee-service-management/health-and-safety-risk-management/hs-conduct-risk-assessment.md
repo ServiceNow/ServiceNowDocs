@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Risk Management
 classification: health-and-safety-risk-management
 topic_type: task
-last_updated: "2026-10-06"
+last_updated: "2026-12-01"
 reading_time_minutes: 2
 breadcrumb: [Safety risk assessment, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Conduct a safety risk assessment
@@ -39,6 +41,8 @@ If you need to later associate this risk assessment with a record, for example a
     Enter details such as who is at risk, who is responsible for controls, who reviews, and who approves this risk assessment.
 
     For more information on risk field descriptions, see [Risk assessment form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-risk-management/hs-risk-assessment-form.md).
+
+    **Note:** If you have the sn\_hs\_rm.risk\_assessment\_writer role, only **Short description**, **Assignment group**, **Assigned to**, **Description**, and **Additional comments** are available at first. To edit all fields, assign the risk assessment to yourself and save it.
 
 6.  If necessary, attach an image about the risk using the add attachments icon \(\[Omitted image "icon-add-attachment.png"\] Alt text: Add attachment icon.\).
 

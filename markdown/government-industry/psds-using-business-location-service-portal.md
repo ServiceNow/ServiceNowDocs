@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Using the business \(agency\) location service portal, Use the business location service portal]
 breadcrumb: [Portals, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using the Business Location Service Portal in Public Sector Digital Services

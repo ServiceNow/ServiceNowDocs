@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Incident Management in Service Operations Workspace reference, Incident Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Features of the Investigation tab
@@ -59,19 +61,19 @@ The metrics data includes the following information:
 
     |Asset utilization metrics|Warning \(Yellow color code\)|Critical \(Red color code\)|
     |-------------------------|-----------------------------|---------------------------|
-    |Memory utilization|Greater or equal to 80|Greater or equal to 95|
-    |Disk utilization|Greater or equal to 80|Greater or equal to 95|
-    |CPU utilization|Greater or equal to 80|Greater or equal to 95|
+    |Memory utilization|Greater than or equal to 80|Greater than or equal to 95|
+    |Disk utilization|Greater than or equal to 80|Greater than or equal to 95|
+    |CPU utilization|Greater than or equal to 80|Greater than or equal to 95|
 
     However, you can also customize these threshold values, if necessary. For more information, see [Customize the Investigate tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/customize-the-incident-record-page.md).
 
 -   Top processes by CPU: Top processes sorted based on the CPU utilization of the processes in the affected CI.
 
-    **Note:** The Top processes by CPU metrics are color-coded based on the threshold values to highlight the critical level when the value is greater or equal to 90. However, you can also customize these values, if necessary.
+    **Note:** The Top processes by CPU metrics are color-coded based on the threshold values to highlight the critical level when the value is greater than or equal to 90. However, you can also customize these values, if necessary.
 
 -   Top processes by memory: Top processes sorted based on the memory consumed by the processes in the affected CI.
 
-    **Note:** The Top processes by memory metrics are color-coded based on the threshold values to highlight the critical level when the value is greater or equal to 90. However, you can also customize these values, if necessary.
+    **Note:** The Top processes by memory metrics are color-coded based on the threshold values to highlight the critical level when the value is greater than or equal to 90. However, you can also customize these values, if necessary.
 
 -   Services: List of services \(device or server\) running on the affected CI.
 -   Logged in users: List of the logged-in users in the affected CI.
@@ -83,9 +85,9 @@ The metrics data includes the following information:
 Use the **View History** button to view the historical metrics data for the CI on a separate tab. You can select the time range from the drop-down options to view the historical data for that time range. For more information, see [Viewing the historical data of CI metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/view-investigate-history-data.md).
 
 -   **[Viewing the historical data of CI metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/view-investigate-history-data.md)**  
-View the historical data of the CI metrics for the selected time range.
+The history tab displays the historical data of the CI metrics for the selected time range.
 -   **[Digital End-User Experience and Service Observability UI experience on investigate tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/dex-so-metric-views-investigate-tab.md)**  
-Based on the Configuration Item \(CI\) selected in the **Investigate** tab, the user criteria and rules defined in the **Investigate CI Experience Rules** \(**sn\_sow\_investigate\_ci\_ux\_rule**\) table, the Investigate tab displays the CI metrics in different UI experience dashboard for the different CI classes.
+Based on the configuration item \(CI\) selected in the **Investigate** tab, the user criteria and rules defined in the **Investigate CI Experience Rules** \(**sn\_sow\_investigate\_ci\_ux\_rule**\) table, the Investigate tab displays the CI metrics in different UI experience dashboards for the different CI classes.
 
 **Parent Topic:**[Incident Management in Service Operations Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/sow-im-reference.md)
 

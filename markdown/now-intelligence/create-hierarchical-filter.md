@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [hierarchical filter, record hierarchy, manager hierarchy, single select filter]
 breadcrumb: [Select or cascading filters, Filters, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a hierarchical filter

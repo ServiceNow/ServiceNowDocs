@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Inputs for ServiceNow Otto for SPM, Inputs for the feedback summarization skill]
 breadcrumb: [Configure AI Admin features, Configuring Project Workspace, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Skill inputs for ServiceNow Otto for Strategic Portfolio Management

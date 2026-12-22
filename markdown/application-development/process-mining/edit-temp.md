@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Process Mining templates, Use, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Edit a template mapping
@@ -40,15 +42,15 @@ Role required: sn\_process\_mining\_power\_user, or sn\_process\_mining\_admin
 
 5.  Fill in the fields.
 
-<table><thead><tr><th align="left" id="d293553e129">
+<table><thead><tr><th align="left" id="d248779e131">
 
 Field
 
-</th><th align="left" id="d293553e132">
+</th><th align="left" id="d248779e134">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d293553e138">
+</th></tr></thead><tbody><tr><td id="d248779e140">
 
 **Type**
 
@@ -56,7 +58,7 @@ Description
 
 Update the template type.This field allows you to update a template from default to list or vice versa.
 
-</td></tr><tr><td id="d293553e149">
+</td></tr><tr><td id="d248779e151">
 
 **Table**
 
@@ -64,7 +66,7 @@ Update the template type.This field allows you to update a template from default
 
 Update the table mapped to the template.
 
-</td></tr><tr><td id="d293553e158">
+</td></tr><tr><td id="d248779e160">
 
 **Template**
 

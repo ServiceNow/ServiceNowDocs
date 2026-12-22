@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Case task workflow, Use, Privacy Case Management, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Work on a case task
@@ -38,15 +40,15 @@ If a case task is of type **Assessment**, a case requires the case task owner to
 
 6.  Depending on your case task type, perform the following steps.
 
-<table id="choicetable_ehd_gyn_pvb"><thead><tr><th align="left" id="d64089e129">
+<table id="choicetable_ehd_gyn_pvb"><thead><tr><th align="left" id="d64381e131">
 
 Choice
 
-</th><th align="left" id="d64089e132">
+</th><th align="left" id="d64381e134">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d64089e138">
+</th></tr></thead><tbody><tr><td id="d64381e140">
 
 **If the task is of type Assessment**
 
@@ -58,7 +60,7 @@ Steps
 4.  Save the **Save**.
 
 
-</td></tr><tr><td id="d64089e171">
+</td></tr><tr><td id="d64381e173">
 
 **If the task is of type Investigation or Others**
 

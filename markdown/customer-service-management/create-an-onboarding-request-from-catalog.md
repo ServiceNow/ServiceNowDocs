@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Playbooks for Portals, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an onboarding request from the service catalog
@@ -22,7 +24,7 @@ Role required: sn\_customerservice.customer, sn\_customerservice.consumer, sn\_c
 
 1.  Create a request by going to either the portal landing page or the portal menu header and then doing one of the following actions.
 
-<table id="choicetable_vsj_nl4_21c"><tbody><tr><td id="d254062e65">
+<table id="choicetable_vsj_nl4_21c"><tbody><tr><td id="d262587e67">
 
 **__Request Something__**
 
@@ -30,7 +32,7 @@ Role required: sn\_customerservice.customer, sn\_customerservice.consumer, sn\_c
 
 On the portal landing page, select the **Request Something** link.
 
-</td></tr><tr><td id="d254062e78">
+</td></tr><tr><td id="d262587e80">
 
 **__Requests__**
 

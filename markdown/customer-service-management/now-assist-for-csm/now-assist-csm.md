@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Otto for Customer Service Management \(CSM\)
@@ -33,7 +35,7 @@ Use the ServiceNow® ServiceNow Otto for Customer Service Management \(CSM\) app
 
 </td></tr><tr><td>
 
- 
+[Use Automated Quality Assurance for CSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)\[Omitted image "bus-ai-otto.svg"\] Alt text:
 
 </td><td>
 

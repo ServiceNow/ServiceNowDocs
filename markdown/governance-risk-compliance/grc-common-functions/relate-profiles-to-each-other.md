@@ -7,9 +7,11 @@ release: brazil
 product: GRC Common Functions
 classification: grc-common-functions
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
-breadcrumb: [Entity scoping, Explore entities, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Entity scoping, Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Relate entities to each other
@@ -24,9 +26,13 @@ Role required:
 -   sn\_risk.admin or sn\_risk.manager
 -   sn\_audit.admin or sn\_audit.manager
 
+## About this task
+
+A relationship between two entities is a single record that both entities share. When you add an upstream or downstream entity, the current entity automatically appears in the **Downstream entities** or **Upstream entities** related list of the related entity.
+
 ## Procedure
 
-1.  Navigate using any of these options.
+1.  To open the list of entities in Core UI, use any of these navigation paths.
 
     -   **Policy and Compliance** &gt; **Scoping** &gt; **All Entities**.
     -   **Risk** &gt; **Scoping** &gt; **All Entities**.
@@ -35,29 +41,33 @@ Role required:
 
 3.  Perform one of the following actions.
 
-<table id="choicetable_cyx_ljg_lw"><tbody><tr><td id="d395983e130">
+<table id="choicetable_cyx_ljg_lw"><tbody><tr><td id="d400663e157">
 
 **To specify that the current entity is downstream of another entity**
 
 </td><td>
 
-Click the **Add** button in the **Upstream entities** related list.
+1.  In the **Upstream entities** tab, select **Add**.
+2.  In the Entity hierarchy dialog, select the desired entities upstream of the current entity.
+3.  Select **Create Relationship**.
 
-</td></tr><tr><td id="d395983e145">
+
+</td></tr><tr><td id="d400663e193">
 
 **To specify that the current entity is upstream of another entity**
 
 </td><td>
 
-Click the **Add** button in the **Downstream entities** related list.
+1.  In the **Downstream entities** tab, select **Add**.
+2.  In the Entity hierarchy dialog, select the desired entities downstream of the current entity.
+3.  Select **Create Relationship**.
+
 
 </td></tr></tbody>
-</table>4.  Select the desired entities to relate the current entity to and click **Create Relationship**.
-
-
+</table>
 ## Result
 
-The entities displayed after clicking **Add** on the **Upstream entities** or **Downstream entities** related lists are limited based on the current entity's class and the tier it belongs to.
+The entities displayed on the **Upstream entities** or **Downstream entities** tabs are limited based on the current entity's class and the tier it belongs to.
 
 **Note:** If there are no eligible entities which can be related to the current entity, then the **Add** button is not displayed on the **Upstream entities** or **Downstream entities** related lists.
 

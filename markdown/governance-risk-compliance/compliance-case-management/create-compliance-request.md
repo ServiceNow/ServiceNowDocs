@@ -1,5 +1,5 @@
 ---
-title: Create a compliance request in the Compliance Workspace
+title: Raise a compliance request in the Compliance Workspace
 description: Raise a compliance request regarding organization's policies, inquiries, and guidelines by using the Compliance Case Management application. By seeking guidance, clarification, or approval, you contribute to maintaining a culture of compliance within the organization.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/compliance-case-management/create-compliance-request.html
@@ -10,9 +10,11 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Raise compliance request, Use, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Create a compliance request in the Compliance Workspace
+# Raise a compliance request in the Compliance Workspace
 
 Raise a compliance request regarding organization's policies, inquiries, and guidelines by using the Compliance Case Management application. By seeking guidance, clarification, or approval, you contribute to maintaining a culture of compliance within the organization.
 
@@ -22,7 +24,7 @@ Role required: sn\_compliance\_ws.corporate\_compliance\_analyst and sn\_complia
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Compliance Workspace**.
+1.  Navigate to **Workspaces** &gt; **Compliance Workspace**.
 
 2.  Select the Compliance case management icon \(\[Omitted image "icon-tprm-ws-risk-activity.png"\] Alt text: Electronic signature\).
 

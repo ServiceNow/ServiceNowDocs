@@ -1,6 +1,6 @@
 ---
 title: Controlling which tools clients can access
-description: Limit each client to the MCP server tools that it requires by turning on access management for the server and creating client access policies.
+description: Limit each client to the MCP server tools that it requires through AI Gateway in Super Intelligence Control Tower by turning on access management for the server and creating client access policies.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-controlling-client-access.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-26"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, access management, client access policy, MCP tools, AI Gateway]
 breadcrumb: [Configure, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Controlling which tools clients can access
 
-Limit each client to the MCP server tools that it requires by turning on access management for the server and creating client access policies.
+Limit each client to the MCP server tools that it requires through AI Gateway in Super Intelligence Control Tower by turning on access management for the server and creating client access policies.
 
 ## Client based access control
 
@@ -24,7 +26,9 @@ Client access control works at two levels:
 1.  For the instance, a user with the aig\_admin role turns on client access control with a system property. Until then, access management isn't available for any MCP server.
 2.  For each MCP server, an AI steward turns on access management on the server's record and creates client access policies. Each policy grants one client access to specific tools on that server.
 
-When access management is on for a server, a client is authorized to use only the tools that its client access policies grant through AI Gateway. A client that has no policy on the server isn't authorized to use any of the server's tools through AI Gateway. A client is authorized to use every tool that any of its policies grants, whether it has one policy or several. When access management is off, every client can use all of the server's active tools.
+When access management is on for a server, a client is authorized to use only the tools that its client access policies grant through AI Gateway. A client is authorized to use every tool that any of its policies grants, whether it has one policy or several. When access management is off, every client can use all of the server's active tools.
+
+**Important:** When access management is on for a server, a client that has no client access policy on the server isn't authorized to use any of the server's tools through AI Gateway, and stops receiving the server's tools. After you turn on access management, create a client access policy for each client that needs to use the server's tools.
 
 Client access policies work alongside tool status. When a tool is inactive, AI Gateway is set up to block calls to it, even from a client that a policy grants the tool to. For details, see [Activate or deactivate a tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-gw-activate-tool.md).
 

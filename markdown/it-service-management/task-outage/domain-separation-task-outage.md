@@ -1,6 +1,6 @@
 ---
 title: Domain separation and task outage
-description: Domain separation is supported in task outage. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can then control several aspects of this separation, including which users can see and access data.
+description: Task outage supports domain separation, which enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can then control several aspects of this separation, including which users can see and access data.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/task-outage/domain-separation-task-outage.html
 release: brazil
@@ -9,12 +9,14 @@ classification: task-outage
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Task Outage, IT Service Management]
+breadcrumb: [Task outages, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Domain separation and task outage
 
-Domain separation is supported in task outage. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can then control several aspects of this separation, including which users can see and access data.
+Task outage supports domain separation, which enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can then control several aspects of this separation, including which users can see and access data.
 
 ## Support level: Basic
 
@@ -28,11 +30,11 @@ Sample use case: When a service provider \(SP\) uses chat to respond to a tenant
 
 For more information on support levels, see [Application support for domain separation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/domain-separated-apps.md).
 
-## Task Outage overview
+## Task-Outage Relationship table
 
-Task-Outage Relationship \[cmdb\_ci\_outage\] is domain separated. Outages are now data separated, meaning they can be exposed to the appropriate personas without risk of data exposure. Fulfillers can view any Task-Outage Relationship records regardless of the domain that the records belong to. The Task-Outage Relationship table is installed when administrator activates the optional Task-Outage Relationship plugin.
+The Task-Outage Relationship \[task\_outage\] table is domain separated. Outage records are domain separated, so you can expose them to the appropriate personas while helping protect data in other domains. Fulfillers can view any Task-Outage Relationship records regardless of the domain that the records belong to. When an administrator activates the optional Task-Outage Relationship plugin, the plugin installs the Task-Outage Relationship table.
 
-**Parent Topic:**[Task Outage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-outage/task-outage.md)
+**Parent Topic:**[Task outages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-outage/task-outage.md)
 
 **Related topics**  
 

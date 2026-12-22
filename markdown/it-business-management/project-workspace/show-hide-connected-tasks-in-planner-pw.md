@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [CWM connected tasks, show connected tasks, hide connected tasks, settings panel, planning page]
 breadcrumb: [Integration with CWM, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Show or hide connected CWM tasks on the planning page

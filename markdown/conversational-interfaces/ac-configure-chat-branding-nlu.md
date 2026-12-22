@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 12
 keywords: [Virtual, Agent, branding]
 breadcrumb: [Branding your NLU chat client, General chat settings, Conversational Interfaces Home for NLU, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Set up your Virtual Agent NLU bot's branding

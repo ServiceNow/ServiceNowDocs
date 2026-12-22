@@ -9,7 +9,10 @@ classification: project-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [convert RIDAC, Convert to RIDAC, convert risk to issue, close parent record]
 breadcrumb: [Manage RIDAC, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Convert one RIDAC record to another for a project in Project Workspace
@@ -32,9 +35,9 @@ You can also specify to close the parent record on creation of the new record in
 
     For information on how to navigate to a Project in the Project Workspace, see [Access the Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/access-new-project-workspace.md).
 
-2.  Open the RIDAC page of the project by selecting **RIDAC** from the list.
+2.  Navigate to **RIDAC** &gt; **All RIDAC**.
 
-3.  On the Project form, select **Row context menu** for an individual risk, issue, decision, action, or request change record.
+3.  On the All RIDAC page, select the row context menu \(\[Omitted image "icon-row-context-menu.png"\] Alt text: Row context menu.\) for a risk, issue, decision, action, or request change record.
 
 4.  Select **Convert to RIDAC**.
 

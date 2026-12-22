@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View releases planned in a release readiness target
@@ -38,15 +40,15 @@ Role required: sn\_dpr\_model.release\_admin
 
 5.  Select a release readiness target from the calendar, list view, or agenda view pane, to open.
 
-<table id="choicetable_n1l_1nq_d1c"><thead><tr><th align="left" id="d181047e103">
+<table id="choicetable_n1l_1nq_d1c"><thead><tr><th align="left" id="d113252e105">
 
 Option
 
-</th><th align="left" id="d181047e106">
+</th><th align="left" id="d113252e108">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d181047e112">
+</th></tr></thead><tbody><tr><td id="d113252e114">
 
 **From the calendar view**
 
@@ -56,7 +58,7 @@ Steps
 2.  On the calendar, select the release target item on a date.
 
 
-</td></tr><tr><td id="d181047e136">
+</td></tr><tr><td id="d113252e138">
 
 **From the List view**
 
@@ -66,7 +68,7 @@ Steps
 2.  Select a release target from the list.
 
 
-</td></tr><tr><td id="d181047e160">
+</td></tr><tr><td id="d113252e162">
 
 **From the Agenda View pane**
 

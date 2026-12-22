@@ -1,53 +1,43 @@
 ---
 title: Config Converse
-description: With Config Converse, you can use natural language to create simple or complex configurations.
+description: Config Converse lets you describe a configuration in natural language, and then generates the configuration for you to review and refine.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/cpq-config-converse.html
 release: brazil
 topic_type: concept
-last_updated: "2026-03-23"
-reading_time_minutes: 2
+last_updated: "2026-12-08"
+reading_time_minutes: 1
 breadcrumb: [ServiceNow CPQ Configurator, Configure, price, quote, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Config Converse
 
-With Config Converse, you can use natural language to create simple or complex configurations.
+Config Converse lets you describe a configuration in natural language, and then generates the configuration for you to review and refine.
 
-The new Config Converse feature can make creating new configurations easier and faster by using natural language to leverage artificial intelligence.
+Config Converse uses artificial intelligence to make creating new configurations easier and faster. Instead of working through each field by hand, you describe the configuration you need in plain language, and Config Converse does the initial setup.
 
-## Enable Config Converse
+## How Config Converse works
 
-To enable Config Converse, follow these steps:
+When you submit a request, Config Converse searches for the fields that relate to the information in your prompt. It then updates those fields to generate a configuration that meets the requirements you describe.
 
-1.  Submit a support request to enable AI features for ServiceNow CPQ.
+Depending on the configuration, Config Converse also creates a bill of materials \(BOM\).
 
-    To submit a support request, use the [ServiceNow Support portal](https://support.servicenow.com). For step-by-step instructions, see [Create a case on Now Support for CPQ Customers](https://support.servicenow.com/kb?sys_kb_id=d67d3e71475d7a90f64de825126d4326&id=kb_article_view).
+While the configuration is generated, a **Configuration AI** pane shows the details of the new configuration. When the initial configuration is complete, Config Converse prompts you to specify any changes, which you can also describe in natural language.
 
-    You’ll receive a message confirming that the features have been enabled. When the features are enabled, continue to step 2.
+## Config Converse and manual changes
 
-2.  In ServiceNow CPQ Admin, click **Utilities**.
-3.  On the Utilities page, open the settings.
-4.  Click to set **Enable Smart Predict**.
-5.  Click to set **Enable Config Converse**.
+You can also modify the configuration without using Config Converse. If a layout has a Config Converse landing page, you can skip it to go to the regular configuration page.
 
-When Config Converse has been enabled, follow these steps to enable the feature on a layout that’s part of a blueprint:
+## Enabling Config Converse
 
-1.  In ServiceNow CPQ Admin, click to open a blueprint.
-2.  Click to open a layout for editing, and then access the layout properties by clicking the gear icon.
-3.  In the Layout Properties window, scroll down to the Config Converse section and click to set **Enable Config Converse**.
-4.  If you want to create a default landing page for Config Converse in this layout, click **Use Landing Layout**.
+Config Converse requires AI features to be enabled for your instance. You then turn it on for each layout that users configure with it.
 
-    When the landing page is enabled, users see a window where they can enter a configuration request using natural language. Depending on the landing page settings, they may also be presented with other options, such as the ability to choose from a menu of configuration scenarios. Users can choose to skip using Config Converse and go to the regular configuration page by clicking **Skip**.
+**Related topics**  
 
 
-## Use Config Converse
+[Enable Config Converse](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/cpq-enable-config-converse.md)
 
-To use Config Converse, type a configuration request into the prompt box, and then click **Generate configuration**. Use natural language. For example, you might enter a request like the following:
-
-`I need to config a workload type of AI/ML using unstructured data types. Data will be accessed moderately frequently, with a data size of 20 TB, a growth rate of 20%, and 99.99% uptime. Data should be retained for two years. Setup will be handled in house.`
-
-Config Converse searches for relevant fields based on the information in the prompt and updates the fields to generate a configuration that meets the requirements you provide. Depending on the configuration, a bill of materials \(BOM\) is also created.
-
-As the configuration is generated, a **Configuration AI** pane appears that shows the details of the new configuration. When the initial configuration is complete, the user is prompted to specify any changes to be made. These changes can also be specified using natural language. Users can also modify the configuration without using Config Converse.
+[Create a configuration with Config Converse](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/cpq-create-a-configuration-with-config-converse.md)
 

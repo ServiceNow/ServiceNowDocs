@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [import hardware asset management content library, export hardware normalization data, Manage Hardware Library module]
 breadcrumb: [Opt-in to the Hardware Asset Management Content Service, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Import and export content data

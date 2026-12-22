@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Setting up catalog structure, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Product catalog hierarchy visualization
@@ -22,10 +24,14 @@ To view the product catalog hierarchy in the CRM Workspace, in the List view nav
 
 The toggle legend identifies the product offering and specification icons displayed in the visualization. Similar to the selection of specification nodes, when you select any product offer node, the side panel displays the high-level details of the product offer. You can use the filter to select a node and display the hierarchy under the node rather than the whole tree.
 
+\[Omitted image "l2c-product-catalog-hierarchy-2.svg"\] Alt text: Infographic shows how catalogs, categories, product offerings, product characteristics, and characteristic options are configured in Sales Customer Relationship Management
+
+**Parent Topic:**[Setting up catalog structure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/plan-setup-catalog-structure.md)
+
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

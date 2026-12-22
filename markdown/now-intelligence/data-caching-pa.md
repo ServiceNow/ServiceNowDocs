@@ -7,8 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-keywords: [Prefetch, Prefetching]
+keywords: [Prefetch, Prefetching, data caching, dashboard performance]
 breadcrumb: [Reference, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Data caching in Platform Analytics

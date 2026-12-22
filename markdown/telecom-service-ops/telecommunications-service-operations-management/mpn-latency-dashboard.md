@@ -9,13 +9,15 @@ classification: telecommunications-service-operations-management
 topic_type: concept
 last_updated: "2026-07-14"
 reading_time_minutes: 2
-keywords: [Nokia MPN]
+keywords: [Nokia MPN, E2E latency, UE-to-switch latency]
 breadcrumb: [Fault Management: Events and alerts, Telecom Assurance, Explore, Telecommunications Service Operations Management]
 ---
 
 # MPN latency metrics
 
 Monitor UE-to-switch latency and related KPIs across MPN-connected devices, with combined and per-KPI trend views, an instance summary table, and a last-recorded-value panel.
+
+Use the MPN latency dashboard to monitor latency between the collector, the user equipment \(UE\), and the switch for each data network name \(DNN\). The dashboard shows the two latency KPIs that the MPN Pull Connector collects and the UE-to-switch KPI that TSOM calculates from them. All latency values are in milliseconds. For KPI definitions, see [MPN latency KPIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/nokia-mpn-latency-kpis.md).
 
 ## Average Latency for All KPIs
 
@@ -48,7 +50,7 @@ The **Additional Info** table lists latency data by instance, sorted by Instance
 |DNN|The data network name associated with the instance|
 |Product|The product associated with the instance|
 |Vendor|The vendor associated with the instance|
-|Last value of Latency|The most recently recorded latency value for the instance|
+|Last value of Latency|The most recently recorded latency value for the instance, in milliseconds|
 |KPI|The latency KPI the row's value belongs to|
 
 ## Instances with Latency \(Last Recorded Value\)
@@ -57,12 +59,14 @@ The **Instances with Latency \(Last Recorded Value\)** panel shows the most rece
 
 ## Understanding data gaps
 
-TSOM flags or logs a latency metric as stale when the latest published value for a CI is older than expected, rather than silently displaying it as current. If a switch-side record is missing for a DNN during a collection cycle, the `ue2sw` calculation is skipped for that cycle. This may appear as a gap in the dashboard panels before rather than a repeated or estimated value.
+If a DNN is missing a UE-side or switch-side value in a collection cycle, TSOM skips the `ue2sw` calculation for that cycle. The skipped cycle appears as a gap in the dashboard panels, not as a repeated or estimated value.
+
+If the calculated `ue2sw` value is negative, TSOM sets it to 0. Negative results can occur because of timing differences between samples or short-term network anomalies, so a value of 0 doesn't always mean zero latency.
+
+The `ue2sw` KPI appears only for switch CIs that have a DNN key-value pair. If a switch CI doesn't have this value, the dashboard shows no UE-to-switch latency for it.
 
 **Related topics**  
 
 
 [MPN latency KPIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/nokia-mpn-latency-kpis.md)
-
-[SD-WAN Alerts Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/sd-wan-alerts-dashboard.md)
 

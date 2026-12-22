@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Build flows, Flows, subflows, and actions, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Flow recommendations
@@ -44,26 +46,7 @@ Select the next component in your flow from a list of AI-generated recommendatio
 
 **Important:** Some AI products/features are currently unavailable for customers in the FedRAMP, NSC DOD IL5, or Australia IRAP-Protected data centers, self-hosted customers, or in other restricted environments. For more information, see the [KB0743854](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0743854) article in the Now Support Knowledge Base. Be sure to check for availability updates in future releases.
 
-**Important:** Some generative AI skills, agents, and agentic workflows are turned on by default. The default behavior works as follows:
-
--   **New customers**
-
-    When you install an AI product, designated generative AI skills, AI agents, or agentic workflows are turned on automatically.
-
--   **Existing customers who are upgrading \(starting with Zurich Patch 4\)**
-
-    There is no change to skills, agents, or agentic workflows that are currently enabled and customized.
-
-    An AI asset is turned on if:
-
-    -   The AI plugin is installed, but the asset was never turned on.
-    -   An admin has never adjusted roles for the skill.
-    An AI asset is not turned on if:
-
-    -   The asset was previously turned on, and then turned off again.
-    -   An admin has adjusted roles for the asset.
-
-For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+Beginning with the December 2026 release, AI assets \(including generative AI skills, AI agents, agentic workflows, and AI specialists\) are turned off by default.
 
 ## AI limitations
 

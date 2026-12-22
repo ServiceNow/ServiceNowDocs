@@ -1,6 +1,6 @@
 ---
-title: Configure third-party LLMs using Control Tower
-description: Use the Control Tower to configure third-party LLMs based on the data routing configuration for the APJC region.
+title: Configure third-party LLMs
+description: Use the Super Intelligence Control Tower to configure third-party LLMs based on the data routing configuration for the APJC region.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/configure-third-party-llms-using-ai-control-tower.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
-breadcrumb: [Configuring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Configuring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
-# Configure third-party LLMs using Control Tower
+# Configure third-party LLMs
 
-Use the Control Tower to configure third-party LLMs based on the data routing configuration for the APJC region.
+Use the Super Intelligence Control Tower to configure third-party LLMs based on the data routing configuration for the APJC region.
 
 ## Before you begin
 
@@ -23,7 +23,7 @@ Role required: AI steward \[sn\_ai\_governance\_ai\_steward\]
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Configurations** &gt; **Controls** &gt; **AI model providers**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower \(Legacy\)** &gt; **Configurations** &gt; **Controls** &gt; **AI model providers**.
 
 2.  Select **Edit**.
 

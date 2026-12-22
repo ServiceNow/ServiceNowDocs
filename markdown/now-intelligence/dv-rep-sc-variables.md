@@ -7,8 +7,12 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-keywords: [Create data visualizations on service catalog variables]
+keywords: [service catalog variables, catalog variable grouping, catalog variable filters, service catalog variables, variable columns, multilevel pivot tables]
 breadcrumb: [Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Service catalog variables in data visualizations
@@ -45,7 +49,7 @@ Role required: viz\_creator or higher, including itil. To see the data, you need
 
 3.  Select one of the following options.
 
-<table id="choicetable_p2g_2qf_v5"><tbody><tr><td id="d198319e167">
+<table id="choicetable_p2g_2qf_v5"><tbody><tr><td id="d202445e181">
 
 **Use the variable as a filter**
 
@@ -53,7 +57,7 @@ Role required: viz\_creator or higher, including itil. To see the data, you need
 
 Add or edit a data source and select **Add custom conditions**. If any custom conditions have already been defined, select **+ Add**. Then select **Variables** at the bottom of the field list.
 
-</td></tr><tr><td id="d198319e185">
+</td></tr><tr><td id="d202445e199">
 
 **Add the variable as a __group by__**
 
@@ -61,7 +65,7 @@ Add or edit a data source and select **Add custom conditions**. If any custom co
 
 Under **Group by**, select **+ Add**. Then select **Variables** at the bottom of the field list.
 
-</td></tr><tr><td id="d198319e206">
+</td></tr><tr><td id="d202445e220">
 
 **Add the variable as an alternative group by**
 
@@ -69,7 +73,7 @@ Under **Group by**, select **+ Add**. Then select **Variables** at the bottom of
 
 Under **Group by**, select **Add alternative group by**. Then select **Variables** at the bottom of the field list. A viewer can select one of these variables at runtime, as described in [Select a group-by value in a data visualization as a viewer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/select-group-runtime.md).
 
-</td></tr><tr><td id="d198319e231">
+</td></tr><tr><td id="d202445e245">
 
 **Add the variable as a column or row in a pivot table**
 

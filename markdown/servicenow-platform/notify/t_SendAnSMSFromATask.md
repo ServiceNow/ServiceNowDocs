@@ -30,7 +30,7 @@ Use **glide.enable.notify\_on\_task** property to enable Notify integration for 
 
 1.  Navigate to any task record such as an incident or a change request.
 
-2.  Click the **Send SMS** related link.
+2.  Select the **Send SMS** related link.
 
 3.  In the **From** choice list, select the phone number from which you want to send the SMS message.
 
@@ -42,24 +42,24 @@ Use **glide.enable.notify\_on\_task** property to enable Notify integration for 
 
 5.  To select ad-hoc participants, choose one of the following actions.
 
-<table id="choicetable_b2f_p4c_lq"><tbody><tr><td id="d88233e143">
+<table id="choicetable_b2f_p4c_lq"><tbody><tr><td id="d89393e143">
 
-**Click the reference lookup icon and select the relevant user**
+**Select the reference lookup icon and select the relevant user**
 
 </td><td>
 
-Click **Add to selected**.
+Select **Add to selected**.
 
-</td></tr><tr><td id="d88233e155">
+</td></tr><tr><td id="d89393e155">
 
 **Enter the participant's phone number**
 
 </td><td>
 
-Click **Add to selected**.
+Select **Add to selected**.
 
 </td></tr></tbody>
-</table>6.  After the participant list is finalized, type the message you want to send to the participants in the **Message** field and click **Send SMS**.
+</table>6.  After the participant list is finalized, type the message you want to send to the participants in the **Message** field and select **Send SMS**.
 
 
 ## Result

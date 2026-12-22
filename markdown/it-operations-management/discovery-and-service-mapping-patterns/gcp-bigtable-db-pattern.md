@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Google Cloud Platform \(GCP\) - Bigtable DB, Bigtable, GCP discovery, GCP patterns]
 breadcrumb: [GCP discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # GCP Bigtable pattern-based discovery
@@ -70,9 +72,9 @@ Discovery populates the data in the CMDB when running the Google Cloud Platform 
 |Type \[type\]|Database type identifier. Value is set to **bigtable**.|
 |Install Status \[install\_status\]|Install status of the table. Default value is Installed.|
 
-## CI relationships
+## CI relationships and references
 
-The Google Cloud Platform \(GCP\) - Bigtable DB pattern creates these relationships to support GCP Bigtable discovery.
+The Google Cloud Platform \(GCP\) - Bigtable DB pattern creates these relationships and references to support GCP Bigtable discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -83,7 +85,10 @@ The Google Cloud Platform \(GCP\) - Bigtable DB pattern creates these relationsh
 |Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Replicates to::Replicated by|Google Datacenter \[cmdb\_ci\_google\_datacenter\]|
 |Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|Hosted on::Hosts|Google Datacenter \[cmdb\_ci\_google\_datacenter\]|
 |Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|Cluster of::Cluster|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
-|Key Value \[cmdb\_key\_value\]|References|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
 
 ## GCP Tag discovery
 

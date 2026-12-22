@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Install HAM, Install HAM using Product Hub]
 breadcrumb: [Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Installing Hardware Asset Management
@@ -42,7 +44,7 @@ ServiceNow Store
 </td><td>
 
 -   You are installing HAM without using the guided Product Hub experience.
--   Your ServiceNow instance does not have ServiceNow Otto for Setup \(sn\_ia\) version 5.0.10 or later, or Setup Hub \(sn\_ia\_base\), version 3.0.4 or later installed.
+-   Your ServiceNow instance does not have Setup Agent \(sn\_ia\) version 5.0.10 or later, or Setup Hub \(sn\_ia\_base\), version 3.0.4 or later installed.
 
 </td></tr></tbody>
 </table>-   **[Hardware Asset Management on Product Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/product-hub-for-ham.md)**  

@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [partner relationship management, PRM, partner portal, deal registration, partner life cycle, partner relationship management, deal registration, AI agent, agentic AI]
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # Partner Relationship Management release notes
@@ -23,7 +23,7 @@ The ServiceNow® Partner Relationship Management application provides a unified 
 -   Provide partners with role-based access to case management, knowledge articles, and program visibility to reduce manual escalations and enable faster independent problem resolution.
 -   View partner engagement, performance, and participation through partner overview for enterprise roles.
 
-See [Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/partner-relationship-management.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -40,7 +40,7 @@ Streamline deal registration with a natural language AI agent that assists users
 
 ### What's new
 
--   **Deal Registration AI agent**
+-   **[Register a deal using conversationally using AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/register-deal-using-agentic-ai.md)Deal Registration AI agent**
 
     Accelerate deal registration with an AI agent that assists users with deal intake, validation, and record creation. This helps reduce manual effort by guiding users through the deal registration process and supporting more accurate deal submissions.
 

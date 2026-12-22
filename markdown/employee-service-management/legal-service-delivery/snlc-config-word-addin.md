@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Install Microsoft Word add-in for ServiceNow Contracts, Configure, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure the Microsoft Word add-in for ServiceNow Contracts
@@ -30,15 +32,15 @@ Role required: admin
 
 4.  Configure the add-in.
 
-<table id="choicetable_qfz_dkb_yyb"><thead><tr><th align="left" id="d337466e102">
+<table id="choicetable_qfz_dkb_yyb"><thead><tr><th align="left" id="d343962e104">
 
 System
 
-</th><th align="left" id="d337466e105">
+</th><th align="left" id="d343962e107">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d337466e111">
+</th></tr></thead><tbody><tr><td id="d343962e113">
 
 **macOS**
 
@@ -52,7 +54,7 @@ Steps
 6.  Navigate to the menu **Home**.
 
 
-</td></tr><tr><td id="d337466e164">
+</td></tr><tr><td id="d343962e166">
 
 **Windows**
 
@@ -66,7 +68,7 @@ Steps
 6.  Navigate to the **Home** menu.
 
 
-</td></tr><tr><td id="d337466e221">
+</td></tr><tr><td id="d343962e223">
 
 **Microsoft Word Online**
 

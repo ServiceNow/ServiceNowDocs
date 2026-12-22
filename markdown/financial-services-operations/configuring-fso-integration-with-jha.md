@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Jack Henry jXchange, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Jack Henry jXchange, Integrations, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Financial Services Operations Integration with Jack Henry jXchange
@@ -48,6 +50,4 @@ Role required: admin
 ## What to do next
 
 To view the action execution details, click **Your test has finished running. View the Action execution details.**
-
-**Parent Topic:**[Financial Services Operations Integration with Jack Henry jXchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integration-with-jha-integthub-landing-page.md)
 

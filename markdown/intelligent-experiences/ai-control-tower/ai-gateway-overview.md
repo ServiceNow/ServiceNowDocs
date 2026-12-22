@@ -1,6 +1,6 @@
 ---
 title: AI Gateway
-description: Explore the AI Gateway, its value and learn how to use and configure it for your MCP \(Model context protocol\) transactions.
+description: Explore the AI Gateway in Super Intelligence Control Tower, its value and learn how to use and configure it for your MCP \(Model context protocol\) transactions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-gateway-overview.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # AI Gateway
 
-Explore the AI Gateway, its value and learn how to use and configure it for your MCP \(Model context protocol\) transactions.
+Explore the AI Gateway in Super Intelligence Control Tower, its value and learn how to use and configure it for your MCP \(Model context protocol\) transactions.
 
 ## Model Context Protocol
 
@@ -75,5 +75,5 @@ If you're using any generative AI features, you already have access to AI Gatewa
 -   For information on the process flow of MCP servers, see [Process flow of MCP servers via AI Gateway](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/process-flow-of-mcp-servers-via-ai-gateway.md)
 -   For information on AI Gateway setup tab, see [MCP server record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/view-the-mcp-server-record.md)
 -   For information on AI Gateway in the configuration page, see [AI Gateway settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-gateway.md)
--   For information on the roles in Control Tower and their role with AI Gateway, see [Control Tower roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/roles-installed-with-ai-control-tower.md)
+-   For information on the roles in Control Tower and their role with AI Gateway, see [Roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/roles-installed-with-ai-control-tower.md)
 

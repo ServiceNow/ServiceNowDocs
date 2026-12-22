@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Working with the CAB Workbench, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # CAB meeting management using the CAB Workbench
@@ -108,7 +110,7 @@ You can view the details of a current change in the form view or in the calendar
 
  To customize the view, select the list context menu icon \[Omitted image "cab-workbench-list-context.png"\] Alt text: List contextual menu icon. and then select **View** &gt; **cab\_workbench**. On the Change Request form, open the context menu and navigate to **Configure** &gt; **Form Layout**. On the Configuring Change Request form, you can add fields and sections that you want to display in the form view.
 
- **Show calendar**: Select the show calendar icon \[Omitted image "show-calendar.png"\] Alt text: Show calendar icon. to display current change details on the calendar form. You can select the day or month for which to view meeting details. In the day view, select the settings icon \[Omitted image "settings-icon.png"\] Alt text: Settings icon. and then select the configuration icon \[Omitted image "cab-workbench-configuration-icon.png"\] Alt text: Configuration icon. to set relevant filter conditions. If you turn on any of the configuration filter conditions, the related change records are displayed. The change records appear in the time slot of the day that the current change implementation is planned for. In the configuration settings, you can view other potential conflicts. The conflicts can be other change requests that are scheduled for implementation by the same assignee, assignment group, or for the same configuration item.
+ **Show calendar**: Select the show calendar icon \[Omitted image "show-calendar.png"\] Alt text: Show calendar icon. to display current change details on the calendar form. You can select the day or month for which you want to view meeting details. In the day view, select the settings icon \[Omitted image "settings-icon.png"\] Alt text: Settings icon. and then select the configuration icon \[Omitted image "cab-workbench-configuration-icon.png"\] Alt text: Configuration icon. to set relevant filter conditions. If you turn on any of the configuration filter conditions, the related change records are displayed. The change records appear in the time slot of the day that the current change implementation is planned for. In the configuration settings, you can view other potential conflicts. The conflicts can be other change requests that are scheduled for implementation by the same assignee, assignment group, or for the same configuration item.
 
  The day and month view of the calendar displays the blackout schedule, the maintenance window, and the agenda item that is in progress. In the day view, the specific time slot of the planned blackout and maintenance window is highlighted. In the calendar view, the entire day is highlighted.
 

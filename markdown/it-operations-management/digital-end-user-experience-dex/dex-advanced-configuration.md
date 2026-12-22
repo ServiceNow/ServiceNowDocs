@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [dex advanced configuration, advanced configuration options, customize dex settings, fine-tune dex performance, optimize dex performance, dex performance tuning, organizational configuration requirements]
 breadcrumb: [Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DEX advanced configuration
@@ -21,7 +23,7 @@ Advanced configuration options for DEX cover agent proxy and connection settings
 Configure the Agent Client Collector \(ACC\) to use a proxy for all traffic by setting environment variables.
 -   **[Switch ACC from one instance to another](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/convert-agent-instance.md)**  
 Switch Agent Client Collector \(ACC\) to a different instance.
--   **[Configure MID-less Agent Client Collector using a single-line command]()**  
+-   **[Configure MID-less Agent Client Collector using a single-line command](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/configure-acc-midless.md)**  
 Use a single-line command to set up a MID-less Agent Client Collector. You can also use the single-line command to migrate agents configured with a MID Server to have a MID-less configuration.
 -   **[Convert MID-based ACC to MID-less](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/convert-midbased-acc.md)**  
 Convert MID-based Agent Client Collector \(ACC\) to MID-less ACC by adjusting the configuration in the acc.yml file so that ACC doesn't depend on a specific MID Server.

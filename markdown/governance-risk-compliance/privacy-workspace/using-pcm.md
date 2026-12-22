@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Privacy Case Management, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using Privacy Case Management
@@ -45,7 +47,7 @@ Export a privacy case as a PDF to easily share it with various stakeholders.
 -   **[Send an email from a privacy case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/send-email-from-a-privacy-case.md)**  
 Send emails from a privacy case to seamlessly communicate with various stakeholders and regulators and gather more information about the case. All the emails sent and received are stored in the Privacy Case Management application.
 -   **[Perform smart assessment on privacy action task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/perform-smart-assessment-on-privacy-action-task.md)**  
-Use the **Tasks** page on the Employee Center for a consolidated view of all your privacy tasks, including all assessments, enabling you to access and complete them efficiently.
+Use the **Tasks** page on the Employee Center for a consolidated view of all your privacy tasks, including all assessments.
 
 **Parent Topic:**[Privacy Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/privacy-case-management-overview.md)
 

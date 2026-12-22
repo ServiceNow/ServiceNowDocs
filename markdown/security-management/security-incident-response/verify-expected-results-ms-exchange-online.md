@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 10
+keywords: [Microsoft Exchange Online, integration verification, trigger conditions]
 breadcrumb: [Microsoft Exchange Online integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define email search criteria and request a search
@@ -192,15 +197,15 @@ For example, `Log in to your account` are exact key words in the string `log in 
 
 13. Choose one option to continue.
 
-<table id="choicetable_uyx_fxn_l2b"><thead><tr><th align="left" id="d336881e677">
+<table id="choicetable_uyx_fxn_l2b"><thead><tr><th align="left" id="d348185e687">
 
 Option
 
-</th><th align="left" id="d336881e680">
+</th><th align="left" id="d348185e690">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d336881e686">
+</th></tr></thead><tbody><tr><td id="d348185e696">
 
 **Update**
 
@@ -208,7 +213,7 @@ Description
 
 Update and save your changes to the record.
 
-</td></tr><tr><td id="d336881e695">
+</td></tr><tr><td id="d348185e705">
 
 **Search on Email Server\(s\)**
 
@@ -216,7 +221,7 @@ Update and save your changes to the record.
 
 Initiate a search on the servers with the criteria that you saved on the Email Search Criteria record.
 
-</td></tr><tr><td id="d336881e704">
+</td></tr><tr><td id="d348185e714">
 
 **Delete**
 
@@ -280,7 +285,7 @@ Delete this Email Search record from your ServiceNow AI Platform instance. This 
 
 **Parent Topic:**[Microsoft Exchange Online integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-exchange-online-lookups.md)
 
-**Previous topic:**[Configure the Microsoft Exchange Online integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/msx_configure.md)
+**Previous topic:**[Microsoft Cloud endpoints](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-endpoint-properties.md)
 
 **Next topic:**[Request delete approval for emails on Microsoft Exchange online service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-delete-email.md)
 

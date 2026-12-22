@@ -8,9 +8,11 @@ product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [AWS, Discovery, ITOM, Pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Amazon EC2 VPC Endpoint Service pattern-based discovery
@@ -154,14 +156,17 @@ Description \[short\_description\]
 Type of resource. The value is set to **AWS::Elastic Compute Cloud::VPC Endpoint Service**.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-The Amazon AWS - Elastic Compute Cloud VPC Endpoint Service - Extended Inventory \(LP\) pattern creates these relationships to support Amazon EC2 VPC Endpoint Service discovery.
+The Amazon AWS - Elastic Compute Cloud VPC Endpoint Service - Extended Inventory \(LP\) pattern creates these relationships and references to support Amazon EC2 VPC Endpoint Service discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud Gateway \[cmdb\_ci\_cloud\_gateway\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
-|AWS Elastic Compute Cloud - VPC Endpoint Service \[cmdb\_aws\_elastic\_cloud\_compute\_vpc\_endpoint\_service\]|References|Cloud Gateway \[cmdb\_ci\_cloud\_gateway\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|AWS Elastic Compute Cloud - VPC Endpoint Service \[cmdb\_aws\_elastic\_cloud\_compute\_vpc\_endpoint\_service\]|Configuration Item \[configuration\_item\]|Cloud Gateway \[cmdb\_ci\_cloud\_gateway\]|
 
 ## AWS tag discovery
 

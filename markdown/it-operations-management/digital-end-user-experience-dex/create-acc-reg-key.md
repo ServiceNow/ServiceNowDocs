@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [acc registration key, agent registration key, agent client collector \(acc\), authenticate agents, create registration key, register agents]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an ACC registration key
@@ -19,7 +21,9 @@ Set up an Agent Client Collector \(ACC\) by creating an agent registration key t
 
 ## Before you begin
 
-Role required: sn\_dex.admin
+Install the plugins necessary for deploying MID-less Agent Client Collector.
+
+Role required: agent\_client\_collector\_admin
 
 ## About this task
 
@@ -35,12 +39,17 @@ Role required: sn\_dex.admin
 
 4.  To receive notifications when a registration key is soon to expire, select a group with a valid email address in the **Ownership Group** field.
 
-    When keys are deleted by the **Cleanup Agent Registration Keys** scheduled job, the indicated group receives an email notification.
+    When keys are deleted via the Cleanup Agent Registration Keys scheduled job, the indicated group receives an email notification.
 
 5.  Select **Submit**.
 
 
-## What to do next
+**Related topics**  
 
-To install the agent on a device, see [Install ACC for DEX on Windows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/install-acc-for-dex-windows.md) or [Install ACC for DEX on macOS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/install-acc-for-dex-macos.md).
+
+[Test connectivity to the ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/test-connectivity-to-instance.md)
+
+[Install ACC for DEX on macOS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/install-acc-for-dex-macos.md)
+
+[Install ACC for DEX on Windows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/install-acc-for-dex-windows.md)
 

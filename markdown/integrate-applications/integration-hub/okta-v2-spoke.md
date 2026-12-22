@@ -11,6 +11,8 @@ last_updated: "2026-07-02"
 reading_time_minutes: 13
 keywords: [AI Agents, Agentic AI]
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Okta Spoke
@@ -27,7 +29,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Okta spoke v4.8.3 is the latest version. For version history of the spoke, see [Okta Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-okta.html).
+Okta spoke v4.9.0 is the latest version. For version history of the spoke, see [Okta Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-okta.html).
 
 ## Spoke dependencies
 

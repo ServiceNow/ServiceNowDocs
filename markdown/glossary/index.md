@@ -48,7 +48,7 @@ doc_type: toc
     - [AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
     - [AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
     - [AI compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
-    - [AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
+    - [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
     - [AI governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
     - [AI steward](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
     - [alert](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
@@ -555,7 +555,7 @@ doc_type: toc
     - [purchase order](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
     - [purchase requisition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
   - [Q](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
-    - [Q&A genius result](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
+    - [Q&A Genius Results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
     - [qualifier](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
     - [Qualitative target](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.
     - [Quantitative target](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/glossary/now-platform-glossary.md) -- Learn about the terms and concepts related to the ServiceNow AI Platform.

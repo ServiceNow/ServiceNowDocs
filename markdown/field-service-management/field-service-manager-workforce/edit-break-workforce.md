@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [edit break, delete break, embedded break, Manager Workforce]
 breadcrumb: [Using the team calendar, Managing agents and tasks from Workforce, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Edit or delete a break
@@ -31,15 +33,15 @@ Role required: wm\_manager.
 
 4.  Select the **Edit** \[Omitted image "edit-schedule.png"\] Alt text: edit icon, then choose an option.
 
-<table><thead><tr><th align="left" id="d46847e108">
+<table><thead><tr><th align="left" id="d47595e110">
 
 Option
 
-</th><th align="left" id="d46847e111">
+</th><th align="left" id="d47595e113">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d46847e117">
+</th></tr></thead><tbody><tr><td id="d47595e119">
 
 **__Delete__**
 
@@ -49,7 +51,7 @@ Remove the break.1.  Select the **Delete break** \[Omitted image "delete-break.p
 2.  Select **Save**.
 
 
-</td></tr><tr><td id="d46847e147">
+</td></tr><tr><td id="d47595e149">
 
 **__Edit__**
 

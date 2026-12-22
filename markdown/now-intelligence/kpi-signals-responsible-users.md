@@ -7,7 +7,12 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [KPI signals, responsible users, responsibility, email notifications, KPI signals responsibility, responsible user]
 breadcrumb: [Configure, KPI Signals, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure responsibility for KPI Signals

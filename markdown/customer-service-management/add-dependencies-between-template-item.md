@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/add-dependencies-between-template-item.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-11-23"
+reading_time_minutes: 3
 breadcrumb: [Task Dependencies for Task Plan Templates, Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add dependencies between template items
@@ -16,7 +18,7 @@ Add dependencies between template items in a task plan template to control the s
 
 ## Before you begin
 
-Roles required: sn\_task\_plan.viewer, sn\_task\_plan.navigation\_menu, sn\_task\_plan.admin
+Roles required: sn\_task\_plan.writer, sn\_task\_plan.navigation\_menu, or sn\_task\_plan.admin
 
 Plugin IDs: com.sn\_task\_plan\_templates, com.snc.task\_dependency, and com.snc.customerservice.demo.
 
@@ -96,7 +98,15 @@ Minimum Lag Time
 
 </td><td>
 
-Enter the minimum time before the successor task is available, using the days, hours, minutes, and seconds fields.
+Enter the minimum time before the successor task is available, using the days, hours, minutes, and seconds fields.**Note:** For a Start after start dependency, enter a minimum lag time greater than 0, or select **Use maximum lag time** and enter a maximum lag time. A Start after start dependency without a lag time works the same as Start together, so the system doesn't save it and displays the message `Please enter either minimum or maximum lag time value`.
+
+</td></tr><tr><td>
+
+Use maximum lag time
+
+</td><td>
+
+Select the check box to display the **Maximum lag time** field.
 
 </td></tr><tr><td>
 
@@ -120,7 +130,7 @@ Edit the fields of an existing dependency or remove it from the dependency map i
 
 ### Before you begin
 
-Role required: sn\_task\_plan.writer.
+Role required: sn\_task\_plan.writer, sn\_task\_plan.navigation\_menu, or sn\_task\_plan.admin
 
 ### Procedure
 

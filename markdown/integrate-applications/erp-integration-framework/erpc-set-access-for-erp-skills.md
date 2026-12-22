@@ -11,6 +11,8 @@ last_updated: "2026-11-03"
 reading_time_minutes: 1
 keywords: [erp, zero, copy, connector, ai, otto, skill, access, acl, role, erp\_ai\_user]
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Set access controls for ERP skills
@@ -29,7 +31,9 @@ The sn\_erp\_integration.erp\_ai\_user role is required to use generative AI and
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Otto admin** &gt; **Skills** and select **Other**.
+1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Skills** &gt; **Data and Analytics** &gt; **Analytics**.
+
+    The ERP data discovery and ERP data query skills appear in the list.
 
 2.  For the skill that you want to update, select the options icon next to the **Last modified** column and select **Edit access**.
 

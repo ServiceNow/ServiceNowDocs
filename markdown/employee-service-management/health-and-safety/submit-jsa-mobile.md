@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Mobile experience for Health and Safety, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a JSA through the Now Mobile app
@@ -26,15 +28,15 @@ Role required: sn\_hs\_rm.jsa\_reporter
 
 2.  Create a JSA.
 
-<table id="choicetable_znq_p3r_dcc"><thead><tr><th align="left" id="d377071e64">
+<table id="choicetable_znq_p3r_dcc"><thead><tr><th align="left" id="d384201e66">
 
 Option
 
-</th><th align="left" id="d377071e67">
+</th><th align="left" id="d384201e69">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d377071e73">
+</th></tr></thead><tbody><tr><td id="d384201e75">
 
 **From Home tab**
 
@@ -44,7 +46,7 @@ Steps
 2.  In the **Quick links** section on the page, tap **Create a job safety analysis**.
 
 
-</td></tr><tr><td id="d377071e100">
+</td></tr><tr><td id="d384201e102">
 
 **From Support tab**
 
@@ -54,7 +56,7 @@ Steps
 2.  In the **Browse from all topics** section on the page, tap **Health and Safety** and then tap **Job safety analysis**.
 
 
-</td></tr><tr><td id="d377071e130">
+</td></tr><tr><td id="d384201e132">
 
 **From a previously submitted JSA**
 

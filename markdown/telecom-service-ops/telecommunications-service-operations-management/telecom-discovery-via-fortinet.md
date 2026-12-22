@@ -7,7 +7,7 @@ release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Indirect Discovery with SGCs, Telecom Discovery, Telecom Visibility, Explore, Telecommunications Service Operations Management]
 ---
@@ -23,7 +23,7 @@ The Fortinet Service Graph Connector provides a telecom-aware integration that i
 -   Simplified guided setup: Reduces time-to-value with a built-in guided setup that walks you through connection configuration, data source management, and import scheduling.
 -   Flexible discovery options: Supports custom filters by device IP address, device name, device model, or organization/ADOM. Choose how and when to run discovery.
 
-**Note:** For a general overview of Service Graph Connector technology, see .
+**Note:** For a general overview of Service Graph Connector technology, see [Getting started with Service Graph Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/cmdb-sgc-intro.md).
 
 ## Devices with high port counts
 
@@ -45,12 +45,12 @@ The following diagram illustrates the architecture of the Fortinet Service Graph
 
 ## CMDB Integrations Dashboard
 
-The Integration Commons for CMDB application provides a dashboard with a central view of the status, processing results, and processing errors of all installed Service Graph Connectors. The dashboard displays metrics for all integration runs. You can filter the view to a specific integration, time duration, or integration run. For more details about monitoring integrations in the CMDB Integrations Dashboard, see .
+The Integration Commons for CMDB application provides a dashboard with a central view of the status, processing results, and processing errors of all installed Service Graph Connectors. The dashboard displays metrics for all integration runs. You can filter the view to a specific integration, time duration, or integration run. For more details about monitoring integrations in the CMDB Integrations Dashboard, see [Integration Commons for CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/integration-commons-for-cmdb.md).
 
 **Related topics**  
 
 
 [Configure a Fortinet SD-WAN Service Graph Connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/configure-fortinet-service-graph-connector.md)
 
-[Run and verify an import schedule for Fortinet SGC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/run-and-verify-import-for-fortinet-sd-wan.md)
+[Run Fortinet SD-WAN import](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/run-and-verify-import-for-fortinet-sd-wan.md)
 

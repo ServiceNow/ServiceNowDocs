@@ -8,9 +8,11 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: task
 last_updated: "2026-10-19"
-reading_time_minutes: 2
+reading_time_minutes: 1
 keywords: [exclude software, configuration items, CIs, Exclude from SAM, hardware, license compliance]
 breadcrumb: [License exclusions, Configuring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exclude software assets on CIs
@@ -33,7 +35,7 @@ To handle these cases, specify CIs to exclude in the Software Asset Management a
 
     For example, Exclude from SAM \[u\_exclude\_from\_sam\].
 
-2.  Set the value of the **Exclude from SAM** column to true for devices for which you don't need to manage installed software in the application.
+2.  Set **Exclude from SAM** to **true** for devices that don't need software management in SAM.
 
     **Note:** The default value of the **Exclude from SAM** column is **false**. By default, the system manages installed software on all devices.
 
@@ -41,21 +43,7 @@ To handle these cases, specify CIs to exclude in the Software Asset Management a
 
 4.  Enter the column name, `u_exclude_from_sam`, in the field next to the property **Enter the name of the true/false field added to cmdb\_ci\_hardware table to exclude software installed on selected devices from Software Asset Management**.
 
-    After the scheduled job **SAM — Adjust Installs for excluded CIs** runs, the system excludes software installed on devices with the **Exclude from SAM** column set to **true**.
-
-5.  Set the value of the **Exclude from SAM** column for the device to **false**.
-
-    After the scheduled job **SAM — Adjust Installs for excluded CIs** runs, the system starts managing software installs on these devices.
-
-6.  Complete the following steps to start managing software installs on all previously excluded devices.
-
-    1.  Navigate to **Software Asset** &gt; **Administration** &gt; **Properties**.
-
-    2.  Delete the column name \[u\_exclude\_from\_sam\] from the **Enter the name of the true/false field added to cmdb\_ci\_hardware table to exclude software installed on selected devices from Software Asset Management** property.
-
-    3.  Select **Save**.
-
-        After the scheduled job **SAM — Adjust Installs for excluded CIs** runs, the system starts managing the software installed on all previously excluded devices.
+    After the scheduled job **SAM — Adjust Installs for excluded CIs** runs, the system excludes software installed on devices with the **Exclude from SAM** column set to **true**. To include the CIs again, refer [Include excluded software assets on CIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/include-excluded-software-assets-cis.md).
 
 
 **Parent Topic:**[License exclusions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/software-asset-management-license-exclusions.md)

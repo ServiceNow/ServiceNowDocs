@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Properties installed with Workplace Space Management
@@ -44,13 +46,15 @@ This property enables you to specify the default measuring unit of an area.-   T
 **Related topics**  
 
 
-[Allocation - types, setting, and impact]()
+[Allocation types and their impact]()
 
 [Components installed with Workplace Space Management]()
+
+[User roles for Space Planning in Workplace Space Management Workplace Space Management]()
 
 [View by Configuration form]()
 
 [KPI Configuration form]()
 
-[]()
+[Default KPIs installed with Workplace Space Management]()
 

@@ -10,6 +10,20 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 28
 breadcrumb: [Integrating with Salesforce Marketing Cloud, Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate Salesforce Marketing Cloud using basic authentication
@@ -1063,15 +1077,15 @@ If you’re using Software Asset Workspace, the option to create the Salesforce 
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d377345e3357">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d386579e3371">
 
 Interface
 
-</th><th align="left" id="d377345e3360">
+</th><th align="left" id="d386579e3374">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d377345e3366">
+</th></tr></thead><tbody><tr><td id="d386579e3380">
 
 **Core UI**
 
@@ -1082,7 +1096,7 @@ Action
 3.  Select **Salesforce Marketing Cloud Integration Profile**.
 
 
-</td></tr><tr><td id="d377345e3408">
+</td></tr><tr><td id="d386579e3422">
 
 **Software Asset Workspace**
 

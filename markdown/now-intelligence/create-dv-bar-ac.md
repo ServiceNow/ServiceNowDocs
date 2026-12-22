@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-11-16"
 reading_time_minutes: 13
-keywords: [Create horizontal bar report, Create horizontal bar visualization, Create vertical bar report, Create vertical bar visualization]
+keywords: [horizontal bar report creation, horizontal bar visualization creation, vertical bar report creation, vertical bar visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a horizontal or vertical bar data visualization

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage regulatory tasks, Regulatory Change Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create or add an issue related to a regulatory task
@@ -30,15 +32,15 @@ Role required: sn\_grc\_reg\_change.manager, sn\_grc\_reg\_change.user
 
     You can add an existing issue to a regulatory task or create an issue that you can relate to a regulatory task.
 
-<table id="choicetable_am1_gr2_bwb"><thead><tr><th align="left" id="d122880e97">
+<table id="choicetable_am1_gr2_bwb"><thead><tr><th align="left" id="d124307e99">
 
 Step
 
-</th><th align="left" id="d122880e100">
+</th><th align="left" id="d124307e102">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d122880e106">
+</th></tr></thead><tbody><tr><td id="d124307e108">
 
 **Select __Add__.**
 
@@ -46,7 +48,7 @@ Description
 
 Relate a regulatory task to an existing issue.
 
-</td></tr><tr><td id="d122880e121">
+</td></tr><tr><td id="d124307e123">
 
 **Select __New__.**
 

@@ -1,13 +1,13 @@
 ---
 title: AI Desktop Actions release notes
-description: The ServiceNow AI Desktop Actions application enables you to automate repetitive tasks on your desktop and web. These desktop actions are executed by AI agents created in AI Agent Studio.Adaptive desktop actions now automatically record your steps and convert them into reusable action blocks, powered by Claude Sonnet 4.6. AI-powered search instantly suggests matching actions for similar tasks, eliminating repetitive work and accelerating automation.Adaptive path AI Desktop Actions now gather stored credentials and dynamic parameters automatically, attach and track files during a task, and start faster with fewer stray browser tabs.
+description: The ServiceNow AI Desktop Actions application enables you to automate repetitive tasks on your desktop and web. These desktop actions are executed by AI agents created in AI Agent Studio.This release adds reusable skills for adaptive desktop actions for web, controlled by a new system property. Many AI assets are also turned off by default.Adaptive desktop actions now automatically record your steps and convert them into reusable action blocks, powered by Claude Sonnet 4.6. AI-powered search instantly suggests matching actions for similar tasks, eliminating repetitive work and accelerating automation.Adaptive path AI Desktop Actions now gather stored credentials and dynamic parameters automatically, attach and track files during a task, and start faster with fewer stray browser tabs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/agentic-desktop-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 4
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 5
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # AI Desktop Actions release notes
@@ -46,12 +46,36 @@ See  for more information.
     -   No extended monitors are connected.
     To use adaptive desktop actions, Web Automation Chrome browser extension is required for web and AI Desktop Actions for macOS is required for desktop and web.
 
-    You must first install the supported ServiceNow Otto version of ServiceNow to be able to use the ServiceNow Otto AI agents. For more information, see [Install ServiceNow Otto AI Agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-ai-agents-plugins.md).
+    You must first install the supported ServiceNow Otto version of ServiceNow to be able to use the ServiceNow Otto AI agents. For more information, see .
 
     You must enable Next Experience UI Framework before you can use the ServiceNow Otto panel.
 
 
 **Parent Topic:**[AI Experiences release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/intelligent-experiences-rn-landing.md)
+
+## Brazil patch 4
+
+This release adds reusable skills for adaptive desktop actions for web, controlled by a new system property. Many AI assets are also turned off by default.
+
+### What's new
+
+-   **New system property added**
+
+    The sn\_naa.adaptive\_learning.enabled system property controls recording and replay of reusable skills for adaptive desktop actions. The default value is `false`. With the property set to `false`, steps aren't recorded or replayed.
+
+
+### What's changed
+
+-   **AI assets default OFF**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, and agentic workflows\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the AI Admin Hub. To turn on AI agents and agentic workflows, use .
+
+-   **Reuse recorded steps in adaptive desktop actions for web**
+
+    Adaptive desktop actions for web can now learn from their own successful runs and replay what they learned. Set the system property sn\_naa.adaptive\_learning.enabled to `true` to turn on this feature.
+
+    -   When a run succeeds, the steps are recorded as reusable skills for that website.
+    -   When a goal targets a website that has recorded skills, the steps the goal needs are replayed directly.
 
 ## Brazil Patch 1
 
@@ -70,7 +94,7 @@ Adaptive desktop actions now automatically record your steps and convert them in
 
 ### What's changed
 
--   **[Claude Sonnet 4.6 supported](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md)**
+-   **Claude Sonnet 4.6 supported**
     -   Adaptive desktop actions now support version 4.6 of Claude Sonnet. It is now the default model for adaptive desktop actions.
     -   Use function keys \(F1–F12\) and combo keys \(cmd+a, alt+F4, ctrl+c\) in desktop automation without manual intervention.
 

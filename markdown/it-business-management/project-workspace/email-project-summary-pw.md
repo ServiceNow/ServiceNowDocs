@@ -8,8 +8,10 @@ product: Project Workspace
 classification: project-workspace
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Schedule the project insights email
@@ -36,7 +38,7 @@ When a project is created in the work in progress state, the project insight gen
 
 2.  From the planning page, select the more actions icon \(\[Omitted image "more-options-icon.png"\] Alt text: More actions icon.\) and then select **Configure project insights**.
 
-    From Project insights generation skill card, select **Edit** to modify the email conditions. From project insights configuration screen, select **Switch scope** and then select **Edit conditions**. Administrators can control insight generation through admin‑level configuration. For more information on configurations, see [Configure AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/configuring-na-spm.md). From Email condition modal, admins can define which projects should generate insights and trigger email notifications, providing flexibility over when and for which projects insights are sent. For more information on project insights configuration, see [Project Insights Auto-Emails: Configuration and Customization Guide](https://www.servicenow.com/community/spm-articles/project-insights-auto-emails-configuration-and-customization/ta-p/3567549).
+    Administrators set the email condition in AI Admin Hub. Select **AI Skills**, select **SPM**, select **Project insights generation**, and then select **Edit Configuration**. On the Choose input page, select **Switch scope** and then select **Edit conditions**. Administrators can control insight generation through admin‑level configuration. For more information on configurations, see [Configure AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/configuring-na-spm.md). From Email condition modal, admins can define which projects should generate insights and trigger email notifications, providing flexibility over when and for which projects insights are sent. Scheduled emails are sent only for projects that meet the condition. Send preview works for any project, whether or not it meets the condition. For more information on project insights configuration, see [Project Insights Auto-Emails: Configuration and Customization Guide](https://www.servicenow.com/community/spm-articles/project-insights-auto-emails-configuration-and-customization/ta-p/3567549).
 
 3.  From the Configure project insights modal, in Choose topics step, select **Next**.
 
@@ -53,12 +55,15 @@ When a project is created in the work in progress state, the project insight gen
 7.  Select **Users** from the list.
 
     -   The project manager is automatically set as the default email recipient for the project.
+    -   The project manager's user record must have an email address. Without one, you can't send a preview or schedule the email.
     -   You can select one or multiple users. Only users with sn\_ppm\_read role or have read or view access to project information appear for selection in the users list.
     -   When an email is sent to recipients, the project manager is placed in the To list, while all other recipients are included in the Cc list.
     -   For confidential projects, recipients are required to be included in the list of users authorized to view the project.
 8.  Select **Send preview** to generate and send a preview of the insights email instantly.
 
     When you select Send preview, you receive a project insights instantly and also receive insights based on the selected cadence. The email would go to the recipients selected along with the Project Manager.
+
+    The preview is sent only if the project manager has an email address. If the address is missing, the preview isn't sent and an error message appears. Ask your administrator to add an email address to the project manager's user record.
 
 9.  Select **Schedule** to schedule insights email for the project.
 

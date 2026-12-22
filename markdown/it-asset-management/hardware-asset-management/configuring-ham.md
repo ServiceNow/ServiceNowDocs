@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring Hardware Asset Management
@@ -19,6 +21,8 @@ Configure Hardware Asset Management to have centralized asset data for accurate 
 ## Configuration overview
 
 Here's an overview of the process for configuring Hardware Asset Management.
+
+**Note:** To know more about HAM tables, workflows, and better together solutions, see [Hardware Asset Management architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/ham-architecture.md).
 
 <table id="table_wqh_n4l_2yb"><thead><tr><th>
 
@@ -141,7 +145,9 @@ Use Hardware Asset Management to manage your hardware and consumable assets and 
 [Using Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/using-ham-classic.md)
 
 </td></tr></tbody>
-</table>-   **[Installing Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/installing-ham-app.md)**  
+</table>-   **[Hardware Asset Management architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/ham-architecture.md)**  
+View how Hardware Asset Management \(HAM\) components, tables, workflows, and integrations work together.
+-   **[Installing Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/installing-ham-app.md)**  
 The Hardware Asset Management \(HAM\) application can be installed from the Product Hub or the ServiceNow Store.
 -   **[Configuration Console for Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/config-console-ham.md)**  
 The Configuration Console gives administrators a centralized, module-by-module setup experience to configure Hardware Asset Management features after installation.

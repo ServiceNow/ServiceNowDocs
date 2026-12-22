@@ -53,7 +53,7 @@ export default class AppLayout extends AIUXAppLayoutElement {
 
 ## Configuring navigation
 
-`NavLayout`'s sidebar items are set through `navLayoutContext`, typically from the layout's own loader:
+The `NavLayout` sidebar items are set through `navLayoutContext`, typically from the layout loader:
 
 ```
 import {NavLayout, navLayoutContext} from '@servicenow/aiux-components-nav';
@@ -88,7 +88,7 @@ appendL1Nav({icon: 'shield', title: 'Risk', action: {type: 'navigate', path: '/r
 removeL1Nav('/risk');
 ```
 
-These write directly to `navLayoutContext`, so the sidebar re-renders automatically. `appendL1Nav` and `removeL1Nav` carry no `window` guard, so you can call them from `application.js`'s `setup(ctx)` hook and from the layout's loader.
+These write directly to `navLayoutContext`, so the sidebar re-renders automatically. `appendL1Nav` and `removeL1Nav` carry no `window` guard, so you can call them from `application.js`'s `setup(ctx)` hook and from the layout loader.
 
 `prependL1Nav` is also available, and all 3 helpers accept a single item \(or path\) or an array. The older names, `addNavItem` and `removeNavItem`, still work but log a deprecation warning.
 
@@ -108,7 +108,7 @@ A fourth hook, `notFound()`, runs when no route matches. For its full contract, 
 
 ## Toolbar actions
 
-A page contributes buttons to the sticky toolbar by calling `setPageActions(host, actions)` from `@servicenow/aiux-components-nav`, typically from `firstUpdated()`. The toolbar shows up to three actions directly; the rest collapse into a "More actions" menu, sooner on narrow screens. Actions clear automatically when the user navigates away.
+A page contributes buttons to the sticky toolbar by calling `setPageActions(host, actions)` from `@servicenow/aiux-components-nav`, typically from `firstUpdated()`. The toolbar shows up to 3 actions directly; the rest collapse into a "More actions" menu, sooner on narrow screens. Actions clear automatically when the user navigates away.
 
 ## Reading layout data in a page
 
@@ -150,9 +150,9 @@ export default {
 };
 ```
 
-Only `aiContext` and `client_tools` are overridable this way; `styles` is not. Extend `NavLayout` and spread `NavLayout.styles` for additional styles. If you subclass `NavLayout` and declare your own `static aiContext` or `static client_tools`, your subclass's own declaration wins over the `application.js` override for that property.
+Only `aiContext` and `client_tools` are overridable this way; `styles` isn't. Extend `NavLayout` and spread `NavLayout.styles` for additional styles. If you subclass `NavLayout` and declare your own `static aiContext` or `static client_tools`, your subclass's own declaration wins over the `application.js` override for that property.
 
-**Warning:** Layout overrides \(`layoutOverrides` in `application.js`\) are loaded from your app's lifecycle bundle. The bundle exists only after the app has been built. If the bundle is missing or fails to load, the page still renders, but your layout overrides are not applied. No error or warning is shown. If an override has no effect after a build, confirm that your app has an `application.js` and that the bundle request succeeds in your browser's network tools.
+**Warning:** Layout overrides \(`layoutOverrides` in `application.js`\) are loaded from your app lifecycle bundle. The bundle exists only after the app has been built. If the bundle is missing or fails to load, the page still renders, but your layout overrides are not applied. No error or warning is shown. If an override has no effect after a build, confirm that your app has an `application.js` and that the bundle request succeeds in your browser's network tools.
 
 ## Composing widgets inside a page with the region DSL
 
@@ -209,9 +209,9 @@ The build enforces this, and there is no opt-out. The build fails on any file ou
 -   A string value can't contain a `}` character.
 -   Widget imports go in the region file, with paths relative to it.
 -   No `<scope:tag>` elements; that prefix is only for admin-saved layouts.
--   Every hyphenated tag must be a widget: one of the app's own widgets \(`widgets/<name>/index.js`\) or a published widget imported from `@servicenow/glide-widgets/<scope>/<tag>`. A plain component fails the build.
+-   Every hyphenated tag must be a widget: one of the app's widgets \(`widgets/<name>/index.js`\) or a published widget imported from `@servicenow/glide-widgets/<scope>/<tag>`. A plain component fails the build.
 
-The region's name comes from its file path, relative to `regions/`, extension stripped, `/` replaced with `-`: `regions/home/body.js` registers as `home-body`. That name is what the visual editor writes into `sys_aix_page_region.region`, and what the runtime looks up overrides by. There is no decorator for it, and writing it by hand \(the curried `region('my-name')'…'` form\) is also a build error. Folder and file segments must match `^[A-Za-z_][A-Za-z0-9._-]*$`. The derived name can't be `default`, `none`, `auto`, `and`, `or`, or `not`.
+The region name comes from its file path, relative to `regions/`, extension stripped, `/` replaced with `-`: `regions/home/body.js` registers as `home-body`. That name is what the visual editor writes into `sys_aix_page_region.region`, and what the runtime looks up overrides by. There is no decorator for it, and writing it by hand \(the curried `region('my-name')'…'` form\) is also a build error. Folder and file segments must match `^[A-Za-z_][A-Za-z0-9._-]*$`. The derived name can't be `default`, `none`, `auto`, `and`, `or`, or `not`.
 
 ## Rows, columns, and the nesting cap
 
@@ -231,7 +231,7 @@ Several top-level rows are fine. Multiple widgets in 1 `column` already stack ve
 
 **Note:** A widget receives only its own declared properties. Every value is a whole `${}` hole of a serializable kind. Nothing reaches the element as raw source text.
 
-That's why there's no `class`, `style`, `@event` or arbitrary-attribute support. A widget's entire vocabulary is `.prop=${…}`, `?bool=${…}`, and the editor metadata `aiux-pinned` / `aiux-order` / `aiux-config-id`. `name="hello"` without the dot is invalid; write `.name=${'hello'}` even for a plain string. A widget is always a leaf: it cannot contain children, another widget, or text. If part of the page needs slotted composition, write it in plain Lit `html` in the page.
+That's why there's no `class`, `style`, `@event` or arbitrary-attribute support. The entire vocabulary of a widget is `.prop=${…}`, `?bool=${…}`, and the editor metadata `aiux-pinned` / `aiux-order` / `aiux-config-id`. `name="hello"` without the dot is invalid; write `.name=${'hello'}` even for a plain string. A widget is always a leaf: it cannot contain children, another widget, or text. If part of the page needs slotted composition, write it in plain Lit `html` in the page.
 
 |Tag|Attribute|Values|Notes|
 |---|---------|------|-----|
@@ -253,9 +253,9 @@ Values must arrive through `${}` for escaping reasons, not expressiveness. A `Da
 
 ## Spacing is one value, and it isn't admin-editable
 
-A region has 1 spacing value: the gutter `gap-layout` puts between every row's columns, every column's children, and the region's own top-level rows. There is no padding and no per-instance override, so the space between any two adjacent widgets is the same however deeply they nest.
+A region has 1 spacing value: the gutter `gap-layout` puts between every row's columns, every column's children, and the region's own top-level rows. There is no padding and no per-instance override, so the space between any 2 adjacent widgets is the same however deeply they nest.
 
-`gap` and `padding` are deprecated. Both are still parsed and still consumed by the region, so they never reach the rendered element. They're ignored on any tag and with any value, and warned one time per attribute/tag pair. Build-time warnings are source-located per region file; runtime warnings fire once per page load per distinct notice. Remove them. `margin` was considered and deliberately left out. A child owning its own outer spacing, alongside a container that already owns spacing between children, produces uneven or doubled gaps.
+`gap` and `padding` are deprecated. Both are still parsed and still consumed by the region, so they never reach the rendered element. They're ignored on any tag and with any value, and warned 1 time per attribute/tag pair. Build-time warnings are source-located per region file; runtime warnings fire once per page load per distinct notice. Remove them. `margin` was considered and deliberately left out. A child owning its own outer spacing, alongside a container that already owns spacing between children, produces uneven or doubled gaps.
 
 To retune the gutter, set the `--layout-gap` custom property at `:root`, or set `--spacing-layout` on an ancestor to scope 1 subtree. A `--layout-gap` set on a descendant of `:root` isn't read, because the `var()` in the token's definition is substituted where it's declared.
 
@@ -265,7 +265,7 @@ To retune the gutter, set the `--layout-gap` custom property at `:root`, or set 
 
 Every rendered region is enclosed in exactly 1 wrapper element: `<div data-aiux-region="{name}" class="flex flex-col gap-layout overflow-hidden">`. The wrapper is part of the rendered-output contract, so query `data-aiux-region` as a literal.
 
-The wrapper is a real layout box that stacks the region's top-level rows as a flex column on `gap-layout`. This is the same theme-able gutter a `row` puts between its columns and a `column` puts between its children. 2 top-level rows sit exactly one gutter apart, the same distance as 2 widgets in a column. It carries `overflow-hidden` because it is the region's outermost box, the one the page's layout places. The layout consequence for the page: a region is 1 item of the page's own grid or flex parent, rather than each of its rows being 1.
+The wrapper is a real layout box that stacks the region's top-level rows as a flex column on `gap-layout`. This is the same theme-able gutter a `row` puts between its columns and a `column` puts between its children. 2 top-level rows sit exactly 1 gutter apart, the same distance as 2 widgets in a column. It carries `overflow-hidden` because it is the region's outermost box, the one the page's layout places. The layout consequence for the page: a region is 1 item of the page's own grid or flex parent, rather than each of its rows being 1.
 
 The following consequences matter when you query or test a region.
 
@@ -299,6 +299,8 @@ A region rendered by 1 of the page's child widgets is also refused rather than r
 Every page request renders as a nested tree of Lit components: the page component wrapped inside its layout. Both the layout's and the page's loaders run in parallel on the server.
 
 If your app defines no custom layout, Lux falls back to the layout named by `applicationLayout` in `application.js` \(`aiux-nav-layout` or `aiux-layout`; default `aiux-layout`\).
+
+**Parent Topic:**[Build with Lux](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/build-with-lux.md)
 
 **Related topics**  
 

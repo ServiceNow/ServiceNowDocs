@@ -7,9 +7,9 @@ release: brazil
 product: Value Library
 classification: value-library
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
-breadcrumb: [Value Management, Using Impact, Impact]
+breadcrumb: [Value management, Using Impact, Impact]
 ---
 
 # Summarize outcomes with ServiceNow Otto
@@ -28,15 +28,15 @@ Role required: Impact App Admin, Impact Platform Owner, or Impact Portfolio Owne
 
 2.  Select one of the following to open the desired outcomes page.
 
-<table id="choicetable_mq4_2zs_djc"><thead><tr><th align="left" id="d39484e92">
+<table id="choicetable_mq4_2zs_djc"><thead><tr><th align="left" id="d39940e92">
 
 Option
 
-</th><th align="left" id="d39484e95">
+</th><th align="left" id="d39940e95">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d39484e101">
+</th></tr></thead><tbody><tr><td id="d39940e101">
 
 **Outcomes Insights**
 
@@ -47,7 +47,7 @@ Action
 3.  In the Quick links section, select the **Outcome details page** link.
 
 
-</td></tr><tr><td id="d39484e131">
+</td></tr><tr><td id="d39940e131">
 
 **Objectives and Outcomes**
 
@@ -56,6 +56,17 @@ Action
 1.  Select the **Objectives and Outcomes** menu item under **Value Management**.
 2.  On the **Manage objectives and outcomes** page, select the row for the outcome you want to review.
 3.  Select **View Details** on the side panel with the outcome details.
+
+
+</td></tr><tr><td id="d39940e164">
+
+**Product Value**
+
+</td><td>
+
+1.  Select the **Product Value** menu item under **Value Management**.
+2.  Select the outcome card you want to review.
+3.  In the side panel, go to the **Outcome Overview** tab.
 
 
 </td></tr></tbody>

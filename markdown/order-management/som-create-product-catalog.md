@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/som-create-product-catalog.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-14"
 reading_time_minutes: 2
-breadcrumb: [Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Setting up catalog structure, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a product offering catalog
@@ -20,11 +22,13 @@ Role required: sn\_prd\_pm.product\_catalog\_manager
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Offerings** &gt; **Product Offering Catalogs**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select **New**.
+3.  Navigate to **Offerings** &gt; **Product Offering Catalogs**.
+
+4.  Select **New**.
 
     In the form, fill in the fields.
 
@@ -66,7 +70,7 @@ Image
 
 </td><td>
 
-Image of your catalog. Select **Attach image** to upl0ad your image.
+Image of your catalog. Select **Attach image** to upload your image.
 
 </td></tr><tr><td>
 
@@ -74,7 +78,7 @@ Default
 
 </td><td>
 
-Option that indicates this catalog is the default catalog displayed to your agents. Agents can switch from one default catalog to another.
+Option that indicates this catalog is the default catalog displayed to your agents. Only one published catalog can be the default. A default catalog must have an empty end date and a start date of today or earlier, and you can't delete it. The default catalog always appears first, before the other catalogs, which are sorted by display order.
 
 </td></tr><tr><td>
 
@@ -82,7 +86,7 @@ Description
 
 </td><td>
 
-A brief description of your product catalog, for example, .
+A brief description of your product catalog.
 
 </td></tr><tr><td>
 
@@ -90,7 +94,7 @@ State
 
 </td><td>
 
-State of the catalog. The supported life cycle states are Draft, Published, Retired, and Archived.
+State of the catalog. The supported life cycle states are In Draft, Published, Retired, and Archived.
 
 </td></tr><tr><td>
 
@@ -98,7 +102,7 @@ Start date
 
 </td><td>
 
-Date and time that the catalog is available for Sales Customer Relationship Management applications. Select the Calendar icon to choose the start date and time, then select **OK**.
+Date that the catalog is available for Sales Customer Relationship Management applications. Select the Calendar icon to choose the start date, then select **OK**.
 
 </td></tr><tr><td>
 
@@ -106,7 +110,7 @@ End date
 
 </td><td>
 
-Date and time that the catalog is no longer available for use in Sales Customer Relationship Management. Select the Calendar icon to choose the end date and time, then select **OK**.
+Date that the catalog is no longer available for use in Sales Customer Relationship Management. Select the Calendar icon to choose the end date, then select **OK**.
 
 </td></tr><tr><td>
 
@@ -114,22 +118,22 @@ Code
 
 </td><td>
 
-System-generated product code for the catalog. The system automatically generates a code based on the catalog **Name** entered, but you can change the value. The code can include any character except an asterisk \(\*\) or a percent sign \(%\). When you save, letters are converted to uppercase and any \* or % characters are removed. For example, `bl-ui.test/1` is saved as `BL-UI.TEST/1`.
+System-generated product code for the catalog. The system automatically generates a code based on the catalog **Name** entered, but you can change the value. You can change the code only while the catalog is in the In Draft state. The code can include any character except an asterisk \(\*\) or a percent sign \(%\). When you save, letters are converted to uppercase and any \* or % characters are removed. For example, `bl-ui.test/1` is saved as `BL-UI.TEST/1`.
 
 </td></tr><tr><td>
 
-Order
+Display order
 
 </td><td>
 
-Number that sets where this catalog appears relative to other catalogs. Catalogs display in ascending order by this number, then alphabetically. Leave this field empty to sort the catalog alphabetically with other unordered catalogs.
+Number that sets where this catalog appears relative to other catalogs. Catalogs display in ascending order by this number, then alphabetically. The default value is 999999. Leave this field empty to sort the catalog alphabetically with other unordered catalogs.
 
 </td></tr></tbody>
-</table>4.  Select **Save**.
+</table>5.  Select **Save**.
 
-    The product offering catalog is in the Draft state.
+    The product offering catalog is in the In Draft state.
 
-5.  Select **Publish**.
+6.  Select **Publish**.
 
     The catalog state changes to Published. The Categories tab opens for creating a product offering category.
 
@@ -138,10 +142,14 @@ Number that sets where this catalog appears relative to other catalogs. Catalogs
 
 Create product offering categories.
 
+Publish the catalog before you publish its categories. You can publish a category only after its parent catalog or category is published.
+
+**Parent Topic:**[Setting up catalog structure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/plan-setup-catalog-structure.md)
+
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

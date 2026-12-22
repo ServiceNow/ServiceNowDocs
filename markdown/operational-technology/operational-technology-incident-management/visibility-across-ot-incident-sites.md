@@ -9,7 +9,9 @@ classification: operational-technology-incident-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Operational Technology Incident Management, Operational Technology]
+breadcrumb: [Managing OT incidents, Use, Operational Technology Incident Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Visibility of incidents across sites
@@ -38,5 +40,5 @@ The following OT incident lists are available in the Lists module on the Industr
 -   Belong to my sites: View and edit the incident records that belong to your sites by navigating to **OT Incidents** &gt; **Belong to my sites**.
 -   View the existing incident records at different sites by navigating to **OT Incidents** &gt; **All**.
 
-**Parent Topic:**[Using Operational Technology Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-incident-management/using-operational-technology-incident-mgt.md)
+**Parent Topic:**[Managing OT incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-incident-management/managing-ot-incidents.md)
 

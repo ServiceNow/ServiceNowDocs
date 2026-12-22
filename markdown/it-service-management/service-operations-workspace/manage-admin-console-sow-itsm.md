@@ -8,8 +8,10 @@ product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 15
+reading_time_minutes: 14
 breadcrumb: [Admin Center in Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage configurations in Service Operations Workspace for ITSM
@@ -36,15 +38,15 @@ The Admin Center consists of the following tabs:
 
 3.  Select any of the following options.
 
-<table id="choicetable_lg2_mrt_cyb"><thead><tr><th align="left" id="d401181e142">
+<table id="choicetable_lg2_mrt_cyb"><thead><tr><th align="left" id="d225181e147">
 
 Option
 
-</th><th align="left" id="d401181e145">
+</th><th align="left" id="d225181e150">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d401181e151">
+</th></tr></thead><tbody><tr><td id="d225181e156">
 
 **Migrate configurations and customizations from ITSM Agent Workspace to SOW for ITSM**
 
@@ -52,7 +54,7 @@ Description
 
 On the **Overview** tab, from the **Initial Setup** section, select the **Migrate from ITSM Agent Workspace to SOW** option. For information about this migration utility, see [Migration from ITSM Agent Workspace to Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/migration-from-itsm-aw-sow.md).
 
-</td></tr><tr><td id="d401181e197">
+</td></tr><tr><td id="d225181e196">
 
 **Configure the landing page**
 
@@ -73,7 +75,7 @@ On the **Overview** tab, from the **Initial Setup** section, select the **Migrat
         -   For tier 1 agents, visibility of the Getting started section that provides an overview of key features in Service Operations Workspace.
 For information about landing page customizations, see [Customizing Service Operations Workspace for ITSM to align with your requirements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/customize-sow-landing-page.md).
 
-</td></tr><tr><td id="d401181e312">
+</td></tr><tr><td id="d225181e311">
 
 **Configure the availability and order of contextual side panel tabs for record pages**
 
@@ -87,7 +89,7 @@ For information about landing page customizations, see [Customizing Service Oper
 
 **Note:** Ensure that the user's scope is set to that of the app route.
 
-</td></tr><tr><td id="d401181e366">
+</td></tr><tr><td id="d225181e365">
 
 **Configure the SOW properties**
 
@@ -101,7 +103,7 @@ For information about landing page customizations, see [Customizing Service Oper
     -   Hide contextual side panel for specific table and tab combinations: Enables admins to define specific table and tab pairs in Service Operations Workspace \(SOW\) where the page default contextual side panel is hidden, prioritizing the embedded contextual side panel within the tab content instead. For more information, see [Hide contextual side panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/hide-contextual-side-panel-sow.md).
 
 
-</td></tr><tr><td id="d401181e486">
+</td></tr><tr><td id="d225181e485">
 
 **Configure SOW vs Classic UI16 redirection**
 
@@ -113,7 +115,7 @@ Enables you to configure the redirection of the classic UI16 module navigation l
 -   Custom configuration
 For more information, see [Redirect UI16 module links to Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/redirect-ui16-module-links-sow.md).
 
-</td></tr><tr><td id="d401181e527">
+</td></tr><tr><td id="d225181e526">
 
 **Configure the incident record page**
 
@@ -142,7 +144,7 @@ For more information, see [Redirect UI16 module links to Service Operations Work
 
  For information about incident record page customizations, see [Incident record page customization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/customize-the-incident-record-page.md).
 
-</td></tr><tr><td id="d401181e690">
+</td></tr><tr><td id="d225181e689">
 
 **Configure the Major Incident Management features**
 
@@ -159,7 +161,7 @@ For more information, see [Redirect UI16 module links to Service Operations Work
     -   Timeline configurations for post incident report.
 For more information on the configurations of features in Major Incident Management in Admin Center, see [Configuring Major Incident Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/configuring-mim-in-sow.md).
 
-</td></tr><tr><td id="d401181e762">
+</td></tr><tr><td id="d225181e761">
 
 **Configure the Problem Management features**
 
@@ -171,7 +173,7 @@ For more information on the configurations of features in Major Incident Managem
     -   Problem task record: configure the problem task record UI elements and the visible data content. For more information, see [Customize forms within a form component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/learn-by-example-edit-form-component.md)
 
 
-</td></tr><tr><td id="d401181e803">
+</td></tr><tr><td id="d225181e802">
 
 **Configure the Change Management features**
 
@@ -201,7 +203,7 @@ For more information on the configurations of features in Major Incident Managem
     -   Change task record: Configure the change task record UI elements and the visible data content. For more information, see [Customize forms within a form component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/learn-by-example-edit-form-component.md).
 
 
-</td></tr><tr><td id="d401181e994">
+</td></tr><tr><td id="d225181e993">
 
 **Configure the On-Call Scheduling features**
 
@@ -221,7 +223,7 @@ For more information on the configurations of features in Major Incident Managem
 
 **Note:** You can restart a skipped configuration.
 
-</td></tr><tr><td id="d401181e1127">
+</td></tr><tr><td id="d225181e1126">
 
 **Configure the Service Reliability Management sections**
 
@@ -237,7 +239,7 @@ For more information on the configurations of features in Major Incident Managem
 
 For information about Service Reliability Management configurations, see [Service Operations Workspace setup for SRM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/sr-sow-admin-setup.md).
 
-</td></tr><tr><td id="d401181e1196">
+</td></tr><tr><td id="d225181e1185">
 
 **Configure the Notify features**
 

@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Exploring dashboards in Enterprise Architecture Workspace, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Exploring dashboards in Enterprise Architecture Workspace, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Explore the Enterprise Architecture Workspace dashboard
@@ -331,7 +333,7 @@ List\[Omitted image "inline-data-vis-list.png"\] Alt text: List.
 
 </td></tr><tr><td>
 
-AI Portfolio**Note:** The **AI Portfolio** tab is visible only when the AI Control Tower workspace is installed.
+AI Portfolio**Note:** The **AI Portfolio** tab is visible only when the Super Intelligence Control Tower workspace is installed.
 
 </td><td>
 
@@ -389,7 +391,7 @@ You can manually refresh the dashboard by using the refresh icon \(\[Omitted ima
 
 [Run a scheduled job to update the TCO score range](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-run-job-update-score-range-indicator-score.md)
 
-[AI Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
+[Super Intelligence Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
 
 [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-exploring-the-ai-portfolio.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-exploring-the-ai-portfolio.md)
 

@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Configure a playbook for Service Portal, Playbooks in Service Portal, Design Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Configure a playbook for Service Portal, Playbooks in Service Portal, Customize Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Portal Playbook Widget

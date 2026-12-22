@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety
 classification: health-and-safety
 topic_type: reference
-last_updated: "2026-11-06"
+last_updated: "2026-12-07"
 reading_time_minutes: 3
 breadcrumb: [Reference, Health and Safety Environmental Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Health and Safety Environmental Management
@@ -83,10 +85,16 @@ Chemical manager
 
 Can read, create, write, and delete access to all chemical records
 
+ This role doesn't assign a user as an approver of a chemical request. Approvers are set in the **Chemical request location approvers** decision table.
+
 </td><td>
 
 -   sn\_hs\_chm.writer
 -   sn\_hs\_chm.reader
+
+ **Note:**
+
+When the Health and Safety Connector Core application is installed on your instance, then this role also contains \[sn\_hs\_connector\_co.user\]. For more information, see [Install Health and Safety Environmental Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-install-environmental-management.md).
 
 </td></tr><tr><td>
 

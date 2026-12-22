@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Mobile Experience for Security Incident Response, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View, edit, and reassign security incidents using Security Incident Response Mobile app
@@ -42,15 +46,15 @@ Reassign an open security incident to another analyst in your group from the lis
 
 5.  Edit the Assignment group or the Assigned to fields from the menu that is displayed.
 
-<table id="choicetable_er2_4pf_thb"><thead><tr><th align="left" id="d505436e160">
+<table id="choicetable_er2_4pf_thb"><thead><tr><th align="left" id="d524298e164">
 
 Option
 
-</th><th align="left" id="d505436e163">
+</th><th align="left" id="d524298e167">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d505436e169">
+</th></tr></thead><tbody><tr><td id="d524298e173">
 
 **Reassign**
 
@@ -69,15 +73,15 @@ To reassign the assignment group:1.  Tap **Assignment group**.
 
 7.  On the open record that is displayed, choose one option from the following table to continue.
 
-<table id="choicetable_yfw_cgw_lhb"><thead><tr><th align="left" id="d505436e227">
+<table id="choicetable_yfw_cgw_lhb"><thead><tr><th align="left" id="d524298e231">
 
 Option
 
-</th><th align="left" id="d505436e230">
+</th><th align="left" id="d524298e234">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d505436e236">
+</th></tr></thead><tbody><tr><td id="d524298e240">
 
 **Menu icon**
 
@@ -87,7 +91,7 @@ From the menu that is displayed, choose from the following options.-   Tap **Edi
 -   To reassign the incident, tap **Reassign**. Follow the instructions described in the previous table.
  After you complete your edits, tap **Submit** to save your changes and update the security incident.
 
-</td></tr><tr><td id="d505436e266">
+</td></tr><tr><td id="d524298e270">
 
 **Activity Stream tab**
 
@@ -95,7 +99,7 @@ From the menu that is displayed, choose from the following options.-   Tap **Edi
 
 With the Activity Stream tab selected, review the audit trail of work notes, activities, and additional comments of the record. Tap the plus icon to add a work note or attach a file.
 
-</td></tr><tr><td id="d505436e278">
+</td></tr><tr><td id="d524298e282">
 
 **Related List tab**
 
@@ -105,7 +109,7 @@ With the Related List tab selected, view the items on any Related Lists that are
 
  Tap an item on the list that is displayed to view the details for a related list. From the lists of items that are displayed, tap an item to continue to view the activity streams and related lists associated with the parent security incident.
 
-</td></tr><tr><td id="d505436e293">
+</td></tr><tr><td id="d524298e297">
 
 **Screen icons at the bottom of the screen.**
 

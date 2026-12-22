@@ -1,20 +1,20 @@
 ---
-title: AI strategy tab in Control Tower
-description: The AI strategy tab includes information about all the AI-related priorities, goals, planning items, and execution items—projects and demands in the Control Tower workspace.
+title: AI strategy tab
+description: The AI strategy tab includes information about all the AI-related priorities, goals, planning items, and execution items—projects and demands in the Super Intelligence Control Tower workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-strategy-ai-control-tower.html
 release: brazil
 product: AI Control Tower
 classification: ai-control-tower
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
-breadcrumb: [Control Tower Home, Control Tower dashboard, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Home, Dashboard, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
-# AI strategy tab in Control Tower
+# AI strategy tab
 
-The **AI strategy** tab includes information about all the AI-related priorities, goals, planning items, and execution items—projects and demands in the Control Tower workspace.
+The **AI strategy** tab includes information about all the AI-related priorities, goals, planning items, and execution items—projects and demands in the Super Intelligence Control Tower workspace.
 
 This tab helps you track and monitor AI-related work across various sections—Strategy, Costs, Prioritized AI work, and AI Risks, Issues, Decisions, Actions, and Request Changes \(RIDAC\)—enabling you to make informed decisions. The tab displays the AI-related work defined in ServiceNow® Goal Framework, the ServiceNow® Strategic Planning, and ServiceNow® PPM Standard.
 
@@ -22,7 +22,9 @@ This tab helps you track and monitor AI-related work across various sections—S
 
 The Strategy section helps you monitor and track your AI strategic priorities, goals, and targets associated with these goals.
 
-Strategic priorities with the **Type** field set to **Artificial Intelligence** and goals with the **Category** field set to **Artificial Intelligence** in the Goal Framework application appear in the Strategy section in the Control Tower workspace, enabling you to monitor their progress effectively. For details, see [Create a strategic priority for a strategic plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/create-strategic-priority.md) and [Create a goal in Strategic Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/create-goal-egm.md).
+In the Strategy section, a goal appears only when its **Category** field is set to **Artificial Intelligence**, and a strategic priority appears only when its **Type** field is set to **Artificial Intelligence**. Records with other values don't appear, even if they exist. The Strategy section also requires Strategic Portfolio Management Professional \(SPM Pro\) for the goals and strategic priorities it displays. For details, see [Create a strategic priority for a strategic plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/create-strategic-priority.md) and [Create a goal in Strategic Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/create-goal-egm.md).
+
+**Note:** The Strategy section stays empty until goal and strategic priority records exist with the right value-**Artificial Intelligence**.
 
 \[Omitted image "ai-strategy-tab-strategy.png"\] Alt text: Strategy in the workspace.
 

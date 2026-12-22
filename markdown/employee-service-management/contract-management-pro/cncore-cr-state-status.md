@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [Contract status, State, Contract Management Pro, Contract lifecycle management workflow]
 breadcrumb: [Reference, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Contract request State and Contract document status in Contract Management Pro

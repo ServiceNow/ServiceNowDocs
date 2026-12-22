@@ -7,9 +7,11 @@ release: brazil
 product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: task
-last_updated: "2026-09-21"
+last_updated: "2026-12-11"
 reading_time_minutes: 4
 breadcrumb: [Configuring On-Call Scheduling in Service Operations Workspace, On-Call Scheduling in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure escalation triggers and policies
@@ -118,7 +120,7 @@ Trigger action
 Action that is triggered when the **Match conditions** and **Conditions** are met. Possible values:-   Subflow
 -   Workflow
 -   Script \(server-side JavaScript\)
-
+Starting with Brazil Patch 4, by default, the instance starts the action after it saves the source record in the database. For more information, see [On-Call Scheduling system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/on-call-scheduling/on-call-properties.md).
 
 </td></tr><tr><td>
 
@@ -175,7 +177,7 @@ List of fields for a specific table that, when changed, cause the trigger rule t
 
 
 -   **[Create escalation trigger rules and policy from team record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/edit-escalation-trigger-rules-and-policy-from-team-record.md)**  
-Create an escalation policy and trigger rules from a team record.
+Create an escalation policy and trigger rules from a team record if you have the rota\_manager or rota\_admin role.
 
 **Parent Topic:**[Configuring On-Call Scheduling in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/configuring-oncall-scheduling-sow.md)
 

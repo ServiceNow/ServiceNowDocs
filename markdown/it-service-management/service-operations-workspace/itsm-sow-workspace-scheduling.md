@@ -1,6 +1,6 @@
 ---
 title: Service Operations Workspace - Scheduling
-description: Use Service Operations Workspace to manage your schedule.
+description: Use the dashboard in Service Operations Workspace to see your shifts, training, time off, and upcoming PTO.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/itsm-sow-workspace-scheduling.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Workforce Optimization for ITSM in the Service Operations Workspace, Optimizing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Operations Workspace - Scheduling
 
-Use Service Operations Workspace to manage your schedule.
+Use the dashboard in Service Operations Workspace to see your shifts, training, time off, and upcoming PTO.
 
 As an agent, you can use the [Service Operations Workspace dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/sow-ui-landing-page.md) to see events such as training and time off that are related to the agent's shifts, or how many work shifts you have on the current day and the day after the current day.
 

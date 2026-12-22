@@ -9,6 +9,8 @@ last_updated: "2026-09-08"
 reading_time_minutes: 3
 keywords: [formula indicator, automated indicator, data source selection]
 breadcrumb: [Questions and responses in an exploration, Use, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Indicator vs Table data source selection

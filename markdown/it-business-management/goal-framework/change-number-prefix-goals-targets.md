@@ -11,6 +11,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 1
 keywords: [number prefix, OBJ, KR, objectives and key results]
 breadcrumb: [Configure, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change the number prefix for goals and targets

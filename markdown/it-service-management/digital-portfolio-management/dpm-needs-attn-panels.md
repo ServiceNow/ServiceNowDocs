@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 6
 breadcrumb: [Work with solution data in Digital Portfolio Management, Digital Portfolio Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Work with Needs attention panels in Digital Portfolio Management

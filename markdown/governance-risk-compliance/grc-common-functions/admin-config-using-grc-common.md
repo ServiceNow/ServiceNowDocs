@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Landing Page Configurations module
@@ -18,15 +20,13 @@ GRC administrators can now configure the Tasks and Issues overview landing pages
 
 ## Landing Page Configurations module
 
-The GRC Landing Page Configurations module displays the following modules:
+Configure the landing pages and the widgets that are displayed in the workspaces using the GRC Landing Page Configurations module. The configurations performed using the Landing Page Configurations module help you to filter the data that is displayed in different workspaces. The GRC Landing Page Configurations module displays the following modules:
 
--   Tasks Page Configuration
--   Issue Page Configuration
+-   [Tasks Page Configuration module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/task-page-config-module.md)
+-   [Issue Page Configuration module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/issue-page-config-record.md)
 
 -   **[Tasks Page Configuration module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/task-page-config-module.md)**  
-The Tasks Page Configuration module in the classic user interface displays the configurations related to the Tasks section in the landing pages of the workspaces. The configurations in the Tasks Page Configuration module help the users to view the data in different workspaces.
--   **[Update the Tasks Page Configuration record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/view-tasks-page-configurations.md)**  
-Update the Tasks Page Configuration record in the classic user interface to display the task configurations in various workspaces. The Tasks Page Configuration record displays the configurations that an end user can view in the My Tasks landing page in each workspace.
+The Tasks Page Configuration module controls what each workspace shows on its Tasks page. In the configuration record for each workspace, you can define the tabs, records in each tab, and state filters that each tab offers.
 -   **[Issue Page Configuration module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/issue-page-config-record.md)**  
 The Issue Page Configuration module displays the configurations related to the Issues overview landing pages in various workspaces. The data displayed in the Issues overview landing page is configured using the Issue Page Configurations module in the classic user interface. The Issues overview landing page includes the Issues, Issue triages, Tracking status of the issues, and Audit observations pages.
 

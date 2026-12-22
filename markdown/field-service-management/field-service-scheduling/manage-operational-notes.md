@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-23"
 reading_time_minutes: 1
 breadcrumb: [Operational notes, Using Dispatcher Workspace, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage operational notes

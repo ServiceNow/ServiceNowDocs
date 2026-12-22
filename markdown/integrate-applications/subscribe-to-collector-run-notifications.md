@@ -9,6 +9,8 @@ last_updated: "2026-09-25"
 reading_time_minutes: 1
 keywords: [metadata collector notifications, collector run notification, DCG Metadata Collector Run Completed, DCG Metadata Collector Run Failed, notification preferences]
 breadcrumb: [Running metadata collectors, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Subscribe to metadata collector run notifications
@@ -39,12 +41,12 @@ The platform sends an email when a metadata collector run completes or fails. Yo
 
 5.  In the search field, enter `metadata` to filter to the **Collector Run Notification** category.
 
-    The **DCG Metadata Collector Run Completed** and **DCG Metadata Collector Run Failed** notifications appear. \[Omitted image "dc-mcollector-notification-prefs.png"\] Alt text: Enable notifications for metadata collectors
+    The **Metadata collection succeeded** and **Metadata collection failed** notifications appear. \[Omitted image "dc-mcollector-notification-prefs.png"\] Alt text: Enable notifications for metadata collectors
 
 6.  Enable the toggle for each notification you want to receive.
 
-    -   Enable **DCG Metadata Collector Run Completed** to receive an email when a collector run succeeds.
-    -   Enable **DCG Metadata Collector Run Failed** to receive an email when a collector run fails.
+    -   Enable **Metadata collection succeeded** to receive an email when a collector run succeeds.
+    -   Enable **Metadata collection failed** to receive an email when a collector run fails.
 
 ## Result
 

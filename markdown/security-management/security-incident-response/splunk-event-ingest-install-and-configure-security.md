@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [Splunk Enterprise, installation, configuration]
 breadcrumb: [Splunk Enterprise Security event ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install and configure Splunk Enterprise Security Notable Event Ingestion integration
@@ -36,15 +41,15 @@ Assign a Security Analyst \(ess\_analyst\) user role in Splunk ES to perform all
 
 4.  On the form, fill in the fields.
 
-<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d275317e155">
+<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d284016e165">
 
 Field
 
-</th><th align="left" id="d275317e158">
+</th><th align="left" id="d284016e168">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d275317e164">
+</th></tr></thead><tbody><tr><td id="d284016e174">
 
 **Name**
 
@@ -52,7 +57,7 @@ Description
 
 Name of the Splunk Enterprise Security console or Splunk Cloud instance used for the integration.Spaces are supported for names, but parentheses are not supported. For example, enter `SplunkES2`.
 
-</td></tr><tr><td id="d275317e185">
+</td></tr><tr><td id="d284016e195">
 
 **Splunk API Base URL**
 
@@ -60,7 +65,7 @@ Name of the Splunk Enterprise Security console or Splunk Cloud instance used for
 
 URL for your Splunk Enterprise Security console or Splunk Cloud instance. The URL should include the API port, for example: `https://mysplunkserver.com:8089`
 
-</td></tr><tr><td id="d275317e203">
+</td></tr><tr><td id="d284016e213">
 
 **Basic Authentication**
 
@@ -68,7 +73,7 @@ URL for your Splunk Enterprise Security console or Splunk Cloud instance. The UR
 
 Default is disabled.If you are using API Account User Name and API Password for configuration, enable the check box.
 
-</td></tr><tr><td id="d275317e215">
+</td></tr><tr><td id="d284016e225">
 
 **API Account User Name**
 
@@ -76,7 +81,7 @@ Default is disabled.If you are using API Account User Name and API Password for 
 
 User name that you created for your API user account on the Splunk Enterprise Security console.
 
-</td></tr><tr><td id="d275317e228">
+</td></tr><tr><td id="d284016e238">
 
 **API Password**
 
@@ -84,7 +89,7 @@ User name that you created for your API user account on the Splunk Enterprise Se
 
 Password that you created for your API user account on the Splunk Enterprise Security console.
 
-</td></tr><tr><td id="d275317e240">
+</td></tr><tr><td id="d284016e250">
 
 **Token Based \(available from version 12.0.0\)**
 
@@ -92,7 +97,7 @@ Password that you created for your API user account on the Splunk Enterprise Sec
 
 Token that you created for your API user account on the Splunk Enterprise Security console.
 
-</td></tr><tr><td id="d275317e249">
+</td></tr><tr><td id="d284016e259">
 
 **Token**
 
@@ -100,7 +105,7 @@ Token that you created for your API user account on the Splunk Enterprise Securi
 
 Token that you created for your API user account on the Splunk Enterprise Security console.
 
-</td></tr><tr><td id="d275317e261">
+</td></tr><tr><td id="d284016e271">
 
 **On Premises Deployment**
 
@@ -108,7 +113,7 @@ Token that you created for your API user account on the Splunk Enterprise Securi
 
 Default is disabled. If you’re using an on-premise based version of Splunk Enterprise Security, verify that this check box is selected.
 
-</td></tr><tr><td id="d275317e275">
+</td></tr><tr><td id="d284016e285">
 
 **MID Server**
 

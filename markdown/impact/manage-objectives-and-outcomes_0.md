@@ -1,5 +1,5 @@
 ---
-title: Manage Objectives and Outcomes in Impact Delivery Instance
+title: Manage objectives and outcomes in Impact Delivery Instance
 description: Use Manage objectives and outcomes to set up which objectives and outcomes you want to track for each product.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/manage-objectives-and-outcomes\_0.html
@@ -10,13 +10,15 @@ reading_time_minutes: 2
 breadcrumb: [Objectives and outcomes in Impact Delivery Instance, Impact Delivery Instance reference, Impact reference, Impact]
 ---
 
-# Manage Objectives and Outcomes in Impact Delivery Instance
+# Manage objectives and outcomes in Impact Delivery Instance
 
 Use Manage objectives and outcomes to set up which objectives and outcomes you want to track for each product.
 
 ## Before you begin
 
-This marks the start of the value management lifecycle as the selections made here populate the Objectives and Outcomes page and, populate Outcome Insights and Value Reports.
+This task applies to the Impact Delivery Instance. To manage objectives and outcomes in the Impact Store Application, see [Manage objectives and outcomes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/value-library/manage-objectives-and-outcomes.md).
+
+This task marks the start of the value management lifecycle. The selections you make here populate the Objectives and Outcomes page, Outcome Insights, and Value Reports.
 
 Role required: Impact admin, Platform Owner, Impact Portfolio Owner, and Impact Executive.
 
@@ -36,7 +38,7 @@ Role required: Impact admin, Platform Owner, Impact Portfolio Owner, and Impact 
 
     **Note:**
 
-    For IT Service Management, Customer Service Management, and HR Service Delivery. **Enhanced** outcomes are now available for tracking alongside Standard outcomes. Performance insights and trend analysis for Enhanced outcomes are only available in the Impact Store Application. Download Impact from the ServiceNow store to take advantage of the latest features directly in your instance. See [Install Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/install-impact-innovation-lab.md) for more information.
+    For IT Service Management, Customer Service Management, and HR Service Delivery, **Enhanced** outcomes are now available for tracking alongside Standard outcomes. Performance insights and trend analysis for Enhanced outcomes are only available in the Impact Store Application. Download Impact from the ServiceNow store to take advantage of the latest features directly in your instance. See [Install Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/install-impact-innovation-lab.md) for more information.
 
 5.  Select **Save and Continue**.
 

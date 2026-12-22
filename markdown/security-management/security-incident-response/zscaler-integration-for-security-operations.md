@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-30"
 reading_time_minutes: 2
+keywords: [Zscaler Internet Access \(ZIA\), URL category lists, Security Incident Response]
 breadcrumb: [Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security Incident Response integration with Zscaler
@@ -20,7 +25,7 @@ You can use the Security Incident Response integration with Zscaler product to c
 
 Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
-## Overview
+## Zscaler integration overview
 
 The Zscaler internet and web gateway product is delivered from the cloud. It provides you with the key data points and insights into your enterprise security environment. Security Incident Response integration with Zscaler connects the Zscaler Internet Access product with your ServiceNow AI Platform instance. By using the Zscaler product on the ServiceNow AI Platform, you get more insights into your organization’s internet usage.
 
@@ -45,6 +50,6 @@ This integration includes the following key features:
 
 |Document identifier|Document title|
 |-------------------|--------------|
-|Zscaler product documentation website|[ZScaler Product Documentation website](https://help.zscaler.com/)|
+|Zscaler product documentation website|[Zscaler Product Documentation website](https://help.zscaler.com/)|
 |ServiceNow product documentation website|[ServiceNow Product Documentation website](https://www.servicenow.com/docs)|
 

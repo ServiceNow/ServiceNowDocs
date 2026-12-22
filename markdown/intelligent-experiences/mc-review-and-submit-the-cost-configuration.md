@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mc-review-and-submit-the-cost-configuration.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Cost, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Review and submit the cost configuration
@@ -16,7 +18,7 @@ Review all Cost Framework configurations, verify the calculations, and submit to
 
 ## Before you begin
 
-Role required: AI steward \(`sn_ai_governance.ai_steward`\).
+Role required: sn\_ai\_governance.ai\_steward
 
 ## About this task
 
@@ -52,7 +54,7 @@ The Cost Framework configuration is active. The Cost Framework calculates total 
 
 Verify that the Cost Framework is active in the dashboards:
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Insights** &gt; **Value**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Insights** &gt; **Value**.
 2.  Confirm that the Productivity Gains widget displays total money saved, not just hours. The Net AI Returns widget shows total calculated returns. The Total AI Cost widget indicates the aggregated vendor costs.
 3.  Verify that these values match the values on the Cost setup page.
 

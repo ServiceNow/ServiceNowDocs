@@ -1,6 +1,6 @@
 ---
 title: Extensibility in Meraki discovery
-description: The Meraki connector defines its own scripted extension points. Use them to customize API call sequencing, response parsing, field mappings, tag transformation, and CI lifecycle stage status without modifying the connector's core scripts.
+description: The Meraki connector provides scripted extension points for customizing data collection, parsing, field mappings, tags, and CI life cycle stage status.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-service-ops/telecommunications-service-operations-management/meraki-discovery-extensibility.html
 release: brazil
@@ -15,9 +15,9 @@ breadcrumb: [Telecom Discovery via Cisco Meraki SD-WAN, Indirect Discovery with 
 
 # Extensibility in Meraki discovery
 
-The Meraki connector defines its own scripted extension points. Use them to customize API call sequencing, response parsing, field mappings, tag transformation, and CI lifecycle stage status without modifying the connector's core scripts.
+The Meraki connector provides scripted extension points for customizing data collection, parsing, field mappings, tags, and CI life cycle stage status.
 
-The Meraki connector exposes five scripted extension points, each registered in the connector's own **sn\_sgc\_meraki** scope. Each extension point is a separate customization surface: you can implement one, several, or none, and each is evaluated independently at runtime.
+The Meraki connector exposes five scripted extension points, each registered in the connector's own `sn_sgc_meraki` scope. Each extension point is a separate customization surface: you can implement one, several, or none, and each is evaluated independently at runtime.
 
 ## What you can customize
 
@@ -31,7 +31,7 @@ The MerakiParserHooks handlers beforeMapping and afterMapping were previously na
 
 The MerakiFieldMappings extension point controls how raw Meraki API data is mapped into CI fields. Use it to add or change entries inside a resource type's **additional\_attributes** block. Core CI identity fields such as **key**, **name**, and **serial\_number** can't be changed this way.
 
-The TagTransformationExtensionPoint extension point controls how an array of Meraki tag strings is converted into key/value pairs for CMDB attribute mapping.
+The TagTransformationExtensionPoint extension point controls how an array of Meraki tag strings is converted into key-value pairs for CMDB attribute mapping.
 
 The MerakiCustomizedLifeCycleStageStatus extension point controls the life cycle stage status value assigned to a CI, per CI class.
 
@@ -45,11 +45,11 @@ For MerakiParserHooks, the connector uses the first registered implementation th
 
 For MerakiFieldMappings, the connector uses the first registered implementation whose getFieldMappings handler returns every required resource-type key. An implementation that's missing a required key is skipped and an error naming the missing keys is logged. If no registered implementation is valid, the connector falls back to its default field mappings.
 
-For TagTransformationExtensionPoint, the connector uses the first registered implementation whose handles handler returns **true** for the Meraki source identifier.
+For TagTransformationExtensionPoint, the connector uses the first registered implementation whose handles handler returns `true` for the Meraki source identifier.
 
 For MerakiCustomizedLifeCycleStageStatus, the connector uses the first registered implementation that defines the getLifeCycleStageStatus handler, and uses its returned value directly.
 
 **Note:**
 
-A default implementation of each extension point ships with the connector and is registered out of the box at **order** **100**. Adding a custom implementation doesn't replace the default one automatically — give your implementation's extension instance a lower **order** value so it's evaluated first. You don't need to deactivate the default extension instance.
+A default implementation of each extension point ships with the connector and is registered by default with an **Order** value of `100`. Adding a custom implementation doesn't replace the default one automatically. Give your implementation's extension instance a lower **Order** value so it's evaluated first. You don't need to deactivate the default extension instance.
 

@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Adaptive desktop actions, Configure, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
+breadcrumb: [Adaptive desktop actions for web, Configure, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
 # Configure allowed websites for adaptive desktop actions
@@ -48,7 +48,7 @@ When configuring an allow list, include your organization's websites. Work with 
     -   Enter websites as hostnames without protocols, such as `example.com`.
     -   Allow all subdomains on a website by using an asterisk. The format `*.example.com` allows abc.example.com, xyz.example.com, and so forth.
     -   Be sure to include access to Google website by entering `google.com` or `*.google.com`.
-    \[Omitted image "image.na-ai-wa-configure-allowed-websites1Z"\] Alt text: The webform for the sys property sn\_naa.allowed\_websites, with two example websites in the Value field. The websites are separated by a comma.
+    \[Omitted image "na-ai-wa-configure-allowed-websites1Z.png"\] Alt text: The webform for the sys property sn\_naa.allowed\_websites, with two example websites in the Value field. The websites are separated by a comma.
 
 5.  Select **Update** to save your changes.
 
@@ -59,5 +59,5 @@ When configuring an allow list, include your organization's websites. Work with 
 -   
 -   
 
-**Parent Topic:**[Configuration for adaptive path desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-adaptive-path-da.md)
+**Parent Topic:**[Configuration for adaptive path desktop actions for web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-adaptive-path-da.md)
 

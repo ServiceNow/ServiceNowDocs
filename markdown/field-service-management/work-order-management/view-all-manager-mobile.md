@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Field Service Manager Mobile, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View all tasks in Field Service Manager Mobile
@@ -28,15 +30,15 @@ Role required: wm\_manager, sn\_fsm\_tp.fsm\_territory\_resource\_manager
 
 3.  Choose from the following
 
-<table id="choicetable_b12_4gj_xhc"><thead><tr><th align="left" id="d157580e76">
+<table id="choicetable_b12_4gj_xhc"><thead><tr><th align="left" id="d163053e78">
 
 Selection
 
-</th><th align="left" id="d157580e79">
+</th><th align="left" id="d163053e81">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d157580e85">
+</th></tr></thead><tbody><tr><td id="d163053e87">
 
 **Tap an item under __Tasks by priority__**
 
@@ -44,7 +46,7 @@ Result
 
 To see the list of tasks that has the priority you selected.
 
-</td></tr><tr><td id="d157580e96">
+</td></tr><tr><td id="d163053e98">
 
 **Tap an item under __Tasks by team__**
 
@@ -52,7 +54,7 @@ To see the list of tasks that has the priority you selected.
 
 To see all the tasks assigned to that team
 
-</td></tr><tr><td id="d157580e107">
+</td></tr><tr><td id="d163053e109">
 
 **Tap a task under __Tasks in progress__**
 

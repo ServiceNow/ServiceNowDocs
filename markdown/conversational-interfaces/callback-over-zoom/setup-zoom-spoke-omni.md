@@ -10,6 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Setting up Zoom extension for Omnichannel Callback, Zoom extension for Omnichannel Callback, Manage people and work, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Setting up the Zoom spoke for Zoom extension for Omnichannel Callback

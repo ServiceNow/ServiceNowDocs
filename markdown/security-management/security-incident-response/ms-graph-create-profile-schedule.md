@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [Microsoft Graph Security API, scheduled retrieval, integration profile]
 breadcrumb: [Create a profile, Microsoft Graph Security API alert ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define schedule for Microsoft Graph Security API integration
@@ -32,15 +37,15 @@ As a user with the sn\_si.admin role, you configure these polling intervals on a
 
 2.  Choose one to schedule how and when alerts are pulled from the Microsoft Azure tenant.
 
-<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d311005e84">
+<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d320861e94">
 
 Option
 
-</th><th align="left" id="d311005e87">
+</th><th align="left" id="d320861e97">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d311005e93">
+</th></tr></thead><tbody><tr><td id="d320861e103">
 
 **__Ongoing Alert Ingestion selected__**
 
@@ -48,7 +53,7 @@ Description
 
 Based on the default setting, the ServiceNow AI Platform instance pulls from the Microsoft Azure tenant for new alerts every five minutes. Security incidents are created if triggered alerts are found and incident generation filtering criteria are matched. To balance alert ingestion against server load, and to pull the most current data, five minutes is the setting you may prefer. However, this value can be modified as needed.
 
-</td></tr><tr><td id="d311005e111">
+</td></tr><tr><td id="d320861e121">
 
 **-   Ongoing Alert Ingestion selected
 -   Set initial alert ingestion time
@@ -74,7 +79,7 @@ Initial ingestion timeIf you want to schedule the initial ingestion at a specifi
 -   In the Initial alert ingestion time field, enter 04 05 00. In the Next alert ingestion \(estimated\) time field, the time of the next alert ingestion is displayed.
 
 
-</td></tr><tr><td id="d311005e175">
+</td></tr><tr><td id="d320861e185">
 
 **__One Time Retrieval field selected__**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Mobile Time Sheets, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage your time cards
@@ -34,15 +36,15 @@ Manage your time cards by submitting the time card, viewing or adding notes, edi
 
 4.  Manage your time cards.
 
-<table id="choicetable_yfs_nxg_qmb"><thead><tr><th align="left" id="d245696e89">
+<table id="choicetable_yfs_nxg_qmb"><thead><tr><th align="left" id="d252201e91">
 
 Action
 
-</th><th align="left" id="d245696e92">
+</th><th align="left" id="d252201e94">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d245696e98">
+</th></tr></thead><tbody><tr><td id="d252201e100">
 
 **Submit time card**
 
@@ -50,7 +52,7 @@ Steps
 
 Tap **Submit time card**.**Note:** This option is available only when hours are posted for a day against the task.
 
-</td></tr><tr><td id="d245696e113">
+</td></tr><tr><td id="d252201e115">
 
 **View your time card**
 
@@ -58,7 +60,7 @@ Tap **Submit time card**.**Note:** This option is available only when hours are 
 
 Tap **View time card** to view the time card details such as task, hours, resource plan, and notes.
 
-</td></tr><tr><td id="d245696e125">
+</td></tr><tr><td id="d252201e127">
 
 **View notes associated with your time cards**
 
@@ -68,18 +70,18 @@ To view notes associated with the time card:-   Tap **Time card notes**.
 -   Tap back icon to go back to the time sheet.
 
 
-</td></tr><tr><td id="d245696e146">
+</td></tr><tr><td id="d252201e148">
 
 **Add notes to your time cards**
 
 </td><td>
 
 To add notes to the time card:-   Tap **Time card notes**.
--   Tap **Add new note** to add a new note.
--   Enter the information in the text box and click **Submit**.
+-   Tap **Add new note** to add note.
+-   Enter the information in the text box and select **Submit**.
 
 
-</td></tr><tr><td id="d245696e177">
+</td></tr><tr><td id="d252201e179">
 
 **Delete a time card**
 

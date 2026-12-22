@@ -7,7 +7,7 @@ release: brazil
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-03"
 reading_time_minutes: 5
 keywords: [Service Graph Connector for AWS, Service Graph Connector for AWS scripts]
 breadcrumb: [Configure the AWS environment, AWS, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
@@ -289,6 +289,8 @@ Creates AWS SSM documents to fetch deep discovery data from a Windows EC2 instan
 Use the Amazon EKS scripts to set up Amazon Elastic Kubernetes Service \(EKS\) clusters.
 
 **Note:** Execute the Amazon EKS scripts only when the Amazon EKS service for Kubernetes clusters is required.
+
+Service Graph Connector for AWS version 2.15.0 supports the latest EKS shell scripts for EC2 instances with IMDS v2 enabled.
 
 The following table describes the Amazon EKS scripts, the conditions to execute the scripts, and the script execution results.
 

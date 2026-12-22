@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/creating-responsibility-access-configuration.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
 breadcrumb: [Configuring customer access management, User management, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Creating a responsibility access configuration
@@ -36,7 +38,7 @@ You can use this association when there’s a direct relationship between the us
 
 This scenario explains how access to case records is granted based on a user’s direct relationship to the associated account. For example, Anna is an account manager for the customer account XYZ company. They need access to case records that are directly linked to XYZ company. As the case record includes a field for the associated account, the system can easily validate Anna’s access based on the role and the account ID.
 
-The system determines Alex’s access using the following logic:
+The system determines Anna’s access using the following logic:
 
 -   Anna opens a case record.
 -   The system identifies the account associated with the case.
@@ -56,7 +58,7 @@ You can use this association when access must be determined through an intermedi
 
 **Dependent association workflow**
 
-This scenario explains how access to case records is granted based on a requester’s relationship to install base items associated through an intermediate table. For example, Alex is a team member with authorized account responsibility and require access to specific case records that are tied to install base items. Alex’s access depends on whether these case records are listed as an authorized party for any of those items. However, the relationship between the case and the install base item isn’t direct, but it’s maintained through a separate affected install base table.
+This scenario explains how access to case records is granted based on a requester’s relationship to install base items associated through an intermediate table. For example, Alex is a team member with authorized account responsibility and requires access to specific case records that are tied to install base items. Alex gets access if Alex is listed as an authorized party on any install base item that’s linked to the case. However, the relationship between the case and the install base item isn’t direct, but it’s maintained through a separate affected install base table.
 
 The system determines Alex’s access using the following logic:
 
@@ -80,7 +82,7 @@ This scenario explains how access to escalation records is determined based on t
 
 For example, Anna is an account manager who needs access to specific escalation records. Some of these escalation records are tied to cases, which are in turn associated with accounts Anna manages. A custom script identifies the related accounts and verifies Anna’s role before granting access to the escalation records.
 
-The system determines Alex’s access using the following logic:
+The system determines Anna’s access using the following logic:
 
 1.  Anna opens an escalation record.
 2.  The system checks the escalation’s source:

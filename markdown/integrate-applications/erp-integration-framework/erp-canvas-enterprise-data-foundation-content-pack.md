@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [sap, zero copy connector for erp, enterprise data foundation, enterprise data foundation content pack, sap master data, sap master data model, master data process extension]
 breadcrumb: [Available SAP content packs, Content packs, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Zero Copy Connector for ERP Enterprise Data Foundation content pack for SAP master data

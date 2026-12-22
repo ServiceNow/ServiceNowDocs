@@ -1,6 +1,6 @@
 ---
 title: Now Assist context menu component setup
-description: The Now Assist context menu \(NAcm\) component is a configurable UIB component used to implement Now Assist context menu in your application. Use NAcm with active skills, available NAcm configurations, or custom NAcm configurations to configure Now Assist actions.Configure the context menu type, actions, skills, trigger properties, recommendation dialog properties, target record table ID, record ID, granular feedback properties, and payload in the NAcm component with these properties.Select event handlers to configure the action \(event\) provided with the NAcm component.
+description: The Now Assist context menu \(\) component is a configurable UIB component used to implement Now Assist context menu in your application. Use NAcm with active skills, available NAcm configurations, or custom NAcm configurations to configure Now Assist actions.Configure the context menu type, actions, skills, trigger properties, recommendation dialog properties, target record table ID, record ID, granular feedback properties, and payload in the NAcm component with these properties.Select event handlers to configure the action \(event\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/nacm-component-uib-setup.html
 release: brazil
@@ -8,34 +8,36 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 9
+reading_time_minutes: 8
 keywords: [Now Assist context menu]
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Now Assist context menu component setup
 
-The Now Assist context menu \(NAcm\) component is a configurable UIB component used to implement Now Assist context menu in your application. Use NAcm with active skills, available NAcm configurations, or custom NAcm configurations to configure Now Assist actions.
+The Now Assist context menu \(\) component is a configurable UIB component used to implement Now Assist context menu in your application. Use NAcm with active skills, available NAcm configurations, or custom NAcm configurations to configure Now Assist actions.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: workspace\_admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for NAcm that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-2.  Select the NAcm component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component on the page.
     -   Select the label you created for your component in the content tree.
-    The configuration options appear in the panel on the right.\[Omitted image "nacm-props.png"\] Alt text: Shows a portion of the configurable properties for the NAcm component in the Config tab
+    The configuration options appear in the panel on the right.\[Omitted image "image.nacm-props"\] Alt text: Shows a portion of the configurable properties for the component in the Config tab
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
@@ -46,8 +48,8 @@ Configure the context menu type, actions, skills, trigger properties, recommenda
 
 To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 <table id="table-uib-prop-labels"><thead><tr><th>
 
@@ -63,7 +65,7 @@ Record table\[documentTableName\]
 
 </td><td>
 
-The table containing the target records on which to apply the Now Assist actions. For example, if using the NAcm component to summarize an incident, then configure this property with the sys\_id of the incident table.
+The table containing the target records on which to apply the Now Assist actions. For example, if using the  component to summarize an incident, then configure this property with the sys\_id of the incident table.
 
 </td></tr><tr><td>
 
@@ -71,7 +73,7 @@ Record ID\[documentSysId\]
 
 </td><td>
 
-The ID of the record to read from the record table. Use dynamic binding to configure this property. For example, if using the NAcm component to summarize an incident, then configure this property to link to the incident sys\_id column in the incident table.
+The ID of the record to read from the record table. Use dynamic binding to configure this property. For example, if using the  component to summarize an incident, then configure this property to link to the incident sys\_id column in the incident table.
 
 </td></tr><tr><td>
 
@@ -79,7 +81,7 @@ Variant\[variant\]
 
 </td><td>
 
-The type of NAcm component. The NAcm component’s variant depends on the intended use case and the contextual information that the component must use to generate an output. Options: -   **Fixed**: Places the component as a fixed element \(summary card\) in the page. This variant is suitable when using data from multiple sources. For example, case summarization.
+The type of  component. The  component’s variant depends on the intended use case and the contextual information that the component must use to generate an output. Options: -   **Fixed**: Places the component as a fixed element \(summary card\) in the page. This variant is suitable when using data from multiple sources. For example, case summarization.
 -   **Draggable**: Places the component as a traveling icon which opens a draggable recommendation dialog \(modeless dialog\) when triggered. This variant is suitable when using data from a single element. For example, email composition.
 
 Default: Draggable
@@ -303,17 +305,15 @@ To render a disabled skeleton to avoid layout shift, set to true. Otherwise, the
 </td></tr></tbody>
 </table>## Now Assist context menu component events
 
-Select event handlers to configure the action \(event\) provided with the NAcm component.
+Select event handlers to configure the action \(event\) provided with the  component.
 
-The Events tab shows the events used by the NAcm component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the NAcm actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
-
-\[Omitted image "nacm-events.png"\] Alt text: NAcm default events tab showing available events
+\[Omitted image "image.nacm-events"\] Alt text: NAcm default events tab showing available events
 
 ### Event descriptions
 

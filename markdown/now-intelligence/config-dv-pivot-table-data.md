@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-10-07"
 reading_time_minutes: 6
+keywords: [pivot table data options, table data source, data configuration]
 breadcrumb: [Pivot table visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Table data options for pivot table visualizations

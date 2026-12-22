@@ -8,8 +8,10 @@ product: Contact Tracing
 classification: contact-tracing
 topic_type: concept
 last_updated: "2026-09-09"
-reading_time_minutes: 8
+reading_time_minutes: 7
 breadcrumb: [Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Contact Tracing
@@ -20,14 +22,11 @@ The ServiceNow® Contact Tracing application helps organizations reduce workplac
 
 ## Features
 
-In Contact Tracing version 1.29.4. and above, the navigation path is not available in the Application search context menu \(**All** &gt; **Contact Tracing**\) for Zebra and Devvio. The navigation path is available if you are using Contact Tracing 1.29.2 and later versions.
-
 -   Identify on-site users who may have been in contact with a potentially infected user.
 -   Aggregate contact tracing information across workplace locations, work shifts and reservations, badge scans, Wi-Fi access logs, and self-reporting logs to enhance search criteria.
 -   Identify potential user interactions with a user using the Wi-Fi access data by correlating who connected to the same Wi-Fi network using laptops, mobile devices, or Bluetooth LE devices. You can get the Wi-Fi access data by manual import or through integration with Mist Systems or Cisco DNA Spaces.
 
--   Get the contact tracing data of users who use handheld or wearable devices at the workplace. You can import the contact tracing report from Zebra MotionWorks Portal.
--   Monitor risk scores of users who use wearable devices at the workplace. You can import risk score reports with Devvio integration.
+-   Get the contact tracing data of users who use handheld or wearable devices at the workplace.
 -   Create outreach cases and tasks for follow-up interviews with potentially impacted users.
 -   Assess the status of potentially exposed contacts and their next two levels of potential exposures from within a case using visualization.
 -   Maintain the data privacy of users, in the context of contact tracing by obtaining their consent.
@@ -85,8 +84,6 @@ Configure system properties, scheduled jobs, script includes, Wi-Fi access log i
 The Contact Tracing application enables your organization to maintain the data privacy of all users given the high sensitivity of the data collected throughout the contact tracing process.
 -   **[Collecting user badge data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contact-tracing/badge-management.md)**  
 In the Contact Tracing application, manage data for user badges and badge readers. Identify potentially exposed users who may have come in contact with affected users by importing their badge swipe data into the application.
--   **[Collecting risk scores in Contact Tracing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contact-tracing/contact-tracing-collect-risk-scores.md)**  
-Identify at-risk and potentially exposed users by importing and monitoring risk scores from their wearable devices and external systems.
 -   **[Retrieving Wi-Fi access log data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contact-tracing/wifi-access-management.md)**  
 
 -   **[Tracking employee contacts using daily logs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contact-tracing/employee-daily-log.md)**  

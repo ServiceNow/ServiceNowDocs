@@ -1,6 +1,6 @@
 ---
 title: Modeless dialog component setup
-description: The Modeless dialog component is a window,  when triggered by a user, appears as an overlay. It enables users to interact with both the main content and window content.The Modeless dialog component is a window that appears as an overlay when triggered by a user. It enables users to interact with both the main content and  window content.If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
+description: The component is a window,  when triggered by a user, appears as an overlay. It enables users to interact with both the main content and window content.The component is a window that appears as an overlay when triggered by a user. It enables users to interact with both the main content and  window content.If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/modeless-dialog-component-setup.html
 release: brazil
@@ -8,29 +8,31 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Modeless dialog component setup
 
-The Modeless dialog component is a window,  when triggered by a user, appears as an overlay. It enables users to interact with both the main content and window content.
+The  component is a window,  when triggered by a user, appears as an overlay. It enables users to interact with both the main content and window content.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for Modeless dialog that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-2.  Select the Modeless dialog component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component on the page.
     -   Select the label you created for your component in the content tree.
@@ -41,12 +43,12 @@ Role required: admin or ui\_builder\_admin
 
 ## Modeless dialog component properties
 
-The Modeless dialog component is a window that appears as an overlay when triggered by a user. It enables users to interact with both the main content and  window content.
+The  component is a window that appears as an overlay when triggered by a user. It enables users to interact with both the main content and  window content.
 
 To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 <table id="table-uib-prop-labels"><thead><tr><th>
 
@@ -201,13 +203,11 @@ Whether the modeless dialog dynamically resizes as a user types beyond the size 
 
 If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
 
-The Events tab shows the events used by the Modeless dialog component. Events with presets are marked with the **Preset** badge. To show events that don't have preset configurations, select **+ Add event mapping**. If the component has only one event and that event doesn't have a preset, the event is displayed and is ready for configuration.
+The Events tab shows the events used by the  component. Events with presets are marked with the **Preset** badge. To show events that don't have preset configurations, select **+ Add event mapping**. If the component has only one event and that event doesn't have a preset, the event is displayed and is ready for configuration.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Modeless dialog actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instruction on how to add and delete event handlers with presets and how to disable an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md) and [Disable preset event mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/disable-preset-event-mappings.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 \[Omitted image "modeless-dialog-presets.png"\] Alt text: Modeless dialog default events tab showing preset events
 

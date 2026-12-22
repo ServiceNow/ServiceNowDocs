@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/define-aia-new.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-23"
-reading_time_minutes: 3
+last_updated: "2026-12-04"
+reading_time_minutes: 4
 breadcrumb: [Create an AI agent, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
@@ -32,21 +32,39 @@ The first step of the guided setup enables you to define the fundamentals of the
 
     If the name and description aren't clear or correct, the Orchestrator won't know when or how to use the AI agent.
 
-2.  Check that the modality of the AI agent is correct.
-
-    The **Chat** modality allows users to invoke the AI agent in Virtual Agent or as part of an agentic workflow in the ServiceNow Otto panel.
-
-    An agent has one modality. Chat and Voice cannot both be applied to the same agent. If you need both channels, build one agent per modality. Selecting **Voice** also requires that a voice assistant already exists in Assistant Designer.
-
-    See [Create an AI voice agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-a-voice-enabled-ai-agent.md) for more information about creating AI agents with the **Voice** modality.
-
     \[Omitted image "ai-agent-setup-exp-beh-1.png"\] Alt text: AI agent setup definitions section showing name, description, and modality.
+
+2.  Select one or both modalities for the AI agent.
+
+    The **Text-based** modality allows users to invoke the AI agent in the ServiceNow Otto panel or Otto assistants in Virtual Agent.
+
+    The **Voice-based** modality lets users interact with the AI agent through voice. Selecting **Voice-based** requires that a voice assistant already exists in Assistant Designer.
+
+    Select both modalities to create one AI agent that works as both a text-based chat agent and a voice agent.
+
+    See [Create an AI voice agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-a-voice-enabled-ai-agent.md) for more information about creating AI agents with only the **Voice-based** modality.
 
 3.  Review and refine instructions.
 
     The instructions are the most important element of the AI agent. While the name and description guide the AI agent Orchestrator to know when to invoke an AI agent, the instructions tell the Orchestrator what it does and how it will do tasks.
 
     You can create different versions of the AI agent instructions. After [testing an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/test-ai-asset-new.md) or [evaluating an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/launch-aia-eval.md), you can adjust the instructions and compare their performance. See [Version control for agentic AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/version-control.md) to learn more.
+
+    If you selected both modalities, you can tag text in the **How-to instructions** field so that it applies to only one modality.
+
+    1.  In the **How-to instructions** field, select the text to tag.
+
+    2.  Select **Modality tag**, then select **Text-based** or **Voice-based**.
+
+        A tag label that names the modality appears above the text.
+
+    3.  Repeat these steps to tag the instructions for the other modality.
+
+    To see which instructions belong to a tag, hover over the tag label. The tagged text is highlighted in pink for **Text-based** and blue for **Voice-based**. When you aren't hovering over a tag label, the tagged text has a fainter highlight in the same color.
+
+    To remove a tag, hover over the tag label and select **Remove tag**.
+
+    \[Omitted image "ai-agent-setup-modality-tags.png"\] Alt text: How-to instructions field with one set of instructions under a Text-based tag and another set under a Voice-based tag.
 
 4.  Confirm the AI agent's expertise.
 

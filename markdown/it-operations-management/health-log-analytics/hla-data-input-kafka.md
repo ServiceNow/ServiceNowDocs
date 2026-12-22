@@ -8,9 +8,11 @@ product: Health Log Analytics
 classification: health-log-analytics
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 keywords: [ServiceNow, Health Log Analytics, HLA, data input, manual, configuration]
 breadcrumb: [Manual data input configuration, Set up data inputs manually, Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure an Apache Kafka data input in Health Log Analytics manually
@@ -30,10 +32,6 @@ Set up a data input for streaming log data from Apache Kafka to your ServiceNow 
     In MID Server clusters, multiple MID Servers are grouped together for failover protection. The active integration runs on a single MID Server in the cluster. If that MID Server fails, the system moves its tasks to the next available MID Server in the cluster in a configured order.
 
     If you decide to use a MID Server cluster, verify the following:
-
-    -   The MID Server cluster includes only MID Servers that support basic authentication.
-
-        **Note:** mTLS is not supported for log ingestion.
 
     -   Log ingestion is enabled for each MID Server in the cluster.
 

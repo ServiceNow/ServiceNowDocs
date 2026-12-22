@@ -8,7 +8,9 @@ topic_type: concept
 last_updated: "2026-11-01"
 reading_time_minutes: 4
 keywords: [AIOps AI Specialist, use cases, noise reduction, root cause analysis, remediation suggestions]
-breadcrumb: [AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AIOps AI Specialist use cases
@@ -120,5 +122,5 @@ Most teams already have runbooks and some automation. The AI Specialist connects
     Measure the results with the time saved by automation and the hours recovered.
 
 
-**Parent Topic:**[AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/ai-specialist-aiops-overview.md)
+**Parent Topic:**[AIOps AI specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/ai-specialist-aiops-overview.md)
 

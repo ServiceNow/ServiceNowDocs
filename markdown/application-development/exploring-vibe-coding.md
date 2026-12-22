@@ -9,6 +9,8 @@ last_updated: "2026-11-03"
 reading_time_minutes: 5
 keywords: [explore, vibe coding, AI-assisted development, conversational interface, plain language, application development, AI agents, code generation, developer experience, governance, security]
 breadcrumb: [Agentic development guide, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: AI-assisted development
+category: Application development
 ---
 
 # Exploring agentic development
@@ -54,7 +56,7 @@ While not exclusively an agentic development tool, ServiceNow Otto for Creator c
 Security and governance enforces enterprise standards for every app with built-in compliance, and includes the following:
 
 -   App Engine Management Center enforces compliance with corporate policy through its lifecycle management tools.
--   Super Intelligence Control Tower serves as the central governance hub for all AI activities across the enterprise, including agentic development workflows. For more information, see [AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md).
+-   Super Intelligence Control Tower serves as the central governance hub for all AI activities across the enterprise, including agentic development workflows. For more information, see [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md).
 -   ServiceNow Vault Console enables you to discover and protect sensitive data across workflows.
 -   Machine Identity Console helps you govern API connections and authenticate AI agents.
 

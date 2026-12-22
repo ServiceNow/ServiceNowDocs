@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-sec-configure-pi-sensitive-metrics.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-13"
+last_updated: "2026-12-14"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configure runtime security metrics
@@ -96,14 +98,14 @@ If you have a domain-separated instance, create an alias with a parent of connec
 
     For more information about configuring Traceloop in your agent, see [Traceloop - Guardrails](https://www.traceloop.com/docs/evaluators/guardrails).
 
-5.  Navigate to Control Tower, and then to **Settings** &gt; **Rules and templates** &gt; **Security** &gt; **Runtime** to review data privacy settings.
+5.  To view sensitive data metric settings, navigate to Control Tower, and then to **Settings** &gt; **Data privacy**.
 
-    This sub-tab shows the data patterns enabled in Data Privacy to detect and anonymize information in LLM prompts. Use this view as a quick reference when troubleshooting sensitive data charts. This feature requires the Data privacy plugin to be activated. To view and update anonymization policies, you need the data\_privacy\_admin role. For more information, see [Create anonymization techniques](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/dps-create-anonymization-techniques.md).
+    This page shows the data patterns enabled in Data Privacy to detect and anonymize information in LLM prompts. This feature requires the Data Privacy plugin and the PII Sanitization Policy skill to be activated, which is part of Data Privacy. For required roles and more information, see [Configuring data privacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring-data-privacy.md) and [Create anonymization techniques](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/dps-create-anonymization-techniques.md).
 
 6.  Return to the Control Tower Security tab and refresh the page.
 
     Select the Runtime tab and verify that metrics are populated.
 
 
-**Parent Topic:**[Configuring security metrics in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configuring.md)
+**Parent Topic:**[Configuring security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configuring.md)
 

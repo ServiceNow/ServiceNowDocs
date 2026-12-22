@@ -1,6 +1,6 @@
 ---
 title: Configure scripted extension points in Grants Management
-description: Enable publishing of grant programs and authorized representative activities.
+description: Enable publishing of grant programs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/government-industry/psds-config-gmp-fdtn-scripted-ext-pt.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Foundation, Grants Management, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure scripted extension points in Grants Management
 
-Enable publishing of grant programs and authorized representative activities.
+Enable publishing of grant programs.
 
 ## Before you begin
 
@@ -55,7 +57,11 @@ Role required: admin
 
 ## Result
 
-The publishing extension point is implemented. Grant programs and authorized representative activities can now be published. Publishing a grant program moves it to the Accepting Applications state and makes it available to contacts for proposals.
+The publishing extension point is implemented. Grant programs can now be published. Publishing a grant program moves it to the Accepting Applications state and makes it available to contacts for proposals.
+
+## What to do next
+
+To remove related parties when an applicant removes key personnel or an authorized representative, configure the related party extension point. See [Configure the related party extension point in Grants Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-config-gmp-fdtn-rpmanagement-ext-pt.md).
 
 **Parent Topic:**[Configure Grants Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-config-gmp-foundation.md)
 

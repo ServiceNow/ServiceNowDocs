@@ -10,7 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [scrum tasks, ServiceNow Otto, AI generation, CWM, story, agile, sprint, generate]
-breadcrumb: [Scrum tasks for stories, Agile in CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Scrum tasks for stories, Agile in CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate scrum tasks for a story with ServiceNow Otto

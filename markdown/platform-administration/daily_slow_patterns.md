@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Daily slow patterns, performance telemetry, Discovery]
 breadcrumb: [Stats Tools, System Diagnostics, Maintain and monitor, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Daily Slow Patterns

@@ -146,6 +146,38 @@ Service Problem Case Admin\[sn\_sprb\_mgmt.admin\]
 
 Enables you to create, read, and write the service problem case, the test runs, and the test definitions. Additionally, this role includes the ability to view the diagnostic test results and resolution task.
 
+</td></tr><tr><td>
+
+sn\_sprb\_mgmt.app\_admin
+
+</td><td>
+
+Granular admin role.
+
+</td></tr><tr><td>
+
+sn\_sprb\_mgmt.creator
+
+</td><td>
+
+Create access to service problem cases.
+
+</td></tr><tr><td>
+
+sn\_sprb\_mgmt.viewer
+
+</td><td>
+
+Read access to service problem cases.
+
+</td></tr><tr><td>
+
+sn\_sprb\_mgmt.writer
+
+</td><td>
+
+Write access to service problem cases.
+
 </td></tr></tbody>
 </table>## Tables
 

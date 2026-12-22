@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [CyberArk Certificate Manager SaaS certificate request]
 breadcrumb: [Certificate management with CyberArk Certificate Manager SaaS, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request certificates through CyberArk Certificate Manager SaaS
@@ -22,7 +24,7 @@ Submit a certificate request managed through CyberArk Certificate Manager SaaS u
 -   CyberArk credentials must have been configured. For more information, see [Configure CyberArk Certificate Manager SaaS credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/configure-cyberark-venafi-creds.md).
 -   Routing policies must have been configured. For more information, see [Create routing policies for CyberArk Certificate Manager SaaS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/create-routing-policy-cyberark.md).
 
-Role required: pki\_admin, pki\_user, or admin.
+Role required: sn\_disco\_certmgmt.pki\_admin, sn\_disco\_certmgmt.pki\_approver, sn\_disco\_certmgmt.pki\_user, sn\_disco\_certmgmt.certificate\_requester, or admin.
 
 ## Procedure
 
@@ -42,7 +44,7 @@ Role required: pki\_admin, pki\_user, or admin.
 
     For a description of the field values, see [Certificate request form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/req-new-cert-form-table-fields.md).
 
-    **Note:** A configured routing policy is applied automatically based on certificate attributes. For more information, see [Create routing policies for CyberArk Certificate Manager SaaS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/create-routing-policy-cyberark.md)
+    **Warning:** A configured routing policy is applied automatically based on certificate attributes. The **Application Name** and **Issuing Template Alias** fields in the routing policy are mandatory and must match the values in your CyberArk portal. For more information, see [Create routing policies for CyberArk Certificate Manager SaaS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/create-routing-policy-cyberark.md).
 
 5.  Select **Submit**.
 

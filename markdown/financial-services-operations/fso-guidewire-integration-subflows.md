@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/f
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-breadcrumb: [Guidewire, Integrate, Financial Services Operations \(FSO\)]
+reading_time_minutes: 2
+breadcrumb: [Integrations, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Financial Services Operations Integration with Guidewire subflows
@@ -254,5 +256,4 @@ Get Personal Auto Claim
 Based on the Claim ID, this subflow retrieves a specific personal claim from Guidewire.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Financial Services Operations Integration with Guidewire](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integration-with-guidewire-landing-page.md)
-
+</table>

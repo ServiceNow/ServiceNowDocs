@@ -5,9 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/government-industry/psds-config-gmp-fdtn-rpmanagement-ext-pt.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-29"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
+keywords: [related party, extension point, RPManagement, key personnel, authorized representative]
 breadcrumb: [Foundation, Grants Management, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the related party extension point in Grants Management
@@ -16,7 +19,7 @@ Remove related parties from a proposal when an applicant removes key personnel o
 
 ## About this task
 
-The Add Authorized Representative and Key Personnel intake activities requires an implementation of the `sn_svc_appl_info.RPManagement` extension point. When an applicant is deleted from a proposal, the system calls each implementation of this extension point to remove the related party records for that applicant.
+When an applicant removes key personnel or an authorized representative from a proposal, the system calls each implementation of the `sn_svc_appl_info.RPManagement` extension point to remove the related party records for that individual. Implement this extension point so that related parties are removed along with the key personnel or authorized representative.
 
 ## Before you begin
 

@@ -11,6 +11,14 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [Create obligations, Obligation extraction, AI obligations, Recurring obligation task, Recurring schedule]
 breadcrumb: [Obligation Management, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create obligations using AI
@@ -39,15 +47,15 @@ The manage contract repository agentic workflow uses AI agents to extract key co
 
 1.  Open a contract repository record where you want to review the extract information.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d560846e144">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d572247e148">
 
 Method
 
-</th><th align="left" id="d560846e147">
+</th><th align="left" id="d572247e151">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d560846e153">
+</th></tr></thead><tbody><tr><td id="d572247e157">
 
 **Contract Workspace**
 
@@ -60,7 +68,7 @@ Steps
 5.  Select the contract repository record.
 
 
-</td></tr><tr><td id="d560846e200">
+</td></tr><tr><td id="d572247e204">
 
 **Workspace used by your application**
 
@@ -72,7 +80,7 @@ Steps
 4.  Select the contract repository record.
 
 
-</td></tr><tr><td id="d560846e227">
+</td></tr><tr><td id="d572247e231">
 
 **Email notification**
 
@@ -167,15 +175,15 @@ Role required: sn\_cm\_obligation.obligation\_fulfiller
 
 1.  Open an executed contract from the your workspace.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d560846e609">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d572247e615">
 
 Method
 
-</th><th align="left" id="d560846e612">
+</th><th align="left" id="d572247e618">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d560846e618">
+</th></tr></thead><tbody><tr><td id="d572247e624">
 
 **Contract Workspace**
 
@@ -188,7 +196,7 @@ Steps
 5.  Select an active contract repository record.
 
 
-</td></tr><tr><td id="d560846e666">
+</td></tr><tr><td id="d572247e672">
 
 **Workspace used by your application**
 
@@ -230,15 +238,15 @@ Role required: sn\_cm\_obligation.obligation\_fulfiller
 
 1.  Open an obligation from the workspace that you are using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d560846e814">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d572247e822">
 
 Method
 
-</th><th align="left" id="d560846e817">
+</th><th align="left" id="d572247e825">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d560846e823">
+</th></tr></thead><tbody><tr><td id="d572247e831">
 
 **Contract Workspace**
 
@@ -251,7 +259,7 @@ Steps
 5.  Select an active obligation record.
 
 
-</td></tr><tr><td id="d560846e871">
+</td></tr><tr><td id="d572247e879">
 
 **Workspace used by your application**
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [product non-conformance, related list, case task, root cause analysis, RCA, corrective actions, containment actions, Cost of Poor Quality, CoPQ, task SLA, Manufacturing Commercial Operations]
 breadcrumb: [Product non-conformance, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Product non-conformance

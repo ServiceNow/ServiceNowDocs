@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow integrations with Microsoft Teams in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Collaborate on a task record using Microsoft Teams in Service Operations Workspace
@@ -52,15 +54,15 @@ When you view or import a Microsoft Teams chat conversation for a task record, t
 
 6.  To import a chat conversation, perform one of the following actions.
 
-<table id="choicetable_tnl_jfr_vsb"><thead><tr><th align="left" id="d123881e238">
+<table id="choicetable_tnl_jfr_vsb"><thead><tr><th align="left" id="d295157e240">
 
 Option
 
-</th><th align="left" id="d123881e241">
+</th><th align="left" id="d295157e243">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d123881e247">
+</th></tr></thead><tbody><tr><td id="d295157e249">
 
 **Import a chat from any conversation**
 
@@ -71,7 +73,7 @@ Description
 3.  Select the chat and select **Import**.
 
 
-</td></tr><tr><td id="d123881e277">
+</td></tr><tr><td id="d295157e279">
 
 **Import a chat from a conversation in which you are a member**
 

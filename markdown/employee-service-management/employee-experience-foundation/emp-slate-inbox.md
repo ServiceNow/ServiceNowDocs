@@ -33,7 +33,7 @@ You can use the filters to view and track the tasks and requests from the follow
 
 ## Tasks and requests pages
 
-EmployeeWorks Web App provides task and request detail pages with all the context that an employee needs. Task and request types natively render with the full AI-native experience with AI Insights for approvals. For other types, the tasks and requests provides a link to Employee Center.
+EmployeeWorks Web App provides task and request detail pages with all the context that an employee needs. Task and request types render with the entire AI-assisted experience with AI Insights for approvals. For other types, the tasks and requests provides a link to Employee Center.
 
 ## Filter and sort options in Tasks and requests
 
@@ -42,6 +42,12 @@ Requests and tasks support different filter options to help employees manage lon
 Requests support a **30 days** and a **90 days** filter. The filter applies to requests created or updated within the selected range. The default is **30 days** to improve performance and page load time.
 
 Tasks support **Due date** and **Task type** filter options. It also has sort options within **Task type** and **Due date** filters to narrow your search further and navigate a long list of to-dos. Task filters are configurable. For more information, see [Task configuration enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/es-task-configuration.md).
+
+Apart from the filters, you can quickly move between your **Open** and **Completed** tasks on the **Tasks** tab. For the **Requests** tab, the options are **Open** and **Closed**. The quick filters are separate from the more comprehensive **Filters** options on the page.
+
+If there are no tasks on the Tasks and requests page, you can opt in to automatically switch tabs to the requests page. For more information on opt in, see [Opt in to tab switch on Tasks and requests page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/tab-switch-tnr-ewwa.md).
+
+**Note:** The tab switch does not work if you're navigating to a bookmarked or saved page.
 
 ## AI prioritization and summaries
 

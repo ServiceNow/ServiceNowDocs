@@ -8,7 +8,7 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [product inventory, closed loop, order fulfillment, sold product, TMF637, inventory lifecycle, MACD orders, suspend resume disconnect]
-breadcrumb: [Explore, Sales Customer Relationship Management for Telecommunications, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Order management for SOMT, Explore, Sales Customer Relationship Management for Telecommunications, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
 # Product inventory and closed-loop order fulfillment
@@ -34,7 +34,7 @@ The order manages the inventory record throughout its lifecycle. As domain order
 |-------|-----------|
 |Catalog-driven inventory instantiation|Creates product inventory records from the same PSR catalog definition used to configure and price the quote. Inventory is created at order approval with placeholders for all specifications, and activates as domain orders close during fulfillment.|
 |Automatic inventory state management|Transitions inventory records through Installation Pending, Active, Change Pending, Suspended, and Inactive states automatically as the order progresses. No manual inventory updates are required after order approval.|
-|MACD order support|Supports modify, add, change, and disconnect \(MACD\) order types directly against product inventory records. Change, suspend, resume, and disconnect orders act on Active or Suspended inventory records without requiring new catalog entries.|
+|MACD order support|Supports move, add, change, and disconnect \(MACD\) order types directly against product inventory records. Change, suspend, resume, and disconnect orders act on Active or Suspended inventory records without requiring new catalog entries. A change order can also move a customer to a new product offering in the same product family while reusing the existing product inventory records. To learn more, see [Changing a product offering within the same product family](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/change-offer-same-product-family-somt.md).|
 |Closed-loop activation feedback|Receives activation confirmation responses from downstream provisioning systems and uses them to close domain orders, update inventory states, and close the customer order automatically. Reduces manual follow-up between fulfillment and operations teams.|
 |TMF637 product inventory alignment|Manages product inventory instantiation and lifecycle in alignment with the TM Forum TMF637 Product Inventory Management API standard. Supports standards-based integration with third-party provisioning and inventory systems.|
 |Unified inventory and order visibility|Tracks product inventory state alongside order status, domain order progress, and fulfillment tasks on one platform. Sales and operations teams share a single view of what is sold, what is provisioned, and what is active.|
@@ -51,7 +51,7 @@ The instantiation sequence is as follows:
 
 **Note:** Depending on how the **sn\_ind\_tmt\_orm.enable\_prod\_invt\_for\_order\_management** system property is configured, the platform creates either sold product records or product inventory records. Only product inventory records support change, disconnect, suspend, and resume order types.
 
-## Inventory lifecycle states
+## Inventory life cycle states
 
 The product inventory record transitions through the following states as the order progresses:
 
@@ -69,7 +69,7 @@ Product inventory records support the following order types for managing the cus
 
 |Order type|Description|
 |----------|-----------|
-|Change|Modifies an existing product or service. Changed specifications transition to Change Pending during fulfillment and return to Active on completion.|
+|Change|Modifies an existing product or service. Changed specifications transition to Change Pending during fulfillment and return to Active on completion. When a change order moves the customer to a new product offering in the same product family, the reused product inventory record is updated. The record reflects the name, product offering, specification, model, and characteristic values of the new offering.|
 |Suspend|Temporarily deactivates a product or service. The inventory record transitions from Active to Suspended after all tasks and jobs complete.|
 |Resume|Reactivates a suspended product or service. The inventory record transitions from Suspended back to Active after all tasks and jobs complete.|
 |Disconnect|Permanently deactivates a product or service. The inventory record moves to Inactive after the order completes. Available for records in Active or Suspended states.|
@@ -84,6 +84,4 @@ This closed loop covers the following stages:
 -   Fulfillment systems activate the service and return a confirmation response.
 -   The platform closes the domain order and updates the associated product inventory specification to Active.
 -   When all domain orders close, the customer order closes and the inventory record reflects the fully activated service.
-
-Sales CRM for Telecommunications aligns closed-loop fulfillment to TM Forum Open API standards. TMF637 manages product inventory instantiation and lifecycle. TMF641 manages service order routing and activation responses.
 

@@ -1,5 +1,5 @@
 ---
-title: Edit Automated quality assurance skill
+title: Edit the automated quality assurance skill
 description: Edit the configuration of the Automated quality assurance skill to choose the inputs or parameters and display the location of the skill output.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/now-assist-for-csm/edit-quality-assurance-management-skill.html
@@ -10,12 +10,18 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
-breadcrumb: [Automated quality assurance, Activate ServiceNow Otto Skills, Configure, ServiceNow Otto for CSM, Customer Service Management]
+breadcrumb: [Activate the automated quality assurance skill, Use Automated Quality Assurance for CSM, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Edit Automated quality assurance skill
+# Edit the automated quality assurance skill
 
 Edit the configuration of the Automated quality assurance skill to choose the inputs or parameters and display the location of the skill output.
+
+## About this task
+
+Edit the configuration of the skill to choose the inputs or parameters and to display the location of the skill output. Some configuration options are read-only.
 
 ## Before you begin
 
@@ -23,26 +29,19 @@ Role required: admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Skills**.
+1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **Skills**.
 
     If you're already in the AI Admin Hub, select the **AI Skills** tab.
 
 2.  In the navigation pane, select the **Customer** workflow, and **CSM** as the product.
 
-3.  On the feature card that contains the default **Automated quality assurance** skill, select **View details**.
+3.  On the feature card for the automated quality assurance skill, select **Edit configuration**.
 
-4.  In the **All available skills** or **Active skills** section, select the **Options** icon \[Omitted image "csm-ws-dashboards-more-actions-icon.png"\] Alt text: More options next to the Automated quality assurance skill that you want to configure.
+    The first step of the guided setup appears.
 
-5.  Select **Edit**.
+    You can also select **View Details** on the feature card to get an overview of the skill along with its usage metrics and security &amp; governance guard rails.
 
-    -   The first step in the guided setup for Automated quality assurance skill is displayed.
-    -   Each skill configuration has a number of steps shown in the guided setup. The exact steps vary from skill to skill. A symbol next to each step indicates whether the step is completed, partially completed, or not completed.
-    -   Some configuration options are read-only.
-6.  Proceed to the next step when you have finished configuring the current step by selecting **Save and continue**.
-
-    You can return to a previous step by selecting **Back**.
-
-7.  Apply the new settings after reviewing your changes by selecting **Done**.
+4.  After you review your changes, select **Done** to apply the new settings.
 
 
 ## Result

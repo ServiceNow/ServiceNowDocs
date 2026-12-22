@@ -92,7 +92,7 @@ Required roles
 
 </td><td>
 
-One or more roles from the sys\_user\_role \[sys\_user\_role\] table that control access to the tool.
+The MCP Tools administrator selects one or more roles from the User Role \[sys\_user\_role\] table to determine which roles are allowed to access and use the tool. This control operates in conjunction with the existing controls.
 
 </td></tr><tr><td>
 

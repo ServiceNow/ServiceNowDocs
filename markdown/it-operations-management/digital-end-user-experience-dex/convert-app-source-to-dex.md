@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [convert application source, Visibility Content, DEX migration, sn\_acc\_vis\_content\_application]
 breadcrumb: [DEX advanced configuration, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Convert an application source to DEX

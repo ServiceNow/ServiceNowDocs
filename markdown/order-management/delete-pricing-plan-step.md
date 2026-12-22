@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configurable pricing plans, Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Delete a pricing plan step
@@ -20,15 +22,17 @@ Role required: sn\_csm\_pricing.pricelist\_administrator or sn\_csm\_pricing.pri
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Pricing** &gt; **Pricing Plans**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select the configurable pricing plan to be changed.
+3.  Navigate to **Pricing** &gt; **Pricing Plans**.
 
-4.  In the pricing plan, select the Pricing Plan Steps tab and then select the step number to be deleted.
+4.  Select the configurable pricing plan to be changed.
 
-5.  In the More actions menu, select **Delete**, and confirm that you want to delete the step.
+5.  In the pricing plan, select the Pricing Plan Steps tab and then select the step number to be deleted.
+
+6.  In the More actions menu, select **Delete**, and confirm that you want to delete the step.
 
     The step is removed from the pricing plan.
 

@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-03-09"
 reading_time_minutes: 1
 breadcrumb: [Implement, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure advanced Settings in Security Exposure Management Workspace

@@ -7,9 +7,11 @@ release: brazil
 product: Product Feedback
 classification: product-feedback
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Use, Feedback in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Improve efficiency and quality using refine records skill
@@ -18,7 +20,9 @@ Improve record quality using AI-assisted text refinement. The skill applies to t
 
 ## Before you begin
 
-The Refine record skill is activated by default. For more information on how to activate the skill if it isn't automatically activated or if you want to change the skill configuration, see [Configure AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/configuring-na-spm.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
+For more information on how to activate the skill, see [Configure AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/configuring-na-spm.md).
 
 If users with custom roles need access to this skill, update the ACLs for those roles. Also add those custom roles to the In product role.
 
@@ -52,15 +56,15 @@ This task is explained using Strategic Planning Workspace as the example.
 
 7.  When you're finished refining the content, you can replace the existing content with generated content, provide feedback, or copy it.
 
-<table id="choicetable_nly_n5h_1dc"><thead><tr><th align="left" id="d353688e170">
+<table id="choicetable_nly_n5h_1dc"><thead><tr><th align="left" id="d363699e178">
 
 Option
 
-</th><th align="left" id="d353688e173">
+</th><th align="left" id="d363699e181">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d353688e179">
+</th></tr></thead><tbody><tr><td id="d363699e187">
 
 **Provide feedback for the generated text**
 
@@ -68,7 +72,7 @@ Procedure
 
 If you think that the generated text was helpful, select the helpful icon \(\[Omitted image "icon-helpful-feedback.png"\] Alt text: Helpful icon.\). If you think that the generated text wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-nt-helpful.png"\] Alt text: Not helpful icon.\).This feedback improves the generative AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated summary and stores it in the generative AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d353688e202">
+</td></tr><tr><td id="d363699e210">
 
 **Copy the text**
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 2
 keywords: [Microsoft SQL Server connector, zero-copy connector, JDBC connector, relational database, data fabric]
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Microsoft SQL Server
@@ -75,29 +77,22 @@ The following table lists supported Microsoft SQL Server data types and the defa
 
 **Note:** Microsoft SQL Server data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
 
-|Microsoft SQL Server|Data fabric table|
-|--------------------|-----------------|
-|BIT|True/False|
-|TINYINT|Integer|
-|SMALLINT|Integer|
-|INT|Integer|
-|BIGINT|Long|
-|DECIMAL\(p, s\)|Decimal|
-|NUMERIC\(p, s\)|Decimal|
-|FLOAT\(n\)|Floating Point Number|
-|REAL|Floating Point Number|
-|DATE|Date|
-|TIME\(n\)|Basic Time|
-|DATETIME2\(n\)|Basic Date/Time|
-|SMALLDATETIME|Basic Date/Time|
-|DATETIMEOFFSET\(n\)|Date/Time|
-|CHAR\(n\)|Char|
-|VARCHAR\(n\)|String|
-|TEXT|String|
-|NCHAR\(n\)|Char|
-|NVARCHAR\(n\)|String|
-|NTEXT|String|
-|VARBINARY\(n\)|String|
+|Source data type|Data fabric table|
+|----------------|-----------------|
+|bigint|Long|
+|boolean|True/False|
+|char|Char|
+|date|Date|
+|decimal|Decimal|
+|double|Floating Point Number|
+|integer|Integer|
+|real|Floating Point Number|
+|smallint|Integer|
+|time|Basic Time|
+|timestamp|Basic Date/Time|
+|timestamp with time zone|Date/Time|
+|varbinary|String|
+|varchar|String|
 
 **Related topics**  
 

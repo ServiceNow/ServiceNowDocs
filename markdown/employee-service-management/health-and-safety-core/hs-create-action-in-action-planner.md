@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage actions in Action planner, Use, Health and Safety Core, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create and manage a safety action in the Action planner
@@ -46,15 +48,15 @@ With Action planner, you can manage actions in context while reviewing a Health 
 
 7.  To edit or open an action separately, select an option in the **Created actions** section.
 
-<table id="choicetable_cqz_333_ljc"><thead><tr><th align="left" id="d741874e160">
+<table id="choicetable_cqz_333_ljc"><thead><tr><th align="left" id="d758657e162">
 
 Option
 
-</th><th align="left" id="d741874e163">
+</th><th align="left" id="d758657e165">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d741874e169">
+</th></tr></thead><tbody><tr><td id="d758657e171">
 
 **Edit an existing action**
 
@@ -68,7 +70,7 @@ The inline **Edit action** form opens with the current fields pre-filled.
 3.  Update the fields as needed and select **Save**.
 
 
-</td></tr><tr><td id="d741874e198">
+</td></tr><tr><td id="d758657e200">
 
 **Open an action record in full**
 

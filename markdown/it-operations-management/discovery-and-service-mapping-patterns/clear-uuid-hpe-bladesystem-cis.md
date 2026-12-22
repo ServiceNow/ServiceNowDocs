@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [HPE BladeSystem discovery, serial number, UUID, cmdb\_ci\_hpe\_bladesystem\_enclosure, cmdb\_ci\_hpe\_bladesystem\_blade, cmdb\_serial\_number, scheduled job]
 breadcrumb: [HPE BladeSystem Enclosure, Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Clear UUID serial numbers from existing HPE BladeSystem CIs
@@ -31,13 +33,15 @@ After setting the **sn\_itom\_pattern.clear\_hpe\_serial\_numbers** MID Server p
 
 ## Procedure
 
-1.  In the navigation filter, enter `sysauto_script.list`.
+1.  Select **All**.
 
-2.  In the **Name** column, search for `Clear HPE Blade Serial Numbers`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select **Clear HPE Blade Serial Numbers**.
+3.  In the **Name** column, search for `Clear HPE Blade Serial Numbers`.
 
-4.  Select **Execute Now**.
+4.  Select **Clear HPE Blade Serial Numbers**.
+
+5.  Select **Execute Now**.
 
 
 **Parent Topic:**[HPE BladeSystem Enclosure Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/hpe-bladesystem-enclosure-discovery.md)

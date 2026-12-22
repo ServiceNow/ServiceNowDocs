@@ -1,5 +1,5 @@
 ---
-title: Enforce Scope Access Controls on New Tables
+title: Enforce scope access controls on newly created tables
 description: Use a system property to enforce cross-scope access checks for newly created tables.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-scope-access-controls-on-new-tables.html
@@ -12,13 +12,15 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Enforce Scope Access Controls on New Tables
+# Enforce scope access controls on newly created tables
 
 Use a system property to enforce cross-scope access checks for newly created tables.
 
 The table dictionary attribute `enforce_dot_walk_cross_scope_access=true` enforces dot-walk cross-scope access enforcement for the applicable table. This enforcement applies to dot-walking across scope boundaries using a reference field to the applicable table. When the **glide.script.dot\_walk.add\_attribute\_on\_table\_create** system property is not set to `false`, the attribute is added to the dictionary element of all new tables. This attribute is only added for new tables created after zBoot.
 
 Ensure that the **glide.script.dot\_walk.add\_attribute\_on\_table\_create** system property set to `true` in the System Properties \[sys\_properties\] table.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

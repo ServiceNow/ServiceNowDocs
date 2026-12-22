@@ -5,10 +5,13 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ba-chat-panel.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-02"
 reading_time_minutes: 1
-keywords: [Build Agent, ServiceNow Studio, ServiceNow IDE, access, development, AI agent, chat panel, Personal Development Instance, PDI, ServiceNow Otto, AI Agents, generative AI, agentic AI]
+keywords: [Build Agent, ServiceNow Studio, ServiceNow IDE, access, development, AI agent, chat panel, Personal Developer Instance, PDI, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Explore, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+category: task
 ---
 
 # Build Agent and Autonomous Engineer chat panel
@@ -19,7 +22,7 @@ Use the Build Agent or Autonomous Engineer chat panel to create or update an app
 
 \[Omitted image "ba-new-chat.png"\] Alt text: OTTO New Chat screen showing five quick-action buttons: Create an app, Update an app, Create a file, Update a file, and Add AI to an app.
 
-Continue your conversation in the chat panel until you're happy with the results.
+Continue your conversation in the chat panel until you're happy with the results.If you refresh the page, your chat remains available. When a chat reaches a threshold of the context window that the model supports, Build Agent and Autonomous Engineer compact and summarize the chat so that you can continue.
 
 <table id="table_x2g_4c2_m3c"><thead><tr><th>
 

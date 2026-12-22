@@ -7,9 +7,11 @@ release: brazil
 product: Critical Event Management
 classification: critical-event-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 1
 breadcrumb: [Report critical events, Critical Event Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Report a critical event as an employee
@@ -22,9 +24,9 @@ Role required: sn\_critical.user
 
 ## Procedure
 
-1.  Log in to the Employee Center.
+1.  Navigate to **All** &gt; **Self service** &gt; **Employee Center**.
 
-2.  Navigate to **Health and Safety** &gt; **Workplace Emergency**.
+2.  Navigate to **Help center** &gt; **Health and Safety** &gt; **Workplace Emergency**.
 
 3.  Select **Report Emergency**.
 
@@ -32,10 +34,10 @@ Role required: sn\_critical.user
 
     |Field|Description|
     |-----|-----------|
-    |What happened?|Describe the nature of the emergency or incident.|
-    |Where did it happen?|Select the specific location of the incident from predefined options.|
-    |...or describe location|Describe the location if the drop down options are not sufficient or applicable.|
-    |Additional Information|\(Optional\). Provide supplementary details, context, or clarification about the incident or emergency.|
+    |What happened?|Nature of the emergency or incident.|
+    |Where did it happen?|Specific location of the incident from predefined options.|
+    |...or describe location|Description of the location if the drop down options aren't sufficient or applicable.|
+    |Additional Information|Supplementary details such as context or clarification about the incident or emergency.|
 
 5.  Choose to submit the report immediately or later.
 

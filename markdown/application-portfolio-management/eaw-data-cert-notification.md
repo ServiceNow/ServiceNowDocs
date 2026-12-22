@@ -7,14 +7,16 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Working with data certification, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with data certification, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Data certification task notifications
 
 When a data certification policy runs in the Enterprise Architecture Workspace, the system automatically sends email notifications to task assignees as due dates approach. This notification behavior is provided by the CMDB Data Manager and does not require additional configuration in the Enterprise Architecture Workspace.
 
-You can control when notifications are sent by setting the **Days to complete** field when creating a certification policy and by enabling notifications in the CMDB Workspace Data Manager settings. For more information, see [Create a certification policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-policy.md) and [Components related to CMDB Data Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/components-cmdb-data-manager.md).
+You can control when notifications are sent by setting the **Days to complete** field when creating a certification policy and by enabling notifications in the CMDB Workspace Data Manager settings. For more information, see [Create a certification policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-policy.md) and .
 
 ## Notification configuration
 
@@ -46,6 +48,4 @@ After a certification task is created and notifications are enabled, the system 
 When you receive a due date notification, use the task number in the email subject to locate the certification task. For information about reviewing and completing certification tasks, see [Review and certify data certification tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-approve-data-cert-tasks.md).
 
 After the task is closed, no further notifications are sent for that task.
-
-**Parent Topic:**[Working with data certification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-work-with-data-cert.md)
 

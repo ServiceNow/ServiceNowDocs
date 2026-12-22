@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 11
 breadcrumb: [Reserve workplace items, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create neighborhood reservations
@@ -32,15 +34,15 @@ Role required: sn\_wsd\_core.workplace\_user
 
 1.  Select any of the following context menu navigation options to make a neighborhood reservation.
 
-<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d764158e80">
+<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d781951e82">
 
 Location
 
-</th><th align="left" id="d764158e83">
+</th><th align="left" id="d781951e85">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d764158e89">
+</th></tr></thead><tbody><tr><td id="d781951e91">
 
 **Application navigation filter**
 
@@ -48,7 +50,7 @@ Steps
 
 Navigate to **All** &gt; **Workplace Reservation Management** &gt; **Portal** &gt; **New Reservation**.
 
-</td></tr><tr><td id="d764158e113">
+</td></tr><tr><td id="d781951e115">
 
 **From Employee Center Portal**
 

@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-03-24"
 reading_time_minutes: 1
-breadcrumb: [Set up the Merit Review, Set up a grant program, Grants Management Program Setup, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Set up the Merit Review, Set up a grant program, Grants Management Program Setup, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add external reviewer groups in Grants Management
@@ -32,7 +34,7 @@ The Review Team activity allows the assignment of one or multiple groups who wil
 
 2.  Select the group.
 
-    A merit review group must already have been configured for them to show up in this step. For more information on configuring external review groups, see .
+    A merit review group must already have been configured for them to show up in this step. For more information on configuring external review groups, see [Configure a external \(merit\) review group in Grants Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-config-gmp-merit-review-group.md).
 
 3.  Select **Save**, then select **Mark Complete**.
 

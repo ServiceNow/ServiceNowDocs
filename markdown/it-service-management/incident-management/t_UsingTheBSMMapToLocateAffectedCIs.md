@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing incidents, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View affected CIs in the Dependency Views map
@@ -30,15 +32,15 @@ Use the **Configuration Item** field when a single CI is the cause of the incide
 
 1.  On the Incident form, associate the CIs.
 
-<table id="choicetable_crl_z1k_yy"><thead><tr><th align="left" id="d81850e75">
+<table id="choicetable_crl_z1k_yy"><thead><tr><th align="left" id="d274666e77">
 
 From where
 
-</th><th align="left" id="d81850e78">
+</th><th align="left" id="d274666e80">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d81850e84">
+</th></tr></thead><tbody><tr><td id="d274666e86">
 
 **Configuration item field**
 
@@ -46,7 +48,7 @@ Action
 
 Select the lookup icon \(\[Omitted image "look-up-icon.png"\] Alt text: The Look up icon\) beside the field and select the CI.
 
-</td></tr><tr><td id="d81850e99">
+</td></tr><tr><td id="d274666e101">
 
 **Affected CIs related list**
 

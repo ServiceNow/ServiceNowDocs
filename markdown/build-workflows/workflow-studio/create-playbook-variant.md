@@ -8,8 +8,10 @@ product: Workflow Studio
 classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-breadcrumb: [Playbook variants, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+reading_time_minutes: 2
+breadcrumb: [Playbook variants, Design playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a playbook variant
@@ -32,21 +34,21 @@ Role required: admin or playbook.admin
 
 5.  Fill in the following fields.
 
-<table id="choicetable_oqd_gxb_hdc"><tbody><tr><td id="d163544e94">
+<table id="choicetable_oqd_gxb_hdc"><tbody><tr><td id="d164952e96">
 
 **Variant name**
 
 </td><td>
 
-Enter a unique, user-facing name for your playbook variant. This name appears to agents and fulfillers when this variant runs.
+Enter a name for the playbook variant.
 
-</td></tr><tr><td id="d163544e106">
+</td></tr><tr><td id="d164952e108">
 
 **Conditions**
 
 </td><td>
 
-In the condition builder, select or enter a field, operator, and value.**Note:** To learn more about condition builders, see [Condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_ConditionBuilder.md).
+In the condition builder, select or enter a field, operator, and value. This condition defines when the variant runs.**Note:** To learn more about condition builders, see [Condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_ConditionBuilder.md).
 
 Add more conditions for this variant to run, as needed.
 
@@ -101,13 +103,15 @@ Description
 
 </td><td>
 
-Enter a unique, user-facing name for your playbook variant. This name appears to agents and fulfillers when this variant runs.
+Name for the playbook variant.
 
 </td></tr><tr><td>
 
 **Conditions**
 
 </td><td>
+
+Conditions that defines when the playbook variant runs.
 
 In the condition builder, select or enter a field, operator, and value. To learn more about condition builders, see [Condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_ConditionBuilder.md).
 

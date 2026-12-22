@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View Event Management license usage
@@ -30,15 +32,15 @@ The **Event Management - Node Count Store** job calculates the number of unique 
 
     The table is filled automatically based on the alerts in the system. The user has no permission to edit the table. It is used to calculate the usage of the Event Management licensing.
 
-<table id="choicetable_vkj_tnb_dbb"><thead><tr><th align="left" id="d764357e112">
+<table id="choicetable_vkj_tnb_dbb"><thead><tr><th align="left" id="d789297e114">
 
 Column
 
-</th><th align="left" id="d764357e115">
+</th><th align="left" id="d789297e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d764357e121">
+</th></tr></thead><tbody><tr><td id="d789297e123">
 
 **CMDB CI**
 
@@ -46,7 +48,7 @@ Description
 
 The CI that is bound to the alert that is generated from the event. If there is a value for this field, the **Node** field is empty.
 
-</td></tr><tr><td id="d764357e133">
+</td></tr><tr><td id="d789297e135">
 
 **Node**
 
@@ -54,7 +56,7 @@ The CI that is bound to the alert that is generated from the event. If there is 
 
 The string value of the **Node** field of the event. If there is a value for this field, the **CMDB CI** field is empty.
 
-</td></tr><tr><td id="d764357e148">
+</td></tr><tr><td id="d789297e150">
 
 **Type**
 
@@ -65,7 +67,7 @@ One of these values:-   Unknown - A CI has not bound to the generated alert.
 -   PaaS - The source of the event was Platform as a Service.
 
 
-</td></tr><tr><td id="d764357e169">
+</td></tr><tr><td id="d789297e171">
 
 **Is licensable**
 

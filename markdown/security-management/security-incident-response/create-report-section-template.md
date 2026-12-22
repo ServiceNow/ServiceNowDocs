@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure Major Security Incident status reports, Manage MSIM status reports, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a Report Section Template
@@ -38,15 +42,15 @@ Role required: sn\_msi.workspace\_manager
 
 5.  On the Report section template form, fill in the fields.
 
-<table id="choicetable_mmr_gym_ysb"><thead><tr><th align="left" id="d184542e125">
+<table id="choicetable_mmr_gym_ysb"><thead><tr><th align="left" id="d189251e129">
 
 Field
 
-</th><th align="left" id="d184542e128">
+</th><th align="left" id="d189251e132">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d184542e134">
+</th></tr></thead><tbody><tr><td id="d189251e138">
 
 **Name**
 
@@ -54,7 +58,7 @@ Description
 
 Name of the Report template section. For example, Summary.
 
-</td></tr><tr><td id="d184542e143">
+</td></tr><tr><td id="d189251e147">
 
 **Table**
 
@@ -62,7 +66,7 @@ Name of the Report template section. For example, Summary.
 
 Name of the report template table.
 
-</td></tr><tr><td id="d184542e152">
+</td></tr><tr><td id="d189251e156">
 
 **Active**
 
@@ -70,7 +74,7 @@ Name of the report template table.
 
 Select the check box to create a report section for the selected template in the MSIM workspace.**Note:** If the check box is unselected, the MSI Manager can’t create a report section for this template in the MSIM workspace.
 
-</td></tr><tr><td id="d184542e164">
+</td></tr><tr><td id="d189251e168">
 
 **MSI report template**
 
@@ -78,7 +82,7 @@ Select the check box to create a report section for the selected template in the
 
 The MSI Report Template name for which the report is divided into sections.
 
-</td></tr><tr><td id="d184542e174">
+</td></tr><tr><td id="d189251e178">
 
 **Order**
 
@@ -86,7 +90,7 @@ The MSI Report Template name for which the report is divided into sections.
 
 The order in which the report sections will be rendered.
 
-</td></tr><tr><td id="d184542e183">
+</td></tr><tr><td id="d189251e187">
 
 **Icon**
 
@@ -94,7 +98,7 @@ The order in which the report sections will be rendered.
 
 Use the icon to display system icons in the report.
 
-</td></tr><tr><td id="d184542e192">
+</td></tr><tr><td id="d189251e196">
 
 **Hint**
 
@@ -102,7 +106,7 @@ Use the icon to display system icons in the report.
 
 Use the hint text to guide the report creation. Within the report, the hint text is displayed under the section title.
 
-</td></tr><tr><td id="d184542e201">
+</td></tr><tr><td id="d189251e205">
 
 **Editor - Body**
 

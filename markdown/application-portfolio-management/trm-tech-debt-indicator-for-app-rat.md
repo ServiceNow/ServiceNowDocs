@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Tech debt indicator score for application rationalization
@@ -30,26 +32,26 @@ Following is the logic to generate the TRM technical debt indicator score:
 
 -   Compliant Applications
 
-    If a Business Application \(BA\) is listed in the TPM Discovered Technologies \(sn\_apm\_tpm\_discovered\_technology\) but not in the TRM Technical Debts \(sn\_apm\_trm\_standards\_technical\_debt\), then the application is considered as compliant.
+    If a Business Application \(BA\) is listed in the TPM discovered technologies \(sn\_apm\_tpm\_discovered\_technology\) but not in the TRM Technical Debts \(sn\_apm\_trm\_standards\_technical\_debt\), then the application is considered as compliant.
 
     -   Tech debt score: 0
     -   Normalized value: 10
 -   Unassessed Applications \(Not Discovered\)
 
-    If a business application isn’t found in the TPM Discovered Technologies table:
+    If a business application isn’t found in the TPM discovered technologies table:
 
     -   The application isn’t assessed
     -   No score is assigned
 -   Non-compliant applications
 
-    If a business application is found in both the TPM Discovered Technologies and TRM Technical Debts:
+    If a business application is found in both the TPM discovered technologies and TRM Technical Debts:
 
     -   The application is considered non-compliant
     -   Tech Debt score: Based on the number of non-compliant technologies \(range: 1–10\)
     -   Normalized value: From 1 through 10
 -   Hardware-Only Applications
 
-    If a business application is found in the TPM Discovered Technologies but only has hardware associated and isn’t listed in the TRM Technical Debts table:
+    If a business application is found in the TPM discovered technologies but only has hardware associated and isn’t listed in the TRM Technical Debts table:
 
     -   The application isn’t assessed
     -   No score is assigned
@@ -60,7 +62,7 @@ You must run the following scheduled jobs to populate the TPM and TRM data in EA
 
 -   Populate TPM Discovered Technologies and Lifecycles
 
-    This job populates the technology life-cycle data in the TPM Technology Lifecycle \[sn\_apm\_tpm\_technology\_lifecycle\] table.
+    This job populates the technology life-cycle data in the TPM technology lifecycle \[sn\_apm\_tpm\_technology\_lifecycle\] table.
 
     **Note:** The data includes end of support date, end of extended support date, and end of life date for your software products and hardware models.
 
@@ -68,7 +70,7 @@ You must run the following scheduled jobs to populate the TPM and TRM data in EA
 
 -   Populate TRM technical debts in the EA Workspace
 
-    This job updates the Technical Debt \[sn\_apm\_trm\_standards\_technical\_debt\] table with the latest technical debt data for your software products that is available in the TPM Discovered Technology \[sn\_apm\_tpm\_discovered\_technology\] table.
+    This job updates the Technical Debt \[sn\_apm\_trm\_standards\_technical\_debt\] table with the latest technical debt data for your software products that is available in the TPM discovered technology \[sn\_apm\_tpm\_discovered\_technology\] table.
 
     **Note:** The Populate TRM technical debts in the EA Workspace scheduled job are available only the Software Asset Management \(SAM\) Foundation or Software Asset Management \(SAM\) Professional plugin is installed.
 
@@ -88,8 +90,6 @@ The Technical Debt indicator score is available as a column on the Application R
 ## Technical Debt indicator as bubble size on the Application Rationalization Bubble Chart page
 
 The Technical Debt indicator is listed in the Bubble Size list under the Settings of the Bubble Chart page. You can select the indicator from the Bubble Size list to see its score for business applications in the X and Y axes.\[Omitted image "eaw-tech-debt-indicator-bubble-chart.png"\] Alt text: Selecting Technical Debt score as a bubble size on the Bubble Chart page of the Application Rationalization
-
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-reference.md)
 
 **Related topics**  
 

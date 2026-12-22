@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Use, Insurance claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use the insurance claims workflow, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Insurance claims landing pages and workspaces
@@ -85,7 +87,7 @@ In the Insurance claims application, you can use section tabs to add information
 |Section tab|Description|
 |-----------|-----------|
 |Playbook|Displays the responses to the FNOL intake playbook.|
-|Claim summary|Displays a summary of the claim. See [Reviewing claims in the claim summary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-claims/insurance-claims-flow-workspace.md).|
+|Claim summary|Displays a summary of the claim. See [Reviewing claims in the claim summary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown).|
 |Details|Contains the details on the claim case record, such as the case number, consumer or account, insurance policy, case status, or case work notes.|
 |Customer information|Contains the workspace cards that show the customer record details, policy overview, claim overview, insurance policy details, case history, or recent phone and chat interactions.|
 |Task SLAs|Displays the associated task service level agreements \(SLAs\).|

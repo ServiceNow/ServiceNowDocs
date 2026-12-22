@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Scheduling your teams' work, Scheduling, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Analyze your staff alignment using Demand Forecast
@@ -44,15 +46,15 @@ Using Demand Forecast, you can:
 
     You can click the filter icon and select the assignment groups and shift plans for which you want to view the staff alignment.
 
-<table id="choicetable_pwx_2tw_nnb"><thead><tr><th align="left" id="d125991e140">
+<table id="choicetable_pwx_2tw_nnb"><thead><tr><th align="left" id="d87892e142">
 
 To analyze staff alignment
 
-</th><th align="left" id="d125991e143">
+</th><th align="left" id="d87892e145">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d125991e149">
+</th></tr></thead><tbody><tr><td id="d87892e151">
 
 **For each day**
 
@@ -72,7 +74,7 @@ You can also view the number of agents you have and the demand for every hour fo
 |Yellow|The number of agents you have scheduled are more than the demand you have for that hour.|
 |Red|The number of agents you have scheduled are less than the demand you have for that hour.|
 
-</td></tr><tr><td id="d125991e227">
+</td></tr><tr><td id="d87892e229">
 
 **For a given week**
 

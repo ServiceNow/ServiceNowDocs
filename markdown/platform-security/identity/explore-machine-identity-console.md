@@ -8,7 +8,7 @@ product: Identity
 classification: identity
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 6
 breadcrumb: [Machine Identity Console, Identity]
 ---
 
@@ -93,15 +93,32 @@ To turn off the Machine Identity Console, set **identity.mi.enabled** to `false`
 |**identity.mi.sampling.window.in.minutes**|`1`|Sampling window, in minutes.|
 |**identity.mi.sampling.per.window.threshold**|`500`|Sampling window threshold.|
 |**identity.mi.sampling.block.ratio**|`0`|Random sampling ratio.|
+|**identity.mi.delegated.enabled**|`true`|Machine Identity Delegated feature flag.|
+|**identity.mi.delegated.buffer.size**|`2097152`|Machine Identity Delegated buffer size.|
+|**identity.mi.delegated.max.volume.allowed**|`30000000`|Maximum number of records allowed in the Machine Identity Delegated Request table. If the total number of records exceeds this value, the delegated capture pipeline is disabled independently of machine-to-machine capture.|
+|**identity.mi.delegated.sampling.enabled**|`false`|Machine Identity Delegated sampling feature flag.|
+|**identity.mi.delegated.sampling.window.in.minutes**|`1`|Machine Identity Delegated sampling window, in minutes.|
+|**identity.mi.delegated.sampling.per.window.threshold**|`500`|Machine Identity Delegated sampling window threshold.|
+|**identity.mi.delegated.sampling.block.ratio**|`0`|Machine Identity Delegated random sampling ratio.|
+|**identity.mi.max.volume.allowed**|`30000000`|Maximum number of records allowed in the Machine Identity Request table. If the total number of records exceeds this value, Machine Identity Management is disabled.|
+
+If the number of records in the Machine Identity Request table exceeds **identity.mi.max.volume.allowed**, Machine Identity Management is disabled. If the number of records in the Machine Identity Delegated Request table exceeds **identity.mi.delegated.max.volume.allowed**, the delegated capture pipeline is disabled. The scheduled jobs **Disable Machine Identity Feature If Threshold Exceeded** and **Disable Machine Identity Delegated Feature If Threshold Exceeded** handle these limits.
 
 ## Machine Identity Console tables
+
+To open these tables, type the table name followed by `.list` in the filter navigator. For example, type `sys_mi_resource_filter.list` to open the MI Resource Filters table.
 
 |Navigation entry|Table|Retention|
 |----------------|-----|---------|
 |MI Requests|`sys_mi_request`|30 days|
 |MI User Trackers|`sys_mi_user_tracker`|180 days|
 |MI Resource Filters|`sys_mi_resource_filter`|Not stated|
-|MI Resources|Not confirmed|Not stated|
+|MI Resources|`sys_mi_resource`|Not stated|
+|MI Delegated Request|`sys_mi_delegated_request`|Not stated|
+|MI Request IP|`sys_mi_request_ip`|Not stated|
+|MI Auth Config|`sys_mi_auth_config`|Not stated|
+|MI Risk Category|`sys_mi_risk_category`|Not stated|
+|MI Risk Compliance Score|`sys_mi_risk_compliance_score`|Not stated|
 
 ## Resource filters
 

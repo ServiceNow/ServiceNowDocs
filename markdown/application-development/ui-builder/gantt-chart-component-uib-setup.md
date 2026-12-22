@@ -1,6 +1,6 @@
 ---
 title: Gantt Chart component setup
-description: The Gantt Chart is a commonly used graphical depiction of a project schedule. It’s a type of bar chart that shows the start and finish dates of various project elements such as planning and dependencies.Configure the behavior and personalization settings of your Gantt Chart component with these properties.Select event handlers to configure the events provided with the Gantt Chart component. Event handlers work with data resources to link the Gantt Chart actions to the data you want to display to your users.
+description: The is a commonly used graphical depiction of a project schedule. It’s a type of bar chart that shows the start and finish dates of various project elements such as planning and dependencies.Configure the behavior and personalization settings of your component with these properties.Select event handlers to configure the events provided with the component. Event handlers work with data resources to link the actions to the data you want to display to your users.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/gantt-chart-component-uib-setup.html
 release: brazil
@@ -8,61 +8,58 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 20
+reading_time_minutes: 18
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Gantt Chart component setup
 
-The Gantt Chart is a commonly used graphical depiction of a project schedule. It’s a type of bar chart that shows the start and finish dates of various project elements such as planning and dependencies.
+The  is a commonly used graphical depiction of a project schedule. It’s a type of bar chart that shows the start and finish dates of various project elements such as planning and dependencies.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Gantt Chart that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "gantt-chart-component-content-tree.png"\] Alt text: Gantt Chart component in the content tree.
+    \[Omitted image "image.gantt-chart-component-content-tree"\] Alt text: Gantt Chart component in the content tree.
 
 2.  Select the Gantt Chart component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Gantt Chart label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The configuration options appear in the setup panel on the right.
 
-    \[Omitted image "gantt-chart-component-config-options.png"\] Alt text: Gantt Chart component configuration options.
+    \[Omitted image "image.gantt-chart-component-config-options"\] Alt text: Gantt Chart component configuration options.
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## Gantt Chart component properties
 
-Configure the behavior and personalization settings of your Gantt Chart component with these properties.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the behavior and personalization settings of your  component with these properties.
 
 ### Configuration types and sections
 
-Gantt Chart configuration is divided based on type of capability required and section of affected part. The Gantt Chart types and sections help to find the required properties easily and configure them.
+ configuration is divided based on type of capability required and section of affected part. The  types and sections help to find the required properties easily and configure them.
 
 -   **Gantt Chart configuration types**
 
-    Gantt Chart configuration is divided into three types, Basic, Standard, and Advanced.
+     configuration is divided into three types, Basic, Standard, and Advanced.
 
     -   Basic: The Basic type configuration needs a minimum of setup and data to operate, as it’s a read-only Gantt mode. Basic type has a constrained set of features.
     -   Standard: The Standard type configuration includes more than what is necessary, but also has a few features that can be changed. The Standard type is meant for users who want more than absolutely necessary features but don't want to spend much time for configuring everything.
-    -   Advanced: The Advanced type configuration includes all the properties and is intended for advanced users who are at ease and want complete control over every aspect of the Gantt Chart. It also includes some advanced properties to change the appearance and functionality of the Gantt Chart.
+    -   Advanced: The Advanced type configuration includes all the properties and is intended for advanced users who are at ease and want complete control over every aspect of the . It also includes some advanced properties to change the appearance and functionality of the .
     |Feature|Gantt Chart type|
     |-------|----------------|
     | |Basic|Standard|Advanced|
@@ -81,7 +78,7 @@ Gantt Chart configuration is divided based on type of capability required and se
 
 -   **Gantt Chart configuration sections**
 
-    Gantt Chart configuration is divided into seven sections to make it easier for the users to find configuration based on the usage group. Some properties are dynamically shown or hidden based on the other properties or configuration type selection to guide you through the setup process.
+     configuration is divided into seven sections to make it easier for the users to find configuration based on the usage group. Some properties are dynamically shown or hidden based on the other properties or configuration type selection to guide you through the setup process.
 
     -   Type: Configuration for the chart type, such as read-only and layout selection.
     -   Label: Configuration for the chart's label and sidebar, such as title, subtitle, and sidebar.
@@ -91,7 +88,7 @@ Gantt Chart configuration is divided based on type of capability required and se
         -   Grid Settings: Configuration includes Grid section behavior changes, such as sorting and grid side width.
         -   Timeline Settings: Configuration includes Timeline section behavior changes, such as showing the current, start or end date for a project, and changing the zoom level.
     -   Advanced Control: Configuration includes advanced use case settings, such as changing scales and calendar data.
-    **Note:** If all the properties are hidden in a section based on the Gantt Chart type and/or any other dependent properties, the section itself is hidden.
+    **Note:** If all the properties are hidden in a section based on the  type and/or any other dependent properties, the section itself is hidden.
 
 
 |Field|Property|Description|
@@ -131,7 +128,7 @@ columns
 
 </td><td>
 
-Option to configure the columns array on the table side of the Gantt Chart. Each column has its own data model. For more details, see the Columns sample snippet.Columns are the important building block for defining columns in the Gantt Chart, which are used to display tabular data on the left side of the chart.
+Option to configure the columns array on the table side of the . Each column has its own data model. For more details, see the Columns sample snippet.Columns are the important building block for defining columns in the , which are used to display tabular data on the left side of the chart.
 
 -   `name`: Unique name of the column.
 -   `label`: Title of the column shown on the header of the column.
@@ -172,7 +169,7 @@ tasks
 
 </td><td>
 
-List of records to be shown on Gantt Chart for data model of individual task. The object must contain id, startDate, endData, and key matching with the column name. A parent key must be present and the key value must match the parent id to create a hierarchical link between the data.
+List of records to be shown on  for data model of individual task. The object must contain id, startDate, endData, and key matching with the column name. A parent key must be present and the key value must match the parent id to create a hierarchical link between the data.
 
 Except for id and parent, all other key values must be in the format `{value: "", displayValue: ""}`, where displayValue specifies which value must be presented and the value is used internally for the calculation purpose for various column types.
 
@@ -188,7 +185,7 @@ rowContextMenuItems
 
 </td><td>
 
-Options of the row context menu define the options that need to be displayed on the row context menu action button to enable extra functionality for the Gantt Chart \(such as CRUD options on cells\)
+Options of the row context menu define the options that need to be displayed on the row context menu action button to enable extra functionality for the  \(such as CRUD options on cells\)
 
  Object structure:
 
@@ -207,7 +204,7 @@ cellContextMenuItems
 
 </td><td>
 
-Options for the cell context menu define the options that need to be displayed on the cell context menu action button to enable extra functionality for the Gantt Chart \(such as CRUD options on cells\).Object structure:
+Options for the cell context menu define the options that need to be displayed on the cell context menu action button to enable extra functionality for the  \(such as CRUD options on cells\).Object structure:
 
 -   `id`: Unique identification of the menu item.
 -   `label`: Label name of the menu item.
@@ -417,7 +414,7 @@ Option to manage the list of custom legend items to be shown in the legend side 
 |Field|Property|Description|
 |-----|--------|-----------|
 |Bar style config|barStyles|Option to set the bar's style and color as required.|
-|Enable colorBy feature|enableColorBy|Option to enable color-by feature for Gantt Chart.|
+|Enable colorBy feature|enableColorBy|Option to enable color-by feature for .|
 |Color-by column|colorByColumn|Option to specify on which column the color-by feature should be enabled on.|
 |Color-by field map|colorByMap|Map of the column value to its respective timeline bar color.|
 
@@ -430,7 +427,7 @@ Option to manage the list of custom legend items to be shown in the legend side 
 |Row group|rowGroup|Option to enable the grouping feature.|
 |Enable columns pinning|enableColumnsPinning|Option to allow the user to pin the required columns to the left or right side.|
 |Enable row selection checkbox|enableRowSelectionCheckbox|Option to show the row selection check box to select multiple rows at the same time.|
-|Enable preview record icon|enablePreviewRecordIcon|Option to enable the preview record button to view the record details outside of the Gantt Chart.|
+|Enable preview record icon|enablePreviewRecordIcon|Option to enable the preview record button to view the record details outside of the .|
 |Enable reorder row|enableReorderRows|Option to reorder rows to change the parent, rank, or other properties.|
 |Reorder row label source column|reorderRowsLabelSourceColumn|Specifies which column values should be visible when reordering the rows.|
 |Enable reset column options|enableResetColumns|Option to reset the column changes from the default.|
@@ -440,7 +437,7 @@ Option to manage the list of custom legend items to be shown in the legend side 
 |Enable context menu icon on rows|enableRowContextMenu|Option to display the context menu icon on the row.|
 |Manage column show hide feature|manageColumnShowHide|Option to display or hide the columns for lazy data loading when a user changes the column configuration.|
 |Apply records filter on grid on load|recordsFilter|An encoded query to filter grid when it is loaded for the first time.|
-|Manage column personalization|manageColumnPersonalization|Option to manage the display of Gantt Chart's view when you click the personalize column action.|
+|Manage column personalization|manageColumnPersonalization|Option to manage the display of 's view when you click the personalize column action.|
 
 <table id="table_y2h_hvm_3wb"><thead><tr><th>
 
@@ -751,7 +748,7 @@ Phases of tasks that are displayed on top of the timeline bar.
 |Show side panel|showSidePanel|Option to show the side panel.|
 |Selected side panel to open|selectedSidePanel|Option to choose which side panel to be opened. The available options are **Settings Panel** and **Help Panel**.|
 
--   **Gantt Chart dynamic properties**
+-   ** dynamic properties**
 
     Some of the properties appear based on the specific values in dependent properties. Some of these properties are listed below.
 
@@ -782,15 +779,13 @@ For example, “`state.value=Draft`” on example list of tasks.
 
 ## Gantt Chart component events
 
-Select event handlers to configure the events provided with the Gantt Chart component. Event handlers work with data resources to link the Gantt Chart actions to the data you want to display to your users.
+Select event handlers to configure the events provided with the  component. Event handlers work with data resources to link the  actions to the data you want to display to your users.
 
-The Events tab shows the events used by the Gantt Chart component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Gantt Chart actions to the data you want to display to your users. Expand the event in the list and add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Expand the event in the list and add one or more event handlers.
 
 ### Event descriptions
 

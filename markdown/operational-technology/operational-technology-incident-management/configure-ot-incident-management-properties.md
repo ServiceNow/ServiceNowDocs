@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Operational Technology Incident Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set the system properties
@@ -27,15 +29,15 @@ Set the system properties for the Operational Technology Incident Management app
 
 2.  Enable the following properties as needed for your organization.
 
-<table id="choicetable_xc5_cxy_wvb"><thead><tr><th align="left" id="d50594e101">
+<table id="choicetable_xc5_cxy_wvb"><thead><tr><th align="left" id="d51120e103">
 
 Property
 
-</th><th align="left" id="d50594e104">
+</th><th align="left" id="d51120e106">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d50594e110">
+</th></tr></thead><tbody><tr><td id="d51120e112">
 
 **com.sn\_ot\_inc\_mgmt.sn\_ot\_incident\_task.closure**
 
@@ -43,7 +45,7 @@ Description
 
 Property to close the open OT incident tasks when the related incident is closed or canceled.If you want to close the open incident tasks when the related incident is closed or canceled, set this field to **Yes**.
 
-</td></tr><tr><td id="d50594e124">
+</td></tr><tr><td id="d51120e126">
 
 **com.snc.sn\_ot\_incident.create.child.enable**
 
@@ -51,7 +53,7 @@ Property to close the open OT incident tasks when the related incident is closed
 
 Property to create a child incident feature for the OT incident records.If you want to create a child incident for inciden records, set this field to **Yes**.
 
-</td></tr><tr><td id="d50594e138">
+</td></tr><tr><td id="d51120e140">
 
 **com.snc.sn\_ot\_incident.copy.attributes**
 
@@ -59,7 +61,7 @@ Property to create a child incident feature for the OT incident records.If you w
 
 Property to list the attributes that you want to copy from the parent incident to the child incident.Add any additional attributes needed in the comma-separated list.
 
-</td></tr><tr><td id="d50594e149">
+</td></tr><tr><td id="d51120e151">
 
 **glide.ui.sn\_ot\_incident\_activity.fields**
 

@@ -9,7 +9,9 @@ classification: financial-services-deposit-operations
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Deposit Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Financial Services Deposit Operations
@@ -104,5 +106,5 @@ Work on a document task to verify inbound documents that are needed for a deposi
 -   **[Work on a deposit task for fulfillment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-deposit-operations/work-fso-deposit-task.md)**  
 Work on a deposit task to perform a fulfillment activity for the parent deposit service case.
 
-**Parent Topic:**[Financial Services Deposit Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-deposit-operations/fso-deposit-ops-landing-page.md)
+**Parent Topic:**[Using Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-fso-applications.md)
 

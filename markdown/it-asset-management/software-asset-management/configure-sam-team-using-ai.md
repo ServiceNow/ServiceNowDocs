@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Software Asset Management, Groups, Users, ServiceNow Otto]
 breadcrumb: [Configure SAM using AI, Configure SAM using Configuration Console, Configuration Console for Software Asset Management, Software Asset Management installation methods, Configuring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure groups and users using AI
@@ -51,15 +53,15 @@ Groups organize the users that are responsible for day-to-day Software Asset Man
     -   To view all available options, including groups, users, and roles, select **Choose something else**.
 5.  Follow the prompts in the panel based on your selection in the previous step.
 
-<table id="choicetable_follow_prompts"><thead><tr><th align="left" id="d273345e239">
+<table id="choicetable_follow_prompts"><thead><tr><th align="left" id="d280302e241">
 
 If you selected
 
-</th><th align="left" id="d273345e242">
+</th><th align="left" id="d280302e244">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d273345e248">
+</th></tr></thead><tbody><tr><td id="d280302e250">
 
 **__Start with Assignment groups \(Team management\)__**
 
@@ -72,7 +74,7 @@ Select one of the following options or enter a natural-language prompt: -   **As
 -   **Search by Org Chart**
 
 
-</td></tr><tr><td id="d273345e281">
+</td></tr><tr><td id="d280302e283">
 
 **__Choose something else__**
 

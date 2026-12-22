@@ -22,6 +22,8 @@ When this property is set to its recommended value of **true**, the per-rule set
 
 Ensure that the property **glide.security.admin.override.accessterm** system property is set to **true**.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Employee Health and Safety Status, Employee Readiness Core, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a Safe Workplace audience
@@ -30,15 +32,15 @@ Role required: sn\_imt\_core.admin, sn\_imt\_checkin.checkin\_admin, or admin
 
 3.  Indicate the users who should receive notifications.
 
-<table id="choicetable_dwh_wnh_j4b"><thead><tr><th align="left" id="d784069e98">
+<table id="choicetable_dwh_wnh_j4b"><thead><tr><th align="left" id="d802156e100">
 
 Method
 
-</th><th align="left" id="d784069e101">
+</th><th align="left" id="d802156e103">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d784069e107">
+</th></tr></thead><tbody><tr><td id="d802156e109">
 
 **Add users manually**
 
@@ -46,7 +48,7 @@ Action
 
 Select the users that you want to add to the audience in the **Users** field.
 
-</td></tr><tr><td id="d784069e122">
+</td></tr><tr><td id="d802156e124">
 
 **Upload a spreadsheet of users**
 
@@ -58,7 +60,7 @@ Select the link to add a file in the **Upload file** field.
 
  **Note:** If you have more than 500 entries, split the spreadsheet into multiple files.
 
-</td></tr><tr><td id="d784069e149">
+</td></tr><tr><td id="d802156e151">
 
 **Use additional criteria based on common User \[sys\_user\] table fields**
 
@@ -70,7 +72,7 @@ Select the link to add a file in the **Upload file** field.
     -   Include only users who fulfill all selected criteria by selecting **All the criteria \(AND\)**. Any users listed in the **Users** field are included in the audience only if they also fulfill all the additional criteria.
 
 
-</td></tr><tr><td id="d784069e202">
+</td></tr><tr><td id="d802156e204">
 
 **Enter conditions in the condition builder**
 

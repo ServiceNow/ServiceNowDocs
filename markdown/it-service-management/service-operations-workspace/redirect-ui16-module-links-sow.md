@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring Service Operations Workspace for ITSM to improve your experience, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Redirect UI16 module links to Service Operations Workspace
@@ -17,6 +19,11 @@ breadcrumb: [Configuring Service Operations Workspace for ITSM to improve your e
 Redirect classic UI16 module navigation links to the equivalent Service Operations Workspace \(SOW\) experience.
 
 ## Before you begin
+
+The following plugins must be installed and active:
+
+-   User Experience Redirection plugin \(com.snc.exp\_redirect\)
+-   Service Operations Workspace ITSM Admin Center plugin \(com.snc.uib.sow\_itsm\_admin\)
 
 Role required: sn\_exp\_redirect.sn\_redirect\_config\_admin
 

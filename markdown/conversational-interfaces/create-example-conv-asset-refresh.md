@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 8
 keywords: [Asset, Refresh, Topic, Virtual Agent, Designer, ITSM, Conversations, plugin, com.glide.cs.chatbot, NLU, Natural Language Undersatnding]
 breadcrumb: [Example NLU conversation, \(Legacy\) Virtual Agent chat widget interface for NLU, Explore NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create the Asset Refresh topic in Assistant Designer Asset library
@@ -71,7 +74,7 @@ For more information about building topics and the Assistant Designer Asset libr
 
         \[Omitted image "example-create-intent-vad.png"\] Alt text: In the Associated Intent field, select an existing intent or create a new one for your topic.
 
-        For descriptions of all field values, see [Create a topic form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-creation-form.md).
+        For descriptions of all field values, see [Topic creation form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-creation-form.md).
 
     4.  Select **Create**.
 

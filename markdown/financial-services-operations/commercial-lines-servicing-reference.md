@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Commercial Lines Servicing, Property and Casualty Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Insurance servicing, Insurance, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Commercial Lines Servicing reference
@@ -19,5 +21,5 @@ Several types of components are installed with the installation of the Financial
 -   **[Components installed with Commercial Lines Underwriting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/components-installed-with-insurance-commercial-underwriting-operations.md)**  
 Several types of components are installed with installation of the Commercial Lines Underwriting application \(sn\_ins\_uw\_b2b\), including tables and user roles.
 
-**Parent Topic:**[Commercial Lines Servicing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-ins-commercial-policy-ops-landing-page.md)
+**Parent Topic:**[Insurance servicing applications reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-servicing-apps-reference.md)
 

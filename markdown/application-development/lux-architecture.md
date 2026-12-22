@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/lux-arc
 release: brazil
 topic_type: concept
 last_updated: "2026-09-29"
-reading_time_minutes: 6
+reading_time_minutes: 7
 keywords: [Lux architecture, Request pipeline, Server rendering, then hydration, Built on Lit widgets, Subsystem map, Where an app runs]
 breadcrumb: [Exploring Lux, Lux Development, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
@@ -120,4 +120,13 @@ In production, that pipeline is a cloud deployment sitting in front of many Serv
 This shared deployment model has a consequence worth knowing at the architecture level. Because one deployment serves many tenants at once, it has to stay compatible with every ServiceNow version still in use, not just the current one.
 
 For how the files behind these concepts are laid out in a project \(`aiux.json`, `pages/`, the layout, widgets\), see [Project structure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/project-structure.md).
+
+-   **[Core concepts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/core-concepts.md)**  
+Lux apps use 6 core building blocks to create consistent, maintainable applications: a manifest, pages, loaders, widgets, a layout, and a context API for sharing data.
+-   **[Project structure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/project-structure.md)**  
+A scaffolded Lux app has a fixed file layout: 2 manifests, an app-level lifecycle module, a theme file, and directories for pages, widgets, and regions.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/data-and-apis.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/data-and-apis.md)**  
+
+
+**Parent Topic:**[Exploring Lux](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/exploring-lux.md)
 

@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Risk Management
 classification: health-and-safety-risk-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 1
 breadcrumb: [Safety inspections and audits, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign safety inspection to agents
@@ -26,9 +28,9 @@ The safety inspection quick link in the Employee center lists the safety inspect
 
 ## Procedure
 
-1.  From Employee Center,
+1.  From the Employee Center,
 
-    1.  Navigate to **Health and Safety** and select the **View safety inspections** quick link.
+    1.  Select **Help center** &gt; **Health and Safety**, and then select the **View safety inspections** quick link.
 
     2.  Select **Assign to me** for the required safety inspection record.
 
@@ -36,7 +38,7 @@ The safety inspection quick link in the Employee center lists the safety inspect
 
     3.  Select **Open Survey** and complete the survey.
 
-2.  From Workspace,
+2.  From the Health and Safety Workspace,
 
     1.  Navigate to **All** &gt; **Health and Safety** &gt; **Health and Safety Workspace**.
 
@@ -65,7 +67,7 @@ The safety inspection quick link in the Employee center lists the safety inspect
 
 The safety inspection record and the related survey are assigned to the safety agent even if the survey is in progress.
 
-**Note:** When the survey is assigned to a different agent, any progress made on the survey does not transfer to the new agent. The new agent assigned to the survey must review and, if necessary, start the survey from the beginning, as partially completed surveys are not carried over.
+**Note:** When the survey is assigned to a different agent, any progress made on the survey does not transfer to the new agent. The new agent assigned to the survey must review and, if necessary, start the survey from the beginning, as partially completed surveys aren't carried over.
 
 **Parent Topic:**[Safety inspections and audits](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-risk-management/hs-safety-inspections.md)
 

@@ -9,6 +9,8 @@ last_updated: "2026-10-07"
 reading_time_minutes: 2
 keywords: [URL parameters, dashboard filters, filter state, Platform Analytics]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # URL filter parameters for dashboard filters

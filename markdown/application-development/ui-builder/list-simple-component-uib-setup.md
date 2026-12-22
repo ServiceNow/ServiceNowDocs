@@ -1,6 +1,6 @@
 ---
 title: List - Simple component setup
-description: The List-Simple component is a list for smaller spaces such as landing pages, where the list is likely one of many components on a page.Configure the filtering and sorting capabilities of your List-Simple component with these properties.Select event handlers to configure the actions \(events\) provided with the List-Simple component.
+description: The component is a list for smaller spaces such as landing pages, where the list is likely one of many components on a page.Configure the filtering and sorting capabilities of your component with these properties.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/list-simple-component-uib-setup.html
 release: brazil
@@ -8,34 +8,36 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 6
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # List - Simple component setup
 
-The List-Simple component is a list for smaller spaces such as landing pages, where the list is likely one of many components on a page.
+The  component is a list for smaller spaces such as landing pages, where the list is likely one of many components on a page.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your List-Simple that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md). For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see . For instructions on using the content tree, see .
 
-    \[Omitted image "list-simple-content-tree.png"\] Alt text: List - Simple content tree.
+    \[Omitted image "image.list-simple-content-tree"\] Alt text: List - Simple content tree.
 
-2.  Select the List-Simple component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the List-Simple label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,12 +45,7 @@ Role required: admin or ui\_builder\_admin
 
 ## List - Simple component properties
 
-Configure the filtering and sorting capabilities of your List-Simple component with these properties.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the filtering and sorting capabilities of your  component with these properties.
 
 <table id="table_lcc_qsb_kvb"><thead><tr><th>
 
@@ -386,15 +383,13 @@ Object containing a timestamp that can be passed down to trigger a refresh.
 </td></tr></tbody>
 </table>## List-Simple component events
 
-Select event handlers to configure the actions \(events\) provided with the List-Simple component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the List-Simple component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the List-Simple actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 

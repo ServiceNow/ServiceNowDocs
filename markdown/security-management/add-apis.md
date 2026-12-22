@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Add an integration, Use SIR Integration Builder, LLM-powered SIR integration builder, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add APIs
@@ -31,15 +33,15 @@ Role required: sn\_si\_int\_kit.integration\_creator
 
 3.  Select **API type**.
 
-<table id="choicetable_g42_4hf_ngc"><thead><tr><th align="left" id="d74791e98">
+<table id="choicetable_g42_4hf_ngc"><thead><tr><th align="left" id="d75712e100">
 
 Option
 
-</th><th align="left" id="d74791e101">
+</th><th align="left" id="d75712e103">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d74791e107">
+</th></tr></thead><tbody><tr><td id="d75712e109">
 
 **Choose new API**
 
@@ -74,7 +76,7 @@ You can modify the script if necessary.
 7.  To add multiple APIs, select the **+** icon and repeat from step 2.
 
 
-</td></tr><tr><td id="d74791e212">
+</td></tr><tr><td id="d75712e214">
 
 **Choose from existing API**
 

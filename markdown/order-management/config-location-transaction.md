@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/config-location-transaction.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 4
+last_updated: "2026-12-14"
+reading_time_minutes: 5
 breadcrumb: [Configuring agent tools in Sales CRM, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring location-based product transactions
@@ -36,6 +38,17 @@ When the product offerings and services available to customers vary based on loc
 
     When agents specify a service location, the product catalog UI displays the eligible catalog, categories, or offerings for that location, depending on the product eligibility entities configured. When they select a simple or fixed product, the line item is created automatically for the specified location. If they select a configurable product, they use the product configurator to customize the product options. A line item is created automatically when they save the product configuration.
 
+    The location filter is the **Select a location** section on the **Catalog** tab. It appears in the following transactions:
+
+    -   Opportunities
+    -   Quotes of type Add that don't generate a sales agreement
+    -   Orders of type Add
+    The **Service location** field is optional and starts empty. Without a location, the catalog shows all products that the product eligibility rules allow. The list shows the addresses added to the account.
+
+    **Warning:** Setting the **enable\_account\_address\_sharing** system property back to false after it's set to true can causes account address data to misbehave.
+
+    On opportunities and quotes, when agents change the service location, the selected catalog stays and the category view returns to all categories. The default catalog can differ by location, depending on the product eligibility rules.
+
     Your agents can then copy line items to another location in the same transaction \(opportunity, quote, or order\). They can indicate that only eligible line items be copied to the specified location.
 
     \[Omitted image "copy-line-item-location.png"\] Alt text: Copy line items dialog box to copy order line item to another location
@@ -50,7 +63,7 @@ When the product offerings and services available to customers vary based on loc
 
 ## Setting up location-based transactions
 
-Admins and product catalog admins complete the following configuration tasks to set up location-based transactions.
+Admins and product catalog admins complete the following configuration tasks to set up location-based transactions. Location filtering requires that the Product and Pricing Rules plugin \(com.sn\_csm\_price\_mtrx\) and the Context Rule Management plugin \(com.sn\_csm\_ctxrul\_mgt\) are active on your instance.
 
 |Step|Description|Role|
 |----|-----------|----|

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Work on a third-party contract review request, Third-party contract review requests, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Modify supporting documents in third-party contract request
@@ -36,15 +38,15 @@ Role required: sn\_lg\_cnt.contract\_fulfiller
 
 6.  Modify the supporting documents.
 
-<table id="choicetable_phr_kxb_gzb"><thead><tr><th align="left" id="d395251e120">
+<table id="choicetable_phr_kxb_gzb"><thead><tr><th align="left" id="d402710e122">
 
 Action
 
-</th><th align="left" id="d395251e123">
+</th><th align="left" id="d402710e125">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d395251e129">
+</th></tr></thead><tbody><tr><td id="d402710e131">
 
 **Add supporting documents**
 
@@ -77,7 +79,7 @@ This option is available only when external storage is enabled. The **External s
 3.  \(Optional\) Add more information about the document in the **Work notes** field.
 
 
-</td></tr><tr><td id="d395251e281">
+</td></tr><tr><td id="d402710e283">
 
 **Reclassify supporting documents**
 
@@ -85,7 +87,7 @@ This option is available only when external storage is enabled. The **External s
 
 [Reclassify contract documents in third-party contract review request as a legal fulfiller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-service-delivery/snlc-tpc-reclassify-doc.md)
 
-</td></tr><tr><td id="d395251e295">
+</td></tr><tr><td id="d402710e297">
 
 **Remove the supporting document**
 

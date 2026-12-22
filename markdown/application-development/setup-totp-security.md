@@ -1,6 +1,6 @@
 ---
 title: Set up TOTP authorization for sensitive actions
-description: Set up TOTP authorization to add another layer of security check before performing any sensitive action, such as changing records, deleting files, or sending messages on your behalf.
+description: Require a time based one time password \(TOTP\) code before you approve a sensitive action, such as changing records, deleting files, or sending messages for you.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/setup-totp-security.html
 release: brazil
@@ -8,16 +8,16 @@ topic_type: task
 last_updated: "2026-09-27"
 reading_time_minutes: 1
 keywords: [TOTP, authenticator app, security, action approvals]
-breadcrumb: [Use, ServiceNow Arc, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
+breadcrumb: [Approvals in Arc, Use, ServiceNow Arc, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
 # Set up TOTP authorization for sensitive actions
 
-Set up TOTP authorization to add another layer of security check before performing any sensitive action, such as changing records, deleting files, or sending messages on your behalf.
+Require a time based one time password \(TOTP\) code before you approve a sensitive action, such as changing records, deleting files, or sending messages for you.
 
 ## Before you begin
 
-Install and set up an authenticator app on your mobile device.
+An authenticator app must be installed and set up on your mobile device.
 
 Role required: sn\_app\_arc.user
 
@@ -42,7 +42,7 @@ Role required: sn\_app\_arc.user
 
 ## Result
 
-Arc prompts you for a code from your authenticator app before approving sensitive actions.
+Before you approve a sensitive action, Arc prompts you for a code from your authenticator app.
 
-**Parent Topic:**[Using ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-cowork-using.md)
+**Parent Topic:**[Approvals in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/approvals-arc.md)
 

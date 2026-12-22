@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [TAXII, TAXII Collections, automated sharing, TAXII Server, trusted partners]
 breadcrumb: [Exploring TAXII Outbound Server, Configuring Threat Intelligence External Sharing, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Automated Sharing of TAXII Collections
@@ -46,15 +48,15 @@ Add record to TAXII Server Collection via automated process:
 
 5.  Go to **Actions**
 
-<table id="choicetable_ybr_fxh_qfc"><thead><tr><th align="left" id="d326103e153">
+<table id="choicetable_ybr_fxh_qfc"><thead><tr><th align="left" id="d337192e155">
 
 Action
 
-</th><th align="left" id="d326103e156">
+</th><th align="left" id="d337192e158">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d326103e162">
+</th></tr></thead><tbody><tr><td id="d337192e164">
 
 **Sharing Template\[Outbound Intel Sharing\]**
 
@@ -64,7 +66,7 @@ Select the sharing template.Template with a usage mode of both **Automated addit
 
  For more information see, [Configuring Outbound Intel Sharing Templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/threat-intelligence-security-center/tisc-intel-sharing-templates.md).
 
-</td></tr><tr><td id="d326103e190">
+</td></tr><tr><td id="d337192e192">
 
 **Observable Record \[Observable\]**
 
@@ -72,7 +74,7 @@ Select the sharing template.Template with a usage mode of both **Automated addit
 
 Select the type of observable record to add records to TAXII server collections.
 
-</td></tr><tr><td id="d326103e199">
+</td></tr><tr><td id="d337192e201">
 
 **Indicator Record \[Indicator\]**
 
@@ -80,7 +82,7 @@ Select the type of observable record to add records to TAXII server collections.
 
 Select the type of indicators record to add records to TAXII server collections.
 
-</td></tr><tr><td id="d326103e208">
+</td></tr><tr><td id="d337192e210">
 
 **Object Record \[Object\]**
 
@@ -88,7 +90,7 @@ Select the type of indicators record to add records to TAXII server collections.
 
 Select the type of objects record to add records to TAXII server collections.
 
-</td></tr><tr><td id="d326103e218">
+</td></tr><tr><td id="d337192e220">
 
 **Include Related Records**
 

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/sn-aia-use-cases-list.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-17"
-reading_time_minutes: 7
+last_updated: "2026-12-14"
+reading_time_minutes: 8
 keywords: [AI Agents, Agentic AI]
 breadcrumb: [AI agents and agentic workflows, Enable AI Experiences]
 ---
@@ -18,6 +18,8 @@ Agentic workflows are AI‑driven workflow orchestrations that use one or more A
 Agentic workflows handle routine but variable procedures, such as investigation, remediation, and analysis, where the exact steps may differ from case to case.
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md).
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
 ## Agentic workflows overview
 
@@ -197,7 +199,7 @@ Available agentic workflows
 -   [Generate regulatory action plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/generate_regulatory_action_plans.md)
 -   [Get regulatory analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/get-rcm-reg-insight.md)
 -   [Identify risks for an entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/identify-risks-for-entity.md)
--   [Optimize issue resolution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/generate-grc-issue-resolution.md)
+-   Optimize issue resolution
 
 </td></tr><tr><td>
 
@@ -288,7 +290,8 @@ Help manage public information requests
 
 </td><td>
 
-[Help nurture new leads](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/help-nurture-new-leads-agentic-workflow.md)
+-   [Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-product-catalog-mgmt-ai.md)
+-   [Help nurture new leads](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/help-nurture-new-leads-agentic-workflow.md)
 
 </td></tr><tr><td>
 
@@ -456,7 +459,7 @@ Available agentic workflows
 
 </td><td>
 
-Explore ERP models
+[Explore ERP models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/ai-in-zero-copy-connector-for-erp.md)
 
 </td></tr><tr><td>
 
@@ -490,8 +493,8 @@ Explore ERP models
 
 </td><td>
 
--   [Create configuration item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/na-cmdb-awf-ci-creator.md)
--   [Provide advice on CMDB governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/na-cmdb-awf-governance.md)
+-   [Create configuration item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/otto-cmdb-agt-ci-creator.md)
+-   [Provide advice on CMDB governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/otto-cmdb-wf-governance.md)
 -   [Search CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/na-cmdb-awf-search.md)
 
 </td></tr><tr><td>
@@ -500,12 +503,9 @@ Explore ERP models
 
 </td><td>
 
--   [Access observer configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/now-assist-vault-access-observer-config.md)
 -   [Classify assets with ServiceNow Vault agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/now-assist-vault-classify-servicenow-assets.md)
--   [Field encryption and auto-generate access policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/now-assist-vault-field-encryption-access-policies.md)
 -   [Field encryption with Vault module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/now-assist-vault-field-encryption-module.md)
 -   [Securing custom apps with Vault agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/now-assist-vault-securing-custom-apps-agents.md)
--   [Summarize access observer logs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/now-assist-vault-access-observer-logs.md)
 
 </td></tr></tbody>
 </table>## App development
@@ -514,4 +514,5 @@ Explore ERP models
 |-------|---------------------------|
 |[Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/build-agent.md)|[Create in-app agents, skills, and workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-custom-ai-agent.md)|
 |[ServiceNow Otto for Creator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/now-assist-for-creator-landing.md)|[Create a theme using ServiceNow Otto®](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/create-theme-now-assist.md)|
+|[ServiceNow Otto for Automation Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/nowassist-ac.md)|[Automation explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/auto-explorer.md)|
 

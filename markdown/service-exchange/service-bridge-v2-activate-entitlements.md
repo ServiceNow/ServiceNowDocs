@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure for consumers, Service Exchange for Consumers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Activate a remote record producer in Service Exchange
@@ -33,6 +35,8 @@ Role required: admin
 4.  In the Remote record producer page, select **Activate** to activate the entitlement.
 
     If the remote record producer contains scripts, the scripts get automatically approved when you select **Activate**.
+
+    **Note:** If your instance couldn't build all the components of the revision, you can't activate it. The form displays a message with a link to the issue. To fix the revision, see [Resolve an incomplete remote record producer revision](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/resolve-incomplete-record-revision.md).
 
 5.  Approve scripts individually from the **Remote Script Approvals** tab.
 

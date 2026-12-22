@@ -10,6 +10,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Integrating with Workday, Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate with Workday using OAuth 2.0
@@ -103,15 +111,15 @@ If you’re using Software Asset Workspace, the option to create the Workday int
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d67935e616">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d69422e624">
 
 Interface
 
-</th><th align="left" id="d67935e619">
+</th><th align="left" id="d69422e627">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d67935e625">
+</th></tr></thead><tbody><tr><td id="d69422e633">
 
 **Core UI**
 
@@ -122,7 +130,7 @@ Action
 3.  Select **Workday Integration Profile**.
 
 
-</td></tr><tr><td id="d67935e667">
+</td></tr><tr><td id="d69422e675">
 
 **Software Asset Workspace**
 

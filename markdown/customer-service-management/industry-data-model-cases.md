@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-28"
 reading_time_minutes: 2
-breadcrumb: [Service Model Foundation overview, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Configure Service Model Foundation, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Service Model Foundation cases

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring the sales automation applications
@@ -40,7 +42,7 @@ Installing and configuring the following applications involve installing the app
 
     Install the Sales Territory Management​ application from the ServiceNow Store store. Configure the features and components that help distribute accounts, consumers, leads, and opportunities to manage sales territories.
 
-7.  [Configuring Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-activity-management.md)
+7.  [Configure Activity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-activity-management.md)
 
     Install and configure the necessary plugins for enabling Activity Management features.
 

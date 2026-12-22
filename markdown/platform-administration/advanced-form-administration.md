@@ -8,6 +8,22 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Administer, Form administration, Forms, fields, and lists, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Advanced form configuration
@@ -136,7 +152,7 @@ When you organize fields in this manner and the user is viewing the form on a sm
 
 3.  Enter the following information.
 
-<table id="choicetable_qyc_wqq_pt"><tbody><tr><td id="d294307e628">
+<table id="choicetable_qyc_wqq_pt"><tbody><tr><td id="d302521e640">
 
 **Name**
 
@@ -144,7 +160,7 @@ When you organize fields in this manner and the user is viewing the form on a sm
 
 glide.ui.form\_multiple\_splits
 
-</td></tr><tr><td id="d294307e637">
+</td></tr><tr><td id="d302521e649">
 
 **Description**
 
@@ -152,7 +168,7 @@ glide.ui.form\_multiple\_splits
 
 Enable multiple form splits
 
-</td></tr><tr><td id="d294307e646">
+</td></tr><tr><td id="d302521e658">
 
 **Type**
 
@@ -160,7 +176,7 @@ Enable multiple form splits
 
 true \| false
 
-</td></tr><tr><td id="d294307e655">
+</td></tr><tr><td id="d302521e667">
 
 **Value**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Starting a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a project status report
@@ -32,15 +34,15 @@ You can also print a project status report from project workspace. To print a re
 
 1.  Create a project status report.
 
-<table id="choicetable_ft2_dt1_wbb"><thead><tr><th align="left" id="d61918e90">
+<table id="choicetable_ft2_dt1_wbb"><thead><tr><th align="left" id="d62569e92">
 
 Option
 
-</th><th align="left" id="d61918e93">
+</th><th align="left" id="d62569e95">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d61918e99">
+</th></tr></thead><tbody><tr><td id="d62569e101">
 
 **From project workspace**
 
@@ -52,7 +54,7 @@ Steps
 
 **Note:** Alternatively, select a status report and select **Copy** from the choice list next to **Create new**. This option copies the selected status report including all fields into the new report.
 
-</td></tr><tr><td id="d61918e152">
+</td></tr><tr><td id="d62569e154">
 
 **From project record**
 

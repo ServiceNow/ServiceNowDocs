@@ -9,7 +9,12 @@ classification: security-incident-response
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [install Security Incident Response, set up SIR, SIR installation steps, configure SIR after install]
 breadcrumb: [Security Incident Response setup, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install and configure Security Incident Response

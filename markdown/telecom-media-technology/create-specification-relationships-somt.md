@@ -171,5 +171,5 @@ Source specification characteristic that is used for quantity mapping. The quant
 
 ## What to do next
 
-Optionally, create decomposition rules for selected specification relationships that have a product, service, or resource specification as the source specification. For more information, see: .
+Optionally, create decomposition rules for selected specification relationships that have a product, service, or resource specification as the source specification. For more information, see: [Create decomposition rules for specification relationships](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-create-decomposition-rules.md).
 

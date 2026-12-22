@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Creating custom lists on Workplace Central, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a custom list based on an existing list
@@ -75,15 +77,15 @@ Columns that are picked from the selected Workplace Central list and displayed o
 </td></tr></tbody>
 </table>5.  In the Add filters section, use the following options to filter and sort the records in your custom list.
 
-<table id="choicetable_gj5_lfs_z2c"><thead><tr><th align="left" id="d741163e208">
+<table id="choicetable_gj5_lfs_z2c"><thead><tr><th align="left" id="d757804e210">
 
 Option
 
-</th><th align="left" id="d741163e211">
+</th><th align="left" id="d757804e213">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d741163e217">
+</th></tr></thead><tbody><tr><td id="d757804e219">
 
 **Use existing filter**
 
@@ -91,7 +93,7 @@ Description
 
 Use an existing filter that is available with the selected Workplace Central list.
 
-</td></tr><tr><td id="d741163e229">
+</td></tr><tr><td id="d757804e231">
 
 **Save filter**
 
@@ -99,7 +101,7 @@ Use an existing filter that is available with the selected Workplace Central lis
 
 Save the current filter criteria.You can use saved filters for other custom lists. You can also grant permissions to other users to use the filter for their custom lists.
 
-</td></tr><tr><td id="d741163e240">
+</td></tr><tr><td id="d757804e242">
 
 **Refresh \(Update count\)**
 
@@ -107,7 +109,7 @@ Save the current filter criteria.You can use saved filters for other custom list
 
 Update the number of records based on the current filter criteria.
 
-</td></tr><tr><td id="d741163e249">
+</td></tr><tr><td id="d757804e251">
 
 **Editor**
 
@@ -115,7 +117,7 @@ Update the number of records based on the current filter criteria.
 
 Create condition sets for the filter criteria.
 
-</td></tr><tr><td id="d741163e259">
+</td></tr><tr><td id="d757804e261">
 
 **Sort by**
 

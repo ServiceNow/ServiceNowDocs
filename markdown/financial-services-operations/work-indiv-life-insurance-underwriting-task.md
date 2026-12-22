@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Individual Life Servicing, Life Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Individual Life Servicing, Insurance servicing, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on an individual life insurance underwriting task
@@ -32,7 +34,7 @@ Use the case playbook that provides the activities and tasks required to researc
 
 3.  Open the task from the underwriting task list.
 
-<table><tbody><tr><td id="d60443e107">
+<table><tbody><tr><td id="d62069e109">
 
 **From the Individual Life Underwriting task list**
 
@@ -53,15 +55,15 @@ Use the case playbook that provides the activities and tasks required to researc
 
 6.  Close the task from the underwriting task form.
 
-<table><thead><tr><th align="left" id="d60443e184">
+<table><thead><tr><th align="left" id="d62069e186">
 
 Underwriting task
 
-</th><th align="left" id="d60443e187">
+</th><th align="left" id="d62069e189">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d60443e193">
+</th></tr></thead><tbody><tr><td id="d62069e195">
 
 **To review coverage change**
 
@@ -73,7 +75,7 @@ Action
     -   In the task form, in the **State** field, change the state of the task to **Closed Complete**.
 
 
-</td></tr><tr><td id="d60443e231">
+</td></tr><tr><td id="d62069e233">
 
 **To submit a review**
 

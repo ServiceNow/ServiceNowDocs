@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Mobile experience for GRC Risk Management, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Process pending Risk acceptance tasks with the GRC Mobile application
@@ -65,15 +67,15 @@ Approve or reject a pending request from the list of records. Alternatively, vie
 
     \[Omitted image "mobile-risk-accpttask-details.jpg"\] Alt text: Risk acceptance task details.
 
-<table id="choicetable_mw5_22s_c3b"><thead><tr><th align="left" id="d315626e262">
+<table id="choicetable_mw5_22s_c3b"><thead><tr><th align="left" id="d318620e264">
 
 Option
 
-</th><th align="left" id="d315626e265">
+</th><th align="left" id="d318620e267">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d315626e271">
+</th></tr></thead><tbody><tr><td id="d318620e273">
 
 **Details tab**
 
@@ -83,7 +85,7 @@ With the Details tab selected, to approve or reject the request, at the top left
 
 two times to navigate back to the Risk Acceptance Task record. With the Risk Acceptance Task screen displayed, tap the menu icon \(\[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon\) to approve or reject the request. Follow the steps described in the preceding table.
 
-</td></tr><tr><td id="d315626e295">
+</td></tr><tr><td id="d318620e297">
 
 **Activity Stream tab**
 
@@ -93,7 +95,7 @@ With the Activity Stream tab selected, follow these steps.1.  View the work note
 2.  Navigate back to the Risk Acceptance Task record as described in the preceding option and tap the menu icon \(\[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon\) to approve or reject the request.
 
 
-</td></tr><tr><td id="d315626e325">
+</td></tr><tr><td id="d318620e327">
 
 **Tap a screen icon at the bottom of the screen.**
 

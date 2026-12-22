@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-26"
 reading_time_minutes: 2
 breadcrumb: [Create a Profile for Proofpoint DLP integration, Data Loss Prevention Incident Response Integration with Proofpoint, Integrate, Data Loss Prevention Incident Response, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure evidence file storage
@@ -34,15 +36,15 @@ When a DLP analyst performs the Download evidence files for DLP Incidents action
 
 3.  Select the preferred storage type.
 
-<table id="choicetable_yhz_yvv_tcc"><thead><tr><th align="left" id="d188624e100">
+<table id="choicetable_yhz_yvv_tcc"><thead><tr><th align="left" id="d193432e102">
 
 Field
 
-</th><th align="left" id="d188624e103">
+</th><th align="left" id="d193432e105">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d188624e109">
+</th></tr></thead><tbody><tr><td id="d193432e111">
 
 **Evidence file storage**
 
@@ -50,7 +52,7 @@ Description
 
 Option to enable the evidence file storage.
 
-</td></tr><tr><td id="d188624e118">
+</td></tr><tr><td id="d193432e120">
 
 **Storage type**
 
@@ -61,7 +63,7 @@ Option to select the preferred storage type. You can use either internal or exte
 
 This storage provides a flexibility to manage the evidence files, allows you to choose the preferred storage method. Internal storage offers quick access within the application, while external storage supports both Blob storage and Amazon S3 storage options and allows the increased capacity and backup options. When you select this storage type, a new field is displayed: **External File Storage Source**.
 
-</td></tr><tr><td id="d188624e144">
+</td></tr><tr><td id="d193432e146">
 
 **External File Storage Source**
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Agent Client Collector, Kubernetes, Visibility, upgrading, Cloud Native Operations for Visibility, CNO for Visibility]
 breadcrumb: [Configure, Kubernetes discovery using Kubernetes Visibility Agent, Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Upgrade Kubernetes Visibility Agent

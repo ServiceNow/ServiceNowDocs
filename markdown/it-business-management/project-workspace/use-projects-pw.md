@@ -9,7 +9,10 @@ classification: project-workspace
 topic_type: concept
 last_updated: "2026-09-29"
 reading_time_minutes: 14
+keywords: [Project Workspace homepage, planning page, Lists view, data grid, Gantt view, critical path, resource assignment pane, parent-child rollup]
 breadcrumb: [Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing projects with Project Workspace
@@ -20,7 +23,9 @@ Use the features of Project Workspace to plan and manage your project.
 
 \[Omitted image "project-workspace-listview.png"\] Alt text: project-workspace-list-view
 
-Project managers can now edit the project details directly from the list view using the inline edit feature. The homepage contains the following UI components to help you navigate through the workspace.
+Project managers can edit project details directly from the **List** view.
+
+The homepage contains the following UI components to help you navigate through the workspace.
 
 <table id="table_t11_fpz_hsb"><thead><tr><th>
 
@@ -32,19 +37,21 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-Grid view of projects \(\[Omitted image "grid-view-homepage-icon.png"\] Alt text: grid view of projects.\)
+Select a layout
 
 </td><td>
 
-Opens the project in grid view or card view.
+Option to switch the homepage between the **List** and **Gallery** views.
 
 </td></tr><tr><td>
 
-List view of projects \(\[Omitted image "list-view-homepage-icon.png"\] Alt text: list view of projects.\)
+Personalize fields
 
 </td><td>
 
-Opens the project in list view.
+Option to select and reorder the columns.
+
+ This option is available only in the **List** view.
 
 </td></tr><tr><td>
 
@@ -66,29 +73,17 @@ This section displays all projects in the system.
 
 </td></tr><tr><td>
 
-Projects
-
-</td><td>
-
-This section displays only projects.
-
-</td></tr><tr><td>
-
-Subprojects
-
-</td><td>
-
-This section displays only subprojects.
-
-</td></tr><tr><td>
-
 Project cards
 
 </td><td>
 
-Each project is represented by a project card.
+In the **Gallery** view, each project is represented by a project card.
 
- These cards display high-level details, such as the project name, status, planned dates, and the manager that the project is assigned to.
+ These cards display high-level details, such as the project name, status, state, planned dates, and project manager. Select a card to open the project.
+
+ Fields on project cards appear only if they're columns in the Project Workspace view of the Project table.
+
+ If you remove one of these columns by using **Personalize fields** in the **List** view, it's also removed from the cards.
 
 </td></tr><tr><td>
 
@@ -116,7 +111,7 @@ Reloads the homepage.
 
 </td></tr><tr><td>
 
-Create from template
+New project from template
 
 </td><td>
 
@@ -124,11 +119,19 @@ Option to create a project from template.
 
 </td></tr><tr><td>
 
-New
+New project
 
 </td><td>
 
 Option to create a project.
+
+</td></tr><tr><td>
+
+Generate project
+
+</td><td>
+
+Option to generate a project with AI.
 
 </td></tr></tbody>
 </table>## Lists in Project Workspace
@@ -174,7 +177,7 @@ Edit project details \(\[Omitted image "icon-edit.png"\] Alt text: Edit icon.\)
 
 Opens the project details in the side panel to edit.
 
- See [Create a project from Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/create-project-from-project-workspace.md).
+ See [Update the project details from Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/update-project-details-from-project-workspace.md).
 
 </td></tr><tr><td>
 
@@ -461,7 +464,9 @@ Edit multiple cells
 Bulk-edit cells by selecting multiple cells and select and hold \(or right-click\) one of the cells. You can also use the cell context menu \(\[Omitted image "icon-row-context-menu.png"\] Alt text: Context menu.\) for more options.
 
 </td></tr></tbody>
-</table>Selecting a project task by selecting its short description opens the task details in a side panel, enabling you to edit them. See [Update a project task from the Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/update-project-task-from-project-workspace.md).
+</table>**Note:** Deleting a parent task also deletes all its child tasks.
+
+Selecting a project task by selecting its short description opens the task details in a side panel, enabling you to edit them. See [Update a project task from the Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/update-project-task-from-project-workspace.md).
 
 You can also increase or reduce the area occupied by the data grid by dragging the line that separates them.
 
@@ -489,11 +494,11 @@ Planned effort is calculated as the sum of the planned effort values of all chil
 
 ## Date restrictions for tasks with logged actuals
 
-On a project task that has logged actuals, you can't change the Planned start date or move the Planned end date earlier than the last logged actual. This applies whether you edit dates directly or a dependency recalculation changes them.
+On a project task that has logged actuals, you can't change the **Planned start date** or move the **Planned end date** earlier than the last logged actual. This applies whether you edit dates directly or a dependency recalculation changes them.
 
-When the Actual start date and Actual end date are present, the restriction applies to those dates instead.
+When the **Actual start date** and **Actual end date** are present, the restriction applies to those dates instead.
 
-For example, consider a project task whose resource assignment has logged actuals, with the last actual recorded on 12 Dec 2026. If you set the Planned end date to 05 Dec 2026, the planning page rejects the change and keeps the existing date. Setting the Planned end date to 12 Dec 2026 or later succeeds.
+For example, consider a project task whose resource assignment has logged actuals, with the last actual recorded on 12 Dec 2026. If you set the **Planned end date** to 05 Dec 2026, the planning page rejects the change and keeps the existing date. Setting the **Planned end date** to 12 Dec 2026 or later succeeds.
 
 **Note:** Resource assignments or actuals created while the planning page is open aren't recognized until you refresh the planning page.
 
@@ -516,9 +521,9 @@ Use Ask Otto to open an AI panel and get real-time answers about your projects a
 -   **[Generate and track project details from AI insights page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/generate-ai-project-insights-pw.md)**  
 Generate and monitor project insights directly from AI insights page in Project Workspace.
 -   **[Generate a project plan using project plan generation skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/generate-project-using-ai-pw.md)**  
-
+Use Project plan generation skill to generate a project plan from natural language input, uploaded files, or both.
 -   **[Generate tasks using project plan generation skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/generate-tasks-using-ai-pw.md)**  
-
+Use project plan generation skill to populate an empty project with tasks by providing text input, uploading files, or both.
 -   **[Generate and improve Docs content with ServiceNow Otto for Strategic Portfolio Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/generate-summarize-and-refine-content-of-docs-with-now-assist-spm.md)**  
 Generate content with ServiceNow Otto for SPM directly in your Docs using custom prompts. In addition, summarize existing sections, elaborate where needed, and refine drafts to help improve your productivity.
 -   **[Create an Asset Project Request from Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/create-asset-project-requests-pw.md)**  

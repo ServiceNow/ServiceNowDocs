@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [Agent Client Collector, Kubernetes, Visibility, data collected, reference, CMDB, Cloud Native Operations for Visibility, CNO for Visibility]
 breadcrumb: [Reference, Kubernetes discovery using Kubernetes Visibility Agent, Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Data collected by Kubernetes Visibility Agent

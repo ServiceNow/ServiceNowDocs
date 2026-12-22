@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cloud native interface configuration account fields
@@ -30,7 +32,7 @@ Provision mode
 
 </td><td>
 
-Name of the provision mode. Here it should be Cloud native interface.
+Name of the provision mode, which should be Cloud native interface.
 
 </td></tr><tr><td>
 
@@ -64,7 +66,7 @@ Root email
 
 For AWS:
 
- Cloud Account Management uses an email address to generate the root email ID for newly created account.
+ Cloud Account Management uses the root email address to generate the root email ID for newly created account.
 
  For example, if your root email ID is myawsaccount@example.com, the Cloud Account Management application appends a request ID to generate myawsaccount-CWSAREQ0000001@example.com.
 

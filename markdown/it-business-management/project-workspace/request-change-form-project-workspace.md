@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Form field information for Project Workspace, Project Workspace reference, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request change form on Project Workspace
@@ -77,7 +79,10 @@ Approval
 
 </td><td>
 
-Status of approval from the stakeholders for the requested changes.
+Status of approval from the stakeholders for the requested changes. The available options are:-   Not Yet Requested
+-   Requested
+-   Approved
+-   Rejected
 
 </td></tr><tr><td>
 
@@ -101,7 +106,7 @@ Category
 
 </td><td>
 
-Entity for which you are creating the request change. The options are:-   Resource
+Entity for which you're creating the request change. The options are:-   Resource
 -   Scope
 -   Cost
 -   Schedule

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto skills for EAP, Epic status, Quick story generation, Generate acceptance criteria, Create stories agentic workflow, Agile story generation, Story generation]
 breadcrumb: [Explore, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ServiceNow Otto skills for EAP
@@ -20,6 +22,10 @@ Use ServiceNow Otto skills to accelerate epic and story creation, refine accepta
 ## Skills
 
 The EAP application includes ServiceNow Otto skills and features. These enable product managers, portfolio managers, and agile teams to streamline epic and story creation, refinement, and tracking.
+
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
+To activate the skills, see [Activate ServiceNow Otto skills for EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/enterprise-agile-planning/activate-ai-skills-eap.md). To activate the Create stories agentic workflow, see [Configure Create stories agentic workflow with ServiceNow Otto for SPM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/enterprise-agile-planning/configure-create-stories-agentic-workflow-now-assist-for-spm.md).
 
 -   **[Assess the status of an epic using ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/enterprise-agile-planning/assess-epic-status-now-assist-eap.md)**
 

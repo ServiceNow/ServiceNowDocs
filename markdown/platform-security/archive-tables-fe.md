@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/archive-tables-fe.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 6
+last_updated: "2026-12-22"
+reading_time_minutes: 8
 keywords: [archive tables, field encryption, encrypted field configuration]
 breadcrumb: [Using Field Encryption, Field Encryption, Encryption]
 ---
@@ -98,7 +98,7 @@ Two scenarios illustrate how EFCs interact with archive tables, each with differ
 **Recommended practices:**
 
 -   **Define EFCs on base tables.** Create EFCs on your base tables where the data originates. This establishes a clear, single encryption path.
--   **Let data flow encrypted to archive tables.** Allow encrypted data from the base table to move to the archive table in ciphertext. The archive table inherits the encryption from the base table without requiring a separate EFC.
+-   **Let data flow encrypted to archive tables.** Permit encrypted data from the base table to move to the archive table in ciphertext. The archive table inherits the encryption from the base table without requiring a separate EFC.
 -   **Use Module Access Policies \(MAPs\) associated with the crypto module.** MAPs apply based on the crypto module, not on specific tables. When a MAP is configured for the crypto module, it applies to encrypted data in both base and archive tables. Configure MAPs to control who can access encrypted data based on key access. Without an EFC on the archive table, users with MAP access see only ciphertext regardless of their permissions.
 -   **Monitor auto-generated archive table EFCs.** If the platform auto-generates an EFC on an archive table during migration, leave it inactive by default. Activate it only temporarily to decrypt and view historical data, then toggle it back to inactive. Keeping an EFC active on both the base and archive table creates two encryption gates, which is confusing to manage and doesn't follow security recommendations.
 -   **Don't create active EFCs on archive tables.** The only exception is auto-generated EFCs created during migration, which the platform creates as inactive.
@@ -110,6 +110,30 @@ When encrypted data is in an archive table, access control works the same way as
 -   **Without a MAP:** Users can't view encrypted columns in archive tables.
 -   **With a MAP granting key access:** Users can decrypt and view encrypted data in archive tables if they have the required role or context conditions.
 -   **With a MAP without key access:** Users see empty fields in encrypted columns in archive tables.
+
+## Row conditions on archived tables
+
+Some EFCs use row conditions, which are filters that determine which records get encrypted. Review the following before you archive a table that uses row conditions.
+
+Archiving itself is safe. Encrypted values copy to the archive table as they are. Restoring archived data is also unaffected because restore uses the original record saved in `sys_archive_log`.
+
+Row conditions check the stored value of a field. Archiving stores some fields in a different form, so a row condition that matched the live record might not match the archived record. The effect depends on the field type:
+
+-   Choice fields: The archive table stores the choice label instead of the stored value, such as "High" instead of 1.
+-   Reference fields: The archive table stores the display value instead of the sys\_id, unless the archive rule has Retain references turned on. This setting is off by default.
+-   Boolean fields aren't affected.
+
+**Mass encryption and rekey jobs on archived records**
+
+Mass encryption, mass rekey, and mass re-encryption jobs can behave unexpectedly on archived records when row conditions use Choice or Reference fields. The row condition can no longer be satisfied. Depending on the encrypt by default setting, archived data might be left unencrypted, decrypted, or re-encrypted with the EFC's default crypto module instead of the row condition's module. Journal entries of archived records under a row condition aren't rekeyed.
+
+Avoid running mass jobs on archive tables that have an archive table EFC with row conditions. If you must run them, set encrypt by default to true on that EFC. Otherwise, data encrypted through row conditions can remain in plaintext.
+
+**Limitations of EFCs on archive tables**
+
+-   Row conditions on Choice or Reference fields aren't supported on archive table EFCs.
+-   Only Boolean row conditions are supported on archive table EFCs.
+-   When an archive table has its own EFC, that EFC takes precedence over the base table's EFC.
 
 ## Related topics
 

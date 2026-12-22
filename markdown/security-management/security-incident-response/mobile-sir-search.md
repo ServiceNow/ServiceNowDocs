@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Mobile Experience for Security Incident Response, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Search for security incidents with the Security Incident Response Mobile app
@@ -139,15 +143,15 @@ Select one from the list or tap the search icon and type an entry in the search 
 </td></tr></tbody>
 </table>    For Android devices, with the Search Incidents screen displayed and all your criteria entered, choose one to continue.
 
-<table id="choicetable_qrd_xjz_23b"><thead><tr><th align="left" id="d370462e313">
+<table id="choicetable_qrd_xjz_23b"><thead><tr><th align="left" id="d383407e317">
 
 Option
 
-</th><th align="left" id="d370462e316">
+</th><th align="left" id="d383407e320">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d370462e322">
+</th></tr></thead><tbody><tr><td id="d383407e326">
 
 **Clear or modify search criteria prior to executing a search**
 
@@ -158,7 +162,7 @@ To clear all entered criteria, with the Search Incidents screen displayed, tap t
 -   Tap the check mark icon to save the changes and return to the Search Incidents screen.
 
 
-</td></tr><tr><td id="d370462e352">
+</td></tr><tr><td id="d383407e356">
 
 **Submit a search**
 
@@ -169,15 +173,15 @@ With the Search Incidents screen displayed with your entered search criteria, ta
 </td></tr></tbody>
 </table>4.  For iOS devices, with the Search Incidents screen displayed, choose one to continue.
 
-<table id="choicetable_cjx_wkz_23b"><thead><tr><th align="left" id="d370462e382">
+<table id="choicetable_cjx_wkz_23b"><thead><tr><th align="left" id="d383407e386">
 
 Option
 
-</th><th align="left" id="d370462e385">
+</th><th align="left" id="d383407e389">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d370462e391">
+</th></tr></thead><tbody><tr><td id="d383407e395">
 
 **Clear or modify search criteria prior to executing a search**
 
@@ -188,7 +192,7 @@ To clear all criteria and return to the landing screen, tap the close icon \(X\)
 -   Tap **Done** to save the changes and return to the Search Incidents screen.
 
 
-</td></tr><tr><td id="d370462e421">
+</td></tr><tr><td id="d383407e425">
 
 **Submit a search**
 

@@ -1,6 +1,6 @@
 ---
 title: Configure a parent mapping for a request
-description: You can configure a mapping that specifies the association between the parent record and the request record.
+description: Configure a mapping that associates a parent record, such as an incident, with a request record.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/configure-mapping-for-request.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure a parent mapping for a request
 
-You can configure a mapping that specifies the association between the parent record and the request record.
+Configure a mapping that associates a parent record, such as an incident, with a request record.
 
 ## Before you begin
 
@@ -26,7 +28,7 @@ Role required: admin or catalog\_admin
 
     **Note:** The Incident request configuration that creates a mapping between the incident table and the request table is available by default.
 
-2.  Click **New** and specify the field information.
+2.  Select **New** and specify the field information.
 
 <table id="table_xmq_tn2_zdb"><thead><tr><th>
 
@@ -66,10 +68,10 @@ Parent requestor
 
 </td><td>
 
-User reference field on the parent table that is specified as the requestor of the request.**Note:** For delegated request experience, the user from the parent table record is populated in the Requested For variable. For information on delegated request experience, see [Delegated request experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/delegated-request-exp.md).
+User reference field on the parent table that is specified as the requester of the request.**Note:** For delegated request experience, the user from the parent table record is populated in the Requested For variable. For information on delegated request experience, see [Delegated request experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/delegated-request-exp.md).
 
 </td></tr></tbody>
-</table>3.  Click **Submit**.
+</table>3.  Select **Submit**.
 
 
 **Parent Topic:**[Service Catalog request fulfillment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/request-fulfillment.md)

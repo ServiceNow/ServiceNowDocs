@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Routing work items, Channels, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Allocate work items manually to agents
@@ -40,15 +42,15 @@ The active work items remain in the queue pending manual allocation for one of t
 
 3.  Do any of the following to manually allocate the work items.
 
-<table id="choicetable_pjv_3lx_ft"><thead><tr><th align="left" id="d269791e120">
+<table id="choicetable_pjv_3lx_ft"><thead><tr><th align="left" id="d155800e122">
 
 Navigate To
 
-</th><th align="left" id="d269791e123">
+</th><th align="left" id="d155800e125">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d269791e129">
+</th></tr></thead><tbody><tr><td id="d155800e131">
 
 **Active Work Items tab**
 
@@ -56,7 +58,7 @@ Do this
 
 Select the work item and click **Allocate**.
 
-</td></tr><tr><td id="d269791e141">
+</td></tr><tr><td id="d155800e143">
 
 **Service Channel page**
 
@@ -68,7 +70,7 @@ Select the work item and click **Allocate**.
 4.  Click **Allocate**.
 
 
-</td></tr><tr><td id="d269791e171">
+</td></tr><tr><td id="d155800e173">
 
 **All Queues tab**
 

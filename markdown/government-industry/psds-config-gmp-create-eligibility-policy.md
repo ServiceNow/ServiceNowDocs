@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 4
 breadcrumb: [Configure Eligibility Rules Engine Policies, Configure PaCE Eligibility Framework Engine, Grants Management, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an eligibility policy in Grants Management using PaCE
@@ -237,8 +239,6 @@ Value to enter text. Select the Data picker icon to concatenate multiple text st
         3.  Select **Save**
 
             Your policy template has been created, and can be used to quick-start future policy creation.
-
-            .
 
 
 ## Result

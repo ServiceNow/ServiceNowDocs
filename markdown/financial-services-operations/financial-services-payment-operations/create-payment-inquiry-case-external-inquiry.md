@@ -9,7 +9,9 @@ classification: financial-services-payment-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Managing payment inquiries, Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Managing payment inquiries, Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a payment inquiry case for an external inquiry
@@ -42,7 +44,7 @@ An external inquiry is the inquiry that comes from a third-party bank, which mea
 
 7.  On the form, fill in the required fields and any other information that is related to the request that you've received from the sender bank.
 
-    For information on Payment Inquiry Case form field descriptions, see [Field descriptions for a payment inquiry case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/payment-inquiry-case-form-fields.md).
+    For information on Payment Inquiry Case form field descriptions, see [Field descriptions for a payment inquiry case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/payment-inquiry-case-form-fields.md).
 
 8.  Click **Save**.
 

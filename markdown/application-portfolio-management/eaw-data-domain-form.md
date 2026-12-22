@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Form field information for Enterprise Architecture Workspace, Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Form field information for Enterprise Architecture Workspace, Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Data Domain form
@@ -61,8 +63,6 @@ Indicator that the data domain is at the lowest level of the hierarchy.
 
 **Related topics**  
 
-
-[eaw-add-or-edit-a-data-domain-from-the-portfolio-page]
 
 [Add or edit an information data domain](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-add-edit-info-data-domain.md)
 

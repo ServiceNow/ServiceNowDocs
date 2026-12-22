@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Contract summarization, Summarize contract, Ask ServiceNow Otto]
 breadcrumb: [Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Ask ServiceNow Otto for summary of contract documents
@@ -80,7 +82,7 @@ Workspace used by your application
 
     \[Omitted image "cmpro-summary-nap.png"\] Alt text: ServiceNow Otto panel displaying options to summarize the document, generate FAQs, and ask questions.
 
-    For more information on using AI for generating summaries, see [Generate a document summary by using ServiceNow Otto in Document Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/generate-document-summary-now-assist.md) and [Generate summary and ask questions using ServiceNow Otto in Document Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/ask-questions-faqs-now-assist.md).
+    For more information on using AI for generating summaries, see [Generate a document summary using ServiceNow Otto in Document Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/generate-document-summary-now-assist.md) and [Generate summary and ask questions using ServiceNow Otto in Document Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/ask-questions-faqs-now-assist.md).
 
     You can also summarize supporting documents and signed contracts using Ask Otto in the document viewer.
 

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/import-create-csm-contacts.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 breadcrumb: [Configure accounts and contacts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create customer contacts
@@ -27,9 +29,9 @@ Role required: One of the following roles:
 
 ## About this task
 
-An account can have multiple contacts but a contact can be associated with only one account. A contact can have one or more associated assets and service contracts. A contact can also have a user ID and can log in to the customer portal.
+An account can have multiple contacts. Each contact has one primary account, set in the **Account** field. To associate a contact with other accounts, create contact relationships. If the **sn\_customerservice.contact\_relationship.restrict\_within\_account\_hierarchy** property is set to true, those accounts must be in the same account hierarchy. For more information, see [Contact relationships](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/c_ContactRelationships.md). A contact can have one or more associated assets and service contracts. A contact can also have a user ID and can log in to the customer portal.
 
-**Note:** A contact is a user in the system. If you create a contact, that person is also added to the User table \(sys\_user\).
+**Note:** A contact is a user in the system. If you create a contact, that person is also added to the User table \(sys\_user\). The customer roles are assigned to a new contact automatically, so you don't need to assign them.
 
 ## Procedure
 

@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 3
 keywords: [sign acc plugin, verify plugin signature, self signed certificate, openssl, plugin validation, sign and verify plugin]
 breadcrumb: [Creating a PowerShell remedial action, Creating DEX remedial actions, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Sign and verify an ACC plugin

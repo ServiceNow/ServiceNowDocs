@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Understanding the Monitoring Technology Dashboard, ACC deployment - endpoints, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize the Monitoring Technology Dashboard
@@ -40,14 +42,14 @@ Role required: agent\_client\_collector\_admin
 
     \[Omitted image "configuration-tab-monitor-tech-dashboard.png"\] Alt text: Monitoring Technology Dashboard Configuration tab
 
-    For details on working with data visualizations, see Data visualizations in the Analytics Center Data visualizations in the Analytics Center.
+    For details on working with data visualizations, see [Data visualizations in the Analytics Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/analytics-center-data-visualizations.md) [Data visualizations in the Analytics Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/analytics-center-data-visualizations.md).
 
 8.  Select **Save and close**.
 
 
 ## Result
 
-Your customized widgets are saved in the Data Visualizations library, and can be used to configure a customized dashboard \(see Create a dashboard with the In-line editor\).
+Your customized widgets are saved in the Data Visualizations library, and can be used to configure a customized dashboard \(see [Create a dashboard with the In-line editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/create-db-in-ac.md)\).
 
 **Parent Topic:**[Understanding the Monitoring Technology Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/monitor-tech-dashboard-concept.md)
 

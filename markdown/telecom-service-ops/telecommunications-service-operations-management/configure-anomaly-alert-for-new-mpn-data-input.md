@@ -19,27 +19,29 @@ Configure a log anomaly alert for a Mobile Private Network \(MPN\) data input th
 
 ## Before you begin
 
-You created a data input and, if applicable, a source type, as described in [Configure security log collection for MPN](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/configure-security-log-collection-for-mpn.md).
+A data input and, if applicable, a source type must exist, as described in [Extend MPN security log collection with a data input](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/extend-mpn-security-log-collection-with-a-new-data-input.md).
 
 Role required: tsom\_assurance\_admin
 
 ## About this task
 
-An anomaly alert is configured for the out-of-box MPN source type and fires on Major-severity `ERROR` events with no aggregation window. If your data input generated its own source type, configure a matching alert for it.
+The predefined **MPN Security Log Anomaly** alert is configured for the predefined MPN source type. It fires on each `ERROR` log event, with no aggregation window, and creates an alert with Major severity. If your data input generated its own source type, configure a matching alert for it.
 
 ## Procedure
 
-1.  Navigate to **Health Log Analytics** &gt; **Log Anomaly Detection** &gt; **Define Alert** and select **Create Alert**.
+1.  Navigate to **All** &gt; **Health Log Analytics** &gt; **Log Anomaly Detection** &gt; **Define Alert** and select **Create Alert**.
 
 2.  Select the index corresponding to the data input and source type pairing you configured.
 
+    Index names combine the application name and the source type name, for example **Nokia MPN Staging Security Logs-Nokia\_MPN\_Security\_Logs\_OOB\_Source\_Type** for the predefined alert.
+
 3.  Define the filter or query for the condition to detect.
 
-    For example, specify a severity or field value. Use the **Lexical Keywords**, **Metrics Threshold Raises**, or **Advanced Log Alert Filter** related lists if a simple filter is not sufficient.
+    For example, specify a severity or field value. Use the **Lexical Keywords**, **Metrics Threshold Raises**, or **Advanced Log Alert Filter** related lists if a simple filter isn't sufficient. To match the predefined alert, use the filter `level=ERROR`.
 
 4.  Set the trigger thresholds, then set the alert severity, name, and description.
 
-    Trigger thresholds include the number of matches, time period, and consecutive periods.
+    Trigger thresholds include the number of matches, time period, and consecutive periods. The predefined alert uses 1 match, no time period, 1 consecutive period, and Major severity.
 
 5.  Activate the alert and validate it with a test event.
 

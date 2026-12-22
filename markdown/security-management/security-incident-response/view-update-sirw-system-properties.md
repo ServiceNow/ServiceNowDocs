@@ -7,36 +7,19 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 3
-keywords: [system properties, view system properties, update system properties, enable workspace v2, switch workspace, workspace 2.0]
+last_updated: "2026-03-12"
+reading_time_minutes: 2
+keywords: [system properties, view system properties, update system properties, switch workspace]
 breadcrumb: [Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View and update Security Incident Response system properties
 
 View and update the Security Incident Response system properties from the Security Incident Response Workspace administration panel to access and update the required properties.
-
-## Before you begin
-
-Role required: sn\_si.admin
-
-## Procedure
-
-1.  Navigate to **All** &gt; **Workspaces** &gt; **Security Incident Response Workspaces** &gt; **Administration**.
-
-2.  Expand **System Properties**.
-
-3.  Locate **Enable Workspace V2**.
-
-4.  Set **Enable Workspace V2** to **true** and select **Save**.
-
-5.  Reload the page to load SIR Workspace 2.0.
-
-
-## Result
-
-SIR Workspace 2.0 loads for your instance. **Enable Workspace V2** is an instance-wide property, not a per-user setting. Set it back to **false**, save, and reload to switch back to the current classic workspace.
 
 -   **[Configure default landing tab for security analysts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/configure-default-landing-tab.md)**  
 Configure the default landing tab \(Overview or Details\) for security analysts when they select a security incident so they directly land on the page where they need to work on.
@@ -46,6 +29,8 @@ Configure the refresh interval for security incident lists for automatic update 
 Configure whether the contextual menu panel for a security incident is expanded or collapsed by default.
 -   **[Configure the preview modal for attachment upload](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/configure-attachment-upload-preview-modal.md)**  
 Configure whether the preview modal appears when security analysts attach files to a security incident record.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/configure-details-tab-layout.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/configure-details-tab-layout.md)**  
+
 
 **Parent Topic:**[Configuring SIR Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/configuring-security-incident-response-workspace.md)
 
@@ -54,7 +39,7 @@ Configure whether the preview modal appears when security analysts attach files 
 
 [Setup for the UI Builder]()
 
-[Configuring ServiceNow Otto for Security Incident Response \(SIR\)]()
+[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)]()
 
 [Set up view of SIR Records]()
 

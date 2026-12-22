@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Stages and activities, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Adding activities, Design playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add and configure an activity in a playbook
@@ -20,21 +22,21 @@ Add and configure an activity in your playbook.
 
 Role required: playbook.admin or pd\_author
 
-Review [Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
+Review [Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
 
 ## Procedure
 
 1.  Add an activity.
 
-<table id="choicetable_e2d_3mv_21c"><thead><tr><th align="left" id="d188620e79">
+<table id="choicetable_e2d_3mv_21c"><thead><tr><th align="left" id="d190325e81">
 
 View
 
-</th><th align="left" id="d188620e82">
+</th><th align="left" id="d190325e84">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d188620e88">
+</th></tr></thead><tbody><tr><td id="d190325e90">
 
 **Diagram**
 
@@ -46,7 +48,7 @@ Steps
 
 **Note:** Select the application first, and then the activity from the resulting list.
 
-</td></tr><tr><td id="d188620e120">
+</td></tr><tr><td id="d190325e122">
 
 **Board**
 
@@ -95,7 +97,7 @@ Choose when you want your activity to start running. Options include:-   **When 
 
         **Warning:** Changing the advanced property fields of an activity can potentially break your automation. Make sure you understand how the playbook and its activities flow before you make changes.
 
-<table id="choicetable_n4l_ydt_vlb"><tbody><tr><td id="d188620e276">
+<table id="choicetable_n4l_ydt_vlb"><tbody><tr><td id="d190325e278">
 
 **Display order**
 
@@ -103,7 +105,7 @@ Choose when you want your activity to start running. Options include:-   **When 
 
 Define the order in which this activity will appear during a playbook run.
 
-</td></tr><tr><td id="d188620e288">
+</td></tr><tr><td id="d190325e290">
 
 **Run condition**
 
@@ -111,7 +113,7 @@ Define the order in which this activity will appear during a playbook run.
 
 After the activity starts, the activity runs only if specific conditions are met.
 
-</td></tr><tr><td id="d188620e297">
+</td></tr><tr><td id="d190325e299">
 
 **Start with delay**
 
@@ -119,7 +121,7 @@ After the activity starts, the activity runs only if specific conditions are met
 
 Specify a duration of time to wait before running an activity whose start rule and conditions have been met. For more information, see [Start with delay input properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/start-with-delay-properties.md).
 
-</td></tr><tr><td id="d188620e317">
+</td></tr><tr><td id="d190325e319">
 
 **Restart rules**
 
@@ -177,7 +179,7 @@ For more information, see [Configure restart for Playbooks](https://raw.githubus
 
     3.  Fill in the following fields.
 
-<table id="choicetable_cf4_jqb_g5b"><tbody><tr><td id="d188620e560">
+<table id="choicetable_cf4_jqb_g5b"><tbody><tr><td id="d190325e562">
 
 **Label**
 
@@ -185,7 +187,7 @@ For more information, see [Configure restart for Playbooks](https://raw.githubus
 
 Enter a unique, user-facing name for your activity. This name appears to agents and fulfillers during runtime of your playbook.
 
-</td></tr><tr><td id="d188620e572">
+</td></tr><tr><td id="d190325e574">
 
 **Accessible From**
 
@@ -193,7 +195,7 @@ Enter a unique, user-facing name for your activity. This name appears to agents 
 
 Where the activity is accessible from. Make the activity accessible to other applications by setting the **Accessible from** field to **All application scopes**. Restrict access by setting the field to **This Application Scope Only**.
 
-</td></tr><tr><td id="d188620e590">
+</td></tr><tr><td id="d190325e592">
 
 **Table**
 
@@ -201,7 +203,7 @@ Where the activity is accessible from. Make the activity accessible to other app
 
 Optionally, set to the table associated with the activity.
 
-</td></tr><tr><td id="d188620e599">
+</td></tr><tr><td id="d190325e601">
 
 **Application**
 
@@ -209,7 +211,7 @@ Optionally, set to the table associated with the activity.
 
 Read-only field that indicates which applications can use this activity.
 
-</td></tr><tr><td id="d188620e608">
+</td></tr><tr><td id="d190325e610">
 
 **Description**
 
@@ -217,7 +219,7 @@ Read-only field that indicates which applications can use this activity.
 
 Optionally, enter some descriptive details about your activity.
 
-</td></tr><tr><td id="d188620e618">
+</td></tr><tr><td id="d190325e620">
 
 **Automation Plan**
 
@@ -225,7 +227,7 @@ Optionally, enter some descriptive details about your activity.
 
 Select the subflow or action that you want to use to automate your activity.
 
-</td></tr><tr><td id="d188620e627">
+</td></tr><tr><td id="d190325e629">
 
 **Activity Experience**
 
@@ -243,5 +245,5 @@ Optionally, set the activity's experience type, which helps to define how the ac
 
 Set up the Playbook Experience for you agents and fulfillers.
 
-**Parent Topic:**[Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
+**Parent Topic:**[Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
 

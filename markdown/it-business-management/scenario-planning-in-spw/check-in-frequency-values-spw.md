@@ -11,6 +11,8 @@ last_updated: "2026-10-28"
 reading_time_minutes: 1
 audience: [admin, user]
 breadcrumb: [Reference, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Check-in frequency values

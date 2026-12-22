@@ -9,7 +9,11 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2026-11-06"
 reading_time_minutes: 2
-breadcrumb: [Stages and activities, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Adding activities, Design playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Optional activities
@@ -30,15 +34,19 @@ The flow of working with optional activities:
 
 A playbook for a change request can include two optional activities. A global optional activity escalates the change to the CAB chair at any point in the run. A stage-specific optional activity requests more information from the requester while the review stage is active. The agent adds either activity only when a particular change calls for it.
 
-**Parent Topic:**[Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
+**Parent Topic:**[Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
 
-## Add an Optional Activity to a playbook
+## Configure an optional activity
 
 As a Playbooks administrator, add an optional activity to a playbook that Playbook Experience agents can choose to add and complete during the playbook runtime.
 
 ### Before you begin
 
 Role required: playbook.admin or pd\_author
+
+### About this task
+
+\[Omitted video\] Description: Configure an optional activity
 
 ### Procedure
 
@@ -56,9 +64,15 @@ Role required: playbook.admin or pd\_author
 
     The optional activities swimlane view opens.
 
-5.  Add an optional activity.
+5.  Add optional activities.
 
-    Global optional activities can be inserted by the agent or fulfiller anywhere in the playbook, while a stage-specific optional activity can only be inserted within its specific stage.
+    1.  Select **Add global optional activity** so an agent can add the activity anywhere in the playbook.
+
+    2.  Select **Add optional activity** so an agent can add the activity within a specific stage.
+
+    3.  In the mini-picker, search for the activity by typing in the search bar.
+
+    4.  Select the activity you want to add from the search results to add it as an activity.
 
 6.  Configure your activity the way that you would configure a regular activity.
 
@@ -67,5 +81,5 @@ Role required: playbook.admin or pd\_author
 
 ### What to do next
 
-Agents and fulfillers can now add this activity while the playbook is running in Playbook Experience. For more information, see [Add an optional activity to a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-add-optional-activity.md).
+Agents can now add this activity while the playbook is running in Playbook Experience. For more information, see [Add an optional activity to a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-add-optional-activity.md).
 

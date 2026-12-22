@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use digital resilience third-party registers, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a Microsoft Excel download request
@@ -44,15 +46,15 @@ Use the Excel download/upload requests module in Digital resilience third-party 
 
     When you apply a filter to the list and then select All, the download includes only the records that match the filter.
 
-<table id="choicetable_agc_y2k_fdc"><thead><tr><th align="left" id="d289037e167">
+<table id="choicetable_agc_y2k_fdc"><thead><tr><th align="left" id="d291950e169">
 
 Step
 
-</th><th align="left" id="d289037e170">
+</th><th align="left" id="d291950e172">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d289037e176">
+</th></tr></thead><tbody><tr><td id="d291950e178">
 
 **Export to excel**
 
@@ -60,7 +62,7 @@ Description
 
 To download records related to Assessments, Branches, Contracts, Functions, Legal Entities, Supply Chains, Third Parties, or Third-Party Engagements, select **Export to Info Excel**. The records export as a Microsoft Excel file.
 
-</td></tr><tr><td id="d289037e194">
+</td></tr><tr><td id="d291950e196">
 
 **Export to info register**
 
@@ -79,6 +81,8 @@ When making a download request for a Excel master template record, select **Expo
 
     Starting with version 20.x.x of Digital resilience third-party registers, you can see choice or reference values in the downloaded Microsoft Excel files. For example, Departments can be created in the system as 'Research and Development'. When the functions are downloaded, department values are displayed as options in the Microsoft Excel template for selection. The template includes drop-down lists for departments, business units, and other yes or no questions \(as seen in the Branch template\). Additional drop-downs are added for countries, currencies, etc.
 
+    The export processes contract records in batches, so you can download large registers \(for example, more than 1,000 contracts\) in a single Excel file.
+
     The application also handles translations for meta data, including headers and drop-down options.
 
     Verify that no duplicate records are present after downloading data for legal entities, functions, and similar items. The downloaded template contains no duplicate Third-party rows. For example, two DORA entities sharing a vendor and entity produce one Third-party row in the template, not two. You can add new entities and enter their LEI in the downloaded contract file without downloading the contract records again. Upload the modified contract records back to the application.
@@ -87,15 +91,15 @@ When making a download request for a Excel master template record, select **Expo
 
 7.  To export Excel download/upload requests, select the requests you want and then **Export**.
 
-<table id="choicetable_zpm_dmr_xcc"><thead><tr><th align="left" id="d289037e330">
+<table id="choicetable_zpm_dmr_xcc"><thead><tr><th align="left" id="d291950e335">
 
 Step
 
-</th><th align="left" id="d289037e333">
+</th><th align="left" id="d291950e338">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d289037e339">
+</th></tr></thead><tbody><tr><td id="d291950e344">
 
 **Select __File Type__.**
 
@@ -107,7 +111,7 @@ File type selected for the export. Available choices are:-   **Excel**
 -   **PDF**
 
 
-</td></tr><tr><td id="d289037e369">
+</td></tr><tr><td id="d291950e374">
 
 **Select __Delivery Type__.**
 
@@ -117,7 +121,7 @@ Delivery type selected for the export. Available choices are:-   **Download**
 -   **Email**
 
 
-</td></tr><tr><td id="d289037e391">
+</td></tr><tr><td id="d291950e396">
 
 **Select __Export.__**
 

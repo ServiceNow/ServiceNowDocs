@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Sharing components among applications — Component libraries, Using DevOps Config, DevOps Config, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Accept or reject a component request
@@ -40,15 +42,15 @@ Role required: cdm\_admin or cdm\_editor
 
 5.  As required, click accept or reject the request.
 
-<table id="choicetable_mcn_flw_dxb"><thead><tr><th align="left" id="d308719e132">
+<table id="choicetable_mcn_flw_dxb"><thead><tr><th align="left" id="d398238e134">
 
 Approval action
 
-</th><th align="left" id="d308719e135">
+</th><th align="left" id="d398238e137">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d308719e141">
+</th></tr></thead><tbody><tr><td id="d398238e143">
 
 **Accept a request**
 
@@ -69,7 +71,7 @@ Description
 5.  Click **Accept**.
 
 
-</td></tr><tr><td id="d308719e211">
+</td></tr><tr><td id="d398238e213">
 
 **Reject a request**
 

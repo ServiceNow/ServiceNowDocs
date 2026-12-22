@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Requesting a workplace service, Workplace Case Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a cleaning request
@@ -28,15 +30,15 @@ Use the **Cleaning** workplace service to request for cleaning service at your w
 
 1.  Navigate to the portal from one of the following locations.
 
-<table id="choicetable_presence_dashboard"><thead><tr><th align="left" id="d187233e72">
+<table id="choicetable_presence_dashboard"><thead><tr><th align="left" id="d190758e74">
 
 Location
 
-</th><th align="left" id="d187233e75">
+</th><th align="left" id="d190758e77">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d187233e81">
+</th></tr></thead><tbody><tr><td id="d190758e83">
 
 **Workplace Service Portal**
 
@@ -56,7 +58,7 @@ The portal homepage opens.
 3.  Select **Submit a maintenance request**.
 
 
-</td></tr><tr><td id="d187233e151">
+</td></tr><tr><td id="d190758e153">
 
 **Employee Center**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Investigate Zoom call issues
@@ -18,7 +20,7 @@ Investigate Zoom call performance with ServiceNow Otto for Zoom Call Issues to i
 
 ## Before you begin
 
-Role required: `sn_dex.user` and `sn_dex.service_desk_user`
+Role required: `sn_dex.user`
 
 -   DEX for Zoom must be configured. For more information, see .
 -   Advanced monitoring must be enabled to capture Zoom call telemetry. For more information, see .
@@ -30,11 +32,15 @@ Role required: `sn_dex.user` and `sn_dex.service_desk_user`
 
 ServiceNow Otto for Zoom Call Issues processes Zoom telemetry data including audio, video, jitter, latency, and packet loss,along with device and application data to identify root causes. It then provides remedial actions, self-help instructions, and relevant knowledge articles to address the identified issues.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
+**Note:** To activate a skill, see .
 
 ## Procedure
 
-1.  2.  In the primary navigation pane, select the Devices icon \[Omitted image "image.icon-devices"\].
+1.  Navigate to **Workspaces** &gt; **Service Operations Workspace**.
+
+2.  In the primary navigation pane, select the Devices icon \[Omitted image "image.icon-devices"\].
 
 3.  Select a device.
 

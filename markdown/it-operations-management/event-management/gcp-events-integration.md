@@ -1,5 +1,5 @@
 ---
-title: Integrate Google Cloud Platform \(GCP\) events
+title: Integrate Google Cloud Platform \(GCP\) events using Basic Authentication
 description: Integrate Google Cloud Platform \(GCP\) with Event Management by adding a standard webhook in the GCP console.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/event-management/gcp-events-integration.html
@@ -8,11 +8,13 @@ product: Event Management
 classification: event-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Integrate with push connectors, Configure a push connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Integrate Google Cloud Platform \(GCP\) events
+# Integrate Google Cloud Platform \(GCP\) events using Basic Authentication
 
 Integrate Google Cloud Platform \(GCP\) with Event Management by adding a standard webhook in the GCP console.
 
@@ -26,11 +28,15 @@ Integrate Google Cloud Platform \(GCP\) with Event Management by adding a standa
 
 ## About this task
 
-Configure the Event Management environment for the collection of events from GCP. In your GCP console, set your ServiceNow AI Platform instance as the rest endpoint using a standard webhook.
+Configure the Event Management environment for the collection of events from GCP. In your GCP console, set your ServiceNow AI Platform instance as the rest endpoint using a standard webhook. You can receive events from GCP after securing the connection using basic authentication or API Key authentication. In this topic, we discuss the configuration using Basic Authentication.
 
 Starting from the Xanadu release, the OOTB \(Out-Of-The-Box\) event rules provided with the connector, which you have not previously used \(i.e., neither activated, deactivated, nor modified\), will now have the **Apply additional matching rules** check box set to true. Previously, this check box was disabled. This change allows you to execute more event rules or automation using the same filter conditions for the events.
 
 **Note:** This feature applies only to active event rules.
+
+## About this task
+
+Here the steps for configuring GCP using Basic Authentication:
 
 ## Procedure
 
@@ -67,7 +73,7 @@ GCP does not send values such as the severity level in the payload. The default 
 
 **Note:**
 
-To map the GCP hosts to the**cmdb\_ci\_server**record instead of**cmdb\_ci\_vm\_object**, disable the**Google Monitor - General**event rule created for GCP. For further information about event rules, see [Event rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/create-event-rules.md).
+To map the GCP hosts to the**cmdb\_ci\_server** record instead of **cmdb\_ci\_vm\_object**, disable the**Google Monitor - General** event rule created for GCP. For further information about event rules, see [Event rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/create-event-rules.md).
 
 **Parent Topic:**[Integrate with push connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/configure-listener-transform-script.md)
 

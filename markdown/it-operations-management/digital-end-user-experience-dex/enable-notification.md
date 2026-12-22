@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 keywords: [desktop assistant notifications, turn on notifications, turn off notifications, notification bell icon, notifications enabled]
 breadcrumb: [Setting up Desktop Assistant, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Turn notifications on or off
@@ -27,8 +29,8 @@ Role required: sn\_dex\_desktop.admin
 
 2.  On the Desktop Assistant page, turn notifications on or off.
 
-    -   Turn on: Select the **Notifications Enabled** check box.
-    -   Turn off: Clear the **Notifications Enabled** check box.
+    -   Turn on: Select the **Notifications enabled** check box.
+    -   Turn off: Clear the **Notifications enabled** check box.
 3.  Select **Update**.
 
 

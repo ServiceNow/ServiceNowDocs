@@ -11,6 +11,8 @@ last_updated: "2026-06-17"
 reading_time_minutes: 2
 keywords: [Azure Route Table, Azure discovery, Azure patterns, Route Table pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Azure Route Table pattern-based discovery

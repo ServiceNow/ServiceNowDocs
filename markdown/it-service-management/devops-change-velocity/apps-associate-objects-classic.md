@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Applications, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Associate tool objects to applications – Classic
@@ -28,15 +30,15 @@ Role required: sn\_devops.admin or sn\_devops.app\_owner
 
 3.  From the application record page, select the related list for the object type that you want to associate.
 
-<table id="choicetable_ewm_tlh_wwb"><thead><tr><th align="left" id="d100319e79">
+<table id="choicetable_ewm_tlh_wwb"><thead><tr><th align="left" id="d284736e81">
 
 Object type
 
-</th><th align="left" id="d100319e82">
+</th><th align="left" id="d284736e84">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d100319e88">
+</th></tr></thead><tbody><tr><td id="d284736e90">
 
 **Plans**
 
@@ -48,7 +50,7 @@ Steps
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d100319e124">
+</td></tr><tr><td id="d284736e126">
 
 **Repositories**
 
@@ -60,7 +62,7 @@ Steps
 4.  Select **Save**.
  **Note:** When the property **Enable automatic association of repos to apps on pipeline execution** is enabled, repositories are automatically assigned to applications when a pipeline associated with an app identifies commits of a repository that is not yet associated.
 
-</td></tr><tr><td id="d100319e167">
+</td></tr><tr><td id="d284736e169">
 
 **Pipelines**
 

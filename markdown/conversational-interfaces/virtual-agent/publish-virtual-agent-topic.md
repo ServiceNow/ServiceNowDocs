@@ -10,6 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Publish a Virtual Agent topic
@@ -44,7 +47,7 @@ You can also publish topic blocks and custom controls to make them available for
 
 5.  Verify that your topics work as expected by opening them in a test conversation window in one of the following ways.
 
-<table id="choicetable_uyk_3w1_scc"><tbody><tr><td id="d95283e153">
+<table id="choicetable_uyk_3w1_scc"><tbody><tr><td id="d97002e155">
 
 **Topic Flow or Properties tab**
 
@@ -52,7 +55,7 @@ You can also publish topic blocks and custom controls to make them available for
 
 Select **Test**.
 
-</td></tr><tr><td id="d95283e165">
+</td></tr><tr><td id="d97002e167">
 
 **Asset library page**
 

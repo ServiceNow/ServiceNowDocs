@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace, roadmap]
 breadcrumb: [Add milestones for roadmap, Plan roadmaps, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update a roadmap milestone
@@ -27,15 +29,15 @@ Role required: sn\_align\_core.apw\_user
 
 1.  Navigate to **Workspaces** &gt; **Portfolio Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d69981e101">
+<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d70753e103">
 
 Roadmap type
 
-</th><th align="left" id="d69981e104">
+</th><th align="left" id="d70753e106">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d69981e110">
+</th></tr></thead><tbody><tr><td id="d70753e112">
 
 **Portfolio plan roadmap**
 
@@ -45,7 +47,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d69981e131">
+</td></tr><tr><td id="d70753e133">
 
 **Free-form roadmap**
 

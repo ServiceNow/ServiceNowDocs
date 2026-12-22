@@ -11,6 +11,8 @@ last_updated: "2026-10-15"
 reading_time_minutes: 12
 keywords: [Agent Client Collector for Visibility, ACC-VC, system properties, sn\_acc\_vis\_content]
 breadcrumb: [ACC-VC reference, Agent Client Collector reference, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ACC-VC system properties
@@ -419,7 +421,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-**sn\_acc\_vis\_content.enable\_full\_monitoring**
+**sn\_itom\_url\_disc.enable\_full\_monitoring**
 
 </td><td>
 

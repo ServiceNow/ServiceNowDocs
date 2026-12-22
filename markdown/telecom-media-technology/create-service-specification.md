@@ -17,7 +17,7 @@ Create and publish a base version of a service specification. A service specific
 ## Before you begin
 
 -   Create the characteristics and characteristic options for your product offerings
--   
+-   [Create and associate specification categories with model categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-associate-specification-categories.md)
 
 Role required: sn\_prd\_pm.product\_catalog\_manager
 
@@ -303,20 +303,20 @@ Versions
 
 </td><td>
 
-Create another version of the specification.
+[Create another version of the specification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/creating-publishing-new-versions-specifications.md).
 
 </td></tr></tbody>
 </table>5.  When you are finished creating the specification version, do one of the following actions.
 
-<table id="choicetable_zw3_3sc_dtb"><thead><tr><th align="left" id="d22315e587">
+<table id="choicetable_zw3_3sc_dtb"><thead><tr><th align="left" id="d22418e588">
 
 Action
 
-</th><th align="left" id="d22315e590">
+</th><th align="left" id="d22418e591">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d22315e596">
+</th></tr></thead><tbody><tr><td id="d22418e597">
 
 **Publish**
 
@@ -326,7 +326,7 @@ Publish the draft specification so that you can use it in a product offering. - 
 -   After you publish a specification, you can't change or delete it, unless you create a version for it.
 
 
-</td></tr><tr><td id="d22315e614">
+</td></tr><tr><td id="d22418e615">
 
 **Update**
 
@@ -334,7 +334,7 @@ Publish the draft specification so that you can use it in a product offering. - 
 
 Update the specification with the new data that you added, but do not publish it for use in a product offering.
 
-</td></tr><tr><td id="d22315e623">
+</td></tr><tr><td id="d22418e624">
 
 **Copy**
 

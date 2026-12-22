@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Industrial Workspace, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using the Industrial Workspace
@@ -41,7 +43,7 @@ The Operational Technology Vulnerability Response \(PA\) dashboard uses collecti
 -   **[Data visualizations used in the Operational Technology Vulnerability Response \(PA\) dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/data-visualizations-otvr-pa-dashboard.md)**  
 The Operational Technology Vulnerability Response \(PA\) dashboard uses data visualizations to display your OT vulnerability data.
 -   **[View an Operational Technology Unified Map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/view-ot-unified-map.md)**  
-View an Operational Technology \(OT\) Unified Map in the Industrial Workspace that displays the relationships between devices and other CIs.
+Open an Operational Technology \(OT\) Unified Map in the Industrial Workspace to view the relationships between devices and other CIs.
 -   **[View a daily summary of Operational Technology device activities for an Equipment Model Entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/view-ot-eme-daily-summary.md)**  
 In the Equipment Model View of the Industrial Workspace, view the previous day's actions and changes that have been performed on the Operational Technology \(OT\) devices in a site.
 -   **[Use the Hardware Vulnerability Assessment menu in the Industrial Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/using-hva-tabs-.md)**  

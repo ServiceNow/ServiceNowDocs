@@ -20,7 +20,7 @@ When the **glide.sys.permissive.impersonate** system property is set to a value 
 
 Ensure that the property **glide.sys.permissive.impersonate** is set to a value of **false**. If this property does not exist, the default value is **false**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

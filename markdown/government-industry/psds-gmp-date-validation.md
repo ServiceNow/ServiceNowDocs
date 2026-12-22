@@ -5,10 +5,13 @@ locale: en-us
 canonical_url: https://www.servicenow.com/docs/r/government-industry/psds-gmp-date-validation.html
 release: brazil
 topic_type: reference
-last_updated: "2026-10-09"
+last_updated: "2026-11-03"
 reading_time_minutes: 10
 keywords: [date validation, grants management, funding program, grant program, timeline]
 breadcrumb: [Grants Management reference, Reference, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+category: Grants Management
 ---
 
 # Grants Management date validations
@@ -19,7 +22,7 @@ The Grants Management date validations hierarchy defines how funding timelines n
 
 The date hierarchy, visually represents the nesting relationship of all dates in the Grants Management system.
 
-\[Omitted image "date-hierarchy-diagram.png"\] Alt text: Visual representation of the date hierarchy in grants management
+\[Omitted image "date-hierarchy-diagram.png"\] Alt text: Visual representation of the funding program date hierarchy in grants management
 
 The following table defines each date used in the grants management validation hierarchy and the phase it occurs in:
 
@@ -38,7 +41,7 @@ The following table defines each date used in the grants management validation h
 |Goals \(Calendar period\)|The calendar period attached to a proposal goal.|Proposal Narrative|
 |Deliverables \(Calendar period\)|The calendar period attached to a Goal's deliverable.|Proposal Narrative|
 |Award start date|The date the award starts. It must fall within the grant program's start and end dates.|Award setup|
-|Award end date|The date the award ends. Milestone due dates and disbursement dates must fall within the award start and end dates.|Award setup|
+|Award end date|The date the award ends. Milestone and disbursement due dates must fall within the award start and end dates.|Award setup|
 |Award milestone due date|The deadline for a milestone on an award. It must fall within the award start and end dates.|Award milestones|
 |Disbursement start date|A date field on the award's disbursement plan. Disbursement schedule generation doesn't use it. The schedule runs on the award's own start and end dates. If the field is changed, the new date must fall within the award start and end dates.|Award disbursements|
 |Disbursement end date|A date field on the award's disbursement plan. Disbursement schedule generation doesn't use it. The schedule runs on the award's own start and end dates. If the field is changed, the new date must fall within the award start and end dates.|Award disbursements|
@@ -160,7 +163,9 @@ BLOCKED
 
 </td><td>
 
-Date can't be before program start date. Date must be in the future.
+Date can't be before program start date. Date must be in the future.Date must be in the future. \(The date is earlier than the current date and time.\)
+
+Date can't be before program start date. \(The date is before the program start date.\)
 
 </td></tr><tr><td>
 
@@ -274,7 +279,7 @@ BLOCKED
 
 </td></tr><tr><td>
 
-The award end date isn't after the award start date.
+The award end date is before the award start date.
 
 </td><td>
 
@@ -346,11 +351,11 @@ A disbursement task due date is outside the award start and end dates.
 
 </td><td>
 
-BLOCKED \(form only\)
+BLOCKED
 
 </td><td>
 
-`Disbursement task due date must fall within the award start and end dates.`
+`Disbursement task due date must fall within the award start and end dates.` on the form, or `Disbursement due date must fall within the award start and end dates.` when the disbursement is saved
 
 </td></tr><tr><td>
 
@@ -363,6 +368,22 @@ BLOCKED
 </td><td>
 
 `Cannot create a disbursement task under a cancelled or closed award.`
+
+</td></tr><tr><td>
+
+Active award due dates
+
+</td><td>
+
+While the award is Active, a milestone or disbursement task due date is set to a past date.
+
+</td><td>
+
+BLOCKED
+
+</td><td>
+
+`Milestone due date can't be in the past.` or `Disbursement due date can't be in the past.`
 
 </td></tr><tr><td rowspan="7">
 
@@ -455,7 +476,7 @@ BLOCKED
 </td></tr></tbody>
 </table>**Note:**
 
-When you select **Activate award** on a draft award and confirm, the Activate award checks all run together and the award activates only if none fails. If one check fails, the message is `Cannot activate award. The award can't be activated because` followed by the reason. If several checks fail, the message is `Cannot activate award. Resolve the following before you activate this award:` followed by one bullet for each failed check. The record numbers in the past-due messages link to the milestone or disbursement task. Milestones in any state are checked for missing and past-due dates. Cancelled and Rejected disbursement tasks aren't checked. Today is the server date when you confirm the activation.
+When you select **Activate award** on a draft award and confirm, the Activate award checks all run together and the award activates only if none fails. If one check fails, the message is `Cannot activate award. The award can't be activated because` followed by the reason. If several checks fail, the message is `Cannot activate award. Resolve the following before you activate this award:` followed by one bullet for each failed check.
 
 The grant agreement check applies only when the system property **sn\_svc\_appl\_pgm\_mg.grant\_agreement.required** is set to `true`. The property ships set to `false`, so by default an award can be activated without a grant agreement document.
 
@@ -603,9 +624,9 @@ sn\_svc\_appl\_pgm\_mg
 
 Customize the helper methods on the public class, not the Impl class. To change which checks run or the messages shown, customize the UI action.
 
-The helper methods are:
+ The helper methods are:
 
--   `validatePerformanceMilestoneByAward`
+ -   `validatePerformanceMilestoneByAward`
 -   `getMilestonesWithPastDueDate`
 -   `getMilestonesWithMissingDueDate`
 -   `getDisbursementTasksWithPastDueDate`

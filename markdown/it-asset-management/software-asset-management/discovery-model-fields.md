@@ -8,8 +8,10 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Software Asset Management references, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery models fields
@@ -173,6 +175,32 @@ Exclude from content service
 Option that excludes the software discovery model details from being transferred to the [Software Asset Management Content Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/c_SAMContentService.md).The value is set on the [custom product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/t_AddACustomProduct.md) form.
 
  **Note:** This field is only shown for custom products when you have opted in to the Software Asset Management Content Service.
+
+</td></tr><tr><td>
+
+Software model
+
+</td><td>
+
+References the software model associated with the discovery model for reporting purposes. This association enables reporting on software models and their related Configuration items \(CIs\) through the discovery model relationship.
+
+ The field is automatically populated with an existing software model that has the closest matching version. If a matching software model does not exist, a new model is created only when automatic software model creation is enabled, and otherwise the field remains empty.
+
+**Note:** The field is not required for software license reconciliation. An empty value does not indicate an error and does not affect reconciliation.
+
+</td></tr><tr><td>
+
+Software component model
+
+</td><td>
+
+References the [software component model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/software-component-model-table.md) that represents the normalized software for the discovery model. The field is read-only.
+
+ The **SAM - Generate software component model** scheduled job populates the field based on the version level system property. When the property is Full, the field references the full version software component model, or the major version model when no full version exists. When the property is Major, it references the major version model. When the property is None, the field is empty.
+
+ If the referenced software component model is deleted, the field is cleared and is restored on the next run of the job.
+
+ The field is reportable, so you can dot-walk from a software installation to its discovery model and to the software component model.
 
 </td></tr></tbody>
 </table>## Additional Information section

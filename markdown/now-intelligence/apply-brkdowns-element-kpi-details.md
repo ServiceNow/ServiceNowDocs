@@ -7,7 +7,12 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
+keywords: [breakdown filter, breakdown elements, indicator scores, KPI details, aggregate score, multiple elements, separate time series, breakdown elements]
 breadcrumb: [Examining indicators, KPI Details, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Filter indicator scores by breakdown elements in KPI Details

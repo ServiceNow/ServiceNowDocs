@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [sap, zero copy connector for erp, connect to sap, sap connection, supported sap systems, sap ecc, sap s/4hana, sap s/4hana cloud]
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Connecting Zero Copy Connector for ERP to SAP ECC and SAP S/4HANA

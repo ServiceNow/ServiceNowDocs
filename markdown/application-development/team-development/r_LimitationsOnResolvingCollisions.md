@@ -1,24 +1,24 @@
 ---
 title: Limitations on updating records
-description: There are some types of records that you cannot merge while resolving differences on the Compare to Current and Resolve Collision pages.
+description: There are some types of records that you can't merge while resolving differences on the Compare to Current and Resolve Collision pages.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/team-development/r\_LimitationsOnResolvingCollisions.html
 release: brazil
 product: Team Development
 classification: team-development
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 2
-breadcrumb: [Explore, Team Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Classic app development, Building applications]
 ---
 
 # Limitations on updating records
 
-There are some types of records that you cannot merge while resolving differences on the Compare to Current and Resolve Collision pages.
+There are some types of records that you can't merge while resolving differences on the Compare to Current and Resolve Collision pages.
 
 ## Record types that allow a choice only between reverting or accepting the pulled or current record
 
-The following record types do not allow you to merge individual values. Instead, differences involving the following record types display a read-only comparison and allow a choice between updating and reverting:
+The following record types do not support merging individual values. Instead, differences involving the following record types display a read-only comparison and display a choice between updating and reverting:
 
 -   sys\_choice \[Choice\]
 -   sys\_choice\_set \[Choice Set\]
@@ -29,13 +29,13 @@ The following record types do not allow you to merge individual values. Instead,
 -   wf\_workflow \[Workflow\]
 -   wf\_workflow\_version \[Workflow Version\]
 
-Team Development, Resolve Collision page: **Use Pulled Version** and **Use Local Version** options.
+On the Team Development Resolve Collision page, select **Use Pulled Version** or **Use Local Version**.
 
-Upgrade History, Compare to Current page: Comparing non-current update versions to current update version. Allows only **Revert to Base System** option.
+On the Upgrade History Compare to Current page, you can compare non-current update versions to the current update version. Only the **Revert to Base System** option is available.
 
-## Field types that do not support merging
+## Field types that don't support merging
 
-The following field types do not support individual merging between versions or updates:
+The following field types don't support individual merging between versions or updates:
 
 -   auto\_increment \[Auto Increment\]
 -   auto\_number \[Auto Number\]
@@ -46,7 +46,7 @@ The following field types do not support individual merging between versions or 
 -   composite\_field \[Composite Field\]
 -   compressed \[Compressed\]
 -   counter \[Counter\]
--   currency \[Counter\]
+-   currency \[Currency\]
 -   data\_array \[Data Array\]
 -   data\_object \[Data Object\]
 -   data\_structure \[Data Structure\]
@@ -55,7 +55,7 @@ The following field types do not support individual merging between versions or 
 -   days\_of\_week \[Days of Week\]
 -   document\_id \[Document ID\]
 -   due\_date \[Due Date\]
--   Email \[Email\]
+-   email \[Email\]
 -   external\_names \[External Names\]
 -   field\_list \[Field List\]
 -   float \[Floating Point Number\]
@@ -97,7 +97,7 @@ The following field types do not support individual merging between versions or 
 -   schedule\_date\_time \[Schedule Date/Time\]
 -   short\_field\_name \[Short Field Name\]
 -   short\_table\_name \[Short Table Name\]
--   Slushbucket \[slushbucket\]
+-   slushbucket \[Slushbucket\]
 -   source\_id \[Source ID\]
 -   source\_name \[Source Name\]
 -   source\_table \[Source Table\]

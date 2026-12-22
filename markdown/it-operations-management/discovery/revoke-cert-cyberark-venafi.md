@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [CyberArk Certificate Manager SaaS certificate revocation]
 breadcrumb: [Certificate management with CyberArk Certificate Manager SaaS, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Revoke certificates through CyberArk Certificate Manager SaaS
@@ -21,7 +23,7 @@ Revoke a certificate through the CyberArk Certificate Manager SaaS to invalidate
 
 The certificate must be originally issued through CyberArk and be currently valid.
 
-Role required: pki\_admin or admin
+Role required: certificate\_requester or pki\_admin or admin
 
 ## About this task
 

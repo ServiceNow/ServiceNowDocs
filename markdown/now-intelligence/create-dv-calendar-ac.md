@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-25"
 reading_time_minutes: 5
-keywords: [Create calendar report, Create calendar visualization]
+keywords: [calendar report creation, calendar visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a calendar report data visualization

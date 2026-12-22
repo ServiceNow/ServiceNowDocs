@@ -1,6 +1,6 @@
 ---
 title: Major Incident Management in Service Operations Workspace
-description: Create and manage major incidents in Service Operations Workspace.
+description: Create and manage major incidents, which have shorter timescales and higher priorities than regular incidents, in Service Operations Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/mim-in-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Major Incident Management in Service Operations Workspace
 
-Create and manage major incidents in Service Operations Workspace.
+Create and manage major incidents, which have shorter timescales and higher priorities than regular incidents, in Service Operations Workspace.
 
 ## Major Incident Management overview
 

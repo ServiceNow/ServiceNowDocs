@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage releases for digital products and services, Use, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage change requests in a release
@@ -38,15 +40,15 @@ You can associate a change request to a phase only once, although it can be adde
 
 5.  Add change requests to a phase by creating new ones or selecting existing ones, or remove change requests from a phase.
 
-<table id="choicetable_l2q_vl2_52c"><thead><tr><th align="left" id="d302079e112">
+<table id="choicetable_l2q_vl2_52c"><thead><tr><th align="left" id="d394662e114">
 
 Option
 
-</th><th align="left" id="d302079e115">
+</th><th align="left" id="d394662e117">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d302079e121">
+</th></tr></thead><tbody><tr><td id="d394662e123">
 
 **Create and add a change request to a phase**
 
@@ -64,7 +66,7 @@ For a description of the field values, see [Create a change request](https://raw
 
  The new change request is created and added to the phase based on the **sn\_dpr.default\_phase\_for\_changes** system property. The **Software model** field in the change request is filled with the version of the release.
 
-</td></tr><tr><td id="d302079e186">
+</td></tr><tr><td id="d394662e188">
 
 **Add existing change requests to a phase**
 
@@ -78,7 +80,7 @@ The list displays existing change requests, filtered by change models and standa
 3.  Select **Add**.
  The selected change requests are added to the phase based on the **sn\_dpr.default\_phase\_for\_changes** system property. The **Software model** field in these change requests is filled with the version of the release.
 
-</td></tr><tr><td id="d302079e227">
+</td></tr><tr><td id="d394662e229">
 
 **Remove associated change requests from the release**
 

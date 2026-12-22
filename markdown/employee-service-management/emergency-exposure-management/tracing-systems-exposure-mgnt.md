@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Set up Emergency Exposure Management, Emergency Exposure Management, Emergency Response Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Tracing systems in Emergency Exposure Management
@@ -122,7 +124,7 @@ Queries the Wi-Fi Access Register \[sn\_imt\_tracing\_wifi\_access\_register\] t
 
 </td><td>
 
-Queries the Wearable Access Register \[sn\_imt\_tracing\_wearable\_access\_register\] table to fetch employees equipped with handheld or wearable devices who were in the close proximity with the affected employee during the specified time period. The Handheld/Wearables tracing system has the Zebra MotionWorks Proximity tracing system added as a child tracing system.
+Queries the Wearable Access Register \[sn\_imt\_tracing\_wearable\_access\_register\] table to fetch employees equipped with handheld or wearable devices who were in the close proximity with the affected employee during the specified time period.
 
 </td></tr><tr><td>
 

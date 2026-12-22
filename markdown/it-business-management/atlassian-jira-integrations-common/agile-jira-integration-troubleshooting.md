@@ -7,9 +7,11 @@ release: brazil
 product: Atlassian Jira Integrations Common
 classification: atlassian-jira-integrations-common
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 4
 breadcrumb: [Atlassian Jira Integration for Agile Development, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Troubleshooting issues of Jira integration with Agile Development 2.0
@@ -175,6 +177,28 @@ Bulk importing of work items data fails with a **API response size exceeded** er
 </td><td>
 
 Reduce the value of **MAX\_LIMIT** in the JiraConstants Script Include and then try to bulk import the work items data again.
+
+</td></tr><tr><td>
+
+Discover Projects fails with an authentication error after an instance clone or upgrade.
+
+</td><td>
+
+Check the credential used by the connection alias of your Jira instance.
+
+ -   Create a new API token in Jira.
+-   Update the credential that the connection alias uses with the new token.
+-   Open your Jira instance record and select **Discover Projects** again.
+
+</td></tr><tr><td>
+
+Validating the field maps fails with a message that a Jira field, such as Assignee, wasn't found for the Jira issue type.
+
+</td><td>
+
+-   Ensure that the **External Field Name** in the field map matches the Jira field name exactly, including capitalization.
+-   Ensure that the field is on the create screen for the issue type in the Jira project.
+-   Ensure that the integration user has access to the Jira project and board. Compare the project with one that validates successfully.
 
 </td></tr></tbody>
 </table>## Enabling detailed project logs

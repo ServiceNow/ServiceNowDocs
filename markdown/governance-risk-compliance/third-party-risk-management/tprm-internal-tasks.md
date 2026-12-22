@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-14"
 reading_time_minutes: 3
 breadcrumb: [Assess third-party risk, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a task for an internal user

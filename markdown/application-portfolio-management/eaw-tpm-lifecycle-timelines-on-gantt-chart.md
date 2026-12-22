@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
-breadcrumb: [Gantt view of TLM and TRM lifecycle timelines, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Gantt view of TLM and TRM lifecycle timelines, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # TLM lifecycle timelines on Gantt chart
@@ -33,7 +35,7 @@ It displays the following TLM phase-related information:
     You can point to an individual bar in the Gantt chart to view the phase information.
 
 
-The **Application** column values are populated from the TPM Discovered Technology table \(sn\_apm\_tpm\_discovered\_technology\).
+The **Application** column values are populated from the TPM discovered technology table \(sn\_apm\_tpm\_discovered\_technology\).
 
 All versions of a particular software product are grouped. Each software product has a unique combination of product name, product version, and product edition. A lifecycle record is created for each product and the timelines are displayed on the Gantt chart.
 
@@ -62,7 +64,7 @@ Similarly, the TLM phase start date of the business application is considered as
 
 The TLM view also displays the upcoming TLM risks associated with any application services, based on their lifecycle dates. To calculate the risk associated with an application service, run the **Populate Technology Lifecycle Risks** scheduled job. For more details, see [Schedule a job to generate TLM technology risk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-schedule-job-generate-tpm-risk.md). To learn more about technology lifecycle risk, see [Technology risk calculation in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-technology-risk-calc.md).
 
-The hardware model and software product risk scores are derived from the TPM Technology Risk table \(sn\_apm\_tpm\_technology\_risk\). The risk values are rolled up to the application service level. The highest risk value of hardware models and software products associated with a single application service is considered the risk value of that application service. For example, application service A consists of two hardware models and three software products. The two hardware models have moderate risk while the two software products have low risk. However, one software product has high risk. In this scenario, the risk value of the application service is considered high.
+The hardware model and software product risk scores are derived from the TPM technology risk table \(sn\_apm\_tpm\_technology\_risk\). The risk values are rolled up to the application service level. The highest risk value of hardware models and software products associated with a single application service is considered the risk value of that application service. For example, application service A consists of two hardware models and three software products. The two hardware models have moderate risk while the two software products have low risk. However, one software product has high risk. In this scenario, the risk value of the application service is considered high.
 
 Similarly, the risk values of the application services are rolled up to the business application level. The highest risk value of an application service associated with a business application is considered the risk value of that business application. For example, business application X has three application services associated with it. The three applications services have risk values as high, moderate, and low respectively. In such a scenario, the risk value of the business application is considered as high.
 

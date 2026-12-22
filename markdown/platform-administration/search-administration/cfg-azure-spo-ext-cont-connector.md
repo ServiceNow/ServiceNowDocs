@@ -11,6 +11,8 @@ last_updated: "2026-11-10"
 reading_time_minutes: 8
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Microsoft SharePoint Online external content connector, Configure, External Content Connectors, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure Microsoft SharePoint Online for external content indexing
@@ -126,9 +128,9 @@ This permission allows the connector to read users from Microsoft Entra ID. User
 
     6.  In the **Select permissions** search field, enter either `Sites.FullControl.All` or `Sites.Selected`, then locate and select the option for the specified permission.
 
-        **Note:** You only need to select one of these two permissions. Don't select both permissions.
+        **Note:** Select only one of these two permissions.
 
-        These permissions grant full control, but the connector only uses them to read data from your Microsoft SharePoint Online source system. It doesn't create, modify, or delete content in your source system.
+        These permissions grant full control, but the connector only uses them to read data from your Microsoft SharePoint Online source system. The Microsoft SharePoint Online external content connector doesn't add, modify, or delete content in your source system. It doesn't implement the sending of write, update, delete, or permission-change requests to Microsoft SharePoint Online.
 
 <table id="table_ldc_qnn_djc"><thead><tr><th>
 

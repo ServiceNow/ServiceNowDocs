@@ -1,5 +1,5 @@
 ---
-title: Log html sanitization \[Removed in Security Center 2.0\]
+title: Log html sanitization
 description: Configure glide.html\_sanitize.discarded\_log.enable property to determine if HTML sanitization events will be logged in your instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-log-html-sanitization.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Error handling and logging, Hardening settings, Platform Security]
 ---
 
-# Log html sanitization \[Removed in Security Center 2.0\]
+# Log html sanitization
 
 Configure **glide.html\_sanitize.discarded\_log.enable** property to determine if HTML sanitization events will be logged in your instance.
 

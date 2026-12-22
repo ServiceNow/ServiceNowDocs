@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [entity-based access, AI asset access control, GRC Entity Based Access]
 breadcrumb: [Explore, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # GRC: Entity Based Access for AI assets
@@ -40,7 +42,7 @@ The following tasks must be performed to enable and use GRC: Entity Based Access
     **Note:** Entities created with an AI asset are assigned an entity class such as AI system, AI model, or dataset depending on their category. To apply access restrictions to these entities, you must configure the appropriate entity class settings.
 
 4.  Configure an entity type by using the GRC: Entity Based Access application. For more information, refer to [Configure an entity type for a linked object](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-an-entity-type-configuration-for-entity-based-access.md).
-5.  Set access restrictions for the existing records in bulk by using the entity-based record access update utility guided-experience. For more information, refer to [Set access restrictions using an entity based record access update utility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-a-bulk-access-update-configuration.md).
+5.  Set access restrictions for the existing records in bulk by using the entity-based record access update utility guided-experience. For more information, refer to [Set access restrictions using the entity based record access update utility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-a-bulk-access-update-configuration.md).
 6.  Configure entity-based record access rules on record types to apply access restrictions to new records automatically. For more information, refer to [Configure entity-based record access rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/configure-continuous-eba-monitoring-on-record-types.md).
 
     **Note:** Three records are provided by default, each with specific field configurations. The AI Asset record \(sn\_grc\_ai\_gov\_ai\_system\) includes Analyst and Business owner as user fields, and Analyst Group as a group field. For AI Asset task \(sn\_grc\_ai\_gov\_ai\_system\_task\), you can find Assigned to and Watch list as user fields. The Related Entity record \(sn\_grc\_ai\_gov\_ai\_system\_entity\_map\) doesn’t have any user or group fields configured by default.

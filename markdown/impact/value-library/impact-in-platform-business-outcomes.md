@@ -1,6 +1,6 @@
 ---
-title: Value Management
-description: The value management constitutes a continuous loop of the end-to-end process of managing the value lifecycle. It includes envisioning value, creating value, ongoing management, optimization, and validation of value realized with the Impact store app.
+title: Value management
+description: Value management is a continuous process that covers the value lifecycle. It includes envisioning value, creating value, ongoing management, optimization, and validation of value realized with the Impact store app.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/value-library/impact-in-platform-business-outcomes.html
 release: brazil
@@ -12,21 +12,21 @@ reading_time_minutes: 1
 breadcrumb: [Using Impact, Impact]
 ---
 
-# Value Management
+# Value management
 
-The value management constitutes a continuous loop of the end-to-end process of managing the value lifecycle. It includes envisioning value, creating value, ongoing management, optimization, and validation of value realized with the Impact store app.
+Value management is a continuous process that covers the value lifecycle. It includes envisioning value, creating value, ongoing management, optimization, and validation of value realized with the Impact store app.
 
 <table id="table_uqc_flp_fsb" class="nav-card"><tbody><tr><td>
 
-[Outcomes Insights\[Omitted image "bus-explore.svg"\] Alt text:View all the standard outcomes you are currently tracking.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/value-library/outcome-insights.md)
+[Objectives and Outcomes\[Omitted image "bus-sdlc.svg"\] Alt text:Track states and goals for active objectives and outcomes.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/value-library/objectives-and-outcomes.md)
 
 </td><td>
 
-[Objectives and Outcomes\[Omitted image "bus-sdlc.svg"\] Alt text:Track states and goals for active objectives and outcomes.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/value-library/objectives-and-outcomes.md)
+[Outcomes Insights\[Omitted image "bus-explore.svg"\] Alt text:View all the standard outcomes you are tracking.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/value-library/outcome-insights.md)
 
 </td></tr><tr><td>
 
-[Product Value\[Omitted image "bus-management-console.svg"\] Alt text:View how your investment is performing against the outcomes you are tracking.View all the standard outcomes you are currently tracking.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/value-library/product-value-overview.md)
+[Product Value\[Omitted image "bus-management-console.svg"\] Alt text:View how your investment is performing against the outcomes you are tracking. View](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/value-library/product-value-overview.md)
 
 </td><td>
 

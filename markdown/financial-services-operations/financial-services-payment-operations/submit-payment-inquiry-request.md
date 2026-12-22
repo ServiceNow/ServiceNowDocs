@@ -9,7 +9,9 @@ classification: financial-services-payment-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Managing payment inquiries, Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Managing payment inquiries, Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a payment inquiry request for an internal inquiry
@@ -38,15 +40,15 @@ For information about external inquiries, see [Create a payment inquiry case for
 
 3.  Create a payment inquiry request from the customer record or an interaction record.
 
-<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d75623e125">
+<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d77796e127">
 
 Option
 
-</th><th align="left" id="d75623e128">
+</th><th align="left" id="d77796e130">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d75623e134">
+</th></tr></thead><tbody><tr><td id="d77796e136">
 
 **Payment inquiry request from a consumer record**
 
@@ -56,7 +58,7 @@ Steps
 2.  Open the required customer record.
 
 
-</td></tr><tr><td id="d75623e161">
+</td></tr><tr><td id="d77796e163">
 
 **Payment inquiry request from a business account record**
 
@@ -66,7 +68,7 @@ Steps
 2.  Click the account that you want to create a payment inquiry for.
 
 
-</td></tr><tr><td id="d75623e188">
+</td></tr><tr><td id="d77796e190">
 
 **Payment inquiry request from an interaction record**
 

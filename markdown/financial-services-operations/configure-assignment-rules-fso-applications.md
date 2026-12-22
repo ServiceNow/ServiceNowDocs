@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure assignment rules
@@ -54,22 +56,18 @@ Review the assignment rules that are installed with the Financial Services Opera
 |---|---|---|
 |Financial Services Payment Operations|Payment Inquiry Assignment Rule|sn\_bom\_payment\_inquiry|
 |Inquiry Task|sn\_bom\_payment\_inquiry \_task|
+|Claim Task|sn\_bom\_payment\_claim\_task|
 |Claim|sn\_bom\_payment\_claim|
 |Debit Approval|sn\_bom\_payment\_service|
-|Financial Services Card Operations|Credit Card Service|sn\_bom\_credit\_card\_service|
+|Financial Services Card Operations|ACH dispute AI task assignment|sn\_bom\_credit\_card\_disputes\_task|
+|Credit Card Service|sn\_bom\_credit\_card\_service|
 |Credit Card Task|sn\_bom\_credit\_card\_task|
-|Credit Task|sn\_bom\_credit\_asmt\_task|
-|Document Service|sn\_bom\_document\_task|
+|Card disputes service|sn\_bom\_credit\_card\_disputes\_service|
+|Card disputes task|sn\_bom\_credit\_card\_disputes\_task|
 |Financial Services Business Loan Operations|Loan Service – Business|sn\_bom\_loan\_b2b\_service|
 |Loan Task – Business|sn\_bom\_loan\_b2b\_task|
-|Credit Service – Business|sn\_bom\_credit\_asmt\_loan\_b2b\_service|
-|Credit Task – Business|sn\_bom\_credit\_asmt\_b2b\_task|
-|Document Service – Business|sn\_bom\_document\_b2b\_task|
 |Financial Services Personal Loan Operations|Loan Service|sn\_bom\_loan\_service|
 |Loan Task|sn\_bom\_loan\_task|
-|Credit Service|sn\_bom\_credit\_asmt\_loan\_service|
-|Credit Task|sn\_bom\_credit\_asmt\_task|
-|Document Service|sn\_bom\_document\_task|
 |Financial Services Business Lifecycle|Account Lifecycle Service|sn\_bom\_clo\_b2b\_account\_service|
 |Contact Lifecycle Service|sn\_bom\_clo\_b2b\_contact\_service|
 |Account Lifecycle Service Task|sn\_bom\_clo\_b2b\_account\_task|

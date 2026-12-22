@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install AI Risk and Compliance
@@ -30,9 +32,9 @@ Some AI Risk and Compliance capabilities are available only when specific plugin
 
 **Note:**
 
-For a complete list of all AI Risk and Compliance system requirements and plugin dependencies, see [Components installed with AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-installed-with.md). If upgrading these applications together, see [Enterprise Architecture for AICT plugin installation and upgrade considerations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-ea-common-upgrade-considerations.md).
+For a complete list of all AI Risk and Compliance system requirements and plugin dependencies, see [Components installed with Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-installed-with.md). If upgrading these applications together, see [Enterprise Architecture for AICT plugin installation and upgrade considerations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-ea-common-upgrade-considerations.md).
 
--   AI Risk and Compliance Integration with Control Tower \(soft dependency\)
+-   AI Risk and Compliance Integration with Super Intelligence Control Tower \(soft dependency\)
 
     This plugin \(sn\_grc\_ai\_irm\_intg\) enables core capabilities in this application.
 
@@ -46,7 +48,7 @@ For a complete list of all AI Risk and Compliance system requirements and plugin
 
     To enable these capabilities in Control Tower with Now Assist, install the AI Risk and Asset Management for Now Assist plugin \(sn\_aict\_irm\_aiam\), which requires:
 
-    -   AI Risk and Compliance Integration with Control Tower \(sn\_grc\_ai\_irm\_intg\)—automatically provisioned with Control Tower
+    -   AI Risk and Compliance Integration with Control Tower \(sn\_grc\_ai\_irm\_intg\), automatically provisioned with Control Tower
     -   AI Asset Management \(sn\_ai\_asset\_mgmt\)
 -   Control Tower governance scope
     -   Control Tower supports governance of both enterprise AI assets and ServiceNow AI assets.
@@ -66,7 +68,7 @@ For a complete list of all AI Risk and Compliance system requirements and plugin
 
 -   For the complete list of dependencies, see the AI Risk and Compliance listing in the ServiceNow Store.
 
--   For more information about Control Tower, see [Activation and installation of AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activation-and-installation-of-ai-control-tower.md) for complete setup and plugin dependency guidance.
+-   For more information about Control Tower, see [Activation and installation of Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activation-and-installation-of-ai-control-tower.md) for complete setup and plugin dependency guidance.
 
 -   For more information about roles, see [Roles and responsibilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/ai-risk-management/roles-installed-with-ai-risk-and-compliance.md).
 -   For more information about tables, see [System tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/ai-risk-management/tables-installed-with-ai-risk-and-compliance.md).

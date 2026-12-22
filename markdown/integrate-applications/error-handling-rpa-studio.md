@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, RPA Desktop Design Studio, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Handle errors in RPA Desktop Design Studio
@@ -26,15 +28,15 @@ Role required: none
 
 1.  In the RPA Desktop Design Studio, select one of the following options to handle errors either at a component level or at an activity level.
 
-<table id="choicetable_r3f_bsy_vqb"><thead><tr><th align="left" id="d586231e91">
+<table id="choicetable_r3f_bsy_vqb"><thead><tr><th align="left" id="d582731e93">
 
 Option
 
-</th><th align="left" id="d586231e94">
+</th><th align="left" id="d582731e96">
 
 Action and description
 
-</th></tr></thead><tbody><tr><td id="d586231e100">
+</th></tr></thead><tbody><tr><td id="d582731e102">
 
 **To handle errors at a component level**
 
@@ -42,7 +44,7 @@ Action and description
 
 On the Design surface, right-click the component title bar and select **Error Handler** to open the ERROR HANDLER dialog box.
 
-</td></tr><tr><td id="d586231e112">
+</td></tr><tr><td id="d582731e114">
 
 **To handle errors at an activity level**
 

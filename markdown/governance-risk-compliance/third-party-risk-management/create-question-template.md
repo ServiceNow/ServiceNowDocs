@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Classic assessments, Configure, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a questionnaire or document request template using the Designer
@@ -93,7 +95,7 @@ A set of related questions within a questionnaire template.**Note:** There can b
 
 4.  Select the form context menu to select one of the following options.
 
-<table id="choicetable_mvf_45v_lz"><tbody><tr><td id="d270724e530">
+<table id="choicetable_mvf_45v_lz"><tbody><tr><td id="d273178e532">
 
 **Save**
 
@@ -101,7 +103,7 @@ A set of related questions within a questionnaire template.**Note:** There can b
 
 Save the current questionnaire or document request.
 
-</td></tr><tr><td id="d270724e539">
+</td></tr><tr><td id="d273178e541">
 
 **Preview**
 
@@ -109,7 +111,7 @@ Save the current questionnaire or document request.
 
 Display a preview of the questionnaire or document request with its current settings.
 
-</td></tr><tr><td id="d270724e548">
+</td></tr><tr><td id="d273178e550">
 
 **New Assessment**
 
@@ -117,7 +119,7 @@ Display a preview of the questionnaire or document request with its current sett
 
 Open a fresh canvas for a new questionnaire or document request.
 
-</td></tr><tr><td id="d270724e557">
+</td></tr><tr><td id="d273178e559">
 
 **Load Assessment**
 
@@ -125,7 +127,7 @@ Open a fresh canvas for a new questionnaire or document request.
 
 Open the list of existing questionnaires or document requests that are available for use.
 
-</td></tr><tr><td id="d270724e566">
+</td></tr><tr><td id="d273178e568">
 
 **Copy Assessment**
 

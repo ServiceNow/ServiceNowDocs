@@ -26,7 +26,7 @@ Role required: notify\_admin
 
     \[Omitted image "Numbers.png"\] Alt text: Notify Numbers module, which you can use to associate a Notify number to a number group
 
-2.  Click the listed phone number and assign it to a **Number Group**, as appropriate.
+2.  Select the listed phone number and assign it to a **Number Group**, as appropriate.
 
     **Note:** Each phone number can only be associated with one number group.
 
@@ -39,7 +39,7 @@ Role required: notify\_admin
     |Short Code|Short code number, if applicable.|
     |Active|Check box that indicates whether the number is active or not.|
 
-3.  Click **Update**.
+3.  Select **Update**.
 
 
 **Parent Topic:**[Numbers and number groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/notify/c_NumberGroups.md)

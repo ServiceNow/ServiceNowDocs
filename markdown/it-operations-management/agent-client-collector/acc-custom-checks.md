@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Collect data from your system devices, ACC deployment - shared between servers and endpoints, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable checks from the community for Agent Client Collector
@@ -75,7 +77,7 @@ Role required: agent\_client\_collector\_admin
 
     3.  Select the type of credentials you want to create.
 
-        For details on creating credentials, see Create a Connection and Credential alias.
+        For details on creating credentials, see [Create a Connection and Credential alias](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/connection-alias.md).
 
     4.  Enter values in the fields on the page to assign credentials to your selected credential type.
 

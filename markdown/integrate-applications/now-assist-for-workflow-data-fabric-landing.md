@@ -1,18 +1,20 @@
 ---
-title: ServiceNow Otto for Workflow Data Fabric \(WDF\)
-description: Use ServiceNow Otto for Workflow Data Fabric \(WDF\) to describe what you want to achieve and get AI-driven recommendations on the right Workflow Data Fabric tools, data assets, and next steps.
+title: ServiceNow Otto for WDF
+description: Use ServiceNow Otto for WDF to describe what you want to achieve and get AI-driven recommendations on the right Workflow Data Fabric tools, data assets, and next steps.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/now-assist-for-workflow-data-fabric-landing.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 3
 breadcrumb: [Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
-# ServiceNow Otto for Workflow Data Fabric \(WDF\)
+# ServiceNow Otto for WDF
 
-Use ServiceNow Otto for Workflow Data Fabric \(WDF\) to describe what you want to achieve and get AI-driven recommendations on the right Workflow Data Fabric tools, data assets, and next steps.
+Use ServiceNow Otto for WDF to describe what you want to achieve and get AI-driven recommendations on the right Workflow Data Fabric tools, data assets, and next steps.
 
 ## Get started
 
@@ -26,11 +28,11 @@ Use ServiceNow Otto for Workflow Data Fabric \(WDF\) to describe what you want t
 
 </td></tr><tr><td>
 
-[Ask Now Assist\[Omitted image "bus-integration-and-apis.svg"\] Alt text:Learn how to get guidance from ServiceNow Otto for WDF](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/ask-now-assist-for-recommendation.md)
+[Ask ServiceNow Otto\[Omitted image "bus-integration-and-apis.svg"\] Alt text:Learn how to get guidance from ServiceNow Otto for WDF](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/ask-now-assist-for-recommendation.md)
 
 </td><td>
 
-[Reference\[Omitted image "bus-learn.svg"\] Alt text:Get details about ServiceNow Otto for WDF background information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/now-assist-for-workflow-data-fabric-reference.md)
+[Reference\[Omitted image "bus-learn.svg"\] Alt text:Get details about ServiceNow Otto for WDF background informationReference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/installed-with-now-assist-for-wdf.md)
 
 </td></tr></tbody>
 </table>**Important:**

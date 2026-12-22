@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [HR Administration, Configure, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # HR properties
@@ -185,6 +187,16 @@ sn\_hr\_core.include\_elevated\_roles
 
 Checks for logged in users that have roles with elevated privilege before granting access. Valid entries:-   true: Check if logged in user has role with elevated privilege before granting access.
 -   false: Do not check if logged in user has role with elevated privilege before granting access.
+
+
+</td></tr><tr><td>
+
+sn\_hr\_core.transfer\_case.attachment\_action
+
+</td><td>
+
+Action taken on attachments when a case is transferred, based on the property value. -   Copy: The attachments are maintained on both the old case and the new case. This is the default value for this system property.
+-   Move: The attachments are moved to the new case and removed from the original case.
 
 
 </td></tr><tr><td>

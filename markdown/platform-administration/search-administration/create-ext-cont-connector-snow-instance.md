@@ -11,6 +11,8 @@ last_updated: "2026-09-15"
 reading_time_minutes: 6
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [ServiceNow instance external content connector, Configure, External Content Connectors, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a ServiceNow instance external content connector
@@ -25,7 +27,7 @@ Role required: sn\_ext\_conn.xcc\_admin
 
 ## About this task
 
-Create a ServiceNow® instance external content connector to retrieve content and metadata from a remote source instance and make it searchable on the destination instance where the connector runs.
+Create a ServiceNow instance external content connector to retrieve content and metadata from a remote source instance and make it searchable on the destination instance where the connector runs.
 
 ## Procedure
 

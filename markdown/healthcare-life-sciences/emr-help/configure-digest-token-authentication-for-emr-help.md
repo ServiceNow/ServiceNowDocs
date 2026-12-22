@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, EMR Help, Healthcare and Life Sciences Service Management, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure digest token authentication for EMR Help
@@ -17,6 +19,8 @@ breadcrumb: [Configure, EMR Help, Healthcare and Life Sciences Service Managemen
 Configure ServiceNow single sign-on with Epic utilizing digest token authentication.
 
 The ServiceNow instance receives a username and a digest token within an unencrypted HTTP Header from an Epic Hyperspace FDI Record. ServiceNow reads the HTTP header values and validates the digest token. If the digest token validates successfully, then the instance searches for a matching user credential in the User table. If there is a matching value, the user is logged in. If the digest token does not validate successfully or there is no matching user in the user table the user is redirected to a standard login page and no access is granted.
+
+If users land on the login page after launching EMR Help from Epic, check that the user name that Epic sends matches the User ID on the user's ServiceNow user record, and that the encryption key configured in ServiceNow matches the one in Epic.
 
 Digest Token Authentication with Epic Hyperspace/Hyperdrive requires:
 

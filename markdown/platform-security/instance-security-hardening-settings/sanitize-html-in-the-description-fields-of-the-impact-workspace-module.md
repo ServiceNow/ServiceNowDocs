@@ -1,5 +1,5 @@
 ---
-title: Sanitize HTML in the Description Fields of the Impact Workspace Module \[New in Security Center 7.0\]
+title: Sanitize HTML in the Description Fields of the Impact Workspace Module
 description: Sanitize the HTML in the description fields by removing HTML tags that are sources of HTML injection attacks with the sn\_impact\_common.blacklist\_tags\_HTML\_injection property.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sanitize-html-in-the-description-fields-of-the-impact-workspace-module.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
-# Sanitize HTML in the Description Fields of the Impact Workspace Module \[New in Security Center 7.0\]
+# Sanitize HTML in the Description Fields of the Impact Workspace Module
 
 Sanitize the HTML in the description fields by removing HTML tags that are sources of HTML injection attacks with the **sn\_impact\_common.blacklist\_tags\_HTML\_injection** property.
 

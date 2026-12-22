@@ -10,11 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # AI Search
 
-The ServiceNow® AI Search application provides a consumer-grade search engine for ServiceNow® Service Portal, ServiceNow® Now Mobile, and ServiceNow® Virtual Agent. Intelligent query features help you quickly find the answers you need.
+The ServiceNow® AI Search application provides a consumer-grade search engine for ServiceNow Service Portal, ServiceNow Now Mobile, and ServiceNow Virtual Agent. Intelligent query features help you quickly find the answers you need.
 
 \[Omitted video\] Description: AI Search overview video, approximately three minutes and five seconds long.
 

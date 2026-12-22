@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Community events, Post and respond to content in the community, Using communities, Communities, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View and participate in a community event
@@ -99,7 +101,7 @@ Top five most popular past events and the number of community users that were in
     -   If an event is updated, and you responded **Yes**, **Waitlist**, or **Maybe**, you receive an email notification based on your notification preferences.
 6.  Click **...** to perform one of the following actions.
 
-<table id="choicetable_mwq_zkn_1bb"><tbody><tr><td id="d184051e341">
+<table id="choicetable_mwq_zkn_1bb"><tbody><tr><td id="d190012e343">
 
 **Add to calendar**
 
@@ -107,7 +109,7 @@ Top five most popular past events and the number of community users that were in
 
 Downloads an .ics file that you can add to your calendar. The file includes the title and description of the event, the event location, start and end dates, the event time, and any attachments. If guests have chosen not to share details, the information is not displayed in the file.
 
-</td></tr><tr><td id="d184051e350">
+</td></tr><tr><td id="d190012e352">
 
 **Bookmark**
 
@@ -115,7 +117,7 @@ Downloads an .ics file that you can add to your calendar. The file includes the 
 
 The event appears in your bookmarks list on your profile page. Click **Remove Bookmark** to delete a bookmark.
 
-</td></tr><tr><td id="d184051e362">
+</td></tr><tr><td id="d190012e364">
 
 **Report content**
 

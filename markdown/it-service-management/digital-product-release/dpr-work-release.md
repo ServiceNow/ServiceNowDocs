@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 10
 keywords: [Release timeline, Release tasks, Release policies]
 breadcrumb: [Timeline-oriented releases, Manage releases for digital products and services, Use, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Work on a timeline-orientedrelease for a single product or service

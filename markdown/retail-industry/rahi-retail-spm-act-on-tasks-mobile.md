@@ -9,6 +9,9 @@ last_updated: "2026-09-17"
 reading_time_minutes: 1
 keywords: [close project task, assign project task, retail mobile]
 breadcrumb: [Project tasks in Retail, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign or close a project task in Retail Mobile

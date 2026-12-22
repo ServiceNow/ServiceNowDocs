@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [automated sharing, high-risk IOC, trusted partners, sharing flow]
 breadcrumb: [Working with automated flows, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Automated sharing of high-risk IOC's with trusted partners

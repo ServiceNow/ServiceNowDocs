@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [ITSM, Use agentic AI in IT Service Management, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # IT Service Management AI agent collection Investigate and recommend incident resolution agentic workflow
@@ -18,6 +20,8 @@ breadcrumb: [ITSM, Use agentic AI in IT Service Management, ServiceNow Otto for 
 Use the Investigate and recommend incident resolution AI agent team to get recommendations to resolve an incident based on the incident number. Check for related catalog items, Knowledge articles, and similar resolved incidents to generate resolution steps for the incident.
 
 ## Investigate and recommend incident resolution agentic workflow overview
+
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 Using the Investigate and recommend incident resolution agentic workflow:
 

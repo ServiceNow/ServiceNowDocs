@@ -1,5 +1,5 @@
 ---
-title: Generate a knowledge article from the Service Operations Workspace for ITSM and classic environment by using ServiceNow Otto
+title: Generate knowledge article using ServiceNow Otto
 description: As an agent or knowledge writer, generate knowledge articles from resolved and closed incidents within the Service Operations Workspace for ITSM application and classic environment by using the ServiceNow Otto application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/now-assist-for-it-service-management-itsm/Now-Assist-generate-article-SOW-itsm.html
@@ -11,19 +11,21 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Generate a knowledge article from the Service Operations Workspace for ITSM and classic environment by using ServiceNow Otto
+# Generate knowledge article using ServiceNow Otto
 
 As an agent or knowledge writer, generate knowledge articles from resolved and closed incidents within the Service Operations Workspace for ITSM application and classic environment by using the ServiceNow Otto application.
 
 ## Before you begin
 
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
 You can generate a knowledge article in any incident state that is set by your administrator using the **com.snc.incident.create\_knowledge.multistate.enable** system property. The incident must also not have an existing knowledge article that is associated with it.
 
 **Note:** KB generation applies to incident records only. The **Create Knowledge** option does not appear on catalog items or other task table types.
-
-The Knowledge generation skill is turned on by default. The skill will be automatically available to appropriate role users for the application. When new customers install a ServiceNow Otto product, designated skills are turned on automatically. For existing users who upgrade, there will be no change to the skill activation. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
 
 The knowledge base referenced by the system property glide.knowman.task\_kb must be active. If the specified knowledge base is inactive, the **Create Knowledge** option does not appear on resolved incidents.
 
@@ -108,15 +110,15 @@ Role required: itil, sn\_service\_desk\_agent
 
 6.  To add or update the knowledge article, follow the instructions in the table below.
 
-<table><thead><tr><th align="left" id="d191869e565">
+<table><thead><tr><th align="left" id="d333368e557">
 
 To add or update the knowledge article
 
-</th><th align="left" id="d191869e568">
+</th><th align="left" id="d333368e560">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d191869e574">
+</th></tr></thead><tbody><tr><td id="d333368e566">
 
 **In Service Operation Workspace**
 
@@ -129,7 +131,7 @@ Do this
 -   Click **Save**.
 
 
-</td></tr><tr><td id="d191869e609">
+</td></tr><tr><td id="d333368e601">
 
 **In Core UI**
 
@@ -153,15 +155,15 @@ To update it:
 
     \[Omitted image "now-assist-itsm-ai-search.png"\] Alt text: AI Search activated
 
-<table id="choicetable_d3l_scz_23c"><thead><tr><th align="left" id="d191869e707">
+<table id="choicetable_d3l_scz_23c"><thead><tr><th align="left" id="d333368e699">
 
 Type of UI
 
-</th><th align="left" id="d191869e710">
+</th><th align="left" id="d333368e702">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d191869e716">
+</th></tr></thead><tbody><tr><td id="d333368e708">
 
 **In Service Operation Workspace**
 
@@ -180,7 +182,7 @@ The Knowledge article is created and attached to all selected similar incidents.
 
 \[Omitted image "now-assist-itsm-sow-similar-inc-knowledge.png"\] Alt text: Knowledge created for similar incidentsSelect **Save** to save the article.
 
-</td></tr><tr><td id="d191869e785">
+</td></tr><tr><td id="d333368e777">
 
 **In Core UI**
 

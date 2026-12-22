@@ -8,7 +8,7 @@ product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 7
 breadcrumb: [Explore, Telecommunications Network Inventory]
 ---
 
@@ -53,6 +53,14 @@ The previous screenshot is an example of a rack. From the **Overview** tab of a 
 -   See all the equipment and shelf details by selecting the info icon \(\[Omitted image "icon-info.png"\] Alt text: Info Icon.\).
 -   See the number of total and occupied slots available.
 -   Switch between the default and dark view using the preferences settings.
+
+Rack units are numbered in the direction set for the rack or cabinet. If the **Rack Slot Sequence** field of the rack or cabinet is empty, the rack view uses the RU numbering direction of its rack model. To learn more, see [TNI CI Attributes form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/ci-attribue-form.md).
+
+The following images show a rack view when the **Rack Slot Sequence** field is set to **Bottom to top** and to **Top to bottom**.
+
+\[Omitted image "rack-view-bottom-to-top.png"\] Alt text: Front and rear views of rack Demo/Rack/48/1 with rack unit 48 at the top and the numbers decreasing toward the bottom.
+
+\[Omitted image "rack-view-top-to-bottom.png"\] Alt text: Front and rear views of rack Demo/Rack/48/1 with rack unit 1 at the top and the numbers increasing toward the bottom.
 
 ## Pre-requisites
 

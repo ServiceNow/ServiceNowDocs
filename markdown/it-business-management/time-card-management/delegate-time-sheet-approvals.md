@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Time Sheets, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Delegate time sheet approvals to another user
@@ -28,7 +30,7 @@ The delegate must have the timecard\_approver role.
 
 1.  Navigate to **All** &gt; **Time Sheets** &gt; **Delegate**.
 
-2.  In the Delegates list, click **New**.
+2.  In the Delegates list, select **New**.
 
 3.  On the form, fill in the fields.
 
@@ -40,9 +42,9 @@ The delegate must have the timecard\_approver role.
     |Ends|End date of the delegation period.|
     |Approvals|Option that enables time card approval delegation.|
 
-    **Note:** The other options on the form \(**Assignments**, **CC notifications**, and **Meeting invitations**\) are not applicable for time sheet approval delegation.
+    **Note:** The other options on the form \(**Assignments**, **CC notifications**, and **Meeting invitations**\) aren't applicable for time sheet approval delegation.
 
-4.  Click **Submit**.
+4.  Select **Submit**.
 
 
 ## Result

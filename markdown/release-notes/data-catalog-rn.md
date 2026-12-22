@@ -6,9 +6,9 @@ canonical_url: https://www.servicenow.com/docs/r/release-notes/data-catalog-rn.h
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 6
 keywords: [data catalog, analytics dashboards, SSRS collector, Databricks, Salesforce, lineage, CSV download, data catalog, metadata collectors, Microsoft Fabric, MID Server, Vault, lineage, AI enrichment, data catalog, glossary, metadata collectors, SAP HANA, Salesforce, lineage]
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Data Catalog release notes
@@ -23,7 +23,7 @@ Data Catalog application is the self-service discovery layer within the Workflow
 -   Collect and synchronize metadata from 14 or more external platforms using automated collectors.
 -   Organize assets with tags and domains to improve discoverability and governance.
 
-See  for more information.
+See  for more information
 
 ## Activation and other requirements
 
@@ -100,7 +100,7 @@ The October 2026 release adds AI-powered catalog enrichment, lineage enhancement
 
 -   **Data classification with Vault**
 
-    Enable a metadata collector to classify harvested columns using ServiceNow Vault. The following metadata collector types support Vault classification:
+    Enable a metadata collector to classify harvested columns using ServiceNow Vault. To generate classifications automatically for ServiceNow assets, use the Vault agents workflow. Classifications the agent produces are written to Vault's classification tables and picked up by the metadata collector on its next run. The following metadata collector types support Vault classification:
 
     -   Snowflake
     -   Amazon Redshift
@@ -141,11 +141,11 @@ The September 2026 release adds bulk glossary management, cloud-based metadata c
 
     Document your data assets with rich text formatting and embedded images. Use bold, italics, lists, and links to format content, and embed images directly into catalog fields and resize them as needed.
 
--   **[SAP HANA metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/sap-hana-metadata-collector.md)**
+-   **SAP HANA metadata collector**
 
     Automatically collect and synchronize metadata from SAP HANA using metadata collectors.
 
--   **[Salesforce metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/salesforce-metadata-collector.md)**
+-   **Salesforce metadata collector**
 
     Automatically collect and synchronize metadata from Salesforce using metadata collectors.
 

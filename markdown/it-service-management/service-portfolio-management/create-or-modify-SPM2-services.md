@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-20"
 reading_time_minutes: 3
 breadcrumb: [Use, Service Portfolio Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a service in Service Portfolio Management

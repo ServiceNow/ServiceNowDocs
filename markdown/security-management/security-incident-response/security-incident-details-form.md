@@ -10,6 +10,10 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Security Incident Details section, Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security incident Details tab
@@ -96,7 +100,7 @@ State
 
 </td><td>
 
-The current state of the security incident. Upon security incident creation, this field defaults to **Draft**.
+The current state of the security incident. On a security incident creation, this field defaults to **Draft**.
 
 </td></tr><tr><td>
 
@@ -168,7 +172,7 @@ Business impact
 
 </td><td>
 
-Importance of this security incident to your business. The default value is Non-critical. If, after the security incident record has been saved, you change the value in the **Priority** and/or **Risk** fields, the **Business impact** is recalculated.
+Importance of this security incident to your business. The default value is Non-critical. Business impact is calculated from the Impact, Severity, Priority, and Risk values when the incident is created or its configuration item changes. It's also calculated when you select **Calculate Severity**.
 
 </td></tr><tr><td>
 

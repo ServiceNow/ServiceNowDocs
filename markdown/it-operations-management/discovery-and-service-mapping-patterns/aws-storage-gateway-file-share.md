@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AWS, Discovery, ITOM, Pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Storage Gateway File Share pattern-based discovery
@@ -64,14 +66,17 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 |Description \[short\_description\]|Type of resource. The value is set to **AWS::StorageGateway::FileShare**.|
 
-## CI relationships
+## CI relationships and references
 
-The Amazon AWS - Storage Gateway File Share - Extended Inventory \(LP\) pattern creates these relationships to support AWS Storage Gateway File Share discovery.
+The Amazon AWS - Storage Gateway File Share - Extended Inventory \(LP\) pattern creates these relationships and references to support AWS Storage Gateway File Share discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud Gateway \[cmdb\_ci\_cloud\_gateway\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
-|AWS Storage Gateway - File Share \[cmdb\_aws\_storage\_gateway\_file\_share\]|References|Cloud Gateway \[cmdb\_ci\_cloud\_gateway\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|AWS Storage Gateway - File Share \[cmdb\_aws\_storage\_gateway\_file\_share\]|Configuration Item \[configuration\_item\]|Cloud Gateway \[cmdb\_ci\_cloud\_gateway\]|
 
 ## AWS tag discovery
 

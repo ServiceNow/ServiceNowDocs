@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [CoPQ, cost of poor quality, planned line charge, CoPQ financial request, quality issue management]
 breadcrumb: [Quality issue management form, Reference, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CoPQ planned line charge form

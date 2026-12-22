@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Adding related parties to a sold product, Using customer access management, Customer management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add additional contacts for the sold product
@@ -16,7 +18,7 @@ Add additional contacts for the B2B \(accounts or contacts\) or B2B2C sold produ
 
 ## Before you begin
 
-**Note:** Additional contacts can be enabled using the **Restrict Contact Access** field. For details, see [Restrict contact access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/manage-account-access-cam.md).
+**Note:** Additional contacts can be enabled using the **Restrict Contact Access** field. For details, see [Restrict contact access with Manage Account Access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/manage-account-access-cam.md).
 
 Role required: admin and sn\_customerservice\_manager
 

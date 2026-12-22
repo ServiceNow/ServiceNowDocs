@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Escalate a security incident
@@ -18,13 +22,13 @@ If an escalation path exists for a security incident, the Escalate button is ava
 
 ## Before you begin
 
-Role required: sn\_si.admin
+Role required: sn\_si.read
 
 You must have an escalation group created to see this button. See [Create a Security Operations user-defined escalation group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/create-user-defined-escalation-group.md) for more information.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Security Incident** &gt; **Show Open Incidents**.
+1.  Navigate to **All** &gt; **Security Incident** &gt; **Incidents** &gt; **Show Open Incidents**.
 
 2.  Open the incident you want to escalate.
 

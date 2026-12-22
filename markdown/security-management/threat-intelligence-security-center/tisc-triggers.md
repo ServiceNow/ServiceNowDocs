@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [Webhook Triggers, Webhooks Configurations, Create Update Delete events]
 breadcrumb: [Working with Webhooks, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Webhook Triggers
@@ -31,15 +33,15 @@ Role required: sn\_sec\_tisc.admin
 
 3.  Click **New**.
 
-<table id="choicetable_cfv_dkn_zbc"><thead><tr><th align="left" id="d46235e103">
+<table id="choicetable_cfv_dkn_zbc"><thead><tr><th align="left" id="d46515e105">
 
 Field
 
-</th><th align="left" id="d46235e106">
+</th><th align="left" id="d46515e108">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d46235e112">
+</th></tr></thead><tbody><tr><td id="d46515e114">
 
 **Name**
 
@@ -47,7 +49,7 @@ Description
 
 Enter a webhook trigger name.
 
-</td></tr><tr><td id="d46235e121">
+</td></tr><tr><td id="d46515e123">
 
 **Description**
 
@@ -55,7 +57,7 @@ Enter a webhook trigger name.
 
 Add the description of the webhook trigger.
 
-</td></tr><tr><td id="d46235e130">
+</td></tr><tr><td id="d46515e132">
 
 **Table**
 
@@ -63,7 +65,7 @@ Add the description of the webhook trigger.
 
 Select the table for the webhook trigger.
 
-</td></tr><tr><td id="d46235e139">
+</td></tr><tr><td id="d46515e141">
 
 **Trigger Type**
 
@@ -77,7 +79,7 @@ These are the list of fields on the record for which the update event needs to b
 
 **Delete**: If the **Trigger Type: Delete** then the Exclusion Fields is not visible.
 
-</td></tr><tr><td id="d46235e176">
+</td></tr><tr><td id="d46515e178">
 
 **Exclusion Fields**
 
@@ -85,7 +87,7 @@ These are the list of fields on the record for which the update event needs to b
 
 These are the set of fields which are excluded from the webhook trigger payload.
 
-</td></tr><tr><td id="d46235e185">
+</td></tr><tr><td id="d46515e187">
 
 **Filter Conditions**
 

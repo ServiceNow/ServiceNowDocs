@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-10-19"
 reading_time_minutes: 2
-breadcrumb: [Configure Scan Engine properties, Scan Engine properties, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Configure Scan Engine properties, Scan Engine properties, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Configure real-time scanning properties
@@ -18,10 +18,10 @@ Real-time scanning properties allow control over which users have access to real
 
 -   The application scope is set to a scope that is not part of the Scan Engine project. When the scope is set to Scan Engine real-time scanning doesn't activate.
 -   The tables that you want to scan have active entries in the sn\_se\_applicable\_table table.
--   The tables that you want to scan aren't listed in the **excluded\_tables** property. on the Real Time Scanning properties tab.
+-   The tables that you want to scan aren't listed in the **excluded\_tables** property on the Real Time Scanning properties tab.
 -   The **read\_access** attribute of the sys\_update\_version table is set to true. If it is not, the Scan Engine disables itself.
 
-Role required: Scan Engine Admin \(`sn_se.scan_engine_admin`\) or admin.
+Role required: Scan Engine Admin \(`sn_se.scan_engine_admin`\)
 
 ## Procedure
 

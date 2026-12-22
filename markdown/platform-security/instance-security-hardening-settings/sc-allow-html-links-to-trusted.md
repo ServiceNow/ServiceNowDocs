@@ -1,5 +1,5 @@
 ---
-title: Allow HTML Links to Trusted Domains in the Description Fields of the Impact Workspace Module \[New in Security Center 7.0\]
+title: Allow HTML Links to Trusted Domains in the Description Fields of the Impact Workspace Module
 description: Use a system property to help sanitize the HTML allowed in the descriptions fields. This property limits the allowed links to only those from the trusted domains listed in the property.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-allow-html-links-to-trusted.html
@@ -12,7 +12,7 @@ reading_time_minutes: 2
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
-# Allow HTML Links to Trusted Domains in the Description Fields of the Impact Workspace Module \[New in Security Center 7.0\]
+# Allow HTML Links to Trusted Domains in the Description Fields of the Impact Workspace Module
 
 Use a system property to help sanitize the HTML allowed in the descriptions fields. This property limits the allowed links to only those from the trusted domains listed in the property.
 

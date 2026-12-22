@@ -21,7 +21,7 @@ Several types of components are installed with the activation of the ServiceNow 
 
 |Role title \[name\]|Description|Contains roles|
 |-------------------|-----------|--------------|
-|Lens user \[lens\_user\]|Enables you to use ServiceNow AI Lens.|sn\_nowassist\_admin.user|
+|Lens user \[lens\_user\]|Enables you to use ServiceNow AI Lens.|-|
 |Lens admin \[lens\_admin\]|Enables you to configure lens actions.|lens\_user|
 
 ## Tables installed

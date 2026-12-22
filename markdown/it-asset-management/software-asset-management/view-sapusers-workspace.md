@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Software Asset Workspace, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View SAP users in workspace
@@ -24,7 +26,7 @@ Role required: sam\_admin or sam\_user
 
 ## About this task
 
-Starting with the Brazil release, the SAP users list includes a Deployment type column that displays whether each SAP system user belongs to an on-premises or private cloud. The deployment type value is collected from the SAP system during data collection.
+Starting with the Brazil release, the SAP users list includes a Deployment type column that displays whether each SAP system user belongs to an on-premises or private cloud. The deployment type value is collected from the SAP system during data collection. Reconciliation uses this deployment type value to pick up the record for each SAP user.
 
 For SAP S/4HANA Cloud, Private Edition deployment type users, each SAP system user record also includes a license type. The license type identifies the FUE \(Full Usage Equivalent\) Named User Type — Developer \(GA\), Advanced \(GB\), Core \(GC\), or Self-Service \(GD\). These values appear in the License classification column, which was previously called Named user type.
 

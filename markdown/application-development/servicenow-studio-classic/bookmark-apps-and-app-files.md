@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Applications in ServiceNow Studio, Use, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Bookmark apps and app files in ServiceNow Studio
@@ -26,15 +28,15 @@ Role required: admin or delegated\_developer
 
 2.  Select the Add to bookmarks icon from one of the following locations in ServiceNow Studio.
 
-<table id="choicetable_i33_ry1_qcc"><thead><tr><th align="left" id="d54797e116">
+<table id="choicetable_i33_ry1_qcc"><thead><tr><th align="left" id="d53534e118">
 
 Location in ServiceNow Studio
 
-</th><th align="left" id="d54797e121">
+</th><th align="left" id="d53534e123">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d54797e127">
+</th></tr></thead><tbody><tr><td id="d53534e129">
 
 **Home page**
 
@@ -44,7 +46,7 @@ Steps
 2.  Select the Add to Collections icon \[Omitted image "sn-studio-collections-icon.png"\] Alt text: on the app or file card.
  \[Omitted image "sn-studio-recently-opened.png"\] Alt text: Bookmark apps and files from the Recently opened section on the home page.
 
-</td></tr><tr><td id="d54797e163">
+</td></tr><tr><td id="d53534e165">
 
 **Navigator panel**
 
@@ -55,7 +57,7 @@ Steps
 3.  Select the Add to Collections icon \[Omitted image "sn-studio-collections-icon.png"\] Alt text:.
 
 
-</td></tr><tr><td id="d54797e194">
+</td></tr><tr><td id="d53534e196">
 
 **Open tab**
 
@@ -68,7 +70,7 @@ Steps
 2.  Select the Add to Collections icon \[Omitted image "sn-studio-collections-icon.png"\] Alt text: next to the application name.
  \[Omitted image "sn-studio-bookmark-app-bs1.png"\] Alt text: Bookmark an app by opening it in the canvas and selecting Add to Collections, then selecting the bookmarks collection.
 
-</td></tr><tr><td id="d54797e226">
+</td></tr><tr><td id="d53534e228">
 
 **App details page**
 

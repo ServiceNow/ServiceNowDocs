@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Assess third-party risk, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an internal assessment
@@ -42,15 +44,15 @@ When creating an on-demand internal assessment, TPR managers or TPR assessors ca
 
 4.  Associate existing questionnaires with the assessment by performing one of the following.
 
-<table id="choicetable_zqw_522_yfc"><thead><tr><th align="left" id="d210171e157">
+<table id="choicetable_zqw_522_yfc"><thead><tr><th align="left" id="d212836e159">
 
 Option
 
-</th><th align="left" id="d210171e160">
+</th><th align="left" id="d212836e162">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d210171e166">
+</th></tr></thead><tbody><tr><td id="d212836e168">
 
 **Add a template in the Classic UI**
 
@@ -60,7 +62,7 @@ Description
 2.  Select **Edit**, select the questionnaires you want to use, and then select **Save**.
 
 
-</td></tr><tr><td id="d210171e190">
+</td></tr><tr><td id="d212836e192">
 
 **Add a template in the Vendor Management Workspace**
 

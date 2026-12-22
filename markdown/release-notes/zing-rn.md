@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Zing, text indexing, search engine, Zing, text indexing, search]
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # Zing text indexing and search engine release notes
@@ -50,7 +50,7 @@ The Brazil Early Availability release adds support for column-level query\_range
 
 ### What's new
 
--   **[Column-level query\_range read ACLs on table columns indexed for search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/verify-user-roles-access-searchable-tables.md)**
+-   **Column-level query\_range read ACLs on table columns indexed for search**
 
     Improve security for search with Zing's support for column-level query\_range read ACLs on table columns that are indexed for search. When searching tables with legacy v3 format text indexes, Zing only displays search results if the current user's role has access to all of the table's indexed columns. For tables with v4 format text indexes, Zing only displays search matches in indexed columns accessible by the user's role. Use the new Text Search Query Range ACL Checker tool to verify that user roles have access to all indexed columns for your searchable tables.
 

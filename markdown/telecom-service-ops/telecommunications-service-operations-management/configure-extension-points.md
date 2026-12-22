@@ -25,7 +25,9 @@ Role required: tsom\_visibility\_admin
 
 ## About this task
 
-The Service Graph Connector for Fortinet exposes nine scripted extension points. Each extension point controls a specific part of the connector's behavior, such as request payloads, ADOM filtering, or how a CIs Life Cycle Stage Status is set. Every extension point follows the same pattern: an extension point record defines the contract \(the functions your implementation must provide\), and an extension instance record wires your implementation to that extension point. See [Fortinet extension points reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/fortinet-extension-points-reference.md) to find the extension point that controls the behavior you want to change.
+The Service Graph Connector for Fortinet exposes nine scripted extension points. Each extension point controls a specific part of the connector's behavior, such as request payloads, ADOM filtering, or how a CI's Life Cycle Stage Status is set. Every extension point follows the same pattern: an extension point record defines the contract \(the functions your implementation must provide\), and an extension instance record wires your implementation to that extension point. See [Fortinet extension points reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/fortinet-extension-points-reference.md) to find the extension point that controls the behavior you need to change.
+
+You can use the same steps to customize the Service Graph Connector for Arista VeloCloud, searching for `VeloCloud` instead. For its extension points, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/arista-velocloud-extension-points-reference.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/arista-velocloud-extension-points-reference.md).
 
 The following steps apply to any of the nine extension points. This example customizes `FortinetCustomizedContractParsing` to change how license expiration dates are stored on CIs.
 
@@ -35,7 +37,7 @@ The following steps apply to any of the nine extension points. This example cust
 
 2.  Search for Fortinet in the **Extension Points** search field.
 
-3.  From the **API Name** search results list, select the extension point you want to customize, for example **sn\_sgc\_fortinet.FortinetCustomizedContractParsing**.
+3.  From the **API Name** search results list, select the extension point to customize, for example **sn\_sgc\_fortinet.FortinetCustomizedContractParsing**.
 
 4.  Select the **Create implementation** related link.
 
@@ -52,7 +54,7 @@ The following steps apply to any of the nine extension points. This example cust
 
 ## Result
 
-Your custom implementation is saved and active. The connector picks it up automatically on its next scheduled run — no restart or cache clear needed.
+Your custom implementation is saved and active. The connector picks it up automatically on its next scheduled run. You don't need to restart or clear the cache.
 
 ## Example: Customize license expiration date storage
 

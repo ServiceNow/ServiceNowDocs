@@ -9,6 +9,8 @@ last_updated: "2026-09-04"
 reading_time_minutes: 2
 keywords: [task plan template, AI workflow, use case, target record]
 breadcrumb: [Create a task plan template from a document, Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customize the task plan template AI workflow for your table

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Alert actions, Use the ITOM MCP Server Console, AI in ITOM, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Perform actions on single alerts from an MCP Client

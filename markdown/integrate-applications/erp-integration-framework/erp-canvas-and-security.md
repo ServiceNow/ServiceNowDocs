@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [security, zero copy connector for erp, erp data security, personally identifiable information, pii, data privacy, role-based access control]
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Protecting personally identifiable data in Zero Copy Connector for ERP

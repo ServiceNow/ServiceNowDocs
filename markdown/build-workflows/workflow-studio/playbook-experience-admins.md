@@ -1,5 +1,5 @@
 ---
-title: Designing Playbook Experience
+title: Customizing Playbook Experience
 description: After building playbooks in Workflow Studio, Playbook Experience administrators can configure the layouts and further customize playbook functions during runtime.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/build-workflows/workflow-studio/playbook-experience-admins.html
@@ -10,9 +10,11 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# Designing Playbook Experience
+# Customizing Playbook Experience
 
 After building playbooks in Workflow Studio, Playbook Experience administrators can configure the layouts and further customize playbook functions during runtime.
 

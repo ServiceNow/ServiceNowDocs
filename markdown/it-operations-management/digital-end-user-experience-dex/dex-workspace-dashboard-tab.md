@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [dex landing page, dex dashboard, dex home page, employee experience overview, active alerts, impacted devices, device world map, performance analytics dashboard]
 breadcrumb: [Administer, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Landing page

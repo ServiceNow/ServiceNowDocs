@@ -8,8 +8,10 @@ product: Discovery
 classification: discovery
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Explore, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Certificate Inventory and Management roles and responsibilities
@@ -28,6 +30,14 @@ Responsibilities
 
 </th></tr></thead><tbody><tr><td>
 
+Discovery administrator \[discovery\_admin\]
+
+</td><td>
+
+Has full access to all Certificate Inventory and Management features and configuration. Includes all permissions of the **sn\_disco\_certmgmt.pki\_admin** role.
+
+</td></tr><tr><td>
+
 Certificate administrator \[sn\_disco\_certmgmt.pki\_admin\]
 
 </td><td>
@@ -38,9 +48,9 @@ The headless user \(an account not tied to a specific user\) is included in the 
 
  **Note:**
 
--   The sn\_disco\_certmgmt.pki\_admin role contains the sn\_disco\_certmgmt.pki\_user role.
--   Any user with the pki\_admin role can be added to the approver field in the certificate request form. Users with pki\_admin role should be assigned with the approval\_admin role manually to approve or reject requests from the certificate task form. This approver does not need to login to approve the task. In a certificate task form or related list, system admin or a user with approval\_admin role or pki\_admin role can add multiple approvers or edit the existing one.
--   The approver\_user role is required if the user wants to approve a request by logging in. Without the approver\_user role, a user doesn't have the option to navigate to **My Approvals** where the requests can be approved.
+-   The **sn\_disco\_certmgmt.pki\_admin** role contains the **sn\_disco\_certmgmt.pki\_user** role.
+-   Any user with the **sn\_disco\_certmgmt.pki\_admin** role can be added to the approver field in the certificate request form. Users with the **sn\_disco\_certmgmt.pki\_admin** role must be assigned the approval\_admin role manually to approve or reject requests from the certificate task form. This approver does not need to log in to approve the task. In a certificate task form or related list, a system administrator or a user with the approval\_admin or **sn\_disco\_certmgmt.pki\_admin** role can add multiple approvers or edit the existing one.
+-   The approver\_user role is required to approve a request by logging in. Without the approver\_user role, a user does not have the option to navigate to **My Approvals** where the requests can be approved.
 
 </td></tr><tr><td>
 
@@ -52,7 +62,7 @@ Can access all dashboards and view certificates. Has read/write access to certif
 
 </td></tr><tr><td>
 
-Certificate approver \[sn\_disco\_certmgmt.pki\_approver\]
+Certificate approver\[sn\_disco\_certmgmt.pki\_approver\]
 
 </td><td>
 

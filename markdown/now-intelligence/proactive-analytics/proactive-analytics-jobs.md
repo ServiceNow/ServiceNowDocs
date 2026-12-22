@@ -9,7 +9,10 @@ classification: proactive-analytics
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [proactive analytics jobs, scheduled jobs, Sys Jobs]
 breadcrumb: [Insights on dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Proactive analytics jobs

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Data Products, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Install data products store application
@@ -23,7 +25,7 @@ Role required: admin
 
 ## About this task
 
-Installing Data products automatically installs the [Data Catalog application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/data-catalog.md) as a dependency.
+Installing Data products automatically installs the [Data Catalog application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/data-catalog.md) and [Zero Copy Connectors application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/zero-copy-connectors.md) as dependencies.
 
 The following items are installed with Data products:
 

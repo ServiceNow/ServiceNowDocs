@@ -1,5 +1,5 @@
 ---
-title: Processing a Visa card dispute
+title: Visa transaction processing workspace
 description: A dispute case moves through Initiate, Processing, and Closure stages. The case playbook displays disputed transaction details, including customer information, dispute amount, card details, merchant, transaction state, and activity SLA.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/dispute-management/processing-a-dispute-case.html
@@ -8,11 +8,13 @@ product: Dispute Management
 classification: dispute-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Managing disputes integrated with Visa, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+reading_time_minutes: 1
+breadcrumb: [Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Processing a Visa card dispute
+# Visa transaction processing workspace
 
 A dispute case moves through **Initiate**, **Processing**, and **Closure** stages. The case playbook displays disputed transaction details, including customer information, dispute amount, card details, merchant, transaction state, and activity SLA.
 
@@ -28,15 +30,10 @@ After a dispute case is submitted, all disputed transactions are displayed in th
 
 **Note:** The case reaches the **Closure** stage only after all transactions under it attain the **Complete** status.
 
--   **[Investigate stage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/investigate-stage.md)**  
-The **Investigate** stage of the card dispute includes activities such as issuing provisional credit, reviewing participating merchant alerts, and investigating the transaction.
--   **[Chargeback stage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/chargeback-stage.md)**  
-This stage enables you to report fraud, initiate chargeback, associate dispute transactions, and review merchant representment evidence, create and review pre-arbitration, and case filing. Visa transactions comprises of two workflows for pre-arbitration and arbitration: collaboration workflow and allocation workflow.
-
-**Parent Topic:**[Managing disputes integrated with Visa](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-on-a-dispute-case-integrated-with-visa.md)
+**Parent Topic:**[Visa transaction processing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-on-a-dispute-case-integrated-with-visa.md)
 
 **Related topics**  
 
 
-[Summarize a dispute or claims case with case summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/summarize-case-using-now-assist-fso.md)
+[Summarize an FSO case with case summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/summarize-case-using-now-assist-fso.md)
 

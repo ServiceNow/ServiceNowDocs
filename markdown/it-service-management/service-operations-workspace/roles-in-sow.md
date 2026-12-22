@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-21"
 reading_time_minutes: 3
 breadcrumb: [Getting started with Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Roles in Service Operations Workspace for ITSM
@@ -150,7 +152,7 @@ Service desk agent\[sn\_service\_desk\_agent\]
 
 </td><td>
 
-Enables gathering, and verifying information, as well as delivering quick resolutions for tier 1 service desk agents. This user role is available when the ITSM Roles plugin \(com.snc.itsm.roles\) is installed.
+Enables gathering and verifying information, and delivering quick resolutions for tier 1 service desk agents. This user role is available when the ITSM Roles plugin \(com.snc.itsm.roles\) is installed.
 
 </td><td>
 
@@ -227,7 +229,7 @@ problem\_manager
 
 </td><td>
 
-Responsible for the overall Problem Management process and can configure Problem Management settings, as well as act as a problem coordinator.
+Responsible for the overall Problem Management process and can configure Problem Management settings and act as a problem coordinator.
 
 </td><td>
 
@@ -388,8 +390,8 @@ Provides full access to manage on-call shifts, rosters, and schedules. Controls 
 </table>**Tip:** If the user has a role that inherits SOW access \(such as `sn_incident_read`\) but cannot access the workspace, verify that:
 
 -   id="ul\_access\_troubleshoot"
--   The ITSM Role plugin `com.snc.itsm.roles` is installed and active.
--   The user was assigned the role directly or via group membership.
+-   The ITSM Roles plugin `com.snc.itsm.roles` is installed and active.
+-   The user was assigned the role directly or through group membership.
 -   No custom ACL is overriding the default role-based access for SOW pages.
 -   For ACL-level issues, contact [ServiceNow Support](https://support.servicenow.com/now?draw=case).
 

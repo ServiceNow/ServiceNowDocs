@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-11-11"
 reading_time_minutes: 2
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Oracle DB
@@ -18,7 +20,7 @@ The Oracle DB connector provides read-only access to data and metadata from an O
 
 In the Zero Copy Connector Hub, this connector name is **Oracle**.
 
-A connection admin can set up a connection to Oracle in the Zero Copy Connector Hub and grant data stewards access to this connection. Data stewards can then use the established connection to create a data fabric table and map data from Oracle. This allows users to access Oracle data through the table list view or by using GlideRecord scripts. For details on creating data fabric tables and mapping data, see [Managing data fabric tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/managing-data-fabric-tables-zcc.md).
+A connection admin can set up a connection to Oracle DB in the Zero Copy Connector Hub and grant data stewards access to this connection. Data stewards can then use the established connection to create a data fabric table and map data from Oracle DB. This allows users to access Oracle DB data through the table list view or by using GlideRecord scripts. For details on creating data fabric tables and mapping data, see [Managing data fabric tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/managing-data-fabric-tables-zcc.md).
 
 **Note:**
 
@@ -45,25 +47,29 @@ For details on how personal authentication works and which connectors support it
 
 ## Supported data types
 
-The following table lists supported Oracle data types and the default matching data types in a data fabric table.
+The following table lists supported Oracle DB data types and the default matching data types in a data fabric table.
 
-**Important:** Oracle data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
+**Note:** Oracle DB data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
 
-|Oracle|Data fabric table|
-|------|-----------------|
-|number|Decimal|
-|binary\_float|Floating Point Number|
+|Source data type|Data fabric table|
+|----------------|-----------------|
+|binary|String|
 |binary\_double|Floating Point Number|
+|boolean|True/False|
 |char|String|
-|varchar2|String|
+|decimal|Decimal|
+|double|Floating Point Number|
+|float|Floating Point Number|
+|integer|Decimal|
 |nchar|String|
-|nvarchar2|String|
-|date|Basic Date/Time|
+|nvarchar|String|
+|real|Floating Point Number|
+|smallint|Decimal|
 |timestamp|Basic Date/Time|
 |timestamptz|Date/Time|
-|bool\_sim|String|
-|FLOAT\[\(p\)\]|Floating Point Number|
-|TIMESTAMP\(p\) WITH TIME ZONE|Date/Time|
+|tinyint|Decimal|
+|varbinary|String|
+|varchar|String|
 
 **Related topics**  
 

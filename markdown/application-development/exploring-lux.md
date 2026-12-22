@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/explori
 release: brazil
 topic_type: concept
 last_updated: "2026-09-29"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [Lux, Server-rendered, then hydrated, Built on Lit widgets, What you build with it, Who this is for]
 breadcrumb: [Lux Development, Building pro-code applications, Developing your application, Classic app development, Building applications]
 ---
@@ -58,4 +58,13 @@ You build a scoped ServiceNow application that depends on Lux. Your application 
 ## Who this is for
 
 Lux is for developers building custom UI experiences on a ServiceNow instance. You should know JavaScript \(ES modules\) and basic HTML and CSS, plus web components or a component framework. Prior Lit experience helps, but isn't required.
+
+-   **[Development tooling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/development-tooling.md)**  
+Three tools can build a Lux experience: Lux Lab, ServiceNow Lux Lab for VS Code, and the ServiceNow SDK. Lux Lab and ServiceNow Lux Lab for VS Code build on the ServiceNow SDK foundation.
+-   **[Create your first Lux experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-your-first-experience.md)**  
+Install the ServiceNow SDK toolchain, scaffold a new Lux application, and deploy your first app to your ServiceNow instance. This foundational workflow guides you through environment setup, local development, and deployment.
+-   **[Lux architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/lux-architecture.md)**  
+Lux renders the UI as a separate service in front of a ServiceNow instance. It builds pages, sends HTML to the browser, and calls back for data.
+
+**Parent Topic:**[Lux Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/lux-development-landing.md)
 

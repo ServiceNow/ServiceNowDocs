@@ -10,6 +10,16 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Metadata source control in ServiceNow Studio, Source control integration, Use, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create versions and branches in Git
@@ -73,15 +83,15 @@ Role required: admin
 
 5.  Choose whether to stash or discard local changes before switching.
 
-<table id="choicetable_evb_nr3_t5"><thead><tr><th align="left" id="d235266e399">
+<table id="choicetable_evb_nr3_t5"><thead><tr><th align="left" id="d205995e405">
 
 Option
 
-</th><th align="left" id="d235266e402">
+</th><th align="left" id="d205995e408">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d235266e408">
+</th></tr></thead><tbody><tr><td id="d205995e414">
 
 **Stash local changes**
 
@@ -89,7 +99,7 @@ Description
 
 Saves local changes before switching to an alternate branch. You can later merge or discard the saved changes.
 
-</td></tr><tr><td id="d235266e417">
+</td></tr><tr><td id="d205995e423">
 
 **Discard local changes**
 

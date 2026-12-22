@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [risk assessment project workflow, define risk scoping, approve bulk assessment]
 breadcrumb: [Risk assessment project, Explore, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Workflow of risk assessment project in AI Risk and Compliance

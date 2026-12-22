@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Domain Separation, multi-tenant, data isolation, compliance, security, Access Analyzer, Access Analysis Agent, access control, conversational]
-breadcrumb: [ServiceNow AI Platform security release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform security release notes, Product release notes]
 ---
 
 # Access Analyzer release notes
@@ -29,7 +29,7 @@ ServiceNow Access Analyzer is an access diagnostic tool designed for AI administ
 -   Compare access between user records and access controls.
 -   Determine the right level of access for users on your ServiceNow AI Platform instance.
 
-See [Access Analyzer documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/explore-access-analyzer.md) for more information.
+See Access Analyzer documentation for more information.
 
 ## Activation and other requirements
 

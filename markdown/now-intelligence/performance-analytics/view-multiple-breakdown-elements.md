@@ -9,8 +9,10 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-09"
 reading_time_minutes: 3
-keywords: [indicator, breakdown, aggregate view, separated view]
+keywords: [indicator, element aggregation, aggregate view, separated view]
 breadcrumb: [Indicator breakdowns, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Viewing multiple breakdown elements

@@ -7,7 +7,7 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Reference, Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Reference, Customer Dispute Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
 # Capture initiator details form

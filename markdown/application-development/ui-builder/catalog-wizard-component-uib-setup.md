@@ -1,6 +1,6 @@
 ---
 title: Catalog Wizard component setup
-description: The Catalog Wizard simplifies the process of building a complex input form that is similar to the item authoring experience in Catalog Builder. Designers can also create and configure custom actions for Service Catalog Wizards using declarative actions.Define the Catalog Wizard component properties in these categories: Wizard, Template and record, and Button.Select event handlers to configure the events provided with the Catalog Wizard component. Event handlers work with data resources to link the Catalog Wizard actions to the data you want to display to your users.
+description: The simplifies the process of building a complex input form that is similar to the item authoring experience in Catalog Builder. Designers can also create and configure custom actions for Service Catalog Wizards using declarative actions.Define the component properties in these categories: Wizard, Template and record, and Button.Select event handlers to configure the events provided with the component. Event handlers work with data resources to link the actions to the data you want to display to your users.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/catalog-wizard-component-uib-setup.html
 release: brazil
@@ -8,47 +8,44 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Catalog Wizard component setup
 
-The Catalog Wizard simplifies the process of building a complex input form that is similar to the item authoring experience in Catalog Builder. Designers can also create and configure custom actions for Service Catalog Wizards using declarative actions.
+The  simplifies the process of building a complex input form that is similar to the item authoring experience in Catalog Builder. Designers can also create and configure custom actions for Service Catalog Wizards using declarative actions.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin, wizard\_admin, and ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for Catalog Wizard that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).\[Omitted image "catalog-wizard-content.png"\] Alt text: Shows the Catalog Wizard component by name in the UI Builder content tree
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .\[Omitted image "image.catalog-wizard-content"\] Alt text: Shows the component by name in the UI Builder content tree
 
-2.  Select the Catalog Wizard component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component on the page.
     -   Select the label you created for your component in the content tree.
-    When you select the component, the property fields and events appear in the Config tab in the setup panel on the right.\[Omitted image "catalog-wizard-properties.png"\] Alt text: Shows the Config panel and the Catalog Wizard properties
+    When you select the component, the property fields and events appear in the Config tab in the setup panel on the right.\[Omitted image "image.catalog-wizard-properties"\] Alt text: Shows the Config panel and the properties
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## Catalog wizard component properties
 
-Define the Catalog Wizard component properties in these categories: Wizard, Template and record, and Button.
+Define the  component properties in these categories: Wizard, Template and record, and Button.
 
 The Config tab in the Setup panel displays the available properties that can be configured.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
 
 ### Wizard properties
 
@@ -145,7 +142,7 @@ Home Button icon\[homeButtonIcon\]
 
 </td><td>
 
-Icon that appears in place of the home button at the top of theCatalog Wizard.
+Icon that appears in place of the home button at the top of the.
 
 </td></tr><tr><td>
 
@@ -169,7 +166,7 @@ Hide step navigator Back button\[hideBackButton\]
 
 </td><td>
 
-If **true**, hides the backwards step navigator button in the Catalog Wizard footer.Default: **true**
+If **true**, hides the backwards step navigator button in the  footer.Default: **true**
 
 </td></tr><tr><td>
 
@@ -177,7 +174,7 @@ Hide step navigator Forward button\[hideForwardButton\]
 
 </td><td>
 
-If true, hides the forward step navigator button in the Catalog Wizard footer.Default: **false**
+If true, hides the forward step navigator button in the  footer.Default: **false**
 
 </td></tr><tr><td>
 
@@ -190,15 +187,15 @@ Selects either a primary or secondary button type for the step navigator forward
 </td></tr></tbody>
 </table>## Catalog wizard component events
 
-Select event handlers to configure the events provided with the Catalog Wizard component. Event handlers work with data resources to link the Catalog Wizard actions to the data you want to display to your users.
+Select event handlers to configure the events provided with the  component. Event handlers work with data resources to link the  actions to the data you want to display to your users.
 
-The Events tab shows the events used by the Catalog Wizard component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Catalog Wizard actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+\[Omitted image "image.catalog-wizard-events"\] Alt text: Shows the events included with the catalog wizard component
 
 ### Event descriptions
 
@@ -210,5 +207,5 @@ For instructions on adding event handlers to an event, see [Configure an event h
 
 ### Declarative Actions
 
-The Catalog Wizard component supports declarative actions. Only declarative actions of type **UXF Client Action** can be mapped to page level handled events in UI Builder.
+The  component supports declarative actions. Only declarative actions of type **UXF Client Action** can be mapped to page level handled events in UI Builder.
 

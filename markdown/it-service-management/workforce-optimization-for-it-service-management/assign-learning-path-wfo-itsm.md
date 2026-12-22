@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Learning, Training your teams, Coaching, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assign a learning path to agents
@@ -42,15 +44,15 @@ Role required: sn\_wfo\_cfg\_itsm.manager
 
 6.  In the **Assign learning path** screen, assign the learning path to groups or team members.
 
-<table id="choicetable_ksc_2y2_svb"><thead><tr><th align="left" id="d196238e170">
+<table id="choicetable_ksc_2y2_svb"><thead><tr><th align="left" id="d336991e172">
 
 To
 
-</th><th align="left" id="d196238e173">
+</th><th align="left" id="d336991e175">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d196238e179">
+</th></tr></thead><tbody><tr><td id="d336991e181">
 
 **Assign the path to all groups that you directly and additionally manage**
 
@@ -58,7 +60,7 @@ Do this
 
 Select **To my groups**.
 
-</td></tr><tr><td id="d196238e191">
+</td></tr><tr><td id="d336991e193">
 
 **Assign the path to specific groups or team members**
 

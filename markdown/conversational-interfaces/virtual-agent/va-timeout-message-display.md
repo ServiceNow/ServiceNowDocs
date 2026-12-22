@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Virtual Agent, timeout message, agent chat, virtual agent, NASS]
 breadcrumb: [Escalate to human assistance, Use, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Hide or show the faulted reason message in Virtual Agent

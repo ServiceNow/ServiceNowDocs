@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Deploying Agent Client Collector on servers
@@ -26,6 +28,8 @@ Configure the Agent Client Collector with a MID Server to enable communication b
 Install Agent Client Collector on a system that uses a Linux OS. Use a single-line command script, or follow the installation procedure to embed the agent in your own package distribution mechanism. The installation procedure provides consistency when using package distribution solutions.
 -   **[Agent Client Collector installation on a Windows machine](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/acc-windows-install-concept.md)**  
 Install the Agent Client Collector on a Windows machine by downloading an installation file and using a wizard, or by using silent installation to automate agent installation and configuration. Manual installation enables you to test the agent on a single system, while silent installation enables you to deploy the agent at scale.
+-   **[Allow lists for checks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/check-allowlists.md)**  
+An allow list limits which commands Agent Client Collector can run for checks. Each entry sets rules for an executable's arguments and environment variables.
 -   **[Run Agent Client Collector self-diagnostic tests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/run-acc-agent-self-test.md)**  
 Run built-in self-diagnostic tests to validate agents' configuration, connectivity, and system requirements.
 -   **[Require a maintenance token for Windows uninstalls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/require-maintenance-token-uninstall.md)**  

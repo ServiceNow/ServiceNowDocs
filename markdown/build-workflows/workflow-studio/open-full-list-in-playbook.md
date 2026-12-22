@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-11-12"
 reading_time_minutes: 1
-breadcrumb: [Running Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Run playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Open a full list in a playbook
@@ -37,5 +39,5 @@ A playbook card shows a limited set of list items. Opening the full list gives y
 
 The full list opens in a new tab.
 
-**Parent Topic:**[Running Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
+**Parent Topic:**[Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
 

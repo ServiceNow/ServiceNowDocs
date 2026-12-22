@@ -1,6 +1,6 @@
 ---
 title: Enterprise AI discovery: Unlock Visibility, Governance &amp; Value
-description: Explore Enterprise AI discovery, its key benefits, and capabilities.
+description: Explore Enterprise AI discovery in Super Intelligence Control Tower, its key benefits, and capabilities.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/enterprise-ai-discovery.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Enterprise AI discovery: Unlock Visibility, Governance &amp; Value
 
-Explore Enterprise AI discovery, its key benefits, and capabilities.
+Explore Enterprise AI discovery in Super Intelligence Control Tower, its key benefits, and capabilities.
 
 ## AI discovery overview
 

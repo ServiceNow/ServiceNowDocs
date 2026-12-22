@@ -9,6 +9,8 @@ last_updated: "2026-09-25"
 reading_time_minutes: 1
 keywords: [metadata collector notifications, collector run notification, run completed, run failed]
 breadcrumb: [Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Running metadata collectors

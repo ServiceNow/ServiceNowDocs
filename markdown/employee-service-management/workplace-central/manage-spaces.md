@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Working with Space Planning, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage spaces using Space Planning
@@ -36,15 +38,15 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
 
 4.  Manage the spaces based on your requirement.
 
-<table id="choicetable_d2c_yt5_g3c"><thead><tr><th align="left" id="d324626e103">
+<table id="choicetable_d2c_yt5_g3c"><thead><tr><th align="left" id="d330951e105">
 
 Action
 
-</th><th align="left" id="d324626e106">
+</th><th align="left" id="d330951e108">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d324626e112">
+</th></tr></thead><tbody><tr><td id="d330951e114">
 
 **Create a space**
 
@@ -55,7 +57,7 @@ Steps
 3.  Select **Save**.
  **Important:** If you have Workplace Space Management installed, the Create New Space form contains fields from the `Space` form. For more information about the Space form, see [Add a space using Workplace Space Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/add-a-space.md).
 
-</td></tr><tr><td id="d324626e158">
+</td></tr><tr><td id="d330951e160">
 
 **Edit spaces**
 
@@ -70,7 +72,7 @@ Steps
 4.  Select **Update**.
 
 
-</td></tr><tr><td id="d324626e196">
+</td></tr><tr><td id="d330951e198">
 
 **Edit space allocations**
 
@@ -95,7 +97,7 @@ If you have Workplace Space Management, you can select the Cost Center, Departme
 6.  Select **Apply**.
 
 
-</td></tr><tr><td id="d324626e260">
+</td></tr><tr><td id="d330951e262">
 
 **Remove space allocations**
 
@@ -110,7 +112,7 @@ Allocation types are available only if you have the Workplace Space Management.
 4.  Review the current allocation details, then select **Save**.
 
 
-</td></tr><tr><td id="d324626e299">
+</td></tr><tr><td id="d330951e301">
 
 **Export space details**
 

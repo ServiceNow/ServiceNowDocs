@@ -7,8 +7,8 @@ release: brazil
 product: Document Management Services
 classification: document-management-services
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-11-25"
+reading_time_minutes: 2
 breadcrumb: [Document Services, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
@@ -16,31 +16,47 @@ breadcrumb: [Document Services, Manage content capabilities, Extend ServiceNow A
 
 Document Viewer enables you to view documents directly in the ServiceNow AI Platform rather than having to download them.
 
-Document Viewer supports viewing various file types in the platform including a UTF-8 character encoded PDF file. The maximum document file size is 50 MB. To use Document Viewer, enable it at instance level and for the tables for which you want to use it.
+Document Viewer is available in the Classic UI, Service Portals and WorkspaceService Portal, and Workspace.
 
-**Note:** Document Viewer also supports FedRAMP instances.
-
-You can view the following file types:
+The default file size is 50 MB and is configurable through the **maximumFileSize** property and **com.snc.documentviewer.size\_limit\_mb**.. To use Document Viewer, enable it at instance level.You can view the following file types:
 
 -   MS Word \(.doc\) and \(.docx\)
--   MS PowerPoint \(.ppt\) and \(pptx\)
+-   MS PowerPoint \(.ppt\) and \(.pptx\)
 -   MS Excel \(.xls\) and \(.xlsx\)
 -   PDF
+-   TXT
 -   PNG
 -   JPEG
 -   MP4
 
 **Note:** The JPEG file supports image rotation and zoom actions.
 
-Other document types, for example, .zip or .exe files, are automatically downloaded without requiring Document Viewer. Document viewer converts word documents and spreadsheets to pdf first in order to view them. This might take some time to render the file the first time.
+1.  Navigating to **System Properties** and search for **com.snc.documentviewer.default**.
+2.  Set the value to `classic`.
+
+Other document types, for example, .zip or .exe files, are automatically downloaded without requiring Document Viewer. Document Viewer converts Word documents and spreadsheets to PDF first to view them. This might take some time to render the file the first time.
 
 \[Omitted image "DocViewerPDFView.png"\] Alt text: Viewing a PDF file in Document Viewer
 
 **Note:**
 
-You can only download PDF attachments with in the document.
+You can download any document, but you can view only supported file types.
 
-The following table describes the icons used in Document Viewer.
+## Document Viewer features
+
+The Smart Documents Agent \(Now Assist in Document Management, plugin com.sn.document.genai\) provides four features, and it works only inside the Document Viewer. The following features are available in Document Viewer across Workspace, Classic UI, and Service Portals:
+
+-   Document summary in text and voice- a concise summary of the attached document.
+-   Voice and text-based Q&amp;A- answers to specific questions about the document. A summary request with a specific format or length is handled as Q&amp;A.
+-   Document FAQ- frequently asked questions generated from the content.
+-   Document Redaction- sensitive content detected by AI, or a keyword or category that you name.
+
+Limits and prerequisites:
+
+-   The agent only answers questions about the loaded document.
+-   Which features you see depends on the features allowed for your role.
+-   Users without redaction access are told they don't have permission to redact.
+-   Ask Otto \(summary, FAQ, and Q&amp;A\) supports files up to 10 MB, and PDF, Word, Excel, PowerPoint, JPEG, and PNG formats.
 
 |Icon|Description|
 |----|-----------|

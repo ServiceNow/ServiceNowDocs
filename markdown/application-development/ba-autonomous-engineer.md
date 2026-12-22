@@ -10,6 +10,9 @@ reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, Autonomous Engineer, Build Agent, implementation plan, work items, parallel execution, agile user stories, ATF tests, update set, ServiceNow Studio, plan dashboard, autonomous engineering, application development, agent packs]
 audience: programmer
 breadcrumb: [Explore, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+category: AI-assisted application development
 ---
 
 # Autonomous Engineer in Build Agent

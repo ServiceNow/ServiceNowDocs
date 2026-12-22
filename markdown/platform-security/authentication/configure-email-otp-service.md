@@ -34,7 +34,7 @@ Install Now Assist for Platform `sn_genai_platform` for activating AI voice agen
     |Field|Description|
     |-----|-----------|
     |Service Profile Table|Select the table associated with the AI voice agent service profile. For example, `sys_now_assist_d...` \(Now Assist Deployment\).|
-    |Service Profile|Select the specific AI voice agent service profile to associate with the Email OTP configuration. For example, `Voice Deployment: Example`.|
+    |Service Profile|Select the specific AI voice agent service profile to associate with the Email OTP configuration. For example, `Voice Deployment - Example`.|
     |Table|Select the table that contains the user records. Defaults to `User [sys_user]`.|
     |Active|Select to enable the Email OTP configuration. Enabled by default.|
     |Email Column|Select the column from the user table that contains the email address used to send the OTP. Defaults to `Email`.|

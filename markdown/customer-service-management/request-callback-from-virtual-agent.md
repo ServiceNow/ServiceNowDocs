@@ -8,6 +8,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Callback requests from customers, Use omnichannel callback, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Working with callback requests using Virtual Agent
@@ -44,15 +52,15 @@ You can request an immediate callback only for a voice channel. Use the **Schedu
 
 6.  Select whether to receive an immediate voice callback from an agent or schedule a voice or video callback for later.
 
-<table id="choicetable_x1h_2hr_2wb"><thead><tr><th align="left" id="d94187e185">
+<table id="choicetable_x1h_2hr_2wb"><thead><tr><th align="left" id="d96363e189">
 
 Type of callback
 
-</th><th align="left" id="d94187e188">
+</th><th align="left" id="d96363e192">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d94187e194">
+</th></tr></thead><tbody><tr><td id="d96363e198">
 
 **Immediate voice callback**
 
@@ -60,7 +68,7 @@ Action
 
 Select **Right now**.
 
-</td></tr><tr><td id="d94187e206">
+</td></tr><tr><td id="d96363e210">
 
 **Scheduled voice or video callback**
 

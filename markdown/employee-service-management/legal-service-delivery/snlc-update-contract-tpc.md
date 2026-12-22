@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Third-party contract review requests, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Modify a third-party review request
@@ -26,15 +28,15 @@ Role required: sn\_lg\_ops.legal\_user and sn\_cm\_core.contract\_user
 
 1.  Open the third-party contract review request.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d792413e85">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d810727e87">
 
 Method
 
-</th><th align="left" id="d792413e88">
+</th><th align="left" id="d810727e90">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d792413e94">
+</th></tr></thead><tbody><tr><td id="d810727e96">
 
 **Employee Center**
 
@@ -47,7 +49,7 @@ Action
 5.  On the Standard Ticket page, from the Actions menu, select **Edit Request**.
 
 
-</td></tr><tr><td id="d792413e142">
+</td></tr><tr><td id="d810727e144">
 
 **Using Legal Service Portal**
 

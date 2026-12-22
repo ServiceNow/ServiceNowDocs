@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 2
 keywords: [dex onboarding, application monitoring onboarding, start monitoring, add custom application, onboard for dex]
 breadcrumb: [Application monitoring setup, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard for DEX Application and Device Health
@@ -41,7 +43,7 @@ Role required: sn\_dex.admin
 
 4.  To add an application, perform the following steps.
 
-    1.  Select **+ New application**.
+    1.  Select **New**, then select **Installed app** or **Web app**.
     2.  On the form, fill in the fields and select **Save**.
 
         For more information about each field, see [Add web or installed application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/admin-new-app-form.md).

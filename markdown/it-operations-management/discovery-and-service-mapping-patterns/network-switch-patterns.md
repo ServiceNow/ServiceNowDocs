@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Network switch discovery using patterns
@@ -26,7 +28,7 @@ For information on probe-based network switch and router discovery, see [Network
 
 ## Cisco Nexus Virtual Routing and Forwarding \(VRF\) data model
 
-The pattern introduces the following CI class starting with Discovery and Service Mapping Patterns version 1.35.1.
+The pattern introduces the following CI class starting with Discovery and Service Mapping Patterns version 1.35.2.
 
 |CI class|Extends from|
 |--------|------------|
@@ -57,7 +59,11 @@ The pattern introduces the following CI class starting with Discovery and Servic
 
 <table id="table_zdl_34r_hkc"><thead><tr><th>
 
-System property
+Property
+
+</th><th>
+
+Property type
 
 </th><th>
 
@@ -66,6 +72,10 @@ Description
 </th></tr></thead><tbody><tr><td>
 
 glide.discovery.max\_concurrent\_invocations\_per\_schedule
+
+</td><td>
+
+System property
 
 </td><td>
 
@@ -81,6 +91,10 @@ glide.discovery.bgp\_router\_disable
 
 </td><td>
 
+System property
+
+</td><td>
+
 Disables running the SNMP – Routing pattern when discovering a router running the BGP protocol. If you must populate the Device Neighbors \[discovery\_device\_neighbors\] table during horizontal layer 2 discovery of the BGP-enabled devices, set the **glide.discovery.bgp\_router\_disable** property to **false**. Notice that enabling this property can cause performance issues including out-of-memory issues on the MID Server.
 
 -   **Type:** Boolean
@@ -92,7 +106,7 @@ Disables running the SNMP – Routing pattern when discovering a router running 
 
     Verify the following requirements:
 
-    -   Discovery and Service Mapping Patterns starting from version 1.35.1.
+    -   Discovery and Service Mapping Patterns starting from version 1.35.2.
     -   Read permissions for the following commands on the Cisco Nexus device:
         -   `sh vrf`
         -   `sh hsrp br`
@@ -164,7 +178,7 @@ Discovery populates the data in the CMDB when running the Network Switch pattern
 
 \* Populated for Cisco Nexus VRF discovery only.
 
-## CI relationships
+## CI relationships and references
 
 Discovery creates these relationships and references to support the network switch discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 

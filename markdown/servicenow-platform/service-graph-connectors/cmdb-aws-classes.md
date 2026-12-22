@@ -7,7 +7,7 @@ release: brazil
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-03"
 reading_time_minutes: 17
 breadcrumb: [AWS, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -91,6 +91,33 @@ The following attributes in the AWS Datacenter \[cmdb\_ci\_aws\_datacenter\] tab
 |------------|-----------------|-----------|
 |AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|Contains::Contained by|Availability Zone \[cmdb\_ci\_availablity\_zone\]|
 |AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|Hosted on::Hosts|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]|
+
+## AWS FSx Backup \[cmdb\_aws\_fsx\_backup\]
+
+The following attributes in the AWS FSx Backup \[cmdb\_aws\_fsx\_backup\] table are populated by collected data:
+
+|Attribute label|Attribute name|
+|---------------|--------------|
+|Object ID|object\_id|
+|Name|name|
+|Owner ID|owner\_id|
+|Type|type|
+|Configuration Item|configuration\_item|
+
+## AWS FSx File System \[cmdb\_aws\_fsx\_file\_system\]
+
+The following attributes in the AWS FSx File System \[cmdb\_aws\_fsx\_file\_system\] table are populated by collected data:
+
+|Attribute label|Attribute name|
+|---------------|--------------|
+|Object ID|object\_id|
+|DNS Name|dns\_name|
+|File System Id|file\_system\_id|
+|File System Type|file\_system\_type|
+|Lifecycle|lifecycle|
+|Name|name|
+|Owner Id|owner\_id|
+|Configuration Item|configuration\_item|
 
 ## AWS Organizational Unit \[cmdb\_ci\_aws\_org\_unit\]
 
@@ -350,6 +377,8 @@ The following attributes in the Cloud Resource \[cmdb\_ci\_cmp\_resource\] table
 |Parent class|Relationship type|Child class|
 |------------|-----------------|-----------|
 |Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Reference|Key Value \[cmdb\_key\_value\]|
+|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Reference|AWS FSx Backup \[cmdb\_aws\_fsx\_backup\]|
+|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Reference|AWS FSx File System \[cmdb\_aws\_fsx\_file\_system\]|
 
 ## Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]
 
@@ -541,7 +570,7 @@ The following attributes in the Key Value \[cmdb\_key\_value\] table are populat
 |Attribute label|Attribute name|
 |---------------|--------------|
 |Key|key|
-|Value|Value|
+|Value|value|
 
 ## Kubernetes Cluster \[cmdb\_ci\_kubernetes\_cluster\]
 

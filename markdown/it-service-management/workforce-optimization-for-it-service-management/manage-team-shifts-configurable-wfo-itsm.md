@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Scheduling your teams' work, Scheduling, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a shift plan
@@ -44,15 +46,15 @@ In the **Shifts** tab, you can view the work shifts and on-call shifts in separa
 
 5.  Create a shift.
 
-<table id="choicetable_ynn_t3g_v4b"><thead><tr><th align="left" id="d41286e198">
+<table id="choicetable_ynn_t3g_v4b"><thead><tr><th align="left" id="d40529e200">
 
 To
 
-</th><th align="left" id="d41286e201">
+</th><th align="left" id="d40529e203">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d41286e207">
+</th></tr></thead><tbody><tr><td id="d40529e209">
 
 **Create a work shift**
 
@@ -85,7 +87,7 @@ For example, you can set the earliest start time as 11:00, the latest end time a
         4.  Click **Save**.
 You can view the number of agents for each hour or day on the shift span window.
 
-</td></tr><tr><td id="d41286e325">
+</td></tr><tr><td id="d40529e327">
 
 **Create an on-call shift**
 

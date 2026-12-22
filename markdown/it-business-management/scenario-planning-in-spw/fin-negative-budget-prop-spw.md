@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [negative budget, budget configuration, planning items, financial planning]
 breadcrumb: [Enable financial budget allocation for planning items in Strategic Planning, Configure financials for planning items Strategic Planning, Configure, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable negative budgets for planning items in Strategic Planning

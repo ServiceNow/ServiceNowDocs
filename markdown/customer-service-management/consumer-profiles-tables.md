@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Creating multiple consumer profiles for a user, Configure consumers, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Tables used by consumer profiles
@@ -28,7 +30,7 @@ Column added
 
 </th></tr></thead><tbody><tr><td rowspan="5">
 
-Customer Service Base Entities \[com.snc.cs\_base\]
+CRM Base Entities \[com.snc.cs\_base\]
 
 </td><td>
 

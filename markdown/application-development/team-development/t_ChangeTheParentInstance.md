@@ -1,20 +1,20 @@
 ---
 title: Change the parent instance
-description: If it becomes necessary to modify the instance hierarchy, you can change the parent for a development instance.
+description: To modify the instance hierarchy, change the parent for a development instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/team-development/t\_ChangeTheParentInstance.html
 release: brazil
 product: Team Development
 classification: team-development
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-08"
 reading_time_minutes: 1
-breadcrumb: [Explore, Team Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Classic app development, Building applications]
 ---
 
 # Change the parent instance
 
-If it becomes necessary to modify the instance hierarchy, you can change the parent for a development instance.
+To modify the instance hierarchy, change the parent for a development instance.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: none.
 
 ## About this task
 
-Changing the parent initiates a complete comparison between the development instance and the new parent instance. To optimize comparison speed and reduce the number of collisions and local changes that need review afterwards, ensure that the new parent instance was cloned recently from an appropriate instance \(for example, the production instance\). Before you change the parent instance, ensure that the change does not conflict with your change management process or other development efforts.
+Changing the parent initiates a complete comparison between the development instance and the new parent instance. To optimize comparison speed and reduce the number of collisions and local changes that need review afterwards, verify that the new parent instance was cloned recently from an appropriate instance \(for example, the production instance\). Before you change the parent instance, verify that the change does not conflict with your change management process or other development efforts.
 
 To change the parent for a development instance:
 
@@ -30,17 +30,15 @@ To change the parent for a development instance:
 
 1.  On the development instance, navigate to **Team Development** &gt; **Team Dashboard**.
 
-2.  In the control panel, click **Change**.
+2.  In the control panel, select **Change**.
 
-3.  Select the remote instance you want to use as the parent and click **Select**.
+3.  Select the remote instance you need as the parent and click **Select**.
 
-    Alternatively, click the link to [define a new remote instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_DefineARemoteInstance.md). Then, repeat steps 1–3 and select the remote instance you defined.
+    Alternatively, select the link to [define a new remote instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_DefineARemoteInstance.md). Then, repeat steps 1–3 and select the remote instance you defined.
 
-    \[Omitted image "ParentInstance.png"\] Alt text: Parent instance
+    The system initiates a reconciliation, which compares the local instance to the parent. The reconciliation then generates the list of local changes and calculates the number of changes that are ready to pull from the parent.
 
-    The system initiates a reconcile, which compares the local instance to the parent, and then generates the list of local changes and calculates the number of changes that are ready to pull from the parent.
-
-4.  On the completion page, click **Team Dashboard**.
+4.  On the completion page, select **Team Dashboard**.
 
 5.  [Pull versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_PullAVersion.md) from the parent instance and [resolve any collisions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/team-development/t_ResolveACollision.md).
 

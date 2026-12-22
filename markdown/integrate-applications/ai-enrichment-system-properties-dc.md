@@ -9,6 +9,8 @@ last_updated: "2026-10-05"
 reading_time_minutes: 1
 keywords: [AI metadata enrichment, enrichment system properties, Data Catalog, data steward]
 breadcrumb: [Reference, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Data assets enrichment system properties

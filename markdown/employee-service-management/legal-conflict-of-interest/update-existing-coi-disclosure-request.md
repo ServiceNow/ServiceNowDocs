@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Legal Conflict of Interest, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Update an existing conflict of interest disclosure request
@@ -38,15 +40,15 @@ Role required: sn\_lg\_ops.legal\_user
 
 6.  Manage documents supporting your request.
 
-<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d376863e129">
+<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d383989e131">
 
 Option
 
-</th><th align="left" id="d376863e132">
+</th><th align="left" id="d383989e134">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d376863e138">
+</th></tr></thead><tbody><tr><td id="d383989e140">
 
 **If the Attachments tab is visible**
 
@@ -57,7 +59,7 @@ Steps
 -   To remove an attached file, select the delete icon \(\[Omitted image "delete-icon.png"\] Alt text: Delete icon.\).
 
 
-</td></tr><tr><td id="d376863e177">
+</td></tr><tr><td id="d383989e179">
 
 **If the Documents tab is visible**
 

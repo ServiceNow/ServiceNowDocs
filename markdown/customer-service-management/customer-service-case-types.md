@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer service case types
@@ -113,6 +115,8 @@ For more information, see [Configure customer service case types](https://raw.gi
 Customers can extend the Case table to handle different types of cases. Each extended case type can support multiple types of requests. For example, if a customer creates a case type for Credit Card Services, this case type can support requests such as applying for a new card and reporting a lost or stolen card.
 
 When creating cases, customer service agents select the case type that corresponds to the customer issue.
+
+**Note:** After a case is created, you can't change its case type. Make sure that the correct case type is selected when the case is created, whether an agent creates it, a customer submits it from the portal, or it's generated from an email.
 
 -   In CRM Workspace and CSM Agent Workspace, agents select a case type from the [case type selector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-case-type-select-modals.md).
 -   In the platform interface, agents select a case type from an interceptor.

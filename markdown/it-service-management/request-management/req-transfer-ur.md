@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Request Management integration with Universal Request, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Transfer a request to another department
@@ -20,17 +22,17 @@ Transfer a request to another department with or without resolution to fulfill t
 
 Role required: itil, routing agent, sn\_request\_write, or sn\_hr\_core\_case\_writer
 
-Configure the sn\_uni\_req.transfer\_type property in the Universal Request properties page to determine how to handle the request transfers. For more information, see [Universal Request properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/ur-properties.md).
+The **sn\_uni\_req.transfer\_type** property must be configured in the Universal Request properties page to determine how to handle the request transfers. For more information, see [Universal Request properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/ur-properties.md).
 
 The agent can transfer a request with one of the following reasons:
 
 -   **Transfer with resolution**
 
-    The request is resolved and transferred back to UR, a specific department, or a service. Agents can select this option when another departments help is required to fulfill the request.
+    The request is resolved and transferred back to Universal Request \(UR\), a specific department, or a service. Agents can select this option when another department's help is required to fulfill the request.
 
 -   **Transfer without resolution**
 
-    The request isn’t resolved or doesn’t belong to the specific department and transferred back to UR, a specific department, or a service.
+    The request isn’t resolved or doesn’t belong to the specific department and is transferred back to UR, a specific department, or a service.
 
 
 ## Procedure
@@ -39,7 +41,7 @@ The agent can transfer a request with one of the following reasons:
 
 2.  Select the request item that you want to transfer.
 
-3.  Click **Transfer**.
+3.  Select **Transfer**.
 
     **Note:** To transfer a request, either you must be part of the assignment group or the request must have been assigned to you.
 
@@ -83,10 +85,10 @@ Copy additional comments and attachments
 
 </td><td>
 
-Option to copy the comments and attachments of the request while transferring. The option is automatically selected.**Note:** Work notes are not copied while transfer.
+Option to copy the comments and attachments of the request while transferring. The option is automatically selected.**Note:** Work notes are not copied while transferring.
 
 </td></tr></tbody>
-</table>5.  Click **Transfer**.
+</table>5.  Select **Transfer**.
 
 
 ## Result

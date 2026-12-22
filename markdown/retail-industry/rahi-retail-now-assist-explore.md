@@ -8,6 +8,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Otto for Retail Service Management \(RSM\), Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Explore ServiceNow Otto for Retail Service Management
@@ -16,7 +19,7 @@ ServiceNow Otto for Retail Service Management is an intelligent assistant that h
 
 ServiceNow Otto brings generative AI agents to Retail Service Management \(RSM\). With these capabilities, headquarters \(HQ\) support agents can find answers to store inquiries in similar cases, knowledge articles, and documents, and update the case based on the response they choose.
 
-Within RSM, ServiceNow Otto provides the Store Inquiry AI agent.
+Within RSM, ServiceNow Otto provides only the Store Inquiry AI agent.
 
 The Store Inquiry AI agent runs in the ServiceNow Otto panel. For more information about the panel, see [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-panel-overview.md). To activate the panel, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-now-assist-panel.md).
 

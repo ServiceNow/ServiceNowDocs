@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Explore, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Getting started with process automation
@@ -55,7 +57,6 @@ To find out more about how you can use Workflow Studio and Playbooks to digitize
 
 -   [Flow Designer fundamentals course](https://nowlearning.service-now.com/lxp?id=overview&sys_id=af2b04171b6f80905c28997fbd4bcb05&type=course)
 -   [Exploring flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/exploring-flows.md)
--   [Building your first playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/getting-started-processes.md)
 
 **Parent Topic:**[Exploring Workflow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/exploring-workflow-studio.md)
 

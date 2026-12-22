@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [unattended bot process intervals rpa hub, bot process schedule rpa hub]
 breadcrumb: [Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Using the robot calendar for RPA Hub

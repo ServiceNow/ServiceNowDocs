@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure ServiceNow Otto for Enterprise Architecture \(EA\), Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure ServiceNow Otto for Enterprise Architecture \(EA\), Configure, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure AI Data Explorer and Query Generation skills
@@ -31,7 +33,7 @@ Configuring AI Data Explorer and Query Generation skills enables you to use a co
 
 1.  AI Data Explorer skills.
 
-    For information on how to activate AI Data Explorer skills, see [Activate AI Data Explorer skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/activate-aide-explorer.md).
+    For information on how to activate AI Data Explorer skills, see .
 
     **Note:**
 
@@ -43,7 +45,7 @@ Configuring AI Data Explorer and Query Generation skills enables you to use a co
     -   **Data visualization generation**
 2.  Activate Query Generation skills.
 
-    For information on how to Activate Query Generation skills, see [Query Generation skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/enable-query-generation.md).
+    For information on how to Activate Query Generation skills, see q.
 
     **Note:** Activate the following skills for Enterprise Architecture Workspace dashboard insights:
 
@@ -51,10 +53,8 @@ Configuring AI Data Explorer and Query Generation skills enables you to use a co
     -   **Analytics hidden insights generation**
 3.  Configure AI Search.
 
-    For information on how to configure AI Search, see [Configuring AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/configuring-ais.md)
+    For information on how to configure AI Search, see 
 
-
-**Parent Topic:**[Configure ServiceNow Otto for Enterprise Architecture \(EA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/configure-now-assist-ea.md)
 
 **Related topics**  
 
@@ -62,4 +62,10 @@ Configuring AI Data Explorer and Query Generation skills enables you to use a co
 [Generate insights for Enterprise Architecture Workspace dashboard widgets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/generate-insights-ea-dashboard.md)
 
 [Explore the Enterprise Architecture Workspace dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-workspace-dashboard.md)
+
+[Exploring ServiceNow Otto for Enterprise Architecture \(EA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/exploring-now-assist-for-ea.md)
+
+[Configure ServiceNow Otto for Enterprise Architecture \(EA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/configure-now-assist-ea.md)
+
+[ServiceNow Otto for Enterprise Architecture \(EA\) access roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/sn-otto-access-roles.md)
 

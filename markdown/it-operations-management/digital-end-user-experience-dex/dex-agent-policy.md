@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [dex agent policy, manage agent policy, create agent policy, agent policy management, configuration item \(ci\), device criteria, agent client collector \(acc\), device monitoring policy]
 breadcrumb: [Collecting DEX metrics, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing DEX agent policy

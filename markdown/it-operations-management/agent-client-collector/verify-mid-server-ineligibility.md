@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-05"
 reading_time_minutes: 1
 breadcrumb: [Configure automatic MID selection based on ACC capabilities, Automatic MID Server selection, Configuring ACC with a MID Server, ACC deployment - servers, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Verify MID Server ineligibility

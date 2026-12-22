@@ -1,22 +1,22 @@
 ---
-title: Multiple conversations in Now Assist AI agents
-description: Multiple active conversations enable live agents to maintain separate conversations for different records. You can preserve the context of multiple conversations and enable multiple AI agents to interact at the same time through the Now Assist panel.
+title: Multiple conversations in AI agents
+description: Multiple active conversations enable live agents to maintain separate conversations for different records. You can preserve the context of multiple conversations and enable multiple AI agents to interact at the same time through the ServiceNow Otto panel.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/multiple-conversations-aia-new.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Configure AI Agent Studio, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
-# Multiple conversations in Now Assist AI agents
+# Multiple conversations in AI agents
 
-Multiple active conversations enable live agents to maintain separate conversations for different records. You can preserve the context of multiple conversations and enable multiple AI agents to interact at the same time through the Now Assist panel.
+Multiple active conversations enable live agents to maintain separate conversations for different records. You can preserve the context of multiple conversations and enable multiple AI agents to interact at the same time through the ServiceNow Otto panel.
 
 ## Multiple conversations between live agents and AI agents overview
 
-Once configured, live agents can interact with multiple AI agent conversations through the Now Assist panel.
+Once configured, live agents can interact with multiple AI agent conversations through the ServiceNow Otto panel.
 
 **Note:** By default, the ServiceNow Otto panel currently supports only a single conversation and it is required for you to enable the multiple conversation support if you intend to use it
 

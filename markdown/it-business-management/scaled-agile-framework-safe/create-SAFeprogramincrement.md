@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [SAFe entities, Essential SAFe, Scaled Agile Framework \(SAFe\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define a program increment in SAFe
@@ -24,15 +26,15 @@ Role required: safe\_admin
 
 1.  Navigate to the program increment form using either of the following options.
 
-<table id="choicetable_djp_xvn_mcb"><thead><tr><th align="left" id="d166424e58">
+<table id="choicetable_djp_xvn_mcb"><thead><tr><th align="left" id="d169832e60">
 
 Option
 
-</th><th align="left" id="d166424e61">
+</th><th align="left" id="d169832e63">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d166424e67">
+</th></tr></thead><tbody><tr><td id="d169832e69">
 
 **From the Program Increment Planning tab**
 
@@ -45,7 +47,7 @@ Steps
 5.  Click **Create Program Increment**.
 
 
-</td></tr><tr><td id="d166424e112">
+</td></tr><tr><td id="d169832e114">
 
 **From the Program Increment related list**
 

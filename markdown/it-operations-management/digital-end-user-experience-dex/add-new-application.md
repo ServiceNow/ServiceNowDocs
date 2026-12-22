@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [add application, add application for monitoring, monitor application, new application, installed app, web app, application monitoring]
 breadcrumb: [Application monitoring setup, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add an application for monitoring

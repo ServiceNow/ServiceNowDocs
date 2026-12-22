@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Steps to configure an issue relationship, Configure an issue relationship, Issues in the Workspace, Manage issues, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Steps to configure an issue relationship, Configure an issue relationship, Issues in the Workspace, Issues, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Issue Relationship Configuration form

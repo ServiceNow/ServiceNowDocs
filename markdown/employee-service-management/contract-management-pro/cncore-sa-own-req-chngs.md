@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-05-19"
 reading_time_minutes: 1
 breadcrumb: [Submit a standalone own paper contract request, Standalone contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Review a contract document
@@ -38,15 +40,15 @@ Role required: sn\_cm\_core.contract\_user
 
 5.  Access the contract document.
 
-<table id="choicetable_vxh_nwf_t1c"><thead><tr><th align="left" id="d572492e113">
+<table id="choicetable_vxh_nwf_t1c"><thead><tr><th align="left" id="d584041e115">
 
 Location
 
-</th><th align="left" id="d572492e116">
+</th><th align="left" id="d584041e118">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d572492e122">
+</th></tr></thead><tbody><tr><td id="d584041e124">
 
 **From internal storage**
 
@@ -56,7 +58,7 @@ Action
 2.  Download the document by selecting the document in Contract Documents tab or selecting Download document in the Preview tab.
 
 
-</td></tr><tr><td id="d572492e140">
+</td></tr><tr><td id="d584041e142">
 
 **From external storage**
 
@@ -67,15 +69,15 @@ Select the link in the **URL** column. The document opens from the external stor
 </td></tr></tbody>
 </table>6.  Review the contract document.
 
-<table id="choicetable_h24_1ps_2bc"><thead><tr><th align="left" id="d572492e164">
+<table id="choicetable_h24_1ps_2bc"><thead><tr><th align="left" id="d584041e166">
 
 Review result
 
-</th><th align="left" id="d572492e167">
+</th><th align="left" id="d584041e169">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d572492e173">
+</th></tr></thead><tbody><tr><td id="d584041e175">
 
 **No change is required**
 
@@ -83,7 +85,7 @@ Action
 
 Select **Send for signature** to send the document for signature. For more information, see [Manage signature in own-paper requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-sa-own-send-sign.md).
 
-</td></tr><tr><td id="d572492e194">
+</td></tr><tr><td id="d584041e196">
 
 **Changes are required**
 

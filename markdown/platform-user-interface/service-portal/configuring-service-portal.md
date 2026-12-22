@@ -7,7 +7,7 @@ release: brazil
 product: Service Portal
 classification: service-portal
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-18"
 reading_time_minutes: 5
 breadcrumb: [Service Portal, Configure UIs and portals, Configure user experiences]
 ---
@@ -40,16 +40,12 @@ The following list is a high-level overview of the workflow to get started confi
 
 5.  [Configure search in a portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/service-portal/search-service-portal.md)
 
-    Search data displays within a widget on the search page. To make data searchable from a portal, create a search source that fetches data from a single table within your instance, from multiple tables, or from an external site. Enable AI Search to take advantage of intelligent query features and quickly find the answers they need.
+    Search data displays within a widget on the search page. To make data searchable from a portal, create a search source that fetches data. Choose from a single table within your instance, from multiple tables, or from an external site. Enable AI Search to take advantage of intelligent query features and quickly find the answers they need.
 
 6.  [Manage access to a portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/service-portal/portal-security.md)
 
     Manage who can access your portal by making pages public, configuring user logins and single sign-on, limiting page access by role, or enabling multi-factor authentication. You can also use advanced user criteria for access to pages, widgets, and more.
 
-
-## Common portal configurations
-
-Refer to this video for examples of common configurations for portals.
 
 -   **[Upgrading Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/service-portal/upgrading-service-portal.md)**  
 After upgrading a ServiceNow instance from a previous release, you might need to perform additional tasks to take advantage of new or updated functionality in Service Portal.

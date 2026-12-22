@@ -11,6 +11,8 @@ last_updated: "2026-10-06"
 reading_time_minutes: 2
 keywords: [Active lifecyle phase, Refresh lifecyle phase, Hardware model, Consumable model]
 breadcrumb: [Asset lifecycle and disposal, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Calculate the active lifecycle phase for a model

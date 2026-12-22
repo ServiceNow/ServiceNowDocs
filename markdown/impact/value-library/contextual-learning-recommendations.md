@@ -7,9 +7,9 @@ release: brazil
 product: Value Library
 classification: value-library
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
-breadcrumb: [Value Management, Using Impact, Impact]
+breadcrumb: [Value management, Using Impact, Impact]
 ---
 
 # Outcomes based contextual learning recommendations
@@ -20,9 +20,13 @@ Outcomes based contextual recommendations analyze the performance of an outcome,
 
 These recommendations are personalized, based on the performance of the outcome and its associated capabilities. For each capability, a single learning recommendation is generated, with multiple relevant courses included in the same record when applicable.
 
-Contextual learning recommendations are added for your organizational outcomes insights. These recommendations appear within the Outcomes Insights section, accessible through **All** &gt; **Impact Value Management** &gt; **Outcomes Insights**, and are presented when you select a desired outcome.
+Contextual learning recommendations are available in the following locations:
 
-The **Outcome Recommendations** panel appears on the **Outcome Detail** page. The selected contextual outcome recommendation summary consists of the following:
+-   Outcomes Insights, in the **Outcome Recommendations** panel on the **Outcome Detail** page for the selected outcome.
+-   Product Value, on the **Recommendations** tab of the side panel for the selected outcome.
+-   Objectives and Outcomes, on the **Recommendations** tab of the side panel on the outcome details page.
+
+In each location, the recommendation summary for the selected outcome consists of the following:
 
 -   A brief overview of the capability, its adoption status, and why the intended audience should take the learning course.
 -   Tailored ServiceNow University training recommendations derived from the capabilities associated with the selected outcome. Select a course to launch it in an external browser.

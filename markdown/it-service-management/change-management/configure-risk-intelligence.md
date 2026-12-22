@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-15"
 reading_time_minutes: 3
 breadcrumb: [Predictive Intelligence for Change Management, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure Risk Intelligence

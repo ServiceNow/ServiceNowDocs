@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [dex requirements, supported operating systems, minimum version, browser extension requirements, supported browsers, supported acc versions, agent client collector framework, cpu consumption, cpu protection threshold, windows 11, macos, compatibility]
 breadcrumb: [Before you begin, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DEX system requirements

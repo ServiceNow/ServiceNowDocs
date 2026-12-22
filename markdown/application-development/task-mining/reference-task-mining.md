@@ -18,6 +18,8 @@ Reference topics provide additional information about the terms, forms, and conc
 
 -   **[Components installed with Task Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/task-mining/installed-with-task-mining.md)**  
 Several types of components are installed with the Task Mining application, including tables, user roles, and scheduled jobs.
+-   **[Task Mining agent network requirements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/task-mining/task-mining-agent-network-requirements.md)**  
+Configure your network so the Task Mining agent can reach your instance and the Task Mining gateway. Set up these connections before you install the agent, or the agent can't connect.
 -   **[Task Mining key terms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/task-mining/task-mining-key-terms.md)**  
 Key terms used in Task Mining.
 -   **[Data collected by Task Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/task-mining/data-management.md)**  

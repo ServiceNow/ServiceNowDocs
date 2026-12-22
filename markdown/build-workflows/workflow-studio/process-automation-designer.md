@@ -8,8 +8,10 @@ product: Workflow Studio
 classification: workflow-studio
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 7
 breadcrumb: [Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Exploring Playbook
@@ -43,30 +45,30 @@ The automated business processes that you design guide your end users and help t
 
 Playbooks has these components:
 
--   **Playbooks**
+-   **[Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/creating-playbooks.md)**
 
     A playbook is a ServiceNow AI Platform® representation of a cross-enterprise business process for your organization. A playbook owner is responsible for creating and maintaining a playbook.
 
--   **Triggers**
-
-    A trigger specifies when to start running your playbook.
-
--   **Stages**
+-   **[Stages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/adding-stages.md)**
 
     A stage is a grouped sequence of activities in a playbook. A playbook owner creates a stage to specify a logical grouping of activities. A stage in your overall business process.
 
--   **Activities**
+-   **[Activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)**
 
     An activity defines the [Workflow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/workflow-studio.md) content that powers the playbook's automation. An activity can also specify the user-facing experience that the playbook produces when it runs.
 
+-   **[Triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-triggers.md)**
 
-For more information about how to use and navigate the Playbooks user interface, see [Playbook builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/exploring-process-automation-designer.md).
+    A trigger specifies when to start running your playbook.
+
+
+For more information about how to use and navigate the Playbooks user interface, see [Playbook designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/exploring-process-automation-designer.md).
 
 ## Playbook Experience
 
 Guide agents and fulfillers through complicated playbooks from start to finish, improving customer experience and task resolution. Build your playbooks in Workflow Studio, and then design and embed your Playbook Experience in legacy workspace, UI Builder, ServiceNow Mobile Platform, Service Portal, and more.
 
-To learn about designing Playbook Experience, see [Designing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-experience-admins.md).
+To learn about designing Playbook Experience, see [Customizing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-experience-admins.md).
 
 ## Getting started
 
@@ -75,7 +77,7 @@ Before you get started with Playbooks, Familiarize yourself with any features th
 If you're a playbook owner who wants to learn the basics of digitizing your business process, check out the following resources:
 
 -   [Get started with ServiceNow® Process Automation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/getting-started-process-automation.md)
--   [Get started with Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/getting-started-processes.md)
+-   [Getting started with Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/getting-started-playbooks.md)
 -   [Design your first automated process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/design-automated-process.md)
 -   [View your process executions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-executions.md)
 
@@ -94,6 +96,8 @@ To learn about activating Playbook other applications, see [Activate Playbooks](
 |-----------|-----------------|
 |[App Engine Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/aes-overview.md)|Build playbooks from App Engine Studio.|
 |[Creator Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/creator-studio-landing.md)|Create basic request and fulfillment apps without code.|
+|[Playbooks in Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/playbooks-in-pw.md)|Create playbooks in Project Workspace.|
+|[Playbooks in Next Experience for Demand Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/playbooks-in-demand-workspace.md)|Create playbooks in Next Experience for Demand Management.|
 |[Configure Playbooks for Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-playbooks-configuring.md)|Create playbooks for Customer Service Management.|
 |[Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/fsm-application-landing-page.md)|Create playbooks for Field Service Management.|
 |[HR Service Delivery Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/playbook-hr.md)|Create playbooks for HR services.|
@@ -108,12 +112,18 @@ To learn about activating Playbook other applications, see [Activate Playbooks](
 |[Working with SPO playbooks in the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/work-playbooks-spo.md)|Create playbooks for Procurement Service Management.|
 |[Complete publishing checklist and request policy approval](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/complete-publishing-checklist-redlining.md)|Create playbooks for Governance, Risk, and Compliance processes.|
 
--   **[Playbook builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/exploring-process-automation-designer.md)**  
+-   **[AI capabilities in Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/now-assist-features-playbooks.md)**  
+Explore the AI-powered capabilities in Playbook, from generating and recommending playbooks to enabling autonomous, agentic execution.
+-   **[Getting started with Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/getting-started-playbooks.md)**  
+Learn the parts that make up a playbook, then build a working one from end to end before you create playbooks for your own processes.
+-   **[Understanding the playbook components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-building-blocks.md)**  
+Understand the building blocks of a playbook and how to configure them when you create a playbook.
+-   **[Create a sample playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/design-automated-process.md)**  
+Create a sample playbook to standardize and automate how Service Desk agents handle chat interactions with VIP users.
+-   **[Playbook designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/exploring-process-automation-designer.md)**  
 Playbooks is a component in Workflow Studio. Workflow Studio gives you a streamlined way to author, configure, and monitor playbooks, flows, subflows, actions, and decision tables in one place.
 -   **[Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-architecture-overview.md)**  
 Understand how Playbook work in the ServiceNow AI Platform® to automate cross-functional processes and consolidate them into task-oriented views for your end users.
--   **[AI capabilities in Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/now-assist-features-playbooks.md)**  
-Explore the AI-powered capabilities in Playbook, from generating and recommending playbooks to enabling autonomous, agentic execution.
 -   **[Domain separation in Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-domain-separation.md)**  
 Data separation is supported for Playbooks. The domain value of the triggering input record determines the domain context. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
 

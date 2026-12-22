@@ -17,7 +17,7 @@ breadcrumb: [AI Skill Kit, Generative AI skills, Enable AI Experiences]
 Look up the roles, general guidelines, and log tables that support custom skill development in AI Skill Kit.
 
 -   **[AI Skill Kit roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skill-kit/na-skill-kit-roles.md)**  
-Certain roles are required to use AI Skill Kit functionality.
+Assign the required roles to use AI Skill Kit functionality.
 -   **[Field of use for AI Skill Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skill-kit/nask-field-of-use.md)**  
 AI Skill Kit is included in various ServiceNow Otto packages that cover your ability to build Otto skills.
 -   **[Web search custom skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skill-kit/web-search-custom-skill.md)**  

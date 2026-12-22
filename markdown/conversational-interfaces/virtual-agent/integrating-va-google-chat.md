@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Virtual Agent, Self-configured, Google Chat, Channels, Integrations, Conversational Interfaces]
 breadcrumb: [Configuring your Conversational Integration with Google Chat, Google Chat, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Integrating Virtual Agent with Google Chat
@@ -35,15 +38,15 @@ Role required: admin
 
     **Note:** If you're using the self-configured bot, do not check the **Join spaces and group conversations** box in the Enabled APIs &amp; services tab. Conversational Integration with Google Chat only supports 1-on-1 conversations.
 
-<table id="choicetable_dwk_ccn_b1c"><thead><tr><th align="left" id="d150019e167">
+<table id="choicetable_dwk_ccn_b1c"><thead><tr><th align="left" id="d152893e169">
 
 Integration type
 
-</th><th align="left" id="d150019e170">
+</th><th align="left" id="d152893e172">
 
 Method
 
-</th></tr></thead><tbody><tr><td id="d150019e176">
+</th></tr></thead><tbody><tr><td id="d152893e178">
 
 **Now Virtual Agent**
 
@@ -51,7 +54,7 @@ Method
 
 Log in to your Google Chat account when prompted. The production bot is automatically configured for your account.
 
-</td></tr><tr><td id="d150019e185">
+</td></tr><tr><td id="d152893e187">
 
 **Self-configured bot**
 

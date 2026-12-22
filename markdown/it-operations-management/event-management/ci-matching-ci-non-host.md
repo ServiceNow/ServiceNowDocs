@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-05"
 reading_time_minutes: 2
 breadcrumb: [Overriding default binding, Binding alerts to CIs, Event rules, Processing Events, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Bind non-host CIs using CI field matching

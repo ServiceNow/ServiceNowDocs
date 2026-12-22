@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage and monitor alerts, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Alert similarity
@@ -18,7 +20,7 @@ Finding alerts that are similar to the alert that you are currently investigatin
 
 ## Finding similar alerts
 
-Alert similarity applies natural language processing \(NLP\) based on ServiceNow AI Platform machine learning \(ML\) as implemented in Predictive Intelligence.
+Alert similarity applies natural language processing \(NLP\) based on ServiceNow AI Platform machine learning \(ML\) as implemented in [Predictive Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/predictive-intelligence.md).
 
 ML logic filters out irrelevant information and provides further information to help you understand the cause of alerts. You can view solutions used to resolve similar alerts and the probable root cause.
 

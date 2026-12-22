@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Restart the Populate TPM Discovered Technologies and Lifecycles job
@@ -28,7 +30,7 @@ Whether your instance displays TPM or TLM also depends on your application versi
 
 The restart feature enables you to resume the **Populate TPM Discovered Technologies and Lifecycles** job from where it stopped. This ensures that the data population process is completed without having to start the job from the beginning.
 
-The **Restart** button is set to active on the Populate TPM Discovered Technology Run Log page after one hour with no update to the run log. You can determine whether the job faced any interruption or whether it failed by analyzing the **Records Processed** field value. If the count of TLM discovered technologies in the system stops increasing while the job is running, the job may have stalled or failed.
+The **Restart** button is set to active on the Populate TPM Discovered Technology Run Log page after one hour with no update to the run log. You can determine whether the job faced any interruption or whether it failed by analyzing the **Records processed** field value. If the count of TLM discovered technologies in the system stops increasing while the job is running, the job may have stalled or failed.
 
 ## Procedure
 

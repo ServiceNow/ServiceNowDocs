@@ -11,6 +11,8 @@ last_updated: "2026-10-21"
 reading_time_minutes: 1
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, metrics, statistic, kpi, dashboard, log]
 breadcrumb: [Exploring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Obtaining Zero Copy Connector for ERP metrics and statistics

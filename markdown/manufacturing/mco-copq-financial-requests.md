@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Remediation action plans, MCO workspace, Use, Manufacturing Commercial Operations]
+breadcrumb: [Correction plans, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a CoPQ financial request
@@ -34,7 +36,7 @@ Role required: admin
 -   **[Create a CoPQ planned line charge](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-copq-planned-line-charge.md)**  
 Create a CoPQ planned line charge for CoPQ financial request.
 
-**Parent Topic:**[Remediation action plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plans.md)
+**Parent Topic:**[Correction plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/mco-remediation-action-plans.md)
 
 **Related topics**  
 

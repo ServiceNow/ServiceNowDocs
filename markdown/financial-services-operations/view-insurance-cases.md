@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [view insurance cases, insurance customer 360 claims tab, insurance customer 360 servicing tab, insurance customer 360 filter cases, insurance customer 360 sort cases, insurance customer 360 open case record, insurance customer 360 case number, insurance customer 360 account activity, customer 360 page]
-breadcrumb: [Using Agentic Contact Center for Insurance, Agentic Contact Center for Insurance, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Using Agentic Contact Center for Insurance, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View insurance cases in Agentic Contact Center for Insurance

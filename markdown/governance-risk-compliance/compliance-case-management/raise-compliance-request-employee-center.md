@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Raise compliance request, Use, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Raise a compliance request from the Employee Center
@@ -24,15 +26,15 @@ Role required: sn\_grc\_emp\_user.grc\_employee or sn\_comp\_case.compliance\_ca
 
 1.  Navigate to **All** &gt; **Self-Service** &gt; **Employee Center**.
 
-2.  On the Employee Center landing page, select the **Risk &amp; Compliance** tab.
+2.  On the Employee Center landing page, select the **Risk and compliance** tab.
 
-3.  In the Browse Risk &amp; Compliance section, select **Report a Compliance Request**.
+3.  Select **Raise a Compliance Request**.
 
 4.  On the form, fill in the fields.
 
-    For a description of the field values on the Report a Compliance Request form, see [Raise a Compliance Request form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/compliance-request-form-employee-center.md).
+    For a description of the field values on the Raise a Compliance Request form, see [Raise a Compliance Request form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/compliance-request-form-employee-center.md).
 
-5.  On the Report a compliance request form, select **Add attachments** to attach supporting material or evidence.
+5.  On the Raise a Compliance Request form, select **Add attachments** to attach supporting material or evidence.
 
 6.  Select **Submit**.
 

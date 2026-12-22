@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing incidents and tasks using the My Work applet, ITSM Mobile Agent, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an incident from the app landing page
@@ -82,7 +84,7 @@ Level that identifies how quickly the service desk should address the task.**Not
 
 -   This field is auto-populated based on the values defined in **Urgency** and **Impact**.
 -   When updating **Urgency** and **Impact**, you must add the work notes. In such case, the value in this field is updated based on the modified **Urgency** and **Impact** values.
-For more information on configuring the auto-populated values, see [Configure auto-fill inputs on input form screens](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/config-autofil-inputs-nptfrmscrn.md).
+For more information on configuring the auto-populated values, see [Configure client scripts on input form screens](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/config-autofil-inputs-nptfrmscrn.md).
 
 </td></tr><tr><td>
 

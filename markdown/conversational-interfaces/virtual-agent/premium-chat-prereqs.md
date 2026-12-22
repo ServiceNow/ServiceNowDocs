@@ -7,17 +7,20 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
-last_updated: "2026-10-16"
-reading_time_minutes: 1
+last_updated: "2026-12-10"
+reading_time_minutes: 2
 keywords: [Virtual Agent, LLM]
 breadcrumb: [Premium chat, Using ServiceNow Otto for Virtual Agent, Use, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Prerequisites for premium chat
 
 Premium chat is available for instances that meet ServiceNow readiness requirements.
 
-ServiceNow automatically performs eligibility checks and displays the premium chat option when your instance qualifies. Premium chat isn't available for instances that use regional data routing.
+ServiceNow automatically performs eligibility checks and displays the premium chat option when your instance qualifies. By default, premium chat isn't available for instances that use regional data routing or that are National Security Cloud \(NSC\) instances. NSC administrators who must use premium chat can create their own **enable\_nsc\_premium\_chat** system property. For more information, see [ServiceNow Otto for Virtual Agent system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/nava-sys-props.md).
 
 If your instance doesn't meet the requirements for premium chat, you can continue using the standard or enhanced chat experience. For new customers, premium chat might be the only available chat experience depending on the assistant type and supported display experience. Existing customers can choose whether to opt in to premium chat when eligible.
 

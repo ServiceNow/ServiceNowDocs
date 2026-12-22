@@ -10,7 +10,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 keywords: [agile, scrum, sprint planning, CWM agile, stories, scrum tasks, backlog]
-breadcrumb: [Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Agile work management in CWM

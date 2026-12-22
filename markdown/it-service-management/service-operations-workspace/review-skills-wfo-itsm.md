@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Workforce Optimization for ITSM in the Service Operations Workspace, Optimizing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Review skills to add to your skill set
@@ -32,15 +34,15 @@ You receive a notification when your manager initiates or approves a skill revie
 
 3.  Send a request to review an updated skill proficiency or to review a new skill to be added to your skill set.
 
-<table id="choicetable_sz5_hnf_jtb"><thead><tr><th align="left" id="d447428e87">
+<table id="choicetable_sz5_hnf_jtb"><thead><tr><th align="left" id="d249939e89">
 
 To
 
-</th><th align="left" id="d447428e90">
+</th><th align="left" id="d249939e92">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d447428e96">
+</th></tr></thead><tbody><tr><td id="d249939e98">
 
 **Send a request to review an updated skill proficiency**
 
@@ -52,7 +54,7 @@ Do this
 4.  In the **New skill level** field, update the new skill level for a skill based on your proficiency.
 
 
-</td></tr><tr><td id="d447428e135">
+</td></tr><tr><td id="d249939e137">
 
 **Send a request to review a new skill to be added to your profile**
 

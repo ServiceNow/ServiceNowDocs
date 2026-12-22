@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create service requests, Care Team Operations for Facilities, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a facilities support request using Care Team Portal
@@ -84,7 +86,7 @@ Priority
 
 </td><td>
 
-The priority of the issue. Options are:-   1 - Critical
+How important the request is. Options are:-   1 - Critical
 -   2 - High
 -   3 - Moderate
 -   4. Low

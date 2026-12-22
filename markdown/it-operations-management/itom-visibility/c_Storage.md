@@ -7,9 +7,11 @@ release: brazil
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-12-03"
+reading_time_minutes: 6
 breadcrumb: [Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Storage discovery
@@ -30,7 +32,7 @@ For more information, see [Create or customize patterns](https://raw.githubuserc
 
 Discovery of storage via a host reconciles data and creates relationships between the host's file systems and associated local storage devices. The local storage devices represent the storage available to the host, whether it's directly attached or provided by Fibre Channel or iSCSI. This reconciliation assumes that the storage server has been discovered first.
 
-**Note:** Tape storage drivers are not discovered.
+**Note:** Tape storage drivers aren't discovered.
 
 Discovery collects and creates CIs in the CMDB for the following information:
 
@@ -44,22 +46,114 @@ Discovery collects and creates CIs in the CMDB for the following information:
 
 ## Probes, sensors, and patterns
 
--   KVM - Storage Pools: identifies storage attached to KVM virtual machines.
--   Linux - Storage: identifies storage attached to systems running the Linux operating system.
--   Solaris - Storage: identifies storage attached to systems running the Solaris operating system.
--   Windows - Storage 2008: identifies storage attached to systems running Windows 2008.
-    -   Windows - Storage 2008 - PS: identifies storage attached to systems running Windows 2008, using the PowerShell.
-    -   Windows - Storage 2008 - WMI: identifies storage attached to systems running Windows 2008, using WMI Runner.
--   Windows - Storage 2012: identifies storage attached to systems running Windows 2012 and later.
-    -   Windows - Storage 2012 - PS: identifies storage attached to Windows systems, using PowerShell.
-    -   Windows - Storage 2012 - WMI: identifies storage attached to Windows systems, using WMI Runner.
--   VMWare - vCenter ESX Hosts Storage: collects information about ESX servers and creates relationships from datastores to underlying disks.
--   Patterns for [NetApp storage discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/netapp-discovery.md):
+Discovery uses the following patterns and probes to discover storage.
 
-    -   NetApp 7-mode: finds NetApp servers via REST with two nodes.
-    -   NetApp cluster mode: finds NetApp servers via REST when more than two nodes are connected through a cluster interconnect switch.
-    **Note:** For information on Probe to Pattern migration see the knowledge article [KB0694477](https://support.servicenow.com/kb_view.do?sysparm_article=KB0694477).
+<table id="table_pp_storage"><thead><tr><th>
 
+Storage
+
+</th><th>
+
+Pattern
+
+</th><th>
+
+Probe
+
+</th></tr></thead><tbody><tr><td>
+
+Storage attached to KVM virtual machines.
+
+</td><td>
+
+None
+
+</td><td>
+
+KVM - Storage Pools
+
+</td></tr><tr><td>
+
+Storage attached to systems running the Linux operating system.
+
+</td><td>
+
+Linux - Storage
+
+</td><td>
+
+Linux - Storage
+
+</td></tr><tr><td>
+
+Storage attached to systems running the Solaris operating system.
+
+</td><td>
+
+Solaris - Storage
+
+</td><td>
+
+Solaris - Storage
+
+</td></tr><tr><td>
+
+Storage attached to systems running Windows.
+
+</td><td>
+
+Windows - Storage
+
+</td><td>
+
+-   Windows - Storage 2008, for Windows 2008:
+    -   Windows - Storage 2008 - PS, using PowerShell
+    -   Windows - Storage 2008 - WMI, using WMI Runner
+-   Windows - Storage 2012, for Windows starting with 2012:
+    -   Windows - Storage 2012 - PS, using PowerShell
+    -   Windows - Storage 2012 - WMI, using WMI Runner
+
+</td></tr><tr><td>
+
+Information about ESX servers, and relationships from datastores to underlying disks.
+
+</td><td>
+
+None
+
+</td><td>
+
+VMWare - vCenter ESX Hosts Storage
+
+</td></tr><tr><td>
+
+NetApp 7-Mode servers.
+
+</td><td>
+
+NetApp Storage 7-Mode
+
+</td><td>
+
+SMI-S probes and sensors
+
+</td></tr><tr><td>
+
+NetApp Cluster-Mode servers.
+
+</td><td>
+
+-   NetApp Storage Cluster-Mode
+-   NetApp Storage Cluster-Mode - HTTP
+
+</td><td>
+
+SMI-S probes and sensors
+
+</td></tr></tbody>
+</table>For more information about NetApp storage discovery, see [NetApp Server and Cluster](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/netapp-discovery.md).
+
+**Note:** For information on Probe to Pattern migration see the knowledge article [KB0694477](https://support.servicenow.com/kb_view.do?sysparm_article=KB0694477).
 
 ## Requirements
 
@@ -83,13 +177,41 @@ Discovery collects and creates CIs in the CMDB for the following information:
 
 ## Relationships
 
-Discovery creates the following relationships for storage CIs:
+Discovery creates the following relationships for storage CIs. The relationships depend on the operating system of the host. For information about how Discovery relates a server to its storage, see Server to storage mapping in Storage discovery examples.
 
-|Parent Component|Relationship|Child Component|
-|----------------|------------|---------------|
-|Storage Export \[cmdb\_ci\_storage\_export\]|Exports to::Imports from|Storage Device \[cmdb\_ci\_storage\_device\]|
-|Fibre Channel Disk \[cmdb\_ci\_fc\_disk\]|Provides::Provided by|File System \[cmdb\_ci\_file\_system\]|
-|iSCSI Disk \[cmdb\_ci\_iscsi\_disk\]|Provides::Provided by|File System \[cmdb\_ci\_file\_system\]|
+-   **Linux**
+
+    For a Fibre Channel disk or an iSCSI disk, the relationship applies when the file system is on a partition of that disk.
+
+    |Parent Component|Relationship|Child Component|
+    |----------------|------------|---------------|
+    |Disk \[cmdb\_ci\_disk\]|Provides::Provided by|File System \[cmdb\_ci\_file\_system\]|
+    |Disk Partition \[cmdb\_ci\_disk\_partition\]|Provides::Provided by|File System \[cmdb\_ci\_file\_system\]|
+    |Storage Device \[cmdb\_ci\_storage\_device\]|Provides::Provided by|File System \[cmdb\_ci\_file\_system\]|
+    |Fibre Channel Disk \[cmdb\_ci\_fc\_disk\]|Provides::Provided by|File System \[cmdb\_ci\_file\_system\]|
+    |iSCSI Disk \[cmdb\_ci\_iscsi\_disk\]|Provides::Provided by|File System \[cmdb\_ci\_file\_system\]|
+
+-   **Solaris**
+
+    A file system is related to the partition or the ZFS storage pool that provides it.
+
+    |Parent Component|Relationship|Child Component|
+    |----------------|------------|---------------|
+    |File System \[cmdb\_ci\_file\_system\]|Provided By::Provides|Disk Partition \[cmdb\_ci\_disk\_partition\]|
+    |File System \[cmdb\_ci\_file\_system\]|Provided By::Provides|Storage Pool \[cmdb\_ci\_storage\_pool\]|
+
+-   **Windows**
+
+    A file system is related to the disk and the partition that provide it.
+
+    |Parent Component|Relationship|Child Component|
+    |----------------|------------|---------------|
+    |File System \[cmdb\_ci\_file\_system\]|Provides::Provided by|Disk \[cmdb\_ci\_disk\]|
+    |File System \[cmdb\_ci\_file\_system\]|Provides::Provided by|Fibre Channel Disk \[cmdb\_ci\_fc\_disk\]|
+    |File System \[cmdb\_ci\_file\_system\]|Provides::Provided by|iSCSI Disk \[cmdb\_ci\_iscsi\_disk\]|
+    |File System \[cmdb\_ci\_file\_system\]|Provides::Provided by|Storage Device \[cmdb\_ci\_storage\_device\]|
+    |File System \[cmdb\_ci\_file\_system\]|Provided By::Provides|Disk Partition \[cmdb\_ci\_disk\_partition\]|
+
 
 -   **[Configure discovery of hosts with attached storage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/configure-discovery-of-hosts-with-attached-storage.md)**  
 Discovery can find information about UNIX, Linux, and Windows hosts with attached storage.

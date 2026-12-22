@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-05"
 reading_time_minutes: 1
 breadcrumb: [Content access filtering, Managing playbook permissions, Configure, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure content filtering rules

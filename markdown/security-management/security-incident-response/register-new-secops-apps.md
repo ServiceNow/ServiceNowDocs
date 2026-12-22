@@ -9,7 +9,11 @@ classification: security-incident-response
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Define new on-demand orchestrations, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+breadcrumb: [Define on-demand orchestrations, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Register new Security Operations applications for on-demand orchestration
@@ -18,7 +22,7 @@ In the base system, Security Operations applications are automatically registere
 
 ## Before you begin
 
-Role required: sn\_si.write
+Role required: sn\_si.admin
 
 ## Procedure
 

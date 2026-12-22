@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Now Assist, Now Assist panel, UI Builder, Now Assist, Now Assist panel, UI Builder]
 breadcrumb: [Working in UI Builder, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # How to use the Now Assist panel in UI Builder

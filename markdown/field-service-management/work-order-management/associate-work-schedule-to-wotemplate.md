@@ -8,8 +8,10 @@ product: Work Order Management
 classification: work-order-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Configure work plans, Planned Work Management, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Associate a work order template to a work schedule
@@ -19,6 +21,8 @@ Map a single or multiple work order templates to a planned work schedule. Add co
 ## Before you begin
 
 Role required: sn\_fsm\_planned\_wm.planned\_work\_admin and model\_manager
+
+Configure a work schedule. For more information, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-work-plan.md).
 
 ## About this task
 
@@ -85,4 +89,13 @@ Filter conditions to determine the work order template to be used to create work
 ## Result
 
 Work orders created by the scheduled jobs running on the associated work schedule contain the selected template.
+
+## What to do next
+
+[Create planned work records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/create-planned-work-records.md)
+
+**Related topics**  
+
+
+[Associate a task plan template to a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/map-schedule-to-task-template.md)
 

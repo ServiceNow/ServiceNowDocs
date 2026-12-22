@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace]
 breadcrumb: [Prioritize portfolio plan work, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Prioritize work
@@ -36,15 +38,15 @@ Review and prioritize the items in the Prioritization or Hierarchy tab views dur
 
 3.  From the Prioritization or Hierarchy tab, mark a planning item as In Review or Prioritized.
 
-<table id="choicetable_knp_gs5_dwb"><thead><tr><th align="left" id="d318027e128">
+<table id="choicetable_knp_gs5_dwb"><thead><tr><th align="left" id="d327205e130">
 
 Tab
 
-</th><th align="left" id="d318027e131">
+</th><th align="left" id="d327205e133">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d318027e137">
+</th></tr></thead><tbody><tr><td id="d327205e139">
 
 **Prioritization**
 
@@ -54,7 +56,7 @@ Update the **Planning state** field of the item.
 
  \[Omitted image "backlog-planning-state.png"\] Alt text: Planning state update in Prioritization page.
 
-</td></tr><tr><td id="d318027e159">
+</td></tr><tr><td id="d327205e161">
 
 **Hierarchy**
 

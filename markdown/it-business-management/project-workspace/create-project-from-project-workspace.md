@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a project from Project Workspace
@@ -24,16 +26,23 @@ Role required: it\_project\_manager
 
 1.  Navigate to **Workspaces** &gt; **Project Workspace**.
 
+    If Project Workspace opens on a project page, select **Projects** to return to the homepage.
+
 2.  On the homepage, select how you want to create the project.
 
-    -   To create a project without a template, select **New project**.
-    -   To create a project from an existing project template, select the drop-down next to **New project** and then select **New project from template**.
+    -   To create a project without a template, select the drop-down next to **Generate project** and then select **New project**.
+    -   To create a project from an existing project template, select the drop-down next to **Generate project** and then select **New project from template**.
+    -   To generate a project with AI, select **Generate project**.
 3.  On the form, fill in the fields.
 
     For field information, see [Project form in Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/project-form-pw.md).
 
 4.  Select **Confirm**.
 
+
+## Result
+
+The project is created and appears on the **My projects** tab of the homepage.
 
 ## What to do next
 
@@ -44,4 +53,9 @@ Role required: it\_project\_manager
 When you create a project from a demand, resource assignments keep their start dates, and the offset is recalculated in working days based on the project schedule.
 
 **Parent Topic:**[Managing projects with Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/use-projects-pw.md)
+
+**Related topics**  
+
+
+[Create an entity from a demand](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/strategic-planning/create-artifact-from-demand-from-dw.md)
 

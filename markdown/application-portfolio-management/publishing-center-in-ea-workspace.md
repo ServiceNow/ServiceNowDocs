@@ -7,14 +7,16 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring the publishing center in Enterprise Architecture Workspace
 
 The Publishing Center is a centralized capability in the Enterprise Architecture Workspace. It helps you configure, manage, and track publishing activities from a single location.
 
-## Publishing Center Overview
+## Publishing Center overview
 
 The Publishing Center provides a structured, repeatable way to publish curated EA content to broader audiences.
 
@@ -25,34 +27,35 @@ Use the Publishing Center for:
 -   Increase visibility and adoption- following enterprise standards by publishing them to consumable platforms.
 -   Track publishing activity and outcomes- through status and historical run logs.
 
-Understanding the terminology used in Publishing Center:
+Understanding the terminology related to Publishing Center:
 
--   Publishing Configuration– defines the information that is published to the knowledge base.
+-   Publishing Configuration– defines the information that is published to the knowledge portal.
+-   Knowledge portal– where multiple knowledge bases are hosted.
 -   Knowledge Base – from where the published catalogs are consumed.
 
 The Publishing Center displays a list of all available publishing configurations. Each row represents a catalog that can be published or republished.
 
 Publishing status and indicators- Each publishing configuration displays a status that reflects its current publishing state. Status values are visually indicated using color‑coded badges. Use the status indicators to quickly understand the publishing state of each catalog. The following are the status indicators:
 
--   Draft– The configuration is ready to publish or has unpublished changes after edits.
--   Publishing– A publish or republish operation is currently in progress.
--   Published– The catalog has been successfully published to the Knowledge Base.
--   Publishing failed– The publishing operation failed and requires attention.
+-   **Draft**– The configuration is ready to publish or has unpublished changes after edits.
+-   **Publishing**– A publish or republish operation is currently in progress.
+-   **Published**– The catalog has been successfully published to the knowledge portal.
+-   **Publishing failed**– The publishing operation failed and requires attention.
 
 \[Omitted image "pub-center-home.png"\] Alt text: Publishing center home page in the Setup section
 
 ## Required plugin
 
-To use this feature in the Enterprise Architecture Workspace, you must install the Knowledge Management Advanced Installer \[com.snc.knowledge\_advanced.installer\] plugin. For more information, see [Activate the Knowledge Management Advanced plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/activate-knowledge-advanced-plugin.md). Activating this plugin activates the features such as article versioning, article subscriptions, and article templates.
+To use this feature in the Enterprise Architecture Workspace, you must install the Knowledge Management Advanced Installer \[com.snc.knowledge\_advanced.installer\] plugin. For more information, see . Activating this plugin activates the features such as article versioning, article subscriptions, and article templates.
 
 **Note:** Starting with the Xanadu release, the Knowledge Management Advanced plugin is automatically activated for new customers. If you are upgrading from a previous version, you must activate the plugin manually.
 
 ## Roles and permissions required for publishing
 
-While many users consume the published content, the ability to publish or republish knowledge base content is controlled to ensure only authorized users can change what is shared organization‑wide. The following are the required roles:
+While many users consume the published content, the ability to publish or republish content to the knowledge portal is controlled to ensure only authorized users can change what is shared organization‑wide. The following are the required roles:
 
 -   Enterprise Architecture Admin \(sn\_apm.apm\_admin\)- to access the Publishing Center page in Enterprise Architecture Workspace
--   Knowledge Base Admin \(knowledge\_admin\)- to publish knowledge base articles
+-   Knowledge Admin \(knowledge\_admin\)- to publish knowledge articles to the knowledge portal
 -   Service Portal Admin \(sp\_admin\)- to associate the knowledge base with portals
 
 ## Configure publishing workflows
@@ -60,7 +63,7 @@ While many users consume the published content, the ability to publish or republ
 You can create and manage publishing configurations that define:
 
 -   What Enterprise Architecture content is included
--   How the content is structured using AND/OR operators
+-   How the content is structured using AND or OR operators
 -   Where the published output is delivered
 
 Each configuration represents a repeatable publishing setup whenever data changes.
@@ -84,8 +87,6 @@ You can view all the publishing activity, including:
 -   Status and results for each run
 
 Publishing history provides traceability and operational insight, making it easier to audit changes and understand when published content was last refreshed.
-
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/explore-eaw.md)
 
 **Related topics**  
 

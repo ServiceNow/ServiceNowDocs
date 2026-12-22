@@ -8,6 +8,9 @@ topic_type: concept
 last_updated: "2026-10-05"
 reading_time_minutes: 1
 breadcrumb: [Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Track and monitor store plans

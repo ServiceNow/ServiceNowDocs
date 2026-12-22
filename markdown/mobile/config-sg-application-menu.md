@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Navigation bar, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure the navigation bar and navigation tabs
@@ -52,15 +54,15 @@ The following is a short summary of each of the navigation tab types:
 
 6.  Select or create navigation tab types to add to your navigation bar.
 
-<table id="choicetable_opn_3z2_ccc"><thead><tr><th align="left" id="d78543e158">
+<table id="choicetable_opn_3z2_ccc"><thead><tr><th align="left" id="d79530e160">
 
 Method to add navigation tabs
 
-</th><th align="left" id="d78543e161">
+</th><th align="left" id="d79530e163">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d78543e167">
+</th></tr></thead><tbody><tr><td id="d79530e169">
 
 **Select existing navigation tabs**
 
@@ -72,7 +74,7 @@ Procedure
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d78543e200">
+</td></tr><tr><td id="d79530e202">
 
 **Create either a saved, notifications, or settings navigation tab type**
 
@@ -93,7 +95,7 @@ Procedure
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d78543e303">
+</td></tr><tr><td id="d79530e305">
 
 **Create either a launcher or screen navigation tab type**
 

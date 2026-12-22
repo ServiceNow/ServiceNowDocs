@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Service, Graph, Connectors, ITOM, Visibility, Patterns, Discovery, Service Mapping, AWS, Azure, GCP, Cloud]
 breadcrumb: [Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cloud discovery solutions comparison

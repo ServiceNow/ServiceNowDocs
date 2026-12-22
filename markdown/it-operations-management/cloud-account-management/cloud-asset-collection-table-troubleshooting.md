@@ -1,5 +1,5 @@
 ---
-title: Assets are missing from Cloud Asset Explorer
+title: Assets are missing from Cloud asset explorer
 description: Resolve missing or outdated assets in Cloud asset explorer by checking the Cloud Asset Collection Configs table, the CI relationships, and the asset refresh.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/cloud-account-management/cloud-asset-collection-table-troubleshooting.html
@@ -11,9 +11,11 @@ last_updated: "2026-11-17"
 reading_time_minutes: 2
 keywords: [missing assets, cloud asset explorer]
 breadcrumb: [Reference, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Assets are missing from Cloud Asset Explorer
+# Assets are missing from Cloud asset explorer
 
 Resolve missing or outdated assets in Cloud asset explorer by checking the Cloud Asset Collection Configs table, the CI relationships, and the asset refresh.
 
@@ -77,7 +79,22 @@ A deleted CI or a new CI relationship is waiting for the next run.
 
 ## Cause
 
-A CI is missing from the list even though its CI class is active and the CI has valid relationships.
+Every run is skipped because the previous run is still in progress.
+
+## Resolution
+
+## Procedure
+
+1.  Check the status of the run in the `sn_itom_cam_subscription_account_batch_job` table.
+
+2.  Check the `sys_event` table.
+
+3.  Wait for the run to finish.
+
+
+## Cause
+
+A CI is missing from the `sn_itom_cam_asset` table even though its CI class is active and the CI has valid relationships in the `cmdb_rel_ci` table.
 
 ## Resolution
 

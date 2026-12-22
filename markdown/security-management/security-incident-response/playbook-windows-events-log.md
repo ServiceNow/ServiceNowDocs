@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Flow-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Playbook for T1070 - Windows Events Logs Cleared
@@ -18,7 +22,7 @@ This playbook provides remediation steps to investigate incidents that track eve
 
 This alert can track the following types of events:
 
--   **Event 517**: The Primary username and Client username fields identifies the user who cleared the log. The Primary username corresponds to the system, and the Client username indicates the user who cleared the log.
+-   **Event 517**: The Primary username and Client username fields identify the user who cleared the log. The Primary username corresponds to the system, and the Client username indicates the user who cleared the log.
 -   **Event 1102**: The Account Name and Domain Name fields identifies the user who cleared the log. The Logon ID enables you to correlate backwards to the log on event and other events logged during the same logon session.
 
 -   **[Set up the T1070 - Windows Events Logs Cleared playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/playbook-setup-windows-events-logs.md)**  

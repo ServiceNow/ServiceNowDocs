@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [Zscaler, installation, configuration]
 breadcrumb: [Security Incident Response integration with Zscaler, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install and configure Security Incident Response integration with Zscaler
@@ -24,11 +29,17 @@ Role required: sn\_si.admin
 
 1.  Download the Security Incident Response integration with Zscaler product from the ServiceNow Store and install it.
 
-2.  Navigate to **Security Operations** &gt; **Integrations** &gt; **Integration Configurations**.
+2.  Navigate to **All** &gt; **Security Operations** &gt; **Integrations** &gt; **Integration Configurations**.
 
-3.  Search for the Security Incident Response integration with Zscaler tile and select **Configure** &gt; **Create new configuration**.
+3.  Search for the Security Incident Response integration with Zscaler tile.
 
-4.  On the form, fill in the fields.
+4.  On the tile, select **Configure**.
+
+5.  In the modal, select **Create new configuration**
+
+    To edit an existing Zscaler configuration, select **Edit existing configuration**.
+
+6.  On the form, fill in the fields.
 
 <table id="table_kyc_qbg_p4b"><thead><tr><th>
 
@@ -64,9 +75,7 @@ Flow priority. The value for this field indicates the order of the workflows whe
 
  The flow with the lowest number has the highest priority.
 
- To set the order of operation, enter a value. For example, 100, 200, 300, 400.
-
- The default is 100.
+To set the order of operation, enter a value. For example, 100, 200, 300, 400.The default is 100.
 
 </td></tr><tr><td>
 
@@ -134,12 +143,14 @@ API Key
 
 API key that you obtained from the Zscaler Internet Access administration portal.Required when **Authentication Type** is **Basic Auth**.
 
-**Note:** **The user must have sn\_si.admin role to setup the integration.**
-
 </td></tr></tbody>
 </table>    **Note:** Configurations that you created before OAuth 2.0 support was available using Basic Auth. To switch authentication methods, change the **Authentication Type**, fill in the fields for the new method, and select **Validate and Update**.
 
-5.  Select **Validate and Update**.
+    The following example shows the Zscaler configuration page.
+
+    \[Omitted image "zscaler-configuration.png"\] Alt text: Zscaler integration configuration page.
+
+7.  Select **Validate and Update**.
 
     The instance checks that the fields for the selected authentication type are filled in and then validates the connection. For OAuth 2.0, the instance requests an access token from `https://{vanity_domain}/oauth2/v1/token`.
 

@@ -11,6 +11,8 @@ last_updated: "2026-10-04"
 reading_time_minutes: 4
 keywords: [standalone contract request, record producer, own paper]
 breadcrumb: [Standalone contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit a standalone own paper contract request
@@ -25,7 +27,7 @@ Before submitting a contract request, verify that the following configurations a
 -   Published contract template
 -   Contract template rule
 
-For more information, see [Create a contract type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-create-contract-type.md), [Configure templates for a contract requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-document-templates.md), and [Configure contract template rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-config-template-rules.md).
+For more information, see [Create a contract type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-create-contract-type.md), [Contract templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-document-templates.md), and [Configure contract template rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-config-template-rules.md).
 
 Role required: sn\_cm\_core.contract\_user or sn\_cm\_core.contract\_fulfiller
 
@@ -37,15 +39,15 @@ Own paper contracts are created using your company's predefined templates. The r
 
 1.  Navigate to the contract request form.
 
-<table><thead><tr><th align="left" id="d562587e120">
+<table><thead><tr><th align="left" id="d574016e122">
 
 Entry point
 
-</th><th align="left" id="d562587e123">
+</th><th align="left" id="d574016e125">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d562587e129">
+</th></tr></thead><tbody><tr><td id="d574016e131">
 
 **Employee Center \(sn\_cm\_core.contract\_user\)**
 
@@ -56,7 +58,7 @@ Navigation
 3.  Select **Contract request**.
 
 
-</td></tr><tr><td id="d562587e168">
+</td></tr><tr><td id="d574016e170">
 
 **Contract Workspace \(sn\_cm\_core.contract\_fulfiller\)**
 
@@ -100,15 +102,15 @@ Navigation
 
     Adding documents is optional for own paper requests. Attached documents are classified as supporting documents.
 
-<table><thead><tr><th align="left" id="d562587e317">
+<table><thead><tr><th align="left" id="d574016e319">
 
 Method
 
-</th><th align="left" id="d562587e320">
+</th><th align="left" id="d574016e322">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d562587e326">
+</th></tr></thead><tbody><tr><td id="d574016e328">
 
 **Choose a file**
 
@@ -118,7 +120,7 @@ Actions
 2.  Select the files to attach and select **Open**.
 
 
-</td></tr><tr><td id="d562587e350">
+</td></tr><tr><td id="d574016e352">
 
 **Drag and drop**
 

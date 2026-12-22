@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Commercial Lines Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage commerical lines claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Process a commercial claim
@@ -28,15 +30,15 @@ Update and close the tasks of the claim case.
 
 2.  Open the claim case and task one of the following ways.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d118660e78">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d121915e80">
 
 Option
 
-</th><th align="left" id="d118660e81">
+</th><th align="left" id="d121915e83">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d118660e87">
+</th></tr></thead><tbody><tr><td id="d121915e89">
 
 **From the landing page**
 
@@ -44,7 +46,7 @@ Steps
 
 Select an active case from the My pending tasks or My open claims list.
 
-</td></tr><tr><td id="d118660e96">
+</td></tr><tr><td id="d121915e98">
 
 **From the case playbook**
 
@@ -61,7 +63,7 @@ Select an active case from the My pending tasks or My open claims list.
     -   **Fulfillment**
 
 
-</td></tr><tr><td id="d118660e159">
+</td></tr><tr><td id="d121915e161">
 
 **From a commercial auto claim case**
 
@@ -74,7 +76,7 @@ Select an active case from the My pending tasks or My open claims list.
 5.  In the case, select the **Tasks** tab and select the claim task.
 
 
-</td></tr><tr><td id="d118660e207">
+</td></tr><tr><td id="d121915e209">
 
 **From the Commercial auto claim tasks list**
 
@@ -101,15 +103,15 @@ Select an active case from the My pending tasks or My open claims list.
 
 5.  Close the task from the playbook activity or the task form.
 
-<table id="choicetable_snm_pcf_25b"><thead><tr><th align="left" id="d118660e291">
+<table id="choicetable_snm_pcf_25b"><thead><tr><th align="left" id="d121915e293">
 
 Claim task
 
-</th><th align="left" id="d118660e294">
+</th><th align="left" id="d121915e296">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d118660e300">
+</th></tr></thead><tbody><tr><td id="d121915e302">
 
 **To submit incident details**
 
@@ -117,7 +119,7 @@ Action
 
 In the case playbook, select **Mark complete**.
 
-</td></tr><tr><td id="d118660e312">
+</td></tr><tr><td id="d121915e314">
 
 **To validate a claim**
 
@@ -125,7 +127,7 @@ In the case playbook, select **Mark complete**.
 
 A claim validation task is created when a business rule determines a duplicate claim due to the same insurance policy and loss date.To validate a claim: In the task form, select **Approve** to validate the claim or **Reject** to deny and close the claim.
 
-</td></tr><tr><td id="d118660e330">
+</td></tr><tr><td id="d121915e332">
 
 **To add claim property, participant, or coverage information**
 
@@ -133,7 +135,7 @@ A claim validation task is created when a business rule determines a duplicate c
 
 In the case playbook, select **Save**.
 
-</td></tr><tr><td id="d118660e342">
+</td></tr><tr><td id="d121915e344">
 
 **To initiate a claim**
 
@@ -141,7 +143,7 @@ In the case playbook, select **Save**.
 
 In the case playbook, select **Submit**.
 
-</td></tr><tr><td id="d118660e355">
+</td></tr><tr><td id="d121915e357">
 
 **To close a claim**
 

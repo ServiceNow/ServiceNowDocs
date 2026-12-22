@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [MITRE ATLAS matrix, activate matrix, ATLAS import, manual deactivation overwritten]
 breadcrumb: [MITRE ATLAS framework, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View and activate a MITRE ATLAS matrix
@@ -23,6 +26,8 @@ Role required: sn\_ti.admin \(delete access\) or sn\_ti.read \(read access\) or 
 1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **MITRE ATLAS Repository** &gt; **Matrices**.
 
     The matrix is inactive by default.
+
+    **Note:** Importing the MITRE ATLAS collection can set MITRE objects back to active, which overwrites manual deactivations. You might need to redo your customizations after each import.
 
 2.  To activate the matrix, move to **Active**, double-click, and select **true**.
 

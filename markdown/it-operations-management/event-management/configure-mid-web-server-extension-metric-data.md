@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure the MID Web Server extension, MID Web Server, Event Management setup, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure key-based MID Web Server authentication
@@ -27,7 +29,9 @@ Role required: agent\_admin
 
 ## Procedure
 
-1.  Using a script program, create a token by constructing a string from the following HTTP/HTTPS request elements: HTTP verb, content type header, and request path. These elements are received from the client accessing the MID Web Server extension endpoints.
+1.  Using a script program, create a token by constructing a string from the following HTTP/HTTPS request elements: HTTP verb, content type header, and request path.
+
+    These elements are received from the client accessing the MID Web Server extension endpoints.
 
 2.  Create an HMAC \(Hash Message Authentication Code\) of the string by signing the generated string with the auto-generated secret key that is displayed in the **Secret Key**.
 

@@ -11,7 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [payment claims, debit approvals, financial services, payment operations, internal claims, external claims, refund management, claim agents, customer refunds, third-party banks, inquiry cases, service catalog, customer service portal, consumer service portal]
 audience: administrator
-breadcrumb: [Use, Payment Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage payment operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+category: Financial Services
 ---
 
 # Managing payment claims and debit approvals

@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Entity class rules, Explore entities, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Entity class rules, Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an entity class rule filter
@@ -18,7 +20,7 @@ You can create an entity class rule filter to assign classes at the filter level
 
 ## Before you begin
 
-Role required: sn\_grc.manager, sn\_risk\_workspace.IT\_risk\_manager, and sn\_risk\_workspace.operational\_risk\_manager
+Role required: sn\_grc.manager or sn\_grc.library\_manager
 
 ## Procedure
 

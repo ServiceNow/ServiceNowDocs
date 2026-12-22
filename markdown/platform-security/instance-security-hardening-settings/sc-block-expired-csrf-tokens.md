@@ -20,6 +20,8 @@ The **glide.security.csrf\_previous.allow** system property enables use of an ex
 
 Ensure that the property **glide.security.csrf\_previous.allow** is set to **false**.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>

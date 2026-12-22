@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
+keywords: [Query Generation, segments, properties, system properties]
 breadcrumb: [Reference, Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Query Generation properties
@@ -32,9 +35,11 @@ sn\_query\_gen.default\_source\_type
 
 </td><td>
 
-Fallback source type when the user request and conversation history do not determine whether to use table or indicator data. Accepted values: 'table' \(default\), 'indicator', or 'match\_found\_wins' \(indicator data if a match was found, otherwise table\). Does not apply in agentic mode.
+Fallback source type when the user request and conversation history do not determine whether to use table or indicator data. Accepted values: 'table' \(default\), 'indicator', or 'match\_found\_wins' \(indicator data if a match was found, otherwise table\).
 
--   Type: String
+ This property does not apply to AI Data Explorer when that application is in agentic mode. In agentic mode, the data source type is determined from the context of the query, using less explicit clues than in non-agentic mode.
+
+ -   Type: String
 -   Default value: table
 -   Location: System Property \[sys\_properties\] table
 

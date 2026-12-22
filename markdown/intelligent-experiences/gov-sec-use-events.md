@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-sec-use-events.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-13"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Monitor AI asset security events and recommendations
@@ -37,7 +39,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 5.  On any AI asset security event, select an option from the Actions menu.
 
-<table id="choicetable_kbs_cjn_1lc"><tbody><tr><td id="d360586e149">
+<table id="choicetable_kbs_cjn_1lc"><tbody><tr><td id="d385852e152">
 
 **__Create Asset Task__ \(shown as __Create SIR__ if the Security Incident Response plugin is installed\)**
 
@@ -45,7 +47,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 Create a task to remediate the security event.
 
-</td></tr><tr><td id="d360586e163">
+</td></tr><tr><td id="d385852e166">
 
 **__View asset details__**
 
@@ -53,7 +55,7 @@ Create a task to remediate the security event.
 
 View the asset record in inventory.
 
-</td></tr><tr><td id="d360586e173">
+</td></tr><tr><td id="d385852e176">
 
 **__View containment options__**
 
@@ -61,7 +63,7 @@ View the asset record in inventory.
 
 Review AI agent containment \(kill switch\), such as deactivating the agent.
 
-</td></tr><tr><td id="d360586e183">
+</td></tr><tr><td id="d385852e186">
 
 **__View source log__**
 
@@ -69,7 +71,7 @@ Review AI agent containment \(kill switch\), such as deactivating the agent.
 
 See the input, output, and reason the security event was captured. Sensitive data, such as credit card numbers, are masked. You can also view the source trace record for the event.
 
-</td></tr><tr><td id="d360586e196">
+</td></tr><tr><td id="d385852e199">
 
 **__View map__**
 

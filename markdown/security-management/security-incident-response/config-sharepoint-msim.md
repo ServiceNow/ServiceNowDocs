@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [sharepoint, integration, document-collaboration, incident-management]
 breadcrumb: [Integrate Major Security Incident Management with Microsoft SharePoint, Integrate, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure Microsoft SharePoint with Major Security Incident Management

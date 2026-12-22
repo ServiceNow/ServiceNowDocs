@@ -5,11 +5,14 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/create-derived-pricing-source.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 6
+last_updated: "2026-11-25"
+reading_time_minutes: 7
 keywords: [derived pricing, product offering source, product offering target, Derived Pricing Matrix]
 audience: administrator
 breadcrumb: [Configuring derived pricing, Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+category: Configuration
 ---
 
 # Create rules for derived product pricing
@@ -18,22 +21,22 @@ Define product pricing rules for deriving the price of a product dynamically bas
 
 ## Before you begin
 
-Activate the **Account** option for the **Scope** field in the Derived Pricing Matrix. To activate the option, see [Enable the Account scope option for derived pricing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/activate-account-option-derived-pricing.md).
+If you plan to use Account scope, activate the **Account** option for the **Scope** column in the Derived Pricing Matrix. See [Enable the Account scope option for derived pricing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/activate-account-option-derived-pricing.md).
 
 Role required: sn\_csm\_pricing.pricelist\_administrator or sn\_csm\_pricing.pricelist\_manager
 
 ## About this task
 
-Use the Derived Price Matrix to define the rules for deriving the pricing of a product offering relative to other product offerings or a price source based on a transactional header, such as items from quote headers.
+Use the Derived Pricing Matrix to define the rules for deriving the pricing of a product offering relative to other product offerings or a price source based on a transactional header, such as items from quote headers.
 
-The Derived Price Matrix defines pricing rules for both quotes and orders. When agents add products to a quote or order, the system automatically evaluates the rules in this matrix and generates, updates, or removes derived line items as needed. Agents cannot edit or copy system-generated lines. The system enforces these restrictions to preserve pricing integrity. When agents add products to a quote or order, the following occurs automatically:
+The Derived Pricing Matrix defines pricing rules for both quotes and orders. When agents add products to a quote or order, the system automatically evaluates the rules in this matrix and generates, updates, or removes derived line items as needed. When **Auto create VLP lines** is selected on a quote, agents can't edit, copy, or delete system-generated lines on that quote. When agents add products to a quote or order, the following occurs automatically:
 
 -   System-generated lines appear when pricing rules are evaluated and conditions are met.
 -   Existing derived lines update automatically when pricing conditions change, such as when source product prices or quantities are modified.
 -   Derived lines are removed automatically when they no longer meet the pricing rule conditions.
--   System-generated lines display a **System generated** indicator and can't be edited, deleted, or copied. This restriction preserves pricing integrity.
+-   System-generated lines have the **System generated** \[**system\_generated**\] field set to true. This restriction preserves pricing integrity.
 
-Agents can review the line item for the target product to see how the derived price was calculated by checking the scope values and price point used.
+Agents can see how a derived price was calculated by selecting the **Show adjustments** icon on the derived line. See [Configuring derived pricing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-related-product-pricing.md).
 
 **Note:** Only one rule set for a derived product is supported.
 
@@ -98,8 +101,28 @@ Agents can review the line item for the target product to see how the derived pr
 
             **Note:** Floor and ceiling prices are applied after the aggregate formula is evaluated. The final derived price is within the floor-to-ceiling range defined on the price list line.
 
-        -   Average: The average price between the source products \(sum of all the source product prices divided by the number of products\). If the Average is less than the floor price for the derived product, the Average is rounded up to meet the floor price.
+        -   Avg: The pricing engine applies **Percentage Price** to each source price, then averages the results. For example, sources priced at $1,000 and $3,000 with a Percentage Price of 10% give $100 and $300, so the derived price is $200. If the result is less than the floor price, the price is adjusted up to the floor price.
     6.  Review the **Validation Status** and **Validation Message** columns to verify that the results are valid.
+
+        -   **`Cannot have both header and line level variables.`**
+
+            A row uses a header variable and a source product condition. Use one or the other.
+
+        -   **`Either header variable or line variable is required.`**
+
+            The row has neither a header variable nor a source product condition.
+
+        -   **`Scope and Price Point are required.`**
+
+            A row with a source product condition needs values in **Scope** and **Price Point**.
+
+        -   **`Offer selected in product offering is already defined as target product offer in another rule. Rule chaining is not allowed.`**
+
+            A source product offering in this row is the target product offering of another row.
+
+        -   **`Target and Product Offering fields must use the "is" condition.`**
+
+            Change the condition operator to is.
 
     7.  Select **Save**.
 
@@ -112,5 +135,5 @@ Agents can review the line item for the target product to see how the derived pr
 
 ## Result
 
-When sales or order agents add a product with derived pricing, the derived pricing for the product is automatically applied based on the conditions and the values set in the Derived Pricing Matrix. Agents can review the line item for the target product and see how the derived price was calculated, for example, by checking the scope values, such as Unit list price, Unit net price, Cumulative net price, Recurring monthly price, or Recurring annual price.
+When sales or order agents add a product with derived pricing, the derived pricing for the product is automatically applied based on the conditions and the values set in the Derived Pricing Matrix. Agents can see how a derived price was calculated by selecting the **Show adjustments** icon on the derived line. See [Configuring derived pricing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-related-product-pricing.md).
 

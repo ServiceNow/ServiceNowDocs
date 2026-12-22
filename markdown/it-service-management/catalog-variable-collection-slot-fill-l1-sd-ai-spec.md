@@ -9,6 +9,8 @@ last_updated: "2026-09-25"
 reading_time_minutes: 6
 keywords: [variable, slot filling, catalog, collection, required]
 breadcrumb: [Explore, L1 IT Service Desk AI Specialist, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Catalog auto submission
@@ -44,7 +46,7 @@ The L1 IT Service Desk AI Specialist asks each question by posting it as a comme
 
 ## Catalog submission employee engagement
 
-When the L1 IT Service Desk AI Specialist matches an incident to a catalog item and needs more information to submit, it asks the requester for the missing details. By default, it writes these messages dynamically, based on the details it already has and the details it still needs, so each message fits the request instead of repeating fixed text.
+When the L1 IT Service Desk AI Specialist matches an incident to a catalog item and needs more information to submit, it asks the requester for the missing details. By default, it writes these messages dynamically, based on the details it already has and the details it still needs. Each message fits the request instead of repeating fixed text.
 
 By default, the L1 IT Service Desk AI Specialist:
 
@@ -105,4 +107,16 @@ With an AIUX portal, the L1 IT Service Desk AI Specialist doesn't create a draft
 After the requester submits the drafted request, the linked incident is automatically resolved with a resolution code that references the request number.
 
 \[Omitted image "l1-catalog\_slot-fill-resolution.png"\] Alt text: Incident activity showing AI-generated resolution notes and a customer comment describing the drafted VM Provisioning request.
+
+## Link catalog requests to the incident
+
+When the L1 IT Service Desk AI Specialist submits a catalog request \(sc\_request\) for an incident, the parent field in the sc\_request table is set to incident number as a reference.
+
+The AI specialist sets the link when it submits the request in any of these cases:
+
+-   The catalog item has no variables, and the AI specialist submits it automatically.
+-   The AI specialist finishes collecting variables through the question-and-answer conversation and submits the request.
+-   The AI specialist fills the variables in an Employee centre/Service Portal/AIUX portal and submit the request.
+
+If no mapping exists for `sc_request`, or the mapped field is empty, the AI specialist doesn't set the link and doesn't report an error. Requests that the requester submits from a draft remain linked to the incident, as they were before.
 

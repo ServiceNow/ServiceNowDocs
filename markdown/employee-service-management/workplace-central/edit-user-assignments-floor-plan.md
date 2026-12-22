@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use Floor Plan, Working with Space Planning, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Edit user assignments on the floor plan
@@ -38,15 +40,15 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
 
 5.  Edit the user assignments based on your requirement.
 
-<table id="choicetable_vyl_2qc_f3c"><thead><tr><th align="left" id="d509378e115">
+<table id="choicetable_vyl_2qc_f3c"><thead><tr><th align="left" id="d519261e117">
 
 Action
 
-</th><th align="left" id="d509378e118">
+</th><th align="left" id="d519261e120">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d509378e124">
+</th></tr></thead><tbody><tr><td id="d519261e126">
 
 **Assign a single user**
 
@@ -69,7 +71,7 @@ If you don't select any space, the user is assigned to the floor selected on the
 7.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d509378e204">
+</td></tr><tr><td id="d519261e206">
 
 **Assign multiple users**
 
@@ -97,7 +99,7 @@ For example, `Workplace profile is Active`. For more information about condition
 6.  Select the users that you want to assign, then select **Confirm**.
 
 
-</td></tr><tr><td id="d509378e277">
+</td></tr><tr><td id="d519261e279">
 
 **Move a user**
 
@@ -115,7 +117,7 @@ Alternatively, you can select a space that has a user assigned.
 5.  Select **Apply**.
 
 
-</td></tr><tr><td id="d509378e324">
+</td></tr><tr><td id="d519261e326">
 
 **Unassign users**
 

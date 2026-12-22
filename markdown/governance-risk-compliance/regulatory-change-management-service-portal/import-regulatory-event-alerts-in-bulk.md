@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage regulatory tasks, Regulatory Change Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Import the regulatory event alerts in bulk
@@ -27,7 +29,7 @@ Importing the regulatory alerts in bulk offers the following benefits:
 
 ## Before you begin
 
-Role required: sn\_grc\_reg\_change.admin, sn\_grc\_reg\_change.it\_admin
+Role required: sn\_grc\_reg\_change.admin
 
 ## About this task
 

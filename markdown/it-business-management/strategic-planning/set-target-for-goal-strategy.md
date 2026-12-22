@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage enterprise goals, Strategy and Goals, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add a target for goal
@@ -43,15 +45,15 @@ A SMART target can be defined as S = Specific, M = Measurable, A = Attainable, R
 
 3.  Add a target for your goal using one of the following methods depending on your board type.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d156309e144">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d159445e146">
 
 Option
 
-</th><th align="left" id="d156309e147">
+</th><th align="left" id="d159445e149">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d156309e153">
+</th></tr></thead><tbody><tr><td id="d159445e155">
 
 **From the Goals page**
 
@@ -59,7 +61,7 @@ Steps
 
 Next to the goal that you want to add a target for, select the row context menu icon \(\[Omitted image "action-menu-icon.png"\] Alt text: Row context menu icon.\) and select **Add target**.
 
-</td></tr><tr><td id="d156309e171">
+</td></tr><tr><td id="d159445e173">
 
 **From the Strategy page**
 

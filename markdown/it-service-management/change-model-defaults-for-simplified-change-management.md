@@ -1,18 +1,20 @@
 ---
 title: Change model defaults for Simplified Change Management
-description: When you activate the ITSM Change Management Admin Experience plugin \(sn\_itsm\_chg\_admin\), the simplified change models become the active defaults and the classic global models are deactivated.
+description: Activating the Admin Experience plugin \(sn\_itsm\_chg\_admin\) makes the simplified change models the defaults and deactivates the classic global models.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/change-model-defaults-for-simplified-change-management.html
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure change models, Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure integrations and ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+breadcrumb: [Configure change models, Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change model defaults for Simplified Change Management
 
-When you activate the ITSM Change Management Admin Experience plugin \(sn\_itsm\_chg\_admin\), the simplified change models become the active defaults and the classic global models are deactivated.
+Activating the Admin Experience plugin \(sn\_itsm\_chg\_admin\) makes the simplified change models the defaults and deactivates the classic global models.
 
 ## What changes when you activate the plugin
 

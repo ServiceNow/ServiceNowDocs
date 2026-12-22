@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [CyberArk Certificate Manager SaaS credentials configuration]
 breadcrumb: [Certificate management with CyberArk Certificate Manager SaaS, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure CyberArk Certificate Manager SaaS credentials
@@ -37,7 +39,7 @@ Role required: pki\_admin or admin
         |-----|-----------|
         |Name|Descriptive name for the credential.|
         |CA Type|This value should be **CyberArk Venafi SaaS**.|
-        |API Key|API key generated from CyberArk.|
+        |API Key|API key generated from CyberArk. It is mandatory to provide the API key.|
         |Active|Option to make the credential active.|
 
 3.  Select **Submit** to save the credential configuration.

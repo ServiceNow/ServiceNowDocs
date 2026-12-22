@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing incidents, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Copy an incident or create a child incident
@@ -38,15 +40,15 @@ The Copy Incident functionality copies the details of an existing incident recor
 
 3.  Copy the incident or create a child incident.
 
-<table id="choicetable_rsq_41q_23b"><thead><tr><th align="left" id="d235114e136">
+<table id="choicetable_rsq_41q_23b"><thead><tr><th align="left" id="d138409e138">
 
 Option
 
-</th><th align="left" id="d235114e139">
+</th><th align="left" id="d138409e141">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d235114e145">
+</th></tr></thead><tbody><tr><td id="d138409e147">
 
 **Copy an incident**
 
@@ -54,7 +56,7 @@ Action
 
 Select the Additional actions icon \[Omitted image "context-menu.png"\] Alt text: and then select **Copy Incident**.**Note:** After the incident is copied, the **Work notes** field of the new incident is updated with the following message: `Created from a similar incident: INCXXXXXX`.
 
-</td></tr><tr><td id="d235114e171">
+</td></tr><tr><td id="d138409e173">
 
 **Create a child incident**
 

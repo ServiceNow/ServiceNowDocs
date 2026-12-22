@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure stockrooms, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a stockroom
@@ -28,15 +30,15 @@ Stockrooms are separate, standalone entities in the Asset Management application
 
 1.  Create a stockroom.
 
-<table id="choicetable_njv_thg_kyb"><thead><tr><th align="left" id="d382824e93">
+<table id="choicetable_njv_thg_kyb"><thead><tr><th align="left" id="d392120e95">
 
 Interface
 
-</th><th align="left" id="d382824e96">
+</th><th align="left" id="d392120e98">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d382824e102">
+</th></tr></thead><tbody><tr><td id="d392120e104">
 
 **Core UI**
 
@@ -46,7 +48,7 @@ Action
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d382824e138">
+</td></tr><tr><td id="d392120e140">
 
 **Hardware Asset Workspace**
 

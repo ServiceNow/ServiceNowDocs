@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 11
-keywords: [Create pie report, Create donut visualization, Create semi-donut report, Create pie visualization, Create donut report, Create semi-donut visualization]
+keywords: [pie report creation, donut visualization creation, semi-donut report creation, pie visualization creation, donut report creation, semi-donut visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a pie or donut data visualization

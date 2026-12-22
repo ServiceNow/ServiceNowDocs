@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage post incident activities, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create post incident review assignment rules
@@ -18,7 +22,7 @@ In addition to manually adding users to a Post Incident Review \(PIR\) assessmen
 
 ## Before you begin
 
-Role required: sn\_si.admin, sn\_si.manager, sn\_si.analyst
+Role required: sn\_si.admin
 
 ## Procedure
 

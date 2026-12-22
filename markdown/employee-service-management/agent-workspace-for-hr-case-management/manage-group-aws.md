@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a bulk case request using Agent Workspace for HR Case Management, Use, Agent Workspace, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Review users in a user segment group
@@ -43,15 +45,15 @@ Role required: sn\_hr\_core\_admin
     -   Included: The user matches the filter criteria and a case will be created for the user.
     -   Excluded: The user does not match the criteria and a case will not be created.
     -   Duplicate: The user is listed multiple times.
-<table id="choicetable_y2w_s5c_3bc"><thead><tr><th align="left" id="d99326e138">
+<table id="choicetable_y2w_s5c_3bc"><thead><tr><th align="left" id="d100980e140">
 
 Review result
 
-</th><th align="left" id="d99326e141">
+</th><th align="left" id="d100980e143">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d99326e147">
+</th></tr></thead><tbody><tr><td id="d100980e149">
 
 **Some user statuses must be modified**
 

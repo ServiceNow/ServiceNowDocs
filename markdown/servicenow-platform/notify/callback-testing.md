@@ -24,11 +24,11 @@ Role required: notify\_setup\_admin, notify\_admin
 
 1.  Navigate to **All** &gt; **Notify** &gt; **Administration** &gt; **Twilio Direct Configuration**.
 
-2.  Click **Test Callbacks**.
+2.  Select **Test Callbacks**.
 
-3.  Select the SMS option and click **Initiate SMS**.
+3.  Select the SMS option and select **Initiate SMS**.
 
-4.  Select the call option and click **Initiate Test Call**.
+4.  Select the call option and select **Initiate Test Call**.
 
     **Note:** The callbacks can be tested only after a connection is established with Twilio.
 

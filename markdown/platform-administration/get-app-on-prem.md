@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Getting on-premise apps, ServiceNow Store, Administering applications, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Get an appor product as an on-premise customer
@@ -43,15 +45,15 @@ If your on-premise instance has been connected to the ServiceNow Store, refer to
     -   Select **Use existing** if you recently downloaded an application for the same instance you selected in step 3. If no certificate is automatically populated when you select **Use existing**, select **Generate new** or **Upload new** instead.
     -   Select **Generate new** if you don't have an encryption certificate or if your encryption certificate has expired.
     -   Select **Upload new** if you want to use the same encryption certificate you generated to install an application on a different instance.
-<table><thead><tr><th align="left" id="d268967e240">
+<table><thead><tr><th align="left" id="d276386e242">
 
 Option
 
-</th><th align="left" id="d268967e243">
+</th><th align="left" id="d276386e245">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d268967e249">
+</th></tr></thead><tbody><tr><td id="d276386e251">
 
 **__Use existing__**
 
@@ -59,7 +61,7 @@ Procedure
 
 If a certificate is automatically populated, proceed to the next step. If no certificate is automatically populated, select **Generate new** or **Upload new** instead.
 
-</td></tr><tr><td id="d268967e265">
+</td></tr><tr><td id="d276386e267">
 
 **__Generate new__**
 
@@ -69,7 +71,7 @@ If a certificate is automatically populated, proceed to the next step. If no cer
 2.  Select **Generate**.
  A new encryption certificate is available for download.
 
-</td></tr><tr><td id="d268967e294">
+</td></tr><tr><td id="d276386e296">
 
 **__Upload new__**
 

@@ -54,7 +54,7 @@ The playbook experience for onboarding connectors is activated with SGC Central 
     1.  Create a custom view on your Tanium instance.
 
         1.  In the **Prerequisites** stage of the playbook, select the **Create custom view** activity.
-        2.  Create a custom view on your Tanium instance to be used in the **Select view** activity later by referring to the [Tanium Asset User Guide for Cloud](https://help.tanium.com/bundle/ug_asset_cloud/page/asset/exportasset.html#servicenow_app).
+        2.  Create a custom view on your Tanium instance to be used in the **Select view** activity later by referring to the [Create a ServiceNow view](https://help.tanium.com/bundle/ug_asset_cloud/page/asset/views.html#servicenow_view) section of the [Tanium Asset User Guide for Cloud](https://help.tanium.com/bundle/ug_asset_cloud/page/asset/exportasset.html#servicenow_app).
 
             **Note:** Copy the unmodifiable **ServiceNow \(reserved\)** view from the Tanium instance to create the custom view.
 

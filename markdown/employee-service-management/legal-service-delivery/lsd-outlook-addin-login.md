@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Microsoft Outlook Add-In for Legal Service Delivery, Microsoft Outlook Add-In for Legal Service Delivery, Integration with Third-party applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Sign in to Microsoft Outlook Add-In for Legal Service Delivery
@@ -26,15 +28,15 @@ Role required: sn\_lg\_ops.request\_fulfiller or sn\_lg\_matter.matter\_fulfille
 
 1.  Sign in to Microsoft Outlook Add-In for Legal Service Delivery using any of the two methods.
 
-<table id="choicetable_kwh_4wy_wbc"><thead><tr><th align="left" id="d236455e86">
+<table id="choicetable_kwh_4wy_wbc"><thead><tr><th align="left" id="d240724e88">
 
 Method
 
-</th><th align="left" id="d236455e89">
+</th><th align="left" id="d240724e91">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d236455e95">
+</th></tr></thead><tbody><tr><td id="d240724e97">
 
 **Microsoft Outlook client**
 
@@ -45,7 +47,7 @@ Steps
 3.  On the Microsoft Outlook ribbon, select ServiceNow for Legal icon.
 
 
-</td></tr><tr><td id="d236455e127">
+</td></tr><tr><td id="d240724e129">
 
 **Outlook Web App**
 

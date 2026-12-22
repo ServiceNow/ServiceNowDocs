@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [exception questionnaire, deferral, risk reduction, compensating control, vulnerability item]
 breadcrumb: [Reference, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Exception questionnaire scenarios for vulnerable items

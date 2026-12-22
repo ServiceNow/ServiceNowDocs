@@ -9,6 +9,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 1
 keywords: [navigation, left rail]
 breadcrumb: [Fulfiller experience, Simplified IT Service Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Left navigation bar in Simplified IT Service Management

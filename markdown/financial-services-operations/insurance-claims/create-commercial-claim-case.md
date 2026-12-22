@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Commercial Lines Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage commerical lines claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a commercial claim case
@@ -28,15 +30,15 @@ Role required: sn\_ins\_claim\_cml.fnol\_representative or sn\_ins\_claim\_cml.a
 
 3.  Create a case from the commercial auto claim cases list or an interaction record.
 
-<table><thead><tr><th align="left" id="d111010e87">
+<table><thead><tr><th align="left" id="d113355e89">
 
 Option
 
-</th><th align="left" id="d111010e90">
+</th><th align="left" id="d113355e92">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d111010e96">
+</th></tr></thead><tbody><tr><td id="d113355e98">
 
 **Commercial auto claim case from the commercial auto claim case list**
 
@@ -46,7 +48,7 @@ Steps
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d111010e126">
+</td></tr><tr><td id="d113355e128">
 
 **Commercial auto claim case from an interaction record**
 

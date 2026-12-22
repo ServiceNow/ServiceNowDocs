@@ -7,9 +7,9 @@ release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
-breadcrumb: [Reference, Telecommunications Service Operations Management]
+breadcrumb: [Metrics and data collection, Reference, Telecommunications Service Operations Management]
 ---
 
 # Pull connector granularity constraints
@@ -22,6 +22,8 @@ Each connector type enforces minimum and maximum values for the granularity and 
 |Uplink loss and latency|Granularity|Maximum 5 minutes|
 |Device performance|Metrics collection schedule|30 minutes \(1800 seconds\) is the default collection window. If a lower value is set, an error is shown and the value is reset to the default of 1800 seconds.|
 |Fortinet|Interface logs|Metrics collection schedule|10 minutes \(600 seconds\) is the default collection window. If a higher value is set, an error is shown and the value is reset to the default of 600 seconds.|
+|Interface logs|Granularity|Granularity must be a positive whole number of seconds and must divide evenly into the metrics collection schedule. If the value isn't valid or doesn't divide evenly, the connector collects only the latest log entry in each collection window.|
+|SD-WAN SLA logs|Granularity|Granularity must be a positive whole number of seconds, up to a maximum of 86400 seconds \(24 hours\), and must divide evenly into the metrics collection schedule.|
 
 ## Field descriptions
 

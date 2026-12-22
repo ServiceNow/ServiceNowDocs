@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/application-portfolio-managemen
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 7
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 6
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Technology lifecycle risk score in Enterprise Architecture Workspace
@@ -30,13 +32,13 @@ Two scheduled jobs must complete before lifecycle risk scores are available in E
 
 |Table|Label|Description|
 |-----|-----|-----------|
-|sn\_apm\_tpm\_discovered\_technology|TLM Discovered Technologies|Links each discovered technology to a business application, application service, server CI, and lifecycle record. Populated by the data collection scheduled job.|
-|sn\_apm\_tpm\_technology\_lifecycle|TLM Technology Lifecycle|Holds the lifecycle milestone dates for each software product or hardware model: end-of-support date, end-of-extended-support date, and end-of-life date.|
-|sn\_apm\_tpm\_technology\_risk|TLM Technology Risk|Stores the calculated risk score per technology, per application service, and per business application. Distinguished by the Table name \[table\_name\] field.|
+|sn\_apm\_tpm\_discovered\_technology|TLM discovered technologies|Links each discovered technology to a business application, application service, server CI, and lifecycle record. Populated by the data collection scheduled job.|
+|sn\_apm\_tpm\_technology\_lifecycle|TLM technology lifecycle|Holds the lifecycle milestone dates for each software product or hardware model: end-of-support date, end-of-extended-support date, and end-of-life date.|
+|sn\_apm\_tpm\_technology\_risk|TLM technology risk|Stores the calculated risk score per technology, per application service, and per business application. Distinguished by the Table name \[table\_name\] field.|
 
 ## Lifecycle milestone fields
 
-The risk calculation uses the following date fields from the TLM Technology Lifecycle \[sn\_apm\_tpm\_technology\_lifecycle\] table.
+The risk calculation uses the following date fields from the TLM technology lifecycle \[sn\_apm\_tpm\_technology\_lifecycle\] table.
 
 |Field|Meaning|
 |-----|-------|
@@ -47,7 +49,7 @@ The risk calculation uses the following date fields from the TLM Technology Life
 
 ## Data collection
 
-The **Populate TPM Discovered Technologies and Lifecycles** scheduled job traverses CMDB and Service Mapping relationships to create records in the TPM Discovered Technologies \[sn\_apm\_tpm\_discovered\_technology\] table. Each record links a discovered technology to:
+The **Populate TPM Discovered Technologies and Lifecycles** scheduled job traverses CMDB and Service Mapping relationships to create records in the TPM discovered technologies \[sn\_apm\_tpm\_discovered\_technology\] table. Each record links a discovered technology to:
 
 -   A business application \(cmdb\_ci\_business\_app\)
 -   An application service \(cmdb\_ci\_service\)
@@ -90,7 +92,7 @@ The base score reflects how much time remains before the next milestone.
 
 The maximum possible score from the formula is 80 \(base score 20 × multiplier 4, when a technology is within 30 days of its end-of-life date\). The absolute maximum of 100 applies only when all lifecycle dates have passed or no lifecycle data exists.
 
-Scores are stored per fiscal period in the TLM Technology Risk \[sn\_apm\_tpm\_technology\_risk\] table.
+Scores are stored per fiscal period in the TLM technology risk \[sn\_apm\_tpm\_technology\_risk\] table.
 
 **Note:** **Populate Technology Lifecycle Risks** scheduled job runs monthly by default. You can also run it on demand. For instructions, see [Schedule a job to generate TLM technology risk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-schedule-job-generate-tpm-risk.md).
 
@@ -104,15 +106,15 @@ This example shows how the risk score is calculated for a single technology.
 |Next milestone type|End of Life \(EOL\)|The approaching date is the End of life date \[eol\_date\].|
 |Base score|10|60 days falls in the 31–90 day range.|
 |Multiplier|4|EOL carries the highest multiplier.|
-|Risk score|40|10 × 4 = 40. Stored in the TLM Technology Risk table \[sn\_apm\_tpm\_technology\_risk.risk\_score\].|
+|Risk score|40|10 × 4 = 40. Stored in the TLM technology risk table \[sn\_apm\_tpm\_technology\_risk.risk\_score\].|
 
 ## Risk score aggregation
 
-After individual technology risk scores are calculated, the scores aggregate up the hierarchy by summation. All three levels are stored in the TLM Technology Risk \[sn\_apm\_tpm\_technology\_risk\] table, distinguished by the table name \[table\_name\] field.
+After individual technology risk scores are calculated, the scores aggregate up the hierarchy by summation. All three levels are stored in the TLM technology risk \[sn\_apm\_tpm\_technology\_risk\] table, distinguished by the table name \[table\_name\] field.
 
 |Level|Table name \[table\_name\] value|How the score is computed|
 |-----|--------------------------------|-------------------------|
-|Technology|TLM Discovered Technologies \[sn\_apm\_tpm\_discovered\_technology\] table|Individual risk score from the two-factor formula mentioned earlier.|
+|Technology|TLM discovered technologies \[sn\_apm\_tpm\_discovered\_technology\] table|Individual risk score from the two-factor formula mentioned earlier.|
 |Application Service|Application Service \[cmdb\_ci\_service\] table|Sum of all technology risk scores associated with that application service.|
 |Business Application|Business Application \[cmdb\_ci\_business\_app\] table|Sum of all technology risk scores across all application services linked to the business application.|
 
@@ -161,9 +163,7 @@ Application 360 Dashboard
 The lifecycle risk score for the selected application appears alongside other indicator scores.**Note:** The Application 360 dashboard requires the Load Application Indicators and compute Application Scores scheduled job to have run for the current fiscal period. If the job has not run, lifecycle risk scores don't appear.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-reference.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Tech debt indicator score for application rationalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-tech-debt-indicator-for-app-rat.md)

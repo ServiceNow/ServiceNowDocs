@@ -26,6 +26,10 @@ To configure this property:
 1.  Navigate to `/sys_properties_list.do` on the instance.
 2.  Set the **com.glide.communications.httpclient.disable\_crl\_check** property to `false`.
 
+## Known limitation
+
+Outbound TLS revocation checking requires a single, linear certificate chain. If a server presents a non-linear chain, such as one with two alternate root certificates, the connection can fail with the error `No issuer certificate found`.
+
 ## More information
 
 <table id="table_property_details-enable-crl-based-checking"><thead><tr><th>

@@ -10,15 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing cloud accounts, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Reactivate a cloud account
 
 Reactivate an account that was previously suspended if there is a need retrieve the account. After reactivating an account, the account status changes from suspended to active. Only Cloud Account Management managed accounts can be reactivated.
-
-## About this task
-
-Only an admin or account owner can view the reactivated account.
 
 ## Before you begin
 
@@ -26,11 +24,15 @@ A suspend profile must exist for an account to be reactivated. For more details,
 
 Role required: sn\_itom\_cam.cw\_admin or sn\_itom\_cam.cw\_requester
 
+## About this task
+
+Only an admin or account owner can view the reactivated account.
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **Cloud Workspace**.
 
-2.  Select **Manage and Configure** &gt; **Cloud accounts** &gt; **Accounts** and set the **Account status** filter to **Suspended**.
+2.  Navigate to**Manage and Configure** &gt; **Cloud accounts** &gt; **Accounts** and set the **Account status** filter to **Suspended**.
 
 3.  Select an entry in the list of suspended accounts and select **Reactivate**.
 

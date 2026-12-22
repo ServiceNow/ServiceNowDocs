@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software Asset Management publisher pack for Microsoft
@@ -77,8 +79,6 @@ You can optimize the license consumption for your Microsoft SQL Server databases
 You can import entitlements from an MLS to automatically define the license details and license agreements that are matched to your Microsoft software models.
 -   **[Windows and SQL Server Infrastructure report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/windows-sql-server-infrastructure-report.md)**  
 You can use the Windows and SQL Server Infrastructure report to gain visibility into the infrastructure details for all physical hosts and virtual machines \(VMs\) that are running Microsoft Windows Server or Microsoft SQL Server across your on-premise and public cloud environments, such as AWS and Microsoft Azure.
--   **[Microsoft dashboards in Software Asset Management classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/dashboard-microsoft.md)**  
-View installations, cost, and compliance for Microsoft software such as SQL Server in the Software Asset Management classic application. View subscription use, cost, and compliance for Microsoft 365.
 -   **[Publisher overview for Microsoft in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/publisher-overview-microsoft.md)**  
 View license usage information related to Microsoft in the publisher overview for Microsoft in the Software Asset Workspace.
 -   **[Supported Microsoft license types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/supported-microsoft-license-types.md)**  

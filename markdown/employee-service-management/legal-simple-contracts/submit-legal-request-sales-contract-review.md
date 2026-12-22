@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Sales contract review requests, Requests, Legal Simple Contracts, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit a legal request for sales contract review
@@ -28,15 +30,15 @@ You can submit a request for review of a sales contract to engage legal counsel,
 
 1.  Access the sales contract review intake form.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d492738e56">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d502405e58">
 
 Option
 
-</th><th align="left" id="d492738e59">
+</th><th align="left" id="d502405e61">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d492738e65">
+</th></tr></thead><tbody><tr><td id="d502405e67">
 
 **Using __Employee Center__**
 
@@ -47,7 +49,7 @@ Description
 3.  Search for and open the **Sales Contract Review** request item.
 
 
-</td></tr><tr><td id="d492738e108">
+</td></tr><tr><td id="d502405e110">
 
 **Using __Legal Service Portal__**
 

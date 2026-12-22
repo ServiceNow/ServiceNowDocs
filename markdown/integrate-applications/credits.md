@@ -8,6 +8,16 @@ topic_type: concept
 last_updated: "2026-10-28"
 reading_time_minutes: 2
 breadcrumb: [Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Workflow Data Fabric Credits

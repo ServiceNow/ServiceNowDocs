@@ -7,9 +7,13 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 6
 breadcrumb: [Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Working with Form UI actions
@@ -45,6 +49,14 @@ Create or start a sidebar discussion for the security incident.
 </td><td>
 
 Save or update the Security Incident Response record after making any changes.
+
+</td></tr><tr><td>
+
+**Assign to me**
+
+</td><td>
+
+Assign the security incident to yourself. If the security incident has no assignment group and you belong to more than one security group, select an assignment group when prompted. If the security incident already has an assignment group, you must be a member of that group. For more information, see [Assign Security Incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/assign-security-incident.md).
 
 </td></tr><tr><td>
 
@@ -192,19 +204,19 @@ Create and modify events in MISP automatically or manually.**Note:** This option
 
 </td></tr><tr><td>
 
-**Associate MITRE ATT&amp;K Technique**
+**Associate MITRE ATT&amp;CK Technique**
 
 </td><td>
 
-Associate MITRE ATT&amp;K Techniques to the security incident.**Note:** This option is available when MITRE ATT&amp;K is installed.
+Associate MITRE ATT&amp;CK Techniques to the security incident.**Note:** This option is available when MITRE ATT&amp;CK is installed.
 
 </td></tr><tr><td>
 
-**Show MITRE ATT&amp;K info**
+**Show MITRE ATT&amp;CK info**
 
 </td><td>
 
-Shows the MITRE ATT&amp;K information associated with the security incident.**Note:** This option is available when MITRE ATT&amp;K is installed.
+Shows the MITRE ATT&amp;CK information associated with the security incident.**Note:** This option is available when MITRE ATT&amp;CK is installed.
 
 </td></tr><tr><td>
 
@@ -220,7 +232,7 @@ Add the security incident to an existing or new security case.**Note:** This opt
 
 </td><td>
 
-Enable the analyst to switch between classic and new UI so that the analyst can also work on the existing functionalities that aren’t available on the new workspace yet.
+Enable the analyst to switch between classic and workspace. This enables the analyst to work on the functionalities that aren’t available on the workspace yet.
 
 </td></tr><tr><td>
 

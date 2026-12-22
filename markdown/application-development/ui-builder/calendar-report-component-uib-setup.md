@@ -1,6 +1,6 @@
 ---
 title: Calendar Report component setup
-description: The Calendar Report component enables you to visualize date-driven events in selected view formats.Configure the Calendar Report properties.Select event handlers to configure the actions \(events\) provided with the Calendar Report component.
+description: The Calendar Report component enables you to visualize date-driven events in selected view formats.Configure the properties.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/calendar-report-component-uib-setup.html
 release: brazil
@@ -8,8 +8,14 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Calendar Report component setup
@@ -17,10 +23,6 @@ breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your
 The Calendar Report component enables you to visualize date-driven events in selected view formats.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
@@ -38,9 +40,9 @@ To show more or fewer days, edit the **glide.report.calendar.max\_days\_back** p
 
 1.  Define a label for your Calendar Report that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "calendar-report-content-tree.png"\] Alt text: Calendar Report content tree.
+    \[Omitted image "image.calendar-report-content-tree"\] Alt text: Calendar Report content tree.
 
 2.  Select the Calendar Report component, using one of these methods:
 
@@ -53,12 +55,7 @@ To show more or fewer days, edit the **glide.report.calendar.max\_days\_back** p
 
 ## Calendar Report component properties
 
-Configure the Calendar Report properties.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the  properties.
 
 <table id="id_vn5_t1q_3qb"><thead><tr><th>
 
@@ -134,7 +131,7 @@ showDescription
 
 </td><td>
 
-Adds an information icon \(\[Omitted image "icon-info.png"\] Alt text: Information icon\) to the visualization. This icon opens the component description in a popup.Default: true
+Adds an information icon \(\[Omitted image "image.icon-info"\] Alt text: Information icon\) to the visualization. This icon opens the component description in a popup.Default: true
 
 </td></tr><tr><td colspan="3">
 
@@ -260,13 +257,13 @@ The calendar view format to apply as the default. Choose from:-   Day
 </td></tr></tbody>
 </table>## Calendar Report component events
 
-Select event handlers to configure the actions \(events\) provided with the Calendar Report component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Calendar Report component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-The Events tab shows the events used by the Calendar Report component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 |Event|Description|
 |-----|-----------|

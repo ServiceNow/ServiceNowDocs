@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create a demand, Use, Demand Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Migrate financial baselines of demands to Next Experience
@@ -43,15 +45,15 @@ Role required: it\_demand\_manager
 
 2.  Migrate baselines using one of the following options.
 
-<table id="choicetable_v4j_f5z_d1c"><thead><tr><th align="left" id="d103892e158">
+<table id="choicetable_v4j_f5z_d1c"><thead><tr><th align="left" id="d105640e160">
 
 Choice
 
-</th><th align="left" id="d103892e161">
+</th><th align="left" id="d105640e163">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d103892e167">
+</th></tr></thead><tbody><tr><td id="d105640e169">
 
 **Using list actions**
 
@@ -62,7 +64,7 @@ Description
 3.  Select **OK** on the Migrate Financial Baselines confirmation window.
 
 
-</td></tr><tr><td id="d103892e197">
+</td></tr><tr><td id="d105640e199">
 
 **Using related links**
 
@@ -72,7 +74,7 @@ Description
 2.  Select the **Migrate Financial Baselines** related link.
 
 
-</td></tr><tr><td id="d103892e218">
+</td></tr><tr><td id="d105640e220">
 
 **Activate a scheduled job**
 

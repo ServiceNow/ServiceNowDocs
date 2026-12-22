@@ -9,7 +9,9 @@ classification: financial-services-card-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Blocking a credit card, Use, Card Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Blocking a credit card, Manage credit card service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Block a credit card for a customer
@@ -34,15 +36,15 @@ This credit card task is automatically created with a credit card service case f
 
 3.  Open the task from a credit card service case or from the Credit Card Task list.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d42971e119">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d44376e121">
 
 Option
 
-</th><th align="left" id="d42971e122">
+</th><th align="left" id="d44376e124">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d42971e128">
+</th></tr></thead><tbody><tr><td id="d44376e130">
 
 **From a credit card service case**
 
@@ -53,7 +55,7 @@ Steps
 3.  In the case, click the **Tasks** tab and select the credit card task.
 
 
-</td></tr><tr><td id="d42971e161">
+</td></tr><tr><td id="d44376e163">
 
 **From the Credit Card Task list**
 

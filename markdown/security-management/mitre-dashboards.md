@@ -1,5 +1,5 @@
 ---
-title: Using the MITRE-ATT&amp;CK dashboard
+title: Use the MITRE-ATT&amp;CK dashboard
 description: The MITRE-ATT&amp;CK dashboard provides an executive view of the data source coverage, tactics, and techniques that are used in your organization.Use the MITRE-ATT&amp;CK dashboard to get an overview of the data source coverage, tactics, and techniques that are used in your organization.The MITRE-ATT&amp;CK Overview module consists of widgets that enable you to correlate the MITRE-ATT&amp;CK information with the security incident information in your environment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/mitre-dashboards.html
@@ -7,14 +7,21 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [MITRE dashboard, ATT&amp;CK coverage dashboard, tactics and techniques dashboard, data source coverage]
 breadcrumb: [Using MITRE-ATT&amp;CK to detect and analyze threats, MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Using the MITRE-ATT&amp;CK dashboard
+# Use the MITRE-ATT&amp;CK dashboard
 
 The MITRE-ATT&amp;CK dashboard provides an executive view of the data source coverage, tactics, and techniques that are used in your organization.
 
-The MITRE-ATT&amp;CK Overview module displays MITRE-ATT&amp;CK information about security incidents including trends and reports. You can click any part of a widget \(bar, data point, table, and so on\) to view data that is specific to that part.
+The MITRE-ATT&amp;CK Overview module displays MITRE-ATT&amp;CK information about security incidents including trends and reports. You can select any part of a widget \(bar, data point, table, and so on\) to view data that is specific to that part.
 
 \[Omitted image "mitre-overview-reports.png"\] Alt text: The MITRE-ATT&amp;CK Overview module shows four widgets.
 

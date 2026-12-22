@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Industrial Workspace, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Setting up the Operational Technology Unified Map experience
@@ -45,6 +47,8 @@ Modify the following default settings of the Industrial Workspace Config Identif
 </td></tr></tbody>
 </table>-   **[Default settings of the Operational Technology Unified Map experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/default-settings-unified-maps-experience.md)**  
 You can modify the default settings available for the Operational Technology \(OT\) Unified Map experience.
+-   **[Operational Technology Unified Map inclusion rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/unified-maps-inclusion-rules.md)**  
+Inclusion rules for the Operational Technology \(OT\) Unified Map determine which configuration items and relationships appear in a map view.
 
 **Parent Topic:**[Configuring the Industrial Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/industrial-workspace/configuring-industrial-workspace.md)
 

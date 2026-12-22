@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Insurance claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use the insurance claims workflow, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add an ad-hoc task for an Insurance claims case
@@ -30,15 +32,15 @@ This procedure references service definitions and products that are used in the 
 
 2.  Open the claim one of the following ways.
 
-<table id="choicetable_fp4_xnh_vcc"><thead><tr><th align="left" id="d111879e91">
+<table id="choicetable_fp4_xnh_vcc"><thead><tr><th align="left" id="d114236e93">
 
 Option
 
-</th><th align="left" id="d111879e94">
+</th><th align="left" id="d114236e96">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d111879e100">
+</th></tr></thead><tbody><tr><td id="d114236e102">
 
 **From the landing page**
 
@@ -46,7 +48,7 @@ Steps
 
 From a claims list, select the claim case that you want to create a task for.
 
-</td></tr><tr><td id="d111879e109">
+</td></tr><tr><td id="d114236e111">
 
 **From the applicable case/tasks list**
 

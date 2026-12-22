@@ -10,6 +10,9 @@ topic_type: task
 last_updated: "2026-10-26"
 reading_time_minutes: 2
 breadcrumb: [Creating a Virtual Agent topic, Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Control topic discovery and visibility

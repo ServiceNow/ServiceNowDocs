@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [filter, filtering, question filter]
 breadcrumb: [Filtering questions in an assessment, Respond to assessments, Manage, Smart Assessment Engine, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Filter questions in an assessment

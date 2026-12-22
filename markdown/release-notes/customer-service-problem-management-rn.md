@@ -1,13 +1,13 @@
 ---
 title: Customer Service Problem Management release notes
-description: The ServiceNow Customer Service Problem Management application helps customer to identify and resolve service problems. See the following sections for release notes by version.Map Test Group characteristics to Test Definition characteristics and run test definitions conditionally, so Test Run data flows through automatically to support fault isolation and repair decisions.
+description: The ServiceNow Customer Service Problem Management application helps customer to identify and resolve service problems. See the following sections for release notes by version.AI skills, AI agents, and agentic workflows ship inactive. Activate the features you want to use in AI Admin Hub or AI Agent Studio.Map Test Group characteristics to Test Definition characteristics and run test definitions conditionally, so Test Run data flows through automatically to support fault isolation and repair decisions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/customer-service-problem-management-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-30"
 reading_time_minutes: 1
-breadcrumb: [Telecommunications, Media, and Technology release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Telecommunications, Media, and Technology release notes, Product release notes]
 ---
 
 # Customer Service Problem Management release notes
@@ -30,6 +30,17 @@ See [Customer Service Problem Management](https://raw.githubusercontent.com/Serv
 
 
 **Parent Topic:**[Telecommunications, Media, and Technology release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/technology-industry-rn-landing.md)
+
+## Version 8.3.0
+
+AI skills, AI agents, and agentic workflows ship inactive. Activate the features you want to use in AI Admin Hub or AI Agent Studio.
+
+### What's changed
+
+-   **[AI in Customer Service Problem Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/ai-cspm-landing.md)**
+
+    AI skills, AI agents, and agentic workflows are inactive after installation. You can't run AI skills until they are active. Activate AI skills in AI Admin Hub, and activate AI agents and agentic workflows in AI Agent Studio.
+
 
 ## Version 8.2.0
 

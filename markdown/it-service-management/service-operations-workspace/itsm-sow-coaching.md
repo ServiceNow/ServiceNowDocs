@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Workforce Optimization for ITSM in the Service Operations Workspace, Optimizing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Operations Workspace - Learning
@@ -85,7 +87,7 @@ Use the **My learning** tab to:
 [Take a survey](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/take-survey-sow-wfo-itsm.md) or [review skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/review-skills-wfo-itsm.md) to add to your skill set. You can receive surveys available for any group to which you belong. You can make a copy of the survey and work on it to complete it.
 
 -   **[Learning path and course item discovery in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/discovering-learning-sow-wfo-itsm.md)**  
-Browse courses or learning paths and take the ones that interest you. You can also discover them using Predictive Intelligence that provides recommendations based on past activities.
+Browse courses or learning paths and take the ones that interest you, or use Predictive Intelligence recommendations based on past activities.
 
 **Parent Topic:**[Workforce Optimization for ITSM in the Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/wfo-itsm-service-operations-workspace.md)
 

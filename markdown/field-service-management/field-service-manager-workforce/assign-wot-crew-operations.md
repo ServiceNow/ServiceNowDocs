@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using Crew operations, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign work order tasks to crews
@@ -53,15 +55,15 @@ Task assignment methods:
 
 5.  Assign the task either manually or through auto-assignment.
 
-<table id="choicetable_urr_4n2_yrb"><thead><tr><th align="left" id="d46259e152">
+<table id="choicetable_urr_4n2_yrb"><thead><tr><th align="left" id="d47001e154">
 
 Option
 
-</th><th align="left" id="d46259e155">
+</th><th align="left" id="d47001e157">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d46259e161">
+</th></tr></thead><tbody><tr><td id="d47001e163">
 
 **To assign a task manually**
 
@@ -71,7 +73,7 @@ Description
 2.  Select **Update**.
 
 
-</td></tr><tr><td id="d46259e185">
+</td></tr><tr><td id="d47001e187">
 
 **To auto-assign a task**
 

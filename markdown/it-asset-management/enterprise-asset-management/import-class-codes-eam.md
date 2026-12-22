@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Import classification codes
@@ -42,7 +44,7 @@ Role required: sn\_eam.enterprise\_admin
 
 9.  Select **Import** to perform a validation check on the spreadsheet.
 
-    After you select Import, the Status field changes from **Draft** and moves to **Pending**, **Uploading**, **Transforming**. After the import process is completed, the status changes to either **Completed**, **Completed with errors**, or **Failed**. The details of the import process are displayed in the **Enterprise Classification Import** and **Classification import results** sections.
+    After you select Import, the Status field changes from **Draft** and moves to **Pending**, **Uploading**, **Transforming**. After the import process is completed, the status changes to either **Completed** or **Failed**. The details of the import process are displayed in the **Enterprise Classification Import** and **Classification import results** sections.
 
 10. Select the **Classification Import Stagings** related list to view the details of the spreadsheet that you uploaded and also view any errors you received.
 

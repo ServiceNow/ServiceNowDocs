@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/batch-remediation-with-ai.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-28"
+last_updated: "2026-11-30"
 reading_time_minutes: 4
 keywords: [batch remediation, AI-Eligible Findings, scan results, findings dashboard, bulk generate fixes]
 breadcrumb: [Prevent and resolve technical debt with AI, Platform Health, Using Impact, Impact]
@@ -36,9 +36,9 @@ Before you begin:
 
     When the scan completes, the findings are populated in the database and you can access the dashboard.
 
-2.  Navigate to **All** &gt; **Impact** &gt; **Platform Health** &gt; **Findings** &gt; **Open Findings**.
+2.  Navigate to **All** &gt; **Impact** &gt; **Platform Health** &gt; **Findings Dashboard**.
 
-    The dashboard opens with three tabs: **Open findings**, **Suggested fixes**, and **Resolved findings**. Findings are grouped by the application where the violation occurred. Each row shows the application, description, category, finding count, impact to instance, estimated time to resolve, and fix status.
+    The dashboard opens with two tabs: **Open findings** and **Resolved findings**. Findings are grouped by the application where the violation occurred. Each row shows the application, description, category, findings count, impact to instance, fix status, and scanned record.
 
     \[Omitted image "scan-engine-open-findings-otto.png"\] Alt text: Findings dashboard
 
@@ -51,12 +51,12 @@ Before you begin:
     |Application|The application where the finding was detected. Select the application name to expand and see child violations.|
     |Description|A brief description of the violation. This corresponds to the scan definition that was triggered.|
     |Category|The category assigned to this scan definition, for example, Performance, Security, or Style.|
-    |Finding counts|The number of violations with this finding. If a violation occurs in 5 different places in your code, the count is 5.|
+    |Findings count|The number of violations with this finding. If a violation occurs in 5 different places in your code, the count is 5.|
     |Impact to Instance|A number from 1 to 10 within the finding's enforcement level, where 10 is the highest priority.|
-    |Total Technical Debt \(time\)|The estimated time it would take to manually fix all violations of this type. AI-suggested fixes can reduce this time significantly.|
     |Fix Status|The current state of the fix: Ready for review, Reviewed, Revised, Processing, or Not applicable.|
+    |Scanned record|The record where the finding was detected.|
 
-4.  Sort by impact to instance or total technical debt to prioritize which findings to fix first.
+4.  Sort by impact to instance to prioritize which findings to fix first.
 
     **Note:** ACT level findings must be fixed before you can save records. RECOMMEND level findings require either a fix or an exception. SUGGEST and REVIEW findings are lower priority but still important for code quality.
 

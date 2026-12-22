@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Service Level Management reference, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Domain separation and Service Level Management
@@ -34,12 +36,12 @@ For more information on support levels, see [Application support for domain sepa
 
 ## How domain separation works in Service Level Management
 
-The intention of SLM is to provide customers with an expectation of service within a known timescale and the ability to monitor when service levels are not being met. To learn specific terms and definitions see [Service Level Management concepts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/service-level-management-concepts.md).
+Service Level Management gives customers an expectation of service within a known timescale and the ability to monitor when service levels are not met. For specific terms and definitions, see [Service Level Management concepts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-level-management/service-level-management-concepts.md).
 
--   SLA definitions and task SLAs have domain fields. However, task SLAs are created only in the domain of its attached task record.
--   SLA definitions must be defined in a tenant domain \(or global\) in order for task SLAs to be created and attached to a given task \(or extensions\).
--   Task SLAs attach to a task if an SLA definition exists in the task records domain or in an ancestor domain.
--   Task SLAs always inherit the domain of its attached task record, which includes the workflow running on the task SLA record. If a task record ever flips, the task SLA also slips.
+-   SLA definitions and task SLAs have domain fields. However, task SLAs are created only in the domain of their attached task record.
+-   SLA definitions must be defined in a tenant domain \(or global\) for task SLAs to be created and attached to a given task \(or extensions\).
+-   Task SLAs attach to a task if an SLA definition exists in the task record's domain or in an ancestor domain.
+-   Task SLAs inherit the domain of their attached task record, which includes the workflow running on the task SLA record. If a task record ever flips, the task SLA also slips.
 -   If an SLA definition exists in an ancestor’s domain, the definition can be overridden in a sub-domain \(delegated administration\).
 
 ## Service Level Management domain-separated tables
@@ -54,7 +56,7 @@ The intention of SLM is to provide customers with an expectation of service with
     -   ITIL
     -   SLA Administrator
     -   SLA Manager
--   An ITIL user in the Acme domain logs in and creates an incident. The process above is the same except that the ITIL user can read the SLA record attached to the incident.
+-   An ITIL user in the Acme domain logs in and creates an incident. The process is the same except that the ITIL user can read the SLA record attached to the incident.
 -   If an SLA definition exists in the Acme domain and doesn’t meet the needs of an Acme sub-domain \(Acme child\) an SLA Administrator can remediate. SLA Administrators can navigate to the ACME SLA definition when their session domain is ACME child, make the relevant changes, and save them. The SLA Administrator is alerted that an override has been created.
 -   An ITIL user sets the session domain to Acme child and creates an incident. The task SLA is created using the SLA definition from Acme child.
 

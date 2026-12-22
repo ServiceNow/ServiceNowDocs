@@ -1,5 +1,5 @@
 ---
-title: Notify users during password reset/change process \[Removed in Security Center 1.5\]
+title: Notify users during password reset/change process
 description: Use this property to enable end users to reset or change passwords using a self-service process.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-password-reset-change-notification-process.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Authentication, Hardening settings, Platform Security]
 ---
 
-# Notify users during password reset/change process \[Removed in Security Center 1.5\]
+# Notify users during password reset/change process
 
 Use this property to enable end users to reset or change passwords using a self-service process.
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using Compliance Case Management
@@ -49,6 +51,8 @@ Compose and send an email for compliance cases and requests by using the GRC: Co
 Set up a pre-defined rule to automate due date calculations. Rules are designed to run and becomes effective when a new record is reported into the application.
 -   **[Perform smart assessment on action tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/perform-smart-assessment-on-action-task.md)**  
 Use the **Tasks** page on the Employee Center for a consolidated view of all your tasks, including all assessments, enabling you to access and complete them efficiently.
+-   **[Update the state of a compliance request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/update-compliance-request-state.md)**  
+Move a compliance request through its stages, such as triage, in progress, and approval, so that your compliance team can track the work on the request.
 
 **Parent Topic:**[Compliance Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/compliance-case-management.md)
 

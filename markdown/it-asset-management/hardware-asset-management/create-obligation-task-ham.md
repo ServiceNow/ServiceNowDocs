@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create an obligation record, Manage obligations, Asset lifecycle and disposal, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an ad hoc obligation task in Hardware Asset Workspace
@@ -24,15 +26,15 @@ Role required: sn\_cm\_obligation.obligation\_fulfiller
 
 1.  Open an active obligation record.
 
-<table id="choicetable_a12_4dt_3kc"><thead><tr><th align="left" id="d343167e64">
+<table id="choicetable_a12_4dt_3kc"><thead><tr><th align="left" id="d351344e66">
 
 Hardware Asset Workspace view
 
-</th><th align="left" id="d343167e69">
+</th><th align="left" id="d351344e71">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d343167e75">
+</th></tr></thead><tbody><tr><td id="d351344e77">
 
 **Contract management**
 
@@ -52,7 +54,7 @@ Steps
 5.  Select an active obligation record.
 
 
-</td></tr><tr><td id="d343167e136">
+</td></tr><tr><td id="d351344e138">
 
 **Asset operations**
 

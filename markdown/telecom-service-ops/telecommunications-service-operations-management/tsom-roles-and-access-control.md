@@ -1,21 +1,21 @@
 ---
 title: Roles and access control in Telecommunications Service Operations Management
-description: Access control lists \(ACLs\) restrict Telecommunications Service Operations Management \(TSOM\) records to users with a TSOM administrator role.
+description: Access control lists \(ACLs\) restrict Telecommunications Service Operations Management \(TSOM\) records to users with specific TSOM or platform roles.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-service-ops/telecommunications-service-operations-management/tsom-roles-and-access-control.html
 release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: reference
-last_updated: "2026-11-09"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
 keywords: [ACL, tsom\_visibility\_admin, tsom\_assurance\_admin]
-breadcrumb: [Reference, Telecommunications Service Operations Management]
+breadcrumb: [Roles and access control, Reference, Telecommunications Service Operations Management]
 ---
 
 # Roles and access control in Telecommunications Service Operations Management
 
-Access control lists \(ACLs\) restrict Telecommunications Service Operations Management \(TSOM\) records to users with a TSOM administrator role.
+Access control lists \(ACLs\) restrict Telecommunications Service Operations Management \(TSOM\) records to users with specific TSOM or platform roles.
 
 ## TSOM roles
 
@@ -73,7 +73,8 @@ Telecom assurance operator or administrator. Grants access to the event and metr
 |Telecom Service Operations Core \(sn\_tsom\_core\)|Discovery filters \[Alias to Filter \(sn\_tsom\_alias\_to\_filter\)\]|Create, read, write, delete|sn\_tsom\_core.tsom\_visibility\_admin|
 |Telecom Service Operations Core \(sn\_tsom\_core\)|Discovery filters \[Alias to Filter \(sn\_tsom\_alias\_to\_filter\)\]|Report view|Any of: sn\_tsom\_core.tsom\_visibility\_admin, cmdb\_read|
 |Telecom Patterns \(sn\_tsom\_patterns\)|OIDs to pattern mappings \(sn\_tsom\_oids\_to\_pattern\)|Create, read, write, delete, report view|sn\_tsom\_core.tsom\_visibility\_admin|
-|Service graph connectors for Nokia Altiplano, Fortinet, Meraki Telco SD-WAN, and VeloCloud Telco SD-WAN|Guided setup content \[Guided Setup Content \(gsw\_content\), Guided Setup Content Group \(gsw\_content\_group\), Guided Setup Content Information \(gsw\_content\_information\)\]|Create, write, delete|sn\_tsom\_core.tsom\_visibility\_admin|
+|Service Graph Connector for Nokia Altiplano|Guided setup content \[Guided Setup Content \(gsw\_content\), Guided Setup Content Group \(gsw\_content\_group\), Guided Setup Content Information \(gsw\_content\_information\)\]|Create, read, write, delete|sn\_tsom\_core.tsom\_visibility\_admin|
+|Service graph connectors for Fortinet, Meraki Telco SD-WAN, and VeloCloud Telco SD-WAN|Guided setup content \[Guided Setup Content \(gsw\_content\), Guided Setup Content Group \(gsw\_content\_group\), Guided Setup Content Information \(gsw\_content\_information\)\]|Create, write, delete|sn\_tsom\_core.tsom\_visibility\_admin|
 |Service graph connectors for Nokia Altiplano, Fortinet, Meraki Telco SD-WAN, and VeloCloud Telco SD-WAN|Connector guided setup page|Read|sn\_tsom\_core.tsom\_visibility\_admin|
 |All service graph connectors|Connection and credential aliases \[Alias \(sys\_alias\)\]|Read|Any of: import\_admin, connection\_admin, credential\_admin|
 |Telecom Event and Metric Connectors \(sn\_tsom\_em\_connectors\)|Connector configuration \[Dynamic Alert Mapping \(sn\_tsom\_em\_connect\_dynamic\_alert\_mapping\), Dynamic Category Mapping \(sn\_tsom\_em\_connect\_dynamic\_category\_mapping\), Generic Recovery Queue \(sn\_tsom\_em\_connect\_generic\_recovery\_queue\), KPI Definitions \(sn\_tsom\_em\_conns\_kpi\_definitions\)\]|Create, read, write, delete, report view|sn\_tsom\_em\_core.tsom\_assurance\_admin|

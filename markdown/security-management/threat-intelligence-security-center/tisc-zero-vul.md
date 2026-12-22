@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [zero-day vulnerability, RSS feed, automated flow, CIDR range]
 breadcrumb: [Working with automated flows, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Zero-day vulnerability tracking

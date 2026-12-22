@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 2
 breadcrumb: [Software models and software entitlements, Exploring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Custom publisher part numbers \(PPN\)

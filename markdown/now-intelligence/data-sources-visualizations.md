@@ -7,8 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-10-01"
 reading_time_minutes: 5
-keywords: [What data can I base my visualization on]
+keywords: [data sources, visualization data source, table data source, indicator data source]
 breadcrumb: [Reference, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Data sources for data visualizations

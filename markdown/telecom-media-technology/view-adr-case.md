@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use Customer DIspute Management, Use, Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Use, Customer Dispute Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
 # View a Customer Dispute Management case record
@@ -36,11 +36,11 @@ Role required: sn\_telco\_adr\_mgmt.viewer
 
 [Create a Customer Dispute Management case]()
 
-[Investigate customer disputes]()
+[Investigate disputes]()
 
 [Resolve a customer dispute and record the dispute analysis]()
 
 [Close a customer dispute]()
 
-[Customer Dispute Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/alternative-dispute-resolution.md)
+[Customer Dispute Management architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/cdm-architecture.md)
 

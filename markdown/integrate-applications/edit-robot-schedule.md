@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Robot calendar, Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Edit a robot schedule in RPA Hub
@@ -35,15 +37,15 @@ Role required: sn\_rpa\_fdn.rpa\_release\_manager, sn\_rpa\_fdn.rpa\_developer, 
 
 3.  View a robot calendar either from a robot or from a bot process.
 
-<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d325406e194">
+<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d324826e196">
 
 Option
 
-</th><th align="left" id="d325406e197">
+</th><th align="left" id="d324826e199">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d325406e203">
+</th></tr></thead><tbody><tr><td id="d324826e205">
 
 **View a robot calendar from a robot**
 
@@ -54,7 +56,7 @@ Action
 3.  In the form header, select **Robot Calendar**.
 
 
-</td></tr><tr><td id="d325406e236">
+</td></tr><tr><td id="d324826e238">
 
 **View a robot calendar from a bot process**
 

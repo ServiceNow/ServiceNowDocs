@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using sales automation applications
@@ -16,8 +18,8 @@ Learn how to use sales automation applications.
 
 -   **[Using Lead Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/lead-management-using.md)**  
 Use the Lead Management to create your lead.
--   **[Using Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)**  
-Empower sales teams to automate and optimize customer engagement at every stage from initial outreach to renewal and expansion. By orchestrating both automated and manual steps, provide timely, relevant, and consistent engagement experience to every prospect and customer.
+-   **[Use Customer Engagement Sequences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-customer-engagement-sequences.md)**  
+Sales teams can automate and optimize customer engagement at every stage, from initial outreach to renewal and expansion. Orchestrating both automated and manual steps delivers timely, relevant, and consistent engagement to every prospect and customer.
 -   **[Using Buying Group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-buying-group.md)**  
 Sales teams can track decision‑makers, influencers, and evaluators collectively, manage buying decisions that span multiple opportunities or product family, and retain stakeholder context beyond a single sales opportunity.
 -   **[Using Opportunity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/opportunity-mgmt-using.md)**  

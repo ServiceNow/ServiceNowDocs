@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Resource plans, Resource Management classic, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a resource plan
@@ -28,7 +30,7 @@ Role required: resource\_user, resource\_manager, it\_project\_manager, demand\_
 
 1.  Create a resource plan using one of the following options.
 
-<table id="choicetable_dws_ntk_xp"><tbody><tr><td id="d59591e121">
+<table id="choicetable_dws_ntk_xp"><tbody><tr><td id="d60204e123">
 
 **From Resource tab in project workspace**
 
@@ -38,7 +40,7 @@ Role required: resource\_user, resource\_manager, it\_project\_manager, demand\_
 2.  On the **Resources** tab, click **New**.
 
 
-</td></tr><tr><td id="d59591e155">
+</td></tr><tr><td id="d60204e157">
 
 **From a project form**
 
@@ -49,7 +51,7 @@ Role required: resource\_user, resource\_manager, it\_project\_manager, demand\_
 3.  In the **Resource Plan** related list, click **New**.
 
 
-</td></tr><tr><td id="d59591e194">
+</td></tr><tr><td id="d60204e196">
 
 **From a demand form**
 
@@ -61,7 +63,7 @@ Role required: resource\_user, resource\_manager, it\_project\_manager, demand\_
 4.  On the Resource Plans page, click **New**.
 
 
-</td></tr><tr><td id="d59591e239">
+</td></tr><tr><td id="d60204e241">
 
 **From a project task**
 
@@ -74,7 +76,7 @@ Role required: resource\_user, resource\_manager, it\_project\_manager, demand\_
 5.  In the **Resource Plan** related list, click **New**.
 
 
-</td></tr><tr><td id="d59591e290">
+</td></tr><tr><td id="d60204e292">
 
 **From an existing resource plan**
 

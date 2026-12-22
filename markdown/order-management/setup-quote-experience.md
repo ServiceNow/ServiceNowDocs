@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-27"
 reading_time_minutes: 2
 breadcrumb: [With guided setup, Setting up ServiceNow CPQ, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up ServiceNow Quote Experience
@@ -22,15 +24,11 @@ Role required: admin
 
 Complete the prerequisites before you start. For more information, see [Prerequisites for setting up ServiceNow CPQ](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/prereq-for-cpq-config.md).
 
-**Note:** If Quote Management is installed, run the fix script in [Disable Quote Management application objects](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/disable-quote-management-fix-script.md) before you start.
-
 ## How to access
 
 In ServiceNow Workspace, go to **All** &gt; **Quote Experience** &gt; **Guided Setup**.
 
-If Guided Setup isn't available, upgrade the ServiceNow Quote Experience application to the minimum version for your release. See the minimum app versions table below.
-
-## Minimum app versions
+If Guided Setup isn't available, upgrade the ServiceNow Quote Experience application to the minimum version for your release. See the following minimum app versions table.
 
 |Release|Minimum ServiceNow Quote Experience version|
 |-------|-------------------------------------------|
@@ -40,11 +38,13 @@ If Guided Setup isn't available, upgrade the ServiceNow Quote Experience applica
 
 ## Procedure
 
-1.  Select through the **Prerequisites for CPQ** section.
+1.  Run the fix script in [Disable Quote Management application objects](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/disable-quote-management-fix-script.md) before you start.
+
+2.  Select through the **Prerequisites for CPQ** section.
 
     Verify you completed these items in the prerequisites. For more information, see [Prerequisites for setting up ServiceNow CPQ](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/prereq-for-cpq-config.md).
 
-2.  Complete the **Certificate Setup** section.
+3.  Complete the **Certificate Setup** section.
 
     For detailed certificate generation information, see [Generate JWT certificates for ServiceNow Quote Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-exp-jwt-certificates.md).
 
@@ -58,9 +58,9 @@ If Guided Setup isn't available, upgrade the ServiceNow Quote Experience applica
 
         **Note:** If **Shared key** isn't editable, follow the prompt to edit the record in the Quote Experience application.
 
-3.  Complete the guided setup.
+4.  Complete the guided setup.
 
-4.  Add the Logik Integrator user as an OAuth application user for the Logik.ai API application registry.
+5.  Confirm the Logik Integrator OAuth application user added to the Logik.ai API application registry.
 
     1.  Navigate to **All** &gt; **System OAuth** &gt; **Application Registry**.
 
@@ -68,20 +68,13 @@ If Guided Setup isn't available, upgrade the ServiceNow Quote Experience applica
 
     3.  Add the **OAuth Application User** column to the table view.
 
-    4.  Double-click the **OAuth Application User** cell on the **Logik.ai API** application registry record.
+        **Note:** If selected, no action needed. If not selected, double-click the **OAuth Application User** cell on the Logik.ai API application registry record.
 
-    5.  Select the **Logik Integrator** user.
+    4.  Select the **Logik Integrator** user.
 
-5.  Add the **useraccount** auth scope to the Logik.ai JWT Bearer API application registry.
 
-    1.  Navigate to **All** &gt; **System OAuth** &gt; **Application Registry**.
+**Related topics**  
 
-    2.  Change the scope to **Quote Experience**.
 
-    3.  Open the **Logik.ai JWT Bearer API** application registry record.
-
-    4.  In the **Auth Scope** section, double-click **Insert a new row...**.
-
-    5.  Select **useraccount**.
-
+[Configuring ServiceNow Quote Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/sales-crm-tm-quoting-configure.md)
 

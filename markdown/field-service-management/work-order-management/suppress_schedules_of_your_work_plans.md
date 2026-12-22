@@ -7,9 +7,11 @@ release: brazil
 product: Work Order Management
 classification: work-order-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Configure work plans, Planned Work Management, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Suppress schedule occurrences of your planned work
@@ -92,4 +94,8 @@ Order in which this suppression rule is evaluated.
 ## Result
 
 The system changes the state of the schedule occurrence to suppressed and cancels the associated work order tasks.
+
+## What to do next
+
+[Create a work order for the planned work](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/creating-work-orders-from-planned-work.md)
 

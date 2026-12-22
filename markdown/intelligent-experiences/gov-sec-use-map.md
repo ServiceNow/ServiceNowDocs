@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-sec-use-map.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-13"
+last_updated: "2026-12-08"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Discover your agent network with the map
@@ -31,7 +33,7 @@ Configure Veza access intelligence to show risk score and other information for 
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Govern** &gt; **Security**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Govern** &gt; **Security**.
 
 2.  On the **Overview** tab, select the agent map to go to the agent map details.
 
@@ -54,7 +56,11 @@ Agent and AI Model
 
 </td><td>
 
--   **Agent risk**
+To see the asset in the Agents view in Veza, select **Veza tenant**. You must log in to Veza first.
+
+ To go to Veza documentation such as supported AI entities, access path analysis, and more, select **Veza AI Agent Security**.
+
+ -   **Agent risk**
 
 The severity of risk as defined by the Veza tenant for your instance. Risks can be classified Critical, High, Medium, and Low. For more information, see [Risk level tiers in Veza documentation](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/access-reviews/how-to/access-path-risk-score#risk-level-tiers).
 
@@ -62,7 +68,7 @@ The severity of risk as defined by the Veza tenant for your instance. Risks can 
 
 A score representing the risk of the agent or model. Risk scores in Veza are calculated for each AI asset based on the number of associated risks and their risk levels. The scoring system weighs both the severity of risks and their cumulative impact using an algorithm designed to provide comparable scores across all AI assets in the agent map. For more information, see [How risk scoring works in Veza documentation](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/insights/risks#how-risk-scoring-works).
 
--   **Nonhuman identity**
+-   **Acts as**
 
 The user of the AI agent or model.
 

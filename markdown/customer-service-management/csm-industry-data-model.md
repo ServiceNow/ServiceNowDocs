@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-28"
 reading_time_minutes: 3
-breadcrumb: [Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Service Model Foundation overview
@@ -38,6 +40,14 @@ Use the Service Model Foundation framework to model the service organization str
 -   Assign customer service agents to business organizations and provide access to the cases and customer information in their business organizationhierarchy.
 -   Establish relationships between agents and specific customers that enable agents to manage cases and information for those customers.
 -   Establish relationships between the consumers, including consumers who are members of the same household.
+
+## Additional resources
+
+-   Learn more about what's new and changed, see the [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/data-management-for-csm-rn.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/data-management-for-csm-rn.md).
+-   Log in to your ServiceNow® account and find additional information about implementing and deploying Service Model Foundation features at [Best Practices Library](https://learning.servicenow.com/nowcreate).
+-   Access real-time courses, self-paced training, and career resources at [ServiceNow University](https://learning.servicenow.com/lxp?id=learning_course_prev&course_id=94d7ead147e4fd102a090dcbd36d43c7&s=1&ssa=3)
+-   Find useful resources related to your role and explore best practices at the [ServiceNow Impact](https://www.servicenow.com/success.html).
+-   Connect with other Customer Service Management users at [Now Community](https://www.servicenow.com/community/csm/ct-p/customer-service-management).
 
 **Related topics**  
 

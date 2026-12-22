@@ -1,6 +1,6 @@
 ---
 title: Modify security incident map
-description: Administrators in the global domain, can modify how the security incident map handles security incidents using filters.
+description: Administrators in the global domain can modify how the security incident map handles security incidents using filters.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/security-incident-response/t\_ModifySecIncGeoHeatmap.html
 release: brazil
@@ -10,11 +10,15 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Security incident map, Security Incident Response Overview dashboard, Visual representation of Security Incident Response reporting, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Modify security incident map
 
-Administrators in the global domain, can modify how the security incident map handles security incidents using filters.
+Administrators in the global domain can modify how the security incident map handles security incidents using filters.
 
 ## Before you begin
 

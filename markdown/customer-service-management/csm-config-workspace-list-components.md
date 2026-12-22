@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-11-17"
 reading_time_minutes: 3
 breadcrumb: [List pages, CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace list components
@@ -28,7 +30,7 @@ The List menu component includes the following tabs:
 The List menu component is configured by admins in UI Builder. For more information about the component, see the following topics:
 
 -   [List menu](https://horizon.servicenow.com/workspace/components/now-record-list-menu-connected?release=brazil)
--   List menu component setup
+-   [List menu component setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/list-menu-component-uib-setup.md)
 
 ## Record List component bundle
 
@@ -42,7 +44,7 @@ The Record List component bundle includes the following components:
 For more information about the component bundle, see the following topics:
 
 -   [Record List](https://horizon.servicenow.com/workspace/components/record-list?release=brazil)
--   Record list bundle
+-   [Record list bundle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/record-list-bundle-component-setup.md)
 
 ## Record list header component
 
@@ -85,8 +87,8 @@ With the presentational list component, administrators can configure properties 
 
 For more information about these properties, see the following topics:
 
--   Presentational List component setup
--   Presentational List component properties
+-   [Presentational List component setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/record-list-bundle-component-setup.md)
+-   [Presentational List component properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/record-list-bundle-component-setup.md)
 -   [Highlight list fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/highlight-list-fields-platform.md)
 
 ## Pagination
