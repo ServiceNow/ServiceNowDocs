@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-The current Google Cloud VPC Access spoke version is 1.0.1.
+The current Google Cloud VPC Access spoke version is 1.0.2.
 
 ## Supported versions
 

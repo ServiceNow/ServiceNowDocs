@@ -20,6 +20,8 @@ To turn on extended analysis for an exploration, select it in the **Ask a questi
 
 \[Omitted image "nowass-expl-extended-vs-standard-analysis.png"\] Alt text: Selecting extended or standard analysis.
 
+**Note:** This selection is automated in agentic mode, which also includes even deeper analysis than extended analysis. For more information, see [Agentic mode in AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/now-intelligence/agentic-mode-overview.md).
+
 While the results of extended analysis usually enrich the responses in an exploration, the analysis takes more time and uses more system resources than a standard analysis. You have to use your judgment on when to employ it.
 
 ## Extended analysis of indicators

@@ -50,6 +50,10 @@ The Workplace Task form specifies details to assign a space to a neighborhood.
 The Neighborhood User Assignment Rule form specifies conditions based on which users or their profiles must be assigned to the neighborhood.
 -   **[User Workplace Profile form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-central/user-workplace-profile-form.md)**  
 The User Workplace Profile form specifies details about an employee like their name, primary location, and allocation.
+-   **[Workplace entity features in Workplace Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-central/workplace-entity-features-in-workplace-central.md)**  
+Review the areas of Workplace Central where you can plan, allocate, or analyze space by workplace entity.
+-   **[Open and restricted neighborhoods](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-central/open-and-restricted-neighborhoods.md)**  
+The restricted status of a neighborhood determines which users can see and book its spaces.
 
 **Parent Topic:**[Workplace Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-central/workplace-central-feat.md)
 

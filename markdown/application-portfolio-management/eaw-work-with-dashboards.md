@@ -21,7 +21,7 @@ Use the Application Assessments dashboard to view overview reports on the perfor
 -   **[Monitor performance in Application 360 dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-monitor-performance-in-application-360-dashboard.md)**  
 Use the Application 360 dashboard to analyze indicator scores and identify business applications that require attention.
 
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-managing-ea-workspace.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

@@ -24,15 +24,15 @@ Role required: web\_service\_admin
 
 1.  Create a REST response header in one of the following ways.
 
-<table id="choicetable_rv3_mwc_j3c"><thead><tr><th align="left" id="d226883e60">
+<table id="choicetable_rv3_mwc_j3c"><thead><tr><th align="left" id="d228911e60">
 
 Option
 
-</th><th align="left" id="d226883e63">
+</th><th align="left" id="d228911e63">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d226883e69">
+</th></tr></thead><tbody><tr><td id="d228911e69">
 
 **Create a response header from a REST API**
 
@@ -43,7 +43,7 @@ Procedure
 3.  In the **Response Headers** related list, select **New**.
 
 
-</td></tr><tr><td id="d226883e111">
+</td></tr><tr><td id="d228911e111">
 
 **Create a response header and associate it with a REST API**
 

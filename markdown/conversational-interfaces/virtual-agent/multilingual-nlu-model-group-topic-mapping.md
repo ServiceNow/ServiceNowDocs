@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 4
 breadcrumb: [Create a Virtual Agent asset, Getting started with Assistant Designer Asset library, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Topic mapping to a multilingual NLU model group

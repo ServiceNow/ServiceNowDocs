@@ -136,10 +136,6 @@ Activate the following Solutions when you have the Performance Analytics for Ser
 -   [Major Incident Management \(com.snc.pa.incident.mim\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/major-incident-overview.md)
 -   [Problem Management \(com.snc.pa.problem\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/problem-content-pack.md)
 
-## Performance Analytics for Software Asset Management Solutions
-
-Activate the following Solutions when you have the Performance Analytics for Service Management entitlement, [Software Asset Management Professional \(com.snc.pa.samp\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-asset-management/software-asset-mgmt-content-pack.md).
-
 ## Adding Self-Service Analytics widgets to a dashboard or Service Portal
 
 If you have Self-Service Analytics activated on an instance, you can add Self-Service analytics widgets to your Performance Analytics dashboards or a Service Portal. To obtain a ready-made set of indicators and breakdowns, activate the Self-Service Analytics PA \(**com.snc.pa.self\_service\_analytics**\) plugin. Find the Self-Service indicators through the Performance Analytics Admin Console, then create widgets and add them to your dashboard or portal. Also activate the \[SSA\] Self-Service Analytics data collection job.

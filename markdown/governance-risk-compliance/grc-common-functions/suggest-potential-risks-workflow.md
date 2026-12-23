@@ -18,7 +18,7 @@ The Suggest potential risks workflow uses AI to identify and consolidate risks f
 
 ## Suggest potential risks workflow overview
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 The Suggest potential risks workflow uses AI to identify and consolidate risks from multiple sources, streamlining discovery and providing a comprehensive, ready-to-triage risk list. It automates manual risk discovery processes, staying up to date with new regulations and trends, and eliminating duplication and inconsistencies. The Risk Suggestion AI Agent analyzes the entity and suggests relevant risks from various sources, consolidating them into a reviewable list. Risk managers can review the suggested risks, confirm their validity, and promote them to the risk register for further assessment and prioritization.
 

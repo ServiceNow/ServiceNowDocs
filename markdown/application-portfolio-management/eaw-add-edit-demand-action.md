@@ -39,8 +39,6 @@ Role required: admin
 7.  Select **Save**.
 
 
-**Parent Topic:**[Configure demand actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-setup-demand-actions.md)
-
 **Related topics**  
 
 

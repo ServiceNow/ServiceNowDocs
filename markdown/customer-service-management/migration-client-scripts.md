@@ -1,18 +1,18 @@
 ---
-title: Migrate client scripts
-description: Review all custom client scripts before agents go live in CSM Configurable Workspace. Some scripting approaches from CSM Agent Workspace aren't supported, and you must rebuild them.
+title: Client scripts
+description: Review all custom client scripts before agents go live in CSM Configurable Workspace. Some scripting approaches from CSM Agent Workspace aren't supported.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/customer-service-management/migration-client-scripts.html
 release: zurich
 topic_type: task
 last_updated: "2026-10-25"
 reading_time_minutes: 1
-breadcrumb: [Migrate to CSM Configurable Workspace, Migrating to CSM Configurable Workspace, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
+breadcrumb: [Migrate Agent Workspace features to CSM/FSM Configurable Workspace, Migrate from Agent Workspace to CSM/FSM Configurable Workspace, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
 
-# Migrate client scripts
+# Client scripts
 
-Review all custom client scripts before agents go live in CSM Configurable Workspace. Some scripting approaches from CSM Agent Workspace aren't supported, and you must rebuild them.
+Review all custom client scripts before agents go live in CSM Configurable Workspace. Some scripting approaches from CSM Agent Workspace aren't supported.
 
 ## Before you begin
 
@@ -20,30 +20,26 @@ Role required: admin
 
 ## About this task
 
-Custom client scripts control how fields behave on forms. For example, a script can make a field mandatory based on another field's value, or fill in fields when an agent opens a record. If a script doesn't work in CSM Configurable Workspace, agents may see unexpected form behavior or missing automation.
-
 -   CSM Configurable Workspace doesn't support DOM manipulation.
--   Scripts that use Jelly scripting, UI macros, or UI pages don't appear in CSM Configurable Workspace. You must rebuild them in UI Builder.
--   Scripts that use standard GlideForm APIs usually work without changes, but verify each one.
+-   Jelly scripting works differently. UI macros, UI pages, and formatters that use Jelly scripting don't appear in CSM Configurable Workspace. These can be built in UI Builder through a page collection page.
+-   Client scripts need migration.
+
+**Procedure**
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **System Definition** &gt; **Client Scripts**.
 
-2.  Filter the list by the tables your agents use, such as sn\_customerservice\_case.
+2.  Filter the list by the tables your agents use, such as Case \[sn\_customerservice\_case\].
 
 3.  Open each client script and sort it into one of the following categories.
 
     |Category|Description|
     |--------|-----------|
-    |**Compatible**|The script uses standard GlideForm APIs and doesn't change the DOM. It works in CSM Configurable Workspace without changes.|
-    |**Needs review**|The script uses approaches that may not work, such as jQuery selectors that target specific HTML elements, or window or document object calls.|
-    |**Not supported**|The script uses DOM manipulation, Jelly scripting, or UI macros. You must rebuild it.|
+    |**Works differently, test it**|The script doesn't manipulate the DOM or use Jelly scripting. Client scripts need migration, so test it in CSM Configurable Workspace.|
+    |**Works differently, rebuild it**|The script uses Jelly scripting, such as UI macros, UI pages, or formatters. These don't appear in CSM Configurable Workspace. These can be built in UI Builder through a page collection page.|
+    |**Not supported**|The script uses DOM manipulation, which isn't supported.|
 
-4.  Test the scripts in the Needs review category in CSM Configurable Workspace on a non-production instance before go-live.
-
-5.  For each script in the Not supported category, identify the agent workflow that the script supported, and then rebuild the same behavior using UI Builder components or declarative actions.
-
-    To replace DOM manipulation scripts, use UI Builder components and event mappings, which let you set up field interactions visually without depending on the HTML structure of the page. For more information, see [UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ui-builder-overview.md).
+4.  Test the scripts in the Works differently, test it category in CSM Configurable Workspace before go-live.
 
 

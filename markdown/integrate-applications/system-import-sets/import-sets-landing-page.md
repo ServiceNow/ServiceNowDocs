@@ -21,7 +21,7 @@ Import sets enable administrators to import data from various data sources, and 
 
 **Explore**
 
- -   [Upgrade to Washington DC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/release-notes/upgrade.md)
+ -   Upgrade to Washington DC
 -   [Import sets key concepts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/system-import-sets/c_ImportSetsKeyConcepts.md)
 
 </td><td>

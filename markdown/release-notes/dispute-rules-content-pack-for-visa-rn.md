@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-09-14"
 reading_time_minutes: 3
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
 ---
 
 # Dispute Rules Content Pack for Visa release notes

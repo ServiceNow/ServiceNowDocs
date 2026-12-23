@@ -1,16 +1,16 @@
 ---
-title: Combined product release notes for upgrades from Yokohama to Zurich
+title: Upgrade from Yokohama
 description: To help you upgrade from Yokohama to Zurich, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/zurich-yokohama-combined-release-notes.html
 release: zurich
 topic_type: reference
 last_updated: "2020-06-26"
-reading_time_minutes: 7
-breadcrumb: [Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+reading_time_minutes: 8
+breadcrumb: [Combined release notes]
 ---
 
-# Combined product release notes for upgrades from Yokohama to Zurich
+# Upgrade from Yokohama
 
 To help you upgrade from Yokohama to Zurich, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 
@@ -132,11 +132,11 @@ AI Analytics
 
 </td></tr><tr><td>
 
-AI Control Tower
+AI Cost Management
 
 </td><td>
 
-[Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-aicontroltower-release-notes.html)
+[Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-aicostmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -524,6 +524,14 @@ Contract Management Pro for Legal Service Delivery
 
 </td></tr><tr><td>
 
+Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-controltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Conversation Improvement Themes
 
 </td><td>
@@ -641,6 +649,14 @@ Decision Builder in Workflow Studio
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-decisionbuilderinworkflowstudio-release-notes.html)
+
+</td></tr><tr><td>
+
+Decision tables
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-decisiontables-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1260,6 +1276,22 @@ Localization Workspace
 
 </td></tr><tr><td>
 
+Lux
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-lux-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux Lab
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-luxlab-release-notes.html)
+
+</td></tr><tr><td>
+
 Manager Hub
 
 </td><td>
@@ -1449,6 +1481,14 @@ Now Mobile
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-nowmobile-release-notes.html)
+
+</td></tr><tr><td>
+
+On-Call Onboarding
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-oncallonboarding-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1940,11 +1980,27 @@ ServiceNow AI Platform core feature
 
 </td></tr><tr><td>
 
+ServiceNow Arc
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-servicenowarc-release-notes.html)
+
+</td></tr><tr><td>
+
 ServiceNow IDE
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-servicenowide-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow Lux Lab for VS Code
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-servicenowluxlabforvscode-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2619,4 +2675,5 @@ Zero Copy Connector Hub
 [Link](https://www.servicenow.com/docs/r/zurich/delta-yokohama-zurich/zurich-yokohama-zerocopyconnectorhub-release-notes.html)
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Combined release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/combined-rn-landing-page.md)
+

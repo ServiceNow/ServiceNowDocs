@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AWS, Discovery, ITOM, Pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -63,14 +63,17 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 |Type \[type\]|Type of resource. The value is set to **AWS::MWAA::Environment**.|
 
-## CI relationships
+## CI relationships and references
 
-The Amazon AWS - Managed Workflows for Apache Airflow Environment - Extended Inventory \(LP\) pattern creates these relationships to support Amazon MWAA Environment discovery.
+The Amazon AWS - Managed Workflows for Apache Airflow Environment - Extended Inventory \(LP\) pattern creates these relationships and references to support Amazon MWAA Environment discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud App Server \[cmdb\_ci\_cloud\_appserver\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
-|AWS Managed Workflows for Apache Airflow Environment \[cmdb\_aws\_managed\_workflows\_for\_apache\_airflow\_environment\]|References|Cloud App Server \[cmdb\_ci\_cloud\_appserver\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|AWS Managed Workflows for Apache Airflow Environment \[cmdb\_aws\_managed\_workflows\_for\_apache\_airflow\_environment\]|Configuration Item \[configuration\_item\]|Cloud App Server \[cmdb\_ci\_cloud\_appserver\]|
 
 ## AWS tag discovery
 

@@ -29,5 +29,5 @@ Manage AI portfolio assets in the Enterprise Architecture Workspace.
 -   **[Working with your entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-work-with-your-entities.md)**  
 Manage all your Enterprise Architecture Workspace entities from a single place.
 
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-managing-ea-workspace.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/ea-workspace.md)
 

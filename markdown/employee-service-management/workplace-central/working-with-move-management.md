@@ -34,6 +34,8 @@ After creating a move project, work on the project using the move scheduler. The
 
 [Working with Space Planning]()
 
+[Working with Workplace Entity]()
+
 [Working with Space Optimization]()
 
 [Working with Schedule Planning]()

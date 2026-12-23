@@ -8,7 +8,7 @@ product: Project Management
 classification: project-management
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 13
+reading_time_minutes: 12
 breadcrumb: [Using Planning console - Legacy, Use, Project Management, Project Portfolio Management, Strategic Portfolio Management]
 ---
 
@@ -36,7 +36,7 @@ Create a project task
 
 Select the add task below icon on the row to create a new task.
 
- You can also select an existing task to determine the insertion point for the new task, and then select the add task above icon or the add task below icon.
+ To set the insertion point for the new task, select an existing task. Then select the add task above icon or the add task below icon.
 
 </td></tr><tr><td>
 
@@ -332,7 +332,7 @@ Zoom the calendar in or out
 
 </td><td>
 
-On the top of the calendar, select one of the time periods, such as the month or day. Then select a **Zoom Level** from the calendar.When the zoom level in calendar is selected as **Auto Fit**, the Gantt view fits in one page to display the entire timeline for the project in one go without using the scrollbar.
+On the top of the calendar, select one of the time periods, such as the month or day. Then select a **Zoom Level** from the calendar.With the **Auto Fit** zoom level, the Gantt view displays the entire project timeline on one page without scrolling.
 
 </td></tr><tr><td>
 

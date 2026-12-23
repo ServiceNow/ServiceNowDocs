@@ -11,6 +11,7 @@ last_updated: "2025-10-09"
 reading_time_minutes: 13
 keywords: [Virtual, Agent, branding]
 breadcrumb: [Branding your chat client, General chat settings, Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Set up your Virtual Agent bot's branding
@@ -124,7 +125,7 @@ Chat Header Logo
 
 </td><td>
 
-Logo image that displays in the chat header. If live chat is run in a browser window, the logo also displays in the browser tab. The chat header logo is set to 42x42 pixels, and the chat message logo is set to 24x24 pixels. An uploaded image that is smaller than these dimensions will appear stretched. A larger image will be scaled down. -   To add a logo, select **Attach Image** and use the file finder to choose the image.
+Logo image that displays in the chat header. If live chat is run in a browser window, the logo also displays in the browser tab. The chat header logo and chat message logo is set to 24x24 pixels. An uploaded image that is smaller than these dimensions will appear stretched. A larger image will be scaled down. -   To add a logo, select **Attach Image** and use the file finder to choose the image.
 -   To change the logo, select **View image**. From the file finder, select the new logo file and select **OK**. The updated logo displays below this field.
 -   To remove the logo, select the trash icon. The file is immediately deleted.
 

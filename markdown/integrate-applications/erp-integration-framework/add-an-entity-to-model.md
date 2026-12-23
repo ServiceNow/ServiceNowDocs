@@ -30,7 +30,7 @@ Specify the BAPI entity that a Zero Copy Connector for ERP model uses for a read
 -   **[Add an RFC entity to a model operation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/erp-integration-framework/add-a-rfc-entity-to-a-model-operation.md)**  
 Specify the RFC entity that a Zero Copy Connector for ERP model uses for a read, update, or create operation.
 -   **[Add an OData entity to a model operation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/erp-integration-framework/add-an-odata-entity-to-a-model-operation.md)**  
-Specify the OData entity that a Zero Copy Connector for ERP model uses for a read, update, or create operation.
+Specify the OData entity that a Zero Copy Connector for ERP \(Enterprise Resource Planning\) model uses for a read, update, or create operation.
 -   **[Add an IDoc entity to a model operation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/erp-integration-framework/add-an-idoc-entity-to-a-model-operation.md)**  
 Specify the IDoc entity that a Zero Copy Connector for ERP model uses for an update or create operation.
 

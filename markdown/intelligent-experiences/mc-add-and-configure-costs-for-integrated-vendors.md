@@ -1,18 +1,18 @@
 ---
 title: Add costs for integrated vendors
-description: Add the cost of a vendor or sub-vendor integrated with ServiceNow so that Control Tower includes it in the total Enterprise AI cost. Set a sub-vendor rate when a specific service is billed differently from the vendor.
+description: Add the cost of a vendor or sub-vendor integrated with ServiceNow so that Super Intelligence Control Tower includes it in the total Enterprise AI cost. Set a sub-vendor rate when a specific service is billed differently from the vendor.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/mc-add-and-configure-costs-for-integrated-vendors.html
 release: zurich
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Cost, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
 ---
 
 # Add costs for integrated vendors
 
-Add the cost of a vendor or sub-vendor integrated with ServiceNow so that Control Tower includes it in the total Enterprise AI cost. Set a sub-vendor rate when a specific service is billed differently from the vendor.
+Add the cost of a vendor or sub-vendor integrated with ServiceNow so that Super Intelligence Control Tower includes it in the total Enterprise AI cost. Set a sub-vendor rate when a specific service is billed differently from the vendor.
 
 ## Before you begin
 

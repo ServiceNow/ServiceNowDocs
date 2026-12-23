@@ -38,10 +38,7 @@ For more information about setting up your Qualys scanner, see [Set up scanner a
 -   On a remediation task record, the record can be in any state other than **Closed**, and all the associated VIs must be from the Qualys product.
 -   To initiate rescans in the IT Remediation workspace from vulnerable item and remediation task records, these records must be assigned to you.
 
-Roles required:
-
--   sn\_vul.remediation\_owner for the IT Remediation Workspace.
--   sn\_vul.vulnerability\_analyst or sn\_vul.vulnerability\_admin from the Vulnerability Manager Workspace.
+Roles required: sn\_vul.manually\_initiate\_rescan and write access to the record
 
 ## Procedure
 
@@ -55,15 +52,15 @@ Roles required:
 
     An option profile is required when you initiate a Qualys scan from your ServiceNow AI Platform®. Option profiles contain Qualys scan settings.
 
-<table id="choicetable_itr_bmq_yqb"><thead><tr><th align="left" id="d185581e256">
+<table id="choicetable_itr_bmq_yqb"><thead><tr><th align="left" id="d190616e248">
 
 Option
 
-</th><th align="left" id="d185581e259">
+</th><th align="left" id="d190616e251">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d185581e265">
+</th></tr></thead><tbody><tr><td id="d190616e257">
 
 **Use default option profile**
 
@@ -71,7 +68,7 @@ Description
 
 This is the option profile that is set as the default for the integration instance. You select this profile when you set up your Qualys scanner. See [Set up scanner appliances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/vulnerability-response/advanced-modifications.md) for more information.
 
-</td></tr><tr><td id="d185581e288">
+</td></tr><tr><td id="d190616e280">
 
 **Specify option profile**
 

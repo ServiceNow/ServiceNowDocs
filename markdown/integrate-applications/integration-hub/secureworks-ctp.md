@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Secureworks CTP spoke v1.0.3 is the latest version.
+Secureworks CTP spoke v1.0.4 is the latest version.
 
 ## Supported versions
 

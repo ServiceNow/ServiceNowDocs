@@ -28,15 +28,15 @@ You can [create](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zur
 
 1.  To compare the financial baselines of a project, use one of the following options.
 
-<table id="choicetable_wgp_h4y_tfb"><thead><tr><th align="left" id="d224168e83">
+<table id="choicetable_wgp_h4y_tfb"><thead><tr><th align="left" id="d227206e83">
 
 Option
 
-</th><th align="left" id="d224168e86">
+</th><th align="left" id="d227206e86">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d224168e92">
+</th></tr></thead><tbody><tr><td id="d227206e92">
 
 **From the Project Workspace**
 
@@ -48,7 +48,7 @@ Steps
 4.  Select the **Baselines** from header and then select **Compare baselines**.
 
 
-</td></tr><tr><td id="d224168e140">
+</td></tr><tr><td id="d227206e140">
 
 **From the Project form**
 
@@ -61,7 +61,7 @@ Steps
 5.  On the **Financials** tab, select the baseline information icon \(\[Omitted image "gannt\_chart\_icon.png"\] Alt text: Baseline information icon\) and then select **Compare Baselines**.
 
 
-</td></tr><tr><td id="d224168e203">
+</td></tr><tr><td id="d227206e203">
 
 **From the Baseline form**
 

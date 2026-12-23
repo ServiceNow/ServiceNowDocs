@@ -117,9 +117,7 @@ Order
 Enter a number to define the order of the shape element in the shape library.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Add a shape library element](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-modeling-add-shape-library-element.md)

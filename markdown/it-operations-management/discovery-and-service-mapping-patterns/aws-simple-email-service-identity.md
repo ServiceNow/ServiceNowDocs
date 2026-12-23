@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-05-13"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Amazon Simple Email Service Identity, Amazon SES discovery, AWS patterns, SES Extended Inventory]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -93,7 +93,7 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 
-## CI relationships
+## CI relationships and references
 
 The Amazon AWS - Simple Email Service Identity - Extended Inventory \(LP\) pattern creates the following relationships and references to support Amazon SES Identity discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -101,8 +101,8 @@ The Amazon AWS - Simple Email Service Identity - Extended Inventory \(LP\) patte
 |---|------------|---|
 |Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |AWS Simple Email Service Identity \[cmdb\_aws\_simple\_email\_service\_identity\]|Configuration Item \[configuration\_item\]|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 

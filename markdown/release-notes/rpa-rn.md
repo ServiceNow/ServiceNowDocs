@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 7
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # RPA Hub release notes
@@ -65,7 +65,7 @@ See [Robotic Process Automation \(RPA\) Hub](https://raw.githubusercontent.com/S
 
 -   **Browser requirements**
 
-    ServiceNow workspaces don’t support mobile devices. For more information about the list of supported browsers, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+    ServiceNow workspaces don’t support mobile devices. For more information about the list of supported browsers, see Browser support.
 
 -   **Additional requirements**
 

@@ -8,7 +8,7 @@ product: Field Service Scheduling
 classification: field-service-scheduling
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Assigning WOTs from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
 ---
 
@@ -16,7 +16,7 @@ breadcrumb: [Assigning WOTs from Dispatcher Workspace, Scheduling and dispatchin
 
 Logically grouping similar tasks into a bundle enables agents to track, start, and complete related tasks at once instead of individually with Field Service Task Bundling.
 
-An administrator must activate the Field Service Task Bundling plugin to bundle work order tasks. Work order task bundling is then added to the instance, and dispatchers are able to bundle work order tasks into logical groups.
+An administrator must activate the Field Service Task Bundling plugin to bundle work order tasks. Work order task bundling is then added to the instance, and dispatchers can bundle work order tasks into logical groups.
 
 For information about configuring the Field Service Task Bundling plugin, see [Configuring Task Bundling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/field-service-management/field-service-scheduling/configuring-fsm-task-bundling.md).
 
@@ -66,11 +66,7 @@ You can change a bundle after you create it. If you want to change a subtask in 
 
 ## Subtasks in bundles
 
-The location of the subtask in the first order position determines the bundle's location. If you want to update the location of a bundle, change the order location of the subtask in the first order position rather than the order location of the bundle.
-
-If you want to change the work duration or scheduled start time for a subtask in a bundle, remove the subtask from the bundle and make the changes. Then add the subtask back to the bundle.
-
-When a subtask is added to a bundle, validation occurs and pushes any work duration or schedule changes to the bundle. If you don't remove a subtask before changing it and adding it back, then the changes don't reflect in the bundle.
+The location of the subtask in the first order position determines the bundle's location. To update the bundle's location, change the order location of that subtask. Don't change the bundle's order location directly. If you want to change the work duration or scheduled start time for a subtask in a bundle, remove the subtask from the bundle and make the changes. Then add the subtask back to the bundle. When a subtask is added to a bundle, validation occurs and pushes any work duration or schedule changes to the bundle. If you don't remove a subtask before changing it and adding it back, then the changes don't reflect in the bundle.
 
 ## Interactions with other features
 
@@ -84,9 +80,9 @@ Like work order tasks, work order task bundles can be optimized by route, schedu
 
 -   **Dynamic scheduling**
 
-    Dynamic scheduling automatically schedules work order tasks and work order tasks bundles to agents. For more information, see [Dynamic scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/field-service-management/dynamic-scheduling.md).
+    Dynamic scheduling automatically schedules work order tasks and work order task bundles to agents. For more information, see [Dynamic scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/field-service-management/dynamic-scheduling.md).
 
-    To ensure dynamic bundling runs before dynamic scheduling, admins can enable the **Dynamic Bundling before Dynamic Scheduling**\(**com.snc.dynamic.scheduling.bundle\_before\_scheduling**\) property.
+    Admins can enable the Dynamic Bundling before Dynamic Scheduling \(com.snc.dynamic.scheduling.bundle\_before\_scheduling\) property. When enabled, Dynamic Scheduling and Auto Assign check whether a work order task can be bundled before assigning it to an agent. If a bundle fits, the task is added to an existing bundle assigned to a suggested agent. If the policy has an Auto assign creates bundles configuration, a new bundle can also be created and assigned. If no bundle is possible, the task is assigned on its own. This property uses the same policies and rules as dynamic bundling. For more information, see [Configuring Dynamic Scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/field-service-management/field-service-scheduling/Configure-dynamic-scheduling.md) and [Dynamic task bundling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/field-service-management/field-service-scheduling/dynamic-task-bundling.md).
 
 -   **Intelligent Task Recommendation**
 

@@ -1,6 +1,6 @@
 ---
-title: Create a Playbook workflow in Control Tower
-description: Create a Playbook workflow in Control Tower for Now Assist approvals to approve or reject an asset.
+title: Create a Playbook workflow
+description: Create a Playbook workflow in Super Intelligence Control Tower for Now Assist approvals to approve or reject an asset.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/create-a-playbook-workflow-for-now-assist-approvals.html
 release: zurich
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Now Assist, Gen AI, Generative AI, AI Governance, Now LLM, large language model]
-breadcrumb: [Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Create a Playbook workflow in Control Tower
+# Create a Playbook workflow
 
-Create a Playbook workflow in Control Tower for Now Assist approvals to approve or reject an asset.
+Create a Playbook workflow in Super Intelligence Control Tower for Now Assist approvals to approve or reject an asset.
 
 ## Before you begin
 
@@ -25,7 +25,7 @@ Role required: AI steward \[sn\_ai\_governance.ai\_steward\]
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From the Control Tower, open the **AI assets** view.
 
@@ -60,5 +60,5 @@ Role required: AI steward \[sn\_ai\_governance.ai\_steward\]
 
 If you want to activate any skill from Now Assist admin, an approval request is now required. The Control Tower approvals are integrated with both the builder team on the Skill Kit and Now Assist admin. You may only use models, skills, or AI systems that have been approved. Approval is granted when the "AI steward approval required" option is enabled.
 
-**Parent Topic:**[Using Control Tower \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/using-ai-control-tower.md)
+**Parent Topic:**[Using Super Intelligence Control Tower \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/using-ai-control-tower.md)
 

@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-SAP Fieldglass spoke v1.3.1 is the latest version.
+SAP Fieldglass spoke v1.3.4 is the latest version.
 
 ## Supported versions
 

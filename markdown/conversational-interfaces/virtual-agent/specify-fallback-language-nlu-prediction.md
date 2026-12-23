@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 1
 keywords: [Fallback, language, NLU, Now Assist, Virtual Agent, sys\_language]
 breadcrumb: [Localization options for Virtual Agent, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Specify a fallback language for locale-specific languages and NLU prediction

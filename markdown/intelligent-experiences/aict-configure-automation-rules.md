@@ -25,7 +25,7 @@ You can edit an automation rule when your classification needs updating, for exa
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Automation rules**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Automation rules**.
 
 2.  On the rule you want to change, select the more actions icon and then select **Edit**.
 

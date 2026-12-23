@@ -51,15 +51,15 @@ Role required: assigned as approver for a plan configuration
 
 3.  Review the changes.
 
-<table id="choicetable_r3s_wmc_dwb"><thead><tr><th align="left" id="d643877e114">
+<table id="choicetable_r3s_wmc_dwb"><thead><tr><th align="left" id="d650775e114">
 
 Options
 
-</th><th align="left" id="d643877e117">
+</th><th align="left" id="d650775e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d643877e123">
+</th></tr></thead><tbody><tr><td id="d650775e123">
 
 **Approve or Reject changes**
 
@@ -69,7 +69,7 @@ Description
 -   **Reject**:
 
 
-</td></tr><tr><td id="d643877e145">
+</td></tr><tr><td id="d650775e145">
 
 **View comment added by the owner**
 

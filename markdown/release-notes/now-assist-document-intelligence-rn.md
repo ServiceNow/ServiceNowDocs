@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 9
 keywords: [Now Assist, Gen AI, Generative AI, Document Intelligence, Now Assist, Gen AI, Generative AI, Document Intelligence, Now Assist, Gen AI, Generative AI, Document Intelligence, Now Assist, Gen AI, Generative AI, Document Intelligence, Now Assist, Gen AI, Generative AI, Document Intelligence, Now Assist, Gen AI, Generative AI, Document Intelligence, Now Assist, Gen AI, Generative AI, Document Intelligence]
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # Now Assist in Document Intelligence release notes
@@ -113,7 +113,7 @@ The ServiceNow® Now Assist in Document Intelligence application uses generative
 
     The document and visual intelligence capabilities used to leverage extraction, question answering, and summarization capabilities for skills created with AI Skill Kit are available to users with the appropriate role\(s\).
 
--   **[Now Assist in Document Intelligence skills are now turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Now Assist in Document Intelligence skills are now turned on by default**
 
     The new default behavior works as follows:
 

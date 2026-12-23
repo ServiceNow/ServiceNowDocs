@@ -94,15 +94,15 @@ Expiration for the key.**Note:** Your organization may apply policies to restric
 
     -   Management group: Use this option to grant Reader access to all subscriptions under the management group
     -   Individual subscription: Use this option to grant Reader access to a specific subscription only
-<table id="choicetable_fwr_vmt_p3c"><thead><tr><th align="left" id="d680686e354">
+<table id="choicetable_fwr_vmt_p3c"><thead><tr><th align="left" id="d698918e354">
 
 Option
 
-</th><th align="left" id="d680686e357">
+</th><th align="left" id="d698918e357">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d680686e363">
+</th></tr></thead><tbody><tr><td id="d698918e363">
 
 **Management group**
 
@@ -120,7 +120,7 @@ Steps
 7.  Select **Save**.
 
 
-</td></tr><tr><td id="d680686e435">
+</td></tr><tr><td id="d698918e435">
 
 **Individual subscription**
 

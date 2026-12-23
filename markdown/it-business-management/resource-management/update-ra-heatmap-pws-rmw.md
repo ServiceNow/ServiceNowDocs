@@ -8,7 +8,7 @@ product: Resource Management
 classification: resource-management
 topic_type: task
 last_updated: "2025-07-31"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Manage resource assignments from Project Workspace, Use, Resource Management Workspace, Project Portfolio Management, Strategic Portfolio Management]
 ---
 
@@ -25,6 +25,19 @@ Role required: it\_project\_manager
 The **Allocation heatmap** toggle button provides a detailed breakdown of the allocation of an individual resource. The allocation heatmap represents the total utilization of a resource for a week or month. By default, allocation information is displayed for the week. This information helps project managers to plan their resources effectively at the project or task level.
 
 Integrate your ServiceNow® instance with your organization's Microsoft Teams to enable collaboration of your projects and resource allocations in Microsoft Teams. With the Microsoft Teams integration, you can communicate with the project team members and share real-time updates on the project and resource allocation status. For more information, see [Setting up PPM collaboration for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/project-management/setup-collab-ppm-msteams.md).
+
+When you update a resource assignment, the system checks the employment dates of the resource against the assignment dates. The result depends on the resource and on how the dates overlap.
+
+For a user-based resource assignment, the following use cases apply:
+
+-   No employee profile: If the resource has no employee profile, the system does not save the assignment. Generate an employee profile for the resource, and try again.
+-   Resource unavailable for the whole assignment: For example, the employment end date is before the assignment start date. The system does not save the assignment. Select another resource or change the dates.
+-   Resource leaves during the assignment: The employment end date falls between the assignment start and end dates. The system saves the assignment and informs you that the resource is not allocated for the complete duration.
+-   Resource joins during the assignment: The employment start date falls after the assignment start date and on or before the assignment end date. The system saves the assignment and gives you the same information.
+
+The system informs you about a partial allocation only when the assignment has effort.
+
+For a group resource assignment, the system checks each member of the group separately. If the employment start or end date of a member falls within the assignment dates, the system informs you about that member. If several members are affected, the system informs you about each one. If the employment of a member ended before the assignment start date, the system does not inform you about that member.
 
 ## Procedure
 

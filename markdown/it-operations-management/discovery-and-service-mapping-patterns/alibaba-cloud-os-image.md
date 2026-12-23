@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-10-22"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Alibaba, Cloud OS Image]
 breadcrumb: [Alibaba Cloud discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -111,14 +111,17 @@ Provider \[provider\]
 Image cloud provider: Alibaba.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-Discovery creates these relationships to support the Alibaba Cloud cloud OS image discovery.
+Discovery creates these relationships and references to support the Alibaba Cloud cloud OS image discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud Image \[cmdb\_ci\_cloud\_os\_image\]|Hosted on::Hosts|Alibaba Datacenter \[cmdb\_ci\_alibaba\_datacenter\]|
-|Key Value \[cmdb\_key\_value\]|References|Cloud Image \[cmdb\_ci\_cloud\_os\_image\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Image \[cmdb\_ci\_cloud\_os\_image\]|
 
 ## Tag discovery
 

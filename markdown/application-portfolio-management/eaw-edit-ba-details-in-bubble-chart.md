@@ -28,15 +28,15 @@ Role required: sn\_apm.apm\_analyst
 
 4.  Select the business application that you want to edit details for.
 
-<table id="choicetable_ebc_3mq_fhc"><thead><tr><th align="left" id="d29930e86">
+<table id="choicetable_ebc_3mq_fhc"><thead><tr><th align="left" id="d29586e86">
 
 Bubble type
 
-</th><th align="left" id="d29930e89">
+</th><th align="left" id="d29586e89">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d29930e95">
+</th></tr></thead><tbody><tr><td id="d29586e95">
 
 **Single bubble**
 
@@ -46,7 +46,7 @@ Select a single bubble. The side panel appears and the business application deta
 
 If the trigger type of the ServiceNow Otto Business application insights skill is set to **Automatic**, the side panel opens on the **Insights** tab instead. For information on the trigger type, see [Configure ServiceNow Otto for Enterprise Architecture \(EA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/configure-now-assist-ea.md).
 
-</td></tr><tr><td id="d29930e139">
+</td></tr><tr><td id="d29586e139">
 
 **Grouped bubble**
 
@@ -64,7 +64,7 @@ For information on the trigger type, see [Configure ServiceNow Otto for Enterpri
 </td></tr></tbody>
 </table>5.  On the Business application form, fill in the fields.
 
-    For a description of the field values, see [Business application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-apprat-business-application-form.md).
+    For a description of the field values, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-apprat-business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-apprat-business-application-form.md).
 
 6.  Select **Update**.
 

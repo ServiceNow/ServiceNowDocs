@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-01-22"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Google Cloud Platform Storage pattern, GCP storage discovery, GCP persistent disk, GCP disk snapshots, GCP storage volumes, GCP patterns]
 breadcrumb: [GCP discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -128,9 +128,9 @@ The description of the persistent disk.
 |-----|-----------|
 |Disks size \(GB\) \[disks\_size\]|The total size of all attached disks in gigabytes \(GB\).|
 
-## CI relationships
+## CI relationships and references
 
-The Google Cloud Platform \(GCP\) - Storage pattern creates these relationships to support GCP storage discovery.
+The Google Cloud Platform \(GCP\) - Storage pattern creates these relationships and references to support GCP storage discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -139,10 +139,13 @@ The Google Cloud Platform \(GCP\) - Storage pattern creates these relationships 
 |Storage Volume Snapshot \[cmdb\_ci\_storage\_vol\_snapshot\]|Hosted on::Hosts|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]|
 |Storage Volume \[cmdb\_ci\_storage\_volume\]|Replicates to::Replicated by|Storage Volume Snapshot \[cmdb\_ci\_storage\_vol\_snapshot\]|
 |Storage Volume Snapshot \[cmdb\_ci\_storage\_vol\_snapshot\]|Provisioned From::Provisioned|Storage Volume \[cmdb\_ci\_storage\_volume\]|
-|Key Value \[cmdb\_key\_value\]|References|Storage Volume \[cmdb\_ci\_storage\_volume\]|
-|Key Value \[cmdb\_key\_value\]|References|Storage Volume Snapshot \[cmdb\_ci\_storage\_vol\_snapshot\]|
 |Google Datacenter \[cmdb\_ci\_google\_datacenter\]|Hosted on::Hosts|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]|
 |Google Datacenter \[cmdb\_ci\_google\_datacenter\]|Contains::Contained by|Availability Zone \[cmdb\_ci\_availability\_zone\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Storage Volume \[cmdb\_ci\_storage\_volume\]|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Storage Volume Snapshot \[cmdb\_ci\_storage\_vol\_snapshot\]|
 
 ## GCP Tag discovery
 

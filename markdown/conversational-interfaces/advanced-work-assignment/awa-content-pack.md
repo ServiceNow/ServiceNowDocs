@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Analytics &amp; Reporting Solutions, Reference, Advanced Work Assignment, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Platform Analytics Solutions for Advanced Work Assignment

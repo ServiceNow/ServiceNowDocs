@@ -84,8 +84,6 @@ Workplace Core is the core application of the ServiceNow® Workplace Service Del
 
 All Safe Workplace suite applications are available in the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home).
 
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-core/workplace-services-portal-wsd.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-core/workplace-services-portal-wsd.md)**  
-
 -   **[Workplace services on the Employee Center portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-core/workplace-services-on-employee-center.md)**  
 Avail workplace-related services using the Employee Center portal. The Employee Center portal is a unified portal that brings all the employee-related services at one place.
 -   **[Virtual Agent for Workplace Service Delivery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-core/va-conversations-wsd.md)**  

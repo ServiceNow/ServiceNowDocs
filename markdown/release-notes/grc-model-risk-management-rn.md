@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-10-28"
 reading_time_minutes: 3
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # Model Risk Management release notes

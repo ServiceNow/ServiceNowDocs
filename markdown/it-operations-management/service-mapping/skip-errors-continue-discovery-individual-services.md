@@ -1,5 +1,5 @@
 ---
-title: Skip errors to continue discovering an application service
+title: Skip errors to continue discovery
 description: If you know what CIs and connections make up your service instance, you can enable Service Mapping to continue discovery even if there are errors. You can skip errors to troubleshoot later so you can complete mapping most of the service instance, even if some CIs are missing.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/skip-errors-continue-discovery-individual-services.html
@@ -9,24 +9,24 @@ classification: service-mapping
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 4
-breadcrumb: [Fix errors in individual application service maps, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Fix errors in individual service maps, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# Skip errors to continue discovering an application service
+# Skip errors to continue discovery
 
 If you know what CIs and connections make up your service instance, you can enable Service Mapping to continue discovery even if there are errors. You can skip errors to troubleshoot later so you can complete mapping most of the service instance, even if some CIs are missing.
 
 ## Before you begin
 
-Familiarize yourself with the structure of the application service to know which CIs make up the next tier after the problematic CI. If necessary, consult the application service owner to collect necessary information.
+Familiarize yourself with the structure of the service instance to know which CIs make up the next tier after the problematic CI. If necessary, consult the service instance owner to collect necessary information.
 
 Role required: service\_mapping\_admin or admin
 
 ## About this task
 
-Normally, discovery of an application service stops when Service Mapping fails to identify a CI. In this case, the map shows a warning icon instead of the undiscovered CI. There are no CIs or connections going out of the undiscovered CI.
+Normally, discovery of a service instance stops when Service Mapping fails to identify a CI. In this case, the map shows a warning icon instead of the undiscovered CI. There are no CIs or connections going out of the undiscovered CI.
 
-\[Omitted image "MapUndiscoveredCI.png"\] Alt text: An application service map showing an undiscovered CI.
+\[Omitted image "MapUndiscoveredCI.png"\] Alt text: A service map showing an undiscovered CI.
 
 You can overcome the obstacle of the undiscovered CI and restart discovery from the CIs belonging to the next tier after the problematic CI. To do so, add a CI manually if you know what the undiscovered CI is and what the incoming connection of the next tier CI is. Service Mapping uses incoming connections to access a CI for discovery. These connections are referred to as endpoints.
 
@@ -99,7 +99,7 @@ To discover the problematic CI automatically:
 3.  Click **Run discovery**.
 4.  After the discovery process finishes, verify that Service Mapping discovered the CI. If Service Mapping discovered the CI, the map shows the actual CI without the Warning icon \(\[Omitted image "MapWarningIcon.png"\] Alt text: The Warning icon\).
 
-**Parent Topic:**[Fix errors in individual application service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.md)
+**Parent Topic:**[Fix errors in individual service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.md)
 
 **Related topics**  
 

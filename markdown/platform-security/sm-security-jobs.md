@@ -116,7 +116,7 @@ Encrypt all Password2 fields within your secrets groups using the cryptographic 
 
 -   **Secrets Management to Password2**
 
-Re-Encrypt data in your secrets groups using password2 encryption. For details on this encryption type see [Password2 encryption with KMF](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/password-2way-encrypted-fields.md).
+Re-Encrypt data in your secrets groups using password2 encryption. For details on this encryption type see Password2 encryption with KMF.
 
 -   **Secret Group Enforcement**
 

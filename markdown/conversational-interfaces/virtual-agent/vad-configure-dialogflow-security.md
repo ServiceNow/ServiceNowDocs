@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 4
 keywords: [Java Keystore, Google Dialogflow, NLU, JKS, Virtual Agent, private key]
 breadcrumb: [Configure Google Dialogflow ES as the NLU provider for Virtual Agent, Configure NLU in Virtual Agent, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Generate a Java Keystore \(JKS\) file and configure security on your ServiceNow instance

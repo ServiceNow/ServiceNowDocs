@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-11-04"
 reading_time_minutes: 1
-breadcrumb: [Running playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Run playbooks, Use, Workflow Studio, Build workflows]
 ---
 
 # Add an optional activity to a playbook
@@ -27,6 +27,8 @@ Optional activities must be configured for the playbook.
 An administrator configures which optional activities are available, and whether an activity can be added to any stage or only to a single stage. If no optional activities are configured for a playbook, none are available to add. For more information, see [Optional activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/optional-activities.md).
 
 You can't add an optional activity as the first activity in a stage or between two finished activities.
+
+\[Omitted video\] Description: Add an optional activity to a playbook
 
 ## Procedure
 
@@ -61,5 +63,5 @@ If the activity doesn't appear, the selected position might not accept an option
 
 If the activity you need isn't listed, it might not be configured for this stage. Contact your administrator.
 
-**Parent Topic:**[Running playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
+**Parent Topic:**[Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
 

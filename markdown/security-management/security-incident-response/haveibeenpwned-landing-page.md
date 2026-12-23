@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: reference
-last_updated: "2025-07-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [Have I Been Pwned, integration overview, security incident response]
 breadcrumb: [Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 

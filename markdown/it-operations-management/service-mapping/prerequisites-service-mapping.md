@@ -8,7 +8,7 @@ product: Service Mapping
 classification: service-mapping
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 67
+reading_time_minutes: 68
 breadcrumb: [Configuring Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
@@ -2081,7 +2081,10 @@ Oracle PDB Instance \[cmdb\_ci\_db\_ora\_pdb\_instance\]
 
 </td><td>
 
--   Configure [Applicative credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/applicative-creds.md) or [Oracle Wallet authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/oracle-wallet-authentication.md)
+-   Configure [Applicative credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/applicative-creds.md) or use [Oracle Wallet authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/oracle-wallet-authentication.md).
+
+The Oracle credentials stay in a wallet that you manage on the database host or the MID Server host, and they aren't stored on the ServiceNow AI Platform. A central wallet on the MID Server host is currently supported only for Oracle databases running on Linux and UNIX based OS systems, and the MID Server must run on Windows.
+
 -   For Windows, configure [Windows credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/r_WindowsCredentialsForm.md)
 -   For Unix, configure [SSH credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/r_SSHCredentialsForm.md)
 -   For the Oracle database, configure [Oracle database discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/itom-visibility/c_OracleDatabaseDiscovery.md)

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-03-04"
 reading_time_minutes: 3
 breadcrumb: [Self-Solve Performance page, Analyzing assistants, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Deflection details page in Assistant analytics

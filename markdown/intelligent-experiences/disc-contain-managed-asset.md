@@ -23,7 +23,7 @@ This action is available only for managed AI agents in the Agentic AI category. 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
 
 2.  Open the AI asset record for the managed AI agent that you want to deactivate.
 

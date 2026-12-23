@@ -1,18 +1,18 @@
 ---
 title: Assign the value job user
-description: Assign an active user to run value jobs so that Control Tower can calculate value. When the assigned user is inactive, value calculation stops.
+description: Assign an active user to run value jobs so that Super Intelligence Control Tower can calculate value. When the assigned user is inactive, value calculation stops.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/mv-assign-the-value-job-user.html
 release: zurich
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Value, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
 ---
 
 # Assign the value job user
 
-Assign an active user to run value jobs so that Control Tower can calculate value. When the assigned user is inactive, value calculation stops.
+Assign an active user to run value jobs so that Super Intelligence Control Tower can calculate value. When the assigned user is inactive, value calculation stops.
 
 ## Before you begin
 
@@ -26,7 +26,7 @@ If the user becomes inactive, the value job will not run, and the calculation of
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
 2.  Navigate to **Settings** &gt; **Rules and templates** &gt; **Templates** &gt; **Value controls**.
 

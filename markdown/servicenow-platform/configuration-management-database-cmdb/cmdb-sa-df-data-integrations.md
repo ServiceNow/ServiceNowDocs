@@ -7,7 +7,7 @@ release: zurich
 product: Configuration Management Database \(CMDB\)
 classification: configuration-management-database-cmdb
 topic_type: concept
-last_updated: "2026-02-25"
+last_updated: "2026-11-10"
 reading_time_minutes: 3
 keywords: [Data Foundations data integrations tab, discovery patterns attribute coverage, service graph connectors, suggested data integrations, integration status indicators]
 breadcrumb: [Use Data Foundations advisor, CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
@@ -62,9 +62,9 @@ CMDB administrator
 
 |Feature|Description|
 |-------|-----------|
-|Integration overview|Displays the count of all Discovery patterns and Service Graph Connectors contributing CI data to your principal classes in the CMDB.|
+|Integration overview|Displays a **Discovery patterns** card and a **Service Graph Connectors** card, each showing the number of suggested sources for your principal classes.|
 |Status indicators|Check whether Discovery patterns are active and Service Graph Connectors are installed with active connections. For more information, see [Reviewing data integrations for Data Foundations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-integration-details.md).|
-|Attribute coverage insights|Select the **Attribute coverage** link next to the integration to review which CI attributes it populates for your principal classes. For more information, see [Evaluate Data Foundations data integration coverage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-evaluate-data-integration.md).|
+|Attribute coverage insights|Select the link in the **Supported CI classes** field of a source to review which CI attributes it populates for your principal classes. For more information, see [Evaluate Data Foundations data integration coverage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-evaluate-data-integration.md).|
 |Access integration details|Configure integrations to improve attribute coverage. For more information, see [Evaluate Data Foundations data integration coverage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-evaluate-data-integration.md).|
-|Suggested integrations|Displays integrations that are recommended but not yet installed, based on the selected advisor scope. For more information, see [View suggested integrations for the Data Foundations advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-sugg-integ.md).|
+|Suggested integrations|Lists the sources that the advisor suggests for your principal classes, including sources that aren't installed. For more information, see [Evaluate Data Foundations data integration coverage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-evaluate-data-integration.md).|
 

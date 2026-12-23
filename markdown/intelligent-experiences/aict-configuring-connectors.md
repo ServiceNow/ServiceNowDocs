@@ -25,6 +25,8 @@ Discover AI assets running on external platforms and hyperscaler environments to
 
 For the complete list of supported service graph connectors, their prerequisites, and connector-specific configuration fields, see the [Super Intelligence Control Tower- AI Discovery Connectors \[KB2986990\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2986990) article in the Now Support Knowledge Base.
 
+The Veza access intelligence connector enriches AI agents already in your inventory with access risk scores and severity levels. For more information, see [Create an AI connection for Veza access intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-create-ai-connection-veza.md).
+
 ## How connectors discover AI assets
 
 When you create an AI connection using a connector, Control Tower performs the following:
@@ -52,6 +54,8 @@ Discovery connectors and trace connectors both discover AI assets and feed the s
 
 -   **[Create an AI connection for discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-create-ai-connection-discovery.md)**  
 Bring AI assets from an external platform into your AI asset inventory by creating an AI connection. Super Intelligence Control Tower authenticates to the platform using your credentials and imports assets on a schedule, so they're governed and monitored alongside AI systems built natively on ServiceNow.
+-   **[Create an AI connection for Veza access intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-create-ai-connection-veza.md)**  
+Connect Super Intelligence Control Tower to Veza using OAuth 2.0 so that agent risk scores and severity levels from Veza access intelligence appear in the agent map. Since Veza is an enrichment connector, it doesn't import new assets.
 
 **Parent Topic:**[Configuring integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-configuring-integrations.md)
 

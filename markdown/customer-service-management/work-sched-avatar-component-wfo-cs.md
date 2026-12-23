@@ -46,15 +46,15 @@ Role required: admin, workspace\_admin, or ui\_builder\_admin​
 
     The Components pop-up screen appears.
 
-<table id="choicetable_jbw_3mm_ntb"><thead><tr><th align="left" id="d107263e220">
+<table id="choicetable_jbw_3mm_ntb"><thead><tr><th align="left" id="d109051e220">
 
 To
 
-</th><th align="left" id="d107263e223">
+</th><th align="left" id="d109051e223">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d107263e229">
+</th></tr></thead><tbody><tr><td id="d109051e229">
 
 **Add the Avatar component**
 
@@ -67,7 +67,7 @@ In the configure tab, set the size, user name, and tooltip.1.  In the **Size** m
 5.  In the **Tooltip text** menu, type **!@state.cardProps.assignedTo**.
 
 
-</td></tr><tr><td id="d107263e292">
+</td></tr><tr><td id="d109051e292">
 
 **Add the Label Value Tabbed component**
 

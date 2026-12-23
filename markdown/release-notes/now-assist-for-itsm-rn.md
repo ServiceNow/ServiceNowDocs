@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 23
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for IT Service Management \(ITSM\) release notes
@@ -423,7 +423,7 @@ The ServiceNow® ServiceNow Otto for IT Service Management \(ITSM\) application 
 
     Agentic workflows and AI agents included with your applications require additional security configuration. If you select **Users with selected roles** for your user access security controls for an agentic workflow or AI agent, you must add the installed roles, or they will not execute. See the documentation for the agentic workflow or AI agent for the specific roles you must add.
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
     The new default behavior works as follows:
 

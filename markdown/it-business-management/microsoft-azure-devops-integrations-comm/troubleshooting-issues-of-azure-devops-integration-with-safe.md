@@ -68,6 +68,19 @@ Sprints are not linked with SAFe features
 
 Features can be linked to the PI but not with the sprints, as it's not supported in SAFe. Select the PI iteration path in the feature in the Azure DevOps portal, which should link the feature to the PI in SAFe.
 
+</td></tr><tr><td>
+
+A PI or SAFe sprint is not exported from ServiceNow to Azure DevOps.
+
+</td><td>
+
+-   Ensure that **Export Work Items** and **Sync Sprints** are selected on the Azure DevOps project.
+-   Ensure that the project has an **Agile Release Train** and an **ART Iteration Path**.
+-   Ensure that the PI is in the Draft, Planning, or Current state. PIs in other states aren't exported.
+-   Ensure that the PI is exported first. A SAFe sprint isn't exported until its PI is.
+-   Ensure that a Team Integration Settings record exists for each SAFe team whose sprints you want linked to an Azure DevOps team.
+-   Make the change in the UI. Changes made by a script or an import aren't exported.
+
 </td></tr></tbody>
 </table>**Related topics**  
 

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/now-intelligence/ai-data
 release: zurich
 topic_type: concept
 last_updated: "2026-03-25"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [AI Data Explorer, implementation, semantic layer, query generation]
 breadcrumb: [Configure, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
@@ -21,6 +21,7 @@ Use this checklist to verify that AI Data Explorer is properly configured and re
 
 -   Verify that the AI Data Explorer application is installed.
 -   Verify that required AI skills are activated.
+-   Decide whether to run AI Data Explorer initially in agentic or non-agentic mode. You can reverse your decision later. For more information, see [Agentic mode in AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/now-intelligence/agentic-mode-overview.md).
 -   Enable Record Level Analysis in the Analytics Exploration skill to get better insights.
 -   Check the base health of Query Generation using the [Query Generation Health page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/now-intelligence/querygen-health-page.md).
 -   Confirm that AI Search is active.

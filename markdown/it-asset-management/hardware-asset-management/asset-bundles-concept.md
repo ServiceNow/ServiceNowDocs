@@ -20,12 +20,12 @@ An asset bundle comprises consumable and hardware assets.
 
 |Component|Model category|
 |---------|--------------|
-|Apple MacBook W9576XA|hardware asset|
-|Samsung monitor B2156C|hardware asset|
-|Logitech mouse PB567VT|consumable|
-|Apple keyboard MT65021R|consumable|
+|Apple MacBook W9576XA|Computer|
+|Samsung monitor B2156C|Monitor|
+|Logitech mouse PB567VT|Consumable|
+|Apple keyboard MT65021R|Consumable|
 
-Asset bundles are based on bundled models. A bundled model is a grouping of models. For more information on bundled models, see [Bundled models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/product-catalog/c_CreatingBundledModels.md).
+Asset bundles are based on bundled models. A bundled model is a grouping of models. To use a model for an asset bundle, select the **Bundle assets** check box on the model. For more information on bundled models, see [Bundled models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/product-catalog/c_CreatingBundledModels.md).
 
 Existing assets from stockrooms are used to create an asset bundle. Only assets that are in the **In stock** status and **Available** substatus are added to an asset bundle. If you want to exclude any assets, you must remove the asset from the bundle. For more information about asset exclusion, see [Hardware Asset Management license exclusion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/hardware-asset-management/ham-license-exclusion.md). Assets that are part of an asset bundle aren’t available as individual assets. No CIs are associated with an asset bundle.
 

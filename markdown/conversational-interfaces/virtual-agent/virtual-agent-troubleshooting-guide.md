@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 4
 keywords: [Debug, Virtual Agent, interaction records, topic]
 breadcrumb: [Getting started with Assistant Designer Asset library, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Debug a Virtual Agent topic

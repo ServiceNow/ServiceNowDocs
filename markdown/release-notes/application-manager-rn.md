@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-10-28"
 reading_time_minutes: 2
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # Application Manager release notes
@@ -32,7 +32,7 @@ See [Application Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNo
 
 -   **Upgrade information**
 
-    Application Manager is active by default on instances on the Zurich release. Upgrade your instance to Zurich patch 4 or later to use the latest features. For information about upgrading your ServiceNow AI Platform instance, see [Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-prepare-landing-page.md).
+    Application Manager is active by default on instances on the Zurich release. Upgrade your instance to Zurich patch 4 or later to use the latest features. For information about upgrading your ServiceNow AI Platform instance, see .
 
 
 ## Accessibility and localization

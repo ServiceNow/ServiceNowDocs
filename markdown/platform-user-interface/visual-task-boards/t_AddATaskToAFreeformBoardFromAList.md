@@ -30,7 +30,7 @@ You can add cards from multiple task tables, such as Incident or Problem, to the
 
 2.  Perform either of the following actions.
 
-<table id="choicetable_vpk_rrn_jq"><tbody><tr><td id="d57287e90">
+<table id="choicetable_vpk_rrn_jq"><tbody><tr><td id="d58172e90">
 
 **Add one task**
 
@@ -38,7 +38,7 @@ You can add cards from multiple task tables, such as Incident or Problem, to the
 
 Right-click a record and select **Add to Visual Task Board**.
 
-</td></tr><tr><td id="d57287e102">
+</td></tr><tr><td id="d58172e102">
 
 **Add multiple tasks**
 

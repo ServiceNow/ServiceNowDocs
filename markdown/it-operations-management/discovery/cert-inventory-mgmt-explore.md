@@ -56,7 +56,9 @@ Management of TLS certificates by maintaining a centralized inventory, prioritiz
 
 </td><td>
 
-Certificate Administrator \[sn\_disco\_certmgmt.pki\_admin\]
+Discovery administrator \[discovery\_admin\]
+
+Certificate administrator \[sn\_disco\_certmgmt.pki\_admin\]
 
 </td></tr><tr><td>
 
@@ -68,7 +70,7 @@ Automated features to streamline tracking, preventing manual oversight of a larg
 
 </td><td>
 
-Certificate User\[sn\_disco\_certmgmt.pki\_user\]
+Certificate user\[sn\_disco\_certmgmt.pki\_user\]
 
 </td></tr><tr><td>
 
@@ -80,7 +82,7 @@ A secure and compliant certificate environment is maintained by overseeing, appr
 
 </td><td>
 
-Certificate Approver \[pki\_approver\]
+Certificate approver \[sn\_disco\_certmgmt.pki\_approver\]
 
 </td></tr></tbody>
 </table>

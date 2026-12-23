@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [Microsoft Graph Security API, installation, configuration]
 breadcrumb: [Set up instance, Microsoft Graph Security API alert ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -32,15 +33,15 @@ Role required: sn\_si.admin
 
 4.  In the Alert Ingestions Configuration dialog that is displayed, fill in the fields.
 
-<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d70062e134">
+<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d73038e140">
 
 Field
 
-</th><th align="left" id="d70062e137">
+</th><th align="left" id="d73038e143">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d70062e143">
+</th></tr></thead><tbody><tr><td id="d73038e149">
 
 **Name**
 
@@ -48,7 +49,7 @@ Description
 
 Name of the Microsoft Azure Cloud instance. You can enter only alphanumeric values and hyphens \(-\) in this field.
 
-</td></tr><tr><td id="d70062e158">
+</td></tr><tr><td id="d73038e164">
 
 **Tenant ID**
 
@@ -56,7 +57,7 @@ Name of the Microsoft Azure Cloud instance. You can enter only alphanumeric valu
 
 The Microsoft Azure Tenant ID. This is the instance from which all the alerts in the Microsoft Azure portal are retrieved.
 
-</td></tr><tr><td id="d70062e173">
+</td></tr><tr><td id="d73038e179">
 
 **Client ID**
 
@@ -64,7 +65,7 @@ The Microsoft Azure Tenant ID. This is the instance from which all the alerts in
 
 The Client ID for the application that you have registered in the Microsoft Azure portal. See [Configure the Microsoft Azure portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/security-incident-response/ms-graph-configure-azure.md) for details.
 
-</td></tr><tr><td id="d70062e198">
+</td></tr><tr><td id="d73038e204">
 
 **Client Secret**
 

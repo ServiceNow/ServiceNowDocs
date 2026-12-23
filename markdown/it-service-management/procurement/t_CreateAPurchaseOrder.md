@@ -8,7 +8,7 @@ product: Procurement
 classification: procurement
 topic_type: task
 last_updated: "2025-07-31"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Procurement purchase order management for assets, Procurement, Asset Management, IT Service Management]
 ---
 
@@ -26,15 +26,21 @@ For example, an organization can create a purchase order to buy 20 laptop comput
 
 You can also use a transfer order if an asset is already owned by an organization. A transfer order is used to internally transfer assets from one stockroom to another instead of purchasing the assets. For example, a company stockroom in New York has five laptops that are needed in Boston. You create a transfer order to move the laptops from the New York stockroom to the Boston stockroom.
 
-After you create a purchase order, the **Receiving Slip** related list is available on the Purchase Order form. A receiving slip is created manually or automatically when the item is received. The **Receiving Slip** related list shows all receiving slips related to the purchase order. After a receiving slip is added to a purchase order, all fields on the purchase order record become read-only.
+After you create a purchase order, the **Receiving Slip** related list is available on the Purchase Order form. A receiving slip is created manually or automatically when the item is received. The **Receiving Slip** related list shows all receiving slips related to the purchase order.
+
+A receiving slip does not make the purchase order read-only. The fields you can edit depend on the purchase order status.
+
+-   Requested: You can edit all fields except Number, Status, Total cost, Ordered, Received, and Initial request.
+-   Ordered or Pending Delivery: Vendor, Ship to, PO date, Shipping, Terms, Ship rate, Requested by, Requested, and Contract fields are also read-only.
+-   Received, Canceled, or Suspended: You can't edit any fields.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Procurement** &gt; **Orders** &gt; **Purchase Orders**.
 
-2.  Click **New**.
+2.  Select **New**.
 
-3.  Complete the form.
+3.  On the form, fill in the fields.
 
 <table id="id_tjv_lqc_xwb"><thead><tr><th>
 
@@ -74,7 +80,7 @@ Ship to
 
 </td><td>
 
-The stockroom to which the items on the purchase order should be shipped.**Note:** This field is required but doesn't affect creating requisitions for software on Coupa.
+The stockroom to which the items on the purchase order should be shipped.**Note:** This field is required and you can't submit the purchase order without it. But it doesn't affect creating requisitions for software on Coupa.
 
 </td></tr><tr><td>
 
@@ -90,7 +96,7 @@ Status
 
 </td><td>
 
-The status of the purchase order: **Canceled**, **Ordered**, **Received**, **Requested**, or **Suspended**.
+The status of the purchase order: **Canceled**, **Ordered**, **Pending Delivery**, **Received**, **Requested**, or **Suspended**.**Note:** This field is read-only. The status changes as you process the purchase order, for example when you select **Order** or **Cancel**, or when you receive items. The system sets the status to **Pending Delivery** when assets are created before delivery.
 
 </td></tr><tr><td>
 
@@ -204,7 +210,7 @@ Expected delivery
 
 </td><td>
 
-The date the items associated with the purchase order are expected to arrive in the stockroom identified in the **Ship to** field. This field can’t be edited when the purchase order has a **Status** of **Received** or **Canceled**. \(For more information about this field, see[Purchase order expected delivery date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-asset-management/r_SetExpectDelDateOnPurchOrder.md).\)
+The date the items associated with the purchase order are expected to arrive in the stockroom identified in the **Ship to** field. This field can’t be edited when the purchase order has a **Status** of **Received**, **Canceled**, or **Suspended**. \(For more information about this field, see[Purchase order expected delivery date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-asset-management/r_SetExpectDelDateOnPurchOrder.md).\)
 
 </td></tr><tr><td>
 
@@ -247,12 +253,17 @@ Vendor account
 The vendor account related with the purchase order.
 
 </td></tr></tbody>
-</table>4.  Click **Submit**.
+</table>4.  Select **Submit**.
 
 
 ## What to do next
 
-Add purchase order line items to specify what you are ordering from this vendor.
+After you submit the purchase order, add the items you want to order, and then place the order.
+
+1.  On the Purchase order line items related list, select **New** and add a line for each item.
+2.  Select **Order**.
+
+You can add lines only while the purchase order Status is Requested. The Order button appears after the purchase order has at least one line. When you select**Order**, the Status changes to Ordered, and the Ordered field is set.
 
 -   **[Create a purchase order line item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/procurement/t_CreateAPurchaseOrderLineItem.md)**  
 After you save a new purchase order, you create purchase order line item records to specify the individual items to order.

@@ -166,7 +166,7 @@ Actual Count
 
 </td><td>
 
-The actual count from the success goal.This field appears only when **Goal Type** is is set to **Count**.
+The actual count from the success goal.This field appears only when **Goal Type** is set to **Count**.
 
 </td></tr><tr><td>
 

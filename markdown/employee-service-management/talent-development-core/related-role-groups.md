@@ -36,15 +36,15 @@ Role required: sn\_skills\_int.job\_arch\_admin
 
 6.  Either create your related role group manually or by selecting from the recommendations.
 
-<table id="choicetable_at3_cbk_s1c"><thead><tr><th align="left" id="d218164e118">
+<table id="choicetable_at3_cbk_s1c"><thead><tr><th align="left" id="d223244e118">
 
 Method
 
-</th><th align="left" id="d218164e121">
+</th><th align="left" id="d223244e121">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d218164e127">
+</th></tr></thead><tbody><tr><td id="d223244e127">
 
 **Add from recommendations**
 
@@ -59,7 +59,7 @@ After linking, the role groups aren't displayed in the recommendations list.
 
 **Note:** The recommendation panel is only displayed if data is available in the sn\_skills\_int\_role\_level\_m2m\_ind\_title table.
 
-</td></tr><tr><td id="d218164e163">
+</td></tr><tr><td id="d223244e163">
 
 **Manually**
 

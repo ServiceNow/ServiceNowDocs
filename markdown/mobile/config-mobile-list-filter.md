@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/mobile/config-mobile-list-filter.html
 release: zurich
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-10"
 reading_time_minutes: 5
 breadcrumb: [Mobile list screen filters, List screen, Mobile screen types, Mobile screens, Mobile app components, Building mobile apps, Mobile Platform]
 ---
@@ -38,13 +38,13 @@ For information about configuring map screens, see [Configure a map screen](http
 
 3.  Select the **Screens** category and select the list screen where you want to configure a custom filter.
 
-4.  In the List Screen form, scroll down to the **Screen Settings** section and verify that the **Hide filters** toggle is turned off.
+4.  In the **General Settings** section, verify that the **Hide filters** toggle is turned off.
 
     **Note:**
 
     -   Turning off the **Hide filters** toggle makes sure that filters are visible in your app.
     -   Enabling filters also enables sorting functionality for list and map screens.
-5.  In the List Screen form, scroll down to the **Custom filter** section and select **New**.
+5.  Under **Advanced settings**, find the **Custom filter** section and select **New**.
 
 6.  In the Filter form, complete the fields as needed.
 
@@ -110,7 +110,7 @@ Filter categories help users to filter records by specific item streams. At leas
     |Table|The table that is the target of the filter category. Select a table from the drop-down list.|
     |Filter conditions|Filter conditions determine which fields users can filter on. Select **New** to configure a filter condition.|
 
-8.  In the Filter Condition form, complete the following fields as needed to create filter conditions to help users filter information on a screen after they set their preferred filtering criteria.
+8.  In the Filter Condition form, complete the following fields to create filter conditions to help users filter information on a screen after they set their preferred filtering criteria.
 
     **Note:** At least one filter condition or one item sorting must be defined for the custom filter to work.
 

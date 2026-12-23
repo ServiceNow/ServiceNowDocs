@@ -9,7 +9,7 @@ classification: delegated-development-and-deployment
 topic_type: task
 last_updated: "2025-08-20"
 reading_time_minutes: 1
-breadcrumb: [Administer, Delegated Development, Planning your application, Building applications]
+breadcrumb: [Administer, Delegated Development, Application planning, Building applications]
 ---
 
 # Delegating deployment permissions

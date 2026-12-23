@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/order-management/deal-registration-approvals-overview.html
 release: zurich
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Deal registration approvals and tasks, Deal Registration, Partner Relationship Management, Configure, Sales Customer Relationship Management]
 ---

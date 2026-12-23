@@ -1,6 +1,6 @@
 ---
-title: Enable traffic-based discovery for an application service
-description: Make Service Mapping use traffic-based connections to discover CIs making up an application service.
+title: Enable traffic-based discovery for a service instance
+description: Make Service Mapping use traffic-based connections to discover CIs making up a service instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/enable-traffic-based-discovery-business-service.html
 release: zurich
@@ -9,12 +9,12 @@ classification: service-mapping
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Map a single application service using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map a single service instance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# Enable traffic-based discovery for an application service
+# Enable traffic-based discovery for a service instance
 
-Make Service Mapping use traffic-based connections to discover CIs making up an application service.
+Make Service Mapping use traffic-based connections to discover CIs making up a service instance.
 
 ## Before you begin
 
@@ -34,7 +34,7 @@ Service Mapping can discover and map configuration items \(CIs\) following their
 
     2.  Click **View Your Services** on the **Completed** tile.
 
-    3.  Select the relevant application service.
+    3.  Select the relevant service instance.
 
     4.  Click **Additional Info**.
 
@@ -52,11 +52,11 @@ Service Mapping can discover and map configuration items \(CIs\) following their
 
         The list of services displays services in Operational status.
 
-    4.  Select the relevant application service.
+    4.  Select the relevant service instance.
 
     5.  Click the **Open Preview** icon.
 
-        \[Omitted image "workspace-all-services-open-preview.png"\] Alt text: Open Preview icon next to the selected application service.
+        \[Omitted image "workspace-all-services-open-preview.png"\] Alt text: Open Preview icon next to the selected service instance.
 
         The Details pane opens on the right.
 
@@ -65,5 +65,5 @@ Service Mapping can discover and map configuration items \(CIs\) following their
     7.  Click **Update**.
 
 
-**Parent Topic:**[Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
+**Parent Topic:**[Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
 

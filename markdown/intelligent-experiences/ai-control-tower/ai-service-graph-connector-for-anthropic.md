@@ -1,6 +1,6 @@
 ---
 title: AI Service Graph Connector for Anthropic
-description: The AI Service Graph Connector for Anthropic discovers and imports AI Models and tracks usage data \(per-user AI asset cost\) into ServiceNow Control Tower.
+description: The AI Service Graph Connector for Anthropic discovers and imports AI Models and tracks usage data \(per-user AI asset cost\) into ServiceNow Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/ai-service-graph-connector-for-anthropic.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-07-14"
 reading_time_minutes: 1
-breadcrumb: [Service Graph Connectors for AI Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Service Graph Connectors for AI Control Tower, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI Service Graph Connector for Anthropic
 
-The AI Service Graph Connector for Anthropic discovers and imports AI Models and tracks usage data \(per-user AI asset cost\) into ServiceNow Control Tower.
+The AI Service Graph Connector for Anthropic discovers and imports AI Models and tracks usage data \(per-user AI asset cost\) into ServiceNow Super Intelligence Control Tower.
 
 ## Download apps from the Store
 

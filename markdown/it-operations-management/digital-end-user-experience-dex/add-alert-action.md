@@ -40,3 +40,5 @@ Role required: sn\_dex.admin
 5.  Select **Add Resolution**.
 
 
+**Parent Topic:**[Creating a metric rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/digital-end-user-experience-dex/create-metric-rules-dex.md)
+

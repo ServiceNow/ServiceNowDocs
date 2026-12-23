@@ -1,6 +1,6 @@
 ---
 title: Include CIs based on classes in tag-based discovery
-description: Use CI classes to identify which CIs Service Mapping includes in application services during tag-based discovery. By default, this list appears empty and includes all CIs belonging to all CI classes. Define CI classes and allow only CIs belonging to these classes or their extensions to participate in tag-based discovery.
+description: Use CI classes to identify which CIs Service Mapping includes in service instances during tag-based discovery. By default, this list appears empty and includes all CIs belonging to all CI classes. Define CI classes and allow only CIs belonging to these classes or their extensions to participate in tag-based discovery.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/include\_cis\_tag\_discovery\_configuration.html
 release: zurich
@@ -14,7 +14,7 @@ breadcrumb: [Tag-based discovery configuration, Advanced Service Mapping configu
 
 # Include CIs based on classes in tag-based discovery
 
-Use CI classes to identify which CIs Service Mapping includes in application services during tag-based discovery. By default, this list appears empty and includes all CIs belonging to all CI classes. Define CI classes and allow only CIs belonging to these classes or their extensions to participate in tag-based discovery.
+Use CI classes to identify which CIs Service Mapping includes in service instances during tag-based discovery. By default, this list appears empty and includes all CIs belonging to all CI classes. Define CI classes and allow only CIs belonging to these classes or their extensions to participate in tag-based discovery.
 
 ## Before you begin
 

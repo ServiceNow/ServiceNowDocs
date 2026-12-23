@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-02-02"
 reading_time_minutes: 3
 breadcrumb: [Virtual Agent API reference, Virtual Agent API, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Common errors in Virtual Agent API

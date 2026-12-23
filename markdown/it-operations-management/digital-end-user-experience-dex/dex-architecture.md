@@ -7,7 +7,7 @@ release: zurich
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 5
 breadcrumb: [Explore, Digital End-User Experience, IT Operations Management]
 ---
@@ -37,7 +37,7 @@ DEX uses a set of new multi-tenant, cloud-native services called ServiceNow shar
 -   The instance also pushes data, such as DEX policies, to the agent via this bi-directional channel.
 -   The ServiceNow shared services use the ServiceNow Hermes Messaging Service and Stream Connect to isolate your organization’s data.
 
-    For more information, see [Hermes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/hermes-messaging-service.md) and [Stream Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/integrate-applications/stream-connect-quick-start.md).
+    For more information, see [Hermes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/hermes-messaging-service.md) and Stream Connect.
 
 -   Raw metrics collected from endpoints are processed further using the shared services and eventually pushed to your ServiceNow instance.
 -   In addition, some of the configuration device metrics and agent heartbeats are directly pushed to the ServiceNow instance. The operation is performed over a secured HTTPS channel via a REST endpoint.
@@ -56,7 +56,7 @@ There are various security measures to promote that the scripts are run securely
 
 -   Role-based access: All actions are available to only specific roles and user criteria within ServiceNow. For example, advanced actions can be assigned to the DEX engineer role and basic actions to the Service Desk.
 
-    For more information, see [Configure the Remedial Actions Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/config-remedial-action-fw.md).
+    For more information, see Configure the Remedial Actions Framework.
 
 -   Audit: All action runs are audited in the Remedial Action Executions table \(ssn\_reacf\_remedial\_action\_execution\).
 

@@ -1,5 +1,5 @@
 ---
-title: Execute suggested resolutions from incident investigation with DEX
+title: Execute suggested resolutions from incidents with DEX
 description: Review and execute suggested resolutions from the Investigation tab of incident records to resolve detected issues on DEX monitored devices.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/digital-end-user-experience-dex/review-apply-suggested-resolutions.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Suggested resolutions and remedial actions, Incident diagnostics and suggested resolutions, DEX for service desk agents, Digital End-User Experience, IT Operations Management]
 ---
 
-# Execute suggested resolutions from incident investigation with DEX
+# Execute suggested resolutions from incidents with DEX
 
 Review and execute suggested resolutions from the Investigation tab of incident records to resolve detected issues on DEX monitored devices.
 

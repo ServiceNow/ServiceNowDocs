@@ -35,19 +35,21 @@ The following roles apply to standard change proposal templates:
 -   `sn_change_write`: Create and edit standard change templates.
 -   `admin`: Perform all standard change proposal actions.
 
-For the complete role list, see [Components installed with ITSM Roles - Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/installed-with-cm-itsm-roles.md).
+For the complete role list, see [Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/installed-with-cm-itsm-roles.md).
 
 ## Procedure
 
-1.  |Field|Description|
-|-----|-----------|
-|Short description|Short description of the standard change proposal template.|
-|Category|Category under which the template is published. For example, Server Standard Changes.|
-|Assignment Group|Group assigned to change requests created from the standard change template.|
-|Assigned to|User assigned to change requests created from the standard change template.|
-|Configuration item|Configuration item affected by change requests created from the standard change template.|
-|Sample Change Requests|Change requests provided as samples for the change that you propose. The Change Management team reviews the requests as a part of the approval process.|
-|Change Request values|Fixed field values applied to change requests created from the standard change template. These values define the repeatable, low-risk part of the change that is approved as a standard change. The available fields are governed by the catalog properties. For more information, see [Configure standard change catalog properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/t_ConfigureTheStandardChangeCatalog.md)|
+1.  Navigate to **All** &gt; **Change** &gt; **Standard Change** &gt; **My Proposals**, select **New**, and fill in the fields on the form.
+
+    |Field|Description|
+    |-----|-----------|
+    |Short description|Short description of the standard change proposal template.|
+    |Category|Category under which the template is published. For example, Server Standard Changes.|
+    |Assignment Group|Group assigned to change requests created from the standard change template.|
+    |Assigned to|User assigned to change requests created from the standard change template.|
+    |Configuration item|Configuration item affected by change requests created from the standard change template.|
+    |Sample Change Requests|Change requests provided as samples for the change that you propose. The Change Management team reviews the requests as a part of the approval process.|
+    |Change Request values|Fixed field values applied to change requests created from the standard change template. These values define the repeatable, low-risk part of the change that is approved as a standard change. The available fields are governed by the catalog properties. For more information, see [Configure standard change catalog properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/t_ConfigureTheStandardChangeCatalog.md)|
 
 2.  Select **Save**.
 

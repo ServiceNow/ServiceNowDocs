@@ -44,8 +44,6 @@ A data domain is a collection of information objects. ServiceNow Discovery finds
 7.  Select **Save**.
 
 
-**Parent Topic:**[Configure information data domains](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-setup-info-data-domains.md)
-
 **Related topics**  
 
 

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 5
 breadcrumb: [Conversational SMS Integration with Twilio, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring Conversational SMS Integration with Twilio

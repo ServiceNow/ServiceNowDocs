@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/email-recommendations-nacm.html
 release: zurich
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 keywords: [Now Assist, Now Assist context menu, Generative AI, Gen AI, Streamline]
 breadcrumb: [ServiceNow Otto context menu, AI Experiences, Exploring AI Admin Hub, AI Admin Hub, Enable AI experiences]

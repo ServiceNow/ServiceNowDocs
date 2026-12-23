@@ -26,10 +26,10 @@ You can create a custom HTTPS protocol profile to specify the credentials and ce
 
 Mutual authentication causes the web service provider and consumer to authenticate with each other before communicating. You must configure a REST or SOAP message to support mutual authentication.
 
--   Outbound REST: Create a REST message using basic authentication.
+-   Outbound REST: Create a REST message using mutual authentication.
 -   Outbound SOAP: Create a SOAP message using mutual authentication.
 
-**Note:** Mutual authentication is not available when making outbound web service calls through a MID Server.
+**Note:** Mutual authentication is not available when making outbound web service calls through a MID Server when using REST Message V2. Instead, use Integration Hub, which requires a paid subscription.
 
 ## Procedure
 
@@ -69,13 +69,15 @@ Enter the port number for connections that use this protocol.
 
 </td></tr><tr><td>
 
-Check box
+Keystore
 
 </td><td>
 
 Select the client certificate the protocol uses to authenticate itself with the web service provider. The certificate must have a **Type** value of Java Key Store or PKCS12 Key Store.
 
 </td></tr></tbody>
-</table>
+</table>4.  Click **Validate Keystore** to confirm that the keystore is configured correctly.
+
+
 **Parent Topic:**[Outbound web service mutual authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/api-reference/web-services/c_OutboundWebServicesMutualAuth.md)
 

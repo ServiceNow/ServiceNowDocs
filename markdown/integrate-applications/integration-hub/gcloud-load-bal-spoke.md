@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Cloud Load Balancer spoke v1.0.1 is the latest version.
+Google Cloud Load Balancer spoke v1.0.3 is the latest version.
 
 ## Supported versions
 

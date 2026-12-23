@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 2
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # Return Merchandise Authorization release notes
@@ -31,7 +31,7 @@ See [Return Merchandise Authorization](https://raw.githubusercontent.com/Service
 
 -   **Browser requirements**
 
-    Starting with the Zurich release, RMA Case Management for Sales Customer Relationship Management doesn't support mobile devices and Internet Explorer. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+    Starting with the Zurich release, RMA Case Management for Sales Customer Relationship Management doesn't support mobile devices and Internet Explorer. For more information, see .
 
 
 **Parent Topic:**[Sales Customer Relationship Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/sales-order-management-rn-landing.md)

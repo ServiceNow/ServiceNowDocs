@@ -20,6 +20,8 @@ Review AI Search logs and history to analyze performance and diagnose issues. Vi
 Review AI Search ingestion and indexing events by viewing log messages.
 -   **[View all AI Search log messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/view-all-log-ais.md)**  
 Review AI Search events by viewing log messages.
+-   **[Monitor the AI Search indexing event queue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/monitor-indexing-event-queue-ais.md)**  
+Review events in the AI Search indexing queue.
 -   **[Review ingestion history for an indexed source](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/review-history-indexed-source-ais.md)**  
 View processing results and performance statistics associated with an ingestion event for an indexed source.
 -   **[Enable session debugging for AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/session-debugging-ais.md)**  

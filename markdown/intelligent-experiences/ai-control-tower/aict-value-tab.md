@@ -1,6 +1,6 @@
 ---
 title: Value tab in Super Intelligence Control Tower
-description: Use the Value dashboard page to gain insights into the value realized from multiple types of AI systems, view data about user engagement and feed₹back, and adoption of every type of AI system in your organization.
+description: Use the Value dashboard page to gain insights into the value realized from multiple types of AI systems, view data about user engagement and feedback, and adoption of every type of AI system in your organization.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/aict-value-tab.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 6
-breadcrumb: [Control Tower Home, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Home, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Value tab in Super Intelligence Control Tower
 
-Use the Value dashboard page to gain insights into the value realized from multiple types of AI systems, view data about user engagement and feed₹back, and adoption of every type of AI system in your organization.
+Use the Value dashboard page to gain insights into the value realized from multiple types of AI systems, view data about user engagement and feedback, and adoption of every type of AI system in your organization.
 
 The Value dashboard page contains visualizations that help you assess the value of your AI systems. Creator skills are included in the Value dashboard page. Value metrics for creator skills are aggregated across non-production and production instances. You need to have the AI steward role to view this dashboard.
 

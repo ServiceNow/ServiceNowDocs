@@ -8,13 +8,15 @@ product: Now Assist for Software Asset Management \(SAM\)
 classification: now-assist-for-software-asset-management-sam
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Otto for Software Asset Management \(SAM\), Software Asset Management, IT Asset Management]
 ---
 
 # Using generative AI skills in ServiceNow Otto for Software Asset Management \(SAM\)
 
 If you have a Software Asset Management manager role, you can use generative AI capabilities to streamline your daily Software Asset Management workflow.
+
+For new installations of ServiceNow Otto for SAM version 14.0.0 \(Australia Patch 10, Brazil Patch 4\), all AI skills are now deactivated by default. An administrator must activate them before use. To activate them, see Activate an AI skill. Existing users upgrading from an earlier version retain their existing activation settings.
 
 -   **[Generate publisher compliance summaries by using ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/now-assist-for-software-asset-management-sam/summarize-publisher-compliance-now-assist-sam.md)**  
 Generate a summary for a publisher that covers software deployment, license compliance, configuration health, and optimization. Use the summary to gain insight into the publisher estate without reviewing each product separately.

@@ -17,7 +17,7 @@ breadcrumb: [Configure agentic workflows, Configure, Now Assist in Contract Mana
 
 Configure Conversational contract search and insights skill to enable searching information in contracts using natural language and dialogue-driven queries, making it easier to find relevant information.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 Complete the following steps to configure Conversational contract search and insights.
 

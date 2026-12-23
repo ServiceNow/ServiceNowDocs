@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-08-19"
 reading_time_minutes: 1
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # Autonomous Workforce release notes

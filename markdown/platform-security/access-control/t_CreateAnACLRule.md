@@ -145,7 +145,7 @@ Security Attribute Condition
 
 </td><td>
 
-Use this section to define what the user can access based on user and environment criteria. For more information, see [Security Attributes fundamentals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/access-control/security-attribute-fundamentals.md).**Note:** The Condition field is case-sensitive.
+Use this section to define what the user can access based on user and environment criteria. For more information, see [Security attributes fundamentals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/access-control/security-attribute-fundamentals.md).**Note:** The Condition field is case-sensitive.
 
 </td></tr><tr><td>
 

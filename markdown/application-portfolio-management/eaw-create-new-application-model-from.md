@@ -31,8 +31,6 @@ Add an application model to a value stream for better management of your applica
 |Short description|A brief description of the model.|
 |Comments|Information about the model that would be helpful for others to know.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

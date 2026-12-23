@@ -18,7 +18,7 @@ You can identify whether a ServiceNow Otto for Health and Safety skill or agenti
 
 To activate a skill, see [Activate a ServiceNow Otto for Health and Safety skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/now-assist-for-health-and-safety/now-assist-hs-activate-skill.md).
 
-For more information on ServiceNow Otto AI assets that are on by default, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+For more information on ServiceNow Otto AI assets that are on by default, see .
 
 |Skill|Activation status|Description|
 |-----|-----------------|-----------|

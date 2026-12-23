@@ -7,7 +7,7 @@ release: zurich
 product: Discovery
 classification: discovery
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Trivy tool, Containers, Image, Os packages, Patterns.]
 breadcrumb: [Container image scanning for software decomposition, Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
@@ -215,7 +215,7 @@ Script \[script\]
 The enrich script name.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
 The Scan Container Image pattern creates the following relationships and references to support container image discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -224,8 +224,8 @@ The Scan Container Image pattern creates the following relationships and referen
 |Application \[cmdb\_ci\_appl\]|Runs on::Runs|Operating-system-level Virtualization Container \[cmdb\_ci\_oslv\_container\]|
 |MSFT SQL Instance \[cmdb\_ci\_db\_mssql\_instance\]|Runs::Runs on|Docker Container \[cmdb\_ci\_docker\_container\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Container Environment Variables \[cmdb\_container\_environment\_variables\]|Configuration item \[configuration\_item\]|Docker Container \[cmdb\_ci\_docker\_container\]|
 
 **Parent Topic:**[Container image scanning for software decomposition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/container-image-concept.md)

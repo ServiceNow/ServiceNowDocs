@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Integrating Virtual Agent with Workflow Studio workflows, Exploring other Virtual Agent features, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Workflow Studio scoped application requirements for secure inputs
@@ -21,7 +22,7 @@ You can add secure inputs to Virtual Agent topics in two ways:
 -   [Create a secure custom input control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/conversational-interfaces/virtual-agent/create-custom-control.md) that uses a Workflow Studio action or subflow with secure \(password2 type\) inputs.
 -   Add an [Action utility node](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/conversational-interfaces/virtual-agent/va-action.md) to a topic that refers to a Workflow Studio action or subflow that has a single password2 field as an input.
 
-The [Key Management Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/understanding-kmf.md) \(KMF\) must be installed and configured for your instance. The scoped application that uses the secure fields must also have the following:
+The Key Management Framework \(KMF\) must be installed and configured for your instance. The scoped application that uses the secure fields must also have the following:
 
 -   A **sys\_kmf\_crypto\_module** record, with a related Symmetric Key Wrapping/Unwrapping **sys\_kmf\_module\_crypto\_spec** record
 -   A **sys\_kmf\_crypto\_caller\_policy** record with the following properties:
@@ -44,7 +45,7 @@ The [Key Management Framework](https://raw.githubusercontent.com/ServiceNow/Serv
     ```
 
 
-For more information about password2 encryption with KMF, see [Password2 encryption with KMF](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/password-2way-encrypted-fields.md).
+For more information about password2 encryption with KMF, see Password2 encryption with KMF.
 
 **Parent Topic:**[Integrating Virtual Agent with Workflow Studio workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/conversational-interfaces/virtual-agent/va-flow-designer-integration.md)
 

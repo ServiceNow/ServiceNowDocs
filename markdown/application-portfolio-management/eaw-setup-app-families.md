@@ -16,11 +16,6 @@ An application family is an attribute to group a set of related applications bas
 
 You can add new application families or edit existing application families to simplify your application portfolio and align related apps with your business goals.
 
--   **[Add or edit an application family](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-create-app-family.md)**  
-Add or edit an application family and align it with your business requirements.
-
-**Parent Topic:**[Configure EA Workspace using the Setup page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-config-eaw-using-setup-page.md)
-
 **Related topics**  
 
 

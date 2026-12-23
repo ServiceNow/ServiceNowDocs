@@ -39,8 +39,6 @@ Role required: sn\_apm.apm\_admin
 7.  Select **Save**.
 
 
-**Parent Topic:**[Configure application category groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-setup-app-cat-groups.md)
-
 **Related topics**  
 
 

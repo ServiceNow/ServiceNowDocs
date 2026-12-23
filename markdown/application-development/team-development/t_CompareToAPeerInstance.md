@@ -9,7 +9,7 @@ classification: team-development
 topic_type: task
 last_updated: "2025-10-02"
 reading_time_minutes: 1
-breadcrumb: [Working with version records, Team Development, Planning your application, Building applications]
+breadcrumb: [Working with version records, Team Development, Application planning, Building applications]
 ---
 
 # Compare to peer instances

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/mc-configure-the-average-hourly-rate-for-your-organization.html
 release: zurich
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Cost, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
 ---
@@ -28,7 +28,7 @@ Cost setup is a four-step process: configure hourly rates, add integrated vendor
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Settings** &gt; **Rules and Templates** &gt; **Cost**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Settings** &gt; **Rules and Templates** &gt; **Cost**.
 
     \[Omitted image "mc-configure-average-cost.png"\] Alt text: Cost tab showing the value and cost configuration, with total savings, total Enterprise AI cost, and net returns for the last 30 days, plus the Edit configuration button.
 

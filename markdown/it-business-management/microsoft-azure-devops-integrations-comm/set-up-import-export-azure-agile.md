@@ -95,7 +95,13 @@ After you associate an Azure DevOps team with an assignment group, you can:
 
     Stories or epics that don't have an Assignment group in Agile Development 2.0 will not be synced with Azure DevOps. This is because values from the Team Integration Setting record are used determine which ADO project a story or epic in Agile Development 2.0 belongs to.
 
+    The same applies to records of custom tables that you export with a custom table map, such as defects. A new record is also not exported when its assignment group has no Team Integration Settings record. A record that was already exported keeps using its existing project.
+
     The integration uses the Area Path of a work item to choose its assignment group each time Azure DevOps sends an update. The work item gets the assignment group of the team whose default area matches the Area Path. Otherwise, it gets the group of the one team that the area is mapped to.
+
+    If no Team Integration Settings record applies to the area of an Azure DevOps work item, the work item is still imported, but without an assignment group. It also gets no sprint when you select **Sync Sprints**. Lists filtered by assignment group don't show it.
+
+    After you create the missing record, the system sets the assignment group, and the sprint if you selected **Sync Sprints**, on imported work items of that area that have no assignment group.
 
     An update from Azure DevOps can replace an assignment group that you set manually in Agile Development 2.0.
 

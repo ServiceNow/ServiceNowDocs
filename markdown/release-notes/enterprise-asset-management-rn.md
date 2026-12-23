@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 16
 keywords: [Enterprise Asset Management]
-breadcrumb: [IT Asset Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [IT Asset Management release notes, Product release notes]
 ---
 
 # Enterprise Asset Management release notes

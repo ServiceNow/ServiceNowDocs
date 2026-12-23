@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-02-23"
 reading_time_minutes: 1
 breadcrumb: [Manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Monitor a published store plan across multiple stores

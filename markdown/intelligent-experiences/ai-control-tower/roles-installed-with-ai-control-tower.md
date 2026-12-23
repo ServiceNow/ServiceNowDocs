@@ -1,6 +1,6 @@
 ---
-title: Control Tower roles
-description: Certain roles are installed along with the installation of the Control Tower.This section also covers roles which are installed with AI Risk and Compliance.
+title: Roles
+description: Certain roles are installed along with the installation of the Super Intelligence Control Tower.This section also covers roles which are installed with AI Risk and Compliance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/roles-installed-with-ai-control-tower.html
 release: zurich
@@ -10,12 +10,12 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [Now Assist, Gen AI, Generative AI, AI Governance, Now LLM, large language model]
-breadcrumb: [Reference \(legacy\), Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Reference \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Control Tower roles
+# Roles
 
-Certain roles are installed along with the installation of the Control Tower.This section also covers roles which are installed with AI Risk and Compliance.
+Certain roles are installed along with the installation of the Super Intelligence Control Tower.This section also covers roles which are installed with AI Risk and Compliance.
 
 <table id="table_a4d_hpy_yfc"><thead><tr><th>
 
@@ -209,7 +209,7 @@ The ​AI Risk and Compliance User can perform the following tasks:-   Create AI
 -   sn\_smart\_asmt.assessment\_reader
 -   sn\_risk\_advanced.risk\_asmt\_project\_reader
 
-**Note:** For more information on Control Tower roles, see [Control Tower roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/roles-installed-with-ai-control-tower.md).
+**Note:** For more information on Control Tower roles, see [Roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/roles-installed-with-ai-control-tower.md).
 
 </td></tr><tr><td>
 

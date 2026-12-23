@@ -20,7 +20,9 @@ Create an API token to be used by the Service Graph Connector for Tanium Atlas E
 
 Role required: Tanium administrator
 
-For more information, see [Creating API tokens for ServiceNow](https://help.tanium.com/bundle/Security-Operation-Integration/page/ServiceNow_Integrations/Create_API_key.htm).
+## About this task
+
+To follow Tanium's security best practices, the token must be bound to an identity that has only the roles required by the integration—not a privileged administrator account. For more information, see [Creating API tokens for ServiceNow](https://help.tanium.com/bundle/ug_itam/page/servicenow/itam/create_api_key_endpoints.html#create_api_key_endpoints_it_asset_management).
 
 ## Procedure
 
@@ -33,7 +35,10 @@ For more information, see [Creating API tokens for ServiceNow](https://help.tani
 4.  Configure the following values:
 
     -   **Notes**: Enter the integration name and the ServiceNow instance.
-    -   **Expiration**: Set the value to more than `7 days` \(recommended\). ServiceNow rotates tokens automatically every seven days.
+    -   **Expiration**: Set the value to more than `7 days` \(recommended\).
+
+        **Note:** ServiceNow verifies token validity every 24 hours. If the token validity is 1 day or less, the token is rotated.
+
     -   **Trusted IP Addresses**: Enter the IP addresses of the ServiceNow MID Server or instance.
 5.  Select **Create**.
 

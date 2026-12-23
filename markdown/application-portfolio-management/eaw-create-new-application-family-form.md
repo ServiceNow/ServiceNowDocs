@@ -51,9 +51,7 @@ Use this field in domain‑separated or multi‑tenant environments to control v
 In single‑domain instances, leave this field set to the default domain. In domain‑separated environments, select the domain that is responsible for governing and maintaining the application family.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Manage application families](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-configure-application-families.md)

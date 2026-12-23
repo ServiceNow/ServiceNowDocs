@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 2
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # App Engine Studio release notes
@@ -33,7 +33,7 @@ The ServiceNow® App Engine Studio application enables creators of varying skill
 
 ### What's changed
 
--   **[Granular configuration admin roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/aes-personas-roles.md)**
+-   **Granular configuration admin roles**
 
     Several new granular admin roles enable developers to complete administrative configuration tasks without requiring the full admin role.
 

@@ -7,7 +7,7 @@ release: zurich
 product: Time Card Management
 classification: time-card-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Time Sheet Portal, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
 ---
@@ -28,7 +28,7 @@ When you submit a time sheet, time cards are verified against the assigned [time
 
 1.  Navigate to **All** &gt; **Time Sheets** &gt; **Time Sheet Portal**.
 
-2.  Click **Submit**.
+2.  Select **Submit**.
 
     The time sheet moves to the Submitted state.
 

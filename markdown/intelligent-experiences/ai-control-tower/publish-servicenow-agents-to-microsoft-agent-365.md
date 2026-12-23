@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-05-19"
 reading_time_minutes: 1
 keywords: [generative AI]
-breadcrumb: [AI asset inventory, AI assets, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AI asset inventory, AI assets, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Publish ServiceNow agents to Microsoft Agent 365
@@ -25,7 +25,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **AI assets** &gt; **AI asset inventory**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower \(Legacy\)** &gt; **AI assets** &gt; **AI asset inventory**.
 
 2.  Open an asset from the list.
 

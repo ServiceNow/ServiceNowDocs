@@ -36,15 +36,15 @@ Ensure to install the following plugins
 
 1.  Create the work order.
 
-<table id="choicetable_psz_bkq_v1b"><thead><tr><th align="left" id="d44088e94">
+<table id="choicetable_psz_bkq_v1b"><thead><tr><th align="left" id="d45019e94">
 
 Option
 
-</th><th align="left" id="d44088e97">
+</th><th align="left" id="d45019e97">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d44088e103">
+</th></tr></thead><tbody><tr><td id="d45019e103">
 
 **Create a new work order**
 
@@ -58,7 +58,7 @@ Optionally, you can click the search knowledge icon \(\[Omitted image "SearchKno
 3.  Click **Submit**.
 
 
-</td></tr><tr><td id="d44088e150">
+</td></tr><tr><td id="d45019e150">
 
 **Create a work order from an incident, problem, change, project task, or another work order.**
 

@@ -10,6 +10,7 @@ reading_time_minutes: 4
 keywords: [Build Agent, AI agent, autonomous AI, application development, ServiceNow applications, conversational interface, natural language, application lifecycle management, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 audience: programmer
 breadcrumb: [Agentic development on the ServiceNow AI Platform, Developing your application, Building applications]
+category: AI-assisted application development
 ---
 
 # Build Agent

@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-07-23"
 reading_time_minutes: 2
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # Predictive Intelligence release notes

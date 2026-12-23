@@ -32,15 +32,15 @@ Role required: it\_demand\_manager
 
 4.  Edit a monetary benefit plan using one of the following options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d269459e101">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d272866e101">
 
 Option
 
-</th><th align="left" id="d269459e104">
+</th><th align="left" id="d272866e104">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d269459e110">
+</th></tr></thead><tbody><tr><td id="d272866e110">
 
 **Using the __Monetary Benefit Plans__ tab**
 
@@ -55,7 +55,7 @@ Procedure
 4.  Edit the required fields and select **Save**.
 
 
-</td></tr><tr><td id="d269459e160">
+</td></tr><tr><td id="d272866e160">
 
 **Using the __Financials__ page**
 

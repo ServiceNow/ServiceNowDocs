@@ -19,9 +19,9 @@ Cost allocation is a process of identifying and allocating the costs across diff
 Accounts Payable specialists can allocate invoice cost in the following ways:
 
 -   Cost allocated at purchase order level-
-    -   When the invoice line is matched with the purchase order line and the invoice moves to PO matching completed status, then the cost allocation related to the purchase order line is copied to the invoice line. Any existing cost allocation record is overridden.
-    -   When you change the invoice type from PO to non-PO invoice, you're prompted with a warning message to confirm that updating the invoice type restarts invoice processing, closes any open exceptions and deletes any cost allocations associated with the invoice. Upon confirmation, the cost allocation record is deleted.
--   Manual cost allocation- add cost allocation at invoice line level. When cost is split across multiple cost centers, the cost center field on the invoice line becomes read-only and allows one type of allocation type in cost allocations For more information on manual cost allocation, see [Create invoice cost allocation manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/accounts-payable-operations/create-invoice-cost-allocation.md).
+    -   When the invoice line is matched with a purchase order line, the cost allocation on the purchase order line is copied to the invoice line. Any existing cost allocation record on the invoice line is replaced. The system calculates the allocation amount for the invoice line as the invoice line subtotal multiplied by the allocation percentage from the purchase order line. It does not copy the allocation amount from the purchase order line.
+    -   When you change the invoice type from PO to non-PO invoice, a warning message appears. The warning confirms that updating the invoice type restarts invoice processing, closes any open exceptions, and deletes any cost allocations associated with the invoice. On confirmation, the cost allocation record is deleted.
+-   Manual cost allocation- add cost allocation at invoice line level. When cost is split across multiple cost centers, the cost center field on the invoice line is set to read-only. Only one allocation type is allowed in cost allocations. For more information on manual cost allocation, see [Create invoice cost allocation manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/accounts-payable-operations/create-invoice-cost-allocation.md).
 
 Accounts Payable specialists can allocate invoice line cost by:
 
@@ -31,7 +31,7 @@ Accounts Payable specialists can allocate invoice line cost by:
 -   Amount percentage
 
 -   You can create invoice line record and cost allocation record only when the invoice is in draft state and exception found state.
--   During cost allocation, you must confirm that the total allocated quantity or amount across different cost centers or ledger accounts must be equal to the invoice line quantity or subtotal, or else invoice cost allocation exception occurs.
+-   During cost allocation, the total allocated quantity or amount across all cost centers or ledger accounts must equal the invoice line quantity or subtotal. If the totals don't match, an invoice cost allocation exception occurs.
 -   Approval rules are configured by the approval engine that directs the invoices to cost center owners for approvals. For more information on approvals, see [Invoice approvals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/accounts-payable-operations/invoice-approvals.md).
 -   Distribution set is added for cost allocation type. For more information on how distribution set is added for cost type, see [Distribution set in Accounts Payable Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/accounts-payable-operations/distribution-sets-in-apo.md).
 -   Distribution sets automate the creation of cost allocations for invoice lines by applying pre-defined rules or filters and distribution lines included during their setup.

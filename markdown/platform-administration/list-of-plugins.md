@@ -20,7 +20,7 @@ If a plugin does not appear on this list, it may require activation by ServiceNo
 -   For steps on requesting a plugin that you cannot activate yourself, see [Request a plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/t_RequestAPlugin.md).
 -   For steps on installing a ServiceNow Store application, see [Install a ServiceNow Store application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/t_InstallApplications.md).
 
-**Note:** For a list of all new and changed plugins for this release, see [Changes to plugins in the Zurich release](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/release-notes/plugin-changes.md).
+**Note:** For a list of all new and changed plugins for this release, see Changes to plugins in the Zurich release.
 
 **Parent Topic:**[ServiceNow plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/c_ServiceNowPlugins.md)
 

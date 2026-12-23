@@ -11,6 +11,7 @@ last_updated: "2026-04-30"
 reading_time_minutes: 1
 keywords: [Now, Assist, Microsoft, Teams, Virtual, Agent, Integration, MS, MSTeams]
 breadcrumb: [Install, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Activate ServiceNow Otto for Virtual Agent for Microsoft Teams
@@ -45,7 +46,7 @@ Create a self-configured bot for Microsoft Copilot. For more information, see [S
 
 9.  Under Integrations, in the Microsoft Teams tile, select **Manage**.
 
-10. In the Self-configured tile, next to your bot's name, select the **Manage bot** icon \(\[Omitted image "three-dots-icon.png"\]\), and then select **Manage bot** from the drop-down menu.
+10. In the Self-configured tile, next to your bot's name, select the **Manage bot** icon \[Omitted image "three-dots-icon.png"\] Alt text:, and then select **Manage bot** from the drop-down menu.
 
 11. Select **Edit configuration**, and then select the check box next to **Copilot**.
 

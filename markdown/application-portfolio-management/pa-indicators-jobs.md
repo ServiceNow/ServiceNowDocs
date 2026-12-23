@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/application-portfolio-ma
 release: zurich
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 3
-breadcrumb: [Preconfigured indicators and their sources - Legacy, Framework setup for application assessment - Legacy, Application assessment - Legacy, Explore- Legacy, Enterprise Architecture \(formerly Application Portfolio Management\), Enterprise Architecture \(formerly Application Portfolio Management\)]
+reading_time_minutes: 2
+breadcrumb: [Framework setup for application assessment - Legacy, Application assessment - Legacy, Explore- Legacy, Enterprise Architecture \(formerly Application Portfolio Management\), Enterprise Architecture \(formerly Application Portfolio Management\)]
 ---
 
 # Performance Analytics indicators for applications
@@ -80,5 +80,5 @@ If there is many business applications installed, then all the breakdowns aren't
 3.  Enter the maximum number in the **Maximum number of breakdown elements in scorecard lists** field.
 4.  Click **Save**.
 
-**Parent Topic:**[Preconfigured indicators and their sources - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/preconfigured-indicators-and-sources.md)
+**Parent Topic:**[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/preconfigured-indicators-and-sources.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/preconfigured-indicators-and-sources.md)
 

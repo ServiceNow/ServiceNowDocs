@@ -34,7 +34,7 @@ Role required: analytics\_viewer, portal\_analytics\_viewer, mobile\_analytics\_
 
 6.  From the **Step Type** options, select steps you want to measure, and screens, events, or actions as applicable.
 
-<table id="choicetable_fsr_qbg_wjb"><tbody><tr><td id="d93582e119">
+<table id="choicetable_fsr_qbg_wjb"><tbody><tr><td id="d94886e119">
 
 **Event Trigger**
 
@@ -42,7 +42,7 @@ Role required: analytics\_viewer, portal\_analytics\_viewer, mobile\_analytics\_
 
 Select [User Analytics Events KPIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/now-intelligence/usage-insights/view-events.md) to measure. To match a selected event by a certain property, select **Filter properties**, select a property from the list, and enter a value for the property.
 
-</td></tr><tr><td id="d93582e145">
+</td></tr><tr><td id="d94886e145">
 
 **Session Start \(1st\)**
 
@@ -50,7 +50,7 @@ Select [User Analytics Events KPIs](https://raw.githubusercontent.com/ServiceNow
 
 Select to measure users' first sessions.
 
-</td></tr><tr><td id="d93582e154">
+</td></tr><tr><td id="d94886e154">
 
 **Session Start \(any\)**
 

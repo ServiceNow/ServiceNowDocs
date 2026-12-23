@@ -38,15 +38,15 @@ The monetary benefit plan breakdown records are automatically created when you s
 
 4.  Create a monetary benefit plan using one of the following options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d83623e128">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d85979e128">
 
 Option
 
-</th><th align="left" id="d83623e131">
+</th><th align="left" id="d85979e131">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d83623e137">
+</th></tr></thead><tbody><tr><td id="d85979e137">
 
 **Using the __Monetary Benefit Plans__ tab**
 
@@ -60,7 +60,7 @@ Procedure
 3.  Select **New**.
 
 
-</td></tr><tr><td id="d83623e184">
+</td></tr><tr><td id="d85979e184">
 
 **Using the __Financials__ page**
 

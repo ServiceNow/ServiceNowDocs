@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 8
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Zero Copy Connector for ERP release notes
@@ -42,7 +42,7 @@ See [Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/S
 
 -   **Upgrade information**
 
-    If you have existing scheduled extractions and have upgraded to Zurich, run the **Scheduled Extraction V2 Move** fix script to place scheduled extractions in a new table where scheduling is done by the scheduled scripts engine. For detailed steps, see [Run fix scripts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/t_RunFixScripts.md).
+    If you have existing scheduled extractions and have upgraded to Zurich, run the **Scheduled Extraction V2 Move** fix script to place scheduled extractions in a new table where scheduling is done by the scheduled scripts engine. For detailed steps, see .
 
 -   **Additional requirements**
 
@@ -87,7 +87,7 @@ The ServiceNow® Zero Copy Connector for ERP application enables you to connect 
 
     More easily identify SAP objects like tables, BAPI endpoints, and OData endpoints that can then be used to query the data you need with the ERP Data Query skill. Query SAP standard database tables for data and transactional records using the ERP Data Discovery skill.
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
     The new default behavior works as follows:
 
@@ -97,7 +97,7 @@ The ServiceNow® Zero Copy Connector for ERP application enables you to connect 
 
     Apply roles and user group names to control access to create, read, and update model operations.
 
--   **[More easily create model operation entity inputs and outputs using scriptable API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/sn_erp_integrationBothAPI.md)**
+-   **More easily create model operation entity inputs and outputs using scriptable API**
 
     Query complex request/response structures faster and easier using scriptable Glide APIs for models instead of Flow Designer.
 

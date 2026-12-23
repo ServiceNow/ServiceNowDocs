@@ -1,6 +1,6 @@
 ---
 title: Discover CIs identified as generic applications
-description: Service Mapping identifies application configuration items \(CIs\) that it failed to properly discover as generic applications. Correctly identify generic applications by creating a simplified discovery pattern from an application service map, rather than creating a fully functional pattern from scratch using the Pattern Designer.
+description: Service Mapping identifies application configuration items \(CIs\) that it failed to properly discover as generic applications. Correctly identify generic applications by creating a simplified discovery pattern from a service map, rather than creating a fully functional pattern from scratch using the Pattern Designer.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/create-pattern-from-generic-application.html
 release: zurich
@@ -9,12 +9,12 @@ classification: service-mapping
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 6
-breadcrumb: [Fine-tune application services to implement owner requests, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Fine-tune service instances, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
 # Discover CIs identified as generic applications
 
-Service Mapping identifies application configuration items \(CIs\) that it failed to properly discover as generic applications. Correctly identify generic applications by creating a simplified discovery pattern from an application service map, rather than creating a fully functional pattern from scratch using the Pattern Designer.
+Service Mapping identifies application configuration items \(CIs\) that it failed to properly discover as generic applications. Correctly identify generic applications by creating a simplified discovery pattern from a service map, rather than creating a fully functional pattern from scratch using the Pattern Designer.
 
 ## Before you begin
 
@@ -24,7 +24,7 @@ You can edit discovered and manually created service instances.
 
 Make sure that you understand what [discovery process classification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/discovery-classifiers.md) is.
 
-Request information about the CI discovered as generic application from the application service owner.
+Request information about the CI discovered as generic application from the service instance owner.
 
 Role required: pd\_admin
 
@@ -165,7 +165,7 @@ If you are familiar with modifying patterns in the Pattern Designer, you can als
 
 You may configure Discovery to use a different identifier. For more information, see [Discovery identifiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/c_DiscoveryIdentifiers.md).
 
-**Parent Topic:**[Fine-tune application services to implement owner requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/review-implement-business-service-maps.md)
+**Parent Topic:**[Fine-tune service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/review-implement-business-service-maps.md)
 
 **Related topics**  
 

@@ -48,7 +48,7 @@ For details, see the [Deprecation Process \[KB0867184\]](https://support.service
 
 6.  To access additional helpful information for troubleshooting, add the Referenced Scripts and Related Slow Patterns related lists.
 
-<table id="choicetable_f4t_kdp_cvb"><tbody><tr><td id="d192261e172">
+<table id="choicetable_f4t_kdp_cvb"><tbody><tr><td id="d194962e172">
 
 **Slow scripts**
 
@@ -58,7 +58,7 @@ For details, see the [Deprecation Process \[KB0867184\]](https://support.service
 2.  Change the form view by selecting **View** &gt; **Slow Script Insights**.
 
 
-</td></tr><tr><td id="d192261e202">
+</td></tr><tr><td id="d194962e202">
 
 **Slow queries**
 

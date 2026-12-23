@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/customer-service-management/view-task-plan-template-exec.html
 release: zurich
 topic_type: task
-last_updated: "2025-12-01"
+last_updated: "2026-11-20"
 reading_time_minutes: 2
 breadcrumb: [Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -24,7 +24,11 @@ Role required: sn\_task\_plan.viewer
 
 2.  Select a task plan template from the list, then navigate to the **Task Plan Template Execution** related list to see the execution record.
 
+    The **Task Plan Template Execution** related list appears only on published task plan templates.
+
 3.  In the record, view the information for each task plan template execution.
+
+    Execution records are read-only. The system sets their values when the template is applied.
 
     The information available includes the following.
 

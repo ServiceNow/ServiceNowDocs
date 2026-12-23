@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [Splunk Enterprise, event ingestion, security incident response]
 breadcrumb: [Integration architecture and external systems connection, Splunk Enterprise Event Ingestion integration for Security Operations by ServiceNow, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -44,15 +45,15 @@ Role required: Splunk Enterprise administrator
 
 6.  In the form that is displayed, fill in the fields.
 
-<table id="choicetable_zvm_5cv_3fb"><thead><tr><th align="left" id="d347454e154">
+<table id="choicetable_zvm_5cv_3fb"><thead><tr><th align="left" id="d355137e160">
 
 Field
 
-</th><th align="left" id="d347454e157">
+</th><th align="left" id="d355137e163">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d347454e163">
+</th></tr></thead><tbody><tr><td id="d355137e169">
 
 **Title**
 
@@ -60,7 +61,7 @@ Description
 
 Descriptive name for the alert, for example, Malware Events. After you save this search as an alert, events from a fired alert in the Splunk service are automatically processed into triggered alerts using this search data. This triggered alert title is used in the event profile that you create in your ServiceNow AI Platform instance to identify which events are ingested into your instance for ServiceNow AI Platform® Security Incident Response SIR security incident creation.
 
-</td></tr><tr><td id="d347454e189">
+</td></tr><tr><td id="d355137e195">
 
 **\(Optional\) Description**
 
@@ -68,7 +69,7 @@ Descriptive name for the alert, for example, Malware Events. After you save this
 
 Text to help you distinguish this alert from other alerts.
 
-</td></tr><tr><td id="d347454e198">
+</td></tr><tr><td id="d355137e204">
 
 **Alert type**
 
@@ -76,7 +77,7 @@ Text to help you distinguish this alert from other alerts.
 
 In the fields that are displayed, select **Scheduled** to search for this alert on a schedule, or **Real-time** to search continuously for this alert.
 
-</td></tr><tr><td id="d347454e213">
+</td></tr><tr><td id="d355137e219">
 
 **Trigger results**
 
@@ -86,7 +87,7 @@ You may prefer to set one of the following filter conditions:-   Number of Resul
 -   One-time \(once\) for each result
 
 
-</td></tr><tr><td id="d347454e232">
+</td></tr><tr><td id="d355137e238">
 
 **Trigger actions**
 

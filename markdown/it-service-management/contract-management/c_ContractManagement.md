@@ -40,6 +40,8 @@ Use the Contract Approval flow to get approval from the approver defined in the 
 Users with the contract\_manager role can use the Contract Management application to create various types of contracts, such as leases, warranties, maintenance, and service.
 -   **[Condition check definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/contract-management/c_UseConditionCheckDefinitions.md)**  
 Condition check definitions enable you to define logical conditions that indicate when to change a field value in a record.
+-   **[Contract model types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/contract-management/contract-model-types.md)**  
+Listing of the contract model types that can be assigned to a contract, with descriptions of what each model covers.
 -   **[Domain separation and Contract Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/contract-management/domain-separation-contract-mgmt.md)**  
 Domain separation is unsupported in Contract Management. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
 

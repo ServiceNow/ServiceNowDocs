@@ -23,7 +23,7 @@ If your ServiceNow instance uses domain separation and you have access to the gl
 Role required: service\_mapping\_admin
 
 -   Ensure that the traffic-based discovery is enabled at the Service Mapping product level: navigate to **Service Mapping** &gt; **Administration** &gt; **Properties** and verify that the **Traffic based discovery** check box is selected.
--   Enable traffic-based discovery for a specific service instance as described in [Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_DefineNewBusinessService.md).
+-   Enable traffic-based discovery for a specific service instance as described in [Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_DefineNewBusinessService.md).
 
 ## About this task
 

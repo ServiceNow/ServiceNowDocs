@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 1
 keywords: [Configure, branding, Virtual Agent, customize, bot, Microsoft, Teams, MSTeams]
 breadcrumb: [Configure VA for Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure branding for your ServiceNow Virtual Agent bot in Microsoft Teams

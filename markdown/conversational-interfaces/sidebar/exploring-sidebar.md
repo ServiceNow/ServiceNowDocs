@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 9
 keywords: [Virtual Agent, sidebar, workspace, discussion panel, activity stream]
 breadcrumb: [Sidebar, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring Sidebar

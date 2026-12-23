@@ -26,7 +26,7 @@ For a detailed description of Component-based alerts, see [Types of Health Log A
 
     \[Omitted image "identified-issue-card-comp-based-sow.png"\] Alt text: Identified issue appears here and in alert title.
 
-    Select **View surrounding logs** to view log messages that are relevant to the alert. See [Analyze log lines that surround an anomaly in Health Log Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-operations-workspace-for-itom-apps/hla-op-surrounding-logs-view-sow.md).
+    Select **View surrounding logs** to view log messages that are relevant to the alert. See [Analyze log lines around an anomaly](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-operations-workspace-for-itom-apps/hla-op-surrounding-logs-view-sow.md).
 
 -   **Anomaly**
 

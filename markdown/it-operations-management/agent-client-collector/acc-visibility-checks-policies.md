@@ -7,8 +7,8 @@ release: zurich
 product: Agent Client Collector
 classification: agent-client-collector
 topic_type: reference
-last_updated: "2026-10-09"
-reading_time_minutes: 7
+last_updated: "2026-11-18"
+reading_time_minutes: 8
 keywords: [Agent Client Collector, Agent Client Collector for Visibility, ACC for Visibility]
 breadcrumb: [Agent Client Collector for Visibility Content reference, Agent Client Collector, IT Operations Management]
 ---
@@ -106,13 +106,13 @@ File-based Discovery background policy
 Takes the config file as input from the instance to an agent. Scans the system using config file parameters and stores the output in two separate files on the agent.-   FBDSAMOutput.json: Stores metadata related to the set of file names generated from the **samp\_file\_name** table.
 -   FBDFileOutput.json: Stores metadata related to files scanned by a wildcard extension.
 
-Runs on the agent when file-based discovery is invoked. For details, see [Agent Client Collector File-Based Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/agent-client-collector/file-based-discovery-overview.md).
+Runs on the agent when File-based Discovery \(FBD\) is invoked. For details, see [Agent Client Collector File-Based Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/agent-client-collector/file-based-discovery-overview.md).
 
 Default: false. To activate, navigate to **All** &gt; **Discovery Definition** &gt; **Configuration Console** and in the **File Based Discovery** section, activate the Enable File Based Discovery toggle switch.
 
 </td><td>
 
-File-based discovery background
+File-based Discovery background
 
 </td></tr><tr><td>
 
@@ -124,7 +124,7 @@ Discovers known software files on the endpoint. Uses an allowlist of recognized 
 
 </td><td>
 
-File-based discovery - SAM
+File-based Discovery - SAM
 
 </td></tr><tr><td>
 
@@ -156,7 +156,7 @@ Default: false. To activate, navigate to **All** &gt; **Discovery Definition** &
 
 </td><td>
 
-File-based discovery - File management
+File-based Discovery - File management
 
 </td></tr><tr><td>
 
@@ -184,15 +184,28 @@ Oracle GLAS HW data collection
 
 </td></tr><tr><td>
 
+Software discovery via running processes
+
+</td><td>
+
+A background policy which discovers software without executable files in the configuration table \(**sn\_acc\_vis\_content\_process\_based\_sw\_config**\) and stores them in agent's local DB. The SAM discovery policy \(for Windows and macOS\) and Software Installed Policy \(for Linux\) gathers the information collected by this policy and saves it in the **cmdb\_sam\_sw\_install** table.
+
+</td><td>
+
+Software discovery via running processes
+
+</td></tr><tr><td>
+
 VISC Get application metric
 
 </td><td>
 
-Retrieves the SaaS application metrics from the agents.For details on enabling SaaS usage monitoring with ACC-VC, see the [SaaS Usage Monitoring with Agent Client Collector \[KB2320193\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2320193) article in the Now Support Knowledge Base.
+Retrieves the SaaS application metrics from the agents.For details on enabling SaaS usage monitoring with ACC-VC, see [Collect web usage data using Agent Client Collector for Visibility Content](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/agent-client-collector/collect-web-data-usage-accvc.md) and [Discovery Admin Workspace Settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/discovery-admin-workspace-setup.md). To view the collected data, see .
 
 </td><td>
 
-VISC Get application metric
+-   VISC Get application metric
+-   VISC Get targeted URL metric
 
 </td></tr><tr><td>
 
@@ -200,7 +213,7 @@ VISC Get browser extension device init
 
 </td><td>
 
-Initializes the DEX browser extension with the host sysID.
+Initializes the DEX browser extension with the host sysID. For setup steps, see [Enable DEX browser extension](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/digital-end-user-experience-dex/enable-dex-browser-extension.md).
 
 </td><td>
 
@@ -212,7 +225,7 @@ VISC Get browser extension init
 
 </td><td>
 
-Initializes the DEX browser extension with logged-in users.
+Initializes the DEX browser extension with logged-in users. For setup steps, see [Enable DEX browser extension](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/digital-end-user-experience-dex/enable-dex-browser-extension.md).
 
 </td><td>
 
@@ -224,14 +237,13 @@ VISC Get URL metrics
 
 </td><td>
 
-Controls the collection of web usage data from Windows and macOS managed devices. Runs daily.Default: Inactive. To activate the policy, set the **sn\_acc\_vis\_content.enable\_full\_monitoring** property to **true**.
+Controls the collection of web usage data from Windows and macOS managed devices. Runs daily.Default: Inactive. To activate the policy, set the **sn\_itom\_url\_disc.enable\_full\_monitoring** property to **true**.
 
 For details on web usage data system properties, see [Web usage data collection tables and fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/agent-client-collector/web-usage-collection-tables.md).
 
 </td><td>
 
--   VISC Get URL metrics
--   VISC Get targeted URL metric
+VISC Get URL metrics
 
 </td></tr></tbody>
 </table>**Note:** Windows endpoint devices include devices that have a Windows operating system and belong to CI class: computer.
@@ -303,7 +315,7 @@ Fetches installed software data for all devices other than Windows and macOS end
 
 </td></tr><tr><td>
 
-File-based discovery background
+File-based Discovery background
 
 </td><td>
 

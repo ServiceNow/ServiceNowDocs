@@ -18,6 +18,8 @@ Several types of components are installed with activation of the Test Management
 
 ## Roles installed
 
+Depending on the installed plugins, the scrum\_user, project\_user, and safe\_scrum\_user roles also include sn\_test\_management.tester.
+
 <table id="table_dqt_pnp_kc0"><thead><tr><th>
 
 Role

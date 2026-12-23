@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/application-portfolio-ma
 release: zurich
 topic_type: task
 last_updated: "2026-07-20"
-reading_time_minutes: 8
+reading_time_minutes: 7
 breadcrumb: [Configure, Enterprise Architecture Workspace, Enterprise Architecture \(formerly Application Portfolio Management\)]
 ---
 
@@ -59,15 +59,15 @@ The ServiceNow Otto for Enterprise Architecture \(EA\) system requirements are a
 
 5.  Activate and configure the skill for ServiceNow Otto for Enterprise Architecture \(EA\).
 
-<table id="choicetable_wnn_hyf_b2c"><thead><tr><th align="left" id="d39887e355">
+<table id="choicetable_wnn_hyf_b2c"><thead><tr><th align="left" id="d39183e355">
 
 Skill
 
-</th><th align="left" id="d39887e358">
+</th><th align="left" id="d39183e358">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d39887e364">
+</th></tr></thead><tbody><tr><td id="d39183e364">
 
 **ADR Doc Summarization and Actions**
 
@@ -78,7 +78,7 @@ Action
 3.  Go to step 6 and review the details.
 
 
-</td></tr><tr><td id="d39887e395">
+</td></tr><tr><td id="d39183e395">
 
 **Business application insights**
 
@@ -129,7 +129,7 @@ The You are making a copy of a skill dialog box appears.
     7.  On the **Review and activate** tab, review the summary of your choices and select **Activate**.
 
 
-</td></tr><tr><td id="d39887e650">
+</td></tr><tr><td id="d39183e650">
 
 **Diagram change analysis**
 
@@ -154,7 +154,7 @@ The new role is added to the access list.
 
 The diagram change analysis skill is activated.
 
-</td></tr><tr><td id="d39887e739">
+</td></tr><tr><td id="d39183e739">
 
 **Refine text**
 
@@ -164,7 +164,7 @@ The diagram change analysis skill is activated.
 2.  Go to step 6 and review the details.
 
 
-</td></tr><tr><td id="d39887e761">
+</td></tr><tr><td id="d39183e761">
 
 **Create diagram from image**
 
@@ -201,13 +201,4 @@ If the skill is inactive:
 
     The skill is configured and activated.
 
-
--   **[ServiceNow Otto for Enterprise Architecture \(EA\) access roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/sn-otto-access-roles.md)**  
-The following roles help you to configure and use each ServiceNow Otto for Enterprise Architecture \(EA\) skill.
--   **[Configure AI Data Explorer and Query Generation skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/configure-ai-data-explr-qry-genr-skills.md)**  
-You can configure the AI Data Explorer and Query Generation skills to provide AI-assisted data exploration features and generate insights in Enterprise Architecture Workspace.
--   **[Enable Knowledge Graph system properties for the Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/set-kg-system-properties-ea-qna.md)**  
-Enable the Knowledge Graph system properties to allow the Enterprise Architecture query agent to generate accurate answers based on your Configuration Management Database \(CMDB\) data.
-
-**Parent Topic:**[Configuring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/configure-eaw.md)
 

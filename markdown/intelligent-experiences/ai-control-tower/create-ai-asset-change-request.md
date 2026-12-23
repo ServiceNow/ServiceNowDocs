@@ -1,6 +1,6 @@
 ---
 title: Create change requests for AI assets
-description: Create a change request to modify the relationships between a deployed AI asset and its related assets.
+description: Create a change request to modify the relationships between a deployed AI asset and its related assets in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/create-ai-asset-change-request.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2025-11-05"
 reading_time_minutes: 6
-breadcrumb: [Creating requests for AI assets, Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Creating requests for AI assets, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create change requests for AI assets
 
-Create a change request to modify the relationships between a deployed AI asset and its related assets.
+Create a change request to modify the relationships between a deployed AI asset and its related assets in Super Intelligence Control Tower.
 
 ## Before you begin
 
@@ -35,7 +35,7 @@ You can create change requests for the following AI asset types:
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  If you have the AI asset owner \(sn\_ai\_asset\_mgmt.ai\_asset\_owner\) role, create a change request.
 

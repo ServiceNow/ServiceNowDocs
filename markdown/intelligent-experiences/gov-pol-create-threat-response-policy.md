@@ -27,7 +27,7 @@ A Threat Response policy watches for a specific threat type. Once conditions mat
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies**.
 
 2.  Select **Create policy**.
 
@@ -51,15 +51,15 @@ A Threat Response policy watches for a specific threat type. Once conditions mat
 
     A follow-up fires only when the policy actually blocks an attempt, not just because it's published.
 
-<table id="choicetable_tqh_bxr_jkc"><thead><tr><th align="left" id="d141167e206">
+<table id="choicetable_tqh_bxr_jkc"><thead><tr><th align="left" id="d147661e206">
 
 Follow-up action
 
-</th><th align="left" id="d141167e209">
+</th><th align="left" id="d147661e209">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d141167e215">
+</th></tr></thead><tbody><tr><td id="d147661e215">
 
 **Create a ticket**
 
@@ -70,7 +70,7 @@ Description
 3.  Select the assignment group that will receive the ticket.
 
 
-</td></tr><tr><td id="d141167e242">
+</td></tr><tr><td id="d147661e242">
 
 **Notify**
 

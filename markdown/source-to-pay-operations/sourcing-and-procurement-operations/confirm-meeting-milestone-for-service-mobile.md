@@ -37,15 +37,15 @@ You can provide confirmation on whether the supplier has met a milestone for a s
 
 4.  On the **To-do** tab, do one of these actions.
 
-<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d222131e99">
+<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d223706e99">
 
 Action
 
-</th><th align="left" id="d222131e102">
+</th><th align="left" id="d223706e102">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d222131e108">
+</th></tr></thead><tbody><tr><td id="d223706e108">
 
 **Confirm milestone**
 
@@ -53,7 +53,7 @@ Description
 
 Select **Confirm milestone** and provide your response, if any, in the **Additional comments** field.
 
-</td></tr><tr><td id="d222131e123">
+</td></tr><tr><td id="d223706e123">
 
 **Defer completion**
 
@@ -61,7 +61,7 @@ Select **Confirm milestone** and provide your response, if any, in the **Additio
 
 Tap on the Actions icon, and select **Defer completion** to push the milestone to a later date.On the **Defer completion** screen, pick a new completion date and provide your reason for changing the date.
 
-</td></tr><tr><td id="d222131e141">
+</td></tr><tr><td id="d223706e141">
 
 **Cancel milestone**
 

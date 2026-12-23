@@ -49,7 +49,7 @@ Roles assigned to provisioned users
 
 </td><td>
 
-Roles assigned to the provisioned users. The specified roles have to extend or contains the `snc_external` role. The specified role can also be `snc_external` role. For external users, each role must have an `snc_external` to notate an external user. If you have pre-configured roles, the roles should be accessible when you unlock the roles and search for users.
+Roles assigned to the provisioned users. The specified roles have to extend or contains the `snc_external` role. The specified role can also be `snc_external` role. For external users, each role must have an `snc_external` to notate an external user. The snc\_external role is provided by the Explicit Roles plugin \(`com.glide.explicit_roles`\), which is available only with HR Service Delivery and Customer Service Management applications. If you have pre-configured roles, the roles should be accessible when you unlock the roles and search for users.
 
 </td></tr><tr><td>
 
@@ -145,7 +145,7 @@ User verification flow
 
 </td><td>
 
-The subflow used to verify the identity of the user. The subflow triggers only when you enable user verification.The **External User Verification** subflow is available by default. You can create a copy of the default subflow in Workflow Studio and modify it according to your requirements. For more information, see .
+The subflow used to verify the identity of the user. The subflow triggers only when you enable user verification.The **External User Verification** subflow is available by default. You can create a copy of the default subflow in Workflow Studio and modify it according to your requirements. For more information, see[Flow Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/flow-designer.md) .
 
  **Note:** To preview the **External User Verification** subflow in a new tab use the following shortcuts:
 
@@ -166,7 +166,7 @@ The number of hours after which an activation link expires. The default value is
 
 6.  Configure the **Transformation** tab to map self-registered users and activated users.
 
-    There are two transformation maps \(u\_reg\_xmap\_\[number\]\) which automatically map the registered users from the User Acti Req \[number\] table to the Self Registered User \[number\] table. You can create a copy of these default transformation maps and modify the map according to your requirements. For more information, see Transform maps.
+    There are two transformation maps \(u\_reg\_xmap\_\[number\]\) which automatically map the registered users from the User Acti Req \[number\] table to the Self Registered User \[number\] table. You can create a copy of these default transformation maps and modify the map according to your requirements. For more information, see [Transform maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/integrate-applications/c_CreatingNewTransformMaps.md).
 
     \[Omitted image "transf\_tab\_eu\_self-reg.png"\] Alt text: Transformation tab of User Registration Configuration
 

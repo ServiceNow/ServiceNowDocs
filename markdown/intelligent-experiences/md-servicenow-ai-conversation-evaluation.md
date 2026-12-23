@@ -18,7 +18,7 @@ The ServiceNow AI Conversation evaluation dashboard displays AI response quality
 
 The ServiceNow AI Conversation evaluation dashboard displays key performance indicators \(KPIs\), trend analysis, volume metrics, and detailed evaluation records. These metrics collectively provide visibility into AI response quality and user satisfaction levels.
 
-To view the ServiceNow AI Conversation evaluation dashboard on Control Tower, navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Evaluation** &gt; **Conversation evaluation**. \[Omitted image "aict-snow-ai-evaluation-dashboard.png"\] Alt text: The ServiceNow AI Conversation evaluation dashboard with different widgets displaying the insights.
+To view the ServiceNow AI Conversation evaluation dashboard on Super Intelligence Control Tower, navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Evaluation** &gt; **Conversation evaluation**. \[Omitted image "aict-snow-ai-evaluation-dashboard.png"\] Alt text: The ServiceNow AI Conversation evaluation dashboard with different widgets displaying the insights.
 
 **Note:** You can filter the Evaluation dashboard view by:
 

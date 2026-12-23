@@ -25,7 +25,7 @@ The **Impact** view shows the total hours saved by Virtual Agent conversations. 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Insights** &gt; **ServiceNow AI** &gt; **** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Insights** &gt; **ServiceNow AI** &gt; **** &gt; **Evaluation**.
 
 2.  Select the **Evaluation** tab.
 

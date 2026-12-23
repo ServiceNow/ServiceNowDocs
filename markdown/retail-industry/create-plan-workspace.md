@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-01-22"
 reading_time_minutes: 1
 breadcrumb: [Manage store plans to generate cases and tasks, Manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Create a store plan from the workspace

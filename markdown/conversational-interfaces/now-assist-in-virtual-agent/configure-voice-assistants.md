@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-04-21"
 reading_time_minutes: 13
 breadcrumb: [View assistants, Configuring assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create a voice assistant

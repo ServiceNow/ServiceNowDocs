@@ -34,7 +34,7 @@ When caller data is not stored in ServiceNow AI Platform, admins can configure a
 -   For identification, the script returns the matched record.
 -   For authentication, the script returns a `true` or `false` result.
 
-**Note:** Only `snc_external` users can be authenticated using external source.
+**Note:** Only `snc_external` users can be authenticated using external source. The snc\_external role is provided by the Explicit Roles plugin \(`com.glide.explicit_roles`\), which is available only with HR Service Delivery and Customer Service Management applications.
 
 Script execution is limited to 15 seconds by default. To learn more configuration properties, see [System Properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/authentication/create-knowledge-based-answers.md).
 

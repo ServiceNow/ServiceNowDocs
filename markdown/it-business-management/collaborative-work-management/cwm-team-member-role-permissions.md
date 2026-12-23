@@ -84,7 +84,7 @@ Demand task
 </td><td>
 
 -   Read
--   Write
+-   Write \(work notes only\)
 
 </td><td>
 

@@ -1,6 +1,6 @@
 ---
-title: Application services with Microsoft Exchange Server
-description: Service Mapping can discover service instances containing a Microsoft Exchange Server and the Exchange Server components.Map an application service containing an Microsoft Exchange Server and verify that Service Mapping discovered all Microsoft Exchange Server components correctly.
+title: Service instances with Microsoft Exchange Server
+description: Service Mapping can discover service instances containing a Microsoft Exchange Server and the Exchange Server components.Map a service instance containing an Microsoft Exchange Server and verify that Service Mapping discovered all Microsoft Exchange Server components correctly.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/mapping-service-exchange.html
 release: zurich
@@ -9,16 +9,16 @@ classification: service-mapping
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 5
-breadcrumb: [Map a single application service using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map a single service instance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# Application services with Microsoft Exchange Server
+# Service instances with Microsoft Exchange Server
 
 Service Mapping can discover service instances containing a Microsoft Exchange Server and the Exchange Server components.
 
 ## Discovered components
 
-If e-mail services in your organization deploy Microsoft Exchange Server, the discovered application service includes the following components:
+If e-mail services in your organization deploy Microsoft Exchange Server, the discovered service instance includes the following components:
 
 <table id="SupportedApplications"><thead><tr><th>
 
@@ -149,7 +149,7 @@ Horizontal and top-down
 CAS On Windows pattern
 
 </td></tr></tbody>
-</table>Typically, you do not want to discover Outlook clients connected to the Exchange Server to avoid noise. If this is the case, disable the traffic-based discovery for this application service.
+</table>Typically, you do not want to discover Outlook clients connected to the Exchange Server to avoid noise. If this is the case, disable the traffic-based discovery for this service instance.
 
 For information on the discovery flow, refer to pattern-based discovery in Service Mapping. Failure to provide users with required permissions may cause Service Mapping to perform [traffic-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/traffic-based-discovery.md).
 
@@ -157,11 +157,11 @@ For information on the discovery flow, refer to pattern-based discovery in Servi
 
 Discovery and Service Mapping cannot discover the Exchange Server if its configuration does not support public folders, edge transports, and public messaging. Create a pattern or customize the existing pattern to discover the Exchange Server with such configuration.
 
-**Parent Topic:**[Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
+**Parent Topic:**[Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
 
-## Map application services containing Microsoft Exchange Servers
+## Map service instances containing Microsoft Exchange Servers
 
-Map an application service containing an Microsoft Exchange Server and verify that Service Mapping discovered all Microsoft Exchange Server components correctly.
+Map a service instance containing an Microsoft Exchange Server and verify that Service Mapping discovered all Microsoft Exchange Server components correctly.
 
 ### Before you begin
 
@@ -235,9 +235,9 @@ Role required: service\_mapping\_admin
 
         It may take a few minutes.
 
-    2.  Review the application service map and make sure that the service layout is as in the examples below.
+    2.  Review the service map and make sure that the service layout is as in the examples below.
 
-        \[Omitted image "CheckResultExchangeServer.png"\] Alt text: Check the result of mapping an application service containing the Microsoft Exchange Server.
+        \[Omitted image "CheckResultExchangeServer.png"\] Alt text: Check the result of mapping a service instance containing the Microsoft Exchange Server.
 
 
 If the mapping result is not as you expected, perform basic troubleshooting.
@@ -280,7 +280,7 @@ Add the MID Server to the list of trusted hosts on all hosts that you want to di
 
 </td></tr><tr><td>
 
-The application service map is very large, because it includes connections to all Outlook clients.
+The service map is very large, because it includes connections to all Outlook clients.
 
 </td><td>
 

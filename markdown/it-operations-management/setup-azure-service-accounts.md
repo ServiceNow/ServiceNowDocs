@@ -39,7 +39,7 @@ A service account is a secure record on your instance that stores the credential
 
 ## Procedure
 
-1.  In the navigation filter, enter `cmdb_ci_cloud_service_account.list`.
+1.  Select **All** and then enter `cmdb_ci_cloud_service_account.list` in the filter.
 
 2.  Select **New**.
 

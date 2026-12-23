@@ -1,6 +1,6 @@
 ---
 title: Traffic-based connections list
-description: Refer to this chart for information about traffic-based connections when you remove CIs from an application service.
+description: Refer to this chart for information about traffic-based connections when you remove CIs from a service instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/traffic-based-connections-list.html
 release: zurich
@@ -14,7 +14,7 @@ breadcrumb: [Service Mapping reference, Service Mapping, ITOM Visibility, IT Ope
 
 # Traffic-based connections list
 
-Refer to this chart for information about traffic-based connections when you remove CIs from an application service.
+Refer to this chart for information about traffic-based connections when you remove CIs from a service instance.
 
 <table id="id_fcw_cny_31c"><thead><tr><th>
 

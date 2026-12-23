@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 18
 breadcrumb: [Assistant Designer user input controls, Assistant Designer Asset library interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Dynamic Choice user input control

@@ -1,13 +1,13 @@
 ---
 title: Create an eligibility policy template
-description: Create eligibility policy templates for the Social Benefits Playbook policy forms that you use frequently.short desc.
+description: Create eligibility policy templates for the Social Benefits Playbook policy forms that you use frequently.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/government-industry/psds-sbp-ef-create-eligibility-templ.html
 release: zurich
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 2
-breadcrumb: [Create an eligibility policy, Configure Eligibility Rules Engine Policies, Configure Eligibility Rules Engine, Social Benefits Playbook, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Create a PaCE eligibility policy, Configure Eligibility Rules Engine Policies, Configure Eligibility Rules Engine, Social Benefits Playbook, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
 ---
 
 # Create an eligibility policy template
@@ -114,6 +114,8 @@ Date and time when the policy template was created.
 
 Before you activate your template, you can create a policy to test the template.
 
+**Note:** New templates are inactive by default. Select the inactive filter box on the new policy page to view an inactive template.
+
 1.  Navigate to **Policies** &gt; **My Policies**.
 2.  Select **New**.
 3.  Select **Preview** to verify the information is correct.
@@ -124,25 +126,4 @@ Before you activate your template, you can create a policy to test the template.
 8.  Navigate back to **Templates** &gt; **All Templates**. Select the template that you tested, then **Activate**.
 
 **Note:** Updating a template won’t affect policies created previously with that template.
-
-## Activate a Pace policy template
-
-short desc.
-
-### Before you begin
-
-Role required: admin
-
-### Procedure
-
-1.  From the Public Sector Workspace sidebar, navigate to the **Policy Home**.
-
-2.  Select **Templates** &gt; **All Templates**.
-
-3.  Select the desired template.
-
-4.  Select **Activate**.
-
-5.  On the **Activate Template** pop-up modal, select **Activate**.
-
 

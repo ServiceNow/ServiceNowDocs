@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-02-24"
 reading_time_minutes: 1
 breadcrumb: [Explore, Retail]
+category: translation-type:source
 ---
 
 # Retail store plans

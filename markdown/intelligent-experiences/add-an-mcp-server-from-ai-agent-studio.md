@@ -1,6 +1,6 @@
 ---
 title: Add an MCP server from AI Agent Studio
-description: When you add an MCP server in AI Agent Studio, it's automatically discovered and synced to Control Tower.
+description: When you add an MCP server in AI Agent Studio, it's automatically discovered and synced to Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/add-an-mcp-server-from-ai-agent-studio.html
 release: zurich
@@ -12,7 +12,7 @@ breadcrumb: [MCP server setup, Working with MCP server records, Discover and man
 
 # Add an MCP server from AI Agent Studio
 
-When you add an MCP server in AI Agent Studio, it's automatically discovered and synced to Control Tower.
+When you add an MCP server in AI Agent Studio, it's automatically discovered and synced to Super Intelligence Control Tower.
 
 ## Before you begin
 
@@ -56,7 +56,7 @@ Role required: sn\_aia.admin, sn\_mcp\_client.admin
 
 10. Select **Save**.
 
-    **Note:** A scheduled job named **AI Agent Studio to AICT-MCP server sync** runs every 15 minutes to synchronize the MCP servers from AI Agent Studio to Control Tower.
+    **Note:** A scheduled job named **AI Agent Studio to Control Tower - MCP Server Sync** runs every 15 minutes to synchronize the MCP servers from AI Agent Studio to Control Tower.
 
 
 ## Result

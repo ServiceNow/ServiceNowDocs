@@ -11,6 +11,7 @@ last_updated: "2025-11-06"
 reading_time_minutes: 1
 keywords: [Now Assist, Virtual Agent, enhanced chat, topics, subflows, actions, assistant]
 breadcrumb: [Testing LLM topics, Getting started with Assistant Designer Asset library, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Testing ServiceNow Otto enhanced chat conversations

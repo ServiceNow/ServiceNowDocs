@@ -16,11 +16,6 @@ A Technology Reference Model \(TRM\) phase represents the status of the applicat
 
 You can add a new TRM phase on edit an existing one.
 
--   **[Add or edit a TRM phase](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-create-trm-phase.md)**  
-Define your own TRM phase for the TRM products.
-
-**Parent Topic:**[Configure EA Workspace using the Setup page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-config-eaw-using-setup-page.md)
-
 **Related topics**  
 
 

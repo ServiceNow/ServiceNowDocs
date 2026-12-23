@@ -36,15 +36,15 @@ If both options are configured, **excludeLabelsAndAnnotations** takes precedence
 
 1.  Create an include or exclude list by using the following procedure.
 
-<table id="choicetable_zc3_nht_51c"><thead><tr><th align="left" id="d469716e139">
+<table id="choicetable_zc3_nht_51c"><thead><tr><th align="left" id="d483128e139">
 
 Task
 
-</th><th align="left" id="d469716e142">
+</th><th align="left" id="d483128e142">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d469716e148">
+</th></tr></thead><tbody><tr><td id="d483128e148">
 
 **Create an include list**
 
@@ -59,7 +59,7 @@ Quotes are required when specifying more than one label.
 -   When using the k8s\_informer.yaml file, add values under the environment variable INCLUDE\_LABELS\_AND\_ANNOTATIONS.
 
 
-</td></tr><tr><td id="d469716e172">
+</td></tr><tr><td id="d483128e172">
 
 **Create an exclude list**
 

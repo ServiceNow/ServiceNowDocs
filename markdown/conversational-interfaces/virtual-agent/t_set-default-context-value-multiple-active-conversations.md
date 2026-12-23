@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 2
 keywords: [Default, context, Multiple active conversations, Virtual Agent, Agent Chat, portal]
 breadcrumb: [Using multiple active conversations in Virtual Agent, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Set a default NLU context value for multiple active conversations

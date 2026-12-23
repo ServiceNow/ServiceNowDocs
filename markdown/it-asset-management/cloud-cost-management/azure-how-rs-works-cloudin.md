@@ -26,7 +26,7 @@ Cloud Cost Management generates recommendations that appear in the Rightsizing r
 
 -   **Cloud provider-sourced recommendations:**
 
-    These recommendations are integrated from Azure Advisor service and are refreshed when the integration job completes.
+    These recommendations are integrated from Azure Advisor service and are refreshed after the billing download job completes.
 
 
 For details on how the values are generated, see the [Azure Advisor documentation](https://learn.microsoft.com/en-us/azure/advisor/advisor-overview).

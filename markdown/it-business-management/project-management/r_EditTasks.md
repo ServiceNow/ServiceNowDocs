@@ -42,7 +42,7 @@ Planned start date for the project
 
 Modify the dates in the **Planned start date** column on the console.
 
- You can add tasks that start earlier than the project's planned start date. By default, the planned start date shifts earlier or later when you add tasks to align with the earliest task start date. However, you can enable the [project property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/project-management/r_InstalledWithProjectManagement.md) **Rollup project start date from tasks** to retain the planned start date of the project even if you add tasks with a planned start date that is earlier or later.
+ You can add tasks that start earlier than the project's planned start date. By default, the planned start date shifts earlier or later when you add tasks to align with the earliest task start date. However, you can retain the planned start date of the project when you add tasks that start earlier or later. To do so, enable the [project property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/project-management/r_InstalledWithProjectManagement.md) **Rollup project start date from tasks**.
 
 </td></tr><tr><td>
 

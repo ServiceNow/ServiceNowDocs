@@ -1,16 +1,16 @@
 ---
-title: Product localization information in Zurich
+title: Localization information
 description: Cumulative release notes summary on new Zurich features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/rn-summary-localization.html
 release: zurich
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-15"
 reading_time_minutes: 3
-breadcrumb: [Release notes summaries for Zurich features, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Release summaries]
 ---
 
-# Product localization information in Zurich
+# Localization information
 
 Cumulative release notes summary on new Zurich features and products.
 
@@ -192,5 +192,5 @@ ServiceNow Otto
 Now Assist supports Dynamic Translation for Zurich.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Zurich features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/release-notes-summaries.md)
 

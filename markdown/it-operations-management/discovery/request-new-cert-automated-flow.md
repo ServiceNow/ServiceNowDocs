@@ -7,7 +7,7 @@ release: zurich
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-08-10"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Automated certificate management for TLS certificates, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
 ---
@@ -28,11 +28,11 @@ Request a new certificate and automatically retrieve the certificates for an app
 
 1.  Navigate to **All** &gt; **Service Catalog** &gt; **Certificate Management**.
 
-2.  Select **Request New Certificate - Automated flow**.
+2.  Select **Automated flow**, and then select **Request New Certificate \(Automated\)**.
 
-3.  Provide details for the mandatory fields: **CSR** and **Validity Period**.
+3.  Provide details for the mandatory fields: **CSR**, Certificate Purpose and **Validity Period**.
 
-4.  Fill in or choose additional information on the form, and then click **Submit** to proceed with the order.
+4.  Fill in or choose additional information related to CSR generation options, Certificate Format, PKCS12 condition on the form, and then select **Submit** to proceed with the order.
 
     The Routing Policy \[sn\_disco\_certmgmt\_routing\_policy\] table helps to fetch the CA routing policy ID. If a single routing policy ID is not returned, then the approver must select the routing policy and approve the task. For more information, see [Approve certificate tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/automated-cert-requests.md).
 
@@ -46,10 +46,9 @@ Request a new certificate and automatically retrieve the certificates for an app
     **Note:** Powershell Step is used for Microsoft CA. This requires the plugin: com.glide.hub.action\_step.powershell.
 
 -   A record is created in the Certificate Extension \[sn\_disco\_certmgmt\_certificate\_extension\] table once the certificate is successfully fetched.
--   Every 30 minutes, the following scheduled job runs and checks for status: DigiCert – Track Certificate Order Status.
-
-    **Note:** There are no scheduled jobs for Entrust CA Gateway and Microsoft CA.
-
+-   Every 30 minutes, the Track Certificate Order Status scheduled job runs and checks for status. This job applies to DigiCert, Microsoft CA, and CyberArk.
+-   Every 5 minutes, a scheduled job runs and marks failed certificate orders.
+-   Daily, a scheduled job runs and removes private keys from completed certificate tasks.
 -   If the certificate is available, it is attached to the certificate task.
 -   The certificate task is then marked Completed and a change request is created.
 -   If multiple tasks are created for the same CSR and Allow Duplication is not checked in the routing policy, the task fails.

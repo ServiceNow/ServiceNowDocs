@@ -20,8 +20,6 @@ Create an application category to categorize applications and rationalize decisi
 |Category group|The category group with which the application category is associated.|
 |Description|Description of the application category.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

@@ -64,15 +64,15 @@ Using the default demand playbook, you can create customized playbooks or create
 
     \[Omitted image "demand-playbook-activities.png"\] Alt text: Actions on an activity.
 
-<table id="choicetable_pb_actions"><thead><tr><th align="left" id="d133511e232">
+<table id="choicetable_pb_actions"><thead><tr><th align="left" id="d136157e232">
 
 Action
 
-</th><th align="left" id="d133511e235">
+</th><th align="left" id="d136157e235">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d133511e241">
+</th></tr></thead><tbody><tr><td id="d136157e241">
 
 **__Mark Complete__**
 
@@ -80,7 +80,7 @@ Result
 
 Saves your changes, marks the activity as complete, and opens the next activity automatically. Use this action when you finish all the work for the activity. If the activity contains mandatory fields, fill them before you mark the activity as complete. Otherwise, an error message asks you to fill the required fields.
 
-</td></tr><tr><td id="d133511e251">
+</td></tr><tr><td id="d136157e251">
 
 **__Save__**
 
@@ -88,7 +88,7 @@ Saves your changes, marks the activity as complete, and opens the next activity 
 
 Saves your changes without completing the activity. The activity stays in progress so that you can return to it later. In an activity that creates a record, **Save** creates the record and completes the activity.
 
-</td></tr><tr><td id="d133511e264">
+</td></tr><tr><td id="d136157e264">
 
 **__Skip__**
 
@@ -96,7 +96,7 @@ Saves your changes without completing the activity. The activity stays in progre
 
 Bypasses the activity and moves you to the next one. Use this action when the activity does not apply to the demand. A skipped activity counts toward finishing the stage. If you skip an activity in a stage that ends with an automated state change, the state is also moved along with the stage.
 
-</td></tr><tr><td id="d133511e274">
+</td></tr><tr><td id="d136157e274">
 
 **__Restart__**
 
@@ -131,7 +131,7 @@ The demand moves through its life cycle and is converted to the selected work en
 **Related topics**  
 
 
-[Running playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/playbook-agents-and-fulfillers.md)
+[Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/playbook-agents-and-fulfillers.md)
 
 [Playbooks reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/process-automation-designer-reference.md)
 

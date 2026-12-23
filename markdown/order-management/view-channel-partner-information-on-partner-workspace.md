@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/order-management/view-channel-partner-information-on-partner-workspace.html
 release: zurich
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Create Channel Partner record, Partner Workspace, Partner Relationship Management, Configure, Sales Customer Relationship Management]
 ---

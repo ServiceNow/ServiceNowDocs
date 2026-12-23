@@ -1,83 +1,56 @@
 ---
 title: Zurich release notes
-description: The ServiceNow Zurich release includes new products and applications, as well as additional features and fixes for existing products. Read the release notes to learn about the release, prepare for your upgrade, and upgrade your instance.
+description: The ServiceNow Zurich release includes new products and applications, and additional features and fixes for existing products. Read the release notes to learn about the release, prepare for your upgrade, and upgrade your instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/family-release-notes.html
 release: zurich
 topic_type: concept
-last_updated: "2026-10-08"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 ---
 
 # Zurich release notes
 
-The ServiceNow® Zurich release includes new products and applications, as well as additional features and fixes for existing products. Read the release notes to learn about the release, prepare for your upgrade, and upgrade your instance.
+The ServiceNow® Zurich release includes new products and applications, and additional features and fixes for existing products. Read the release notes to learn about the release, prepare for your upgrade, and upgrade your instance.
 
-## Path to successful upgrades
+## Release timeline
 
-Upgrading your instance involves planning, testing, and validation. The release notes guide you through completing all of the phases and tasks for a successful upgrade.
-
-\[Omitted image "path-to-successful-upgrades-light-green.png"\] Alt text: Seven steps for a successful upgrade
-
-## Start your upgrade journey
-
-To use the release notes in your upgrade process, choose the upgrade phase that you're ready to start with. It's recommended you complete the phases in the order listed. For a guide to the redesigned release notes experience, see [Using the release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-getting-started-landing-page.md).
-
-<table id="table_fxj_bnd_tmb" class="nav-card"><tbody><tr><td>
-
-[Learn about Zurich \[Omitted image "learn.png"\] Alt text: icon for the tile Learn about Zurich Find out what's new and changed in Zurich](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-learn-landing-page.md)
-
-</td><td>
-
-[Prepare your upgrade \[Omitted image "prepare.png"\] Alt text: icon for the tile Prepare your upgrade Choose the target version and prepare for your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-prepare-landing-page.md)
-
-</td><td>
-
-[Upgrade to Zurich \[Omitted image "upgrade.png"\] Alt text: icon for the tile Upgrade to Zurich Review the process and upgrade your instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/upgrades-overview.md)
-
-</td></tr></tbody>
-</table>## Release timeline
-
-New Zurich release versions are released throughout the year. Here are the current dates for Zurich patch and security patch releases. To view a full list of Zurich release versions, refer to [Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md). Future release dates are subject to change.
-
-
+New Zurich release versions are released throughout the year. Here are the current dates for Zurich patch releases. To view a full list of Zurich release versions, refer to [Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md). Future release dates are subject to change.
 
 \[Omitted image "release-timeline-zurich.png"\] Alt text: Zurich release timeline for the year of 2026
 
-## Maximize your release notes value
+## Learn about Zurich
 
-Learn how to navigate the redesigned release notes and find the information you’re looking for. Use new release notes tools to improve your upgrade experience.
+Explore new features, enhancements, and release resources available with the Zurich release.
 
-\[Omitted video\] Description: How to use release notes
+<table id="table_fqh_1pq_2lc" class="nav-card"><tbody><tr><td>
 
-## Release notes tools
+[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)Browse product-specific features, enhancements, and updates introduced in the Zurich release.
 
-We've created some tools to help you review the release notes and upgrade more quickly and efficiently. For more information, see [Build your own release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-features-overview.md).
+</td><td>
 
--   **Release notes summaries**
+[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/release-notes-summaries.md)Review concise summaries of new functionality and noteworthy changes across products and applications.
 
-    If you're interested in a specific set of release notes information, we've displayed release notes for all products by category. For example, you can read about the browser requirements for all Zurich products, all on one page.
+</td><td>
 
--   **Personalized PRB release notes**
+[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)Review available patches, hotfixes, and security updates released for Zurich versions.
 
-    Generate a cumulative list of all the problems that are fixed in an upgrade from your current release version to any available target version.
+</td></tr></tbody>
+</table>## Choose your upgrade path to Zurich
 
--   **Combined product release notes for cross-family upgrades**
+Before you upgrade, review release notes from your current version to the Zurich release. The release notes offer valuable information about new functionality, notable changes, and available fixes. They help you determine whether the upgrade contains functionality you need and fixes that resolve any issues affecting your instance. The release notes can also help you determine whether items you previously customized are being upgraded.
 
-    View all release notes information for any product, from any family release version to another, on one page.
+<table id="table_eqp_vgz_smb" class="nav-card"><tbody><tr><td>
 
+[Upgrade from Yokohama](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-yokohama-combined-release-notes.md)Combined product release notes from Yokohama to Zurich.
 
-To check out the release notes tools available for your upgrade scenario, choose your upgrade path to Zurich.
+</td><td>
 
--   [Release notes for upgrading from Yokohama](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-n-1-landing-page.md)
--   [Release notes for upgrading from Xanadu](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-n-2-landing-page.md)
--   [Release notes for upgrading from Washington DC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-n-3-landing-page.md)
--   [Zurich patch and hotfix release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
+[Upgrade from Xanadu](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-xanadu-combined-release-notes.md)Combined product release notes from Xanadu to Zurich.
 
-## Choose your upgrade path to Zurich
+</td><td>
 
--   [Release notes for upgrading from Yokohama](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-n-1-landing-page.md)
--   [Release notes for upgrading from Xanadu](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-n-2-landing-page.md)
--   [Release notes for upgrading from Washington DC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-n-3-landing-page.md)
--   [Zurich patch and hotfix release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
+[Upgrade from Washington DC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-washingtondc-combined-release-notes.md)Combined product release notes from Washington DC to Zurich.
 
+</td></tr></tbody>
+</table>

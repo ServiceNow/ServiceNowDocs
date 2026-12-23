@@ -8,7 +8,7 @@ product: GRC: Risk Management Workspace
 classification: grc-risk-management-workspace
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Advanced Risk Assessment, Explore, Risk Management, Governance, Risk, and Compliance]
 ---
 
@@ -62,6 +62,10 @@ The risk assessment life cycle goes through the following states:
 6.  Respond: You respond to the risks.
 7.  Awaiting approval: The risk assessment is awaiting approval from the approvers if they have been identified.
 8.  Monitor: The risk assessment is complete and is being monitored.
+9.  Closed: The risk assessment is closed.
+10. Cancelled: The risk assessment was cancelled using Cancel Assessments.
+
+Cancel Assessments: Select one or more risk assessments in the related list and click Cancel Assessments. In-progress assessments are cancelled. Assessments in the Monitor and Closed stages are not affected. A cancelled assessment moves to the Cancelled stage.
 
 **Parent Topic:**[Advanced Risk Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/governance-risk-compliance/grc-risk-management-workspace/advanced-risk-assessment.md)
 

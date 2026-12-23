@@ -35,15 +35,15 @@ Role required: sn\_rpa\_fdn.rpa\_release\_manager, sn\_rpa\_fdn.rpa\_developer, 
 
 3.  View a robot calendar either from a robot or from a bot process.
 
-<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d250439e162">
+<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d253579e162">
 
 Option
 
-</th><th align="left" id="d250439e165">
+</th><th align="left" id="d253579e165">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d250439e171">
+</th></tr></thead><tbody><tr><td id="d253579e171">
 
 **View a robot calendar from a robot**
 
@@ -54,7 +54,7 @@ Action
 3.  In the form header, select **Robot Calendar**.
 
 
-</td></tr><tr><td id="d250439e204">
+</td></tr><tr><td id="d253579e204">
 
 **View a robot calendar from a bot process**
 
@@ -72,15 +72,15 @@ Action
 
 5.  To delete a schedule, perform any of the following tasks.
 
-<table id="choicetable_d1k_kk5_1yb"><thead><tr><th align="left" id="d250439e276">
+<table id="choicetable_d1k_kk5_1yb"><thead><tr><th align="left" id="d253579e276">
 
 Option
 
-</th><th align="left" id="d250439e279">
+</th><th align="left" id="d253579e279">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d250439e285">
+</th></tr></thead><tbody><tr><td id="d253579e285">
 
 **Right-click an event**
 
@@ -90,7 +90,7 @@ Action
 2.  In the Confirmation dialog box, select **Delete schedule**.
 
 
-</td></tr><tr><td id="d250439e309">
+</td></tr><tr><td id="d253579e309">
 
 **Select the event pop-up window**
 

@@ -1,5 +1,5 @@
 ---
-title: Integration with KeyFactor EJBCA automated flows
+title: ACME integration with KeyFactor EJBCA for automated flows
 description: Automate the flow of requesting, renewing, and revoking your certificates by integrating Keyfactor EJBCA with the Automated Certificate Management Environment \(ACME\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/discovery/automate-certificates-ejbca-acme.html
@@ -7,12 +7,12 @@ release: zurich
 product: Discovery
 classification: discovery
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Automated certificate management with ACME, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
 ---
 
-# Integration with KeyFactor EJBCA automated flows
+# ACME integration with KeyFactor EJBCA for automated flows
 
 Automate the flow of requesting, renewing, and revoking your certificates by integrating Keyfactor EJBCA with the Automated Certificate Management Environment \(ACME\).
 
@@ -24,7 +24,7 @@ EJBCA has two types of Credentials. One includes External Account Binding \(EAB\
 
 In EJBCA, automated certificate workflows start when you create routing policies for EJBCA ACME Certificates. For every routing policy, there are required fields where you have to give information.
 
-Your platform has routing policies where you fill in all the fields of the routing policy. Your platform aligns that information to each CSR you create to request, renew, and revoke certificates.
+Your platform has routing policies where you fill in all the required fields of the routing policy. Your platform aligns that information to each CSR you create to request, renew, and revoke certificates.
 
 For more information, see [Create routing policies for EJBCA ACME certificates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/routing-policies-ejbca-acme-certificates.md).
 

@@ -7,8 +7,8 @@ release: zurich
 product: AI Search
 classification: ai-search
 topic_type: concept
-last_updated: "2025-12-18"
-reading_time_minutes: 6
+last_updated: "2026-12-01"
+reading_time_minutes: 7
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Search profiles, Configure, AI Search, Search administration, Configure core features, Administer]
 ---
@@ -46,6 +46,14 @@ A Genius Result configuration can include either of the following answer types:
 
 -   **Search**: When triggered, displays Genius Result cards for results from a search query. The search query must be defined in a server-side script included in the Genius Result configuration. Each search result displays as a separate Genius Result card, to a maximum of three cards. If the search query returns no results, no Genius Result card is displayed.
 -   **Script**: When triggered, displays a Genius Result card containing key-value pairs. The object containing these key-value pairs must be defined in a server-side script included in the Genius Result configuration. The script can use methods from any ServiceNow AI Platform® public API to construct this object.
+
+## Genius Result citation link rendering
+
+When AI Search displays Genius Result answers for your search, it defaults to rendering citations as links that trigger navigation scripts when you select them. These links aren't standard HTML anchor elements, so you can't open a Genius Result citation link in a new browser tab by right-clicking or long-pressing it.
+
+Administrators can override this d efault behavior and configure AI Search to display Genius Result citation links as standard HTML `a` \(anchor\) elements with `href` \(hypertext reference\) attributes. After making this change, you can right-click or long-press a Genius Result citation link to open it in a new tab in your web browser.
+
+For details on making this configuration change, see [Display Genius Result citation links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/display-genius-result-links-standard-html-anchors.md).
 
 ## Language support
 

@@ -10,7 +10,7 @@ topic_type: reference
 last_updated: "2025-09-30"
 reading_time_minutes: 1
 keywords: [\[teamdev\_configure\_instance\], teamdev\_configure\_instance, teamdev\_user, teamdev\_code\_reviewer]
-breadcrumb: [Team Development Reference, Team Development, Planning your application, Building applications]
+breadcrumb: [Team Development Reference, Team Development, Application planning, Building applications]
 ---
 
 # Team Development roles

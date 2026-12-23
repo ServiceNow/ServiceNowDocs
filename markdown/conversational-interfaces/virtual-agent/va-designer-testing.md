@@ -11,6 +11,7 @@ last_updated: "2025-08-06"
 reading_time_minutes: 6
 keywords: [Virtual Agent, NLU/Keyword, Natural Language Understanding, topic, testing, chat widget, Service Portal]
 breadcrumb: [Getting started with Assistant Designer Asset library, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Testing NLU/Keyword topics

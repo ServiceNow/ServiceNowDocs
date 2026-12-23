@@ -87,7 +87,9 @@ Viewer
 They can view the data in the Space but can’t update or delete it.
 
 </td></tr></tbody>
-</table>    3.  Select **Share**.
+</table>        **Important:** If the Space contains a Board that is connected to an EAP team, users with Owner or Editor access can manage that team's sprints from the Board, even if they aren't members of the EAP team.
+
+    3.  Select **Share**.
 
 5.  From the **People with Access** tab, manage permissions for existing users by changing their access level or removing a user from the Space.
 

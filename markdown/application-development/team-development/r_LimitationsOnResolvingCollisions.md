@@ -9,7 +9,7 @@ classification: team-development
 topic_type: reference
 last_updated: "2025-10-02"
 reading_time_minutes: 1
-breadcrumb: [Team Development Reference, Team Development, Planning your application, Building applications]
+breadcrumb: [Team Development Reference, Team Development, Application planning, Building applications]
 ---
 
 # Limitations on updating records

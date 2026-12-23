@@ -34,7 +34,7 @@ Before creating an application service, ensure that:
 
 The Mapped Application Service \[cmdb\_ci\_service\_discovered\] table contains every service instance including services you create using APIs.
 
-You can also manually create an service instance using the user interface as described in [Create an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/create-it-services.md).
+You can also manually create an service instance using the user interface as described in [Create a service instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/create-it-services.md).
 
 ## Retrieve content from an application service
 
@@ -46,7 +46,7 @@ The following JavaScript APIs are also available:
 
 -   [addCI\(\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/BusinessServiceManagerAPI.md): Add a CI to a manually created an service instance.
 
-    For restrictions on the CIs being added and other details about adding a CI to an service instance, see [Manually add CIs to an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/manually-add-ci-to-business-service.md).
+    For restrictions on the CIs being added and other details about adding a CI to an service instance, see [Manually add CIs to a service instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/manually-add-ci-to-business-service.md).
 
 -   [addManualConnection\(\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/BusinessServiceManagerAPI.md): Add a manually created connection to an application service.
 

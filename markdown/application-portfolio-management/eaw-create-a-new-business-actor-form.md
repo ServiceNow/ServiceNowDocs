@@ -23,8 +23,6 @@ The Business Actor form contains fields that define individuals or teams who per
 |Group|Organizational group that the business actor is part of.|
 |Location|Physical or logical location of the business actor.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

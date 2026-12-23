@@ -9,6 +9,7 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 4
+keywords: [create SAP software entitlement, SAP entitlement, import SAP entitlements, SAP license metric, named user license metric, engine measurement, digital access, user subscription, full usage equivalent]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management]
 ---
 
@@ -18,11 +19,11 @@ Create software entitlements to record your license information for SAP products
 
 ## Before you begin
 
+**Important:** You can create and import entitlements in both the Software Asset Management classic application and the Software Asset Workspace. The following steps provide details on creating entitlements in the Software Asset Management classic application. For details on creating entitlements in the Software Asset Workspace, see [Create entitlements in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/create-entitlements-workspace.md). For details on importing entitlements in the Software Asset Workspace, see [Import bulk entitlements in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/import-entitlements-workspace.md).
+
 Role required: sam\_user or sam\_admin
 
 **Note:** The sam\_admin role is required to import entitlements.
-
-**Important:** You can create and import entitlements in both the Software Asset Management classic application and the Software Asset Workspace. The following steps provide details on creating entitlements in the Software Asset Management classic application. For details on creating entitlements in the Software Asset Workspace, see [Create entitlements in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/create-entitlements-workspace.md). For details on importing entitlements in the Software Asset Workspace, see [Import bulk entitlements in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/import-entitlements-workspace.md).
 
 ## About this task
 
@@ -60,7 +61,7 @@ License metric
 
 Select any of the following values:
 
- -   **Named User**: To license the number of named users that can be assigned a given Named User Type. The Named User Type is defined by the software model linked to the entitlement.
+ -   **Named User**: To license the number of named users that can be assigned a given named user type. The named user type is defined by the software model linked to the entitlement.
 -   **Engine Measurement**: To license the amount of usage for an SAP engine.
 -   **Digital Access**: To license the indirect usage of SAP applications through a third-party application or a non-SAP intermediary software based on the count of documents created by the third-party application
 -   **Full Usage Equivalent**: To license the number of users that are authorized to access specified solution capabilities of SAP S/4HANA Cloud Public Edition. Full Usage Equivalent \(FUE\) can be allocated to different user types with a specific weighing factor.
@@ -72,7 +73,7 @@ Select any of the following values:
 
 </td></tr><tr><td colspan="2">
 
-The following fields appear when you select **Engine measurement** in the **License metric** field.
+The following fields appear when you select **Engine Measurement** in the **License metric** field.
 
 </td></tr><tr><td>
 
@@ -80,7 +81,7 @@ Rights per license pack
 
 </td><td>
 
-Number of rights associated with each pack that is purchased for SAP Engine product.
+Number of rights associated with each pack that is purchased for an SAP engine product.
 
 </td></tr><tr><td>
 
@@ -88,7 +89,7 @@ Number of packs
 
 </td><td>
 
-Number of packs for SAP Engine measurement licenses.
+Number of packs for SAP engine measurement licenses.
 
 </td></tr></tbody>
 </table>3.  Select **Save**.
@@ -124,8 +125,6 @@ Number of packs for SAP Engine measurement licenses.
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

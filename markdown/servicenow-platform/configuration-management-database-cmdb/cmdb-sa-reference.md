@@ -20,6 +20,12 @@ Reference topics provide additional information about CMDB success advisor compo
 Several types of components are installed with activation of the CMDB success advisor plugin, including tables and scheduled jobs.
 -   **[Key CMDB success advisor concepts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-key-concepts.md)**  
 Familiarize yourself with the key terms and concepts to work with CMDB success advisor.
+-   **[CMDB success advisor dashboard data refresh and chart totals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-dashboard-data-refresh.md)**  
+Charts show data from the last scheduled data collection. Drill-down lists query records when you open them, so a chart total and a list count can differ.
+-   **[Some dashboard metrics not loading](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-dashboard-metrics-not-loading.md)**  
+Check the data collection job log when an advisor dashboard displays a notification that some metrics didn't load.
+-   **[Cannot filter dashboard data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-cannot-filter-dashboard-data.md)**  
+Resolve the pa\_viewer role warning on an advisor dashboard so that you can use the dashboard filters.
 
 **Parent Topic:**[CMDB success advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-sa.md)
 

@@ -22,8 +22,6 @@ Create a business unit to define your organizational functions.
 |Primary contact|The person who is the primary point of contact for anything associated with the department.|
 |Description|A description of the department|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

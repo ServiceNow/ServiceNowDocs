@@ -125,5 +125,3 @@ Schedule used to calculate an end date that occurs during your hours of operatio
 
 [Add dynamic inputs to an activity]()
 
-[Playbook activity state mapping]()
-

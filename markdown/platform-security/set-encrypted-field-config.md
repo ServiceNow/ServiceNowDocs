@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/platform-security/set-encrypted-field-config.html
 release: zurich
 topic_type: task
-last_updated: "2026-07-28"
+last_updated: "2026-11-19"
 reading_time_minutes: 3
 breadcrumb: [Encrypting fields and attachments, Using Field Encryption, Field Encryption, Encryption]
 ---
@@ -22,13 +22,15 @@ Role required: sn\_kmf.cryptographic\_manager and security\_admin or elevate rol
 
 Make sure you are in the correct application scope so you can see the tables in that scope.
 
+**Warning:** Don't create encrypted field configurations on fields of the `sys_user` table without first contacting Customer Support. Many platform processes read this table directly and can't handle encrypted values. Encrypting these fields can cause login failures. It can also break workflows and email notifications. Users might see empty or encrypted values in the user interface. Never create an encrypted field configuration on the `sys_user_role` table. It breaks module access policy evaluation on the platform.
+
 Only users with access to the cryptographic module used in this configuration can read the data in the encrypted table column or access the attachment.
 
 -   If a user has write access but not read access, the field displays in edit mode and the data entered displays as asterisks.
 -   If a user has read access but not write access, the field displays the decrypted data in read-only mode.
 -   If a user has all access, both read/write functionality is available on the encrypted field.
 
-See [Create a cryptographic module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/create-cryptographic-module.md) or [Create cryptographic module for Field Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/create-PE-cryptographic-module.md) to begin.
+See  or [Create cryptographic module for Field Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/create-PE-cryptographic-module.md) to begin.
 
 **Important:**
 

@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-10-08"
 reading_time_minutes: 1
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Lux release notes
@@ -25,7 +25,7 @@ Lux is a Lit-based platform for building widget-based UI experiences that run on
 -   Share data across widgets with the Context API, and across pages with layout data.
 -   Deploy your scoped application to an instance on its own schedule with the ServiceNow SDK.
 
-See the Lux documentation for more information, [Lux Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/lux-development-landing.md).
+See the Lux documentation for more information, .
 
 ## Activation and other requirements
 

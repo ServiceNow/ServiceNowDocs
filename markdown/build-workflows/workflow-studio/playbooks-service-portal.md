@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Designing playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Customize Playbook Experience, Use, Workflow Studio, Build workflows]
 ---
 
 # Playbooks in Service Portal
@@ -80,5 +80,5 @@ Use the Service Portal Designer to customize the playbook runtime experience for
 -   **[Run a playbook in Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/run-a-playbook-in-service-portal.md)**  
 Launch a playbook as a Service Portal requestor.
 
-**Parent Topic:**[Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-experience-admins.md)
+**Parent Topic:**[Customizing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-experience-admins.md)
 

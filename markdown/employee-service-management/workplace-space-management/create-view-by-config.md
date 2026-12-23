@@ -66,7 +66,7 @@ Role required: sn\_wsd\_spcmgmt.admin
 
 [Raise a space assistance request]()
 
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

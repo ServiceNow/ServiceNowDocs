@@ -9,7 +9,7 @@ classification: team-development
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Resolving collisions, Team Development, Planning your application, Building applications]
+breadcrumb: [Resolving collisions, Team Development, Application planning, Building applications]
 ---
 
 # Resolve a collision in Team Development
@@ -40,15 +40,15 @@ To confirm that your changes don’t conflict with other development efforts, yo
 
 4.  Review the differences and perform an action.
 
-<table id="choicetable_er4_v12_5s"><thead><tr><th align="left" id="d217282e137">
+<table id="choicetable_er4_v12_5s"><thead><tr><th align="left" id="d219697e137">
 
 Option
 
-</th><th align="left" id="d217282e140">
+</th><th align="left" id="d219697e140">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d217282e146">
+</th></tr></thead><tbody><tr><td id="d219697e146">
 
 **To maintain the local record as the current version**
 
@@ -56,7 +56,7 @@ Action
 
 Select **Use Local Version**. The pulled version is added to the version history for the record.
 
-</td></tr><tr><td id="d217282e158">
+</td></tr><tr><td id="d219697e158">
 
 **To load the version pulled from the parent as the current version**
 
@@ -64,7 +64,7 @@ Select **Use Local Version**. The pulled version is added to the version history
 
 Select **Use Pulled Version**.
 
-</td></tr><tr><td id="d217282e170">
+</td></tr><tr><td id="d219697e170">
 
 **To move a setting from the selected version to update the current version**
 

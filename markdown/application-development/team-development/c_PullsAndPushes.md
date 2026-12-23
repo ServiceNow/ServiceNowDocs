@@ -9,7 +9,7 @@ classification: team-development
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Working with changes, Team Development, Planning your application, Building applications]
+breadcrumb: [Working with changes, Team Development, Application planning, Building applications]
 ---
 
 # Pulling changes

@@ -103,7 +103,7 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade
 
 </td></tr></tbody>
 </table>## Procedure
@@ -133,11 +133,19 @@ ServiceNow instance
 
     The name cannot be empty and must contain at least one character usable in a folder name. The name cannot duplicate an existing page variant name on that route. Matching is case-insensitive.
 
-4.  Enter an order for the page variant, or accept the suggested value, and press Enter.
+4.  Select how you want to start the page variant.
+
+    -   Select **Start from base template** to start from the standard page boilerplate.
+    -   Select **Clone from existing** to start from a page that already exists on your connected instance.
+5.  If you selected **Clone from existing**, select the page that you want to clone.
+
+    Search by route, title, or tag. For more information about cloning, see [Clone a page or widget from an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/clone-from-instance-servicenow-ai-experience-lab-for-vs-code.md).
+
+6.  Enter an order for the page variant, or accept the suggested value, and press Enter.
 
     The extension suggests an order based on the highest order already used on that route, plus 10 \(or 10 if the route has no variants yet\). If you enter a value that duplicates an existing order or reaches the route's base page order, the extension shows a non-blocking warning but still accepts the value.
 
-5.  Select whether to restrict the page variant by role.
+7.  Select whether to restrict the page variant by role.
 
     Select **No additional role restriction** so that any user who can reach the route can open the page variant. Select **Restrict by role** to open a searchable, check box list of roles from the connected instance. Search for and check one or more roles, then select **OK**. A user sees the page variant only if they have at least one of the selected roles.
 

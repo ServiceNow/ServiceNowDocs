@@ -1,20 +1,21 @@
 ---
-title: Modules in ServiceNow Otto for Setup \(SPM\)
-description: Module-by-module listing of the setup items that ServiceNow Otto for Setup \(SPM\) surfaces, with cross-references to the per-application configuration topic each item launches.
+title: Modules in Setup Agent \(SPM\)
+description: Module-by-module listing of the setup items that Setup Agent \(SPM\) surfaces, with cross-references to the per-application configuration topic each item launches.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-business-management/spm-config-console-modules.html
 release: zurich
 topic_type: reference
-last_updated: "2026-05-25"
-reading_time_minutes: 7
+last_updated: "2026-09-10"
+reading_time_minutes: 8
 keywords: [Now Assist Setup, Strategic Portfolio Management, SPM, configuration console, setup modules, common setup, financials, fiscal calendar, demand management, project management, resource management, strategic planning, portfolio planning, enterprise-wide deployment, performance analytics, business units, departments, cost types, project templates, partitions]
 audience: administrator
-breadcrumb: [ServiceNow Otto for Setup \(SPM\), Strategic Portfolio Management]
+breadcrumb: [Setup Agent \(SPM\), Strategic Portfolio Management]
+category: Configuration reference
 ---
 
-# Modules in ServiceNow Otto for Setup \(SPM\)
+# Modules in Setup Agent \(SPM\)
 
-Module-by-module listing of the setup items that ServiceNow Otto for Setup \(SPM\) surfaces, with cross-references to the per-application configuration topic each item launches.
+Module-by-module listing of the setup items that Setup Agent \(SPM\) surfaces, with cross-references to the per-application configuration topic each item launches.
 
 The console groups setup items into the modules listed in this topic. The modules that a system administrator sees depend on the Strategic Portfolio Management \(SPM\) applications licensed for the instance. The order of modules shown here matches the order in which the console displays them.
 
@@ -32,16 +33,118 @@ Items shared across SPM applications, including organization structure data and 
 
 Items that configure demand management user roles, intake channels, and the demand form. Sub-modules group related items under the **Demand Management** module.
 
-|Module|Configuration item|Description|
-|------|------------------|-----------|
-|Setup user roles|Users|Manage users that have access to Demand Management. For more information, see [Demand Management users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/strategic-planning/explore-demand-workspace.md).|
-|Setup user roles|Groups|Manage groups that have access to Demand Management. For more information, see [Demand Management users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/strategic-planning/explore-demand-workspace.md).|
-|Configure demand intake channels|Service Catalog|Configure catalog items that let users submit demands through the Service Catalog. Catalog items are preconfigured for all users; edit them in Catalog Builder. For more information, see [Service Catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/service-catalog.md).|
-|Configure demand intake channels|Demand form|Customize the demand form used by demand users. Use Form Builder to add or remove fields and adjust the layout. For more information, see [Forms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/strategic-planning/form-field-information-for-dw.md).|
-|Demand management|Configure demand playbooks|Review the default demand playbooks for demand managers and demand users. Customize them in Workflow Studio to define stages, activities, approval flows, and state transitions. For more information, see [Playbooks in Next Experience for Demand Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/strategic-planning/playbooks-in-demand-workspace.md).|
-|Demand Management|Advanced settings|Access advanced Demand Management settings, including assessment metric categories used to evaluate demands. For more information, see [View an assessment metric category](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/demand-management/t_CreateAnAssessmentCategory.md).|
+<table id="table_demand-mgmt"><thead><tr><th>
 
-## Project Management
+Module
+
+</th><th>
+
+Configuration item
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Setup user roles
+
+</td><td>
+
+Users
+
+</td><td>
+
+Manage users that have access to Demand Management. For more information, see [Demand Management users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/strategic-planning/explore-demand-workspace.md).
+
+</td></tr><tr><td>
+
+Setup user roles
+
+</td><td>
+
+Groups
+
+</td><td>
+
+Manage groups that have access to Demand Management. For more information, see [Demand Management users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/strategic-planning/explore-demand-workspace.md).
+
+</td></tr><tr><td>
+
+Configure demand intake channels
+
+</td><td>
+
+Service Catalog
+
+</td><td>
+
+Configure catalog items that let users submit demands through the Service Catalog. Catalog items are preconfigured for all users; edit them in Catalog Builder. For more information, see [Service Catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/service-catalog.md).
+
+</td></tr><tr><td>
+
+Configure demand intake channels
+
+</td><td>
+
+Demand form
+
+</td><td>
+
+Customize the demand form used by demand users. Use Form Builder to add or remove fields and adjust the layout. For more information, see [Forms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/strategic-planning/form-field-information-for-dw.md).
+
+</td></tr><tr><td>
+
+Demand management
+
+</td><td>
+
+Configure demand playbooks
+
+</td><td>
+
+Review the default demand playbooks for demand managers and demand users. Customize them in Workflow Studio to define stages, activities, approval flows, and state transitions. For more information, see [Playbooks in Next Experience for Demand Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/strategic-planning/playbooks-in-demand-workspace.md).
+
+</td></tr><tr><td>
+
+Demand Management
+
+</td><td>
+
+Advanced settings
+
+</td><td>
+
+Access advanced Demand Management settings, including assessment metric categories used to evaluate demands. For more information, see [View an assessment metric category](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/demand-management/t_CreateAnAssessmentCategory.md).
+
+</td></tr><tr><td>
+
+Demand Management
+
+</td><td>
+
+Enable smart assessments for demand
+
+</td><td>
+
+Enable the system property `n_align_ws.enable_smart_assessments` to enable smart assessment for demands.For more information, see .
+
+</td></tr><tr><td>
+
+Demand Management
+
+</td><td>
+
+Configure smart assessment templates for demand
+
+</td><td>
+
+Create, map and customize an existing assessment template for your demand.Select **New** to create a mapping or select an existing mapping to edit the requirements.
+
+For more information on the fields and their description, see 
+
+</td></tr></tbody>
+</table>## Project Management
 
 Items that configure project management, including user roles, project types, templates, schedules, and advanced settings. Sub-modules group related items under the **Project Management** module.
 
@@ -70,14 +173,80 @@ Items that configure resource management through the **Resource Management** gui
 
 Items related to system currency, fiscal calendar setup, and cost type definitions. The **Financials** module surfaces items directly and through the **Setup fiscal calendar** sub-module.
 
-|Module|Configuration item|Description|
-|------|------------------|-----------|
-|Financials|Configure system currency|Set the default system currency by updating the `glide.system.locale` system property. A blank Value field defaults to USD.|
-|Setup fiscal calendar|Generate fiscal calendar|Generate the fiscal calendar that defines fiscal periods for fund requests and allocations. The calendar type drives funding frequency, such as monthly or quarterly, and can't change after funds have been allocated to a period.|
-|Setup fiscal calendar|Review fiscal periods|Review the years, quarters, and months created by your fiscal calendar. Each period shows start and end dates, parent period relationships, and type. Select **Validate Periods** to confirm the configuration.|
-|Financials|Review/Setup Cost type definitions|Review default cost types and create custom cost types to match your organization's financial tracking. Retain or replace the Labor cost types to keep resource management working.|
+<table id="table_financials-setup"><thead><tr><th>
 
-## Strategic Planning and Portfolio Planning
+Module
+
+</th><th>
+
+Configuration item
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Financials
+
+</td><td>
+
+Configure system currency
+
+</td><td>
+
+Set the default system currency by updating the `glide.system.locale` system property. An empty Value field defaults to USD.
+
+</td></tr><tr><td>
+
+Setup fiscal calendar
+
+</td><td>
+
+Generate fiscal calendar
+
+</td><td>
+
+Generate the fiscal calendar that defines fiscal periods for fund requests and allocations. The calendar type drives funding frequency, such as monthly or quarterly, and can't change after funds have been allocated to a period.
+
+</td></tr><tr><td>
+
+Setup fiscal calendar
+
+</td><td>
+
+Review fiscal periods
+
+</td><td>
+
+Review the years, quarters, and months created by your fiscal calendar. Each period shows start and end dates, parent period relationships, and type. Select **Validate Periods** to confirm the configuration.
+
+</td></tr><tr><td>
+
+Financials
+
+</td><td>
+
+Review/Setup Cost type definitions
+
+</td><td>
+
+Review default cost types and create custom cost types to match your organization's financial tracking. Retain or replace the Labor cost types to keep resource management working.
+
+</td></tr><tr id="ecg-spm-financials"><td>
+
+Enterprise Change Governance
+
+</td><td>
+
+Configure risk assessment methodology
+
+</td><td>
+
+Select a risk assessment methodology using the **Risk assessment methodology** list.These methodologies are configured using the Governance, Risk, and Compliance product.
+
+</td></tr></tbody>
+</table>## Strategic Planning and Portfolio Planning
 
 Items that configure Strategic Planning and Portfolio Planning capabilities, including the guided setup wizard and demand playbooks.
 
@@ -91,6 +260,6 @@ Items that govern multi-partition deployment of Strategic Portfolio Management \
 
 |Module|Configuration item|Description|
 |------|------------------|-----------|
-|Partitions|Set up partitions|Define data visibility boundaries for teams on the same instance. Create a partition for each function such as team, business unit, or department that requires separate access to project, demand, program, or portfolio records. For more information, see [Create and configure a partition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/create-partition-ewd.md).|
+|Partitions|Set up partitions|Define data visibility boundaries for teams on the same instance. Create a partition for each function such as team, business unit, or department that requires separate access to project, demand, program, or portfolio records. For more information, see [Create and configure a partition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/create-partition-ewd.md). The partition record opened from this item shows the Partitioned tables and Partition Dashboards related lists.|
 |Enable additional security|Enable additional ALL enforcement for partitioned tables to strengthen access control validation. Select the tables where you want to apply enhanced security. For more information, see [Enable additional security for partitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/enable-additional-security-extended-security-ewd.md).|
 

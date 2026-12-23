@@ -40,7 +40,7 @@ Service Operations Workspace for ITOM provides powerful AIOps Experience capabil
 
 When setting up the Service Operations Workspace, it's crucial to configure both IT Operations Management \(ITOM\) for managing alerts and IT Service Management \(ITSM\) for resolving incidents and delivering services. This integrated setup ensures access to the full range of features, facilitating comprehensive management of IT operations and service quality.
 
-For more information, see [Exploring Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/explore-sow.md).
+For more information, see Exploring Service Operations Workspace for ITSM.
 
 \[Omitted image "final-sow-overview.png"\] Alt text: Service Operations Workspace overview
 

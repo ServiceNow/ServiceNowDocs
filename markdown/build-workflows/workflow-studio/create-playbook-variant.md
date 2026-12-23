@@ -7,8 +7,8 @@ release: zurich
 product: Workflow Studio
 classification: workflow-studio
 topic_type: task
-last_updated: "2025-07-31"
-reading_time_minutes: 3
+last_updated: "2026-09-10"
+reading_time_minutes: 2
 breadcrumb: [Playbook variants, Playbooks in Workflow Studio, Building playbooks, Use, Workflow Studio, Build workflows]
 ---
 
@@ -32,21 +32,21 @@ Role required: admin or playbook.admin
 
 5.  Fill in the following fields.
 
-<table id="choicetable_oqd_gxb_hdc"><tbody><tr><td id="d158971e92">
+<table id="choicetable_oqd_gxb_hdc"><tbody><tr><td id="d160400e92">
 
 **Variant name**
 
 </td><td>
 
-Enter a unique, user-facing name for your playbook variant. This name appears to agents and fulfillers when this variant runs.
+Enter a name for the playbook variant.
 
-</td></tr><tr><td id="d158971e104">
+</td></tr><tr><td id="d160400e104">
 
 **Conditions**
 
 </td><td>
 
-In the condition builder, select or enter a field, operator, and value.**Note:** To learn more about condition builders, see [Condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-user-interface/c_ConditionBuilder.md).
+In the condition builder, select or enter a field, operator, and value. This condition defines when the variant runs.**Note:** To learn more about condition builders, see [Condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-user-interface/c_ConditionBuilder.md).
 
 Add more conditions for this variant to run, as needed.
 
@@ -101,13 +101,15 @@ Description
 
 </td><td>
 
-Enter a unique, user-facing name for your playbook variant. This name appears to agents and fulfillers when this variant runs.
+Name for the playbook variant.
 
 </td></tr><tr><td>
 
 **Conditions**
 
 </td><td>
+
+Conditions that defines when the playbook variant runs.
 
 In the condition builder, select or enter a field, operator, and value. To learn more about condition builders, see [Condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-user-interface/c_ConditionBuilder.md).
 

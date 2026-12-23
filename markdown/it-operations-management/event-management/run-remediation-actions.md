@@ -9,7 +9,7 @@ classification: event-management
 topic_type: task
 last_updated: "2026-07-20"
 reading_time_minutes: 1
-breadcrumb: [Configure Event Management using ServiceNow Otto for Setup, Configure, Event Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Configure Event Management using Setup Agent, Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
 # Run remediation actions

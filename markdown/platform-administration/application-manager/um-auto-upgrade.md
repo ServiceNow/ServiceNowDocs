@@ -31,13 +31,16 @@ The auto-upgrade feature provides the following benefits:
 The auto-upgrade mechanism operates through a combination of polling, scheduling, and batch orchestration to upgrade applications or plugins automatically:
 
 -   Automated polling: Your instances poll the API every 2 hours to check for pending SN-managed application or plugin upgrades. When new upgrades are available, the system automatically schedules installations.
--   Blackout window enforcement: Control automated polling with blackout windows and system properties. The system honors your configured high-usage periods \(for example, Monday through Friday, 9 AM to 5 PM\) during which no automated installations occur. Instance upgrade schedules are treated as implicit blackout periods to prevent conflicts. You can manage polling frequency and auto-upgrade controls using three system properties in System Properties:
-    -   sn\_app\_auto\_upgr.enabled
+-   Automatic upgrades use the following system property:
 
-        **Note:** Automatic upgrades are enabled by default to keep your SN-managed applications current and secure.
+    sn\_app\_auto\_upgr.enabled: Enables automatic upgrades for ServiceNow-managed applications.
 
-    -   sn\_appclient.scheduled\_jobs\_config \(polling frequency and operational settings\)
-    -   sn\_app\_auto\_upgr.platform\_upgrade\_lookahead\_hours \(platform upgrade detection window\)
+    **Note:** Automatic upgrades are enabled by default to keep ServiceNow-managed applications current and secure.
+
+    The following system properties adjust polling behavior:
+
+    -   sn\_appclient.scheduled\_jobs\_config: Sets polling frequency and operational settings.
+    -   sn\_app\_auto\_upgr.platform\_upgrade\_lookahead\_hours: Defines the time window for detecting upcoming platform upgrades.
 -   Environment targeting: Application business units specify whether a release targets non-production environments, production environments, or both. Custom target dates can be configured beyond the default 24-hour window.
 
 **Parent Topic:**[Updating applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/application-manager/updating-apps-app-manager.md)

@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 10
+keywords: [Microsoft Exchange Online, integration verification, trigger conditions]
 breadcrumb: [Microsoft Exchange Online integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -192,15 +193,15 @@ For example, `Log in to your account` are exact key words in the string `log in 
 
 13. Choose one option to continue.
 
-<table id="choicetable_uyx_fxn_l2b"><thead><tr><th align="left" id="d335571e673">
+<table id="choicetable_uyx_fxn_l2b"><thead><tr><th align="left" id="d343194e679">
 
 Option
 
-</th><th align="left" id="d335571e676">
+</th><th align="left" id="d343194e682">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d335571e682">
+</th></tr></thead><tbody><tr><td id="d343194e688">
 
 **Update**
 
@@ -208,7 +209,7 @@ Description
 
 Update and save your changes to the record.
 
-</td></tr><tr><td id="d335571e691">
+</td></tr><tr><td id="d343194e697">
 
 **Search on Email Server\(s\)**
 
@@ -216,7 +217,7 @@ Update and save your changes to the record.
 
 Initiate a search on the servers with the criteria that you saved on the Email Search Criteria record.
 
-</td></tr><tr><td id="d335571e700">
+</td></tr><tr><td id="d343194e706">
 
 **Delete**
 

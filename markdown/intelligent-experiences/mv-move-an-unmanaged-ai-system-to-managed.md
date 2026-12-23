@@ -1,6 +1,6 @@
 ---
 title: Move an unmanaged AI system to managed
-description: When an AI system is unmanaged, its value data stops appearing on the value dashboard and its value templates are unpublished. Move it back to managed in Control Tower to restore value tracking.
+description: When an AI system is unmanaged, its value data stops appearing on the value dashboard and its value templates are unpublished. Move it back to managed in Super Intelligence Control Tower to restore value tracking.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/mv-move-an-unmanaged-ai-system-to-managed.html
 release: zurich
@@ -13,7 +13,7 @@ breadcrumb: [Value, Configure, Measure AI systems, Measure AI systems, Super Int
 
 # Move an unmanaged AI system to managed
 
-When an AI system is unmanaged, its value data stops appearing on the value dashboard and its value templates are unpublished. Move it back to managed in Control Tower to restore value tracking.
+When an AI system is unmanaged, its value data stops appearing on the value dashboard and its value templates are unpublished. Move it back to managed in Super Intelligence Control Tower to restore value tracking.
 
 ## Before you begin
 
@@ -25,7 +25,7 @@ The value dashboard shows insights only for managed AI systems. Move an unmanage
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
 2.  Navigate to **Inventory** &gt; **Assets**.
 

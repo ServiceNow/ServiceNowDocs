@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-12-25"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Amazon AWS sub account discovery, AWS Organizations, AWS discovery, AWS patterns, AWS sub accounts, AWS member accounts]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -99,15 +99,18 @@ Parent account \[parent\_account\]
 References the Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] table \(management account\).
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-The Amazon AWS sub account discovery pattern creates these relationships to support AWS sub account discovery.
+The Amazon AWS sub account discovery pattern creates these relationships and references to support AWS sub account discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(management account\)|Members::Member of|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(member account\)|
-|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(member account\)|References|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(management account\)|
-|Key Value \[cmdb\_key\_value\]|References|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(member account\)|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(member account\)|Parent account \[parent\_account\]|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(management account\)|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(member account\)|
 
 ## AWS tag discovery
 

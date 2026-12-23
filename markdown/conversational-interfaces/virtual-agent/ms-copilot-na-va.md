@@ -11,6 +11,7 @@ last_updated: "2025-08-20"
 reading_time_minutes: 4
 keywords: [Integrating, Now Assist, Otto, Virtual Agent, Microsoft, Copilot, Conversational Integration, Teams, MSTeams, sn\_va\_teams]
 breadcrumb: [Use ServiceNow Otto for Virtual Agent in Teams conversations, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrating ServiceNow Otto for Virtual Agent with Microsoft Copilot

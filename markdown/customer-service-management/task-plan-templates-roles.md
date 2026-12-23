@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/customer-service-management/task-plan-templates-roles.html
 release: zurich
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-11-24"
 reading_time_minutes: 1
 breadcrumb: [Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -50,14 +50,14 @@ Can create, view, update and delete records in the following tables:​
 
 -   Task Plan Template Category \[sn\_task\_plan\_template\_category\]​
 
--   Task Plan Template Execution \[sn\_task\_plan\_template\_execution\]​
-
 -   Template Item \[sn\_task\_plan\_template\_item\]​
 
 -   Template Item Condition \[sn\_task\_plan\_template\_item\_condition\]​
 
 -   Template Item Configuration \[sn\_task\_plan\_template\_item\_config\]​
 
+
+ Can view records in the Task Plan Template Execution \[sn\_task\_plan\_template\_execution\] table. The system creates execution records when a template is applied, so they can't be created manually.
 
 </td><td>
 
@@ -94,6 +94,8 @@ Can view and update information in the following tables:-   Task Plan Template \
 -   Template Item \[sn\_task\_plan\_template\_item\]
 -   Template Item Condition \[sn\_task\_plan\_template\_item\_condition\]
 
+Can create, update, and delete records in the Task Plan Template Dependency \[sn\_task\_plan\_template\_dependency\] table.
+
 </td><td>
 
 sn\_task\_plan.viewer
@@ -121,6 +123,7 @@ sn\_task\_plan.delete
 Can delete records from the following tables:-   Task Plan Template \[sn\_task\_plan\_template\]
 -   Template Item \[sn\_task\_plan\_template\_item\]
 -   Template Item Condition \[sn\_task\_plan\_template\_item\_condition\]
+-   Task Plan Template Dependency \[sn\_task\_plan\_template\_dependency\]
 
 </td><td>
 
@@ -136,7 +139,7 @@ Can view the task plan template reports.
 
 </td><td>
 
- 
+sn\_task\_plan.viewer
 
 </td></tr><tr><td>
 

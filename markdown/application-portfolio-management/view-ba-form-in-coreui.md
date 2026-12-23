@@ -32,7 +32,7 @@ Role required: admin
 
 6.  Select the more actions icon \(\[Omitted image "icon-three-dot-menu-eaw.png"\] Alt text: More actions icon.\) and select **View form in Core UI**.
 
-    For field information, see [Business Application Form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-application-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-application-form.md).
 
 
 **Parent Topic:**[Working with an application portfolio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-work-with-application-portfolio.md)

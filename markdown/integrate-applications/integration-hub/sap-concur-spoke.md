@@ -30,7 +30,7 @@ This spoke was built for SAP Concur API versions v3.0 and v4.0, but may be compa
 
 ## Spoke version
 
-SAP Concur spoke v2.3.3 is the latest version.
+SAP Concur spoke v2.3.7 is the latest version.
 
 ## Spoke requirements
 

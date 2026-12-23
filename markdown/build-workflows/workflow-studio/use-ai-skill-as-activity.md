@@ -92,5 +92,3 @@ After authoring is complete, test and activate the playbook.
 
 [Add dynamic inputs to an activity]()
 
-[Playbook activity state mapping]()
-

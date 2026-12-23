@@ -124,14 +124,6 @@ Select the **Active** option to enable the indicator.
 
 </td></tr><tr><td>
 
-CI Class
-
-</td><td>
-
-CI type for which the score is generated.
-
-</td></tr><tr><td>
-
 Target minimum
 
 </td><td>
@@ -237,8 +229,6 @@ Category of the metric.
 |-----|-----------|
 |Click through URL navigation type|Select whether to view the application or capability indicator details in a new window, in the same window, or in a dialog box.|
 |Click through URL script|The script associated with an indicator that allows users to select a URL and view the indicator data in a related application or dashboard. This enables quick access to relevant information, or actions related to the indicator data.|
-
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
 
 **Related topics**  
 

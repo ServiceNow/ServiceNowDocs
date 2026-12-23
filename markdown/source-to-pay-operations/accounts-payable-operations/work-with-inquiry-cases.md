@@ -8,7 +8,7 @@ product: Accounts Payable Operations
 classification: accounts-payable-operations
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Using Invoice Case Management, Use, Accounts Payable Operations, Finance and Supply Chain]
 ---
 
@@ -58,6 +58,8 @@ Request additional information from the requester to continue working on the cas
 Submit an invoice inquiry case for an internal review by creating a review task and assigning it to the reviewers.
 -   **[Close an invoice inquiry case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/accounts-payable-operations/close-inquiry-case.md)**  
 Close an invoice inquiry case when all the activities and tasks for resolving the case are completed.
+-   **[Automatic reopening of invoice inquiry cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/accounts-payable-operations/automatic-reopen-of-invoice-inquiry-cases.md)**  
+When a supplier or employee replies to an email about a closed invoice inquiry case, Invoice Case Management can reopen that case or create a linked case so that follow-up replies aren't missed.
 
 **Parent Topic:**[Using Invoice Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/accounts-payable-operations/use-invoice-case-mgmt.md)
 

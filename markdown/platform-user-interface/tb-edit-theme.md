@@ -59,15 +59,15 @@ Role required: admin
     -   Publish: makes the theme available for use.
 3.  Choose the theme you want to edit using one of the following ways.
 
-<table id="choicetable_v1x_lnb_qfc"><thead><tr><th align="left" id="d53065e234">
+<table id="choicetable_v1x_lnb_qfc"><thead><tr><th align="left" id="d53955e234">
 
 Page
 
-</th><th align="left" id="d53065e237">
+</th><th align="left" id="d53955e237">
 
 Option
 
-</th></tr></thead><tbody><tr><td id="d53065e243">
+</th></tr></thead><tbody><tr><td id="d53955e243">
 
 **Manager \(Grid view\)**
 
@@ -75,7 +75,7 @@ Option
 
 From the Published or Unpublished section, choose the theme you want to edit and select **Edit**.
 
-</td></tr><tr><td id="d53065e255">
+</td></tr><tr><td id="d53955e255">
 
 **Manager \(List view\)**
 
@@ -83,7 +83,7 @@ From the Published or Unpublished section, choose the theme you want to edit and
 
 From the Published or Unpublished section, choose the theme you want to edit and select the pencil icon \[Omitted image "pencil-icon.png"\] Alt text:.
 
-</td></tr><tr><td id="d53065e269">
+</td></tr><tr><td id="d53955e269">
 
 **Editor**
 

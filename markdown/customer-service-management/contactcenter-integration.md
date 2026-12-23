@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/customer-service-management/contactcenter-integration.html
 release: zurich
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-11-24"
 reading_time_minutes: 2
 breadcrumb: [Integrate, Customer Service Management]
 ---
@@ -15,6 +15,10 @@ breadcrumb: [Integrate, Customer Service Management]
 Integrate your contact center platform with the ServiceNow Customer Service Management \(CSM\) application to unify customer service teams through a single user interface. This integration centralizes routing across departments and channels, and optimizes workforce engagement for more personalized customer experiences and simplified employee experiences.
 
 ## Contact Center integration overview
+
+Watch the following video for an overview of Contact Center integration.
+
+\[Omitted video\] Description: Contact Center integration overview
 
 Prerequisite: Ensure that agents are set up via configuration through their contact center integration to access the ServiceNow Workspace. The agent profiles are synced automatically when the agent logs in through the contact center connector in OpenFrame. For example, agent John Jason in the ServiceNow workspace must be able to log in to the contact center.
 

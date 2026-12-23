@@ -42,7 +42,7 @@ If you have an Enterprise Architecture user role \(sn\_apm.apm\_user\), use the 
 
 6.  On the form, fill in the fields.
 
-    For field information, see [Business application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-business-application-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-business-application-form.md).
 
 7.  Select **Save** or **Update**.
 

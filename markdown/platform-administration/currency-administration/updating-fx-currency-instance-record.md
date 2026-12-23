@@ -24,15 +24,15 @@ Role required: currency\_instance\_admin, with ACL access to the FX Currency fie
 
 1.  Access the Currency Instance record using one of the following methods.
 
-<table id="choicetable_wfb_pcw_5jb"><thead><tr><th align="left" id="d67193e50">
+<table id="choicetable_wfb_pcw_5jb"><thead><tr><th align="left" id="d69401e50">
 
 Access method
 
-</th><th align="left" id="d67193e53">
+</th><th align="left" id="d69401e53">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d67193e59">
+</th></tr></thead><tbody><tr><td id="d69401e59">
 
 **Direct access from an FX Currency field**
 
@@ -40,7 +40,7 @@ Description
 
 Select the edit icon \(\[Omitted image "currency-edit.png"\] Alt text: Edit icon\) that appears next to the FX Currency field in a transaction record.
 
-</td></tr><tr><td id="d67193e74">
+</td></tr><tr><td id="d69401e74">
 
 **From the navigator bar**
 

@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-05-14"
 reading_time_minutes: 11
 breadcrumb: [Create a chat assistant, View assistants, Configuring assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Display your assistant on a portal, channel, or mobile app

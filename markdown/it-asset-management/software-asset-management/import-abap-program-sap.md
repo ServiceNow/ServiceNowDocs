@@ -9,6 +9,7 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 4
+keywords: [ABAP program, deploy ABAP program, SAP transport files, transport request, STMS, SAP Transport Management System, SOA Manager, WSDL URL, satellite transport, central transport, SAP integration]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management]
 ---
 
@@ -28,13 +29,13 @@ To deploy the ABAP program, import the transport files that are provided through
 
 **Note:** If you upgrade your ServiceNow instance, you must download and deploy the version of the ABAP program that is compatible with the new release. You must then reconfigure a service provider with the SOA Manager.
 
-For SAP setup information, see [KB0813999](https://support.servicenow.com/kb_view.do?sysparm_article=KB0813999).
+For SAP setup information, see [SAP – ITAM Product SAP technical information \(KB0813999\)](https://support.servicenow.com/kb_view.do?sysparm_article=KB0813999).
 
-For more information on SAP and its related tools, refer to the [SAP Help Portal](https://help.sap.com/viewer/index).
+For more information about SAP and its related tools, see the [SAP Help Portal](https://help.sap.com/viewer/index).
 
 ## Procedure
 
-1.  In your SAP system, import the transport files using the SAP Transport Management System \(STMS\).
+1.  In your SAP system, import the transport files by using the SAP Transport Management System \(STMS\).
 
     1.  Copy and extract the `COFILE` and `DATA` files to your directory.
 
@@ -46,7 +47,7 @@ For more information on SAP and its related tools, refer to the [SAP Help Portal
 
     5.  From the Import Transport Request window, enter the client number in the **Target Client** field.
 
-    6.  Select the Options tab, and then select the **Ignore Invalid Component Version** check box.
+    6.  Select the **Options** tab, and then select the **Ignore Invalid Component Version** check box.
 
     7.  Select **OK**.
 
@@ -121,8 +122,6 @@ Return to your ServiceNow instance to establish your SAP connection.
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

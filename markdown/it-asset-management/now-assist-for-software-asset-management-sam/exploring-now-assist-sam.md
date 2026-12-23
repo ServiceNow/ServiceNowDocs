@@ -8,7 +8,7 @@ product: Now Assist for Software Asset Management \(SAM\)
 classification: now-assist-for-software-asset-management-sam
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 4
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Otto for Software Asset Management \(SAM\), Software Asset Management, IT Asset Management]
 ---
 
@@ -86,6 +86,52 @@ Additionally, you also get AI-powered recommended actions that help you to mitig
     Once the document is uploaded to DocIntel, a flow designer flow is executed to retrieve the values from the document and populate the ITAM Contract Import \[itam\_contract\_import\] table.
 
     For extracting entitlements from contracts, you can opt in to participate in the Software Asset Management Content Service. The Software Asset Management Content Service is an IT Asset Management shared service that provides users with continual software recognition improvements. For additional details, see [Software Asset Management Content Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/c_SAMContentService.md).
+
+-   **Error log summarization and Error resolution recommendation**
+
+    Generates error messages and detailed guidance to troubleshoot runtime job failures for SaaS integrations.
+
+-   **Resolve entitlement import errors by using ServiceNow Otto for Software Asset Management \(SAM\)**
+
+    Streamline the entitlement import process by resolving import errors, for a faster import process and improved data accuracy.
+
+-   **Spend transaction software classification**
+
+    Classifies imported spend transactions to identify software purchases, and derives the raw publisher and raw product from fields such as description, vendor name, and GL account.
+
+-   **Spend transaction software normalization**
+
+    Normalizes the raw publisher and raw product from software transactions by matching them to existing publisher and product records in Software Asset Management Content Library.
+
+-   **Software normalization**
+
+    Helps you identify standardized publisher and product value from your discovered software data. This skill uses large language model \(LLM\)-driven knowledge to standardize raw, incomplete, or unrecognized publisher and product values submitted during entitlement import.
+
+-   **Product match reviewer**
+
+    Helps you confirm the correct product by analyzing search results and matching them to a predicted product name. The Product match reviewer skill is triggered after the Software normalization skill only when the Software normalization skill can’t find the correct product match.
+
+-   **Publisher Search Tags Generation**
+
+    Generates search tags for software publishers: normalized aliases \(acronyms, tickers, rebrands, acquisitions\) and distinctive keywords. These tags help match a publisher to its correct entry in the Content Library.
+
+-   **Publisher Match Review**
+
+    Reviews candidate publisher matches from the SAM Content Library and determines whether each of them is a match or not against the source publisher, with reasoning.
+
+-   **Product Search Tags Generation**
+
+    Generates search tags for software products: normalized aliases \(acronyms, short forms, renamed products\) and distinctive keywords. These tags help match a product to its correct entry in the SAM Content Library.
+
+-   **Product Match Review**
+
+    Reviews candidate product matches from the SAM Content Library and determines whether each of them is a match or not against the source product, with reasoning.
+
+-   **Product Resolution**
+
+    Selects the correct product for a given source product from a list of candidate SAM Content Library products.
+
+    **Note:** The skill runs only when multiple products from SAM Content Library matches with the candidate product.
 
 
 -   **[Supporting information for ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/now-assist-for-software-asset-management-sam/supporting-information-now-assist-sam.md)**  

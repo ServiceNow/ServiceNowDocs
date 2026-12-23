@@ -40,15 +40,15 @@ Role required: admin
 
 6.  Assign permissions to new or existing collaborators.
 
-<table id="choicetable_zyx_htt_qsb"><thead><tr><th align="left" id="d102850e198">
+<table id="choicetable_zyx_htt_qsb"><thead><tr><th align="left" id="d104643e198">
 
 Choice
 
-</th><th align="left" id="d102850e201">
+</th><th align="left" id="d104643e201">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d102850e207">
+</th></tr></thead><tbody><tr><td id="d104643e207">
 
 **Assign permissions to a new user or group**
 
@@ -65,7 +65,7 @@ After the collaboration request is approved, the user or group is added as a col
 6.  Select **Save**.
 
 
-</td></tr><tr><td id="d102850e261">
+</td></tr><tr><td id="d104643e261">
 
 **Assign permissions to an existing user or group**
 

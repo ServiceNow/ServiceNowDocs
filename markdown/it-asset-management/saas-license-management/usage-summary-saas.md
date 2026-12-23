@@ -46,8 +46,6 @@ Create a mapping for an SSO group with a software model to manage your licenses 
 
 [SaaS License Management setup for large companies]()
 
-[SaaS Overview dashboard]()
-
 [Integrate with SaaS applications]()
 
 [Integrate with SSO providers]()

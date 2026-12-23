@@ -63,3 +63,8 @@ The following plugins are activated when you install Workplace Calendar Synchron
 
 **Parent Topic:**[Configure Workplace Calendar Synchronization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-calendar-synchronization/configure-rsv-sync.md)
 
+**Related topics**  
+
+
+[Rich notifications for Microsoft Exchange Online]()
+

@@ -307,7 +307,7 @@ The building is added to the selected region, site, and campus.
 
 [Create a view-by configuration]()
 
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

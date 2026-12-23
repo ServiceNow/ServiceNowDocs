@@ -1,13 +1,13 @@
 ---
 title: Hardware Asset Management release notes
-description: The ServiceNow Hardware Asset Management application provides advanced workflow, automation, and mobile capabilities to track and manage your technology asset environment. Hardware Asset Management was enhanced and updated in the Zurich release. This release notes includes Hardware Asset Management version 13.0.0 and 14.0.0 updates.This version adds an application installation option from the Admin Home page and a Configuration Console to set up the Hardware Asset Management application.The ServiceNow Hardware Asset Management application provides advanced workflow, automation, and mobile capabilities to track and manage your technology asset environment. Hardware Asset Management was enhanced and updated in the Zurich release. This release notes includes Hardware Asset Management version 13.0.0 and 14.0.0 updates.The ServiceNow Hardware Asset Management application provides advanced workflow, automation, and mobile capabilities to track and manage your technology asset environment. Hardware Asset Management was enhanced and updated in the Zurich release. This release notes includes Hardware Asset Management version 13.0.0 and 14.0.0 updates.
+description: The ServiceNow Hardware Asset Management application provides advanced workflow, automation, and mobile capabilities to track and manage your technology asset environment. Hardware Asset Management was enhanced and updated in the Zurich release. This release notes includes Hardware Asset Management version 13.0.0 and 14.0.0 updates.This version introduces integration of HAM with the Apple Business application for Apple hardware assets.This version adds an application installation option from the Admin Home page and a Configuration Console to set up the Hardware Asset Management application.The ServiceNow Hardware Asset Management application provides advanced workflow, automation, and mobile capabilities to track and manage your technology asset environment. Hardware Asset Management was enhanced and updated in the Zurich release. This release notes includes Hardware Asset Management version 13.0.0 and 14.0.0 updates.The ServiceNow Hardware Asset Management application provides advanced workflow, automation, and mobile capabilities to track and manage your technology asset environment. Hardware Asset Management was enhanced and updated in the Zurich release. This release notes includes Hardware Asset Management version 13.0.0 and 14.0.0 updates.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/hardware-asset-management-rn.html
 release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
-reading_time_minutes: 10
-breadcrumb: [IT Asset Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+reading_time_minutes: 11
+breadcrumb: [IT Asset Management release notes, Product release notes]
 ---
 
 # Hardware Asset Management release notes
@@ -85,6 +85,22 @@ See [Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/Ser
 
 
 **Parent Topic:**[IT Asset Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/it-asset-management-rn-landing.md)
+
+## Version 16.1.0
+
+This version introduces integration of HAM with the Apple Business application for Apple hardware assets.
+
+### What's new
+
+-   **[Apple Business integration for Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-asset-management/ham-with-apple-business.md)**
+
+    Keep warranty and model data for your Apple assets current without manual lookups by integrating Hardware Asset Management with Apple Business. Check coverage and expiration dates in one place with warranty records on each enrolled Apple asset, and keep Apple models complete with missing model numbers filled in automatically.
+
+    **Note:** Apple Business integration is available with any of the following applications:
+
+    -   Hardware Asset Management - Advanced v1.2 or later
+    -   Hardware Asset Management - Prime v1.2 or later
+    -   ServiceNow Otto for HAM v5.3.0 or later
 
 ## Version 16.0.0
 

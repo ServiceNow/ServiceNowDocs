@@ -18,7 +18,7 @@ Review the Proofpoint integration settings so that you can modify the system p
 
 ## Before you begin
 
-Role required: sn\_si\_admin
+Role required: sn\_si.admin
 
 ## Procedure
 

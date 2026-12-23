@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [Palo Alto Networks NGFW, URL and list management, security incident response]
 breadcrumb: [Palo Alto Networks Next-Generation Firewall integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -38,15 +39,15 @@ When the approval process is enabled, an EDL entry is not activated or deactivat
 
 4.  Choose one option for approving the EDL entry.
 
-<table id="choicetable_xbq_cvh_vdb"><thead><tr><th align="left" id="d163658e100">
+<table id="choicetable_xbq_cvh_vdb"><thead><tr><th align="left" id="d167849e106">
 
 Option
 
-</th><th align="left" id="d163658e103">
+</th><th align="left" id="d167849e109">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d163658e109">
+</th></tr></thead><tbody><tr><td id="d167849e115">
 
 **Approve**
 
@@ -56,7 +57,7 @@ On the entry record, the **Status** field changes to `Added`, and the **Active**
 
  Work notes show that the request for the EDL entry has been approved.
 
-</td></tr><tr><td id="d163658e136">
+</td></tr><tr><td id="d167849e142">
 
 **Reject**
 

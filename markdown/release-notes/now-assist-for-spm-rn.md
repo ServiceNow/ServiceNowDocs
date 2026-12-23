@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 8
 keywords: [Now Assist for SPM, Now Assist, AI agents, Agentic AI, Now Assist for SPM, Now Assist, AI agents, Agentic AI, Now Assist for SPM, Now Assist, AI agents, Agentic AI, Now Assist for SPM, Now Assist, AI agents, Agentic AI, Now Assist for SPM, Now Assist, AI agents, Agentic AI, Now Assist for SPM, Now Assist, AI agents, Agentic AI]
-breadcrumb: [Now Assist and agentic AI release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Now Assist and agentic AI release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Strategic Portfolio Management release notes
@@ -108,7 +108,7 @@ The ServiceNow® ServiceNow Otto for Strategic Portfolio Management application 
     -   The **Identify similar demands** button has been added to the demand form to identify and view any similar demands with the identify similar demands skill.
     -   The Similar Demands related list has been added, which displays the list of similar demand records identified by Now Assist.
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
     The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 

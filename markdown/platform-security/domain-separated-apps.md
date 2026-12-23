@@ -64,31 +64,30 @@ Sometimes, a platform feature or application may effectively support SP use case
 
 |Product Suite|Application|Support level|
 |-------------|-----------|-------------|
-|[App development, agentic development, and low-code](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/hyperautomation-low-code/hyperautomation-low-code-landing-page.md)|App Engine Studio|No support|
-|Automation Center|Basic|
-|Robotic Process Automation \(RPA\) Hub|Basic|
+|[App development, agentic development, and low-code](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/hyperautomation-low-code/hyperautomation-low-code-landing-page.md)|[App Engine Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/aes-overview.md)|No support|
+|[Automation Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/integrate-applications/automation-center-landing-page.md)|Basic|
+|[Robotic Process Automation \(RPA\) Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/integrate-applications/rpa-main-landing-page.md)|Basic|
 |ServiceNow Studio|No support|
 |Workflow Data Fabric Hub / Zero Copy Connectors|No support|
-|Table Builder|Basic|
-|App Engine Management Center|No support|
+|[Table Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/tb-landing-page.md)|Basic|
+|[App Engine Management Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/manage-app-development.md)|No support|
 |[Exploring Decision Tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/decision-designer-overview.md)|Standard|
 |Enterprise Resource Planning Integration|No support|
 |Enterprise Resource Planning Customization Mining|No support|
-|Next Experience UI Builder|Basic|
-|[Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/customer-service-management/c_CustomerServiceManagement.md)|Communities|No support|
-|Customer Service Management|Basic|
+|[Next Experience UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ui-builder-overview.md)|Basic|
+|[Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/customer-service-management/c_CustomerServiceManagement.md)|[Communities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/customer-service-management/domain-separation-communities.md)|No support|
+|[Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/customer-service-management/domain-separation-customer-service.md)|Basic|
 |[Release Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/domain-separation-release-management.md)|Basic\*|
 |Order Management for Customer Service Management|Basic|
 |Post-Sales Support|Basic|
-||Basic|
-|Now Assist for CSM|Basic|
+|[Domain separation in Workforce Optimization for Customer Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/customer-service-management/domain-separation-configurable-wfo-cs.md)|Basic|
+|[Now Assist for CSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/customer-service-management/domain-separation-in-now-assist-for-csm.md)|Basic|
 |[DevOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/dev-ops-landing-page.md)|[Domain separation and DevOps Change Velocity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/devops-domain-separation.md)|No support|
 |[Domain separation and DevOps Config](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/devops-config-domain-separation.md)|
 |[Employee Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/employee-service-management-overview.md)|[HR Service Delivery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/hr-domain-separation.md)|Basic\*|
 |[Health and Safety](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/health-safety-domain-separation.md)|No support|
 |[Contract Management Pro](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cncore-cmpro-landing-page.md)|Basic|
 |[Legal Service Delivery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/legal-domain-separation.md)|Basic|
-|Contract Management Pro|Basic|
 |[Procurement Service Management \(PSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/source-to-pay-operations/psm-domain-separation.md)|No support|
 |[Safe Workplace Suite](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/domain-separation-safe-workplace.md)|See application site for individual application support levels|
 |[SharePoint Online Search Connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/sharepoint-online-search-connector-domain-separation.md)|Basic|
@@ -130,7 +129,7 @@ Sometimes, a platform feature or application may effectively support SP use case
 |[ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/telecom-media-technology/now-assist-spmc.md)|Basic \(Inherited from [Domain separation in the AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/domain-separation-in-the-now-assist-admin-console.md)\).|
 |[Proactive Service Experience Workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/proactive-service-exp-workflows/domain-separation-assurance-workflows.md)|Standard|
 |[Service Bridge](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/service-exchange/service-bridge-v2-domain-separation.md)|Standard|
-|[Product Support for Technology application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/proactive-service-exp-workflows/tech-product-support-case-app.md)|Basic \(Inherited from Customer Service Management\).|
+|[Product Support for Technology application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/proactive-service-exp-workflows/tech-product-support-case-app.md)|Basic \(Inherited from [Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/customer-service-management/domain-separation-customer-service.md)\).|
 |Telecommunications Network Inventory|Basic|
 |[IT Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-asset-management/it-asset-management.md)|[Cloud Insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-asset-management/domain-separation-cloudin.md)|No support|
 |[Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-asset-management/domain-separation-ham.md)|Enhanced|
@@ -196,15 +195,15 @@ Sometimes, a platform feature or application may effectively support SP use case
 |[Reporting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-intelligence/domain-separation-in-reporting.md)|Basic|
 |[User Experience Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-intelligence/user-exp-analytics-landing.md)|Basic|
 |[The ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-platform/now-platform-landing.md)|[Administration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/intro-now-platform-landing.md)| |
-||Standard|
+|[Domain separation and Agent Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/conversational-interfaces/ci-agent-chat-reference.md)|Standard|
 |[ServiceNow AI Platform Capabilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/capabilities-bundle-landingpage.md)| |
 |[User Interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-user-interface/c_NavigationAndTheUserInterface.md)| |
-|Advanced Work Assignment|Standard|
+|[Advanced Work Assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/conversational-interfaces/awa-domain-separation.md)|Standard|
 |[AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/ai-search-domain-separation.md)|Searches respect domain restrictions from indexed records|
-|App Engine Studio|No support|
-|Application Management|No support|
+|[App Engine Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/aes-domain-sep.md)|No support|
+|[Application Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/app-management-domain-separation.md)|No support|
 |[Assessments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/domain-separation-assessments.md)|Standard|
-|Automated Test Framework|Standard\*|
+|[Automated Test Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/domain-separation-auto-test-framework.md)|Standard\*|
 |[ServiceNow Voice](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/domain-separation-voice.md)| |
 |[Code Signing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/code-signing-landing.md)|Basic support|
 |[Contextual Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/domain-separation-contextual-search.md)|Standard|
@@ -215,7 +214,7 @@ Sometimes, a platform feature or application may effectively support SP use case
 |[Data Classification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/data-classification/domain-separation-data-classification.md)|Enhanced|
 |Data Privacy|No support|
 |[Data Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/domain-separation-data-management.md)|Basic\*|
-|Delegated Development|No support|
+|[Delegated Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/domain-separation-delegated-development.md)|No support|
 |[Dependency Views](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/domain-separation-dependency-views.md)|Basic|
 |[Document Services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/domain-separation-document-services.md)|No support|
 |[Dynamic Translation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/domain-sep-dynamic-translation.md)|Basic|
@@ -227,7 +226,7 @@ Sometimes, a platform feature or application may effectively support SP use case
 |[Field Normalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/domain-separation-field-normalization.md)|No support|
 |[Flow Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/flow-designer-domain-separation.md)|Standard\*|
 |[Guided Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-user-interface/domain-separation-guided-setup.md)|No support|
-||Standard\*|
+|[Domain separation and Integration Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/integrate-applications/domain-separation-integrationhub.md)|Standard\*|
 |[Integrations with third-party applications and data sources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/domain-separation-app-data-source-integration.md)|Basic+Standard|
 |[Knowledge Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/domain-separation-knowledge.md)|Standard|
 |Hermes Messaging Service|No support|
@@ -249,14 +248,14 @@ Sometimes, a platform feature or application may effectively support SP use case
 |[Search Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/domain-separation-search-suggestions.md)|No support|
 |[Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-user-interface/domain-separation-service-portal.md)|No support|
 |Service Graph Connectors|No support|
-||Standard|
+|[Domain separation and Sidebar](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/conversational-interfaces/sidebar-domain-separation.md)|Standard|
 |[State Flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/domain-separation-state-flows.md)|No support|
 |Subscription Management|Basic\*|
 |[Survey Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/domain-separation-surveys.md)|Basic\*|
 |Task Intelligence|No support|
 |[Domain separation and Time Card](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-business-management/domain-separation-time-card.md)|Basic\*|
-|UI Builder|Standard|
-|Virtual Agent|Basic|
+|[UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/uib-domain-sep.md)|Standard|
+|[Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/conversational-interfaces/domain-separation-virtual-agent.md)|Basic|
 |[Visual Task Boards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-user-interface/domain-separation-visual-task-boards.md)|Basic|
 |[Web Services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/web-services/domain-separation-web-services.md)|Standard\*|
 |[Workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/c_WorkflowsAndDomainSeparation.md)|Standard\*|
@@ -270,7 +269,7 @@ Sometimes, a platform feature or application may effectively support SP use case
 |[Vulnerability Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/domain-separation-vulnerability-response.md)|Standard|
 |[Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/service-management-for-the-enterprise/c_ServiceManagement.md)|Facilities Service Management|Standard|
 |[Planned Maintenance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/service-management-for-the-enterprise/domain-separation-planned-maintenance.md)|Standard\*|
-|Proactive Triggers|Basic|
+|[Proactive Triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/conversational-interfaces/proactive-triggers.md)|Basic|
 |NOW Code Editor|No support|
 |Workforce Optimization for ITSM|Basic|
 |Vendor Management Workspace|Basic|

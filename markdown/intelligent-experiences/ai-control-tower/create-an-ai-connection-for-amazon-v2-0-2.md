@@ -1,6 +1,6 @@
 ---
 title: Create an AI connection for Amazon \(v2.0.2\)
-description: Create an AI connection for Amazon in Control Tower using the AI Service Graph Connector for Amazon \(version 2.0.2\).
+description: Create an AI connection for Amazon in Super Intelligence Control Tower using the AI Service Graph Connector for Amazon \(version 2.0.2\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/create-an-ai-connection-for-amazon-v2-0-2.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-07-05"
 reading_time_minutes: 2
-breadcrumb: [AWS, Service Graph Connectors for AI Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AWS, Service Graph Connectors for AI Control Tower, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create an AI connection for Amazon \(v2.0.2\)
 
-Create an AI connection for Amazon in Control Tower using the AI Service Graph Connector for Amazon \(version 2.0.2\).
+Create an AI connection for Amazon in Super Intelligence Control Tower using the AI Service Graph Connector for Amazon \(version 2.0.2\).
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: sn\_ai\_disc.discovery\_admin and sn\_cmdb\_int\_util.sgc\_admin
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Configurations** &gt; **AI connections**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Configurations** &gt; **AI connections**.
 
 2.  Select **AWS** from the available connectors and then select **Create connection**.
 

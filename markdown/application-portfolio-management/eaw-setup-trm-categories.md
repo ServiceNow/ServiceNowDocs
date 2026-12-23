@@ -16,11 +16,6 @@ A Technology Reference Model \(TRM\) category refers to a grouping of TRM softwa
 
 You can add a new TRM category or edit an existing one.
 
--   **[Add or edit a TRM category](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-create-new-trm-category.md)**  
-Add or edit a TRM category to group the TRM software products.
-
-**Parent Topic:**[Configure EA Workspace using the Setup page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-config-eaw-using-setup-page.md)
-
 **Related topics**  
 
 

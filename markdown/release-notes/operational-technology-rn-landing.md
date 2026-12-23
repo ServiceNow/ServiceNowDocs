@@ -7,7 +7,7 @@ release: zurich
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Operational Technology release notes
@@ -33,5 +33,5 @@ The ServiceNow® Recommended Actions for Operational Technology Service Manageme
 -   **[Service Graph Connector for Microsoft Defender for IoT \(Azure\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/service-graph-connector-for-microsoft-defender-for-iot-azure-rn.md)**  
 The ServiceNow® Service Graph Connector for Microsoft Defender for IoT \(Azure\) application automates the import of devices and sensor appliances. Service Graph Connector for Microsoft Defender for IoT \(Azure\) was enhanced and updated in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

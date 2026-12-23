@@ -25,21 +25,21 @@ By default, session, trace, and span data is retained for 30 days. If your organ
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
 
 2.  Select the **Trace data retention and access** sub-tab.
 
 3.  Choose a trace retention option.
 
-<table id="choicetable_xh1_qdf_hkc"><thead><tr><th align="left" id="d140980e109">
+<table id="choicetable_xh1_qdf_hkc"><thead><tr><th align="left" id="d147475e109">
 
 Option
 
-</th><th align="left" id="d140980e112">
+</th><th align="left" id="d147475e112">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d140980e118">
+</th></tr></thead><tbody><tr><td id="d147475e118">
 
 **Don't keep traces**
 
@@ -51,7 +51,7 @@ Permanently delete session, trace, and span data after approximately 1 day, once
 -   Actionable insights from AI Skill Kit are turned off.
 
 
-</td></tr><tr><td id="d140980e149">
+</td></tr><tr><td id="d147475e149">
 
 **Keep traces for scoring**
 

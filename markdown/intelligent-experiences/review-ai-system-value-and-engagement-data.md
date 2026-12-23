@@ -1,18 +1,18 @@
 ---
 title: Review value and engagement insights for AI systems
-description: Use Control Tower to review productivity gains, cost savings, and engagement results for AI systems in your scope. AI stewards review data for all AI systems on the instance. Product owners review data for the AI systems that list them in the Managed by field.
+description: Use Super Intelligence Control Tower to review productivity gains, cost savings, and engagement results for AI systems in your scope. AI stewards review data for all AI systems on the instance. Product owners review data for the AI systems that list them in the Managed by field.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/review-ai-system-value-and-engagement-data.html
 release: zurich
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Use, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
 ---
 
 # Review value and engagement insights for AI systems
 
-Use Control Tower to review productivity gains, cost savings, and engagement results for AI systems in your scope. AI stewards review data for all AI systems on the instance. Product owners review data for the AI systems that list them in the **Managed by** field.
+Use Super Intelligence Control Tower to review productivity gains, cost savings, and engagement results for AI systems in your scope. AI stewards review data for all AI systems on the instance. Product owners review data for the AI systems that list them in the **Managed by** field.
 
 ## Before you begin
 
@@ -34,7 +34,7 @@ For both roles, only AI systems in the Deployed state contribute to calculations
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
 2.  Navigate to **Insights** &gt; **Value**.
 

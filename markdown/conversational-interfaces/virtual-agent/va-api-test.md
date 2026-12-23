@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-01-23"
 reading_time_minutes: 1
 breadcrumb: [Configure, Virtual Agent API, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Test your Virtual Agent API configuration

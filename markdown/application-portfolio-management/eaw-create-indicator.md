@@ -39,8 +39,6 @@ Role required: sn\_apm.apm\_admin
 7.  Select **Save**.
 
 
-**Parent Topic:**[Configure indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-setup-indicators.md)
-
 **Related topics**  
 
 

@@ -1,6 +1,6 @@
 ---
-title: Managing risk and compliance in Control Tower
-description: Gain visibility into AI-related risks, compliance posture, and governance outcomes for your AI portfolio in Control Tower.
+title: Managing risk and compliance
+description: Gain visibility into AI-related risks, compliance posture, and governance outcomes for your AI portfolio in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/gov-airc-landing.html
 release: zurich
@@ -10,9 +10,9 @@ reading_time_minutes: 2
 breadcrumb: [Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
 ---
 
-# Managing risk and compliance in Control Tower
+# Managing risk and compliance
 
-Gain visibility into AI-related risks, compliance posture, and governance outcomes for your AI portfolio in Control Tower.
+Gain visibility into AI-related risks, compliance posture, and governance outcomes for your AI portfolio in Super Intelligence Control Tower.
 
 ## Get started
 

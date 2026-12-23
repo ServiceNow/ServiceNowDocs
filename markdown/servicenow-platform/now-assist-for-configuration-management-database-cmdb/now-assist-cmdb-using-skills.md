@@ -22,7 +22,7 @@ By default, all skills exist in the global domain. When you use AI in a domain-s
 
 ## ServiceNow Otto skills used by ServiceNow Otto for CMDB
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 **Note:** To enable a subset of users to access ServiceNow Otto for CMDB skills, create a role or a group for the users. For more information, see [Create a role or a group to access ServiceNow Otto skills](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2078019).
 

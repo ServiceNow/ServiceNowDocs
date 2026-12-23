@@ -49,8 +49,8 @@ For complete installation instructions, see [Install Kubernetes Visibility Agent
 
 After installing the Informer with Syft scanner support, enable container image scanning by setting the following system properties to `true`:
 
--   **sn\_itom\_pattern.container\_image\_scan** - Enables the container image scanning mechanism
--   **sn\_acc\_visibility.image\_scan\_enabled** - Directs the system to use the Syft scanner in KVA instead of Aqua Trivy on a MID Server
+1.  **sn\_acc\_visibility.image\_scan\_enabled** - Directs the system to use the Syft scanner in KVA instead of Aqua Trivy on a MID Server
+2.  **sn\_itom\_pattern.container\_image\_scan** - Enables the container image scanning mechanism
 
 **Note:** You cannot use both scanning methods simultaneously. When **sn\_acc\_visibility.image\_scan\_enabled** is set to `true`, the system uses only the Syft scanner method.
 

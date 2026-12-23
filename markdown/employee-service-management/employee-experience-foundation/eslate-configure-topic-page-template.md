@@ -52,7 +52,7 @@ A topic page template controls the layout of widgets on a topic page, such as th
 
 3.  Select **Save**.
 
-4.  To change the default template for every topic in an experience, set the **Default topic template** property on the experience record.
+4.  Change the default template for every topic in an experience by setting the **default\_topic\_template** property on the experience record.
 
     The default topic template is applied to any topic that has no custom template assigned.
 

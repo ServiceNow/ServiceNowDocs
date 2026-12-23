@@ -1,5 +1,5 @@
 ---
-title: Combined product release notes for upgrades from Xanadu to Zurich
+title: Upgrade from Xanadu
 description: To help you upgrade from Xanadu to Zurich, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/zurich-xanadu-combined-release-notes.html
@@ -7,10 +7,10 @@ release: zurich
 topic_type: reference
 last_updated: "2020-06-26"
 reading_time_minutes: 8
-breadcrumb: [Release notes for upgrading from Xanadu, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Combined release notes]
 ---
 
-# Combined product release notes for upgrades from Xanadu to Zurich
+# Upgrade from Xanadu
 
 To help you upgrade from Xanadu to Zurich, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 
@@ -132,11 +132,11 @@ AI Analytics
 
 </td></tr><tr><td>
 
-AI Control Tower
+AI Cost Management
 
 </td><td>
 
-[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-aicontroltower-release-notes.html)
+[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-aicostmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -556,6 +556,14 @@ Contract Management Pro for Legal Service Delivery
 
 </td></tr><tr><td>
 
+Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-controltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Conversation Improvement Themes
 
 </td><td>
@@ -681,6 +689,14 @@ Decision Builder in Workflow Studio
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-decisionbuilderinworkflowstudio-release-notes.html)
+
+</td></tr><tr><td>
+
+Decision tables
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-decisiontables-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1396,6 +1412,22 @@ Localization Workspace
 
 </td></tr><tr><td>
 
+Lux
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-lux-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux Lab
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-luxlab-release-notes.html)
+
+</td></tr><tr><td>
+
 Manager Hub
 
 </td><td>
@@ -1524,67 +1556,11 @@ Now Assist AI agents
 
 </td></tr><tr><td>
 
-Now Assist for Creator
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistforcreator-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Customer Service Management \(CSM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistforcustomerservicemanagementcsm-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Enterprise Architecture \(EA\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistforenterprisearchitectureea-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Field Service Management \(FSM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistforfieldservicemanagementfsm-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Financial Services Operations \(FSO\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistforfinancialservicesoperationsfso-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Hardware Asset Management \(HAM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistforhardwareassetmanagementham-release-notes.html)
-
-</td></tr><tr><td>
-
 Now Assist for IT Operations Management \(ITOM\)
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistforitoperationsmanagementitom-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for IT Service Management \(ITSM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistforitservicemanagementitsm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1601,22 +1577,6 @@ Now Assist for Source-to-Pay Operations
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistforsourcetopayoperations-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Strategic Portfolio Management \(SPM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistforstrategicportfoliomanagementspm-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Telecommunications, Media and Technology \(TMT\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowassistfortelecommunicationsmediaandtechnologytmt-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1673,6 +1633,14 @@ Now Mobile
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-nowmobile-release-notes.html)
+
+</td></tr><tr><td>
+
+On-Call Onboarding
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-oncallonboarding-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2212,11 +2180,27 @@ ServiceNow AI Platform core feature
 
 </td></tr><tr><td>
 
+ServiceNow Arc
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-servicenowarc-release-notes.html)
+
+</td></tr><tr><td>
+
 ServiceNow IDE
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-servicenowide-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow Lux Lab for VS Code
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-servicenowluxlabforvscode-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2963,4 +2947,5 @@ Zero Copy Connector Hub
 [Link](https://www.servicenow.com/docs/r/zurich/delta-xanadu-zurich/zurich-xanadu-zerocopyconnectorhub-release-notes.html)
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Combined release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/combined-rn-landing-page.md)
+

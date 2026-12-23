@@ -1,27 +1,27 @@
 ---
-title: Localization Workspace reference
-description: Reference topics provide additional information you can use to configure and administer Localization Workspace.
+title: Language Governance Center reference
+description: Reference topics provide additional information you can use to configure and administer Language Governance Center \(formerly Localization Workspace\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/platform-administration/localization-workspace/localization-workspace-reference.html
 release: zurich
 product: Localization Workspace
 classification: localization-workspace
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-12-10"
 reading_time_minutes: 1
-breadcrumb: [Localization Workspace, Translation and localization, Configure core features, Administer]
+breadcrumb: [Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, Administer]
 ---
 
-# Localization Workspace reference
+# Language Governance Center reference
 
-Reference topics provide additional information you can use to configure and administer Localization Workspace.
+Reference topics provide additional information you can use to configure and administer Language Governance Center \(formerly Localization Workspace\).
 
--   **[Components installed with Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-components-installed-with.md)**  
-Several types of components are installed with activation of the Localization Workspace plugin, including tables, user roles, and scheduled jobs.
--   **[Localization Workspace Domain Separation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-domain-separation.md)**  
-Domain separation is unsupported for Localization Workspace. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
--   **[Types of Localizable content in Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-localizable-content.md)**  
-Localization Workspace collects available translatable content from across your instance when you create a translation request. You can make your content available by configuring permissions and creating an artifact record.
+-   **[Components installed with Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-components-installed-with.md)**  
+Several types of components are installed with activation of the Language Governance Center plugin, including tables, user roles, and scheduled jobs.
+-   **[Language Governance Center Domain Separation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-domain-separation.md)**  
+Domain separation is unsupported for Language Governance Center \(formerly Localization Workspace\). Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
+-   **[Types of Localizable content in Language Governance Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-localizable-content.md)**  
+Language Governance Center \(formerly Localization Workspace\) collects available translatable content from across your instance when you create a translation request. You can make your content available by configuring permissions and creating an artifact record.
 
 **Parent Topic:**[ServiceNow AI Platform translation and localization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/system-localization/translation-and-localization.md)
 

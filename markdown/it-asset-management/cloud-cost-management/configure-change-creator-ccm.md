@@ -1,68 +1,35 @@
 ---
-title: Configure a change creator user for Cloud Cost Management
-description: Create and configure a change creator user so that the Cloud Cost Management application can create change requests on behalf of the insights\_admin or insights\_owner.
+title: Create or migrate a change creator role for Cloud Cost Management
+description: Create a change creator role or migrate an existing change creator so that Cloud Cost Management can create change requests on behalf of insights owners.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-asset-management/cloud-cost-management/configure-change-creator-ccm.html
 release: zurich
 product: Cloud Cost Management
 classification: cloud-cost-management
-topic_type: task
-last_updated: "2026-08-14"
+topic_type: concept
+last_updated: "2026-12-15"
 reading_time_minutes: 1
 breadcrumb: [Configure, Cloud Cost Management, IT Asset Management]
 ---
 
-# Configure a change creator user for Cloud Cost Management
+# Create or migrate a change creator role for Cloud Cost Management
 
-Create and configure a change creator user so that the Cloud Cost Management application can create change requests on behalf of the insights\_admin or insights\_owner.
-
-## Before you begin
+Create a change creator role or migrate an existing change creator so that Cloud Cost Management can create change requests on behalf of insights owners.
 
 Role required: admin
 
-## About this task
+From Cloud Cost Management 11.2.0, the change creator is a dedicated internal integration user. Cloud Cost Management uses it to create and update change requests for recommendations, scheduled by insights owners. The change creator connects to the instance through a Basic Auth Profile. Users who schedule jobs don't need access to credential tables.
 
-A change creator user is configured as an internal integration user and should be assigned the sn\_change\_write role. With this role assignment, this change creator user can create change requests while scheduling recommendations for unused resources, business hours, and rightsizing.
+Choose the path that matches your requirement.
 
-## Procedure
+-   **[Configure a change creator role](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/cloud-cost-management/setup-change-creator.md)**
 
-1.  Create a ServiceNow user for internal use by navigating to **All** &gt; **System Security** &gt; **Users**.
+    If you have installed Cloud Cost Management for the first time, or you never configured the change creator. Scheduling a job shows that credential setup is incomplete.
 
-2.  Select **New**.
+-   **[Migrate existing change creator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/cloud-cost-management/migrate-existing-change-creator.md)**
 
-3.  On the User form, fill in the required details for the user such as user ID, first name, last name, email, and password.
+    Migrate an existing setup if you set up the change creator earlier and its credential is stored in Discovery credentials. Scheduling a job shows that the credential is still stored in Discovery credentials.
 
-    \[Omitted image "create-internal-user-ccm.png"\] Alt text: User form to create an internal user in ServiceNow
 
-4.  Select the **Internal Integration User** and **Web service access only** options.
-
-    If you don't see the **Web service access only** option on the form, you can personalize and add it from the list view.
-
-5.  Select **Submit**.
-
-    The user record is created.
-
-6.  Open the record and select the **Roles** tab.
-
-7.  Assign these roles to the internal user.
-
-    -   **catalog**
-    -   **rest\_service**
-    -   **sn\_change\_write**
-8.  Create a credential record for this user by navigating to **All** &gt; **Http Basic Auth Credentials**.
-
-9.  On the Basic Auth Credentials page, select **New**.
-
-10. On the Basic Auth Credentials form, provide the name, user name, and password in the respective fields.
-
-    You must enter the same user name and password that you entered while creating the user.
-
-11. In the **Credential alias** field, search for and select `sn_clin_core.clin_change_creator`.
-
-    sn\_clin\_core.clin\_change\_creator is the default credential alias shipped with Cloud Cost Management.
-
-12. Select **Submit**.
-
-    The internal user is mapped to the default credential alias.
-
+**Note:** Use the same user name and password for the user and the Basic Auth Profile. If you change one, you must change the other.
 

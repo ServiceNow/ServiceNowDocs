@@ -110,7 +110,7 @@ A schedule job runs every month and a reminder email is sent to the workplace ma
 
 [Create a view-by configuration]()
 
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-11-14"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Otto for Virtual Agent reference, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Interactive view customization tables

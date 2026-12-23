@@ -21,7 +21,7 @@ Each external content connector has its own source system configuration requirem
 
 **Note:** The following external content connectors don't require any source system configuration.
 
--   ServiceNow® documentation external content connector
+-   ServiceNow documentation external content connector
 -   Webcrawler external content connector
 
 **Parent Topic:**[Exploring External Content Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/exploring-ext-cont-connectors.md)

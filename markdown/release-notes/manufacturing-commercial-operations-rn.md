@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Manufacturing Commercial Operations release notes
@@ -51,5 +51,5 @@ See [Exploring Manufacturing Commercial Operations](https://raw.githubuserconten
 -   **[ServiceNow Otto for Manufacturing Commercial Operations \(MCO\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-for-mco-rn.md)**  
 The ServiceNow® ServiceNow Otto for Manufacturing Commercial Operations \(MCO\) application brings platform AI capabilities to Manufacturing Commercial Operations. ServiceNow Otto for MCO is a new application in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

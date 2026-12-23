@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 2
-breadcrumb: [Designing playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Customize Playbook Experience, Use, Workflow Studio, Build workflows]
 ---
 
 # Reflow for playbook components
@@ -22,7 +22,7 @@ Reflow is a configurable workspace feature that enables pages and content to be 
 
 If you want Reflow to work for your Playbook Experience components, see [Apply Reflow to playbook components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/reflow-for-playbook-components.md).
 
-**Parent Topic:**[Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-experience-admins.md)
+**Parent Topic:**[Customizing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-experience-admins.md)
 
 ## Apply Reflow to playbook components
 

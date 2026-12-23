@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 37
-breadcrumb: [Conversational Interfaces release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Conversational Interfaces release notes, Product release notes]
 ---
 
 # Now Assist in Virtual Agent release notes
@@ -85,7 +85,7 @@ See [ServiceNow Otto for Virtual Agent](https://raw.githubusercontent.com/Servic
 
 -   **Browser requirements**
 
-    Now Assist in Virtual Agent supports various browsers, including Google Chrome and Microsoft Edge. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+    Now Assist in Virtual Agent supports various browsers, including Google Chrome and Microsoft Edge. For more information, see .
 
 -   **Additional requirements**
 

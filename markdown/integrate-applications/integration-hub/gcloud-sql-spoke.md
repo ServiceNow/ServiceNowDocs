@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Cloud SQL spoke v1.0.1 is the latest version.
+Google Cloud SQL spoke v1.0.3 is the latest version.
 
 ## Supported versions
 
@@ -41,7 +41,7 @@ This spoke was built for Google Cloud SQL v1beta4, but may be compatible with la
 
 If you’re having trouble installing the app, ensure that these dependent plugins are installed:
 
--   • ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+-   • Google Cloud Identity and Access spoke \(sn\_gcp\_id\_acc\_spk\) \(v1.1.1\)
 -   • ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
 -   • ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
 -   • ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)

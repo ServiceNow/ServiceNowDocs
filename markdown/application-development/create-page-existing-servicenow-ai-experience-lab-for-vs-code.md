@@ -1,22 +1,24 @@
 ---
 title: Create a page
-description: Create a new page for an existing experience.
+description: Create a new page in an extension project.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/application-development/create-page-existing-servicenow-ai-experience-lab-for-vs-code.html
 release: zurich
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
 breadcrumb: [Extend an existing experience, Use, ServiceNow AI Experience Lab for VS Code extension, Building pro-code applications, Developing your application, Building applications]
 ---
 
 # Create a page
 
-Create a new page for an existing experience.
+Create a new page in an extension project.
 
 ## About this task
 
 The following procedure describes how to complete this task manually. You can also complete the task using agentic development tools, such as Claude Code.
+
+When you create a new page with **Lux: Create Page**, you can start the page from a base template or clone an existing page from your connected instance. For more information, see [Clone a page or widget from an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/clone-from-instance-servicenow-ai-experience-lab-for-vs-code.md).
 
 ## Before you begin
 
@@ -95,37 +97,41 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade
 
 </td></tr></tbody>
 </table>## Procedure
 
-1.  In the ServiceNow® AI Experience Lab for VS Code extension, open an experience that extends an existing experience.
+1.  In the ServiceNow® AI Experience Lab for VS Code extension, open an extension project.
 
-    For more information about extending existing experiences, see [Extend an existing experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/extending-existing-experience-servicenow-ai-experience-lab-for-vs-code.md).
+    For more information about extending experiences, see [Extend an existing experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/extending-existing-experience-servicenow-ai-experience-lab-for-vs-code.md).
 
 2.  Access the command palette by pressing Ctrl+Shift+P on Windows or Command+Shift+P on macOS, or by navigating to **View** &gt; **Command Palette**.
 
 3.  Select **Lux: Create Page**.
 
-4.  From the list, select **AIUX: New Page**.
-
-    You can also create pages that extend existing pages. For more information, see [Extend an existing page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/extend-existing-page-servicenow-ai-experience-lab-for-vs-code.md).
+4.  From the list, select **Create new route**.
 
 5.  Enter a display name for the page and select the Enter key.
 
-    **Important:** The display name you enter must be unique. If the display name matches the name of another page in your extension experience, the new page will override the existing page with the same name. For more information about overriding pages, see [Override an existing page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/override-existing-page-servicenow-ai-experience-lab-for-vs-code.md).
+    **Important:** The display name you enter must be unique. If the display name matches the name of another page in your extension experience, the new page will override the existing page with the same name. To replace an existing route, see [Extend an existing route](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/extend-existing-page-servicenow-ai-experience-lab-for-vs-code.md).
 
 6.  Enter a URL route for the new page and select the Enter key.
 
-    After entering the URL route, the ServiceNow® AI Experience Lab for VS Code extension creates the folder and page file using the information you provided.
+7.  Select how you want to start the page.
 
-    \[Omitted image "servicenow-lux-lab-vs-code-page-folder.png"\] Alt text: The pages folder showing a new page subfolder containing page.js.
+    -   Select **Start from base template** to start from the standard page boilerplate.
+    -   Select **Clone from existing** to start from a page that already exists on your connected instance.
+8.  If you selected **Clone from existing**, select the page that you want to clone.
+
+    Search by route, title, or tag. Pages in the app that you're extending appear first. For more information about cloning, see [Clone a page or widget from an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/clone-from-instance-servicenow-ai-experience-lab-for-vs-code.md).
 
 
 ## Result
 
 Your new page is created. You can now add elements to the page and preview as needed. Certain pages aren't previewable in the ServiceNow® AI Experience Lab for VS Code extension and must be previewed by deploying to your instance.
+
+\[Omitted image "servicenow-lux-lab-vs-code-ext-page-folder.png"\] Alt text: The extension project's folder structure showing a new hello-world page folder containing page.js under the extended app's pages folder.
 
 ## What to do next
 

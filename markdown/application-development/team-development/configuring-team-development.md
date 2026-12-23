@@ -9,7 +9,7 @@ classification: team-development
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Team Development, Planning your application, Building applications]
+breadcrumb: [Team Development, Application planning, Building applications]
 ---
 
 # Configuring Team Development
@@ -23,5 +23,5 @@ Team Development enables you to set up a distributed version control system betw
 -   **[Exclusion policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/team-development/c_ExclusionPolicies.md)**  
 You can exclude certain files from change tracking by creating an exclusion policy.
 
-**Parent Topic:**[Planning your application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/planning-applications.md)
+**Parent Topic:**[Application planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/planning-applications.md)
 

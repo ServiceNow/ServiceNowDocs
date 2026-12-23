@@ -22,15 +22,15 @@ Role required: sn\_prd\_pm.product-catalog\_admin, sn\_prd\_pm.product-catalog\_
 
 1.  Navigate to the record that you updated.
 
-<table id="choicetable_tty_nql_p1c"><thead><tr><th align="left" id="d52983e65">
+<table id="choicetable_tty_nql_p1c"><thead><tr><th align="left" id="d53837e65">
 
 Feature change
 
-</th><th align="left" id="d52983e68">
+</th><th align="left" id="d53837e68">
 
 Navigate to
 
-</th></tr></thead><tbody><tr><td id="d52983e74">
+</th></tr></thead><tbody><tr><td id="d53837e74">
 
 **Unit of Measure \(UOM\) for a product offering**
 
@@ -40,7 +40,7 @@ Navigate to
 2.  Select the product offering record that you just updated.
 
 
-</td></tr><tr><td id="d52983e104">
+</td></tr><tr><td id="d53837e104">
 
 **Product offering catalog changes-   Catalog to category
 -   Category to sub-category

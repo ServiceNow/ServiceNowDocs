@@ -33,7 +33,7 @@ Configure the following AI preferences to manage smart prioritization for tasks 
 
 ## Procedure
 
-1.  Follow the instructions here to [Configure branding and theme](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/eslate-config-admin-console.md).
+1.  Follow the instructions here to [Configure branding and theme](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/employee-experience-foundation/eslate-config-admin-console.md).
 
 2.  Expand the **Tasks and requests** section and select **Tasks** to view the read-only list with task types, table, conditions, search, and configure tasks.
 

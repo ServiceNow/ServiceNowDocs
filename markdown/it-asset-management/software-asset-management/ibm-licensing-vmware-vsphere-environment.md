@@ -7,7 +7,7 @@ release: zurich
 product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-11-18"
 reading_time_minutes: 5
 breadcrumb: [Virtualization technologies and cloud platforms supported by IASP integrations, CVA integrations, Software Asset Management publisher pack for IBM, Supported software publisher licenses, Software Asset Management, IT Asset Management]
 ---
@@ -38,7 +38,7 @@ When you install and run an IBM software product on a VM, you must license each 
 
 </td></tr><tr><td>
 
-Sub-capacity**Note:** You can use sub-capacity licensing only if you configure and specify a VM manager for your VMs. For more information on VM managers, see [Specify the virtual machine managers \(VMMs\) for which you are tracking IBM licenses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/specify-vm-managers-anglepoint-integration.md).
+Sub-capacity**Note:** You can use sub-capacity licensing only if you configure and specify a VM manager for your VMs. For more information on VM managers, see [Specify virtual machine managers for IBM licenses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/specify-vm-managers-anglepoint-integration.md). For information on how vCPU data is collected for sub-capacity licensing, see [vCPU sampling for IBM sub-capacity licensing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/ibm-vcpu-sampling.md).
 
 </td><td>
 

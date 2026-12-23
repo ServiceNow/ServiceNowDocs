@@ -20,7 +20,7 @@ Create a source definition to capture information about which identity source a 
 
 Role required: scim\_admin
 
-**Warning:** Grant this role carefully. The scim\_admin role is equivalent to giving the user the admin role, where the scmin\_admin can add or update Personally Identifiable Information \(PII\).
+**Warning:** Grant this role carefully. The scim\_admin role is equivalent to giving the user the admin role, where the scim\_admin can add or update Personally Identifiable Information \(PII\).
 
 ## About this task
 

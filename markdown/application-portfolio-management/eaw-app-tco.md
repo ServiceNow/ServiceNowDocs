@@ -27,8 +27,6 @@ The application TCO cost type refers to the categorization of business applicati
 
 The application TCO cost type helps you to evaluate and manage the capital and operating expenditures associated with your business application.
 
-**Parent Topic:**[Exploring total cost of ownership \(TCO\) in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-manage-application-tco.md)
-
 **Related topics**  
 
 

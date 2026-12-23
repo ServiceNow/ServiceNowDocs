@@ -7,7 +7,7 @@ release: zurich
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: reference
-last_updated: "2026-03-03"
+last_updated: "2026-12-03"
 reading_time_minutes: 17
 breadcrumb: [AWS, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -91,6 +91,33 @@ The following attributes in the AWS Datacenter \[cmdb\_ci\_aws\_datacenter\] tab
 |------------|-----------------|-----------|
 |AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|Contains::Contained by|Availability Zone \[cmdb\_ci\_availablity\_zone\]|
 |AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|Hosted on::Hosts|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]|
+
+## AWS FSx Backup \[cmdb\_aws\_fsx\_backup\]
+
+The following attributes in the AWS FSx Backup \[cmdb\_aws\_fsx\_backup\] table are populated by collected data:
+
+|Attribute label|Attribute name|
+|---------------|--------------|
+|Object ID|object\_id|
+|Name|name|
+|Owner ID|owner\_id|
+|Type|type|
+|Configuration Item|configuration\_item|
+
+## AWS FSx File System \[cmdb\_aws\_fsx\_file\_system\]
+
+The following attributes in the AWS FSx File System \[cmdb\_aws\_fsx\_file\_system\] table are populated by collected data:
+
+|Attribute label|Attribute name|
+|---------------|--------------|
+|Object ID|object\_id|
+|DNS Name|dns\_name|
+|File System Id|file\_system\_id|
+|File System Type|file\_system\_type|
+|Lifecycle|lifecycle|
+|Name|name|
+|Owner Id|owner\_id|
+|Configuration Item|configuration\_item|
 
 ## AWS Organizational Unit \[cmdb\_ci\_aws\_org\_unit\]
 
@@ -350,6 +377,8 @@ The following attributes in the Cloud Resource \[cmdb\_ci\_cmp\_resource\] table
 |Parent class|Relationship type|Child class|
 |------------|-----------------|-----------|
 |Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Reference|Key Value \[cmdb\_key\_value\]|
+|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Reference|AWS FSx Backup \[cmdb\_aws\_fsx\_backup\]|
+|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Reference|AWS FSx File System \[cmdb\_aws\_fsx\_file\_system\]|
 
 ## Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]
 
@@ -518,22 +547,6 @@ The following attributes in the Instance Scale Set \[cmdb\_ci\_instance\_scale\_
 |------------|-----------------|-----------|
 |Instance Scale Set \[cmdb\_ci\_instance\_scale\_set\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
 
-## Instance Scale Set \[cmdb\_ci\_instance\_scale\_set\]
-
-The following attributes in the Instance Scale Set \[cmdb\_ci\_instance\_scale\_set\] table are populated by collected data:
-
-|Attribute label|Attribute name|
-|---------------|--------------|
-|Name|name|
-|Object ID|object\_id|
-|Install Status|install\_status|
-|Operational status|operational\_status|
-|State|state|
-
-|Parent class|Relationship type|Child class|
-|------------|-----------------|-----------|
-|Instance Scale Set \[cmdb\_ci\_instance\_scale\_set\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
-
 ## IP Address \[cmdb\_ci\_ip\_address\]
 
 The following attributes in the IP Address \[cmdb\_ci\_ip\_address\] table are populated by collected data:
@@ -557,7 +570,7 @@ The following attributes in the Key Value \[cmdb\_key\_value\] table are populat
 |Attribute label|Attribute name|
 |---------------|--------------|
 |Key|key|
-|Value|Value|
+|Value|value|
 
 ## Kubernetes Cluster \[cmdb\_ci\_kubernetes\_cluster\]
 
@@ -1156,7 +1169,6 @@ The following attributes in the Virtual Machine Instance \[cmdb\_ci\_vm\_instanc
 |Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Reference|Key Value \[cmdb\_key\_value\]|
 |Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Contains::Contained by|Storage Volume \[cmdb\_ci\_storage\_volume\]|
 |Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Use End Point To::Use End Point From|Cloud Mgmt Network Interface \[cmdb\_ci\_nic\]|
-|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Managed by::Manages|Instance Scale Set \[cmdb\_ci\_instance\_scale\_set\]|
 |Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Managed by::Manages|Instance Scale Set \[cmdb\_ci\_instance\_scale\_set\]|
 
 ## VNIC Endpoint \[cmdb\_ci\_endpoint\_vnic\]

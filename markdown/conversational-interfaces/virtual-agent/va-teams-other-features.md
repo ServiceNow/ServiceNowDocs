@@ -11,6 +11,7 @@ last_updated: "2025-08-06"
 reading_time_minutes: 5
 keywords: [Virtual Agent, feature, support, Microsoft Teams, MSTeams, Designer]
 breadcrumb: [Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent feature support in Microsoft Teams conversations

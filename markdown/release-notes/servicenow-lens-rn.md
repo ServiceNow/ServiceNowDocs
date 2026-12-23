@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2025-08-19"
 reading_time_minutes: 13
 keywords: [ai-now-assist, ai-now-assist, ai-now-assist, ai-now-assist, ai-now-assist, ai-now-assist, ai-now-assist, ai-now-assist, ai-now-assist, ai-now-assist]
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # ServiceNow AI Lens release notes

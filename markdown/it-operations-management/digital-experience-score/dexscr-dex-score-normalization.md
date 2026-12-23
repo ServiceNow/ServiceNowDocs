@@ -1,6 +1,6 @@
 ---
 title: DEX Score normalization for metric scores
-description: Learn how normalization adjusts individual scores of each metric to a common scale, enabling comparison across different metrics.
+description: Normalization adjusts individual scores of each metric to a common scale, enabling comparison across different metrics.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/digital-experience-score/dexscr-dex-score-normalization.html
 release: zurich
@@ -14,9 +14,9 @@ breadcrumb: [Reference, Digital Experience Score, Digital End-User Experience, I
 
 # DEX Score normalization for metric scores
 
-Learn how normalization adjusts individual scores of each metric to a common scale, enabling comparison across different metrics.
+Normalization adjusts individual scores of each metric to a common scale, enabling comparison across different metrics.
 
-In Digital Experience Score​, the key metrics monitored from applications and devices are normalized by mapping the Good, Average, or Poor range of the actual metric value to the corresponding Good, Average, or Poor range definition on a scale of 100.
+In Digital Experience Score​, key metrics monitored from applications and devices are normalized on a scale of 100. The normalization maps the Good, Average, or Poor range of the actual metric value to the corresponding range definition.
 
 Normalization of metric values is done in two ways: One to maximize values and the other to minimize values.
 

@@ -27,21 +27,13 @@ The ServiceNow Otto for Strategic Portfolio Management application provides AI-p
 
 [Configure\[Omitted image "bus-sdlc.svg"\] Alt text:Configure the application to get started with ServiceNow Otto for SPM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/now-assist-for-strategic-portfolio-management-spm/configuring-na-spm.md)
 
-</td><td>
-
-[Use AI agents\[Omitted image "bus-virtual-agent.svg"\] Alt text:Use the generative AI agents of ServiceNow Otto for SPM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/now-assist-for-strategic-portfolio-management-spm/using-na-spm-ai-agents.md)
-
 </td></tr><tr><td>
 
-Use\[Omitted image "bus-supervised-machine-learning.svg"\] Alt text:Use the generative AI capabilities of ServiceNow Otto for SPM
+[Use AI agents\[Omitted image "bus-virtual-agent.svg"\] Alt text:Use the generative AI agents of ServiceNow Otto for SPM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/now-assist-for-strategic-portfolio-management-spm/using-na-spm-ai-agents.md)
 
 </td><td>
 
 Reference\[Omitted image "bus-learn.svg"\] Alt text:Learn about forms and fields of ServiceNow Otto for SPM
-
-</td><td>
-
- 
 
 </td></tr></tbody>
 </table>**Important:**

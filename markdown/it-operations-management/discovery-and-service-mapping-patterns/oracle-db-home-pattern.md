@@ -36,6 +36,8 @@ Discovery and Service Mapping Patterns finds Database Homes \(DB Homes\) in your
 
 Discovery populates the data in the CMDB when running the Oracle OCI - DB Home \(LP\) pattern.
 
+**Note:** By default, the **sn\_itom\_pattern.oci\_exadata\_use\_exadata\_db\_classes** system property is set to false, and Exadata DB Homes are discovered as Cloud Resource CIs. If you set it to true, Exadata DB Homes are discovered as OCI DB Home \[cmdb\_ci\_oci\_db\_home\] CIs and not as Cloud Resource CIs, and their relationships are created by the Exadata patterns instead. This pattern continues to discover the other DB Homes and their relationships. For more information, see [Use dedicated Exadata classes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/set-oracle-exadata-db-classes.md).
+
 |Field|Description|
 |-----|-----------|
 |Name \[name\]|Name of the Database Home.|
@@ -46,6 +48,8 @@ Discovery populates the data in the CMDB when running the Oracle OCI - DB Home \
 ## CI relationships
 
 The Oracle OCI - DB Home \(LP\) pattern creates the following relationship to support OCI DB Home discovery.
+
+**Note:** If you set the **sn\_itom\_pattern.oci\_exadata\_use\_exadata\_db\_classes** system property to true, the Exadata patterns create the relationships of Exadata DB Homes instead. In that case, this pattern creates the following relationships only for the other DB Homes.
 
 |CI|Relationship|CI|
 |---|------------|---|

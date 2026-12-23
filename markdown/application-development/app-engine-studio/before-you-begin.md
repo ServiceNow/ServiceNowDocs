@@ -133,7 +133,7 @@ The Application Intake request process benefits your organization as follows:
 -   Improves planning by providing visibility into all app ideas.
 -   Provides an efficient process to filter out repetitive requests.
 
-For more information, see [Submit your idea for app development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/application-intake/submit-intake-request.md).
+For more information, see [Submit an app development idea](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/application-intake/submit-intake-request.md).
 
 -   The intake request form is available through the standard Service Catalog. For information about how you can modify this form, see [Service catalog items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/c_IntroductionToCatalogItems.md).
 -   The intake request process uses Flows in Workflow Studio to determine the approval flow. To adjust the approval flow, see [Flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/flows.md).

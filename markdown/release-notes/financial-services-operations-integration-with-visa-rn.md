@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-11-02"
 reading_time_minutes: 1
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
 ---
 
 # Financial Services Operations Integration with Visa release notes

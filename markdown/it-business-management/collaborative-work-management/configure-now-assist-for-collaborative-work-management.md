@@ -8,7 +8,7 @@ product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Configure, Collaborative Work Management, Strategic Portfolio Management]
 ---
 
@@ -34,6 +34,10 @@ Use the AI Admin Hub console to activate the following skills of ServiceNow Otto
 -   Acceptance criteria generation
 -   Tasks generation
 -   CWM Scrum tasks generation
+-   CWM file import
+
+    **Note:** The ServiceNow AI lens platform skill must be active along with the CWM file import skill for users to import tasks from files.
+
 
 **Note:** Now LLM Service is the default provider for this Now Assist application's skills.
 
@@ -46,6 +50,8 @@ Use the AI Admin Hub console to activate the following skills of ServiceNow Otto
 2.  From the **Technology** grouping, select **CWM**.
 
     The skills for CWM are displayed as tiles.
+
+    **Note:** From the **Platform** grouping, select **Others** to activate the ServiceNow AI lens skill.
 
 3.  For the skill that you want to activate, select **Activate skill**.
 

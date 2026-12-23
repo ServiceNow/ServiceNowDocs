@@ -1,6 +1,6 @@
 ---
 title: Enable or disable the management of an AI asset
-description: Enable or disable the management of an AI asset by designating it as either managed or unmanaged.
+description: Enable or disable the management of an AI asset in Super Intelligence Control Tower by designating it as either managed or unmanaged.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/enable-disable-ai-asset-management.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-02-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Enable or disable the management of an AI asset
 
-Enable or disable the management of an AI asset by designating it as either managed or unmanaged.
+Enable or disable the management of an AI asset in Super Intelligence Control Tower by designating it as either managed or unmanaged.
 
 ## Before you begin
 
@@ -28,7 +28,7 @@ If you designate an AI asset as managed, you can perform all life-cycle manageme
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From Control Tower, open the AI assets view.
 
@@ -65,5 +65,5 @@ If you designate an AI asset as managed, you can perform all life-cycle manageme
         The asset is designated as unmanaged and automatically moves to the corresponding **AI asset inventory - Unmanaged** subsection. The life-cycle review process, risk classification, value template calculations, and evaluations for the asset are automatically canceled.
 
 
-**Parent Topic:**[Using Control Tower \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/using-ai-control-tower.md)
+**Parent Topic:**[Using Super Intelligence Control Tower \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/using-ai-control-tower.md)
 

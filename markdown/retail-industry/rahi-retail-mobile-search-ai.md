@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-02-23"
 reading_time_minutes: 1
 breadcrumb: [Fulfill In-store operations cases and tasks in Retail Mobile, Manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Search for assigned cases and tasks using AI Search in Retail Mobile
@@ -18,7 +19,7 @@ Use the Search function in Retail Mobile to find cases or tasks based on relevan
 
 Role required: sn\_rtl\_instore\_ops.manager or sn\_rtl\_instore\_ops.associate
 
-**Note:** This requires AI search to be enabled within the Retail Mobile instance. For more information on AI Search, see .
+**Note:** This requires AI search to be enabled within the Retail Mobile instance. For more information on AI Search, see [AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/overview-ais.md).
 
 ## Procedure
 

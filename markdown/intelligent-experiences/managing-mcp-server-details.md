@@ -1,6 +1,6 @@
 ---
 title: Managing MCP server records
-description: Learn about the MCP server record, including the MCP server overview and details available in Control Tower.
+description: Learn about the MCP server record, including the MCP server overview and details available in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/managing-mcp-server-details.html
 release: zurich
@@ -12,7 +12,7 @@ breadcrumb: [Working with MCP server records, Discover and manage AI assets, Sup
 
 # Managing MCP server records
 
-Learn about the MCP server record, including the MCP server overview and details available in Control Tower.
+Learn about the MCP server record, including the MCP server overview and details available in Super Intelligence Control Tower.
 
 An MCP server record in Control Tower provides a detailed view of a registered MCP server. The record shows the server's identity, connectivity configuration, AI Gateway integration details, lifecycle stage, and risk and compliance posture. Use the record to monitor server health, manage authorization, and apply governance controls.
 

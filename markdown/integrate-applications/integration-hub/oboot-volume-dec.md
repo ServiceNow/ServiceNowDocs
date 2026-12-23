@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Oracle Boot Volume v1.0.6 is the latest version.
+Oracle Boot Volume v1.0.7 is the latest version.
 
 ## Supported versions
 

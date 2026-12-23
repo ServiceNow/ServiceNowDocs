@@ -22,8 +22,6 @@ Enterprise Architecture Workspace enables the Enterprise Architects to associate
 |Entity|Type of the business entity. The entity type can be a business application, business capability, digital integration, digital interface, or a TRM product.|
 |Target Record|Name of the particular business application or business capability or digital integration or digital interface, or a TRM product to which you want to associate the artifact.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

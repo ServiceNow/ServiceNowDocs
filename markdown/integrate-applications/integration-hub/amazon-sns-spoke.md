@@ -8,7 +8,7 @@ product: Integration Hub
 classification: integration-hub
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
 
@@ -38,6 +38,19 @@ This spoke was built for API version 2010-03-31, but may be compatible with late
 -   Access Key ID and Secret Access Key of the user. Record these values for later use.
 
 For information about creating and accessing keys, see the [AWS Security Credentials](https://docs.aws.amazon.com/general/latest/gr/aws-security-credentials.html) documentation.
+
+## Spoke dependencies
+
+If you’re having trouble installing the app, ensure that these dependent plugins are installed:
+
+-   AWS Identity and Access Management Spoke \(sn\_aws\_iam\_spoke\) v1.2.0
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+
+**Note:** Some of these plugins are licensable features and require appropriate licenses, if used outside the spoke implementation.
 
 ## Spoke subflows
 

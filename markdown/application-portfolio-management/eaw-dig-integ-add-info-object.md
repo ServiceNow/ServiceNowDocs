@@ -34,12 +34,8 @@ Role required: sn\_apm.apm\_analyst
 
 7.  Select **New**.
 
-8.  On the Digital Integration Information Object form, select the information object.
+8.  Select **Save**.
 
-9.  Select **Save**.
-
-
-**Parent Topic:**[Working with digital integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-work-with-digital-integrations.md)
 
 **Related topics**  
 

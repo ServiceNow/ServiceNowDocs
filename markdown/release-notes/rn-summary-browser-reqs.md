@@ -1,16 +1,16 @@
 ---
-title: Browser requirements for all Zurich features and products
+title: Browser requirements
 description: Cumulative release notes summary on browser requirements for Zurich features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/rn-summary-browser-reqs.html
 release: zurich
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 5
-breadcrumb: [Release notes summaries for Zurich features, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 4
+breadcrumb: [Release summaries]
 ---
 
-# Browser requirements for all Zurich features and products
+# Browser requirements
 
 Cumulative release notes summary on browser requirements for Zurich features and products.
 
@@ -81,7 +81,7 @@ Automated Test Framework
 
 </td><td>
 
-Automated Test Framework supports running tests only from desktop browsers. You can't run tests or test suites from tablets, mobile browsers, or the mobile UI. Some desktop browsers require additional configuration. For more information, see [Browser recommendations for Automated Test Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/browser-recommendations-atf.md).
+Automated Test Framework supports running tests only from desktop browsers. You can't run tests or test suites from tablets, mobile browsers, or the mobile UI. Some desktop browsers require additional configuration. For more information, see .
 
 Automated Test Framework offers limited support for test design on tablets. You can't add new custom UI test steps from tablets because tablets can't retrieve components. Review any existing custom UI test steps that were added from a desktop browser instead.
 
@@ -112,7 +112,7 @@ Configurable Workspace
 
 </td><td>
 
-Configurable Workspace doesn’t support mobile devices, Internet Explorer, or Microsoft Edge. Instead, use Microsoft Edge, Chromium or one of the other supported browsers that are listed in [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+Configurable Workspace doesn’t support mobile devices, Internet Explorer, or Microsoft Edge. Instead, use Microsoft Edge, Chromium or one of the other supported browsers that are listed in Browser support.
 
 </td></tr><tr><td>
 
@@ -120,7 +120,7 @@ Data Management for CSM
 
 </td><td>
 
-Starting with the Zurich release, data management for Customer Service Management doesn't support mobile devices and Internet Explorer. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+Starting with the Zurich release, data management for Customer Service Management doesn't support mobile devices and Internet Explorer. For more information, see .
 
 </td></tr><tr><td>
 
@@ -163,7 +163,7 @@ Legal Hold Notification
 
 </td><td>
 
-The Legal Hold Notification application works with the latest stable versions of popular web browsers. To find the list of supported browsers, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+The Legal Hold Notification application works with the latest stable versions of popular web browsers. To find the list of supported browsers, see .
 
 </td></tr><tr><td>
 
@@ -203,7 +203,7 @@ Now Assist in Virtual Agent
 
 </td><td>
 
-Now Assist in Virtual Agent supports various browsers, including Google Chrome and Microsoft Edge. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+Now Assist in Virtual Agent supports various browsers, including Google Chrome and Microsoft Edge. For more information, see .
 
 </td></tr><tr><td>
 
@@ -237,7 +237,7 @@ RPA Hub
 
 </td><td>
 
-ServiceNow workspaces don’t support mobile devices. For more information about the list of supported browsers, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+ServiceNow workspaces don’t support mobile devices. For more information about the list of supported browsers, see Browser support.
 
 </td></tr><tr><td>
 
@@ -245,7 +245,7 @@ Return Merchandise Authorization
 
 </td><td>
 
-Starting with the Zurich release, RMA Case Management for Sales Customer Relationship Management doesn't support mobile devices and Internet Explorer. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+Starting with the Zurich release, RMA Case Management for Sales Customer Relationship Management doesn't support mobile devices and Internet Explorer. For more information, see .
 
 </td></tr><tr><td>
 
@@ -269,7 +269,7 @@ ServiceNow Otto for Legal Service Delivery \(LSD\)
 
 </td><td>
 
-The ServiceNow Otto for Legal Service Delivery \(LSD\) application works with the latest stable versions of popular web browsers. To find the list of supported browsers, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+The ServiceNow Otto for Legal Service Delivery \(LSD\) application works with the latest stable versions of popular web browsers. To find the list of supported browsers, see .
 
 </td></tr><tr><td>
 
@@ -277,7 +277,7 @@ ServiceNow Otto for Order Management
 
 </td><td>
 
-Starting with the Zurich release, RMA Case Management for Sales Customer Relationship Management doesn't support mobile devices and Internet Explorer. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+Starting with the Zurich release, RMA Case Management for Sales Customer Relationship Management doesn't support mobile devices and Internet Explorer. For more information, see .
 
 </td></tr><tr><td>
 
@@ -296,5 +296,5 @@ UI Builder
 Internet Explorer isn't supported for UI Builder.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Zurich features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/release-notes-summaries.md)
 

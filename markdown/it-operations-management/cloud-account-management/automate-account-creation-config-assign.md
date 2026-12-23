@@ -119,5 +119,5 @@ To test the policy, see [Test updates to a PaCE policy version](https://raw.gith
 
 To publish the policy, see [Publish a PaCE policy version](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/pace-publish-policy-version.md).
 
-To add a new approval step in the flow designer, see [Using Workflow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/building-workflow-studio-components.md).
+To add a new approval step in the flow designer, see .
 

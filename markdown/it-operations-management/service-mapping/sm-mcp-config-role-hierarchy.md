@@ -21,8 +21,8 @@ Assign the required roles to users so they can connect to the CMDB MCP Server an
 
 Before assigning roles, confirm the following requirements are met.
 
--   You have the latest version of the MCP Platform Manager plugin activated.
--   You have at least version 1.1.1 of the CMDB MCP Server \[sn\_cmdb\_mcp\_server\] application installed.
+-   MCP Platform Manager version 1.4 or later must be installed.
+-   The CMDB MCP Server \[sn\_cmdb\_mcp\_server\] application, version 1.1.1 or later, must be installed. For installation steps, see [Install the CMDB MCP Server for Service Mapping tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/install-sm-mcp-server.md).
 
 Role required: admin
 
@@ -30,7 +30,7 @@ Role required: admin
 
 For information about the Service Mapping tools, see [Service Mapping MCP tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/service-mapping-mcp-server.md).
 
-The sn\_sm\_gen\_ai.sm\_mcp\_user role grants access to all six Service Mapping MCP tools, including the create\_top\_down\_application\_service write tool.
+In ITOM AI Agents for Service Mapping \[sn\_sm\_gen\_ai\] version 1.4.2 or later, the sn\_sm\_gen\_ai.sm\_mcp\_user role grants access to the five read-only Service Mapping MCP tools. The create\_top\_down\_application\_service write tool requires the sn\_sm\_gen\_ai.sm\_mcp\_admin role.
 
 sn\_sm\_gen\_ai.sm\_mcp\_user automatically includes service\_mapping\_user and the MCP platform role sn\_mcp\_server.viewer. No manual role containment configuration is needed.
 
@@ -40,11 +40,11 @@ The following table describes the roles involved and the access each one grants.
 
 |Role|Type|Granted rights|
 |----|----|--------------|
-|sn\_sm\_gen\_ai.sm\_mcp\_admin|MCP admin role|Contains sn\_sm\_gen\_ai.sm\_mcp\_user and service\_mapping\_admin. Grants no access to the Service Mapping MCP tools beyond what sn\_sm\_gen\_ai.sm\_mcp\_user already grants; service\_mapping\_admin covers general Service Mapping administration, unrelated to the MCP tools.|
-|sn\_sm\_gen\_ai.sm\_mcp\_user|MCP access role|Access to all six Service Mapping MCP tools, including create\_top\_down\_application\_service, enforced by the REST endpoint ACL. Contains service\_mapping\_user and sn\_mcp\_server.viewer.|
-|service\_mapping\_admin|Standard Service Mapping role|Administrative access to Service Mapping configuration. Included automatically under sn\_sm\_gen\_ai.sm\_mcp\_admin.|
-|service\_mapping\_user|Standard Service Mapping role|Read access to application service maps and topology data. Included automatically under sn\_sm\_gen\_ai.sm\_mcp\_user.|
-|sn\_mcp\_server.viewer|MCP platform role|Grants the ability to discover and invoke tools on an MCP server. Included automatically under sn\_sm\_gen\_ai.sm\_mcp\_user.|
+|sn\_sm\_gen\_ai.sm\_mcp\_admin|MCP admin role|Grants access to all six Service Mapping MCP tools, including create\_top\_down\_application\_service. Includes sn\_sm\_gen\_ai.sm\_mcp\_user and service\_mapping\_admin.|
+|sn\_sm\_gen\_ai.sm\_mcp\_user|MCP access role|Grants access to the five read-only Service Mapping MCP tools. Includes service\_mapping\_user and sn\_mcp\_server.viewer.|
+|service\_mapping\_admin|Standard Service Mapping role|Grants administrative access to Service Mapping configuration. Included automatically in sn\_sm\_gen\_ai.sm\_mcp\_admin.|
+|service\_mapping\_user|Standard Service Mapping role|Grants read access to service maps and topology data. Included automatically in sn\_sm\_gen\_ai.sm\_mcp\_user.|
+|sn\_mcp\_server.viewer|MCP platform role|Grants access to discover and invoke tools on an MCP server. Included automatically in sn\_sm\_gen\_ai.sm\_mcp\_user.|
 
 **Note:** Role checks for Service Mapping tools and CMDB tools are independent, even though both tool groups run under the same MCP server. A user with only a Service Mapping role gets an authorization error on every CMDB tool, and a user with only a CMDB role gets an authorization error on every Service Mapping tool.
 
@@ -58,14 +58,18 @@ The following table describes the roles involved and the access each one grants.
 
 3.  Add the **sn\_sm\_gen\_ai.sm\_mcp\_user** role.
 
-    This role grants access to all six Service Mapping MCP tools, including create\_top\_down\_application\_service. It automatically includes service\_mapping\_user and the MCP platform role sn\_mcp\_server.viewer; no additional roles need to be assigned.
+    This role grants access to the five read-only Service Mapping MCP tools. It automatically includes service\_mapping\_user and the MCP platform role sn\_mcp\_server.viewer.
 
-4.  Select **Save**.
+4.  To let the user create service instances, add the sn\_sm\_gen\_ai.sm\_mcp\_admin role.
+
+    This role includes sn\_sm\_gen\_ai.sm\_mcp\_user and is required to call create\_top\_down\_application\_service.
+
+5.  Select **Save**.
 
 
 ## Result
 
-The user is assigned the sn\_sm\_gen\_ai.sm\_mcp\_user role and can call all six Service Mapping MCP tools, including create\_top\_down\_application\_service. The role automatically includes service\_mapping\_user and the MCP platform role sn\_mcp\_server.viewer.
+The user is assigned the sn\_sm\_gen\_ai.sm\_mcp\_user role and can call the five read-only Service Mapping MCP tools. A user who is also assigned the sn\_sm\_gen\_ai.sm\_mcp\_admin role can call create\_top\_down\_application\_service.
 
 ## What to do next
 

@@ -1,20 +1,19 @@
 ---
-title: Available patches and hotfixes
+title: Patches and hotfixes
 description: The Zurich family includes patches and hotfixes.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/available-versions.html
 release: zurich
 topic_type: reference
-last_updated: "2026-11-13"
-reading_time_minutes: 14
-breadcrumb: [Learn about the Zurich release, Zurich release notes]
+last_updated: "2026-12-22"
+reading_time_minutes: 15
 ---
 
-# Available patches and hotfixes
+# Patches and hotfixes
 
 The Zurich family includes patches and hotfixes.
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
@@ -26,13 +25,12 @@ Targets are subject to change prior to patching. Target versions change only if 
 
 |Releases|Patch target option|Release notes|
 |--------|-------------------|-------------|
-|Australia|[Australia Patch 5b W46](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3233629)|[Australia](https://www.servicenow.com/docs/r/australia/release-notes/available-versions.html)|
-|Zurich|[Zurich Patch 12a W46](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3233404)|[Zurich](https://www.servicenow.com/docs/r/zurich/release-notes/available-versions.html)|
-|Yokohama|[Yokohama Patch 13 Hotfix 5a W45](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3230085)|[Yokohama](https://www.servicenow.com/docs/r/yokohama/release-notes/available-versions.html)|
+|Australia|[Australia Patch 5c W51](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241736)|[Australia](https://www.servicenow.com/docs/r/australia/release-notes/available-versions.html)|
+|Zurich|[Zurich Patch 12b W51](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241324)|[Zurich](https://www.servicenow.com/docs/r/zurich/release-notes/available-versions.html)|
 
 ## Available versions
 
-To view security patch and security hotfix release notes, log into [support.servicenow.com](http://support.servicenow.com/) \(formerly HI\).
+To view security patch and security hotfix release notes, log in to [support.servicenow.com](http://support.servicenow.com/) \(formerly HI\).
 
 <table id="AvailableVersions"><thead><tr><th>
 
@@ -52,6 +50,184 @@ Availability
 
 </th></tr></thead><tbody><tr><td>
 
+[Zurich Patch 14](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-14.md)
+
+ [Zurich Patch 14 security fixes](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241248)
+
+</td><td>
+
+Patch
+
+</td><td>
+
+2026/12/22
+
+</td><td>
+
+Available
+
+</td></tr><tr><td>
+
+[Zurich Patch 13 W51](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241326)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/17
+
+</td><td>
+
+Available
+
+</td></tr><tr><td>
+
+[Zurich Patch 13 W50](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3239777)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/10
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 13 W49](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3238352)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/03
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 13 W48 Hotfix 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-13-w48-hf-1-PO.md)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/04
+
+</td><td>
+
+Available by request
+
+</td></tr><tr><td>
+
+[Zurich Patch 13 W48](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237318)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/25
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 13 W47](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3235222)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/19
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 13 W50](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3239777)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/10
+
+</td><td>
+
+Available
+
+</td></tr><tr><td>
+
+[Zurich Patch 13 W49](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3238352)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/03
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 13 W48](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237318)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/25
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 13 W47](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3235222)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/19
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
 [Zurich Patch 13 W46](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3233406)
 
 </td><td>
@@ -64,7 +240,7 @@ Hotfix
 
 </td><td>
 
-Available
+Unavailable
 
 </td></tr><tr><td>
 
@@ -134,6 +310,86 @@ Unavailable
 
 </td></tr><tr><td>
 
+[Zurich Patch 12m W51](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241325)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/17
+
+</td><td>
+
+Available
+
+</td></tr><tr><td>
+
+[Zurich Patch 12m W50](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3239776)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/10
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12m W49](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3238350)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/03
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12m W48](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237312)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/25
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12m W47](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3235221)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/19
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
 [Zurich Patch 12m W46](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3233405)
 
 </td><td>
@@ -146,7 +402,7 @@ Hotfix
 
 </td><td>
 
-Available
+Unavailable
 
 </td></tr><tr><td>
 
@@ -294,6 +550,166 @@ Unavailable
 
 </td></tr><tr><td>
 
+[Zurich Patch 12b W51](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241324)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/17
+
+</td><td>
+
+Available
+
+</td></tr><tr><td>
+
+[Zurich Patch 12b W50](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3239774)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/10
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12b W49](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3238349)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/03
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12b W48](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237317)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/25
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12b](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3231197)
+
+</td><td>
+
+Security patch
+
+</td><td>
+
+2026/11/19
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12a W51](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241323)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/17
+
+</td><td>
+
+Available
+
+</td></tr><tr><td>
+
+[Zurich Patch 12a W50](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3239772)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/10
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12a W49](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3238347)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/03
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12a W48](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237314)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/25
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12a W47](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3235220)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/19
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
 [Zurich Patch 12a W46](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3233404)
 
 </td><td>
@@ -306,7 +722,7 @@ Hotfix
 
 </td><td>
 
-Available
+Unavailable
 
 </td></tr><tr><td>
 
@@ -354,7 +770,7 @@ Security patch
 
 </td><td>
 
-Available
+Unavailable
 
 </td></tr><tr><td>
 
@@ -370,7 +786,55 @@ Hotfix
 
 </td><td>
 
-Available by request
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12 W49](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3238344)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/03
+
+</td><td>
+
+Available
+
+</td></tr><tr><td>
+
+[Zurich Patch 12 W48](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237308)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/25
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12 W47](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3235217)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/19
+
+</td><td>
+
+Unavailable
 
 </td></tr><tr><td>
 
@@ -386,7 +850,7 @@ Hotfix
 
 </td><td>
 
-Available
+Unavailable
 
 </td></tr><tr><td>
 
@@ -559,6 +1023,22 @@ Hotfix
 </td><td>
 
 2026/09/10
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Zurich Patch 12 W36 Hotfix 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-12-W36-hf-1-PO.md)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/11/16
 
 </td><td>
 
@@ -740,7 +1220,7 @@ Hotfix
 
 </td><td>
 
-Available
+Unavailable
 
 </td></tr><tr><td>
 
@@ -886,7 +1366,7 @@ Hotfix
 
 </td><td>
 
-Available by request
+Unavailable
 
 </td></tr><tr><td>
 
@@ -1046,7 +1526,7 @@ Hotfix
 
 </td><td>
 
-Available
+Unavailable
 
 </td></tr><tr><td>
 
@@ -2344,14 +2824,14 @@ Unavailable
 -   Available by request: [Contact Customer Service and Support](http://www.servicenow.com/support/contact-support.html) for approval to upgrade to the version.
 -   Unavailable: The release version is not available.
 
-## MetricBase releases
-
-For the latest MetricBase on-premise release notes, refer to [KB0748185](https://support.servicenow.com/kb_view.do?sysparm_article=KB0748185).
-
 ## Ancillary software releases
 
 For information about latest Password Reset Windows Application, ODBC driver, and all other ancillary software available for download from the ServiceNow Store, see [ServiceNow Store release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
+-   **[Zurich Patch 14](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-14.md)**  
+The Zurich Patch 14 release contains important problem fixes.
+-   **[Zurich Patch 13 W48 Hotfix 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-13-w48-hf-1-PO.md)**  
+The Zurich Patch 13 W48 Hotfix 1 release contains fixes to these problems.
 -   **[Zurich Patch 13](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-13.md)**  
 The Zurich Patch 13 release contains important problem fixes.
 -   **[Zurich Patch 12m](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zp12m-release-notes.md)**  
@@ -2362,6 +2842,8 @@ The Zurich Patch 12 Hotfix 1 release contains fixes to these problems.
 The Zurich Patch 12 W40 Hotfix 1 release contains fixes to these problems.
 -   **[Zurich Patch 12 W39 Hotfix 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-12-w39-hf-1-PO.md)**  
 The Zurich Patch 12 W39 Hotfix 1 release contains fixes to these problems.
+-   **[Zurich Patch 12 W36 Hotfix 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-12-W36-hf-1-PO.md)**  
+The Zurich Patch 12 W36 Hotfix 1 release contains fixes to these problems.
 -   **[Zurich Patch 12 W33 Hotfix 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-12-W33-hf-1-PO.md)**  
 The Zurich Patch 12 W33 Hotfix 1 release contains fixes to these problems.
 -   **[Zurich Patch 12](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-12.md)**  
@@ -2460,6 +2942,4 @@ The Zurich Patch 1 release contains important problem fixes.
 The Zurich release contains important problem fixes.
 -   **[All other Zurich fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-all-other-fixes.md)**  
 The Zurich release contains important problem fixes.
-
-**Parent Topic:**[Learn about the Zurich release](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-learn-landing-page.md)
 

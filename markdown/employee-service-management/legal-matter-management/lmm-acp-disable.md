@@ -32,15 +32,15 @@ As a fulfiller or matter owner, you can disable attorney client privilege on a l
 
 3.  In the **Lists** tab, open a legal matter by selecting an option under **Matters**.
 
-<table id="choicetable_qbl_2bj_gtb"><thead><tr><th align="left" id="d741839e102">
+<table id="choicetable_qbl_2bj_gtb"><thead><tr><th align="left" id="d749046e102">
 
 Option
 
-</th><th align="left" id="d741839e105">
+</th><th align="left" id="d749046e105">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d741839e111">
+</th></tr></thead><tbody><tr><td id="d749046e111">
 
 **As an assignee**
 
@@ -52,7 +52,7 @@ Steps
 
 The state of the legal matter updates to Work in Progress.
 
-</td></tr><tr><td id="d741839e140">
+</td></tr><tr><td id="d749046e140">
 
 **As a collaborator**
 

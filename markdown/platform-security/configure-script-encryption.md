@@ -26,7 +26,7 @@ Examples of uses are for Business Rules and Script Includes. This procedure uses
 
 1.  Create a cryptographic module with the symmetric data encryption/decryption algorithm.
 
-    Refer to [Create a cryptographic module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/create-cryptographic-module.md) for details. Specific access to the data or attachment is controlled with a module access policy with the following characteristics:
+    Refer to  for details. Specific access to the data or attachment is controlled with a module access policy with the following characteristics:
 
     -   Symmetric encryption: The script is able to encrypt data but unable to decrypt the data.
     -   Symmetric decryption: The script is able to decrypt uploaded encrypted data or attachment but unable to encrypt data or attachments.
@@ -123,7 +123,7 @@ gs.info(decrypted == value);
 
 6.  Navigate to **Key Management** &gt; **Module Access Policies** &gt; **** **All**.
 
-    **Note:** For additional information, refer to [Create a module access policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/create-module-access-policy.md).
+    **Note:** For additional information, refer to .
 
 7.  Click **New**.
 

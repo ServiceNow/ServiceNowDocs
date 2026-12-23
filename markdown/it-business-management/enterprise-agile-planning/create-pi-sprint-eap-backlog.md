@@ -8,7 +8,7 @@ product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: task
 last_updated: "2026-07-24"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Manage team backlog, Use, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
 ---
 
@@ -42,11 +42,13 @@ From EAP version 4.17.0, enter the start and end dates directly on the modal. Th
 
     2.  In the **Create Planning Interval** modal, enter values in the **Name**, **Start date**, and **End date** fields.
 
-    3.  To create child Sprints for the Planning Interval at the same time, turn on **Create child entries on Sprint**, then enter the number of child Sprints and the Sprint length in days.
+    3.  To create child Sprints at the same time, turn on **Create child sprints**, then enter values in **Number of Sprints** and **Sprint duration \(days\)**.
 
         If the ART shares its planning calendar with sibling ARTs that already have Sprints, child Sprints are automatically created to match the existing calendar. In that case, you don't have to specify the count or length.
 
     4.  Select **Create**.
+
+        Create is unavailable while a required field is empty. When child Sprints are on, **Number of Sprints** must be from 1 to 30 and **Sprint duration \(days\)** must be at least 1.
 
     A Planning Interval is created for the selected ART with the dates you entered. If Agile Teams are associated with the ART, Sprints are created for those teams that align with the Planning Interval and its child spans. A confirmation message identifies the new iteration.
 

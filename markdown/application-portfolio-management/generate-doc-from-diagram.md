@@ -29,8 +29,6 @@ Generating documents from diagrams helps you to:
 -   Provides portfolio‑level visibility of diagram‑generated documents
 -   Supports review, approval, and distribution workflows
 
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/explore-eaw.md)
-
 **Related topics**  
 
 

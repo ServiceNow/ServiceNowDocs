@@ -81,15 +81,15 @@ Supplier case summarization
 
 10. Select **Define Availability** and select one of the following options.
 
-<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d126524e379">
+<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d128314e379">
 
 Option
 
-</th><th align="left" id="d126524e382">
+</th><th align="left" id="d128314e382">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d126524e388">
+</th></tr></thead><tbody><tr><td id="d128314e388">
 
 **Skill is always available**
 
@@ -97,7 +97,7 @@ Description
 
 The skill is available to users at all times.
 
-</td></tr><tr><td id="d126524e397">
+</td></tr><tr><td id="d128314e397">
 
 **Customize skill availability**
 
@@ -110,15 +110,15 @@ The skill is available only when certain conditions are met \(Default\).Use the 
 
 12. Choose **Select display** to determine where you'd like to display the skill.
 
-<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d126524e433">
+<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d128314e433">
 
 Option
 
-</th><th align="left" id="d126524e436">
+</th><th align="left" id="d128314e436">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d126524e442">
+</th></tr></thead><tbody><tr><td id="d128314e442">
 
 **In-product desktop**
 
@@ -126,7 +126,7 @@ Description
 
 AI skills are displayed on forms and workspaces.
 
-</td></tr><tr><td id="d126524e451">
+</td></tr><tr><td id="d128314e451">
 
 **ServiceNow Otto panel**
 

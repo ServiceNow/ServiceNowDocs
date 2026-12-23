@@ -7,8 +7,8 @@ release: zurich
 product: AI Search
 classification: ai-search
 topic_type: task
-last_updated: "2025-07-31"
-reading_time_minutes: 10
+last_updated: "2026-12-10"
+reading_time_minutes: 11
 breadcrumb: [Using AI Search Admin console, AI Search Admin console, ServiceNow Store applications and integrations, AI Search, Search administration, Configure core features, Administer]
 ---
 
@@ -36,17 +36,19 @@ You can modify existing search application configurations, or create and configu
 
 2.  In the Set up and Manage AI Search in your applications section, select a supported search application that you want to configure the AI Search settings for.
 
+    If the application is a portal that uses the dynamic window enhanced chat experience with separate search configurations, the console opens the search application configuration mapped to the portal, not the one for the assistant. For details, see [Separating portal search and chat assistant search application configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/portal-search-separate-config-ais.md).
+
 3.  In the application configuration landing page, assign a search profile.
 
-<table id="choicetable_s2z_q1p_f2c"><thead><tr><th align="left" id="d394729e224">
+<table id="choicetable_s2z_q1p_f2c"><thead><tr><th align="left" id="d399415e238">
 
 Option
 
-</th><th align="left" id="d394729e227">
+</th><th align="left" id="d399415e241">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d394729e233">
+</th></tr></thead><tbody><tr><td id="d399415e247">
 
 **Create a new search profile**
 
@@ -54,7 +56,7 @@ Procedure
 
 Select **Create new**.A new search profile is created automatically. You can rename it or use a different search profile. For more information about the search profile controls, see [AI Search Admin console Applications page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/ais-admin-console-applications.md). For a description of the search profile field values, see [Search Profile form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/search-profile-form-ais.md).
 
-</td></tr><tr><td id="d394729e273">
+</td></tr><tr><td id="d399415e287">
 
 **Link an existing search profile**
 
@@ -137,15 +139,15 @@ Select **Create new**.A new search profile is created automatically. You can ren
 
 4.  Define the search application configuration.
 
-<table id="choicetable_c42_rxp_f2c"><thead><tr><th align="left" id="d394729e688">
+<table id="choicetable_c42_rxp_f2c"><thead><tr><th align="left" id="d399415e702">
 
 Option
 
-</th><th align="left" id="d394729e691">
+</th><th align="left" id="d399415e705">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d394729e697">
+</th></tr></thead><tbody><tr><td id="d399415e711">
 
 **Create a new search application configuration**
 
@@ -153,7 +155,7 @@ Procedure
 
 Select **Create new**.A new search application configuration is created automatically. You can rename it or use a different configuration. For more information about the search application configuration controls, see [AI Search Admin console Applications page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/ais-admin-console-applications.md). For a description of the search application configuration field values, see [Search Application Configuration form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/search-app-config-form-ais.md).
 
-</td></tr><tr><td id="d394729e737">
+</td></tr><tr><td id="d399415e751">
 
 **Link an existing search application configuration**
 

@@ -7,8 +7,8 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-08-05"
-reading_time_minutes: 1
+last_updated: "2026-09-10"
+reading_time_minutes: 2
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
 
@@ -23,6 +23,10 @@ Discovery and Service Mapping Patterns uses the Oracle - Enterprise Manager Mana
     -   Visibility Content
     -   CMDB CI Class Models
     -   ITOM Content Service
+-   **Activate the ITOM Content Service classifier**
+
+    The classifier for this pattern is inactive by default. Activate it only if you want to discover this product. For more information, see [Enable discovery with ITOM Content Service]().
+
 -   **Create SSH credentials**
 
     For more information, see [SSH credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/r_SSHCredentialsForm.md).

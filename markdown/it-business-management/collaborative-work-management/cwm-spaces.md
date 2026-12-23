@@ -28,7 +28,7 @@ CWM provides two kinds of Spaces: A personal Space that can be accessed only by 
 
     \[Omitted image "cwm-navigation-panel.png"\] Alt text: CWM navigation panel.
 
-    When you expand or collapse the Spaces menu, it's saved as your user preference and will remain so until you change it.
+    When you expand or collapse the navigation panel, it's saved as your user preference and will remain so until you change it.
 
 -   **Search**
 
@@ -54,6 +54,8 @@ CWM provides two kinds of Spaces: A personal Space that can be accessed only by 
 ## My Space
 
 By default, a Space and a sample Board are created for you so that you can get familiar with the features and options in the workspace. From your personal Space, you can browse through the **Intro to Docs** and **Welcome to CWM** documents for a high-level overview of what you can do with CWM.
+
+\[Omitted image "cwm-my-space.png"\] Alt text: My space in CWM.
 
 Create more task Boards, docs, and organize them into folders to manage the work assigned to you.
 

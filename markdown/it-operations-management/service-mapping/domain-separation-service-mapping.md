@@ -36,7 +36,7 @@ Domain separation is handled in a slightly different way than simply configuring
 
 -   When creating an service instance, the service instance is assigned to the user's domain.
 -   When manually adding a CI to an service instance, you can choose only CIs that belong to the service domain.
--   When manually adding connections to CIs to an service instance, users must belong to the same domain as the application service.
+-   When manually adding connections to CIs to an service instance, users must belong to the same domain as the service instance.
 -   When transferring service definitions between instances, imported service instances and service groups are assigned to the user's domain.
 
 ## Domain separation and Automated Service Suggestions
@@ -53,7 +53,7 @@ Automated Service Suggestions supports domain separation starting with version 1
 For more context, refer to [Discovery patterns used by ITOM Visibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/c_MappingPatternsCustomization.md) topic and [MID Server configuration for Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/configure-mid-service-mapping.md). The following topics provide operational information on how to use Service Mapping in deployments with domain separation:
 
 -   [Enable traffic-based discovery for CI types or specific CIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_CreateATrafficBasedDiscoveryRule.md)
--   [Map application services using tags with classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/map-service-tag.md)
+-   [Map service instances using tags with classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/map-service-tag.md)
 -   [Create or customize patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/t_CreatePatternPatDef.md)
 -   [Create entry point types for Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/t_CreateEntryPoint.md)
 -   [Enhance patterns without modifying identification sections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/modify-pattern-using-extensions.md)

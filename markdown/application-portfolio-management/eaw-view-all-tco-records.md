@@ -29,8 +29,6 @@ Role required: admin
 4.  Select **Total Cost of Ownership**.
 
 
-**Parent Topic:**[Working with application Total Cost of Ownership \(TCO\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-work-with-tco.md)
-
 **Related topics**  
 
 

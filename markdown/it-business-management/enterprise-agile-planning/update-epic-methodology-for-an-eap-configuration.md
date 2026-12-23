@@ -28,6 +28,8 @@ By default, the epic methodology for an EAP configuration is set to **SAFe** and
 
 **Note:** The epic methodology for an EAP configuration can be updated only if there are no work items associated with it. SAFe and Scrum use different work item hierarchies, so changing the methodology after adding epics, capabilities, or stories would break their existing parent-child rollup.
 
+The epic methodology of a configuration applies to epics that belong to a team in that configuration. Epics that you create in the Epic table \(`rm_epic`\) and sync to Strategic Planning aren't linked to a configuration, so they default to Scrum. After you create an epic, you can't change its methodology.
+
 Consider the following before you choose an epic methodology for your configuration:
 
 -   SAFe uses the Epic &gt; Capability &gt; Feature &gt; Story hierarchy. Scrum uses a simpler Epic &gt; Story hierarchy. For more information, see [Agile configurations in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/enterprise-agile-planning/agile-configurations-in-eap.md).

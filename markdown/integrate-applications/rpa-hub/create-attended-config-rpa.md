@@ -38,15 +38,15 @@ Role required: sn\_rpa\_fdn.rpa\_release\_manager, sn\_rpa\_fdn.rpa\_developer, 
 
 3.  Create an attended configuration record from either the menu list or from an attended bot process record's related list.
 
-<table id="choicetable_fr4_mn2_vzb"><thead><tr><th align="left" id="d418920e160">
+<table id="choicetable_fr4_mn2_vzb"><thead><tr><th align="left" id="d422998e160">
 
 Option
 
-</th><th align="left" id="d418920e163">
+</th><th align="left" id="d422998e163">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d418920e169">
+</th></tr></thead><tbody><tr><td id="d422998e169">
 
 **Create an attended configuration record from the menu list**
 
@@ -56,7 +56,7 @@ Action
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d418920e199">
+</td></tr><tr><td id="d422998e199">
 
 **Create an attended configuration record from an attended bot process record's related list**
 

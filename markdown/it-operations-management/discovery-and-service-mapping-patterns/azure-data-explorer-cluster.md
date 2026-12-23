@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Azure, Discovery, ITOM, Pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -76,15 +76,18 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Description \[short\_description\]|Type of resource. The value is set to **microsoft.kusto/clusters**.|
 |Vendor \[vendor\]|Name of vendor: Microsoft.|
 
-## CI relationships
+## CI relationships and references
 
-The Azure - Data Explorer Cluster - Extended Inventory\(LP\) pattern creates these relationships to support Azure Data Explorer Cluster discovery.
+The Azure - Data Explorer Cluster - Extended Inventory\(LP\) pattern creates these relationships and references to support Azure Data Explorer Cluster discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
 |Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
-|Azure Data Explorer Cluster \[cmdb\_azure\_data\_explorer\_clusters\_data\_explorer\_clusters\]|References|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Azure Data Explorer Cluster \[cmdb\_azure\_data\_explorer\_clusters\_data\_explorer\_clusters\]|Configuration Item \[configuration\_item\]|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
 
 ## Azure tag discovery
 

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/customer-service-management/csm-workspace-form-templates.html
 release: zurich
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-11-16"
 reading_time_minutes: 3
 breadcrumb: [CSM Configurable Workspace features, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -59,6 +59,8 @@ The Template section includes a row for each field that has been added to the te
 
 -   **Field**: The field to update on the record.
 -   **Update to**: The value to use for that field.
+
+**Note:** When you create a template from a case or interaction, the template is pre-filled with that record's current field values that are visible, editable, and not empty. Remove any rows that you don't want before you save the template.
 
 The template form is available when creating a new template from a case or interaction or editing an existing template. The template form tab header displays a description of the current action:
 

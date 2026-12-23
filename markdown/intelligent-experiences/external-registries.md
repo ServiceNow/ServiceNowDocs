@@ -1,6 +1,6 @@
 ---
 title: External Registries
-description: External Registries is the mechanism that lets an AI Steward make a managed AI agent discoverable to external systems.
+description: External Registries is the mechanism in Super Intelligence Control Tower that lets an AI Steward make a managed AI agent discoverable to external systems.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/external-registries.html
 release: zurich
@@ -13,7 +13,7 @@ breadcrumb: [Managing your AI asset inventory, Discover and manage AI assets, Su
 
 # External Registries
 
-External Registries is the mechanism that lets an AI Steward make a managed AI agent discoverable to external systems.
+External Registries is the mechanism in Super Intelligence Control Tower that lets an AI Steward make a managed AI agent discoverable to external systems.
 
 When an AI agent is added to the inventory, Control Tower tracks whether it can be published to external registries. The publish-ability status appears in the External registries section of the AI asset detail record and can be changed at any time by an AI steward.
 

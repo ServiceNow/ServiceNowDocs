@@ -1,5 +1,5 @@
 ---
-title: Create an eligibility policy using the Social Benefits Playbook Policy as Code Engine \(PaCE\) Eligibility Rules Engine​
+title: Create a Social Benefits Playbook PaCE eligibility policy and template
 description: Create an eligibility policy using Social Benefits Playbook Eligibility Rules Engine​ to model eligibility rules that can be used to evaluate social benefit cases.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/government-industry/psds-sbp-ef-create-eligibility-policy.html
@@ -10,13 +10,15 @@ reading_time_minutes: 5
 breadcrumb: [Configure Eligibility Rules Engine Policies, Configure Eligibility Rules Engine, Social Benefits Playbook, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
 ---
 
-# Create an eligibility policy using the Social Benefits Playbook Policy as Code Engine \(PaCE\) Eligibility Rules Engine​
+# Create a Social Benefits Playbook PaCE eligibility policy and template
 
 Create an eligibility policy using Social Benefits Playbook Eligibility Rules Engine​ to model eligibility rules that can be used to evaluate social benefit cases.
 
 ## About this task
 
-Use Policy as Code Engine \(PaCE\) policies to build out the logic that will determine eligibility and benefits. Policies can be saved as templates to quick-start future policy creation. You can create a policy from scratch using Policy Management, and define the logic for that policy using the Policy Builder tool. Policy logic is a set of conditions that is used for determining whether or not an applicant is eligible for one or more of the social benefit programs offered by your agency. You can set conditions for the policy using the condition fields.
+Use Policy as Code Engine \(PaCE\) policies to build out the logic that will determine eligibility and benefits. Policies can be saved as templates to quick-start future policy creation.
+
+You can create a policy from scratch using Policy Management, and define the logic for that policy using the Policy Builder tool. Policy logic is a set of conditions that is used for determining whether or not an applicant is eligible for one or more of the social benefit programs offered by your agency. You can set conditions for the policy using the condition fields.
 
 ## Before you begin
 
@@ -150,13 +152,48 @@ Enables you to review the execution activity for the policy.
 
 8.  On the **Record Reference** form, fill in the fields.
 
-    |Record Reference Field|Description|
-    |----------------------|-----------|
-    |Label| |
-    |Name| |
-    |Table| |
+<table id="table_t5l_q2q_s3c"><thead><tr><th>
 
-9.  To set qualifier conditions for the policy, select **New condition set**.
+Record Reference Field
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Label
+
+</td><td>
+
+Primary Applicant
+
+</td></tr><tr><td>
+
+Name
+
+</td><td>
+
+primary\_applicant
+
+</td></tr><tr><td>
+
+Table
+
+</td><td>
+
+Applicant
+
+</td></tr><tr><td>
+
+Value
+
+</td><td>
+
+**API variables** &gt; **Case Reference****Note:** Use the data pill picker to select these values.
+
+</td></tr></tbody>
+</table>9.  To set qualifier conditions for the policy, select **New condition set**.
 
 <table id="table_rfb_gpj_pwb"><thead><tr><th>
 

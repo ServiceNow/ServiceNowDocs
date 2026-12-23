@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Azure, Discovery, ITOM, Pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -75,15 +75,18 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Object ID \[object\_id\]|The unique identifier of the resource in the following format: **/subscriptions/\{subscriptionId\}/resourceGroups/\{resouceGroupName\}/providers/Microsoft.logic/workflows/\{workflowName\}**.|
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 
-## CI relationships
+## CI relationships and references
 
-The pattern creates these relationships to support discovery.
+The pattern creates these relationships and references to support discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Cloud Function \[cmdb\_ci\_cloud\_function\]|
 |Cloud Function \[cmdb\_ci\_cloud\_function\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
-|Azure Logic App \[cmdb\_azure\_logic\_app\_logic\_app\]|References|Cloud Function \[cmdb\_ci\_cloud\_function\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Azure Logic App \[cmdb\_azure\_logic\_app\_logic\_app\]|Configuration Item \[configuration\_item\]|Cloud Function \[cmdb\_ci\_cloud\_function\]|
 
 ## Azure tag discovery
 

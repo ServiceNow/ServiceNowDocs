@@ -7,8 +7,8 @@ release: zurich
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 9
+last_updated: "2026-12-03"
+reading_time_minutes: 8
 breadcrumb: [AWS, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
@@ -24,11 +24,7 @@ Data from the AWS data sources is mapped and transformed into the ServiceNow CMD
 
 The following table lists the import schedule order, the data sources and import schedules of the same name, the staging tables, the target tables as CMDB CI classes, the import schedule requirement type, and the import schedule dependencies for AWS.
 
-<table id="table_q4p_fmj_p1c" class="custom-rows"><thead><tr><th>
-
-Order
-
-</th><th class="filter">
+<table id="table_q4p_fmj_p1c" class="custom-rows"><thead><tr><th class="filter">
 
 Name\(data source or import schedule\)
 
@@ -50,10 +46,6 @@ Import schedule dependencies
 
 </th></tr></thead><tbody><tr><td>
 
-1
-
-</td><td>
-
 SG-AWS-Organization
 
 </td><td>
@@ -74,10 +66,6 @@ None
 
 </td></tr><tr><td>
 
-2
-
-</td><td>
-
 SG-AWS-Org-Units
 
 </td><td>
@@ -97,10 +85,6 @@ Optional
 SG-AWS-Organization
 
 </td></tr><tr><td>
-
-3
-
-</td><td>
 
 SG-AWS-Service-Account
 
@@ -126,10 +110,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-4
-
-</td><td>
-
 SG-AWS-Service-Account-Tags
 
 </td><td>
@@ -154,10 +134,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-5
-
-</td><td>
-
 SG-AWS-Org-Unit-Accounts
 
 </td><td>
@@ -179,10 +155,6 @@ SG-AWS-Organization
  SG-AWS-Service-Account
 
 </td></tr><tr><td>
-
-6
-
-</td><td>
 
 SG-AWS-Datacenters
 
@@ -207,10 +179,6 @@ SG-AWS-Organization
  SG-AWS-Service-Account
 
 </td></tr><tr><td>
-
-7
-
-</td><td>
 
 SG-AWS-VPC
 
@@ -243,10 +211,6 @@ SG-AWS-Organization
  SG-AWS-Datacenters
 
 </td></tr><tr><td>
-
-8
-
-</td><td>
 
 SG-AWS-Subnets
 
@@ -284,10 +248,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-9
-
-</td><td>
-
 SG-AWS-Network-Interface
 
 </td><td>
@@ -324,10 +284,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-10
-
-</td><td>
-
 SG-AWS-Security-Group
 
 </td><td>
@@ -362,10 +318,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-11
-
-</td><td>
-
 SG-AWS-Storage-Volume
 
 </td><td>
@@ -398,10 +350,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-12
-
-</td><td>
-
 SG-AWS-Image-Private
 
 </td><td>
@@ -428,10 +376,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-13
-
-</td><td>
-
 SG-AWS-Image-Id
 
 </td><td>
@@ -457,10 +401,6 @@ SG-AWS-Organization
  SG-AWS-VPC
 
 </td></tr><tr><td>
-
-14
-
-</td><td>
 
 SG-AWS-Hardware-Type
 
@@ -489,10 +429,6 @@ SG-AWS-Organization
  SG-AWS-VPC
 
 </td></tr><tr><td>
-
-15
-
-</td><td>
 
 SG-AWS-EC2
 
@@ -548,10 +484,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-16
-
-</td><td>
-
 SG-AWS-ELB-V1
 
 </td><td>
@@ -585,10 +517,6 @@ SG-AWS-Organization
  SG-AWS-Datacenters
 
 </td></tr><tr><td>
-
-17
-
-</td><td>
 
 SG-AWS-ELB-V2
 
@@ -624,10 +552,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-18
-
-</td><td>
-
 SG-AWS-RDS
 
 </td><td>
@@ -657,10 +581,6 @@ SG-AWS-Organization
  SG-AWS-Datacenters
 
 </td></tr><tr><td>
-
-19
-
-</td><td>
 
 SG-AWS-API-Gateway
 
@@ -692,10 +612,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-20
-
-</td><td>
-
 SG-AWS-Lambda
 
 </td><td>
@@ -720,10 +636,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-21
-
-</td><td>
-
 SG-AWS-S3
 
 </td><td>
@@ -747,10 +659,6 @@ SG-AWS-Organization
  SG-AWS-Datacenters
 
 </td></tr><tr><td>
-
-22
-
-</td><td>
 
 SG-AWS-DynamoDb
 
@@ -781,10 +689,6 @@ SG-AWS-Organization
  SG-AWS-Datacenters
 
 </td></tr><tr><td>
-
-23
-
-</td><td>
 
 SG-AWS-Software-Inventory
 
@@ -840,10 +744,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-24
-
-</td><td>
-
 SG-AWS-Software-Remove
 
 </td><td>
@@ -887,10 +787,6 @@ SG-AWS-Organization
  SG-AWS-Software-Inventory
 
 </td></tr><tr><td>
-
-25
-
-</td><td>
 
 SG-AWS-SSM-SendCommand
 
@@ -936,10 +832,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-26
-
-</td><td>
-
 SG-AWS-Tags
 
 </td><td>
@@ -977,10 +869,6 @@ SG-AWS-Organization
  SG-AWS-Lambda
 
 </td></tr><tr><td>
-
-27
-
-</td><td>
 
 SG-AWS-VM-Hw-Consolidation
 
@@ -1025,10 +913,6 @@ SG-AWS-Organization
  SG-AWS-Hardware-Type
 
 </td></tr><tr><td>
-
-28
-
-</td><td>
 
 SG-AWS-EKS-Cluster
 
@@ -1079,10 +963,6 @@ SG-AWS-Organization
  SG-AWS-VM-Hw-Consolidation
 
 </td></tr><tr><td>
-
-29
-
-</td><td>
 
 SG-AWS-EKS-Cluster-2
 
@@ -1135,10 +1015,6 @@ SG-AWS-Organization
  SG-AWS-EKS-Cluster
 
 </td></tr><tr><td>
-
-30
-
-</td><td>
 
 SG-AWS-EKS-FULL
 
@@ -1210,10 +1086,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-31
-
-</td><td>
-
 SG-AWS-Generic-Resources
 
 </td><td>
@@ -1235,10 +1107,6 @@ Optional
 SG-AWS-Organization
 
 </td></tr><tr><td>
-
-32
-
-</td><td>
 
 SG-AWS-Redshift-Cluster
 
@@ -1264,10 +1132,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-33
-
-</td><td>
-
 SG-AWS-Get-Inventory
 
 </td><td>
@@ -1292,10 +1156,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-34
-
-</td><td>
-
 SG-AWS-GenericTags
 
 </td><td>
@@ -1319,54 +1179,6 @@ SG-AWS-Organization
  SG-AWS-Generic-Resources
 
 </td></tr><tr><td>
-
-35
-
-</td><td>
-
-SG-AWS-SendCommand
-
-</td><td>
-
-SG-AWS-SendCommand \[sn\_aws\_integ\_sg\_aws\_ssm\_sendcommand\]
-
-</td><td>
-
-None**Note:** The SG-AWS-SendCommand data source doesn't have target CMDB CI classes. This data source populates the data into the sn\_aws\_integ\_sg\_aws\_ssm\_sendcommand staging table, but the import records aren't transformed, and the import sets remain in pending state.
-
-</td><td>
-
-Optional
-
-</td><td>
-
-SG-AWS-Organization
-
- SG-AWS-Service-Account
-
- SG-AWS-Datacenters
-
- SG-AWS-VPC
-
- SG-AWS-Subnets
-
- SG-AWS-Network-Interface
-
- SG-AWS-Security-Group
-
- SG-AWS-Storage-Volume
-
- SG-AWS-Image-Private
-
- SG-AWS-Image-Id
-
- SG-AWS-EC2
-
-</td></tr><tr><td>
-
-36
-
-</td><td>
 
 SG-AWS-SSM-GetS3Object
 
@@ -1414,10 +1226,6 @@ SG-AWS-Organization
 
 </td></tr><tr><td>
 
-37
-
-</td><td>
-
 SG-AWS-Autoscaling-Group​
 
 </td><td>
@@ -1440,44 +1248,77 @@ SG-AWS-Organization
 
  SG-AWS-Datacenters
 
+</td></tr><tr><td>
+
+SG-AWS-FSX
+
+</td><td>
+
+SG-AWS-FSX \[sn\_aws\_integ\_sg\_aws\_fsx\]
+
+</td><td>
+
+[AWS FSx Backup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/service-graph-connectors/cmdb-aws-classes.md)[AWS FSx File System](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/service-graph-connectors/cmdb-aws-classes.md)
+
+</td><td>
+
+Optional
+
+</td><td>
+
+SG-AWS-Organization
+
+ SG-AWS-Service-Account
+
+ SG-AWS-Datacenters
+
+ SG-AWS-Generic-Resources
+
 </td></tr></tbody>
-</table>For more information on where data is saved when pulling data from AWS, see [CMDB classes targeted in Service Graph Connector for AWS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/service-graph-connectors/cmdb-aws-classes.md) and [Supported AWS resource types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/service-graph-connectors/cmdb-sgc-aws-resource-types.md).
+</table>-   The basic information about an AWS resource is stored in the SG-AWS Extension Attributes \[sn\_aws\_extension\_attributes\] table.
+-   The AWS configuration data for each connection is stored in the SG AWS Application Properties \[sn\_aws\_integ\_sg\_aws\_application\_properties\] table.
+-   All labels associated with an AWS resource are added to the Key Value \[cmdb\_key\_value\] table.
+
+    **Note:** You can use the [CMDB Data Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-data-management.md) to delete tag data from retired CIs in the Key Value \[cmdb\_key\_value\] table based on conditions like retention time and discovery source. A scheduled job runs the policy, which can be configured to execute during off-peak hours.
+
+-   When you run the diagnostic test, the data is loaded in the following tables:
+    -   SG AWS Diagnostic Details \[sn\_aws\_integ\_sg\_aws\_diagnostic\_details\]
+    -   SG-AWS Diagnostic Summary \[sn\_aws\_integ\_sg\_aws\_diagnostic\_summary\]
+    -   SG AWS Diagnostic Summary Notes \[sn\_aws\_integ\_sg\_aws\_diagnostic\_summary\_notes\]
+
+For more information on where data is saved when pulling data from AWS, see [CMDB classes targeted in Service Graph Connector for AWS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/service-graph-connectors/cmdb-aws-classes.md) and [Supported AWS resource types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/service-graph-connectors/cmdb-sgc-aws-resource-types.md).
 
 You can use the IntegrationHub ETL app to view the data maps. See [IntegrationHub ETL](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/integration-hub-etl/integrationhub-etl.md) for more information.
 
 For more information about how CI information is pulled from AWS, see the [Service Graph Connector for AWS - Functional Spec and CI](https://community.servicenow.com/community?id=community_article&sys_id=64e2949f1b9ec910c465ece6b04bcbe7) article on the ServiceNow Community site.
 
-Additional information about AWS data sources:
+## Additional information about SG-AWS-Generic-Resources data source
 
 -   The SG-AWS-Generic-Resources data source imports data for generic resources that aren't tracked by other data sources. The connector uses the Service Graph Resource Inclusion Whitelist \[sn\_cmdb\_int\_util\_service\_graph\_resource\_inclusion\_whitelist\] table to differentiate between generic and other supported resource types.
 
     The connector first populates all supported resources in the Service Graph Resource Inclusion Whitelist \[sn\_cmdb\_int\_util\_service\_graph\_resource\_inclusion\_whitelist\] table. These resources, categorized under their respective supported resource types, have specific data sources designated for ingestion within the connector. When the SG-AWS-Generic-Resources data source is executed and retrieves unsupported resource types, they are added to the Service Graph Resource Inclusion Whitelist \[sn\_cmdb\_int\_util\_service\_graph\_resource\_inclusion\_whitelist\] table and categorized as generic.
 
--   In Service Graph Connector for AWS version 2.13.0 and later, parallel loading is enabled for SG-AWS-Generic-Resources data source if the AWS Config aggregator is used for discovery. Partitions are created for the SG-AWS-Generic-Resources data source based on the Resource Types in the Service Graph Resource Inclusion Whitelist \[sn\_cmdb\_int\_util\_service\_graph\_resource\_inclusion\_whitelist\] table. Additionally, delete jobs aren't created for a full data load.
-
-    If the AWS Config aggregator isn't used for discovery, API calls are made to multiple accounts and the **Partition info** field is populated with Account and Region details.
-
 -   To import global generic resources such as IAM user and IAM group, specify a standard AWS region that has `Config` enabled with **includeGlobalResourceTypes** set to `true` by updating the value of the **sn\_aws\_integ.global\_generic\_resource\_region** system property for the SG-AWS-Generic-Resources data source.
 
     If an aggregator is configured, and the **sn\_aws\_integ.global\_generic\_resource\_region** value is not specified, the aggregator region is assigned as the value of this system property for importing global generic resources.
 
--   If the AWS Systems Manager \(SSM\) service isn't enabled, the connector populates the server records in the Server \[cmdb\_ci\_server\] class. If the AWS SSM service is enabled, then based on the platform type obtained through the SSM service, the server records are populated in either the Linux Server \[cmdb\_ci\_linux\_server\] class or the Windows Server \[cmdb\_ci\_win\_server\] class. The Server \[cmdb\_ci\_server\] class is the parent class of the Linux Server \[cmdb\_ci\_linux\_server\] and the Windows Server \[cmdb\_ci\_win\_server\] classes.
--   All labels associated with an AWS resource are added to the Key Value \[cmdb\_key\_value\] table.
+-   In Service Graph Connector for AWS version 2.13.0 and later, parallel loading is enabled for SG-AWS-Generic-Resources data source if the AWS Config aggregator is used for discovery. Partitions are created for the SG-AWS-Generic-Resources data source based on the Resource Types in the Service Graph Resource Inclusion Whitelist \[sn\_cmdb\_int\_util\_service\_graph\_resource\_inclusion\_whitelist\] table. Additionally, delete jobs aren't created for a full data load.
 
-    **Note:** You can use the [CMDB Data Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/cmdb-data-management.md) to delete tag data from retired CIs in the Key Value \[cmdb\_key\_value\] table based on conditions like retention time and discovery source. A scheduled job runs the policy, which can be configured to execute during off-peak hours.
+    If the AWS Config aggregator isn't used for discovery, API calls are made to multiple accounts and the **Partition info** field is populated with Account and Region details.
 
--   The basic information about an AWS resource is stored in the SG-AWS Extension Attributes \[sn\_aws\_extension\_attributes\] table.
--   In Service Graph Connector for AWS version 2.10.0 and later, the SG-AWS-Get-Inventory data source runs before the SG-AWS-EC2 data source and creates a Server \[cmdb\_ci\_server\] CI with the host name mapped to the Name attribute, instead of being mapped to the VM name.
+
+## Additional information about other AWS data sources
+
+-   If the AWS Systems Manager \(SSM\) service isn't enabled, the connector populates the server records in the Server \[cmdb\_ci\_server\] class.
+
+    If the AWS SSM service is enabled, then based on the platform type obtained through the SSM service, the server records are populated in either the Linux Server \[cmdb\_ci\_linux\_server\] class or the Windows Server \[cmdb\_ci\_win\_server\] class.
+
+    The Server \[cmdb\_ci\_server\] class is the parent class of the Linux Server \[cmdb\_ci\_linux\_server\] and the Windows Server \[cmdb\_ci\_win\_server\] classes.
+
 -   The SG-AWS-GenericTags data source imports tag data only for generic resources that have an ARN key. You can use the SG-AWS Extension Attributes \[sn\_aws\_extension\_attributes\] table to verify which generic resources have an ARN key.
-
-    **Note:** The SG-AWS-GenericTags data source doesn't import tag data for Amazon CloudFront resources.
-
--   The AWS configuration data for each connection is stored in the SG AWS Application Properties \[sn\_aws\_integ\_sg\_aws\_application\_properties\] table.
--   When you run the diagnostic test, the data is loaded in the following tables:
-    -   SG AWS Diagnostic Details \[sn\_aws\_integ\_sg\_aws\_diagnostic\_details\]
-    -   SG-AWS Diagnostic Summary \[sn\_aws\_integ\_sg\_aws\_diagnostic\_summary\]
-    -   SG AWS Diagnostic Summary Notes \[sn\_aws\_integ\_sg\_aws\_diagnostic\_summary\_notes\]
+-   In Service Graph Connector for AWS version 2.10.0 and later, the SG-AWS-Get-Inventory data source runs before the SG-AWS-EC2 data source and creates a Server \[cmdb\_ci\_server\] CI with the host name mapped to the Name attribute, instead of being mapped to the VM name.
 -   In Service Graph Connector for AWS version 2.13.0 and later, the SG-AWS-Image-Id data source doesn't access cross-account records during lookup.
+-   In Service Graph Connector for AWS version 2.15.0 and later, the SG-AWS-Get-Inventory data source creates Server records only for AWS EC2 instances, not for managed instances.
 
 ## Related content
 

@@ -36,7 +36,7 @@ KPI Details page enables you to delve into the information inside your Performan
 </table>## Troubleshoot and get help
 
 -   [Ask questions and explore other resources for indicators, KPI Details and Platform Analytics in general in the ServiceNow Community](https://www.servicenow.com/community/)
--   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597477)
+-   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=known_error_portal)
 -   [Contact Customer Service and Support](https://support.servicenow.com/now)
 
 **Related topics**  

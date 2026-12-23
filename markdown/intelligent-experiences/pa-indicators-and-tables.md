@@ -1,18 +1,18 @@
 ---
 title: Performance Analytics indicators and the database tables
-description: Learn about the out-of-the-box Performance Analytics \(PA\) indicators and the database tables that Control Tower uses to calculate value.
+description: Learn about the out-of-the-box Performance Analytics \(PA\) indicators and the database tables that Super Intelligence Control Tower uses to calculate value.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/pa-indicators-and-tables.html
 release: zurich
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Reference, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
 ---
 
 # Performance Analytics indicators and the database tables
 
-Learn about the out-of-the-box Performance Analytics \(PA\) indicators and the database tables that Control Tower uses to calculate value.
+Learn about the out-of-the-box Performance Analytics \(PA\) indicators and the database tables that Super Intelligence Control Tower uses to calculate value.
 
 ## Out-of-the-box PA indicators
 

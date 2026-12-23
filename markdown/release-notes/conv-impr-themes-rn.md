@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-11-17"
 reading_time_minutes: 1
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # Conversation Improvement Themes release notes

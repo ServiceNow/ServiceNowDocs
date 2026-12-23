@@ -1,5 +1,5 @@
 ---
-title: View command validation task results in pattern-based discovery
+title: View command validation task results
 description: View the results of command validation tasks to verify you have the correct credentials and permissions to run pattern-based discovery successfully.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/discovery/view-command-validation-task-results.html
@@ -7,12 +7,12 @@ release: zurich
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 1
+last_updated: "2026-09-10"
+reading_time_minutes: 2
 breadcrumb: [Discovery commands for probes and patterns, Configuring Discovery, Discovery, ITOM Visibility, IT Operations Management]
 ---
 
-# View command validation task results in pattern-based discovery
+# View command validation task results
 
 View the results of command validation tasks to verify you have the correct credentials and permissions to run pattern-based discovery successfully.
 
@@ -45,6 +45,8 @@ Starting with Pattern Designer Enhancements version 3.9.0, the new pde\_viewer r
 6.  If any of the commands failed, select the link in the **Command Type** column.
 
 7.  Review the failure description in the **Results Details** column.
+
+    For information about the rest of the fields, see [Command Validation Task Results form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/command-validation-task-results-form.md).
 
 
 ## What to do next

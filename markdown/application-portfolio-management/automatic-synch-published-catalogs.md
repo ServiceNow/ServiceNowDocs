@@ -35,8 +35,6 @@ Republishing is required in the following scenarios:
 
 When republishing is required, the Publishing Center prompts you to republish the catalog so that the changes are applied consistently across all published articles. For instructions on republishing, see [Republish a TRM catalog after updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/republish-trm-cat.md).
 
-**Parent Topic:**[Working with the publishing center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/working-with-publishing-center.md)
-
 **Related topics**  
 
 

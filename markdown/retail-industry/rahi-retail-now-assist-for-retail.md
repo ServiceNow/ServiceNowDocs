@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2025-10-09"
 reading_time_minutes: 3
 breadcrumb: [Retail]
+category: translation-type:source
 ---
 
 # ServiceNow Otto for Retail Service Management \(RSM\)

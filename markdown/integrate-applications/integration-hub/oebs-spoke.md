@@ -28,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Oracle EBS spoke v1.15.0 is the latest version.
+Oracle EBS spoke v1.15.2 is the latest version.
 
 ## Supported versions
 

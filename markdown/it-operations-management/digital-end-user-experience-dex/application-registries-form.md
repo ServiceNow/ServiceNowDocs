@@ -96,7 +96,7 @@ Accessible from
 
 </td><td>
 
-IP addresses or domains that are authorized to access your OAuth client.When you register your OAuth client with a service provider, you may be required to provide a list of IP addresses or domains that are allowed to make requests to the service provider's API on behalf of your client.
+IP addresses or domains that are authorized to access your OAuth client.When you register your OAuth client, you may be required to provide a list of IP addresses or domains allowed to make requests to the service provider's API.
 
 </td></tr><tr><td>
 

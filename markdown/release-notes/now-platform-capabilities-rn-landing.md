@@ -7,7 +7,7 @@ release: zurich
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # ServiceNow AI Platform capabilities release notes
@@ -43,5 +43,5 @@ The ServiceNow® Password Reset application enables you to set up your end users
 -   **[Knowledge Center release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/knowledge-center-rn.md)**  
 The ServiceNow® Knowledge Center helps you manage your knowledge articles from a single interface. It consists of dashboards that provide metrics of articles and facilitate swift actions. Knowledge Center is introduced in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

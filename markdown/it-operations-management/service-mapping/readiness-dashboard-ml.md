@@ -1,20 +1,20 @@
 ---
 title: Application service readiness dashboard in configurable workspace
-description: Review the information on the dashboard to confirm that you’re ready to discover and map application services based on machine learning \(ML\). Service Mapping uses data processed by Predictive Intelligence to generate suggestions for traffic-based connections.
+description: Review the information on the dashboard to confirm that you’re ready to discover and map service instances based on machine learning \(ML\). Service Mapping uses data processed by Predictive Intelligence to generate suggestions for traffic-based connections.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/readiness-dashboard-ml.html
 release: zurich
 product: Service Mapping
 classification: service-mapping
 topic_type: reference
-last_updated: "2025-07-31"
-reading_time_minutes: 4
+last_updated: "2026-10-23"
+reading_time_minutes: 5
 breadcrumb: [Service Mapping reference, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
 # Application service readiness dashboard in configurable workspace
 
-Review the information on the dashboard to confirm that you’re ready to discover and map application services based on machine learning \(ML\). Service Mapping uses data processed by Predictive Intelligence to generate suggestions for traffic-based connections.
+Review the information on the dashboard to confirm that you’re ready to discover and map service instances based on machine learning \(ML\). Service Mapping uses data processed by Predictive Intelligence to generate suggestions for traffic-based connections.
 
 The Application service readiness dashboard is part of Service Mapping Plus, available on the ServiceNow Store.
 
@@ -32,7 +32,7 @@ service\_mapping\_admin
 
 ## Access the Application service readiness dashboard
 
-To open the dashboard, navigate to **Workspaces** &gt; **Service Mapping**. Then select the Application service readiness icon\[Omitted image "readiness-dashboard-navigation.png"\] Alt text: application service readiness icon. \[Omitted image "readiness-dashboard.png"\] Alt text: Assessment dashboard
+To open the dashboard, navigate to **Workspaces** &gt; **Service Mapping**. Then select the Application service readiness icon\[Omitted image "readiness-dashboard-navigation.png"\] Alt text: service instance readiness icon. \[Omitted image "readiness-dashboard.png"\] Alt text: Assessment dashboard
 
 ## Reports
 
@@ -56,7 +56,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-Mapping status of application service
+Mapping status of service instance
 
 </td><td>
 
@@ -68,11 +68,11 @@ ML-Related Service Status \[ml\_related\_service\_status\]
 
 </td><td>
 
-A bar report that provides the summary of ML-related issues in mapped application services. For detailed information, see [Mapping status of application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/readiness-dashboard-ml.md).
+A bar report that provides the summary of ML-related issues in mapped service instances. For detailed information, see [Mapping status of service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/readiness-dashboard-ml.md).
 
 </td></tr><tr><td>
 
-Application fingerprints training status
+Application fingerprint training status
 
 </td><td>
 
@@ -103,9 +103,9 @@ Connection Suggestions \[sa\_ml\_connection\_suggestion\]
 A donut report that reflects the ratio of classified connections to valid connections in the Connections Suggestions table. This table is only populated during top-down discovery.
 
 </td></tr></tbody>
-</table>## Mapping status of application services
+</table>## Mapping status of service instances
 
-Review the summary of ML-related issues in mapped application services.
+Review the summary of ML-related issues in mapped service instances.
 
 |Category|Description|
 |--------|-----------|
@@ -191,7 +191,17 @@ Enable connection suggestion scheduled job
 Ensure that the **Status** of the **Service Mapping - Traffic Process to Process** scheduled job is **Active**. This schedule job triggers generation of connection suggestions.
 
 </td></tr></tbody>
-</table>## Service issues
+</table>## System properties for ML training
+
+The following table lists the system properties that control the machine learning \(ML\) training that Service Mapping relies on. For more properties, see [Predictive Intelligence properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/predictive-intelligence-properties.md).
+
+|Property|Description|Default value|
+|--------|-----------|-------------|
+|glide.platform\_ml.api.csv\_min\_line|The minimum number of records required for Classification solution training.|10000|
+|process.cluster.batch\_size.min\_process\_to\_train|The minimum number of processes to send to an ML training job.|1000|
+|process.cluster.batch\_size.max\_days\_between\_train|The maximum number of days between two process ML training jobs.|3|
+
+## Service issues
 
 Review the list of service instances most affected by ML-related issues. The list of most affected services is available if the connection suggestions feature is enabled in your deployment. The list shows service names and the number of ML-related issues for each of them. It also indicates if the traffic-based feature is enabled for the services.
 

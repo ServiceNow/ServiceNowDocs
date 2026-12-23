@@ -19,6 +19,8 @@ Activate the AI Data Explorer skills. If necessary, you can disable AI Data Expl
 Complete these steps to enable AI Data Explorer and verify that the semantic layer is configured correctly for your organization.
 -   **[Install AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/now-intelligence/install-aide.md)**  
 Verify that AI Data Explorer is installed, and install it if it is not.
+-   **[Agentic mode in AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/now-intelligence/agentic-mode-overview.md)**  
+Agentic mode improves how AI Data Explorer handles complex questions. It can analyze text fields, flag data quality issues, and explain its reasoning.
 -   **[Activate AI Data Explorer skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/now-intelligence/activate-aide-explorer.md)**  
 Enable AI Data Explorer skills under AI skills for Data and Analytics to give users AI-assisted, shared spaces to explore data.
 -   **[Configure record level analysis in AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/now-intelligence/record-level-analysis.md)**  

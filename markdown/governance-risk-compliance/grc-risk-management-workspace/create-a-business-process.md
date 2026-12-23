@@ -98,6 +98,14 @@ Ownership
 
 </td></tr><tr><td>
 
+Managed by
+
+</td><td>
+
+The user who manages the business process.
+
+</td></tr><tr><td>
+
 Managed by group
 
 </td><td>
@@ -118,7 +126,7 @@ Owned by
 
 </td><td>
 
-User responsible for the business process. This user is a member of the Managed by group.
+The user who owns the business process.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 

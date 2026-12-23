@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/security-management/sla-targets-vr-aiagent.html
 release: zurich
 topic_type: task
-last_updated: "2026-07-24"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
 ---
@@ -15,6 +15,8 @@ breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
 Chat with an AI agent to help you gain insights into your monthly remediation compliance metrics for vulnerable items.
 
 ## Before you begin
+
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 The ServiceNow Otto® panel must be activated. For more information, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/activate-now-assist-panel.md).
 

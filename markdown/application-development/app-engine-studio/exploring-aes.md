@@ -100,7 +100,7 @@ App Engine Studio provides the following benefits.
 
 |Benefit|Feature|Role|
 |-------|-------|----|
-|Submit ideas for an app, which admins then approve.|[Submit your idea for app development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/application-intake/submit-intake-request.md)|Citizen developer|
+|Submit ideas for an app, which admins then approve.|[Submit an app development idea](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/application-intake/submit-intake-request.md)|Citizen developer|
 |Use templates for standard application types, such as procurement portal or time off request, as a starting point to create and customize new apps quickly.|[Create your app using an application template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/app-engine-studio/use-app-template.md)|Citizen developer|
 |Access multiple development tools in one interface, such as Table Builder and Workspace Builder.|[Integrated development tools for AES](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/app-engine-studio/aes-integration-with-development-tools.md)|Citizen developer|
 |Scale development while maintaining process to review and test applications before deployment.|[Managing app development using the App Engine Management Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/app-engine-management-center/managing-app-development-using-aemc.md)|Administrator|

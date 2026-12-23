@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 28
 keywords: [Using, Now Assist, Virtual Agent, AI Search, Multi-turn catalog ordering, genius results, generative AI]
 breadcrumb: [Using ServiceNow Otto for Virtual Agent, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Enhanced chat
@@ -97,7 +98,7 @@ All chats appear.
 
 **Note:** If **sn\_nowassist\_va.nass\_notification\_enabled** is set to `false`, the Updates section doesn't appear.
 
--   Closed: Closed chats can be configured to display. A chat closes when the designated time passes \(two hours of inactivity\) or you receive the following response in the chat: `It looks like you're finished with this chat, so I'll go ahead and close it.` Turn on closed chats by selecting the **Show closed chats** check box within **Conversational Interfaces** &gt; **Assistants** &gt; **\[Selected Assistant Name\]** &gt; **Chat experience** &gt; **Closed chats**. After you turn on closed chats, they appear for as long as they’re available in the Conversations \[sys\_cs\_conversation.list\] table. Closed chats appear in a read-only mode and can’t become active again. If more than four closed chats are available, a **Show more** link appears to view more closed chats. Selecting **Show more** displays an additional 10 closed chats. After a conversation has closed, you can’t reopen it.Hovering over a closed chat displays the delete icon \(\[Omitted image "delete-agent.png"\] Alt text: Delete icon\). Confirm the chat deletion on the Delete this chat? dialog box to permanently delete the chat from the interface.
+-   Closed: Closed chats can be configured to display. A chat closes when the designated time passes \(two hours of inactivity\) or you receive the following response in the chat: `It looks like you're finished with this chat, so I'll go ahead and close it.` Turn on closed chats by selecting the **Show closed chats** check box within **Conversational Interfaces** &gt; **Assistants** &gt; **\[Selected Assistant Name\]** &gt; **Chat experience** &gt; **Closed chats**. After you turn on closed chats, they appear for as long as they’re available in the Conversations \[sys\_cs\_conversation.list\] table. Closed chats appear in a read-only mode and can’t become active again. If more than four closed chats are available, a **Show more** link appears to view more closed chats. Selecting **Show more** displays an additional 10 closed chats. After a conversation has closed, you can’t reopen it.Hovering over a closed chat displays the delete icon \[Omitted image "delete-agent.png"\] Alt text:. Confirm the chat deletion on the Delete this chat? dialog box to permanently delete the chat from the interface.
 
 </td></tr><tr><td>
 

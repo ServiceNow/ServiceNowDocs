@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-08-03"
 reading_time_minutes: 15
-breadcrumb: [Security Operations release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Security Operations release notes, Product release notes]
 ---
 
 # Vulnerability Response release notes
@@ -197,12 +197,12 @@ The ServiceNow® Vulnerability Response application brings security and IT toget
     -   The scheduled job to create reconcile unmatched discovered items feature is deprecated. You can "Reapply Look up Rules" for selected or filtered items in the discovered items table view.
 -   **[Tenable.cs integrations with the Vulnerability Response and Container Vulnerability Response application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/tenable-cs-integrations-list.md)**
 
-    The Vulnerability Response Integration with Tenable application now supports data ingestion from Tenable.cs, enabling you to bring in cloud and container vulnerabilities directly into ServiceNow. This integration enhances your ability to prioritize and remediate vulnerabilities identified in Tenable cloud resources and container images. Key capabilities are:
+    The Vulnerability Response Integration with Tenable application now supports data ingestion from Tenable Cloud Security, enabling you to bring in cloud and container vulnerabilities directly into ServiceNow. This integration enhances your ability to prioritize and remediate vulnerabilities identified in Tenable cloud resources and container images. Key capabilities are:
 
-    -   Importing vulnerabilities discovered by Tenable.cs in cloud hosts and container images into ServiceNow automatically.
+    -   Importing vulnerabilities discovered by Tenable Cloud Security in cloud hosts and container images into ServiceNow automatically.
     -   Enabling remediation workflows to triage, assign, and resolve the most critical vulnerabilities across cloud-native and containerized environments.
     -   Using the Setup Assistant to easily configure credentials and integration parameters—get started with minimal manual setup.
-    -   Scheduling jobs to run periodically to import findings from Tenable.cs, create vulnerable items \(for cloud hosts\), create container vulnerable items and associate them with the relevant cloud resources and container image records.
+    -   Scheduling jobs to run periodically to import findings from Tenable Cloud Security, create vulnerable items \(for cloud hosts\), create container vulnerable items and associate them with the relevant cloud resources and container image records.
 -   **[Assess vulnerability exposure by publisher](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/vr-ws-exposure-publisher.md)**
 
     Starting with v5.0 of Vulnerability Exposure Assessment, a publisher-based assessment is introduced that enables you to assess the vulnerability impact by vendor. For example, Microsoft, and Red Hat. By focusing on recently disclosed vulnerabilities from critical vendors, you can prioritize remediation and proactively address threats, improving your overall security posture.
@@ -211,7 +211,7 @@ The ServiceNow® Vulnerability Response application brings security and IT toget
 
     Starting with v25.0.3 of Vulnerability Response, the system property **sn\_sec\_cmn.risk\_score\_changes\_add\_worknotes** is inactive by default. If you enable it, only then you can see all the changes related to the risk score of a vulnerable item in the Work notes section. Additionally, the work notes are updated only if there’s a change in the risk score.
 
--   **[Quick Start Tests for Vulnerability Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/available-quick-start-tests.md)**
+-   **Quick Start Tests for Vulnerability Response**
 
     After upgrades and deployments of new applications or integrations, run quick start tests to verify that Vulnerability Response works as expected. If you customized Vulnerability Response, copy the quick start tests and configure them for your customizations.
 
@@ -222,7 +222,7 @@ The ServiceNow® Vulnerability Response application brings security and IT toget
     -   Exception rules don’t create remediation tasks. VITs are deferred directly and aren’t associated with a remediation task.
 -   **[Tenable's endpoint scanning integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/tenable-io-integrations-list.md)**
 
-    Support for Tenable's endpoint scanning integration to retrieve scan metadata. The integration fetches scan details using the last\_schedule\_id from existing asset data in Tenable.io.
+    Support for Tenable's endpoint scanning integration to retrieve scan metadata. The integration fetches scan details using the last\_schedule\_id from existing asset data in Tenable Vulnerability Management.
 
 -   **Reopened Count field on vulnerable items**
 

@@ -40,8 +40,6 @@ The scheduled job **Populate TRM technical debts in the EA Workspace** populates
 
 **Note:** On later job runs, if the discovered technology's underlying TRM product or lifecycle changes, these fields update to reflect the new match. If a previously matched TRM product is removed, both fields clear. If only the lifecycle match is lost while the TRM product match remains, only **Governing TRM Product Lifecycle** clears.
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

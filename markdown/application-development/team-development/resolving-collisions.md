@@ -9,7 +9,7 @@ classification: team-development
 topic_type: concept
 last_updated: "2025-08-21"
 reading_time_minutes: 1
-breadcrumb: [Team Development, Planning your application, Building applications]
+breadcrumb: [Team Development, Application planning, Building applications]
 ---
 
 # Resolving collisions

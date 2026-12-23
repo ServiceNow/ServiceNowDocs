@@ -175,7 +175,7 @@ Upper Bound Range
 
     5.  Examine the preview results and if the results are as expected, click **Finish**.
 
-        Otherwise, go back to the previous **Apply Bounds Settings** tab, adjust settings, and then preview again. The preview results are a stripped-down version of anomaly model testing. For more details about the results, and changing chart settings, see [Anomaly model testing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/metric-intelligence/anomaly-model-test-concepts.md).
+        Otherwise, go back to the previous **Apply Bounds Settings** tab, adjust settings, and then preview again. The preview results are a stripped-down version of anomaly model testing.
 
     **Note:** You might encounter a situation where not all CIs have the new bound setting configuration after you run the Metric Learner job. To speed up the process, run Metric Learner job manually right after the change.
 

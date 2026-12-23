@@ -21,7 +21,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
 
 2.  Select the **Requests** sub-tab.
 
@@ -43,15 +43,15 @@ Role required: sn\_ai\_governance.ai\_steward
 
 7.  Approve or reject the change request.
 
-<table><thead><tr><th align="left" id="d177887e158">
+<table><thead><tr><th align="left" id="d185479e158">
 
 Option
 
-</th><th align="left" id="d177887e161">
+</th><th align="left" id="d185479e161">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d177887e167">
+</th></tr></thead><tbody><tr><td id="d185479e167">
 
 **Approve the request**
 
@@ -62,7 +62,7 @@ Description
 3.  Confirm the approval. Control Tower applies the change to the asset and updates the asset record with the new values.
 
 
-</td></tr><tr><td id="d177887e194">
+</td></tr><tr><td id="d185479e194">
 
 **Reject the request**
 

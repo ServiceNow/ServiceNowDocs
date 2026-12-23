@@ -7,7 +7,7 @@ release: zurich
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 4
 breadcrumb: [Manage IP addresses, Inventory number allocation, Defining inventory records, Use, Telecommunications Network Inventory]
 ---

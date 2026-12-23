@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Embed the playbook in Service Portal, Playbooks in Service Portal, Designing playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Embed the playbook in Service Portal, Playbooks in Service Portal, Customize Playbook Experience, Use, Workflow Studio, Build workflows]
 ---
 
 # Portal Playbook Widget

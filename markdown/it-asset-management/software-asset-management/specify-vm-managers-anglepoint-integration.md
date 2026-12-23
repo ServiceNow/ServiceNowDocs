@@ -1,24 +1,31 @@
 ---
-title: Specify the virtual machine managers \(VMMs\) for which you are tracking IBM licenses
-description: Specify the virtual machine managers \(VMMs\), such as VMware vCenter Servers and IBM Hardware Management Consoles \(HMCs\), for which you want to track IBM licenses. You can track licenses for IBM software that is discovered within these specified VMMs only.
+title: Specify virtual machine managers for IBM licenses
+description: Specify the virtual machine managers \(VMMs\), such as VMware vCenter Servers and IBM Hardware Management Consoles \(HMCs\), for which you are tracking IBM licenses. You can track licenses for IBM software that is discovered within these specified VMMs only.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-asset-management/software-asset-management/specify-vm-managers-anglepoint-integration.html
 release: zurich
 product: Software Asset Management
 classification: software-asset-management
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-11-25"
 reading_time_minutes: 1
+keywords: [specify virtual machine managers, track IBM licenses, IBM license tracking, vCenter Server IBM licenses, Hardware Management Console IBM licenses, IBM Licensing VM Manager, vCPU sampling, IBM license compliance]
 breadcrumb: [CVA integrations, Software Asset Management publisher pack for IBM, Supported software publisher licenses, Software Asset Management, IT Asset Management]
 ---
 
-# Specify the virtual machine managers \(VMMs\) for which you are tracking IBM licenses
+# Specify virtual machine managers for IBM licenses
 
-Specify the virtual machine managers \(VMMs\), such as VMware vCenter Servers and IBM Hardware Management Consoles \(HMCs\), for which you want to track IBM licenses. You can track licenses for IBM software that is discovered within these specified VMMs only.
+Specify the virtual machine managers \(VMMs\), such as VMware vCenter Servers and IBM Hardware Management Consoles \(HMCs\), for which you are tracking IBM licenses. You can track licenses for IBM software that is discovered within these specified VMMs only.
 
 ## Before you begin
 
+The Use ServiceNow Software Asset Management and Discovery for IBM license compliance \(**com.snc.samp.ibm.use\_samp\_ibm\_licensing**\) property must be set to **true**. Otherwise, vCPU sampling doesn't run for the VMMs that you specify.
+
 Role required: sam\_admin or sam\_user
+
+## About this task
+
+**Note:** Nutanix and public cloud environments do not require this step.
 
 ## Procedure
 
@@ -48,7 +55,7 @@ VM Manager
 
 </td><td>
 
-VMM for which you want to track IBM licenses.
+VMM for which you are tracking IBM licenses.
 
 </td></tr><tr><td>
 
@@ -56,15 +63,19 @@ Type
 
 </td><td>
 
-Type of VMM. Select one of the following options:-   **vCenter**
--   **ESX Server**
--   **HMC**
--   **All AIX Servers**
+Type of VMM. Select one of the following options:-   vCenter
+-   ESX Server
+-   HMC
+-   All AIX Servers
 
 
 </td></tr></tbody>
 </table>6.  Select **Submit**.
 
+
+## What to do next
+
+vCPU sampling for the VMM starts with the next run of the **SAM - Populate vCores** scheduled job, which runs every 30 minutes. For more information, see [vCPU sampling for IBM sub-capacity licensing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/ibm-vcpu-sampling.md).
 
 **Parent Topic:**[Client Value Acceleration \(CVA\) integrations for IBM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/ibm-asp-integration.md)
 

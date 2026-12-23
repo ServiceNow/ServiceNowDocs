@@ -7,7 +7,7 @@ release: zurich
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Container image scanning for software decomposition, Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
 ---
@@ -26,15 +26,17 @@ Software package information is linked to both images and containers when the **
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** field, search for `sn_itom_pattern.image_scan_process_container`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **sn\_itom\_pattern.image\_scan\_process\_container** property.
+3.  In the **Name** field, search for `sn_itom_pattern.image_scan_process_container`.
 
-4.  In the **Value** field, enter `false`.
+4.  Select the **sn\_itom\_pattern.image\_scan\_process\_container** property.
 
-5.  Select **Update**.
+5.  In the **Value** field, enter `false`.
+
+6.  Select **Update**.
 
 
 **Parent Topic:**[Container image scanning for software decomposition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/container-image-concept.md)

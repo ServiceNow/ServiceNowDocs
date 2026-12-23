@@ -9,7 +9,7 @@ classification: team-development
 topic_type: concept
 last_updated: "2025-10-02"
 reading_time_minutes: 1
-breadcrumb: [Team Development, Planning your application, Building applications]
+breadcrumb: [Team Development, Application planning, Building applications]
 ---
 
 # Working with version records
@@ -29,5 +29,5 @@ Undo changes to a customized record by reverting to an older version.
 -   **[Suppress versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/team-development/t_SuppressVersions.md)**  
 Administrators can configure a table so that it doesn’t track customizations in the Versions `[sys_update_version]` table.
 
-**Parent Topic:**[Planning your application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/planning-applications.md)
+**Parent Topic:**[Application planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/planning-applications.md)
 

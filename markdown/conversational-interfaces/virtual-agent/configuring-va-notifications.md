@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 6
 keywords: [Configuring, Virtual Agent, notifications, SMS, Twilio, Messenger, MSTeams, Microsoft Teams]
 breadcrumb: [Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configuring Virtual Agent notifications

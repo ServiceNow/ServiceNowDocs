@@ -26,15 +26,15 @@ Role required: approver\_user
 
 1.  Navigate to a reservation approval task.
 
-<table id="choicetable_dpt_bjp_zlb"><thead><tr><th align="left" id="d706690e71">
+<table id="choicetable_dpt_bjp_zlb"><thead><tr><th align="left" id="d713579e71">
 
 Application
 
-</th><th align="left" id="d706690e74">
+</th><th align="left" id="d713579e74">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d706690e80">
+</th></tr></thead><tbody><tr><td id="d713579e80">
 
 **Now Mobile**
 

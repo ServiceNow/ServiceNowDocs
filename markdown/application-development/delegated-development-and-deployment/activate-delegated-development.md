@@ -9,7 +9,7 @@ classification: delegated-development-and-deployment
 topic_type: task
 last_updated: "2025-08-20"
 reading_time_minutes: 1
-breadcrumb: [Configure, Delegated Development, Planning your application, Building applications]
+breadcrumb: [Configure, Delegated Development, Application planning, Building applications]
 ---
 
 # Activate Delegated Development

@@ -19,7 +19,7 @@ Once cryptographic modules are created, a security admin can define the encrypte
 **Note:** Encrypted fields aren’t audited by design. This behavior isn’t configurable.
 
 1.  Specify the key source: ServiceNow generated keys or your customer-supplied keys \(bring your own key\) in **System Security** &gt; **Field Encryption Settings**.
-2.  After specifying the key source, create a cryptographic module or use an existing cryptographic module. Start with [Create a cryptographic module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/create-cryptographic-module.md) for instructions.
+2.  After specifying the key source, create a cryptographic module or use an existing cryptographic module. Start with  for instructions.
 
     **Note:** If you use customer-supplied keys, follow the directions in [Create cryptographic module for Field Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/create-PE-cryptographic-module.md) and [Configure properties for customer-supplied keys](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/customer-supplied-keys.md).
 

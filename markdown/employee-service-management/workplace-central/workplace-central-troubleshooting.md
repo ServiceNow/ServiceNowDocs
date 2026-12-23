@@ -68,3 +68,7 @@ After transferring Workplace Central data between ServiceNow ServiceNow instance
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+

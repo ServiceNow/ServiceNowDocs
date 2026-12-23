@@ -7,8 +7,8 @@ release: zurich
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: task
-last_updated: "2025-07-31"
-reading_time_minutes: 1
+last_updated: "2026-11-22"
+reading_time_minutes: 2
 breadcrumb: [ITOM Content Service, ITOM Visibility, IT Operations Management]
 ---
 
@@ -26,6 +26,10 @@ Ensure that the following application and plugin are installed:
 Ensure that ITOM Content Service is active. For more information, see [Share data on ITOM Content Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/itom-visibility/share-data-itom-content-service.md).
 
 Role required: discovery\_admin
+
+## About this task
+
+Classifiers delivered by ITOM Content Service are inactive by default. Activate a classifier only for products that you want to discover, because activating it can add or change CI records in the CMDB and application mappings in Service Mapping.
 
 ## Procedure
 

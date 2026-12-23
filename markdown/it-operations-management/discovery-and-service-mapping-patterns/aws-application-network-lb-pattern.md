@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-06-15"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Amazon AWS Application Load Balancer, Amazon AWS Network Load Balancer, AWS load balancer discovery, AWS discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -51,7 +51,7 @@ Discovery populates the data in the CMDB when running the Amazon AWS - Applicati
 |IP Address \[ip\_address\]|IP address of the DNS.|
 |Comments \[comments\]|Identifier for internal usage \(deletion strategy\).|
 
-## CI relationships
+## CI relationships and references
 
 The Amazon AWS - Application and Network LB \(LP\) pattern creates the following relationships and references to support AWS Application and Network LB discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -63,8 +63,8 @@ The Amazon AWS - Application and Network LB \(LP\) pattern creates the following
 |Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|Contains::Contained by|DNS Name \[cmdb\_ci\_dns\_name\]|
 |Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|Contains::Contained by|Compute Security Group \[cmdb\_ci\_compute\_security\_group\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|
 
 ## AWS Tag discovery

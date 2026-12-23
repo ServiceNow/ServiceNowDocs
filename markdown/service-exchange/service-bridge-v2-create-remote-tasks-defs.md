@@ -411,3 +411,5 @@ You can create multiple configuration revisions of this published remote task de
 
 [Remote tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/service-exchange/service-bridge-v2-remote-task-overview.md)
 
+[Journal field framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/service-exchange/service-bridge-v2-expolre-journal-field-framework.md)
+

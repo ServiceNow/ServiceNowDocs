@@ -8,8 +8,8 @@ product: Workflow Studio
 classification: workflow-studio
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 1
-breadcrumb: [Running playbooks, Use, Workflow Studio, Build workflows]
+reading_time_minutes: 2
+breadcrumb: [Run playbooks, Use, Workflow Studio, Build workflows]
 ---
 
 # About Playbook Experience
@@ -57,5 +57,5 @@ Playbooks contain helpful UI features.
     \[Omitted image "playbook-activity-cards.png"\] Alt text: Playbook activity cards
 
 
-**Parent Topic:**[Running playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
+**Parent Topic:**[Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
 

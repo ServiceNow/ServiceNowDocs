@@ -1,20 +1,20 @@
 ---
 title: Install LEAP
-description: You can install the LEAP application using ServiceNow Otto for IT Operations Management \(ITOM\) \(sn\_itom\_gen\_ai\) if you have the admin role. If the application does NOT include demo data or it does NOT install related applications and plugins, delete or revise the following sentence:The application installs related ServiceNow Store applications and plug-ins if they aren’t already installed.
+description: You can install the LEAP application from ServiceNow Store. If the application does NOT include demo data or it does NOT install related applications and plugins, delete or revise the following sentence:The application installs related ServiceNow Store applications and plug-ins if they aren’t already installed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/install-aiops-leap-application.html
 release: zurich
 product: AIOps LEAP \(Learning-Enhanced Automation Playbooks\)
 classification: aiops-leap-learning-enhanced-automation-playbooks
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Learning Enhanced Automation Platform \(LEAP\), ServiceNow Otto for ITOM, IT Operations Management]
 ---
 
 # Install LEAP
 
-You can install the LEAP application using ServiceNow Otto for IT Operations Management \(ITOM\) \(sn\_itom\_gen\_ai\) if you have the admin role. The application installs related ServiceNow® Store applications and plug-ins if they aren’t already installed.
+You can install the LEAP application from ServiceNow® Store. The application installs related ServiceNow® Store applications and plug-ins if they aren’t already installed.
 
 ## Before you begin
 
@@ -42,15 +42,15 @@ For more information, see [Components installed with LEAP](https://raw.githubuse
 
 1.  Go to the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
-2.  In the search bar, enter ServiceNow Otto for IT Operations Management \(ITOM\) and then select **Search**.
+2.  In the search bar, enter LEAP, and then select **Search**.
 
-3.  Select the ServiceNow Otto for IT Operations Management \(ITOM\) widget and then select **Get** to make this application available for installation on your instances.
+3.  Select the LEAP widget and then select **Get** to make this application available for installation on your instances.
 
-4.  Install the ServiceNow Otto for ITOM application.
+4.  Install the LEAP application.
 
     1.  Navigate to **All** &gt; **System Definition** &gt; **Plugins**.
 
-    2.  Search for ServiceNow Otto for IT Operations Management \(ITOM\).
+    2.  Search and select LEAP.
 
     3.  Select **Install**.
 

@@ -34,15 +34,15 @@ Role required: admin
 
 5.  Choose whether you want to stash or discard local changes.
 
-<table id="choicetable_evb_nr3_t5"><thead><tr><th align="left" id="d173910e150">
+<table id="choicetable_evb_nr3_t5"><thead><tr><th align="left" id="d175901e150">
 
 Option
 
-</th><th align="left" id="d173910e153">
+</th><th align="left" id="d175901e153">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d173910e159">
+</th></tr></thead><tbody><tr><td id="d175901e159">
 
 **Stash local changes**
 
@@ -50,7 +50,7 @@ Description
 
 Saves local changes before switching to an alternate branch. You can later merge or discard the saved changes.
 
-</td></tr><tr><td id="d173910e168">
+</td></tr><tr><td id="d175901e168">
 
 **Discard local changes**
 

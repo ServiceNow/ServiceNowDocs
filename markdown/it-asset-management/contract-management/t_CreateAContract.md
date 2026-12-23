@@ -58,6 +58,8 @@ Contract model
 
 Model the contract is assigned to. For example **Lease**, **Maintenance**, **Warranty**, **Service Contract** **Software License**, or **Subscription**.
 
+**Note:** For information on each contract model type, see [Contract model types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/contract-management/contract-model-types.md).
+
 </td></tr><tr><td>
 
 Vendor

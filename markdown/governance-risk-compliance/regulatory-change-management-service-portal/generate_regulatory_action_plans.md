@@ -19,7 +19,7 @@ Generate regulatory action plans by using the generate regulatory action plan ag
 
 ## Before you begin
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 Role required: sn\_grc\_comp\_genai.reg\_change\_ai\_agent\_user
 
@@ -53,15 +53,15 @@ When you modify an agentic workflow, AI agent, or tool, make sure that you updat
 
 4.  Review the proposed action plan and choose whether to accept or dismiss it.
 
-<table id="choicetable_action_plan_options"><thead><tr><th align="left" id="d93583e237">
+<table id="choicetable_action_plan_options"><thead><tr><th align="left" id="d95902e233">
 
 Option
 
-</th><th align="left" id="d93583e240">
+</th><th align="left" id="d95902e236">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d93583e246">
+</th></tr></thead><tbody><tr><td id="d95902e242">
 
 **Accept action plan**
 
@@ -79,7 +79,7 @@ After initiating the generate regulatory action plan agentic workflow, it create
 -   The "other" type is used to capture non-standard or cross-functional activities that don’t directly map to impacted areas such as citations, control objectives, controls, or policies. These tasks are typically broader in scope and can apply to the entire regulatory alert rather than specific impacted elements.
 
 
-</td></tr><tr><td id="d93583e296">
+</td></tr><tr><td id="d95902e292">
 
 **Dismiss action plan**
 

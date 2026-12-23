@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 1
 keywords: [Virtual Agent, Lite, Quick start, ITSM, IT Service Management, pre-built, conversations, slack, Microsoft, teams, msteams, workplace, facebook, messenger, service portal]
 breadcrumb: [Virtual Agent Lite, Explore, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Quick start for Virtual Agent Lite

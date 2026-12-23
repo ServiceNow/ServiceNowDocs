@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AWS, Discovery, ITOM, Pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -64,14 +64,17 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 |Type \[type\]|Type of resource. The value is set to **AWS::Redshift Serverless::Namespace**.|
 
-## CI relationships
+## CI relationships and references
 
-The Amazon AWS - Redshift Serverless Namespace - Extended Inventory \(LP\) pattern creates these relationships to support Amazon Redshift Serverless Namespace discovery.
+The Amazon AWS - Redshift Serverless Namespace - Extended Inventory \(LP\) pattern creates these relationships and references to support Amazon Redshift Serverless Namespace discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
-|AWS Redshift Serverless - Namespace \[cmdb\_aws\_redshift\_serverless\_namespace\]|References|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|AWS Redshift Serverless - Namespace \[cmdb\_aws\_redshift\_serverless\_namespace\]|Configuration Item \[configuration\_item\]|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
 
 ## AWS tag discovery
 

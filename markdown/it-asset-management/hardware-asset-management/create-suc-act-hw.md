@@ -32,6 +32,8 @@ Role required: ham\_admin, asset \(owner of the goal\)
 
     For a description of the field values, see [HAM Success Activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/hardware-asset-management/success-act-fields.md).
 
+    **Note:** **Success Goal** and **Short description** fields are required. **Assigned to** field is required when State is Work in Progress.
+
 4.  Select **Save**.
 
 

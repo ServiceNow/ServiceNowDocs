@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [LogRhythm, integration verification, incident updates]
 breadcrumb: [Create an alarm profile, LogRhythm Overview, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -32,15 +33,15 @@ The LogRhythm alarm ID is connected to the ServiceNow AI Platform security incid
 
 2.  To use the automated alarm update for SIR Incident creation, choose from the following options to configure your alarm retrieval.
 
-<table id="choicetable_lvr_kdr_f2b"><thead><tr><th align="left" id="d387922e99">
+<table id="choicetable_lvr_kdr_f2b"><thead><tr><th align="left" id="d396257e105">
 
 Option
 
-</th><th align="left" id="d387922e102">
+</th><th align="left" id="d396257e108">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d387922e108">
+</th></tr></thead><tbody><tr><td id="d396257e114">
 
 **Update LogRhythm alarms upon SIR Incident Creation**
 
@@ -48,7 +49,7 @@ Description
 
 Default is cleared. Select this option to automatically update the LogRhythm alarms when the SIR Incident is created.
 
-</td></tr><tr><td id="d387922e120">
+</td></tr><tr><td id="d396257e126">
 
 **Initial comments posted back to LogRhythm alarm**
 
@@ -63,15 +64,15 @@ Indicates the initial comments that are posted for the LogRhythm alarm.
 </td></tr></tbody>
 </table>3.  To use the automated alarm update for SIR Incident closure, choose from the following options to configure your alarm retrieval.
 
-<table id="choicetable_xkc_b44_3tb"><thead><tr><th align="left" id="d387922e153">
+<table id="choicetable_xkc_b44_3tb"><thead><tr><th align="left" id="d396257e159">
 
 Option
 
-</th><th align="left" id="d387922e156">
+</th><th align="left" id="d396257e162">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d387922e162">
+</th></tr></thead><tbody><tr><td id="d396257e168">
 
 **Close LogRhythm alarms upon SIR Incident Closure**
 
@@ -79,7 +80,7 @@ Description
 
 Default is cleared. Select this option to automatically close the LogRhythm alarms when the SIR Incident is closed.
 
-</td></tr><tr><td id="d387922e174">
+</td></tr><tr><td id="d396257e180">
 
 **Closure comments posted back to LogRhythm alarm**
 

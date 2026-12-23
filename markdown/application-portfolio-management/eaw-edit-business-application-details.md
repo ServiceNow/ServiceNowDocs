@@ -34,7 +34,7 @@ Role required: sn\_apm.apm\_analyst
     -   You can also generate insights into a business application using Now Assist, by selecting the **Generate Insights** button available in the **Insights** tab on the side panel. For more details, see [Generate insights into business applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/generate-insights-into-ba.md).
 4.  On the Business application form, fill in the fields.
 
-    For a description of the field values, see [Business application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-apprat-business-application-form.md).
+    For a description of the field values, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-apprat-business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-apprat-business-application-form.md).
 
 5.  Select **Update**.
 

@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-SAP ECC IDoc spoke v1.5.1 is the latest version.
+SAP ECC IDoc spoke v1.5.2 is the latest version.
 
 ## Supported versions
 
@@ -43,7 +43,7 @@ This spoke was built for these SAP ECC IDoc versions, but may be compatible with
     -   `sapidoc3.jar` and `sapjco3.jar`.
     -   `libsapjco3.so`: If your MID Server is installed on a Linux machine, obtain this file.
     -   `sapjco3.dll`: If your MID Server is installed on a Windows machine, obtain this file.
-    A JAR file, `sapConnector-1.0.1.jar` is available along with the spoke to provide a custom interface between SAP ECC IDoc account and ServiceNow instance. The JAR file is installed as part of the spoke in your ServiceNow instance.
+    A JAR file, `sapConnectorECCIDOC1.5.1.jar` is available along with the spoke to provide a custom interface between SAP ECC IDoc account and ServiceNow instance. The JAR file is installed as part of the spoke in your ServiceNow instance.
 
 -   Copy and record the client value of the target host where the SAP ECC IDoc server is installed.
 -   If you are using this spoke along with the SAP ECC RFC spoke, during spoke upgrades, ensure that you upgrade both the spokes.

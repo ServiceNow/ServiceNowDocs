@@ -22,5 +22,7 @@ The following figure shows an example of the rating transformation criteria.
 
 \[Omitted image "semi-quantitative-risk.png"\] Alt text: Numeric scores are transformed into a rating.
 
+Each rating can also be mapped to a risk appetite scale value. The qualitative appetite status for a risk uses this value, so the mapping determines the appetite status for scores in that rating. Map the ratings in the same order as their scores: a rating with a higher score can't have a lower appetite scale value than the rating below it.
+
 **Parent Topic:**[Types of risk rating methodologies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/governance-risk-compliance/grc-risk-management-workspace/qual-vs-quant.md)
 

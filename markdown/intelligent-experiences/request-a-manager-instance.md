@@ -28,7 +28,7 @@ This task can be performed if you're logged in from a sub-prod \(managed\) insta
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Multi-instance**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Multi-instance**.
 
 2.  Under Request a Manager instance, select **Select a Manager instance** drop-down and select the manager instance.
 

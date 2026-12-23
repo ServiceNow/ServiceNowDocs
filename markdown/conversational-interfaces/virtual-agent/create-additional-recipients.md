@@ -7,10 +7,11 @@ release: zurich
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-03"
 reading_time_minutes: 1
 keywords: [Create, recipients, Virtual Agent, notifications, chat, messaging, channels]
 breadcrumb: [Configuring Virtual Agent notifications, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create additional recipients for Virtual Agent notifications
@@ -31,11 +32,13 @@ Role required: admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **System Notification** &gt; **Provider** &gt; **Notifications** and select the notification that you want to create additional recipients for.
+1.  Navigate to **All** &gt; **System Notification** &gt; **Provider** &gt; **Notifications**.
 
-2.  In the Additional Recipients related list, select **New**.
+2.  Select the notification that you want to create additional recipients for.
 
-3.  On the form, fill in the fields.
+3.  In the **Additional Recipients** related list, select **New**.
+
+4.  In the form, fill in the fields.
 
 <table id="table_e2n_vcf_ypb"><thead><tr><th>
 
@@ -104,7 +107,7 @@ Dynamic filter conditions for the defined recipients.The dynamic condition is ap
 **Note:** Only one active record can be added for a particular recipient table. If you want to add another record for the recipient table, you must deactivate the current record.
 
 </td></tr></tbody>
-</table>4.  Select **Submit**.
+</table>5.  Select **Submit**.
 
 
 **Parent Topic:**[Configuring Virtual Agent notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/conversational-interfaces/virtual-agent/configuring-va-notifications.md)

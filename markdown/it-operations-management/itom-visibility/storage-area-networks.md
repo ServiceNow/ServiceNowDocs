@@ -16,6 +16,12 @@ breadcrumb: [Storage discovery via SMI-S and CIM, Storage discovery, Data collec
 
 Discovery collects information about storage area networks from specialized devices, such as storage arrays and Fibre Channel \(FC\) switches. Discovery creates specific references between the tables in the SAN schema.
 
+Discovery discovers SAN components as part of storage discovery via SMI-S and CIM. The MID Server uses CIM probes to query the SMI-S provider \(CIM server\) that manages the storage arrays and FC switches.
+
+The SMI - Fabric probe collects the SAN, fabric, zone, endpoint, and connection data. The SMI 1.5 - Storage Server probe collects SAN exports. The CIM - Identity and SMI - Fibre Channel Switch probes collect storage switches.
+
+For the requirements and the full list of probes, see [Storage discovery via SMI-S and CIM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/itom-visibility/r_DataCollDiscoStorageviaSMISCIM.md). For the fields that Discovery collects on each SAN table, see [Data collected on SAN components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/itom-visibility/r_DataCollDiscoStorageDevices.md).
+
 ## ServiceNow SAN schema
 
 This diagram shows the tables in the SAN schema and the default references defined between them.

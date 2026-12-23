@@ -38,15 +38,15 @@ Role required: sn\_lg\_ops.legal\_user
 
 6.  Manage documents supporting your request.
 
-<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d371473e124">
+<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d376976e124">
 
 Option
 
-</th><th align="left" id="d371473e127">
+</th><th align="left" id="d376976e127">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d371473e133">
+</th></tr></thead><tbody><tr><td id="d376976e133">
 
 **If the Attachments tab is visible**
 
@@ -57,7 +57,7 @@ Steps
 -   To remove an attached file, select the delete icon \(\[Omitted image "delete-icon.png"\] Alt text: Delete icon.\).
 
 
-</td></tr><tr><td id="d371473e172">
+</td></tr><tr><td id="d376976e172">
 
 **If the Documents tab is visible**
 

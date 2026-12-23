@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/customer-service-management/add-and-manage-task-dependencies.html
 release: zurich
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-20"
 reading_time_minutes: 1
 breadcrumb: [Task dependencies for task plan templates, Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -16,7 +16,7 @@ Add, edit, and manage dependencies within template items so that tasks execute i
 
 ## Before you begin
 
-Role required: admin, task plan template user
+Role required: sn\_task\_plan.writer, sn\_task\_plan.navigation\_menu, or sn\_task\_plan.admin
 
 -   The template must be in **Draft** state to create or modify dependencies.
 -   The user must be granted edit access permissions.
@@ -32,6 +32,8 @@ Role required: admin, task plan template user
 4.  Complete the required fields, including **Predecessor**, **Successor**, and **Dependency Type**.
 
 5.  Enter the minimum and maximum lag times, if applicable.
+
+    For a Start after start dependency, enter a minimum lag time greater than 0, or a maximum lag time. Otherwise, the system doesn't save the dependency.
 
 6.  Select **Save** to create the dependency.
 

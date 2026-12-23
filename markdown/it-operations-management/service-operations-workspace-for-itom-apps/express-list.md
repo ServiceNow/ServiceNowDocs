@@ -7,7 +7,7 @@ release: zurich
 product: Service Operations Workspace for ITOM Apps
 classification: service-operations-workspace-for-itom-apps
 topic_type: concept
-last_updated: "2026-07-20"
+last_updated: "2026-11-25"
 reading_time_minutes: 3
 breadcrumb: [Use, Service Operations Workspace for ITOM, ITOM AIOps, IT Operations Management]
 ---
@@ -71,6 +71,8 @@ Each tile displays the following alert information:
 -   Configuration items
 -   Duration
 -   Metric name
+
+For an alert that has related alerts, such as an Azure Issue or a Datadog Case, the **Related Records** tab on the preview panel lists the related alerts.
 
 ## Viewing alerts: Essential and Extended modes
 

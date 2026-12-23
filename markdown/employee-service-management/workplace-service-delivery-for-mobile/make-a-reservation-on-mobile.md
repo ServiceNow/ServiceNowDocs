@@ -32,7 +32,7 @@ Ensure that you have the following applications installed:
 
 To view floor maps, you must have the following installed:
 
--   Workplace Space Mapping, Workplace Indoor Mapping, and Mappedin are installed
+-   Workplace Space Mapping and Workplace Indoor Mapping are installed
 -   Ensure Map view is enabled. For more information, see [Enable map view to create reservations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-service-delivery-for-mobile/enable-map-view-mobile-reservations.md).
 
 **Note:** Creating reservations for shift-based modules aren’t supported on native mobile.

@@ -1,6 +1,6 @@
 ---
 title: Service Mapping Workspace
-description: The Service Mapping workspace provides a central location to streamline the process of mapping your application services. Use the visualizations and reports to analyze, monitor, and update your resources, create application services, and manage your service mapping tasks efficiently.
+description: The Service Mapping workspace provides a central location to streamline the process of mapping your service instances. Use the visualizations and reports to analyze, monitor, and update your resources, create service instances, and manage your service mapping tasks efficiently.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/sm-dashboard.html
 release: zurich
@@ -14,7 +14,7 @@ breadcrumb: [Service Mapping reference, Service Mapping, ITOM Visibility, IT Ope
 
 # Service Mapping Workspace
 
-The Service Mapping workspace provides a central location to streamline the process of mapping your application services. Use the visualizations and reports to analyze, monitor, and update your resources, create application services, and manage your service mapping tasks efficiently.
+The Service Mapping workspace provides a central location to streamline the process of mapping your service instances. Use the visualizations and reports to analyze, monitor, and update your resources, create service instances, and manage your service mapping tasks efficiently.
 
 ## Access
 
@@ -30,7 +30,7 @@ Navigate to **Workspaces** &gt; **Service Mapping**.
 
 -   **Machine Learning \(ML\) readiness**
 
-    Confirm that your Machine Learning environment is prepared before you start to map application services.
+    Confirm that your Machine Learning environment is prepared before you start to map service instances.
 
 -   **Detailed service maps**
 
@@ -38,15 +38,15 @@ Navigate to **Workspaces** &gt; **Service Mapping**.
 
 -   **Automated Service Suggestions**
 
-    Leverage Automated Service Suggestions to evaluate suggested application service candidates, using them to create application services or enhance existing ones.
+    Leverage Automated Service Suggestions to evaluate suggested application service candidates, using them to create service instances or enhance existing ones.
 
 -   **Improved resource utilization**
 
-    Use unmapped servers linked to an application service candidate to create application services.
+    Use unmapped servers linked to an application service candidate to create service instances.
 
 -   **Tag-based service mapping**
 
-    Use the Tag-based mapping dashboard to map your organization's configuration items \(CIs\) into application services.
+    Use the Tag-based mapping dashboard to map your organization's configuration items \(CIs\) into service instances.
 
 -   **Create a service instance or a unified service**
 
@@ -61,9 +61,9 @@ Access to tag-based service mapping in the Service Mapping workspace requires th
 
 -   **Mapped application services**
 
-    The number of application services previously mapped. Select to view specific information about these services such as operational status and business criticality.
+    The number of service instances previously mapped. Select to view specific information about these services such as operational status and business criticality.
 
--   **ML-powered candidates**
+-   **ML powered candidates**
 
     The number of application service candidates identified using the Automated Service Suggestions feature.
 
@@ -71,7 +71,7 @@ Access to tag-based service mapping in the Service Mapping workspace requires th
 
 -   **Mapped servers**
 
-    The number of servers currently linked to an application service. Select to view information such as operational status and owner. The **Mapped servers** tile is replaced with Now Assist metrics, once Now Assist is installed.
+    The number of servers currently linked to a service instance. Select to view information such as operational status and owner. The **Mapped servers** tile is replaced with Now Assist metrics, once Now Assist is installed.
 
 -   **Maps created by Now Assist**
 
@@ -122,7 +122,7 @@ Mapped Application Service \[cmdb\_ci\_service\_discovered\]
 
 </td><td>
 
-A bar report that presents the mapped application services grouped by operation type.
+A bar report that presents the mapped service instances grouped by operation type.
 
 </td></tr><tr><td>
 
@@ -140,7 +140,7 @@ Mapped Application Service \[cmdb\_ci\_service\_discovered\]
 
 </td><td>
 
-A pie report that presents the mapped application services grouped by creation method.
+A pie report that presents the mapped service instances grouped by creation method.
 
 </td></tr><tr><td>
 
@@ -158,7 +158,7 @@ Mapped Application Service \[cmdb\_ci\_service\_discovered\]
 
 </td><td>
 
-A bar report that presents the mapped application services grouped by the level of criticality.
+A bar report that presents the mapped service instances grouped by the level of criticality.
 
 </td></tr><tr><td>
 
@@ -182,7 +182,7 @@ Server \[cmdb\_ci\_server\]
 
 A bar report that presents unmapped servers that have been matched to an application service candidate as well as those servers with no candidate.
 
- Select **Unmapped servers with candidate** to view servers you can map to an application service. For more information, see [Create an application service for unmapped servers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/unmapped-servers.md).
+ Select **Unmapped servers with candidate** to view servers you can map to a service instance. For more information, see [Create a service instance for unmapped servers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/unmapped-servers.md).
 
 </td></tr><tr><td>
 
@@ -225,7 +225,7 @@ A bar report that presents the number of unmapped servers, divided into two cate
 
 ## Tag-based service mapping
 
-Select the Tag-based service mapping icon \[Omitted image "tag-outline-24.svg"\] Alt text: to access the Tag-based service mapping dashboard. Here you can categorize and map your organizaton's on-prem and cloud resources into application services. For more information, see [Tag-based mapping in the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/tag-based-mapping-dashboard.md).
+Select the Tag-based service mapping icon \[Omitted image "tag-outline-24.svg"\] Alt text: to access the Tag-based service mapping dashboard. Here you can categorize and map your organizaton's on-prem and cloud resources into service instances. For more information, see [Tag-based mapping in the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/tag-based-mapping-dashboard.md).
 
 ## Application service readiness dashboard
 
@@ -242,9 +242,9 @@ For more information about application readiness, see [Application service readi
 
 [Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/auto-serv-suggest.md)
 
-[Map application services based on Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/map-application-suggestion.md)
+[Map service instances based on Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/map-application-suggestion.md)
 
 [Name suggestions for application service candidates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/app-services-name-suggestions.md)
 
-[Map your application services using tags in the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/map-tag-based-services-workspace.md)
+[Map your service instances using tags in the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/map-tag-based-services-workspace.md)
 

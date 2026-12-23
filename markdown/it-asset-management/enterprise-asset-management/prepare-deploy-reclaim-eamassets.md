@@ -22,7 +22,9 @@ To use an asset as a loaner asset or consumable, go to the asset record and set 
 
 The Loaner asset orders tab in the **Inventory** view shows all the loaner orders the asset has served in the past and at present. In case of consumables, if the consumable is not in a stockroom, it shows only the current loaner asset order that it's serving at present.
 
-Role required: inventory\_user
+Role required: sn\_eam.asset\_technician
+
+\`
 
 ## Procedure
 

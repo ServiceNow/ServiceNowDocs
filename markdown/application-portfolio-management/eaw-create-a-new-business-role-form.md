@@ -24,8 +24,6 @@ Use this form to create or edit a business role that defines the responsibilitie
 |Required skills|Skills and competencies required to perform the business role.|
 |Description|Responsibilities and purpose of the business role.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

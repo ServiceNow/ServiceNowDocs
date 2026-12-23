@@ -7,7 +7,7 @@ release: zurich
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 6
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # App development and low-code release notes
@@ -28,8 +28,6 @@ The ServiceNow® Creator Studio product is a guided application development expe
 The ServiceNow® Developer Sandboxes application enables your administrators and delegated developers to request, access, and manage the individual sandboxes on top of the same underlying development instance. Delegated developers can write and merge code and configuration changes without the risk of getting their changes overwritten on the instance mid-development. Developer Sandboxes is a new application in the Zurich release.
 -   **[ERP Semantic Mining release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/erp-customization-mining-rn.md)**  
 The ServiceNow® ERP Semantic Mining product enables you to identify customizations and recommend candidates for replatforming from an ERP system onto the ServiceNow AI Platform®. ERP Semantic Mining was enhanced and updated in the Zurich release.
--   **[Zero Copy Connector for ERP release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/erp-canvas-rn.md)**  
-The ServiceNow® Zero Copy Connector for ERP application enables you to connect to the ERP \(Enterprise Resource Planning\) system of record, query remote tables, and build data models to use ERP data on the ServiceNow AI Platform®. Zero Copy Connector for ERP was enhanced and updated in the Zurich release.
 -   **[Integration Hub release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/integration-hub-rn.md)**  
 The ServiceNow® Integration Hub application extends the ServiceNow® Workflow Studio automation capabilities by enabling you to integrate your instance data with data in external systems. Integration Hub was enhanced and updated in the Zurich release.
 -   **[Legacy Studio release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/legacy-servicenow-studio-rn.md)**  
@@ -42,10 +40,6 @@ Lux Lab is a desktop application for building Lux applications that run on a Ser
 The ServiceNow® Next Experience Components are the components used to build custom user interfaces. Next Experience Components was enhanced and updated in the Zurich release.
 -   **[Next Experience Developer \(NED\) Tools release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/ned-tools-rn.md)**  
 The ServiceNow® Next Experience Developer Tools application enables you to create the components to track and enhance page performance and improve overall developer productivity. NED Tools was enhanced and updated in the Zurich release.
--   **[ServiceNow Otto for App Engine release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-for-app-engine-rn.md)**  
-The ServiceNow® ServiceNow Otto for App Engine application enables creators to enhance custom applications with AI agents and skills that application users can leverage at runtime. ServiceNow Otto for App Engine was enhanced and updated in the Zurich release.
--   **[ServiceNow Otto for Creator release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-for-creator-rn.md)**  
-The ServiceNow® ServiceNow Otto for Creator application includes generative AI skills that can help you develop on the ServiceNow AI Platform efficiently. ServiceNow Otto for Creator was enhanced and updated in the Zurich release.
 -   **[Performance Analyzer release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/performance-analyzer-rn.md)**  
 The ServiceNow® Performance Analyzer application enables you to access page load time data, trends, and waterfall visualizations directly from your instance. It also helps you to identify page performance issues and bottlenecks in UX framework pages independently. Performance Analyzer is a new application in the Zurich release.
 -   **[ReleaseOps release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown)**  
@@ -58,6 +52,10 @@ The ServiceNow® Service Creator application enables a department to offer custo
 The ServiceNow® AI Experience Lab for VS Code extension transforms how you build on the ServiceNow AI Platform. Scaffold experiences, pages, and widgets with framework intelligence built in, cutting development time and ensuring consistency across your projects. See the following sections for release notes by version.
 -   **[ServiceNow IDE release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/servicenow-ide-rn.md)**  
 The ServiceNow® integrated development environment \(IDE\) application enables developers to create scoped applications in source code in an IDE based on Visual Studio Code for the Web on the ServiceNow AI Platform. ServiceNow IDE was enhanced and updated in the Zurich release.
+-   **[ServiceNow Otto for App Engine release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-for-app-engine-rn.md)**  
+The ServiceNow® ServiceNow Otto for App Engine application enables creators to enhance custom applications with AI agents and skills that application users can leverage at runtime. ServiceNow Otto for App Engine was enhanced and updated in the Zurich release.
+-   **[ServiceNow Otto for Creator release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-for-creator-rn.md)**  
+The ServiceNow® ServiceNow Otto for Creator application includes generative AI skills that can help you develop on the ServiceNow AI Platform efficiently. ServiceNow Otto for Creator was enhanced and updated in the Zurich release.
 -   **[ServiceNow SDK release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/servicenow-sdk-rn.md)**  
 The ServiceNow® software development kit \(SDK\) enables developers to create scoped applications in source code locally in Visual Studio Code Desktop and upload changes to a ServiceNow instance. ServiceNow SDK was enhanced and updated in the 4.0 release.
 -   **[ServiceNow Studio release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/servicenow-studio-rn.md)**  
@@ -70,6 +68,8 @@ The ServiceNow® UI Builder application is a web user interface builder for buil
 The ServiceNow® Workflow Data Fabric Hub application unifies data from across the enterprise, providing access to external data in real time without needing to copy it to your instance.
 -   **[Workflow Studio release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/workflow-studio-rn-landing.md)**  
 The ServiceNow® Workflow Studio application consolidates playbooks, flows, actions, decision tables, and integrations into one design environment. Workflow Studio was enhanced and updated in the Zurich release.
+-   **[Zero Copy Connector for ERP release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/erp-canvas-rn.md)**  
+The ServiceNow® Zero Copy Connector for ERP application enables you to connect to the ERP \(Enterprise Resource Planning\) system of record, query remote tables, and build data models to use ERP data on the ServiceNow AI Platform®. Zero Copy Connector for ERP was enhanced and updated in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

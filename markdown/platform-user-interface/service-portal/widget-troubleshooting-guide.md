@@ -141,7 +141,7 @@ Displays a red error message at the top of the browser window.
 
 </td></tr><tr><td>
 
-spUtil.addErrorMessage\(\)
+[spUtil.addErrorMessage\(\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/spUtilAPI.md)
 
 </td><td>
 
@@ -153,7 +153,7 @@ Displays an error message within the browser window.
 
 </td></tr><tr><td>
 
-spUtil.addInfoMessage\(\)
+[spUtil.addInfoMessage\(\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/spUtilAPI.md)
 
 </td><td>
 
@@ -165,7 +165,7 @@ Displays an Info message within the browser window.
 
 </td></tr><tr><td>
 
-spUtil.addTrivialMessage\(\)
+[spUtil.addTrivialMessage\(\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/spUtilAPI.md)
 
 </td><td>
 
@@ -177,7 +177,7 @@ Displays a message which automatically disappears after a short time.
 
 </td></tr><tr><td>
 
-debugger
+[debugger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/scripts/script-debugger.md)
 
 </td><td>
 

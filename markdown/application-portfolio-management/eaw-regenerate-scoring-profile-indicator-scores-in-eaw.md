@@ -38,14 +38,8 @@ On-demand generation of the indicator scores is more efficient than running sche
 
     The **Regenerate scores** pop-up window appears.
 
-7.  In the **Fiscal Period** box, enter the fiscal period that you want to generate the indicator score for.
-
-    You can also select the lookup using list icon \[Omitted image "lookup-using-list-icon.png"\] Alt text: Lookup using list icon. to view the list of available fiscal periods.
-
-8.  Select **OK**.
+7.  Select **OK**.
 
     This action doesn’t update the existing capability indicator scores but deletes them and generates new scores.
 
-
-**Parent Topic:**[Configure scoring profiles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-setup-scroring-prof.md)
 

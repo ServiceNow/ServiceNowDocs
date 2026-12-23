@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Amazon Redshift, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -129,15 +129,18 @@ References the Availability Zone \[cmdb\_ci\_availability\_zone\] table.
 |Name \[name\]|Name of the avaiability zone.|
 |Object ID \[object\_id\]|Name of the avaiability zone.|
 
-## CI relationships
+## CI relationships and references
 
-Discovery creates these relationships to support the Amazon Redshift discovery.
+Discovery creates these relationships and references to support the Amazon Redshift discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
-|Amazon Redshift \[cmdb\_ci\_aws\_redshift\]|References|Availability Zone \[cmdb\_ci\_availability\_zone\]|
 |AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|Contains::Contained by|Availability Zone \[cmdb\_ci\_availability\_zone\]|
-|Key Value \[cmdb\_key\_value\]|References|Amazon Redshift \[cmdb\_ci\_aws\_redshift\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Amazon Redshift \[cmdb\_ci\_aws\_redshift\]|Availability Zone \[availability\_zone\]|Availability Zone \[cmdb\_ci\_availability\_zone\]|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Amazon Redshift \[cmdb\_ci\_aws\_redshift\]|
 
 ## Tag discovery
 

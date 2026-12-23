@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-01-30"
 reading_time_minutes: 5
-breadcrumb: [Now Assist and agentic AI release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Now Assist and agentic AI release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Order Management release notes
@@ -43,7 +43,7 @@ See [ServiceNow Otto for Order Management](https://raw.githubusercontent.com/Ser
 
 -   **Browser requirements**
 
-    Starting with the Zurich release, RMA Case Management for Sales Customer Relationship Management doesn't support mobile devices and Internet Explorer. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+    Starting with the Zurich release, RMA Case Management for Sales Customer Relationship Management doesn't support mobile devices and Internet Explorer. For more information, see .
 
 
 **Parent Topic:**[Now Assist and agentic AI release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-rn-landing.md)

@@ -34,7 +34,7 @@ To let a Threat Response policy automatically contain an AI agent using kill swi
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
 
 2.  Select the connector from the **Available connectors** sub-tab and follow the guided setup wizard.
 

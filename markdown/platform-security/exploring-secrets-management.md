@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/platform-security/explor
 release: zurich
 topic_type: concept
 last_updated: "2026-05-05"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [Secrets Management, Platform Security]
 ---
 
@@ -109,7 +109,7 @@ For client-side secret groups, Secrets Management uses a new encryption scheme. 
 </td></tr></tbody>
 </table>## Apply module access policies to your groups
 
-After you’ve grouped your secrets into a secret group, you can apply policies that determine how you can access them at a group level. Module access policies are the access control mechanisms that you apply to cryptographic modules to define instance-level controls, such as a validity time frame for the cryptographic key. For more information on module access policies, see [Module access policy overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/module_access_policy_overview.md).
+After you’ve grouped your secrets into a secret group, you can apply policies that determine how you can access them at a group level. Module access policies are the access control mechanisms that you apply to cryptographic modules to define instance-level controls, such as a validity time frame for the cryptographic key. For more information on module access policies, see Module access policy overview.
 
 ## Tables installed with Secrets Management
 

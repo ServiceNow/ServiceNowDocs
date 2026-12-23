@@ -7,8 +7,8 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-08-05"
-reading_time_minutes: 1
+last_updated: "2026-11-22"
+reading_time_minutes: 2
 keywords: [Oracle HTTP Server, application pattern, pattern-based discovery]
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -16,6 +16,10 @@ breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by
 # Oracle HTTP Server pattern-based discovery
 
 Discovery and Service Mapping Patterns uses the Oracle - HTTP Server pattern to find Oracle HTTP Server instances running on Windows servers. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+
+Starting with version 1.37.0 of Discovery and Service Mapping Patterns, the Oracle - HTTP Server pattern creates Web Server \[cmdb\_ci\_web\_server\] CIs. Discovery and Service Mapping Patterns also creates an Oracle HTTP Server classifier, which is active by default. The ITOM Content Service classifier is deprecated.
+
+In earlier versions, the pattern created Application \[cmdb\_ci\_appl\] CIs and the ITOM Content Service classifier was inactive by default. If you ran the pattern before version 1.37.0, the Application records that it created remain in the CMDB, but they are no longer updated. To remove these records, see [Delete CIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/delete-class-records-ci-class-mgr.md).
 
 ## Pattern-based discovery and mapping requirements
 
@@ -30,7 +34,11 @@ Discovery and Service Mapping Patterns uses the Oracle - HTTP Server pattern to 
 
 -   **Verify read access to the application executable**
 
-    Verify you have permission for the following command: `powershell -Command "Select-String -Path '{executablePath}' -Pattern 'Server version' -SimpleMatch"`.
+    Verify you have permission for the following commands:
+
+    -   `powershell -NoProfile -Command "(Get-Item '{executablePath}').VersionInfo.ProductVersion"`
+    -   `powershell -Command "Select-String -Path '{executablePath}' -Pattern 'Server version' -SimpleMatch"`
+    Discovery runs the first command to get the version. If the first command returns no output or an error, discovery runs the second command.
 
 -   **Schedule a horizontal discovery**
 
@@ -60,11 +68,11 @@ The Oracle - HTTP Server pattern creates the following relationships and referen
 
 |CI|Relationship|CI|
 |---|------------|---|
-|Application \[cmdb\_ci\_appl\]|Runs on::Runs|Windows Server \[cmdb\_ci\_win\_server\]|
+|Web Server \[cmdb\_ci\_web\_server\]|Runs on::Runs|Windows Server \[cmdb\_ci\_win\_server\]|
 
 |CI|Field|Referenced CI|
 |---|-----|-------------|
-|Application \[cmdb\_ci\_appl\]|Software Install \[software\_install\]|Software Installation \[cmdb\_sam\_sw\_install\]\*|
+|Web Server \[cmdb\_ci\_web\_server\]|Software Install \[software\_install\]|Software Installation \[cmdb\_sam\_sw\_install\]\*|
 
 \* Populated only when a Software Asset Management plugin is activated.
 

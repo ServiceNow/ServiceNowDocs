@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Miro spoke v3.4.0 is the latest version.
+Miro spoke v3.4.2 is the latest version.
 
 ## Supported version
 

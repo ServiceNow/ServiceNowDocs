@@ -34,7 +34,7 @@ Role required: sn\_apm.apm\_analyst
 
 3.  On the form, fill in the fields.
 
-    For field information, see [Business Application Form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-application-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-application-form.md).
 
 4.  Select **Submit** or **Update**.
 

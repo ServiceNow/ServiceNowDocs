@@ -31,8 +31,6 @@ Enterprise Architecture integrates with ServiceNow Discovery that finds database
 
 CMDB plugin has the Information Object \(cmdb\_ci\_information\_object\) CI. When the Enterprise Architecture plugin is activated, the data domain field gets added to the cmdb\_ci\_information\_object table. The data domain field references the Data Domain table, which is included in the Enterprise Architecture plugin.
 
--   **[Exploring data domains](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-data-domains.md)**  
-A data domain is a collection of information objects. A data domain categorizes information objects.
 -   **[Exploring information objects](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-information-objects.md)**  
 An information object captures the logical data for a business application. It also describes the type of data that is interchanged between the application and the database.
 -   **[Exploring architectural artifacts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-managing-architectural-artifacts.md)**  

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-01-09"
 reading_time_minutes: 1
 breadcrumb: [Configure, Conversational Integration with WhatsApp \(WhatsApp Cloud API\), Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrating the WhatsApp messaging app with other applications

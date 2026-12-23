@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/application-portfolio-ma
 release: zurich
 topic_type: task
 last_updated: "2025-07-31"
-reading_time_minutes: 4
-breadcrumb: [Create or edit an indicator - Legacy, Use - Legacy, Enterprise Architecture \(formerly Application Portfolio Management\), Enterprise Architecture \(formerly Application Portfolio Management\)]
+reading_time_minutes: 3
+breadcrumb: [Use - Legacy, Enterprise Architecture \(formerly Application Portfolio Management\), Enterprise Architecture \(formerly Application Portfolio Management\)]
 ---
 
 # Generate survey assessments and view results - Legacy
@@ -81,5 +81,5 @@ Your business application is the assessable record and it’s linked to a metric
     For more information, see [View an assessment category result](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/t_ViewACategoryResult.md) to know how the assessment results are calculated.
 
 
-**Parent Topic:**[Create or edit an application indicator - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md)
+**Parent Topic:**[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md)
 

@@ -38,15 +38,15 @@ The video is recorded using the Strategic Planning view. Navigate to your portfo
 
 4.  Use one of the following options to add an expense line.
 
-<table id="choicetable_n25_2rm_fyb"><thead><tr><th align="left" id="d323368e121">
+<table id="choicetable_n25_2rm_fyb"><thead><tr><th align="left" id="d327146e121">
 
 Choice
 
-</th><th align="left" id="d323368e124">
+</th><th align="left" id="d327146e124">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d323368e130">
+</th></tr></thead><tbody><tr><td id="d327146e130">
 
 **Select a cost plan**
 
@@ -56,7 +56,7 @@ Description
 2.  In the Expense lines side panel, select **New**.
 
 
-</td></tr><tr><td id="d323368e151">
+</td></tr><tr><td id="d327146e151">
 
 **Select options**
 
@@ -66,7 +66,7 @@ Description
 2.  Select **Add expense lines**.
 
 
-</td></tr><tr><td id="d323368e178">
+</td></tr><tr><td id="d327146e178">
 
 **Select new expense line option**
 

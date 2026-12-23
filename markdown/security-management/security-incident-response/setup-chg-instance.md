@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2025-07-31"
-reading_time_minutes: 2
+last_updated: "2026-12-04"
+reading_time_minutes: 3
+keywords: [Splunk Add-on, configuration, security incident response, set up or change the instance, ServiceNow Security Operations Integration]
 breadcrumb: [ServiceNow Security Operations add-on for Splunk overview, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -22,13 +23,19 @@ Install **Event Management** plugin to access the em\_event table.
 
 Role required: sn\_si.integration\_user, sn\_si.analyst
 
+**Note:**
+
+-   For Basic Authentication, users need the list\_storage\_passwords capability in Splunk.
+-   For OAuth, users need the list\_storage\_passwords and edit\_storage\_passwords capabilities.
+-   The Splunk admin role has these capabilities by default.
+
 ## About this task
 
-**Note:** You're not required to have a profile for this addon. It directly creates the security event or the security incident.
+**Note:** You're not required to have a profile for this add-on. It directly creates the security event or the security incident.
 
 If you want to export events manually and on-demand from your Splunk Enterprise console for the integration, download, install, and set up the ServiceNow Security Operations Integration add-on from Splunkbase in your Splunk Enterprise console.
 
-This ServiceNow extension addon is required so that security incidents can be created from manually exported events in your ServiceNow AI Platform instance. This ServiceNow ServiceNow Security Operations Integration add-on is available on [splunkbase](https://splunkbase.splunk.com/).
+This ServiceNow extension add-on is required so that security incidents can be created from manually exported events in your ServiceNow AI Platform instance. This ServiceNow Security Operations Integration add-on is available on [splunkbase](https://splunkbase.splunk.com/).
 
 ## Procedure
 
@@ -42,15 +49,15 @@ This ServiceNow extension addon is required so that security incidents can be cr
 
 5.  On the form, fill in the fields.
 
-<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d507179e155">
+<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d517881e182">
 
 Field
 
-</th><th align="left" id="d507179e158">
+</th><th align="left" id="d517881e185">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d507179e164">
+</th></tr></thead><tbody><tr><td id="d517881e191">
 
 **URL**
 
@@ -58,7 +65,7 @@ Description
 
 URL of the ServiceNow instance for your Splunk Enterprise Security console or Splunk Cloud instance.
 
-</td></tr><tr><td id="d507179e182">
+</td></tr><tr><td id="d517881e209">
 
 **Auth type**
 
@@ -68,7 +75,7 @@ Authentication method to be used for API requests. The available options include
 -   **OAuth 2.0 Authentication**: Uses access tokens to authenticate requests.
 
 
-</td></tr><tr><td id="d507179e203">
+</td></tr><tr><td id="d517881e230">
 
 **Basic Authentication**
 
@@ -76,7 +83,7 @@ Authentication method to be used for API requests. The available options include
 
  
 
-</td></tr><tr><td id="d507179e211">
+</td></tr><tr><td id="d517881e238">
 
 **Username**
 
@@ -84,7 +91,7 @@ Authentication method to be used for API requests. The available options include
 
 Username of the user.User with the \(sn\_si.integration\_user, sn\_si.analyst\) role should be present in the ServiceNow instance specified in the preceding URL field.
 
-</td></tr><tr><td id="d507179e226">
+</td></tr><tr><td id="d517881e253">
 
 **Password**
 
@@ -92,7 +99,7 @@ Username of the user.User with the \(sn\_si.integration\_user, sn\_si.analyst\) 
 
 Password of the user.User with the \(sn\_si.integration\_user, sn\_si.analyst\) role should be present in the ServiceNow instance specified in the preceding URL field.
 
-</td></tr><tr><td id="d507179e240">
+</td></tr><tr><td id="d517881e267">
 
 **Confirm Password**
 
@@ -100,7 +107,7 @@ Password of the user.User with the \(sn\_si.integration\_user, sn\_si.analyst\) 
 
 Renter the password to confirm it.
 
-</td></tr><tr><td id="d507179e249">
+</td></tr><tr><td id="d517881e276">
 
 **OAuth 2.0 Authentication**
 
@@ -108,7 +115,7 @@ Renter the password to confirm it.
 
  
 
-</td></tr><tr><td id="d507179e257">
+</td></tr><tr><td id="d517881e284">
 
 **Client ID**
 
@@ -116,7 +123,7 @@ Renter the password to confirm it.
 
 Client ID of the app created on the ServiceNow Server. For information on how to get the Client ID, see [Configure Application Registry on the ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/security-incident-response/configure-application-registry-splunk.md)
 
-</td></tr><tr><td id="d507179e275">
+</td></tr><tr><td id="d517881e302">
 
 **Client Secret**
 
@@ -124,7 +131,7 @@ Client ID of the app created on the ServiceNow Server. For information on how to
 
 Client Secret of the app created on the ServiceNow Server. For information on how to get the Client Secret, see [Configure Application Registry on the ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/security-incident-response/configure-application-registry-splunk.md)
 
-</td></tr><tr><td id="d507179e293">
+</td></tr><tr><td id="d517881e320">
 
 **Redirect URL**
 
@@ -132,7 +139,7 @@ Client Secret of the app created on the ServiceNow Server. For information on ho
 
 The URL to be redirected to. Copy and paste this URL in the redirect URL field of the Application Registries record.
 
-</td></tr><tr><td id="d507179e305">
+</td></tr><tr><td id="d517881e332">
 
 **Optional Proxy**
 
@@ -140,7 +147,7 @@ The URL to be redirected to. Copy and paste this URL in the redirect URL field o
 
  
 
-</td></tr><tr><td id="d507179e313">
+</td></tr><tr><td id="d517881e340">
 
 **Proxy URL**
 
@@ -148,7 +155,7 @@ The URL to be redirected to. Copy and paste this URL in the redirect URL field o
 
 Proxy URL for your Splunk Enterprise Security console or Splunk Cloud instance.
 
-</td></tr><tr><td id="d507179e328">
+</td></tr><tr><td id="d517881e355">
 
 **Port**
 
@@ -156,7 +163,7 @@ Proxy URL for your Splunk Enterprise Security console or Splunk Cloud instance.
 
 Address of the port.
 
-</td></tr><tr><td id="d507179e337">
+</td></tr><tr><td id="d517881e364">
 
 **Username**
 
@@ -164,7 +171,7 @@ Address of the port.
 
 Username that you created for the Proxy account on the Splunk Enterprise Security console.
 
-</td></tr><tr><td id="d507179e349">
+</td></tr><tr><td id="d517881e376">
 
 **Password**
 
@@ -172,7 +179,7 @@ Username that you created for the Proxy account on the Splunk Enterprise Securit
 
 Password that you created for the Proxy account on the Splunk Enterprise Security console.
 
-</td></tr><tr><td id="d507179e361">
+</td></tr><tr><td id="d517881e388">
 
 **Confirm Password**
 
@@ -180,7 +187,7 @@ Password that you created for the Proxy account on the Splunk Enterprise Securit
 
 Renter the password to confirm it.
 
-</td></tr><tr><td id="d507179e371">
+</td></tr><tr><td id="d517881e398">
 
 **Logging Level Setup**
 
@@ -188,7 +195,7 @@ Renter the password to confirm it.
 
  
 
-</td></tr><tr><td id="d507179e379">
+</td></tr><tr><td id="d517881e406">
 
 **Logging Level**
 
@@ -200,7 +207,7 @@ The level of reporting logs generated by the integration, meaning the name of th
 -   **debug**
  By default, the value is **info**.
 
-</td></tr><tr><td id="d507179e413">
+</td></tr><tr><td id="d517881e440">
 
 **API Selection**
 
@@ -208,7 +215,7 @@ The level of reporting logs generated by the integration, meaning the name of th
 
  
 
-</td></tr><tr><td id="d507179e421">
+</td></tr><tr><td id="d517881e448">
 
 **API Selection**
 

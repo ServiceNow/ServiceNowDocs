@@ -44,15 +44,15 @@ Role required: sn\_msi.workspace\_manager
 
 9.  On the Free Form tab, fill in the fields.
 
-<table id="choicetable_dyq_gmn_ysb"><thead><tr><th align="left" id="d444827e142">
+<table id="choicetable_dyq_gmn_ysb"><thead><tr><th align="left" id="d453977e142">
 
 Field
 
-</th><th align="left" id="d444827e145">
+</th><th align="left" id="d453977e145">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d444827e151">
+</th></tr></thead><tbody><tr><td id="d453977e151">
 
 **Field title**
 
@@ -60,7 +60,7 @@ Description
 
 Name of the field title. For example, Overview.
 
-</td></tr><tr><td id="d444827e160">
+</td></tr><tr><td id="d453977e160">
 
 **Field value \(Placeholder\)**
 

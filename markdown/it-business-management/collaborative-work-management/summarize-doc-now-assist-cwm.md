@@ -20,9 +20,13 @@ Gain insights into the page content by summarizing it or improve content quality
 
 [Create a Doc in CWM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/collaborative-work-management/create-a-doc-in-cwm.md).
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 Role required: sn\_cwm\_ai.cwm\_ai\_user
+
+## About this task
+
+Docs summarization in Collaborative Work Management is a ServiceNow Otto for CWM skill. For more information, see [Configure ServiceNow Otto for Collaborative Work Management \(CWM\) \(CWM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/collaborative-work-management/configure-now-assist-for-collaborative-work-management.md)
 
 ## Procedure
 
@@ -45,13 +49,15 @@ Role required: sn\_cwm\_ai.cwm\_ai\_user
             -   **Shorten** to make the selected text concise.
             \[Omitted image "eap-now-assist-selected-content.png"\] Alt text: Summarize, elaborate, or shorten the selected text
 
-    **Tip:** If there’s more content to summarize, you can remove some text and retry.
-
     ServiceNow Otto analyzes the text and generates an output in a separate pop-up.
 
 5.  Based on the output generated, you can further refine the result.
 
-6.  Copy the generated output by selecting the copy to clipboard icon \(\[Omitted image "icon-copy-spm.png"\] Alt text:\) to use it for purposes such as sending an email, saving to notes, and others.
+6.  To add the generated output to the page, select **Insert below**.
+
+    The output is added after the selected content. If the selection is in a table, the output is added after the table.
+
+7.  Copy the generated output by selecting the copy to clipboard icon \(\[Omitted image "icon-copy-spm.png"\] Alt text:\) to use it for purposes such as sending an email, saving to notes, and others.
 
     **Important:** Because the output is AI-generated, review it to ensure accuracy.
 

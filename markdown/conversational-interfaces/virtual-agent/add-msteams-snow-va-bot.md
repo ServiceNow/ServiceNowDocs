@@ -11,6 +11,7 @@ last_updated: "2026-02-27"
 reading_time_minutes: 3
 keywords: [Integrate, Virtual agent, MSTeams, Microsoft, Teams, sn\_va\_teams]
 breadcrumb: [Integrate VA with Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrate ServiceNow Virtual Agent with Microsoft Teams

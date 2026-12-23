@@ -19,7 +19,8 @@ Edit allocated efforts for tasks which have partial actual efforts logged direct
 
 ## Before you begin
 
-Role required: resource\_manager, it\_project\_manager
+-   Contact your system administrator to enable the property `com.snc.resource_management.edit_effort_with_actuals` to edit the allocated hours.
+-   Role required: resource\_manager, it\_project\_manager
 
 ## About this task
 

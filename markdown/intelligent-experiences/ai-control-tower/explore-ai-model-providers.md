@@ -1,6 +1,6 @@
 ---
 title: Explore AI model providers
-description: Explore the AI model providers section in Control Tower.
+description: Explore the AI model providers section in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/explore-ai-model-providers.html
 release: zurich
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Now Assist, generative AI]
-breadcrumb: [Controls, Configurations, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Controls, Configurations, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Explore AI model providers
 
-Explore the AI model providers section in Control Tower.
+Explore the AI model providers section in Super Intelligence Control Tower.
 
 AI model providers enable you to select data routing, manage third-party LLMs \(Large Language Models\) and SLMs \(Small Language Models\), and configure the third-party LLMs by selecting the allowed model providers.
 
@@ -55,7 +55,7 @@ For more information on Now LLM Service- LTS model, see
 
 For information on exploring the scenarios configuring third-party LLMs for all the regions, see [Explore the third-party LLMs and regions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/exploring-third-party-llms-and-data-routing-configuration.md)
 
-For information about configuring third-party LLMs through Data routing configuration for APJC region, see [Configure third-party LLMs using Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/configure-third-party-llms-using-ai-control-tower.md)
+For information about configuring third-party LLMs through Data routing configuration for APJC region, see [Configure third-party LLMs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/configure-third-party-llms-using-ai-control-tower.md)
 
 ## Fallback and Spillover
 

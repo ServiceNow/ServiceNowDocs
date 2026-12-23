@@ -38,13 +38,17 @@ Discovery populates the data in the CMDB when running the Amazon AWS - LB Pool \
 |Object ID \[object\_id\]|Unique identifier, allocated by Amazon for this resource.|
 |Comments \[comments\]|Identifier for internal usage \(deletion strategy\).|
 
-## CI relationships
+## CI relationships and references
 
 The Amazon AWS - LB Pool \(LP\) pattern creates the following relationships and references to support AWS LB Pool discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|Hosted on::Hosts|Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|Load balancer \[load\_balancer\]|Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|
 
 **Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
 

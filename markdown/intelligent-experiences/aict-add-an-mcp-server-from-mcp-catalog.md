@@ -77,7 +77,7 @@ Role required: AI steward \[sn\_ai\_governance.ai\_steward\]
 
 ## Result
 
-The MCP server is added to Control Tower as an unmanaged asset with a lifecycle status of **In review**.
+The MCP server is added to Super Intelligence Control Tower as an unmanaged asset with a lifecycle status of **In review**.
 
 ## What to do next
 

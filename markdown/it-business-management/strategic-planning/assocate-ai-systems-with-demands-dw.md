@@ -18,7 +18,7 @@ Create AI systems from directly within the demand workflow and associate them wi
 
 ## Before you begin
 
--   The Control Tower plugin must be installed. For more information, see [Activation and installation of Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/activation-and-installation-of-ai-control-tower.md).
+-   The Control Tower plugin must be installed. For more information, see [Activation and installation of Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/activation-and-installation-of-ai-control-tower.md).
 -   The investment type of the demand is set to artificial intelligence.
 -   Role required: sn\_ai\_governance\_ai\_steward
 

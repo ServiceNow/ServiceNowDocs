@@ -1,6 +1,6 @@
 ---
 title: Working with MCP server records
-description: The MCP servers tab on the Control Tower Inventory page provides a centralized view of MCP servers registered in your ServiceNow instance.
+description: The MCP servers tab on the Super Intelligence Control Tower Inventory page provides a centralized view of MCP servers registered in your ServiceNow instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/working-with-mcp-server-records.html
 release: zurich
@@ -12,7 +12,7 @@ breadcrumb: [Discover and manage AI assets, Super Intelligence Control Tower, En
 
 # Working with MCP server records
 
-The MCP servers tab on the Control Tower Inventory page provides a centralized view of MCP servers registered in your ServiceNow instance.
+The MCP servers tab on the Super Intelligence Control Tower Inventory page provides a centralized view of MCP servers registered in your ServiceNow instance.
 
 MCP servers are AI assets that expose tools, resources, and capabilities to AI agents through a standardized protocol. Registering MCP servers in the inventory enables Control Tower to govern, classify, and monitor their usage alongside other AI assets. The **MCP servers** tab displays only assets of type MCP server.
 

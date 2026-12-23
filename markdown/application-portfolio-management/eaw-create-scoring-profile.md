@@ -34,15 +34,10 @@ Role required: sn\_apm.apm\_admin
     -   To update details of an existing scoring profile, select the scoring profile.
 6.  On the form, fill in the fields.
 
-    For field information, see [Create scoring profile form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-new-scoring-profile-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-new-scoring-profile-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-new-scoring-profile-form.md).
 
 7.  Select **Save**.
 
-
--   **[Attach a profile indicator to a scoring profile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-attach-profile-indicators-with-application-scoring-profiles.md)**  
-You must associate scoring profiles with profile indicators.
-
-**Parent Topic:**[Configure scoring profiles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-setup-scroring-prof.md)
 
 **Related topics**  
 

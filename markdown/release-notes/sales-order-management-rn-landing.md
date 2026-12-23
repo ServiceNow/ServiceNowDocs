@@ -7,7 +7,7 @@ release: zurich
 topic_type: concept
 last_updated: "2026-07-28"
 reading_time_minutes: 5
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Sales Customer Relationship Management release notes
@@ -66,5 +66,5 @@ The ServiceNow® Sales Forecasting application enables you to project your futur
 -   **[Sales Territory Management​ release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/sales-territory-management-rn.md)**  
 The ServiceNow® Sales Territory Management​ application structures and optimizes the sales efforts of your organization based on territories. It involves overseeing daily sales activities, adjusting team assignments to verify complete customer coverage, monitoring sales performance against goals, and updating territory assignments as markets change. Sales Territory Management​ is a new application in the Zurich Patch 3 release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

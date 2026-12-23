@@ -7,7 +7,7 @@ release: zurich
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-11-26"
 reading_time_minutes: 6
 breadcrumb: [Operating systems discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
 ---
@@ -52,6 +52,10 @@ Discovery identifies and classifies information about Solaris computers.
 -   **Set the preferred IP address version for network adapter discovery**
 
     Starting with Visibility Content version 6.32.0, the IP address \[ip\_address\] field on the Network Adapter \[cmdb\_ci\_network\_adapter\] table defaults to IPv4 when adapters support both IPv4 and IPv6. To control the preferred IP version, see [Set the preferred IP version for network adapter discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/itom-visibility/set-network-adapter-preferred-ip.md).
+
+-   **Reference the main CI on discovered IP addresses**
+
+    Starting with Discovery and Service Mapping Patterns version 1.37.0, you can populate the **Owned By Configuration Item** field on discovered IP address records with a reference to the main CI by setting the **add.owned.by.attribute** property to true. For more information, see [Reference the main CI on discovered IP addresses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/populate-owned-by-field-ip-address.md).
 
 
 ## Classifier, probes, and pattern

@@ -94,15 +94,15 @@ For details about available Suites and their compatibility with ServiceNow AI Pl
 
 11. Install the application now or schedule installation for a later time.
 
-<table><thead><tr><th align="left" id="d111945e446">
+<table><thead><tr><th align="left" id="d112772e446">
 
 Installation option
 
-</th><th align="left" id="d111945e449">
+</th><th align="left" id="d112772e449">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d111945e455">
+</th></tr></thead><tbody><tr><td id="d112772e455">
 
 **Install now**
 
@@ -112,7 +112,7 @@ Procedure
 2.  Select **Install**.
 
 
-</td></tr><tr><td id="d111945e479">
+</td></tr><tr><td id="d112772e479">
 
 **Install later**
 

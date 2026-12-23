@@ -1,115 +1,17 @@
 ---
-title: Features and changes by product
-description: Review the new features and changes in this release by product.
+title: Product release notes
+description: The release includes new products. Other products were changed and updated in the release. For more information, refer to the release notes topics, which are organized by product area.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/new-features-changes.html
 release: zurich
 topic_type: reference
-last_updated: "2025-07-31"
-reading_time_minutes: 10
-breadcrumb: [Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+last_updated: "2026-11-10"
+reading_time_minutes: 3
 ---
 
-# Features and changes by product
+# Product release notes
 
-Review the new features and changes in this release by product.
-
-## New products in Zurich
-
-The Zurich release includes new products.
-
--   **AI Experiences**
-
-    [Conversation Insights release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/conversation-insights-rn.md)
-
--   **App development and low-code**
-
-    [App Engine Management Center release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/aemc-rn.md)
-
-    [Developer Sandboxes release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/developer-sandboxes-rn.md)
-
-    [Performance Analyzer release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/performance-analyzer-rn.md)
-
-    [Workflow Data Fabric Hub release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/workflow-data-fabric-rn.md)
-
--   **Financial Services Operations**
-
-    [Card data security release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/card-data-security-rn.md)
-
-    [Financial Services Operations Integration with Mastercard release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/financial-services-operations-integration-with-mastercard-rn.md)
-
--   **Healthcare and Life Sciences**
-
-    [Care Team Operations for Environmental Services release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/cto-evs-rn.md)
-
-    [Care Team Operations for Facilities release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/cto-facilities-rn.md)
-
--   **HR Service Delivery**
-
-    [HR Multi Instance Integration release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/hr-multi-instance-rn.md)
-
--   **IT Asset Management**
-
-    [Asset Audit Response release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/asset-audit-response-rn.md)
-
--   **Legal Service Delivery**
-
-    [Legal Hold Notification release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/lg-hold-notif-new-rn.md)
-
--   **Manufacturing Commercial Operations**
-
-    [Manufacturing Commercial Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/manufacturing-commercial-operations-rn.md)
-
--   **Platform Analytics**
-
-    [ServiceNow Otto for Platform Analytics release notes]()
-
--   **Sales Customer Relationship Management**
-
-    [Customer Engagement Sequences release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/customer-engagement-sequences-rn.md)
-
-    [Lead-to-Cash Process Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/lead-cash-process-management-rn.md)
-
-    [Return Merchandise Authorization release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/return-merchandise-authorization-rn.md)
-
-    [ServiceNow Otto for Sales Automation release notes]()
-
--   **ServiceNow AI Platform Security**
-
-    [Access Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/access-management-rn.md)
-
-    [Domain Separation release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/domain-separation-rn.md)
-
--   **Source-to-Pay Operations**
-
-    [ServiceNow Otto for Source-to-Pay Operations release notes]()
-
--   **Strategic Portfolio Management**
-
-    [Resource Management Workspace release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/resource-management-workspace-rn.md)
-
--   **Talent Acquisition**
-
-    [Applicant Center release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/applicant-center-rn.md)
-
-    [Hiring release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/hiring-tab-rn.md)
-
-    [Interview management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/interview-management-rn.md)
-
-
-
-    [Recruitment workspace release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/recruiter-workspace-rn.md)
-
-    [Talent profile release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/talent-profile-rn.md)
-
--   **Telecommunications, Media, and Technology**
-
-    [Customer Service Problem Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/customer-service-problem-management-rn.md)
-
-
-## Updated features and products
-
-Other products were changed and updated in the Zurich release. For more information, refer to the release notes topics, which are organized by product area.
+The release includes new products. Other products were changed and updated in the release. For more information, refer to the release notes topics, which are organized by product area.
 
 -   **[AI Experiences release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/intelligent-experiences-rn-landing.md)**  
 AI Experiences has new and updated features in the Zurich release.
@@ -175,6 +77,4 @@ Source-to-Pay Operations has new and updated features in the Zurich release.
 Strategic Portfolio Management \(formerly IT Business Management\) has new and updated features in the Zurich release.
 -   **[Telecommunications, Media, and Technology release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/technology-industry-rn-landing.md)**  
 ServiceNow® Telecommunications, Media, and Technology has new and updated applications and features in the Zurich release.
-
-**Parent Topic:**[Release notes for upgrading from Yokohama](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-n-1-landing-page.md)
 

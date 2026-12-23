@@ -18,12 +18,12 @@ Create an Adobe Cloud integration profile on your ServiceNow instance by using O
 
 ## Before you begin
 
-Role required: sam\_admin, sam\_integrator
-
 Activate the following plugins:
 
 -   Software Asset Management Professional for Adobe \(com.sn\_samp\_adobe\)
 -   Software Asset Management - SaaS License Management \(sn\_sam\_saas\_int\) from [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home)
+
+Role required: sam\_admin, sam\_integrator
 
 ## About this task
 
@@ -35,15 +35,15 @@ If you’re using Software Asset Workspace, the option to create the Adobe Cloud
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d293607e106">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d297701e106">
 
 Interface
 
-</th><th align="left" id="d293607e109">
+</th><th align="left" id="d297701e109">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d293607e115">
+</th></tr></thead><tbody><tr><td id="d297701e115">
 
 **Core UI**
 
@@ -54,7 +54,7 @@ Action
 3.  Select **Adobe Cloud Integration Profile**.
 
 
-</td></tr><tr><td id="d293607e158">
+</td></tr><tr><td id="d297701e158">
 
 **Software Asset Workspace**
 
@@ -81,7 +81,7 @@ Action
 
     The **Download subscriptions** check box is selected by default and you can't clear it.
 
-    For more information about the required roles and scopes, see [Minimal user permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/adobe-cloud-integration.md) table.
+    For more information about the required roles and scopes, see the [Minimal user permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/adobe-cloud-integration.md) table.
 
 4.  Select **Submit**.
 
@@ -113,9 +113,10 @@ Action
 
 Adobe subscription data is pulled into Software Asset Management when the **SAM - Import Adobe User Subscriptions** scheduled job runs. When the subscription data is pulled, the **SAM - Optimize Adobe Subscriptions** scheduled job runs monthly to optimize the Adobe Creative Cloud subscriptions. If complete subscription data isn't getting pulled accurately into the Software Asset Management application, see [Determine and verify Adobe subscription information in your ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/verify-adobe-info.md).
 
+**Important:** The Adobe Cloud integration doesn't include usage data by default because Adobe APIs currently don't provide usage data for subscriptions. The usage details are fetched from discovery sources such as SCCM. Activity-based reclamation criteria depend on usage data, so review the criteria before you rely on them. For further details on usage data, see [View or create software usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/view-sw-usage-workspace.md).
+
 This job completion results in the following:
 
--   An optimization candidate that consolidates three \(configurable\) or more Single App or individual product subscriptions and recommends Adobe Creative Cloud All Apps when it isn't installed.
 -   A reclamation candidate that reclaims Single App or individual product subscriptions with dual licenses when Adobe Creative Cloud All Apps is installed.
 
     Let's say, a user is subscribed to Adobe Creative Cloud All Apps and also consumes licenses for Single App or individual products such as Adobe Acrobat and Adobe Photoshop. In this dual license scenario, the Software Asset Management application recommends reclaiming the licenses for Single App or individual product subscriptions.
@@ -135,8 +136,6 @@ If you want to set up multiple integration profiles with unique connections, cre
 
 View the subscription data by navigating to **All** &gt; **SaaS License** &gt; **All User Subscriptions**. You can check the status of the **SAM - Import Adobe User Subscriptions** job by navigating to **All** &gt; **Software Asset** &gt; **Administration** &gt; **Job Results**.
 
-You can also view information about your Adobe subscriptions, compliance, and costs on the [Office 365 &amp; Adobe Cloud dashboard in Software Asset Management classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/sam-saas-subscription-dash.md).
-
 After creating an integration profile, view information about the profile in the Software Asset Workspace by navigating to **License operations** &gt; **User subscription** &gt; **Direct integration profiles**. You can select an integration profile to view the following related lists:
 
 -   Software Models
@@ -148,6 +147,8 @@ After creating an integration profile, view information about the profile in the
 -   Subscription User Exclusion Rule
 
 After creating an integration profile, you can define subscription exclusion rules to keep certain subscriptions from license cost calculations. For more information, see [Subscription exclusions for SaaS and SSO applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/subscription-exclusions.md).
+
+Review reclamation summary for the reclamation details and act accordingly. Navigate to the reclamation summary by selecting **Software Asset Workspace** &gt; **License usage** &gt; **Reclamation**. For more information, see [License usage view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/sam-workspace-workbench.md).
 
 **Related topics**  
 

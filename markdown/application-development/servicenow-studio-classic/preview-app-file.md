@@ -26,15 +26,15 @@ Role required: admin or delegated\_developer
 
 2.  Preview files from the App details page or from within an open file.
 
-<table id="choicetable_e2q_c5z_tfc"><thead><tr><th align="left" id="d326656e101">
+<table id="choicetable_e2q_c5z_tfc"><thead><tr><th align="left" id="d329335e101">
 
 Option
 
-</th><th align="left" id="d326656e104">
+</th><th align="left" id="d329335e104">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d326656e110">
+</th></tr></thead><tbody><tr><td id="d329335e110">
 
 **Preview from App details**
 
@@ -45,7 +45,7 @@ Description
 
 \[Omitted image "sn-studio-preview-app-details.png"\] Alt text: Select the Preview button.
 
-</td></tr><tr><td id="d326656e142">
+</td></tr><tr><td id="d329335e142">
 
 **Preview from an open file**
 

@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Service Graph Connectors for AI Control Tower

@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [CrowdStrike Falcon Insight, integration overview, security incident response]
 breadcrumb: [Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -46,7 +47,7 @@ CrowdStrike Falcon Insight for Security Operations
 
 </td><td>
 
-[Getting started with the CrowdStrike Falcon Insight integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/security-incident-response/get-started-with-the-crowdstrike-falcon-insight-integration.md)
+[Prerequisites for the CrowdStrike Falcon Insight integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/security-incident-response/get-started-with-the-crowdstrike-falcon-insight-integration.md)
 
 </td></tr></tbody>
 </table>

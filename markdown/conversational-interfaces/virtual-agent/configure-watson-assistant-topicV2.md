@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 6
 keywords: [IBM Watson Assistant, Virtual Agent, API]
 breadcrumb: [Integrating IBM Watson Assistant conversations, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrating Virtual Agent with IBM Watson Assistant for Assistant V2 API

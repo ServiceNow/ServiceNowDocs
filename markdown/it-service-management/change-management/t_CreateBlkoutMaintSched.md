@@ -7,8 +7,8 @@ release: zurich
 product: Change Management
 classification: change-management
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 7
+last_updated: "2026-09-10"
+reading_time_minutes: 8
 breadcrumb: [Conflict detection, Configure, Change Management, IT Service Management]
 ---
 
@@ -30,28 +30,34 @@ Conflict detection uses blackout and maintenance schedules to find potential sch
 
 Conflict detection evaluates both the parent and child configuration items \(CIs\) of any CI in scope. A blackout or maintenance schedule applied to an upstream service, or CI also captures downstream child CIs that appear in change requests. For the full list of relationships that trigger a conflict, see [Conflict detection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/c_ConflictDetection.md).
 
+## Blackout and maintenance schedules behavior
+
+After you create a schedule, conflict detection evaluates it whenever a change request provides a configuration item \(CI\) and planned start and end dates. The schedule does not block a change on its own; it feeds the conflict detection process.
+
+If a change is inside a blackout window, or outside a required maintenance window, conflict detection raises a conflict. The change request's **Conflict Status** updates, followed by a warning message and further on it is listed in the Conflict section of the form. To see when conflicts occur across schedules, view the [Conflict calendar](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/change-conflict-calendar.md). For the full set of conditions that raise a conflict, see[Conflict detection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/c_ConflictDetection.md).
+
 ## Procedure
 
 1.  Create a blackout or maintenance schedule.
 
-<table id="choicetable_p11_g2d_3t"><tbody><tr><td id="d199724e106">
+<table id="choicetable_p11_g2d_3t"><tbody><tr><td id="d202626e138">
 
 **Create a blackout schedule**
 
 </td><td>
 
 1.  Navigate to **Change** &gt; **Schedules** &gt; **Blackout Schedules**.
-2.  Click **New**.
+2.  Select **New**.
 
 
-</td></tr><tr><td id="d199724e139">
+</td></tr><tr><td id="d202626e171">
 
 **Create a maintenance schedule**
 
 </td><td>
 
 1.  Navigate to **Change** &gt; **Schedules** &gt; **Maintenance Schedules**.
-2.  Click **New**.
+2.  Select **New**.
 
 
 </td></tr></tbody>

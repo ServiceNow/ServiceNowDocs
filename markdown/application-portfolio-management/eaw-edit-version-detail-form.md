@@ -20,8 +20,6 @@ Add version labels, descriptions, and rollout dates to an Enterprise Modeling an
 |Version description|A summary of the diagram version that explains the purpose, scope, and changes introduced in the current scope of the diagram.|
 |Planned rollout date|The planned date of implementation of the diagram’s contents.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 4
 breadcrumb: [LLM topic discovery in Virtual Agent, Explore, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # LLM description and instruction guidelines for Virtual Agent topics

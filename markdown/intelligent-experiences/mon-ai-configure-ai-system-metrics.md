@@ -29,22 +29,22 @@ The metrics evaluated for an AI system come from your organization's global metr
 
 1.  Navigate to the **Monitor** tab for the AI system that you want to configure in one of the following ways:
 
-    -   Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory**. Select the AI system asset and then select the **Monitor** tab.
-    -   Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and select a system name in the **AI systems ranked by score** widget.
-    -   Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** &gt; **Evaluated sessions** and select the AI system name in the **AI system** column.
+    -   Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory**. Select the AI system asset and then select the **Monitor** tab.
+    -   Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and select a system name in the **AI systems ranked by score** widget.
+    -   Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** &gt; **Evaluated sessions** and select the AI system name in the **AI system** column.
 2.  Configure which metrics to score for this asset.
 
     **Important:** Adding more metrics increases the visibility you gain into each session, but also increases assist usage to evaluate it. Select the metrics that give you the insight you need.
 
-<table id="choicetable_configure_metrics"><thead><tr><th align="left" id="d261242e166">
+<table id="choicetable_configure_metrics"><thead><tr><th align="left" id="d270746e166">
 
 Scenario
 
-</th><th align="left" id="d261242e169">
+</th><th align="left" id="d270746e169">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d261242e175">
+</th></tr></thead><tbody><tr><td id="d270746e175">
 
 **Configuring for the first time**
 
@@ -55,7 +55,7 @@ Steps
 3.  Select the check box next to each metric that you want to evaluate for this AI system.
 
 
-</td></tr><tr><td id="d261242e211">
+</td></tr><tr><td id="d270746e211">
 
 **Modifying an existing configuration**
 

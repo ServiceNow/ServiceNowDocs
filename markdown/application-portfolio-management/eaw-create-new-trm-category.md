@@ -47,8 +47,6 @@ You can assign an owner to a TRM category, to ensure clear accountability and im
 7.  Select **Save**.
 
 
-**Parent Topic:**[Configure TRM categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-setup-trm-categories.md)
-
 **Related topics**  
 
 

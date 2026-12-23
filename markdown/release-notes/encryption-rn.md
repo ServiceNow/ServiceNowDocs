@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/encryption
 release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
-reading_time_minutes: 2
-breadcrumb: [ServiceNow AI Platform security release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+reading_time_minutes: 1
+breadcrumb: [ServiceNow AI Platform security release notes, Product release notes]
 ---
 
 # Encryption Release Notes
@@ -27,7 +27,7 @@ See [Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zur
 
     The Platform Encryption subscription bundle is a group commercial entitlement that includes Field Encryption Enterprise and Cloud Encryption.
 
-    Field Encryption Enterprise is the unlimited license of Field Encryption. The Enterprise plugin is available with the activation of the com.glide.now.platform.encryption plugin. For details, see the [Encryption and Key Management subscription bundle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/encryption-sku.md).
+    Field Encryption Enterprise is the unlimited license of Field Encryption. The Enterprise plugin is available with the activation of the com.glide.now.platform.encryption plugin. For details, see the .
 
 -   **Upgrade information**
 
@@ -61,7 +61,7 @@ The ServiceNow® Encryption Key Management application protects your data by usi
 
 ### What's deprecated or removed
 
--   **[Prepare your instance for GlideEncrypter deprecation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/check-3des.md)**
+-   ****
 
     Encrypted string keys 3DES format is no longer supported. Key Management Framework \(KMF\) is the supported format.
 

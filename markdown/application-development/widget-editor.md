@@ -39,6 +39,8 @@ The **Preview** tab renders the widget live, in a resizable and zoomable viewpor
 
 If the preview can't load, it shows the specific problem, such as a missing dependency, a timeout, an import failure, or a registration error with a **Retry** button. A widget that hasn't been built yet shows "Preview not available yet — Click Build to compile" instead of an error.
 
+While chat creates or updates a widget, a progress card appears in the **Preview** tab to show the current step. For details, see [Create a widget](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/create-a-widget.md).
+
 \[Omitted image "aiux-builder-preview.png"\] Alt text: Preview tab with resize handles and zoom controls
 
 ## Property panel

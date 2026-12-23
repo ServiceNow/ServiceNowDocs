@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/application-development/c\_ExampleGrantingAccessToConfigRecs.html
 release: zurich
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-11-24"
 reading_time_minutes: 1
 breadcrumb: [Design-time access to application tables, Table design and runtime settings, Application access settings, Contextual development environment, Learning about developing on the ServiceNow AI Platform, Building applications]
 ---
@@ -16,7 +16,7 @@ You can permit other application scopes to create configuration records on appli
 
 You can grant access to the following configuration records with these settings.
 
-<table id="table_j4n_xjc_br"><thead><tr><th>
+<table><thead><tr><th>
 
 Configuration record
 
@@ -26,34 +26,25 @@ Setting required to grant access
 
 </th></tr></thead><tbody><tr><td>
 
-Access controls
+-   Access controls
+-   Business rules
 
-</td><td rowspan="2">
+</td><td>
 
--   **Accessible from** set to **All application scopes**
--   **Can read** is selected
-
-</td></tr><tr><td>
-
-Business rules
+-   **Accessible from**: All application scopes
+-   Select **Can read**
 
 </td></tr><tr><td>
 
-Client scripts
+-   Client scripts
+-   Dictionary entry \(new field only\)
+-   UI actions
 
-</td><td rowspan="3">
+</td><td>
 
--   **Accessible from** set to **All application scopes**
--   **Can read** is selected
--   **Allow configuration** is selected
-
-</td></tr><tr><td>
-
-Dictionary entry \(new field only\)
-
-</td></tr><tr><td>
-
-UI actions
+-   **Accessible from**: All application scopes
+-   Select **Can read**
+-   Select **Allow configuration**
 
 </td></tr></tbody>
 </table>\[Omitted image "GrantingAllDesignTimeAccess.png"\] Alt text: Granting other application scopes design access permission

@@ -18,6 +18,8 @@ Starting with version 13.0.5, the GRC Risk Workspace provides a new and simplifi
 
 The Risk Workspace is highly configurable and role-driven. Being role-driven means that the Risk Workspace is customized or unique for each user or role in your organization. In the workspace, different users with specific roles can perform different functions and have views that differ from each other. The workspace also reduces the number of apps that the users must install to utilize the Risk Management application. For example, if you want to manage your IT risks, you must install only one application. The workspace makes the management and installations of apps easier. To use the Risk Workspace, you must install and activate the **GRC: Risk Management workspace** \(com.sn\_risk\_workspace\) plugin.
 
+To open the Risk Workspace, navigate to &gt; **All** &gt; **Risk** &gt; Risk Workspace.
+
 The starting point in the Risk Workspace is the Home page \[Omitted image "homepage\_risk\_workspace.jpg"\] Alt text: Home page button..
 
 The Home pages show you the complete view of the risk status across your organization. Some of the key items that you can see are the key risk indicator \(KRI\) breaches, the risk heatmaps, the risk classification and breakdown, entities at the highest risk and so on.

@@ -28,15 +28,15 @@ If you use a ServiceNow DaemonSet, a pod is running on each Kubernetes node and 
 
 -   Set parameters either during Helm chart archive installation or by modifying the Kubernetes YAML file provided by ServiceNow.
 
-<table id="choicetable_ucg_fpk_bgc"><thead><tr><th align="left" id="d179768e93">
+<table id="choicetable_ucg_fpk_bgc"><thead><tr><th align="left" id="d187153e93">
 
 Method
 
-</th><th align="left" id="d179768e96">
+</th><th align="left" id="d187153e96">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d179768e102">
+</th></tr></thead><tbody><tr><td id="d187153e102">
 
 **During Helm chart archive installation**
 
@@ -61,7 +61,7 @@ Docker tagservicenowdocker/informer_ds:X.X.X COMPANY_REPO:X.X.X
 
 `--set image.dsRepository=COMPANY_REPO –set image.dsTag=X.X.X`
 
-</td></tr><tr><td id="d179768e145">
+</td></tr><tr><td id="d187153e145">
 
 **Modifying the `k8s_informer.yaml` file**
 

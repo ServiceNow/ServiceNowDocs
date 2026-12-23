@@ -45,15 +45,15 @@ For example, a financial institution wants to improve its loan approval process 
 
 1.  Request an AI system from the Employee Center or from the Control Tower dashboard.
 
-<table id="choicetable_afh_4hk_23c"><thead><tr><th align="left" id="d117547e178">
+<table id="choicetable_afh_4hk_23c"><thead><tr><th align="left" id="d119842e178">
 
 Option
 
-</th><th align="left" id="d117547e181">
+</th><th align="left" id="d119842e181">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d117547e187">
+</th></tr></thead><tbody><tr><td id="d119842e187">
 
 **Request an AI system using AI Risk and Compliance**
 
@@ -63,7 +63,7 @@ Navigate to **All** &gt; **Self-Service** &gt; **Employee Center**. 1.  Select *
 2.  Select the **Request an AI use case** card.
 **Note:** AI Risk and Compliance Business User and AI Asset owner can complete this option.
 
-</td></tr><tr><td id="d117547e237">
+</td></tr><tr><td id="d119842e237">
 
 **Request an AI system using Control Tower**
 
@@ -97,7 +97,7 @@ For more information, see [Perform impact assessment on an AI use case](https://
 
 AI Steward or AI Center of Excellence \(AI CoE\) \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager, sn\_ai\_asset\_mgmt.ai\_asset\_owner\]: Review submitted requests for business and strategy alignment, initiate required assessments, and coordinate cross‑functional reviews. Continue to oversee the AI system through its life cycle, including inventory tracking, governance activities, and collaboration across stakeholders.
 
-For more information, see [Control Tower dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/ai-governance.md).
+For more information, see [Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/ai-governance.md).
 
 Risk and Compliance Manager \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager\]: Assess the AI system for regulatory, policy, and risk considerations. Assign risk assessments, recommend controls and attestations, and monitor compliance throughout the AI system life cycle.
 

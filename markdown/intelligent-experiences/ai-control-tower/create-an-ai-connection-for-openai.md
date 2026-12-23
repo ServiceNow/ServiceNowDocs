@@ -1,6 +1,6 @@
 ---
 title: Create an AI connection for OpenAI
-description: Create an AI connection for OpenAI in Control Tower using the  AI Service Graph Connector for OpenAI \(version 1.0.0\).
+description: Create an AI connection for OpenAI in Super Intelligence Control Tower using the  AI Service Graph Connector for OpenAI \(version 1.0.0\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/create-an-ai-connection-for-openai.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-06-30"
 reading_time_minutes: 1
-breadcrumb: [OpenAI, Service Graph Connectors for AI Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [OpenAI, Service Graph Connectors for AI Control Tower, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create an AI connection for OpenAI
 
-Create an AI connection for OpenAI in Control Tower using the  AI Service Graph Connector for OpenAI \(version 1.0.0\).
+Create an AI connection for OpenAI in Super Intelligence Control Tower using the  AI Service Graph Connector for OpenAI \(version 1.0.0\).
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: sn\_ai\_disc.discovery\_admin and sn\_cmdb\_int\_util.sgc\_admin
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Configurations** &gt; **AI connections**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Configurations** &gt; **AI connections**.
 
 2.  Select **OpenAI** from the available connectors and then select **Create connection**.
 

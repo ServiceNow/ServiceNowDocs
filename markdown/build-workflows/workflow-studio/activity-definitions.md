@@ -193,5 +193,3 @@ A UI Layout describes what properties and components to use when an activity ren
 
 [Add dynamic inputs to an activity]()
 
-[Playbook activity state mapping]()
-

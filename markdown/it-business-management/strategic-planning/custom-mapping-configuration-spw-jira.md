@@ -38,6 +38,8 @@ Role required: sn\_jira\_int.user
 
 Choose one table from Jira and one from SPW to create a mapping between them.
 
+**Note:** You can map a SPW table to only one Jira issue type.
+
 For example, if your team uses an issue type like Feature that isn’t mapped by default, you can create a new mapping. This mapping is between the Feature issue type in Jira and the Feature \[sn\_align\_core\_feature\] table in SPW.
 
 ### Procedure

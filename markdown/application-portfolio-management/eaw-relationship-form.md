@@ -89,5 +89,3 @@ Select the base entity configuration for the relationship.
 |-----|-----------|
 |Set conditions|Use the link to set M2M entity conditions using the field, operator, and value filters.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-

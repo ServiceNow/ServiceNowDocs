@@ -21,8 +21,6 @@ A system administrator with Enterprise Architecture \(formerly APM\) admin role 
 |Instructions|Detailed instruction to the application owner about the task.|
 |Allow Empty Fields|Add empty fields to the form. On selecting this field, reviewers can certify or fail a certification even if one or more certification fields are empty.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

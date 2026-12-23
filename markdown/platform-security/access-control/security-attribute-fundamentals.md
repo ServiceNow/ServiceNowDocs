@@ -1,30 +1,30 @@
 ---
-title: Security Attributes fundamentals
-description: A Security Attribute is a highly configurable piece of information about a Subject or its Environment. When used in access controls, they enable fine grain security configuration in a non-complex way.
+title: Security attributes fundamentals
+description: Security attributes are highly configurable pieces of information about a user or their session, When used in access controls, security attributes enable fine grained security configuration in a non-complex way.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/platform-security/access-control/security-attribute-fundamentals.html
 release: zurich
 product: Access Control
 classification: access-control
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-11-18"
 reading_time_minutes: 1
 breadcrumb: [Security Attributes, Access Management]
 ---
 
-# Security Attributes fundamentals
+# Security attributes fundamentals
 
-A Security Attribute is a highly configurable piece of information about a Subject or its Environment. When used in access controls, they enable fine grain security configuration in a non-complex way.
+Security attributes are highly configurable pieces of information about a user or their session, When used in access controls, security attributes enable fine grained security configuration in a non-complex way.
 
-Security Attributes offer an alternative method for access control via role definitions to currently practiced ACL\(Access Control Lists\) configuration. Security Attributes offer several advantages to ACL-based configurations:
+Security attributes offer an alternative to Access Control List \(ACL\) methods for configuring access control via role definitions. Using security attributes offers the following advantages over ACL-based configurations:
 
 -   **Better security**
 
-    Improved permissions evaluation obfuscation ensures that your organization remains secure.
+    Improved permissions evaluation obfuscation helps keep your organization secure.
 
 -   **Human readable**
 
-    Security Attributes are designed to simplify the creation and ease of use of security permissions.
+    Security attributes are designed to simplify the creation and ease of use of security permissions.
 
 -   **Flexible security**
 
@@ -32,6 +32,6 @@ Security Attributes offer an alternative method for access control via role defi
 
 -   **Logging and auditing**
 
-    Security Attributes offer detailed auditing and logging to give more insight to security measures and theory.
+    Security attributes offer detailed auditing and logging to give more insight to security measures and theory.
 
 

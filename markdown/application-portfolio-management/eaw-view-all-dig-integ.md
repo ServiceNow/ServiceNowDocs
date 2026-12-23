@@ -29,8 +29,6 @@ Role required: sn\_apm.apm\_read
 4.  Select **Digital Integrations**.
 
 
-**Parent Topic:**[Working with digital integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-work-with-digital-integrations.md)
-
 **Related topics**  
 
 

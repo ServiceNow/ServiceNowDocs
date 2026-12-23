@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Workday Financials spoke v2.2.0 is the latest version.
+Workday Financials spoke v2.2.3 is the latest version.
 
 ## Supported versions
 

@@ -32,7 +32,7 @@ The Application Portfolio Analyst and Application Portfolio User can create info
 
 3.  On the form, fill in the fields.
 
-    For field information, see [Information Objects form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/information-objects-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/information-objects-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/information-objects-form.md).
 
 4.  Select **Submit**.
 

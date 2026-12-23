@@ -7,7 +7,7 @@ release: zurich
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2026-08-31"
+last_updated: "2026-11-19"
 reading_time_minutes: 10
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
@@ -35,6 +35,21 @@ This spoke was built for Coupa version stable\_v4.2.0, but may be compatible wit
 ## Spoke requirements
 
 Create an API key in your Coupa instance and record the API key for later use. See [Coupa documentation](https://success.coupa.com/Support/Docs) for information about creating API key.
+
+## Spoke dependencies
+
+If you’re having trouble installing the app, ensure that these dependent plugins are installed:
+
+-   Utility spoke \(sn\_utility\_spoke\)
+-   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow IntegrationHub Action Step - Payload \(com.glide.hub.action\_step.payload\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   Scripted Virtual Table \(com.glide.script.vtable\)
+
+**Note:** Some of these plugins are licensable features and require appropriate licenses, if used outside the spoke implementation.
 
 ## Spoke user roles
 
@@ -171,7 +186,7 @@ Look up Contracts Stream
 
 Looks up the required contract records in Coupa using the Coupa query.
 
-</td></tr><tr><td rowspan="9">
+</td></tr><tr><td rowspan="8">
 
 Primary Data Management
 
@@ -222,14 +237,6 @@ Look up Advanced Shipment Notices Stream After Updated Date
 </td><td>
 
 Retrieves details of advance shipment notices after filtering by the specified updated at field in Coupa.
-
-</td></tr><tr><td>
-
-Look up Advance Shipment Notice by Purchase Order Line ID
-
-</td><td>
-
-Retrieves details of the advance shipment notice for the specified purchase order line ID.
 
 </td></tr><tr><td>
 

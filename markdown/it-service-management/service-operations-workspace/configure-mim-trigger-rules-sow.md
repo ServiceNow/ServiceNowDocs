@@ -7,8 +7,8 @@ release: zurich
 product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: task
-last_updated: "2025-07-31"
-reading_time_minutes: 4
+last_updated: "2026-09-10"
+reading_time_minutes: 3
 breadcrumb: [Configuring Major Incident Management in Service Operations Workspace, Setting up Major Incident Management in Service Operations Workspace, Getting started with Service Operations Workspace for ITSM, Configure, Service Operations Workspace for ITSM, IT Service Management]
 ---
 
@@ -30,9 +30,7 @@ You can also configure major incident trigger rules to directly create a major i
 
 The Major Incident Management plugin must be activated in Service Operations Workspace. For more information, see [Activate Major Incident Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/service-operations-workspace/install-mim-sow.md).
 
-Role required: sn\_mim\_sow\_admin and major\_incident\_manager or incident\_manager, admin
-
-**Note:** If you have sn\_mim\_sow\_admin role, you can access the MIM page in Admin Center page but to configure the trigger rules you must also have major\_incident\_manager or incident\_manager role along with sn\_mim\_sow\_admin role. For more information, see [Roles in Service Operations Workspace for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/service-operations-workspace/roles-in-sow.md).
+Role required: admin
 
 ## Procedure
 
@@ -90,7 +88,7 @@ Action taken on the incident when the trigger rule is executed. Possible values:
 
  -   **Propose Major Incident**: Incident is proposed as a major incident candidate when the trigger rule is executed. After it’s approved, the incident is promoted to a major incident.
 -   **Promote Major Incident**: Incident is promoted directly to a major incident when the trigger rule is executed.
- **Note:** The **Create major incident from candidate** \(**sn\_major\_inc\_mgmt.com.snc.incident .min.major\_incident\_creation**\) system property creates different behaviors depending on which options are selected.
+ **Note:** The **Create major incident from candidate** \(**sn\_major\_inc\_mgmt.com.snc.incident .mim.major\_incident\_creation**\) system property creates different behaviors depending on which options are selected.
 
  When the system property is set to **Create new**, the following behaviors occur in relation to the **Action to take values**:
 

@@ -1,6 +1,6 @@
 ---
 title: RESTMessageV2 - Scoped, Global
-description: The RESTMessageV2 API provides methods that allow you to send outbound REST messages using JavaScript.Instantiates an empty RESTMessageV2 object.Instantiates a RESTMessageV2 object using information from a REST message record.Disables forced variable substitution in outbound REST messages.Sends the REST message to the endpoint.Sends the REST message to the endpoint asynchronously. The instance does not wait for a response from the web service provider when making asynchronous calls.Gets the URL of the endpoint for the REST message.Gets the content of the REST message body.Gets the value for an HTTP header specified in the REST message.Gets HTTP headers that were set by the REST client and the associated values.Configures the REST message to save the returned response body as an attachment record.Configures the REST message to save the returned response body as an encrypted attachment record.Sets one or more URIs allowed to be redirected to. Controlling the allowed outbound URIs reduces security concerns and helps prevent URL redirect attacks that send users to malicious sites.Sets the credentials for the REST message using an existing basic auth or OAuth 2.0 profile.Sets basic authentication headers for the REST message.Associates outbound requests and the resulting response record in the ECC queue. This method only applies to REST messages sent through a MID Server.Overrides a value from the database by writing to the REST message payload. This method only applies to REST messages sent through a MID Server.Sets the endpoint for the REST message.Sets the HTTP method this REST message performs, such as GET or PUT.Sets the amount of time the REST message waits for a response from the web service provider before the request times out.Sets the log level for this message and the corresponding response.Configures the REST message to communicate through a MID Server.Sets the mutual authentication protocol profile for the REST message.Appends a parameter to the end of the request URL with the form name=value.Sets the body content to send to the web service provider when using PUT or POST HTTP methods.Sets the request body using an existing attachment record.Sets an HTTP header in the REST message to the specified value.Overrides the default requestor profile for the REST message in order to retrieve an OAuth access token associated with a different requestor.Sets a REST message function variable with the specified name from the REST message record to the specified value.Sets a REST message function variable with the specified name from the REST message record to the specified value.
+description: The RESTMessageV2 API provides methods that allow you to send outbound REST messages using JavaScript.Instantiates an empty RESTMessageV2 object.Instantiates a RESTMessageV2 object using information from a REST message record.Disables forced variable substitution in outbound REST messages.Sends the REST message to the endpoint.Sends the REST message to the endpoint asynchronously. The instance does not wait for a response from the web service provider when making asynchronous calls.Gets the URL of the endpoint for the REST message.Gets the content of the REST message body.Gets the value for an HTTP header specified in the REST message.Gets HTTP headers that were set by the REST client and the associated values.Configures the REST message to save the returned response body as an attachment record.Configures the REST message to save the returned response body as an encrypted attachment record.Sets one or more URIs allowed to be redirected to. Controlling the allowed outbound URIs reduces security concerns and helps prevent URL redirect attacks that send users to malicious sites.Sets the credentials for the REST message using an existing basic auth or OAuth 2.0 profile.Sets basic authentication headers for the REST message.Associates outbound requests and the resulting response record in the ECC queue. This method only applies to REST messages sent through a MID Server.Overrides a value from the database by writing to the REST message payload. This method only applies to REST messages sent through a MID Server.Sets the endpoint for the REST message.Sets the HTTP method this REST message performs, such as GET or PUT.Sets the amount of time the REST message waits for a response from the web service provider before the request times out.Sets the log level for this message and the corresponding response.Configures the REST message to communicate through a MID Server.Configures the REST message to make the OAuth token request through a MID Server.Sets the mutual authentication protocol profile for the REST message.Appends a parameter to the end of the request URL with the form name=value.Sets the body content to send to the web service provider when using PUT or POST HTTP methods.Sets the request body using an existing attachment record.Sets an HTTP header in the REST message to the specified value.Overrides the default requestor profile for the REST message in order to retrieve an OAuth access token associated with a different requestor.Sets a REST message function variable with the specified name from the REST message record to the specified value.Sets a REST message function variable with the specified name from the REST message record to the specified value.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/api-reference/server-api-reference/c\_RESTMessageV2API.html
 release: zurich
@@ -8,7 +8,7 @@ product: Server API Reference
 classification: server-api-reference
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 16
+reading_time_minutes: 17
 breadcrumb: [Server API reference, API reference, API implementation and reference]
 ---
 
@@ -549,6 +549,26 @@ In the following example, replace *REST\_message\_record* with the name of the R
 ```
 var sm = new sn_ws.RESTMessageV2("<REST_message_record>","get"); //Might throw exception if message doesn't exist or not visible due to scope.
 sm.setMIDServer("mid_server_name");
+```
+
+## RESTMessageV2 - setAuthMIDServer\(String midServer\)
+
+Configures the REST message to make the OAuth token request through a MID Server.
+
+|Name|Type|Description|
+|----|----|-----------|
+|midServer|String|Name of the MID Server to use. Your instance must have an active MID Server with the specified name.|
+
+|Type|Description|
+|----|-----------|
+|void| |
+
+In the following example, replace *REST\_message\_record* with the name of the REST message record from your instance.
+
+```
+var sm = new sn_ws.RESTMessageV2("<REST_message_record>","get"); //Might throw exception if message doesn't exist or not visible due to scope.
+sm.setMIDServer("mid_server_name");
+sm.setAuthMIDServer("mid_server_name");
 ```
 
 ## RESTMessageV2 - setMutualAuth\(String profileName\)

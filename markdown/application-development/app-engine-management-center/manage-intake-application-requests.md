@@ -18,7 +18,7 @@ View details of intake requests submitted by developers in App Engine Studio in 
 
 ## Before you begin
 
-Before intake requests can be displayed in AEMC, you must confirm that the Application Intake application has been properly configured. For more information, see [Configure Application Intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/app-engine-management-center/config-app-intake.md). For more information about how to submit intake requests, see [Submit your idea for app development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/application-intake/submit-intake-request.md).
+Before intake requests can be displayed in AEMC, you must confirm that the Application Intake application has been properly configured. For more information, see [Configure Application Intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/app-engine-management-center/config-app-intake.md). For more information about how to submit intake requests, see [Submit an app development idea](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/application-intake/submit-intake-request.md).
 
 App requests submitted from Creator Studio restricted users are managed on the App tab on the Requests page. For more information, see [Manage app requests from Creator Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/app-engine-management-center/manage-app-requests-creator-studio.md).
 
@@ -42,15 +42,15 @@ Role required: sn\_app\_eng\_notify.app\_engine\_admin
 
 4.  Use the **Permission type** list in the Administration section to select one of the following options for provisioning groups to this application.
 
-<table id="choicetable_ok3_pfq_vbc"><thead><tr><th align="left" id="d68123e220">
+<table id="choicetable_ok3_pfq_vbc"><thead><tr><th align="left" id="d69667e220">
 
 Permission type
 
-</th><th align="left" id="d68123e223">
+</th><th align="left" id="d69667e223">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d68123e229">
+</th></tr></thead><tbody><tr><td id="d69667e229">
 
 **Select group\(s\)**
 
@@ -62,7 +62,7 @@ Option to give one or more of the following groups permission to develop this ap
 -   Creator Studio Users
 For more information about how to control which groups show up in this list, see [Manage user groups for Application Intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/app-engine-management-center/manage-app-intake-user-groups.md).
 
-</td></tr><tr><td id="d68123e278">
+</td></tr><tr><td id="d69667e278">
 
 **I will manually provision user**
 
@@ -70,7 +70,7 @@ For more information about how to control which groups show up in this list, see
 
 Option to add groups to the application manually.
 
-</td></tr><tr><td id="d68123e287">
+</td></tr><tr><td id="d69667e287">
 
 **Do not give requestor permissions**
 

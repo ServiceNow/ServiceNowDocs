@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 5
 keywords: [Virtual Agent, designer, legacy, topic, cards, page]
 breadcrumb: [Assistant Designer Asset library interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent Designer legacy Topics page

@@ -1,6 +1,6 @@
 ---
 title: AI assets- Managed and Unmanaged
-description: Learn about managing how the AI assets are managed and unmanaged.
+description: Learn how to designate AI assets as managed or unmanaged in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/ai-assets-managed-and-unmanaged.html
 release: zurich
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [generative AI]
-breadcrumb: [AI asset inventory, AI assets, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AI asset inventory, AI assets, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI assets- Managed and Unmanaged
 
-Learn about managing how the AI assets are managed and unmanaged.
+Learn how to designate AI assets as managed or unmanaged in Super Intelligence Control Tower.
 
 ## AI assets list
 

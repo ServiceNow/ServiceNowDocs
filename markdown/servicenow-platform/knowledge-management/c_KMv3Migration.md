@@ -16,8 +16,6 @@ breadcrumb: [Exploring Knowledge Management, Knowledge Management, Manage conten
 
 When you migrate to Knowledge Management v3 from v2, you must migrate legacy knowledge content and any customizations you have made to the Knowledge Base applications.
 
-The following video provides more information on how to migrate from Knowledge Management v2 to v3.
-
 ## Knowledge Management v3 migration process
 
 When you upgrade from knowledge v2, consider a multi-step migration process. This process ensures you can access existing knowledge content and allows you to fully migrate at your own pace.

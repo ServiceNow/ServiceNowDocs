@@ -10,6 +10,9 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 2
 breadcrumb: [Setting up Zoom extension for Omnichannel Callback, Zoom extension for Omnichannel Callback, Manage people and work, Conversational Interfaces]
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
 ---
 
 # Setting up Notify Zoom connector for Zoom extension for Omnichannel Callback

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/customer-service-management/cust-central-configure-info-tab.html
 release: zurich
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-03"
 reading_time_minutes: 1
 breadcrumb: [Configure Customer Central, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -34,10 +34,11 @@ The Customer Information view displays all touch points that a customer has had 
 
     |Task|Description|
     |----|-----------|
-    |Configure your settings for the Customer Information view|Set the Customer Central properties as required.|
-    |Configure customer information lists|Configure the lists to display on the Customer Information view. For example, a list can be recent cases or recent chat interactions.|
-    |Configure customer information reports|Configure which reports to display on the Customer Information view.|
-    |Configure customer contact cards|Configure the contact card to display contact information on the Customer Information view. For example, a contact card could provide information on the contact,consumer, or account.|
+    |Activate Customer Central|Activate the Customer Central application, if it isn't already active. For more information, see [Activate Customer Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/customer-service-management/activate-customer-central.md).|
+    |Customer Central properties|Set the Customer Central properties as required.|
+    |List Configuration|Configure the lists to display on the Customer Information view. For example, a list can be recent cases or recent chat interactions.|
+    |Report Configuration|Configure which reports to display on the Customer Information view.|
+    |Contact Card Configuration|Configure the contact card to display contact information on the Customer Information view. For example, a contact card could provide information on the contact, consumer, or account.|
 
 4.  To perform a task, select **Configure**.
 

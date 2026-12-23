@@ -30,7 +30,7 @@ Only one time sheet policy can be set as a default policy.
 
 2.  Open the time sheet policy record.
 
-3.  Click the **Set as default** related link.
+3.  Select the **Set as default** related link.
 
     **Note:** The related link appears only for a time sheet policy which is not already set as the default policy.
 

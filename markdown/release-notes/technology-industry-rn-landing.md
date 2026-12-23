@@ -7,7 +7,7 @@ release: zurich
 topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Telecommunications, Media, and Technology release notes
@@ -61,5 +61,5 @@ The ServiceNow® Telecommunications Network Inventory application enables networ
 -   **[Telecommunications Service Operations Management \(TSOM\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/telecommunications-service-operations-management-rn.md)**  
 The ServiceNow® Telecommunications Service Operations Management \(TSOM\) application provides visibility into network infrastructure and enables service providers to streamline data accuracy across systems. It supports proactive issue detection, reduces downtime risk, and enables faster, data-driven decisions. Telecommunications Service Operations Management \(TSOM\) was enhanced and updated in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

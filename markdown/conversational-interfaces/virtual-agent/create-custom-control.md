@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 4
 keywords: [Virtual Agent, custom control, custom input, response control]
 breadcrumb: [Customizing Virtual Agent with custom controls, Exploring other Virtual Agent features, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create a Virtual Agent custom control

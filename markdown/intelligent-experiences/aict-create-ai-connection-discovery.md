@@ -30,7 +30,7 @@ A connector is the mechanism; an AI connection is the configured instance of a c
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Connectors**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Connectors**.
 
 2.  On the **Available Connectors** tab, select the connector that you want to use.
 

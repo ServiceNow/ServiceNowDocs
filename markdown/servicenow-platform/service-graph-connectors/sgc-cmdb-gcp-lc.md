@@ -7,7 +7,7 @@ release: zurich
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
 breadcrumb: [Reference, GCP, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -102,7 +102,7 @@ Image \[cmdb\_ci\_os\_template\]
 
 </td><td>
 
-Not applicable
+Yes
 
 </td></tr><tr><td rowspan="2">
 
@@ -264,7 +264,7 @@ Image \[cmdb\_ci\_os\_template\]
 
 </td><td>
 
-Yes
+Not applicable
 
 </td></tr><tr><td>
 
@@ -590,17 +590,25 @@ Key Value \[cmdb\_key\_value\]
 
 Not applicable
 
-</td></tr><tr><td>
+</td></tr><tr><td rowspan="2">
 
 SG-GCP Get Patch Job
 
 </td><td>
 
-Not applicable
+Network Adapter
 
 </td><td>
 
-Not applicable
+Yes
+
+</td></tr><tr><td>
+
+Server \[cmdb\_ci\_server\]
+
+</td><td>
+
+No
 
 </td></tr><tr><td>
 

@@ -32,7 +32,7 @@ Role required: sn\_apm.apm\_user
 
 3.  On the Request TRM Product Lifecycle form, fill in the fields.
 
-    For field information, see [TRM Product Lifecycle Request form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-lifecycle-request-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-lifecycle-request-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-lifecycle-request-form.md).
 
 4.  In the Approvers section, add or edit approvers for your request.
 

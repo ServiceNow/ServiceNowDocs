@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/now-platfo
 release: zurich
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 2
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+reading_time_minutes: 3
+breadcrumb: [Product release notes]
 ---
 
 # ServiceNow AI Platform administration release notes
@@ -35,7 +35,7 @@ The ServiceNow® Instance Scan engine is used to interrogate your instance for c
 -   **[Legacy Application Manager release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/legacy-application-manager-rn.md)**  
 The ServiceNow® Legacy Application Manager application enables administrators to install and manage applications. This application is deprecated as of Zurich patch 8.
 -   **[Localization Workspace release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/localization-workspace-rn.md)**  
-ServiceNow®Localization Workspace is a targeted translation management experience for content owners and translation fulfillers that you can use to manage and deliver multilingual content at scale. Localization Workspace was enhanced and updated in the Zurich release.
+ServiceNow®Language Governance Center is a targeted translation management experience for content owners and translation fulfillers that you can use to manage and deliver multilingual content at scale. Language Governance Center was enhanced and updated in the Zurich release.
 -   **[Notifications release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/notifications-rn.md)**  
 The ServiceNow® Notifications application enables you to create, manage, and send custom notifications in workflows for important events, actions, and alerts. Notifications was enhanced and updated in the Zurich release.
 -   **[ServiceNow AI Platform core feature release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/core-platform-rn.md)**  
@@ -47,5 +47,5 @@ The ServiceNow® Upgrade Console application guides you for a comprehensive and 
 -   **[SQL API Release Notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/sql-api-rn.md)**  
  The ServiceNow® Live Connect enables RaptorDB Pro users to bring their Business Intelligence \(BI\) tools to ServiceNow. Users can perform BI analytics on their ServiceNow data without mass data export. Live Connect is only available with RaptorDB Pro.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

@@ -10,7 +10,7 @@ topic_type: concept
 last_updated: "2024-12-19"
 reading_time_minutes: 1
 keywords: [Event Management, AIOps, basics, implementation]
-breadcrumb: [Configure Event Management using ServiceNow Otto for Setup, Configure, Event Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Configure Event Management using Setup Agent, Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
 # Learn the basics

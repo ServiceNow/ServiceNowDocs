@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 9
 keywords: [Using, Now Assist, Virtual Agent, AI Search, enhanced chat, dynamic window, full-page experience, full page experience, standard chat, genius results, generative AI]
 breadcrumb: [ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Using ServiceNow Otto for Virtual Agent
@@ -77,7 +78,7 @@ The following tables outline feature differences between standard, enhanced, and
 |Guest user elevation|Yes|Yes|Limited|
 |View all topics/Show all options|Yes|Yes|Yes|
 |Virtual Agent Notifications|Yes|Yes|No|
-|Post-chat survey|Yes|Yes|No|
+|Post-chat survey|Yes|Yes|Yes|
 
 |Feature|Standard chat|Enhanced chat|Premium chat|
 |-------|-------------|-------------|------------|

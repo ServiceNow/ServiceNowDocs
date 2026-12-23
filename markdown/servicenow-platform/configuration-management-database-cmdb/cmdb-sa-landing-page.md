@@ -7,7 +7,7 @@ release: zurich
 product: Configuration Management Database \(CMDB\)
 classification: configuration-management-database-cmdb
 topic_type: concept
-last_updated: "2026-07-22"
+last_updated: "2026-11-10"
 reading_time_minutes: 5
 keywords: [CMDB success advisor landing page, access CMDB success advisor, CMDB success advisor roles required, advisor cards Data Foundations HAM SAM, CMDB success advisor navigation]
 breadcrumb: [CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
@@ -167,7 +167,7 @@ Select **View insights** to open the dashboard. To update the scope, use **Manag
 
 </td></tr><tr><td>
 
-Needs installation**Note:** Shown for Data Foundations and SAM. For HAM, this state shows as **Pending install** instead.
+Needs installation**Note:** Shown for SAM. For HAM, this state shows as **Pending install** instead. Data Foundations has no installation check, so its card doesn't show this state.
 
 </td><td>
 
@@ -191,7 +191,7 @@ Select **Learn more** to install the app and gain insights with HAM.
 
 </td></tr><tr><td>
 
-Needs entitlement
+Needs entitlement**Note:** Shown for HAM and SAM. Data Foundations has no entitlement check, so its card doesn't show this state.
 
 </td><td>
 

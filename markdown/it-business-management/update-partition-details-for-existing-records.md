@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-business-management/update-partition-details-for-existing-records.html
 release: zurich
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Configure, SPM Enterprise-Wide Deployment, Strategic Portfolio Management]
 ---
@@ -25,6 +25,7 @@ Role required: admin
 -   Existing records in the project, demand, and planning item tables don't have partition details stamped. Run this scheduled job to update those records with the correct partition details based on the partition criteria EWD admin has configured.
 -   Running this job enables segmentation for access control and configuration mapping on the updated tables, ensuring that existing records are subject to the same partition-based visibility rules as newly created records.
 -   If you add new related tables to your partition configuration, you can clone this job and modify it to stamp partition values on records in those newly added tables.
+-   After you change the partition criteria for a partitioned table, the table is queued for sync automatically. You can also select **Sync partition details** on the partitioned table record to sync that table without running this job.
 
 ## Procedure
 

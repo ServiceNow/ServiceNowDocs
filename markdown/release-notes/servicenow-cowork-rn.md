@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-27"
 reading_time_minutes: 9
 keywords: [ServiceNow Cowork release notes, Cowork release notes, ServiceNow Arc release notes, Arc release notes]
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # ServiceNow Arc release notes

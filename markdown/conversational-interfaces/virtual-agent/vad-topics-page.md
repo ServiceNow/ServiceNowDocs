@@ -11,6 +11,7 @@ last_updated: "2026-04-27"
 reading_time_minutes: 8
 keywords: [Virtual Agent, Designer, home page, topics, conversational assets, subflows, actions, LLM, NLU, Large langauge model, Natural Language Understanding]
 breadcrumb: [Assistant Designer Asset library interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Assistant Designer Asset library

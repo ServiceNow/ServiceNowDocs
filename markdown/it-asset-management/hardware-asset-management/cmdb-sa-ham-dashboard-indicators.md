@@ -7,7 +7,7 @@ release: zurich
 product: Hardware Asset Management
 classification: hardware-asset-management
 topic_type: reference
-last_updated: "2026-07-23"
+last_updated: "2026-11-10"
 reading_time_minutes: 4
 keywords: [HAM advisor dashboard indicators, hardware CI normalization status, assets missing CI, CI install status vs asset state mismatch, hardware asset data quality indicators]
 breadcrumb: [Use HAM advisor, Asset and CI management, Explore, Hardware Asset Management, IT Asset Management]
@@ -17,15 +17,24 @@ breadcrumb: [Use HAM advisor, Asset and CI management, Explore, Hardware Asset M
 
 Indicators enable viewing of high-level metrics that highlight data quality, completeness, and synchronization issues across hardware assets and configuration items \(CIs\).
 
+## CIs included in the indicator counts
+
+Every indicator except Assets missing CI and Assets created for virtual CIs counts a CI only when both of the following conditions are true:
+
+-   The **Operational status** field of the CI is set to Operational.
+-   The class of the CI matches a model category in the dashboard scope, and the **Asset class** field of that model category is set to Hardware \[alm\_hardware\].
+
+The conditions in the entry for an indicator apply in addition to these two conditions.
+
 ## CMDB success advisor for HAM dashboard indicators
 
 -   **Assets created for virtual CIs**
 
-    Total number of virtual CI assets in the Hardware \[alm\_hardware\] table created daily, where the life cycle stage of CI is operational, the asset field is not empty, and the CI is marked as virtual.
+    Total number of CI records from the Computer \[cmdb\_ci\_computer\] class where the **Is Virtual** field is true and the **Asset** field is not empty, measured daily. The class of the CI matches the CI class of a model category in the dashboard scope.
 
 -   **Assets missing CI**
 
-    Total number of hardware assets in the Hardware \[alm\_hardware\] table missing a linked CI from the Hardware \[cmdb\_ci\_hardware\] class, measured daily, where the CI is operational, the asset is actively in use, and no CI is linked to the asset.
+    Total number of hardware assets from the Hardware \[alm\_hardware\] table with the **State** field set to In use and the **Configuration Item** field empty, measured daily. The model category of the asset is in the dashboard scope.
 
 -   **CIs by normalization status**
 
@@ -49,7 +58,7 @@ Indicators enable viewing of high-level metrics that highlight data quality, com
 
 -   **CIs missing asset**
 
-    Total number of CI records from the Hardware \[cmdb\_ci\_hardware\] class missing a linked asset, measured daily, where the life cycle stage of CI is operational and no asset is associated with the CI.
+    Total number of CI records from the Hardware \[cmdb\_ci\_hardware\] class missing a linked asset, measured daily, where the Asset field of the CI is empty.
 
 -   **CIs missing assigned to**
 
@@ -69,11 +78,11 @@ Indicators enable viewing of high-level metrics that highlight data quality, com
 
 -   **CIs missing model ID**
 
-    Total number of CI records from the Hardware \[cmdb\_ci\_hardware\] class missing a model ID, measured daily, where the CI doesn’t have a model ID or model display name specified.
+    Total number of CI records from the Hardware \[cmdb\_ci\_hardware\] class missing a model ID, measured daily, where the CI doesn’t have a model ID or model display name specified.A CI is also counted when its model is named Unknown. The list opened from the CIs missing model ID card uses the same conditions.
 
 -   **CIs missing model name**
 
-    Total number of CI records from the Hardware \[cmdb\_ci\_hardware\] class missing a model name, measured daily, where the CI doesn’t have a model name specified, with or without a model ID.
+    Total number of CI records from the Hardware \[cmdb\_ci\_hardware\] class missing a model name, measured daily, where the CI doesn’t have a model name specified, with or without a model ID.A CI is also counted when its model is named Unknown. The list opened from the CIs missing model name card uses the same conditions.
 
 -   **CIs missing model number**
 

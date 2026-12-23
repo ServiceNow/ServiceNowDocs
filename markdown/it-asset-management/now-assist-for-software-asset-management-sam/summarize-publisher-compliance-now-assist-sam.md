@@ -8,7 +8,7 @@ product: Now Assist for Software Asset Management \(SAM\)
 classification: now-assist-for-software-asset-management-sam
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [Use generative AI skills, ServiceNow Otto for Software Asset Management \(SAM\), Software Asset Management, IT Asset Management]
 ---
 
@@ -52,7 +52,7 @@ ServiceNow Otto for Software Asset Management \(SAM\) \[sn\_now\_assist\_sam\] -
 
 ## About this task
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 **Note:** The Now LLM Service is no longer the default model provider for new or inactive AI assets. A third-party LLM is now selected by default, while existing configurations using the Now LLM Service continue unchanged. The Now LLM Service is still available for manual selection.
 
@@ -82,15 +82,15 @@ Use a publisher summary to review the compliance status of all products from one
 
 5.  You can perform the following actions on the generated summary.
 
-<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d290245e284">
+<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d294339e280">
 
 Action
 
-</th><th align="left" id="d290245e287">
+</th><th align="left" id="d294339e283">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d290245e293">
+</th></tr></thead><tbody><tr><td id="d294339e289">
 
 **Copy to clipboard icon**
 
@@ -98,7 +98,7 @@ Description
 
 Copies the summary to a clipboard.
 
-</td></tr><tr><td id="d290245e302">
+</td></tr><tr><td id="d294339e298">
 
 **Refresh icon**
 
@@ -106,7 +106,7 @@ Copies the summary to a clipboard.
 
 Regenerates the publisher summary.
 
-</td></tr><tr><td id="d290245e311">
+</td></tr><tr><td id="d294339e307">
 
 **Feedback**
 

@@ -11,6 +11,7 @@ last_updated: "2026-10-16"
 reading_time_minutes: 1
 keywords: [Virtual Agent, LLM]
 breadcrumb: [Premium chat, Using ServiceNow Otto for Virtual Agent, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Prerequisites for premium chat

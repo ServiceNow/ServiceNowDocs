@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 2
-breadcrumb: [Operational Technology release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Operational Technology release notes, Product release notes]
 ---
 
 # Service Graph Connector for Microsoft Defender for IoT \(Azure\) release notes

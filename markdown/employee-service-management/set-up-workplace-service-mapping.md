@@ -24,8 +24,6 @@ For Workplace Service Delivery to work with Workplace Indoor Mapping install bot
 
 Synchronize the Indoor Mapping map data and map objects to work with Workplace Service Delivery, see [Configure Workplace Indoor Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/wsd-integration-indoor-mapping.md).
 
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/wsm-mappedin-credentials.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/wsm-mappedin-credentials.md)**  
-
 -   **[Customize the map properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/wsm-configure-map-properties.md)**  
 Customize how buildings, floors, and spaces appear on the map by configuring Workplace Space Mapping properties.
 
@@ -35,6 +33,4 @@ Customize how buildings, floors, and spaces appear on the map by configuring Wor
 
 
 [Configure Workplace Indoor Mapping]()
-
-[Configure Mappedin]()
 

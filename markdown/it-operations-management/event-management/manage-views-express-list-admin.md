@@ -149,15 +149,15 @@ Add an alert tag filter condition
 
 5.  Assign users and groups to the Express List view.
 
-<table id="choicetable_lyp_4hp_k1c"><thead><tr><th align="left" id="d764073e375">
+<table id="choicetable_lyp_4hp_k1c"><thead><tr><th align="left" id="d784121e375">
 
 Task
 
-</th><th align="left" id="d764073e378">
+</th><th align="left" id="d784121e378">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d764073e384">
+</th></tr></thead><tbody><tr><td id="d784121e384">
 
 **Assign a user to the selected Express List view**
 
@@ -169,7 +169,7 @@ Procedure
 4.  Select the save icon \[Omitted image "save-icon.png"\].
 
 
-</td></tr><tr><td id="d764073e424">
+</td></tr><tr><td id="d784121e424">
 
 **Assign a user group to the selected Express List view**
 

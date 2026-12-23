@@ -64,3 +64,5 @@ For more information about creating custom lists, see [Creating custom lists on 
 
 [Kiosk Indoor Mapping]()
 
+[Workplace entities in Workplace Central]()
+

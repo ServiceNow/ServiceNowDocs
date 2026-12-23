@@ -57,12 +57,13 @@ The Amazon AWS - Storage \(LP\) pattern creates the following relationships and 
 |Block Endpoint \[cmdb\_ci\_endpoint\_block\]|Implement End Point To::Implement End Point From|Storage Volume \[cmdb\_ci\_storage\_volume\]|
 |Availability Zone \[cmdb\_ci\_availability\_zone\]|Contains::Contained by|Storage Volume \[cmdb\_ci\_storage\_volume\]|
 |Storage Volume \[cmdb\_ci\_storage\_volume\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
+|Storage Volume \[cmdb\_ci\_storage\_volume\]|Hosted on::Hosts|AWS Outpost Infrastructure \[cmdb\_ci\_aws\_outpost\_infrastructure\]|
 
 |CI|Field|Referenced CI|
 |---|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Storage Volume \[cmdb\_ci\_storage\_volume\]|
 
-## AWS Tag discovery
+## AWS tag discovery
 
 The Amazon AWS - Storage \(LP\) pattern collects tags and populates them in the Key Value \[cmdb\_key\_value\] table.
 
@@ -73,4 +74,9 @@ The Amazon AWS - Storage \(LP\) pattern collects tags and populates them in the 
 |Configuration item \[configuration\_item\]|References the Storage Volume \[cmdb\_ci\_storage\_volume\] table.|
 
 **Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
+
+**Related topics**  
+
+
+[AWS Outpost pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/aws-outpost-pattern.md)
 

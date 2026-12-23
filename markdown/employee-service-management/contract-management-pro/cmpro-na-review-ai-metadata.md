@@ -31,15 +31,15 @@ To receive notifications when AI agents complete metadata extraction, ensure tha
 
 1.  Open a contract repository record where you want to review the extract information.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d417032e90">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d422811e90">
 
 Method
 
-</th><th align="left" id="d417032e93">
+</th><th align="left" id="d422811e93">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d417032e99">
+</th></tr></thead><tbody><tr><td id="d422811e99">
 
 **Contract Workspace**
 
@@ -52,7 +52,7 @@ Steps
 5.  Select the contract repository record.
 
 
-</td></tr><tr><td id="d417032e147">
+</td></tr><tr><td id="d422811e147">
 
 **Workspace used by your application**
 
@@ -64,7 +64,7 @@ Steps
 4.  Select the contract repository record.
 
 
-</td></tr><tr><td id="d417032e174">
+</td></tr><tr><td id="d422811e174">
 
 **Email notification**
 

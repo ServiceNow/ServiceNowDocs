@@ -1,6 +1,6 @@
 ---
 title: Mapping Citrix XenApp and Presentation Server services
-description: Service Mapping can discover application services containing Citrix XenApp, Presentation Server, and Citrix Usage Collector.Map an application service containing Citrix XenApps, Presentation Servers, and Citrix Usage Collectors and verify that Service Mapping discovered all Citrix components correctly.
+description: Service Mapping can discover service instances containing Citrix XenApp, Presentation Server, and Citrix Usage Collector.Map a service instance containing Citrix XenApps, Presentation Servers, and Citrix Usage Collectors and verify that Service Mapping discovered all Citrix components correctly.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/mapping-services-citrix.html
 release: zurich
@@ -9,12 +9,12 @@ classification: service-mapping
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 4
-breadcrumb: [Map a single application service using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map a single service instance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
 # Mapping Citrix XenApp and Presentation Server services
 
-Service Mapping can discover application services containing Citrix XenApp, Presentation Server, and Citrix Usage Collector.
+Service Mapping can discover service instances containing Citrix XenApp, Presentation Server, and Citrix Usage Collector.
 
 ## Discovered components
 
@@ -147,11 +147,11 @@ Top-down
 Citrix Application Icon Path
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
+</table>**Parent Topic:**[Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
 
 ## Map Citrix XenApp and Presentation Server services
 
-Map an application service containing Citrix XenApps, Presentation Servers, and Citrix Usage Collectors and verify that Service Mapping discovered all Citrix components correctly.
+Map a service instance containing Citrix XenApps, Presentation Servers, and Citrix Usage Collectors and verify that Service Mapping discovered all Citrix components correctly.
 
 ### Before you begin
 
@@ -211,9 +211,9 @@ Role required: service\_mapping\_admin
 
         It may take a few minutes.
 
-    2.  Review the application service map and make sure that it resembles in the following example.
+    2.  Review the service map and make sure that it resembles in the following example.
 
-        \[Omitted image "Citrix-XenApp-top-down-map.png"\] Alt text: Check the result of mapping an application service containing the XenApp Servers and other environment components.
+        \[Omitted image "Citrix-XenApp-top-down-map.png"\] Alt text: Check the result of mapping a service instance containing the XenApp Servers and other environment components.
 
 
 If the mapping result is not as you expected, perform basic troubleshooting.
@@ -268,7 +268,7 @@ Download and install PowerShell SDK for Citrix XenApp on all servers hosting Cit
 
 </td></tr><tr><td>
 
-The application service map shows the Citrix Delivery Controller, but does not include the Citrix XenApp, Citrix Presentation Server or Citrix Usage Collector.
+The service map shows the Citrix Delivery Controller, but does not include the Citrix XenApp, Citrix Presentation Server or Citrix Usage Collector.
 
 </td><td>
 
@@ -276,7 +276,7 @@ The icon path you defined is incorrect.
 
 </td><td>
 
-Verify the icon path and reenter it in the entry point attributes for the application service.
+Verify the icon path and reenter it in the entry point attributes for the service instance.
 
 </td></tr></tbody>
 </table>

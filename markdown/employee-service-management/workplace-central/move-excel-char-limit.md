@@ -66,3 +66,7 @@ The Excel columns must be within the specified length to create a move project.
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+

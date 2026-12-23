@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-07-20"
 reading_time_minutes: 5
-breadcrumb: [Now Assist and agentic AI release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Now Assist and agentic AI release notes, Product release notes]
 ---
 
 # Operational Technology \(OT\) Manager Foundation release notes
@@ -103,7 +103,7 @@ The ServiceNow® OT Manager Foundation application helps streamline processes in
 
 ### What's changed
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
     The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 

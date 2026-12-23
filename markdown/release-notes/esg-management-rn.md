@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 2
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Operational Sustainability Management release notes
@@ -42,5 +42,5 @@ See [Operational Sustainability Management \(formerly Environmental, Social, and
 -   **[ServiceNow Otto for Operational Sustainability Management Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-for-esg-management-rn.md)**  
 The ServiceNow® ServiceNow Otto for Operational Sustainability Management application brings generative AI to Operational Sustainability Management. ServiceNow Otto for Operational Sustainability was enhanced and updated in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

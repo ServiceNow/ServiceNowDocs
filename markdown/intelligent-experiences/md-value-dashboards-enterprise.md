@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/md-value-dashboards-enterprise.html
 release: zurich
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 6
 breadcrumb: [Dashboards, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
 ---
@@ -16,7 +16,7 @@ The Value dashboard provides real-time visibility into the productivity gains an
 
 The Value dashboard aggregates metrics across all deployed AI agents and systems, enabling you to understand the business impact of your Control Tower implementation. Use this dashboard to track productivity improvements, monitor financial returns, compare agent performance, and communicate value to stakeholders.
 
-To view the Value dashboard on Control Tower, navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Value**.\[Omitted image "mv-value-dashboard.png"\] Alt text: View the Value dashboard and the different value metrics.
+To view the Value dashboard on Control Tower, navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Value**.\[Omitted image "mv-value-dashboard.png"\] Alt text: View the Value dashboard and the different value metrics.
 
 **Note:** All metrics on the Value dashboard default to the last 30 days. Use the time period selector in the top-right corner to adjust the date range and view metrics for different time periods \(for example, last 7 days, last 90 days, or a custom range\).
 

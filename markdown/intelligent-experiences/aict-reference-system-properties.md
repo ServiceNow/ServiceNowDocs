@@ -1,19 +1,19 @@
 ---
-title: System properties for Super Intelligence Control Tower
-description: Several system properties that affect core Control Tower are available.
+title: System properties
+description: Several system properties that affect Super Intelligence Control Tower are available.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/aict-reference-system-properties.html
 release: zurich
 topic_type: reference
-last_updated: "2026-06-10"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Reference, Super Intelligence Control Tower, Enable AI experiences]
 ---
 
-# System properties for Super Intelligence Control Tower
+# System properties
 
-Several system properties that affect core Control Tower are available.
+Several system properties that affect Super Intelligence Control Tower are available.
 
 These properties exist in the System Properties \[sys\_properties\] table. The admin role is necessary to set system properties.
 

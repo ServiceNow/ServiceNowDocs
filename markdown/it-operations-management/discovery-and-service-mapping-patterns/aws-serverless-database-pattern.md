@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-01-02"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Amazon AWS Serverless Database, Amazon Aurora Serverless, RDS database discovery, AWS discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -134,9 +134,9 @@ Operational status of the cluster. Default value is Operational.
 |Netmask \[netmask\]|Netmask for the IP address. Value is set to 0.0.0.0.|
 |Name \[name\]|IP address of the database cluster.|
 
-## CI relationships
+## CI relationships and references
 
-The Amazon AWS Serverless Database pattern creates these relationships to support AWS database discovery.
+The Amazon AWS Serverless Database pattern creates these relationships and references to support AWS database discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -148,8 +148,11 @@ The Amazon AWS Serverless Database pattern creates these relationships to suppor
 |AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|Contains::Contained by|Availability Zone \[cmdb\_ci\_availability\_zone\]|
 |Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
 |Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
-|Key Value \[cmdb\_key\_value\]|References|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
-|Key Value \[cmdb\_key\_value\]|References|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
 
 ## AWS Tag discovery
 

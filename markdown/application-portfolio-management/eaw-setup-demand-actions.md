@@ -16,11 +16,6 @@ Demand actions enable you to initiate structured responses to architectural insi
 
 Configuring demand actions is essential to transform architectural insights into operational outcomes. You can add a new demand action or edit an existing one.
 
--   **[Add or edit a demand action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-add-edit-demand-action.md)**  
-Add or edit a demand action that help you enhance the capability of the applications in the Enterprise Architecture Workspace.
-
-**Parent Topic:**[Configure EA Workspace using the Setup page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-config-eaw-using-setup-page.md)
-
 **Related topics**  
 
 

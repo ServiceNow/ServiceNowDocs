@@ -55,7 +55,7 @@ You can synchronize your changes while in offline mode in one of the following w
 -   From the Offline Mode screen, toggle off the **Offline Mode** button.
 -   From the Outbox screen, tap **Sync All**.
 
-**Note:** After the synchronization completes, you are back online and your offline cache is deleted.
+**Note:** After the synchronization completes, you are back online and your offline cache remains on the device
 
 ## Cache expiration
 

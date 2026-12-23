@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Navex EthicsPoint spoke v1.0.3 is the latest version.
+Navex EthicsPoint spoke v1.0.5 is the latest version.
 
 ## Spoke dependencies
 

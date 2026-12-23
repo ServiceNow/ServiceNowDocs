@@ -134,8 +134,6 @@ Collects inputs from a user during a playbook run to use later in the playbook.
 Add branches for activities and stages that run in parallel to another branch of activities and stages.
 -   **[Add dynamic inputs to an activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/add-dynamic-inputs-to-activity.md)**  
 Configure your activity to show a certain set of fields based on the value of another input, such as a selected catalog item, selected decision table, or even a REST API response.
--   **[Playbook activity state mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-activity-state-mapping.md)**  
-Use playbook activity state mapping to override the status of a playbook card.
 
 **Parent Topic:**[Building playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/building-a-process.md)
 

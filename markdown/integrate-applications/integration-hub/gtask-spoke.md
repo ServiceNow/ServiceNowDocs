@@ -30,7 +30,7 @@ API version v1.
 
 ## Spoke version
 
-Google Tasks spoke v1.4.0 is the latest version.
+Google Tasks spoke v1.4.1 is the latest version.
 
 ## Spoke subflows
 

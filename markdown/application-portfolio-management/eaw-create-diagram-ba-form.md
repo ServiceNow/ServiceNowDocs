@@ -113,9 +113,7 @@ Folder
 Name of the Lucid folder. Select the folder where you want to save the diagram. When you select a folder, its sub folders are displayed.**Note:** This field appears only when you select Lucidchart in the Diagramming tool field.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Create a Lucidchart diagram for a business application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-create-lucid-diagram-ba.md)

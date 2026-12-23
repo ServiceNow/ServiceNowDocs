@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/application-portfolio-management/update-tpm-data.html
 release: zurich
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-19"
 reading_time_minutes: 2
 breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture \(formerly Application Portfolio Management\)]
 ---
@@ -46,7 +46,7 @@ Selecting a TLM lifecycle record identifier displays more information about the 
 
 4.  Select the relevant business application.
 
-5.  Select the three-dot menu \(\[Omitted image "icon-three-dot-menu.png"\] Alt text:\) and select **Update TLM Data**.
+5.  Select the three-dot menu \(\[Omitted image "icon-three-dot-menu.png"\] Alt text:\) and select .
 
 
 ## Result

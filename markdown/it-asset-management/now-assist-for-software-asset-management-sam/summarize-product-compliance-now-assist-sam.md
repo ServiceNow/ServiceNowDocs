@@ -52,7 +52,7 @@ Software Asset Management Professional \[com.snc.samp\]
 
 ## About this task
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 **Note:** The Now LLM Service is no longer the default model provider for new or inactive AI assets. A third-party LLM is now selected by default, while existing configurations using the Now LLM Service continue unchanged. The Now LLM Service is still available for manual selection.
 
@@ -86,15 +86,15 @@ When you run reconciliation with grouping, product summarization and recommended
 
 6.  You can perform the following actions on the generated summary.
 
-<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d265694e279">
+<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d269914e275">
 
 Action
 
-</th><th align="left" id="d265694e282">
+</th><th align="left" id="d269914e278">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d265694e288">
+</th></tr></thead><tbody><tr><td id="d269914e284">
 
 **Copy to clipboard icon**
 
@@ -102,7 +102,7 @@ Description
 
 Copies the summary to a clipboard.
 
-</td></tr><tr><td id="d265694e297">
+</td></tr><tr><td id="d269914e293">
 
 **Refresh icon**
 
@@ -110,7 +110,7 @@ Copies the summary to a clipboard.
 
 Regenerates the product summary and recommended actions.
 
-</td></tr><tr><td id="d265694e306">
+</td></tr><tr><td id="d269914e302">
 
 **Feedback**
 

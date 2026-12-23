@@ -26,15 +26,15 @@ Role required: sn\_wsd\_core.workplace\_user
 
 1.  Navigate to the Make a Reservation page from any of the following starting points.
 
-<table id="choicetable_oxk_tfj_zsb"><thead><tr><th align="left" id="d174495e68">
+<table id="choicetable_oxk_tfj_zsb"><thead><tr><th align="left" id="d179657e68">
 
 Location
 
-</th><th align="left" id="d174495e71">
+</th><th align="left" id="d179657e71">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d174495e77">
+</th></tr></thead><tbody><tr><td id="d179657e77">
 
 **From application navigator**
 
@@ -42,7 +42,7 @@ Steps
 
 Navigate to **Workplace Reservation Management** &gt; **Portal** &gt; **New Reservation**.
 
-</td></tr><tr><td id="d174495e98">
+</td></tr><tr><td id="d179657e98">
 
 **Employee Center**
 
@@ -79,7 +79,7 @@ Navigate to **Workplace Reservation Management** &gt; **Portal** &gt; **New Rese
 
     **Note:** While browsing near a person, if there are any private spaces, then they are not displayed in the search result.
 
-    **Note:** You can switch between the **Card view** tab and **Schedule view** tab to review the availability of workplace items. If your company uploads floor maps, view the maps using Mappedin or Indoor Mapping. For more information on how to use floor maps, refer to [Workplace Space Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/wsm-mappedin-admin.md).
+    **Note:** You can switch between the **Card view** tab and **Schedule view** tab to review the availability of workplace items. If your company uploads floor maps, view the maps using Indoor Mapping. For more information on how to use floor maps, refer to [Workplace Space Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/wsm-mappedin-admin.md).
 
 5.  Sort the workplace items in alphabetical order or by using a filter with the **Show filter** option.
 

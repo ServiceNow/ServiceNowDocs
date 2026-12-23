@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AWS, Discovery, ITOM, Pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -162,14 +162,17 @@ Operational status \[operational\_status\]
 Operational status of the resource. Default value is Operational.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-The Amazon AWS - CloudHSM HSM - Extended Inventory \(LP\) pattern creates these relationships to support AWS CloudHSM HSM discovery.
+The Amazon AWS - CloudHSM HSM - Extended Inventory \(LP\) pattern creates these relationships and references to support AWS CloudHSM HSM discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
-|AWS CloudHSM HSM \[cmdb\_aws\_cloudhsm\_hsm\]|References|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|AWS CloudHSM HSM \[cmdb\_aws\_cloudhsm\_hsm\]|Configuration Item \[configuration\_item\]|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 
 **Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
 

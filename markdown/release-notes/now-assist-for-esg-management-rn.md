@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2025-11-05"
 reading_time_minutes: 4
 keywords: [AI agents, agentic AI, AI agents, agentic AI, AI agents, agentic AI, AI agents, agentic AI]
-breadcrumb: [Operational Sustainability Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Operational Sustainability Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Operational Sustainability Management Management release notes
@@ -23,7 +23,7 @@ The ServiceNow® ServiceNow Otto for Operational Sustainability Management appli
 
 [Zurich Patch 4](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-4.md)
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default \(December 2025; changed to off by default in December 2026\)**
 
     The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -73,7 +73,7 @@ The ServiceNow® ServiceNow Otto for Operational Sustainability Management appli
 
 ### What's changed
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
     The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 

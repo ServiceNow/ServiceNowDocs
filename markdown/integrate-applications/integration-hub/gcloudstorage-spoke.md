@@ -7,7 +7,7 @@ release: zurich
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2025-12-09"
+last_updated: "2026-12-12"
 reading_time_minutes: 5
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Cloud Storage spoke v1.1.1 is the latest version.
+Google Cloud Storage spoke v1.1.2 is the latest version.
 
 ## Spoke dependencies
 

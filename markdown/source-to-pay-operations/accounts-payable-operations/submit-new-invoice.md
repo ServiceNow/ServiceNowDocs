@@ -26,15 +26,15 @@ Role required: Supplier
 
 2.  On the **Submit new invoice** form, enter the following details.
 
-<table id="choicetable_v1q_w5z_zxb"><thead><tr><th align="left" id="d154105e74">
+<table id="choicetable_v1q_w5z_zxb"><thead><tr><th align="left" id="d155872e74">
 
 Question
 
-</th><th align="left" id="d154105e77">
+</th><th align="left" id="d155872e77">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d154105e83">
+</th></tr></thead><tbody><tr><td id="d155872e83">
 
 **What type of invoice are you submitting?**
 

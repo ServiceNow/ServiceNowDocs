@@ -50,3 +50,5 @@ Lux Lab builds the application, compiling and bundling the source code into depl
 
 Preview and test your changes on your instance.
 
+**Parent Topic:**[Using Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/using-lux-lab.md)
+

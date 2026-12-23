@@ -20,7 +20,7 @@ Creator skills are AI-powered agents within ServiceNow that assist users by auto
 
 Creator skills operate within generative AI and are governed by ServiceNow's AI governance and control framework. Each suggestion is tracked, and users can accept, reject, cancel, or ignore recommendations. This feedback loop helps improve skill performance and informs adoption metrics.
 
-To view the ServiceNow AI Creator skills dashboard on Control Tower, navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Creator skills**.\[Omitted image "aict-snow-ai-creator-skills.png"\] Alt text: The ServiceNow AI Creator skills dashboard with different widgets displaying the insights.
+To view the ServiceNow AI Creator skills dashboard on Super Intelligence Control Tower, navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Creator skills**.\[Omitted image "aict-snow-ai-creator-skills.png"\] Alt text: The ServiceNow AI Creator skills dashboard with different widgets displaying the insights.
 
 ## Skill Satisfaction
 

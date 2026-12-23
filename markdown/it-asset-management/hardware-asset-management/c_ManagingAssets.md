@@ -93,12 +93,14 @@ The following is a list of fields that are synchronized.
 
 Any item that is provided as a service or sold to your customer is tracked as an Install Base Item \(IBI\). The Model category table associates Asset, CI, and Install Base Item \(IBI\). The synchronization between the asset and IBI is through the CSDM Life Cycle Stage and Status fields.
 
-When the CSDM \(csdm.lifecycle.migration.activated\) plugin is activated on your ServiceNow instance, synchronization of the CSDM Lifecycle fields between the asset and CI depends on the **csdm.lifecycle.sync.between.ci.and.asset.activated** system property. If you are upgrading to the Xanadu release, this system property is set to **false** by default. Synchronization between the asset and CI happens in one of the following ways:
+When the **csdm.lifecycle.migration.activated** system property is set to **true** on your ServiceNow instance, synchronization of the CSDM Lifecycle fields between the asset and CI depends on the **csdm.lifecycle.sync.between.ci.and.asset.activated** system property. If you are upgrading to the Xanadu release, this system property is set to **false** by default. Synchronization between the asset and CI happens in one of the following ways:
 
 -   When the system property is set to **false**, synchronization of the CSDM Lifecycle fields is through the legacy State and Substate fields.
 -   When the system property is set to **true**, the CSDM Life Cycle Stage and Status fields are directly synchronized.
 
-**Note:** If you are activating the CSDM \(csdm.lifecycle.migration.activated\) plugin on your ServiceNow instance for the first time, and you have custom States and Substates for the asset or CI, then make sure to configure mapping between the legacy fields and the CSDM Lifecycle fields. For more information, see [Enabling life-cycle sync from legacy-to-asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/csdm-life-cycle-standard-values.md).
+**Note:**
+
+If you are setting the **csdm.lifecycle.migration.activated** system property to **true** for the first time, and you have custom States and Substates for the asset or CI, then make sure to configure mapping between the legacy fields and the CSDM Lifecycle fields. For more information, see [Enabling life-cycle sync from legacy-to-asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/csdm-life-cycle-standard-values.md).
 
 \[Omitted image "mmasset0021795-asset-ci-ibi-sync.svg"\] Alt text: Synchronization of status fields
 
@@ -110,13 +112,13 @@ When the CSDM \(csdm.lifecycle.migration.activated\) plugin is activated on your
     -   The Status and Substatus fields of the CI change to Installed and In use.
 -   **Synchronization of updates from IBI to asset and CI**
 
-    Updates made to the Life Cycle Stage and Life Cycle Stage Status fields of an IBI asset are synchronized with the legacy State and Substate fields of the asset through the CSDM fields. The legacy fields of the asset are then synchronized with the associated CI. For example, when the life Life Cycle Stage and Life Cycle Stage Status fields of an IBI asset are updated to Defective and In Stock, synchronization happens as follows.
+    Updates made to the Life Cycle Stage and Life Cycle Stage Status fields of an IBI asset are synchronized with the legacy State and Substate fields of the asset through the CSDM fields. The legacy fields of the asset are then synchronized with the associated CI. For example, when the life Life Cycle Stage and Life Cycle Stage Status fields of an IBI asset are updated to In Stock and Defective, synchronization happens as follows.
 
     1.  The Life Cycle Stage and Life Cycle Stage Status of the asset change to In Stock and Defective. These field values are synchronized with the State and Substate fields of the asset.
     2.  The State and Substate fields of the asset are then synchronized with the corresponding fields of the associated CI.
 -   **Synchronization of updates from CI to asset and IBI**
 
-    Updates made to the Status and Substatus fields of a CI are synchronized with the corresponding fields of the asset. The legacy fields of the asset are then synchronized with the Life Cycle Stage and Life Cycle Stage Status fields of the IBI asset through the CSDM fields. For example, when the Status and Substatus fields of a CI are updated to Retired and Donated, the corresponding fields of the asset change. The changes from the asset are synchronized with the IBI asset and the Life Cycle Stage and Life Cycle Stage Status fields change to End of Life and Retired.
+    Updates made to the Status and Substatus fields of a CI are synchronized with the corresponding fields of the asset. The legacy fields of the asset are then synchronized with the Life Cycle Stage and Life Cycle Stage Status fields of the IBI asset through the CSDM fields. For example, when the Status and Substatus fields of a CI are updated to Retired and Donated, the corresponding fields of the asset change. The changes from the asset are synchronized with the IBI asset and the Life Cycle Stage and Life Cycle Stage Status fields change to End of Life and Donated.
 
 
 \[Omitted image "mmasset0021795-asset-ci-ibi-sync-new.svg"\] Alt text: Synchronization through CSDM fields

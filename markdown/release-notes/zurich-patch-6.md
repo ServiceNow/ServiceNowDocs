@@ -7,7 +7,7 @@ release: zurich
 topic_type: reference
 last_updated: "2026-02-05"
 reading_time_minutes: 62
-breadcrumb: [Available patches and hotfixes, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Zurich Patch 6
@@ -18,15 +18,13 @@ The Zurich Patch 6 release contains important problem fixes.
     -   Build date: 02-02-2026\_1554
     -   Build tag: glide-zurich-07-01-2025\_\_patch6-01-16-2026
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
 **Note:** This ServiceNow AI Platform® major family release is now available in ServiceNow's Regulated Market environments. For more information about services available in isolated environments, see [KB0743854](https://support.servicenow.com/kb_view.do?sysparm_article=KB0743854).
 
 For a downloadable, sortable version of the fixed problems in this release, click [here](https://downloads.docs.servicenow.com/enus/zurich/rn/patches/PRBs-Z06.00.xlsx).
-
-## Overview
 
 Zurich Patch 6 includes 237 problem fixes in various categories. The chart below shows the top 10 problem categories included in this patch.
 
@@ -4122,18 +4120,16 @@ The 'TS Index Stats' job executes some code to get a list of extension tables to
 Unless any exceptions are noted, you can safely upgrade to this release version from any of the versions listed below. These prior versions contain PRB fixes that are also included with this release. Be sure to upgrade to the latest listed patch that includes all of the PRB fixes you are interested in.
 
 -   [Zurich Patch 5](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-5.md)
+-   [Zurich Patch 4 Hotfix 6](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-4-hf-6-PO.md)
 -   [Zurich Patch 4 Hotfix 5](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-4-hf-5-PO.md)
--   [Zurich Patch 4 Hotfix 4a](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2727535)
 -   [Zurich Patch 4 Hotfix 4](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2706229)
--   [Zurich Patch 4 Hotfix 3](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2695190)
--   [Zurich Patch 4 Hotfix 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-4-hf-1.md)
+-   [Zurich Patch 4 Hotfix 2](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2695162)
 -   [Zurich Patch 4](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-4.md)
--   [Zurich Patch 3 Hotfix 3](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown)
 -   [Zurich Patch 3](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-3.md)
 -   [Zurich Patch 2](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-2.md)
 -   [Zurich Patch 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-1.md)
 -   [Zurich security and notable fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-security-notables.md)
 -   [All other Zurich fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-all-other-fixes.md)
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
 

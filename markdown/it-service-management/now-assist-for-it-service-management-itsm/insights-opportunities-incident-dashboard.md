@@ -12,6 +12,7 @@ reading_time_minutes: 2
 keywords: [Insights and Opportunities, incident, dashboard, ITSM, Service Operations Workspace, analytics, SLA, sentiment, incident trends, reassignment]
 audience: user
 breadcrumb: [ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+category: concept
 ---
 
 # Insights and Opportunities for Incident dashboard

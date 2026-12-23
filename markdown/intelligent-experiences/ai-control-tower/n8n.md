@@ -1,6 +1,6 @@
 ---
 title: AI Service Graph Connector for n8n
-description: The AI Service Graph Connector for n8n enables you to discover and import AI assets from your n8n environment into ServiceNow Control Tower.
+description: The AI Service Graph Connector for n8n enables you to discover and import AI assets from your n8n environment into ServiceNow Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/n8n.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Service Graph Connectors for AI Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Service Graph Connectors for AI Control Tower, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI Service Graph Connector for n8n
 
-The AI Service Graph Connector for n8n enables you to discover and import AI assets from your n8n environment into ServiceNow Control Tower.
+The AI Service Graph Connector for n8n enables you to discover and import AI assets from your n8n environment into ServiceNow Super Intelligence Control Tower.
 
 The connector integrates with your n8n instance to catalog AI systems, agents, models, and prompts. The information is consumed by the Control Tower value dashboard, providing comprehensive visibility and governance of your AI operations.
 

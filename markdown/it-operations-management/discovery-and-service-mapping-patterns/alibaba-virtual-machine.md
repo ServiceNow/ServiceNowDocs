@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-10-22"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Alibaba, Virtual Machine]
 breadcrumb: [Alibaba Cloud discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -161,9 +161,9 @@ Image cloud provider: Alibaba.
 |Object ID \[object\_id\]|ID of the instance type.|
 |Provider \[provider\]|Image cloud provider: Alibaba.|
 
-## CI relationships
+## CI relationships and references
 
-Discovery creates these relationships to support the Alibaba Cloud virtual machine discovery.
+Discovery creates these relationships and references to support the Alibaba Cloud virtual machine discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -173,7 +173,10 @@ Discovery creates these relationships to support the Alibaba Cloud virtual machi
 |Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Provisioned From::Provisioned|Cloud Image \[cmdb\_ci\_cloud\_os\_image\]|
 |Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Provisioned From::Provisioned|Cloud Hardware Type \[cmdb\_ci\_cloud\_hardware\_type\]|
 |Cloud Image \[cmdb\_ci\_cloud\_os\_image\]|Hosted on::Hosts|Alibaba Datacenter \[cmdb\_ci\_alibaba\_datacenter\]|
-|Key Value \[cmdb\_key\_value\]|References|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
 
 ## Tag discovery
 

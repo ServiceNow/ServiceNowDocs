@@ -32,15 +32,15 @@ Role required: sn\_api\_insights\_ws.api\_mgmt\_architect
 
 5.  Manage the sent requests.
 
-<table id="choicetable_jwj_2my_mcc"><thead><tr><th align="left" id="d147753e101">
+<table id="choicetable_jwj_2my_mcc"><thead><tr><th align="left" id="d151890e101">
 
 Decision
 
-</th><th align="left" id="d147753e104">
+</th><th align="left" id="d151890e104">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d147753e110">
+</th></tr></thead><tbody><tr><td id="d151890e110">
 
 **Send a reminder.**
 
@@ -48,7 +48,7 @@ Action
 
 Select **Send reminder**.A confirmation message appears indicating that the reminder has been sent.
 
-</td></tr><tr><td id="d147753e124">
+</td></tr><tr><td id="d151890e124">
 
 **Withdraw a request.**
 

@@ -1,5 +1,5 @@
 ---
-title: Components installed with the Qualys Integration for Security Operations
+title: Components installed with the Qualys Integration
 description: The following roles, scheduled jobs, and tables are installed with the Qualys Integration for Security Operations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/security-management/configuration-compliance/cc-qualys-installed-with.html
@@ -8,11 +8,11 @@ product: Configuration Compliance
 classification: configuration-compliance
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 4
-breadcrumb: [Configure PCRS, Qualys, Integrate, Configuration Compliance, Unified Security Exposure Management, Security Operations]
+reading_time_minutes: 7
+breadcrumb: [Qualys, Integrate, Configuration Compliance, Unified Security Exposure Management, Security Operations]
 ---
 
-# Components installed with the Qualys Integration for Security Operations
+# Components installed with the Qualys Integration
 
 The following roles, scheduled jobs, and tables are installed with the Qualys Integration for Security Operations.
 
@@ -31,69 +31,10 @@ The results for the class you selected are displayed in a filtered list.
 
 ## Roles installed
 
-<table id="table_smw_gty_dvb"><thead><tr><th>
+|Role title \[name\]|Description|Contains roles|
+|-------------------|-----------|--------------|
 
-Role title \[name\]
-
-</th><th>
-
-Description
-
-</th><th>
-
-Contains roles
-
-</th></tr></thead><tbody><tr><td>
-
-sn\_vul\_qualys.read
-
-</td><td>
-
-Has read access to the Qualys Vulnerability Integration records.
-
-</td><td>
-
- 
-
-</td></tr><tr><td>
-
-sn\_vul\_qualys.user
-
-</td><td>
-
-User for Qualys Vulnerability Integration. Can read and write records
-
-</td><td>
-
-sn\_vul\_qualys.read
-
-</td></tr><tr><td>
-
-sn\_vul\_qualys.admin
-
-</td><td>
-
-Administrator forQualys Vulnerability Integration. For example, you can modify integration start dates and perform some advanced configuration settings.
-
-</td><td>
-
--   sn\_vul\_qualys.user
--   sn\_vul.vulnerability\_analyst
-
-</td></tr><tr><td>
-
-sn\_vul.configure\_qualys\_integration
-
-</td><td>
-
-Can configure the Qualys Vulnerability Integration
-
-</td><td>
-
-sn\_vul\_qualys.admin
-
-</td></tr></tbody>
-</table>## Scheduled jobs installed
+## Scheduled jobs installed
 
 <table id="table_xqx_lty_dvb"><thead><tr><th>
 
@@ -203,6 +144,52 @@ Retrieves test results for each host ID. This integration uses the Start Time pa
 </td></tr></tbody>
 </table>**Note:** The Qualys PCRS Policy Host and Qualys PCRS Test Results integrations are inactive by default. These two integrations are based on the new streaming APIs from Qualys. If you activate any one of these integrations, the PC Results integration will be deactivated and vice versa.
 
+## Policy compliance integration data sources and run order
+
+Each policy compliance integration retrieves data from a Qualys API, stores the response in an import table, and then transforms it into the target table. The comprehensive and standard versions of an integration use the same import and target tables.
+
+|Scheduled job|Source of the data|Import table|Target table|
+|-------------|------------------|------------|------------|
+|Qualys PC Policies|Policy list from the Qualys compliance policy API|sn\_vul\_qualys\_pc\_policy\_list\_import|sn\_vulc\_policy|
+|Qualys PC Policies Detail|Policy export from the Qualys compliance policy API|sn\_vul\_qualys\_pc\_policy\_import|sn\_vulc\_policy|
+|Qualys PC Controls|Control list from the Qualys compliance control API|sn\_vul\_qualys\_pc\_control\_import|sn\_vulc\_test|
+|Qualys PC Results and Qualys PC Comprehensive Results|Posture information from the Qualys compliance posture API, requested once for each active Qualys policy|sn\_vul\_qualys\_pc\_result\_import|sn\_vulc\_result|
+|Qualys PCRS Policy Host Integration and Qualys Comprehensive PCRS Policy Host Integration|Host IDs from the Qualys streaming \(PCRS\) API at the gateway\_url|sn\_vul\_qualys\_pcrs\_policy\_host\_import|sn\_vul\_qualys\_policy\_host\_id|
+|Qualys PCRS Test Results Integration and Qualys Comprehensive PCRS Test Results Integration|Posture test results from the Qualys streaming \(PCRS\) API at the gateway\_url, requested for the host IDs stored in the Policy Host Id table|sn\_vul\_qualys\_pcrs\_results\_import|sn\_vulc\_result|
+
+The standard and comprehensive PC Results integrations differ in the request that they send to Qualys.
+
+PC Results runs daily and requests the results whose status changed since the Start Time value. PC Comprehensive Results runs weekly, uses the Start Time value as the evaluation date instead, and requests only the results with a status of Failed or Error, which are the results that did not pass. Activating either one of these integrations activates both.
+
+The comprehensive PCRS Policy Host integration also runs weekly. Unlike the standard PCRS Policy Host integration, it does not filter host IDs based on when they last changed. The standard integration uses the Start Time value as the **StatusChangedSince** parameter when `posture_api_version` is set to 5.0. The comprehensive integration requests host IDs without this filter.
+
+The PC and PCRS integrations are alternatives. The PCRS integrations use the Qualys streaming APIs.
+
+Some integrations depend on data populated by other integrations, so the order in which they run matters:
+
+-   **PC Results and PC Comprehensive Results**
+
+    Require the policies and their controls to be available in your instance. Both integrations request data for each active, non-deprecated Qualys policy in the `sn_vulc_policy` table. If they run before the policies are imported, the run fails. Run PC Policies, PC Policies Detail, and PC Controls first.
+
+-   **PCRS Test Results Integration**
+
+    Requests data for the host IDs stored in the Policy Host Id table. Run PCRS Policy Host Integration first to populate the table.
+
+
+The integrations are installed with the following default schedule. The PC integrations run in order of their start times. For the PCRS integrations, the Next integration field on the integration record starts the test results integration after the policy host integration. If you change a schedule, change the Next integration field, or copy an integration, maintain the run order described here.
+
+|Scheduled job|Default schedule|Active by default|Next integration|
+|-------------|----------------|-----------------|----------------|
+|Qualys PC Policies|Daily at 09:00|Yes|None|
+|Qualys PC Policies Detail|Daily at 09:30|Yes|None|
+|Qualys PC Controls|Daily at 09:30|Yes|None|
+|Qualys PC Results|Daily at 11:00|Yes|None|
+|Qualys PC Comprehensive Results|Weekly|Yes|None|
+|Qualys PCRS Policy Host Integration|Daily at 08:30|No|Qualys PCRS Test Results Integration|
+|Qualys PCRS Test Results Integration|On demand|No|None|
+|Qualys Comprehensive PCRS Policy Host Integration|Weekly at 08:00|No|Qualys Comprehensive PCRS Test Results Integration|
+|Qualys Comprehensive PCRS Test Results Integration|On demand|No|None|
+
 ## Tables installed
 
 <table id="table_thd_432_4xb"><thead><tr><th>
@@ -244,6 +231,30 @@ Qualys PC Policy Importsn\_vul\_qualys\_pc\_policy\_import
 </td><td>
 
 Table extending the import set row. Field map transformation is skipped and the response attachment is processed directly with the onComplete script.
+
+</td></tr><tr><td>
+
+Qualys PC Policy List Importsn\_vul\_qualys\_pc\_policy\_list\_import
+
+</td><td>
+
+Import table that stores the policy list that the Qualys PC Policies integration retrieves. The data is transformed into the sn\_vulc\_policy table.
+
+</td></tr><tr><td>
+
+Qualys PC Control Importsn\_vul\_qualys\_pc\_control\_import
+
+</td><td>
+
+Import table that stores the compliance controls that the Qualys PC Controls integration retrieves. The data is transformed into the sn\_vulc\_test table.
+
+</td></tr><tr><td>
+
+Qualys PCRS Test Results Importsn\_vul\_qualys\_pcrs\_results\_import
+
+</td><td>
+
+Import table that stores the test results that the Qualys PCRS Test Results integrations retrieve. The data is transformed into the sn\_vulc\_result table.
 
 </td></tr></tbody>
 </table>

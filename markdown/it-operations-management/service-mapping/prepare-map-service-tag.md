@@ -1,5 +1,5 @@
 ---
-title: Prepare for mapping application services based on tags
+title: Prepare for tag-based mapping
 description: Analyze, review, and define tags in your organization for successful mapping.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/prepare-map-service-tag.html
@@ -9,10 +9,10 @@ classification: service-mapping
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Map application services using tags with classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map service instances using tags with classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# Prepare for mapping application services based on tags
+# Prepare for tag-based mapping
 
 Analyze, review, and define tags in your organization for successful mapping.
 
@@ -28,7 +28,7 @@ As a preparation for tag-based mapping, create tag categories that contain tags 
 
 Define a tag-based service family and define tags that you want Service Mapping to use for mapping. Based on the tag definitions for the tag-based service family, Service Mapping creates service candidates - suggested service instances. You review the candidates and decide which ones you want to use to create the actual tag-based service instances. For details on the tag-based mapping process, see [Tag-based discovery in Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/tag-based-mapping.md).
 
-CIs that have discovered tag values for the tag categories you selected become part of application services. Service Mapping creates a separate service candidate for each tag value combination. If you narrow the criteria down by defining the tag values in addition to tag categories, Service Mapping maps only CIs that have the matching values. CIs that have more than one tag assigned to them, can be part of multiple services. You may want to create a tag category for tags related to different types of environments, if your organization uses "production" and "staging" tag values. Tag-based mapping is not case-sensitive; same key names and key values spelled with upper and lower case are identified as the same.
+CIs that have discovered tag values for the tag categories you selected become part of service instances. Service Mapping creates a separate service candidate for each tag value combination. If you narrow the criteria down by defining the tag values in addition to tag categories, Service Mapping maps only CIs that have the matching values. CIs that have more than one tag assigned to them, can be part of multiple services. You may want to create a tag category for tags related to different types of environments, if your organization uses "production" and "staging" tag values. Tag-based mapping is not case-sensitive; same key names and key values spelled with upper and lower case are identified as the same.
 
 **Note:** Service Mapping includes CIs that are part of CI relationships even if these CIs do not have tags assigned to them. For more information, see [Tag-based discovery in Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/tag-based-mapping.md).
 
@@ -38,9 +38,9 @@ CIs that have discovered tag values for the tag categories you selected become p
 
     Use Tag Governance to analyze and optimize tag application in your organization. See [Tag Governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/tag-governance/landing-page-tag-governance.md).
 
-2.  If necessary, assign tags to CIs that you want to include in application services.
+2.  If necessary, assign tags to CIs that you want to include in service instances.
 
-    Avoid creating very large application services containing more than 5000 CI relations. Such large services may cause performance issues.
+    Avoid creating very large service instances containing more than 5000 CI relations. Such large services may cause performance issues.
 
 3.  Create and define tag categories that you want Service Mapping to use for mapping service instances.
 
@@ -62,5 +62,5 @@ CIs that have discovered tag values for the tag categories you selected become p
     If your ServiceNow instance uses domain separation and you have access to the global domain, log in to the relevant domain. The selected domain must be a domain without any child domains.
 
 
-**Parent Topic:**[Map application services using tags with classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/map-service-tag.md)
+**Parent Topic:**[Map service instances using tags with classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/map-service-tag.md)
 

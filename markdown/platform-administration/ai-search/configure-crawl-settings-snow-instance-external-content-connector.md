@@ -7,8 +7,8 @@ release: zurich
 product: AI Search
 classification: ai-search
 topic_type: task
-last_updated: "2025-09-30"
-reading_time_minutes: 6
+last_updated: "2026-12-04"
+reading_time_minutes: 7
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [ServiceNow instance external content connector, Configure, External Content Connectors, ServiceNow Store applications and integrations, AI Search, Search administration, Configure core features, Administer]
 ---
@@ -19,7 +19,7 @@ Specify the content types that you want your ServiceNow instance external conten
 
 ## Before you begin
 
-A connector administrator must have already created the ServiceNow® instance external content connector that you want to configure crawl settings for. To learn about this procedure, see [Create a ServiceNow instance external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/create-ext-cont-connector-snow-instance.md).
+A connector administrator must have already created the ServiceNow instance external content connector that you want to configure crawl settings for. To learn about this procedure, see [Create a ServiceNow instance external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/create-ext-cont-connector-snow-instance.md).
 
 To specify inclusion and exclusion filters, you must be familiar with Java regular expression patterns. For information on the syntax of Java regular expression patterns, see [the Javadoc for the java.regex.util.Pattern class](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/regex/Pattern.html).
 
@@ -35,6 +35,47 @@ This task is optional. By default, the ServiceNow instance external content conn
 -   Inclusion or exclusion of attachments from all retrieved records
 
 Content is only retrieved from the source system if it passes all of your configured crawl setting filters. If any crawl setting filter excludes a content item, the external content connector doesn't retrieve it.
+
+The ServiceNow instance external content connector doesn't retrieve source instance content secured with any of the following security mechanisms. Content secured with these mechanisms isn't available in your search experiences.
+
+-   User criteria with script criteria
+-   Access control lists \(ACLs\) with Applies To filter conditions
+-   ACLs with Data Condition conditions
+-   ACLs with Controlled by References advanced conditions
+-   ACLs with Script advanced conditions
+-   Field-level ACLs
+
+    **Note:** Most field-level ACLs only prevent retrieval of the field they apply to, but field-level ACLs for any of the following fields prevent retrieval of the entire source content record.
+
+    -   kb\_knowledge\_base
+    -   name
+    -   number
+    -   short\_description
+    -   sys\_id
+    -   sys\_updated\_on
+
+To learn about ACL types and conditions, see [Access Control List Rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/access-control-rules.md).
+
+The connector only supports the following Security Attribute Condition conditions in content ACLs. It doesn't retrieve source instance content secured with ACLs that include other Security Attribute Conditions, and that content isn't available in your search experiences.
+
+-   AlwaysTrue=&lt;boolean&gt;
+-   HasAdminRole=true
+-   HasMaintRole=true
+-   HasNobodyRole=true
+-   HasQueryRangeRole=true
+-   HasRightsToRead=true
+-   HasRightsToReadIsTrue=true
+-   LoggedIn=true
+-   LoggedIn=true^ORAllowUnauthRolelessAcl=true
+
+    **Note:** The connector ignores the ^OR clause, treating this condition as LoggedIn=true.
+
+-   Role=&lt;roleSysId&gt;
+-   RoleExplicit=&lt;roleSysId&gt;
+-   UserIsAuthenticated=true
+-   UserIsAuthenticated=true^HasRightsToReadIsTrue=true
+
+**Note:** Attribute values shown in &lt;angle brackets&gt; are placeholders. For example, the connector supports ACLs with AlwaysTrue=false and AlwaysTrue=true Security Attribute Conditions.
 
 **Important:**
 

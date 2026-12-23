@@ -27,7 +27,7 @@ The asset relationship map shows the current AI asset at the center, with connec
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory**.
 
 2.  Open the AI asset with connections that you want to trace.
 

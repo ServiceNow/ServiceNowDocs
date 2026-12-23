@@ -7,8 +7,8 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-08-05"
-reading_time_minutes: 1
+last_updated: "2026-09-10"
+reading_time_minutes: 2
 keywords: [Oracle Unified Directory pattern-based discovery, Unified Directory, Oracle patterns, application pattern]
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -24,6 +24,10 @@ Discovery and Service Mapping Patterns uses the Oracle - Unified Directory patte
     -   Visibility Content
     -   CMDB CI Class Models
     -   ITOM Content Service
+-   **Activate the ITOM Content Service classifier**
+
+    The classifier for this pattern is inactive by default. Activate it only if you want to discover this product. For more information, see [Enable discovery with ITOM Content Service]().
+
 -   **Create Windows credentials**
 
     For more information, see [Windows credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/r_WindowsCredentialsForm.md).

@@ -7,7 +7,7 @@ release: zurich
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2024-12-19"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [CyberArk Certificate Manager SaaS credentials configuration]
 breadcrumb: [Certificate management with CyberArk Certificate Manager SaaS, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
@@ -37,7 +37,7 @@ Role required: pki\_admin or admin
         |-----|-----------|
         |Name|Descriptive name for the credential.|
         |CA Type|This value should be **CyberArk Venafi SaaS**.|
-        |API Key|API key generated from CyberArk.|
+        |API Key|API key generated from CyberArk. It is mandatory to provide the API key.|
         |Active|Option to make the credential active.|
 
 3.  Select **Submit** to save the credential configuration.

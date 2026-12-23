@@ -11,6 +11,7 @@ last_updated: "2025-08-20"
 reading_time_minutes: 1
 keywords: [virtual, agent, chat, custom, welcome, message, conversational, interfaces, microsoft, teams, genAI]
 breadcrumb: [Configure VA for Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Customize Virtual Agent welcome messages in Microsoft Teams

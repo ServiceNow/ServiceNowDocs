@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/it-asset-management/inst
 release: zurich
 topic_type: reference
 last_updated: "2026-09-29"
-reading_time_minutes: 2
+reading_time_minutes: 4
 breadcrumb: [Reference, AI Cost Management, IT Asset Management]
 ---
 
@@ -40,10 +40,37 @@ This role has full access to the AI Cost Management application. This role is re
 
 </td><td>
 
+-   sn\_itam\_aicm.user
+-   connection\_admin
+-   sn\_cld\_intg\_core.billing\_schedule\_user
+
+</td></tr><tr><td>
+
+AICM user
+
+ \[sn\_itam\_aicm.user\]
+
+</td><td>
+
+This role grants access to the AI Cost Management application for viewing AI spend for the role holder and everyone who reports to them, directly or indirectly. This role is assigned manually.
+
+</td><td>
+
 none
 
 </td></tr></tbody>
-</table>## Scheduled jobs installed
+</table>## Store applications installed
+
+The following are installed with you install AI Cost Management.
+
+|Store application \[plugin\]|Description|
+|----------------------------|-----------|
+|AI Cost Management \[sn\_itam\_aicm\]|The AI Cost Management application|
+|Cloud Integrations Core \[sn\_cld\_intg\_core\]|For AWS integrations, runs billing jobs|
+|Cloud Integrations AWS \[sn\_cld\_intg\_aws\]|For AWS integrations, runs the billing download bog and manages AWS service accounts|
+|Cloud Cost Management Infra Stack \[sn\_cld\_infra\_stack\]|For AWS integrations, owns the manifest used to|
+
+## Scheduled jobs installed
 
 <table id="table_uhg_l2y_skc"><thead><tr><th>
 
@@ -76,6 +103,38 @@ AICM - Anthropic Usage Pull
 </td><td>
 
 Runs at 2:00 UTC daily to pull usage data from Anthropic.
+
+</td></tr><tr><td>
+
+AICM - ChatGPT Spend Limits Pull
+
+</td><td>
+
+Runs at 00:30 UTC daily to pull user spend limits from OpenAI.
+
+</td></tr><tr><td>
+
+AICM - ChatGPT Usage Pull
+
+</td><td>
+
+Runs at 2:30 UTC daily to pull usage data from OpenAI.
+
+</td></tr><tr><td>
+
+AICM - Cloud billing status sweep
+
+</td><td>
+
+Runs every 15 mins to poll the billing download job status and related logs.
+
+</td></tr><tr><td>
+
+AICM - Cloud Dimensional Roll Up
+
+</td><td>
+
+Runs at 7:00 UTC daily to roll up cloud-based entity-level spend to higher level entities.
 
 </td></tr><tr><td>
 
@@ -335,6 +394,62 @@ AICM licensing user breakdownaicm\_lcensing\_user\_breakdown
 </td><td>
 
 Distinct subscription users that make up the published subscription-users license count.
+
+</td></tr><tr><td>
+
+aicm\_cloud\_ai\_daily\_spend
+
+</td><td>
+
+For AWS, holds current and previous billing month data. Retention is 70 days.
+
+</td></tr><tr><td>
+
+aicm\_cloud\_ai\_weekly\_spend
+
+</td><td>
+
+For AWS, holds current and previous 6 billing months. Retention is 240 days
+
+</td></tr><tr><td>
+
+aicm\_cloud\_ai\_monthly\_spend
+
+</td><td>
+
+For AWS, holds the current and previous 12 billing months. Retention is 25 months.
+
+</td></tr><tr><td>
+
+aicm\_cloud\_ai\_product\_catalog
+
+</td><td>
+
+For AWS, the products that count toward AI spend
+
+</td></tr><tr><td>
+
+aicm\_nd\_cloud\_ai\_usage
+
+</td><td>
+
+For AWS, holds rolled-up usage data for display in the UI
+
+</td></tr><tr><td>
+
+sn\_cld\_intg\_core\_schedule
+
+</td><td>
+
+For AWS, the Cloud Cost Management table that lists created billing download jobs
+
+</td></tr><tr><td>
+
+sn\_cld\_intg\_core\_scheduled\_exec
+
+</td><td>
+
+For AWS, the Cloud Cost Management tab that holds billing download execution and download information for all scheduled jobs
 
 </td></tr></tbody>
 </table>

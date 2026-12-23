@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Docs spoke v1.3.0 is the latest version.
+Google Docs spoke v1.3.1 is the latest version.
 
 ## Supported versions
 

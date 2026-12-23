@@ -9,7 +9,7 @@ classification: team-development
 topic_type: task
 last_updated: "2025-09-23"
 reading_time_minutes: 1
-breadcrumb: [Building an instance hierarchy, Configure, Team Development, Planning your application, Building applications]
+breadcrumb: [Building an instance hierarchy, Configure, Team Development, Application planning, Building applications]
 ---
 
 # Select the parent instance

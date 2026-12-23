@@ -69,3 +69,5 @@ Role required: admin
 
 [Configure approvers of a scenario]()
 
+[Assign colors to different allocations]()
+

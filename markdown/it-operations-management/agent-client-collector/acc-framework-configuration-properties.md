@@ -54,7 +54,11 @@ The current ACC-F release version installed on the instance.Type: String
 
 </td><td>
 
-The characteristics and behaviors for applications during Agent Discovery. When set to **simple**, creates a shell CI. Default: simple
+The characteristics and behaviors for applications during Agent Discovery. -   off: Does not create a shell CI
+-   simple: Creates a shell CI
+-   full: Runs application patterns for CI creation, available when the `com.snc.pattern.designer` plugin is installed
+
+Default: simple
 
 </td></tr><tr><td>
 

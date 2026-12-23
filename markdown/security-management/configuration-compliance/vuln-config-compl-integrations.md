@@ -30,7 +30,7 @@ The Configuration Compliance application supports the following third-party inte
 -   [Understanding the Microsoft Defender for Cloud integrations for Security Exposure Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/vulnerability-response/cc_asc_overview.md)
 -   [Palo Alto Prisma Cloud Vulnerability Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/container-vulnerability-response/pcc-integration.md)
 -   [Qualys integration with Configuration Compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/configuration-compliance/Qualys-cc-Integration.md)
--   The Tenable.io product of the [Tenable Vulnerability Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/vulnerability-response/tenableIntegration.md)
+-   The Tenable Vulnerability Management product of the [Tenable Vulnerability Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/vulnerability-response/tenableIntegration.md)
 
 ## Additional notes for integrations
 

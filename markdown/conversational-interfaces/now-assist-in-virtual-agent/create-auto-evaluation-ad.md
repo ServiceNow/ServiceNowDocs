@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-10-27"
 reading_time_minutes: 6
 breadcrumb: [Testing assistant conversations, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Set up an automated evaluation

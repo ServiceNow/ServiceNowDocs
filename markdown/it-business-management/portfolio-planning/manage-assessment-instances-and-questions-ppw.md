@@ -22,35 +22,37 @@ Role required: it\_demand\_manager
 
 ## Procedure
 
-1.  Open a demand from the home page of Next Experience for Demand Management.
+1.  Navigate to **Workspaces** &gt; **Portfolio Planning Workspace**.
 
-    For more information, see .
+2.  Select the Demands icon \[Omitted image "demands-icon.png"\].
 
-2.  Select **Details** from the L-2 \(level 2\) navigation menu.
+3.  Open a demand from the **List** page.
 
-3.  Select the **Assessment Instances** tab.\[Omitted image "assessment-instances-demand.png"\] Alt text: Use the Assessment Instances tab to add or edit assessment instances for a demand.
+4.  Select **Details** from the navigation menu.
+
+5.  Select the **Assessment Instances** tab.\[Omitted image "assessment-instances-demand.png"\] Alt text: Use the Assessment Instances tab to add or edit assessment instances for a demand.
 
     **Note:** If the **Assessment Instances** tab isn't visible, select **More** &gt; **Assessment Instances**.
 
-4.  Select **New**.
+6.  Select **New**.
 
-5.  On the Assessment Instance form, fill in the fields.
+7.  On the Assessment Instance form, fill in the fields.
 
     For a description of the field values, see [Assessment instance form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/portfolio-planning/assessment-instance-form-ppw.md).
 
-6.  Select **Save**.
+8.  Select **Save**.
 
     The assessment instance is added.
 
-7.  Select the **Assessment Instance Questions** tab.
+9.  Select the **Assessment Instance Questions** tab.
 
-8.  Select **New**.
+10. Select **New**.
 
-9.  On the Assessment Instance Question form, fill in the fields.
+11. On the Assessment Instance Question form, fill in the fields.
 
     For a description of the field values, see [Assessment instance question form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/portfolio-planning/create-assessment-question-form-ppw.md) form.
 
-10. Select **Save**.
+12. Select **Save**.
 
 
 ## Result

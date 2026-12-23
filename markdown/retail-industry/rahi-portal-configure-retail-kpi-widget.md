@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 2
 breadcrumb: [Set up Retail Portal, Configure, Retail]
+category: translation-type:source
 ---
 
 # Add and configure the Retail KPI widget

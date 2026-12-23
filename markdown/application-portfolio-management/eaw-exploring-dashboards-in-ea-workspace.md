@@ -29,7 +29,7 @@ The Application Assessments dashboard is a responsive dashboard that provides a 
 -   **[Explore the Application 360 dashboard in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-working-with-application-360-dashboard-in-enterprise-architecture-workspace.md)**  
 The Application 360 dashboard performs as a reporting tool and uses Performance Analytics to provide a decision-making approach by identifying which business application requires focus and attention.
 
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/explore-eaw.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

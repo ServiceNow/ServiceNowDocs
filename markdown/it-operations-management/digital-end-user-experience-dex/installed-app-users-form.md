@@ -1,6 +1,6 @@
 ---
 title: Installed application — Devices page
-description: The devices lists capture data regarding the active devices, impacted devices, the last logged-in user, and the last logged-in location, and the date and time when the application was last accessed on the device. This information helps with security and access control, as well as providing insights into user behavior and application usage.
+description: The devices lists capture data regarding All devices, Active devices, and Impacted devices. This information helps with security and access control, as well as providing insights into user behavior and application usage.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/digital-end-user-experience-dex/installed-app-users-form.html
 release: zurich
@@ -8,13 +8,13 @@ product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 3
+reading_time_minutes: 2
 breadcrumb: [Applications list, DEX Application and Device Health reference, Reference, Digital End-User Experience, IT Operations Management]
 ---
 
 # Installed application — Devices page
 
-The devices lists capture data regarding the active devices, impacted devices, the last logged-in user, and the last logged-in location, and the date and time when the application was last accessed on the device. This information helps with security and access control, as well as providing insights into user behavior and application usage.
+The devices lists capture data regarding All devices, Active devices, and Impacted devices. This information helps with security and access control, as well as providing insights into user behavior and application usage.
 
 <table id="table_lsb_btf_4wb"><thead><tr><th>
 

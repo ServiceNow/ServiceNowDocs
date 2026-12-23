@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/security-management/sem-extend-defer-rem.html
 release: zurich
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Exception Management Overview, Use, Unified Security Exposure Management, Security Operations]
 ---
@@ -16,7 +16,7 @@ As a remediation owner, you’re no longer required to wait until the deferred d
 
 ## Before you begin
 
-Role required: sn\_sec\_exception.admin
+Role required: sn\_sec\_exception.admin, sn\_vul.remediation\_owner, sn\_vul.vulnerability\_admin, or sn\_vul.vulnerability\_analyst
 
 ## About this task
 

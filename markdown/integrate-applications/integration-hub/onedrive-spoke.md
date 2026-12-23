@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft OneDrive spoke v2.9.1 is the latest version.
+Microsoft OneDrive spoke v2.9.2 is the latest version.
 
 ## Spoke dependencies
 

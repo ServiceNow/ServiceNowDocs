@@ -30,15 +30,15 @@ You can cancel an analysis for a contract document or for all contract documents
 
 1.  Open the contract request from the workspace that you’re using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d172805e79">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d177971e79">
 
 Method
 
-</th><th align="left" id="d172805e82">
+</th><th align="left" id="d177971e82">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d172805e88">
+</th></tr></thead><tbody><tr><td id="d177971e88">
 
 **Contract Workspace listing**
 
@@ -50,7 +50,7 @@ Steps
 4.  Select a contract request.
 
 
-</td></tr><tr><td id="d172805e136">
+</td></tr><tr><td id="d177971e136">
 
 **Workspace used by your application**
 
@@ -64,15 +64,15 @@ Steps
 </td></tr></tbody>
 </table>2.  Cancel the contract analysis for a contract document or all documents in a contract request.
 
-<table id="choicetable_hwf_1sy_ddc"><thead><tr><th align="left" id="d172805e166">
+<table id="choicetable_hwf_1sy_ddc"><thead><tr><th align="left" id="d177971e166">
 
 Method
 
-</th><th align="left" id="d172805e169">
+</th><th align="left" id="d177971e169">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d172805e175">
+</th></tr></thead><tbody><tr><td id="d177971e175">
 
 **Cancel contract analysis for a document**
 
@@ -83,7 +83,7 @@ Steps
 3.  Cancel the contract analysis by selecting **Yes, Cancel**.
 
 
-</td></tr><tr><td id="d172805e208">
+</td></tr><tr><td id="d177971e208">
 
 **Cancel contract analysis for all the documents in a contract request**
 

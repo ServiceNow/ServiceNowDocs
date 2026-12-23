@@ -37,5 +37,3 @@ Create a Indoor Mapping space in Workplace Indoor Mapping.
 
 [Setting up Workplace Space Mapping]()
 
-[Configure Mappedin]()
-

@@ -75,7 +75,7 @@ Role required: sn\_eam.enterprise\_asset\_manager or enterprise\_asset\_technici
 
 ## Result
 
-The recalled asset record moves to the Completed stage. In addition, the state and substate fields change to In stock and Available in the corresponding asset record.
+The recalled asset record moves to the Completed stage. In addition, the state and substate fields in the corresponding asset record revert to their pre-recall values.
 
 ## What to do next
 

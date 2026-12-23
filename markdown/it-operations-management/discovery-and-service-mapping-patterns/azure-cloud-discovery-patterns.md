@@ -83,7 +83,7 @@ If the MID Server property is set to **false**, the Azure Datacenters table show
 
 For management groups, Azure Cloud Discovery discovers all Azure datacenters.
 
-Starting with Discovery and Service Mapping Patterns version 1.29.0, the **Refresh Datacenters** flow displays all regions, not just active ones. You don’t need to create another schedule when a resource is added or a datacenter switches from passive to active.
+Starting with Discovery and Service Mapping Patterns version 1.29.0, the **Refresh Datacenters** flow displays all regions, not just active ones. You don't need to create another schedule when a resource is added or a datacenter switches from passive to active.
 
 ## Azure Hardware Type discovery
 
@@ -172,7 +172,7 @@ Either **Hardware Type \(LP\)** pattern or **Cloud Hardware Type \(LP\)** patter
 </td></tr></tbody>
 </table>## Tag information collected by Discovery during horizontal discovery
 
-When running the patterns, tag information is collected to populate the cmdb\_key\_value table. Each tag is related to a CI discovered during the run. Tag discovery is done in the extension section of each pattern.
+When running the patterns, tag information is collected to populate the cmdb\_key\_value table. Each tag is related to a CI that was discovered during the discovery. Tag discovery is done in the extension section of each pattern.
 
 ## Data collected by Service Mapping during tag-based discovery
 
@@ -196,7 +196,7 @@ Discovery and Service Mapping Patterns finds Azure services on your cloud enviro
 -   **[Azure Data Explorer Cluster pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-data-explorer-cluster.md)**  
 Discovery and Service Mapping Patterns finds Azure services on your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 -   **[Azure Database pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-database-pattern.md)**  
-Discovery and Service Mapping Patterns finds Azure databases, including SQL Server, MySQL, PostgreSQL, Redis, and Azure Cosmos DB, in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+Discovery and Service Mapping Patterns finds Azure platform as a service \(PaaS\) databases in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 -   **[Azure Datacenter discovery pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-datacenter-discovery-pattern.md)**  
 Discovery and Service Mapping Patterns finds Azure Datacenter resources on your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 -   **[Azure Dev Center pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-dev-center.md)**  
@@ -248,7 +248,7 @@ Discovery and Service Mapping Patterns finds Azure Security Groups on your cloud
 -   **[Azure Service Endpoint Policy pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-service-endpoint-policy.md)**  
 Discovery and Service Mapping Patterns finds Azure services on your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 -   **[Azure SQL Server pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-sql-server-pattern.md)**  
-Discovery and Service Mapping Patterns finds Azure SQL Server virtual machines in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+Discovery and Service Mapping Patterns finds Azure SQL Server on virtual machines in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 -   **[Azure Storage Account pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-storage-account-pattern.md)**  
 Discovery and Service Mapping Patterns finds Azure Storage Accounts in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 -   **[Azure Storage Containers pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-storage-container-pattern.md)**  

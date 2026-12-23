@@ -57,7 +57,7 @@ We show you how to encrypt attachments to only be visible to users who are grant
 
 6.  Click **Submit**.
 
-    Establish a Module Access Policy to assign access to the cryptographic module. Refer to [Create a module access policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/create-module-access-policy.md) for additional information.
+    Establish a Module Access Policy to assign access to the cryptographic module. Refer to  for additional information.
 
 7.  Navigate to **Key Management** &gt; **Module Access Policies** &gt; **All**.
 

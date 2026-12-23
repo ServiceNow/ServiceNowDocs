@@ -72,3 +72,5 @@ To access Space Planning, navigate to **All** &gt; **Workplace Central**, then s
 
 [Kiosk Indoor Mapping]()
 
+[Workplace entities in Workplace Central]()
+

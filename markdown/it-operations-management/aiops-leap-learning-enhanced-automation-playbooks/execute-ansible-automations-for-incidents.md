@@ -41,15 +41,15 @@ When an incident arrives in SOW, LEAP predicts the automation opportunity group.
 
 3.  Complete the resolution step.
 
-<table id="choicetable_xyd_2f4_skc"><thead><tr><th align="left" id="d236598e131">
+<table id="choicetable_xyd_2f4_skc"><thead><tr><th align="left" id="d244367e131">
 
 If the step has.
 
-</th><th align="left" id="d236598e134">
+</th><th align="left" id="d244367e134">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d236598e140">
+</th></tr></thead><tbody><tr><td id="d244367e140">
 
 **Manual \(no mapped Ansible jobs\)**
 
@@ -59,7 +59,7 @@ Steps
 2.  Select **Step Completed** after you finish it.
 
 
-</td></tr><tr><td id="d236598e164">
+</td></tr><tr><td id="d244367e164">
 
 **Automated \(mapped Ansible jobs\)**
 

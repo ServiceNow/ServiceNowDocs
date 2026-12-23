@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-09-01"
 reading_time_minutes: 11
-breadcrumb: [IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [IT Operations Management release notes, Product release notes]
 ---
 
 # ITOM Visibility release notes

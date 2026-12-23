@@ -24,15 +24,15 @@ Role required: sn\_critical.user
 
 1.  Open the email or SMS notification and respond.
 
-<table id="choicetable_iwx_5bh_ndc"><thead><tr><th align="left" id="d749917e57">
+<table id="choicetable_iwx_5bh_ndc"><thead><tr><th align="left" id="d757119e57">
 
 Notification
 
-</th><th align="left" id="d749917e60">
+</th><th align="left" id="d757119e60">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d749917e66">
+</th></tr></thead><tbody><tr><td id="d757119e66">
 
 **Email**
 
@@ -42,7 +42,7 @@ Steps
 2.  Select **Send**.
 
 
-</td></tr><tr><td id="d749917e90">
+</td></tr><tr><td id="d757119e90">
 
 **SMS**
 

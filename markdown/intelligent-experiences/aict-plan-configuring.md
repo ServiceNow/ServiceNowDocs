@@ -1,6 +1,6 @@
 ---
 title: AI Plan configuration
-description: The AI Plan tab in Control Tower displays when the Strategic Planning application is installed. It requires no additional configuration once installed.
+description: The AI Plan tab in Super Intelligence Control Tower displays when the Strategic Planning application is installed. It requires no additional configuration once installed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/aict-plan-configuring.html
 release: zurich
@@ -13,7 +13,7 @@ breadcrumb: [Plan AI strategy, prioritize, and execute, Plan your AI strategy, S
 
 # AI Plan configuration
 
-The AI Plan tab in Control Tower displays when the Strategic Planning application is installed. It requires no additional configuration once installed.
+The AI Plan tab in Super Intelligence Control Tower displays when the Strategic Planning application is installed. It requires no additional configuration once installed.
 
 **Note:** You must have Strategic Planning 4.14.0 or later to use the Plan menu in Control Tower
 
@@ -24,7 +24,7 @@ Users with the sn\_ai\_governance.ai\_steward role can access the Plan menu to s
 **Related topics**  
 
 
-[Planning and tracking AI work in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-plan-using.md)
+[Planning and tracking AI work](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-plan-using.md)
 
-[Control Tower plan reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-plan-reference.md)
+[Plan reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-plan-reference.md)
 

@@ -25,3 +25,5 @@ The AI Cost Management application contains the following views:
 -   [Alerts center view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/alerts-center-view.md)
 -   [Settings view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/settings-view.md)
 
+If you have the AICM user role, you see the Home, Spend, and Alerts center views, each limited to spend for you and everyone who reports to you. The Settings view is available only to AI cost administrators.
+

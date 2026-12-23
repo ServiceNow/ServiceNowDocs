@@ -11,6 +11,7 @@ last_updated: "2026-07-27"
 reading_time_minutes: 1
 keywords: [Integrating, ServiceNow Otto, Virtual Agent, LLM, Large Language Model, NLU, Natural Language Understanding]
 breadcrumb: [ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrating ServiceNow Otto for Virtual Agent with Microsoft Teams

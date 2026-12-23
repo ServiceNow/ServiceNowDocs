@@ -59,9 +59,7 @@ Manage access
 Select **Manage access** to view the existing collaborators on the architectural artifact and their access permissions. You can change the existing access permissions, according to your requirement.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Share an architectural artifact with users or groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-share--archi-artft-with-users-groups.md)

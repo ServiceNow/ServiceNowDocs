@@ -79,15 +79,15 @@ Add a new result-card interface for your search application
 
 6.  Manage the EVAM view configuration.
 
-<table id="choicetable_s32_yx1_cdc"><thead><tr><th align="left" id="d395487e248">
+<table id="choicetable_s32_yx1_cdc"><thead><tr><th align="left" id="d400174e248">
 
 Option
 
-</th><th align="left" id="d395487e251">
+</th><th align="left" id="d400174e251">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d395487e257">
+</th></tr></thead><tbody><tr><td id="d400174e257">
 
 **Create an EVAM view configuration**
 
@@ -97,7 +97,7 @@ Procedure
 2.  In the Create new view config dialog box, review the auto-populated values, and then select **Create**.
 
 
-</td></tr><tr><td id="d395487e281">
+</td></tr><tr><td id="d400174e281">
 
 **Edit the existing EVAM view configuration**
 

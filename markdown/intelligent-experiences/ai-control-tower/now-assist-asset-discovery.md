@@ -1,6 +1,6 @@
 ---
 title: Explore Now Assist AI asset discovery
-description: Explore the synchronizing process of AI assets including models, datasets, prompts, skills, and agentic AI components into the AI Asset Inventory of Control Tower.
+description: Explore the synchronizing process of AI assets including models, datasets, prompts, skills, and agentic AI components into the AI Asset Inventory of Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/now-assist-asset-discovery.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Explore Now Assist AI asset discovery
 
-Explore the synchronizing process of AI assets including models, datasets, prompts, skills, and agentic AI components into the AI Asset Inventory of Control Tower.
+Explore the synchronizing process of AI assets including models, datasets, prompts, skills, and agentic AI components into the AI Asset Inventory of Super Intelligence Control Tower.
 
 The AI systems are synchronized from source Now Assist skill config record \(sn\_nowassist\_skill\_config\).
 

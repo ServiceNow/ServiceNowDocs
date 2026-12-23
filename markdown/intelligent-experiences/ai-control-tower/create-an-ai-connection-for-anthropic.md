@@ -1,6 +1,6 @@
 ---
 title: Create an AI connection for Anthropic \(v2.0.6\)
-description: Create an AI connection for Anthropic in Control Tower using the AI Service Graph Connector for Anthropic \(version 2.0.6\).
+description: Create an AI connection for Anthropic in Super Intelligence Control Tower using the AI Service Graph Connector for Anthropic \(version 2.0.6\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/create-an-ai-connection-for-anthropic.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-07-14"
 reading_time_minutes: 1
-breadcrumb: [Anthropic, Service Graph Connectors for AI Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Anthropic, Service Graph Connectors for AI Control Tower, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create an AI connection for Anthropic \(v2.0.6\)
 
-Create an AI connection for Anthropic in Control Tower using the AI Service Graph Connector for Anthropic \(version 2.0.6\).
+Create an AI connection for Anthropic in Super Intelligence Control Tower using the AI Service Graph Connector for Anthropic \(version 2.0.6\).
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: sn\_ai\_disc.discovery\_admin and sn\_cmdb\_int\_util.sgc\_admin
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Configurations** &gt; **AI connections**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Configurations** &gt; **AI connections**.
 
 2.  Select **Anthropic** from the available connectors and then select **Create connection**.
 

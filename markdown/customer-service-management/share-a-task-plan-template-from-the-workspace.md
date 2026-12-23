@@ -1,28 +1,28 @@
 ---
 title: Share a task plan template from the workspace
-description: Share a task plan template with specific users, groups, service organizations, or organization criteria directly from the Task Plan Templates workspace.
+description: Share a task plan template with specific users, groups, business organizations, or organization criteria directly from the Task Plan Templates workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/customer-service-management/share-a-task-plan-template-from-the-workspace.html
 release: zurich
 topic_type: task
-last_updated: "2026-05-11"
+last_updated: "2026-11-20"
 reading_time_minutes: 1
 breadcrumb: [Sharing task plan templates, Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
 ---
 
 # Share a task plan template from the workspace
 
-Share a task plan template with specific users, groups, service organizations, or organization criteria directly from the Task Plan Templates workspace.
+Share a task plan template with specific users, groups, business organizations, or organization criteria directly from the Task Plan Templates workspace.
 
 ## Before you begin
 
-Role required: sn\_task\_plan.admin
+Role required: sn\_task\_plan.admin, or sn\_task\_plan.creator for template owners
 
 ## About this task
 
 Share a task plan template from the Task Plan Templates workspace to control who can view and use the template. You can share templates in Draft or Published state. The template is private by default and is accessible only to the creator until shared.
 
-The Share button is available to template owners and users with the admin role. Other users can access templates shared with them and can share them only if they are the template owners.
+The **Share** button is available to users with the sn\_task\_plan.admin role and to template owners who have the sn\_task\_plan.creator role. Template owners who don't have the sn\_task\_plan.creator role can't see the **Share** button. Other users can access templates that are shared with them, but can't share them.
 
 ## Procedure
 
@@ -38,8 +38,8 @@ The Share button is available to template owners and users with the admin role. 
 
     -   To share with specific users, select users in the **User** field.
     -   To share with specific group, select users in the **Group** field.
-    -   To share with a service  organization  or a combination of service  organization  and users, select a service  organization  and add users as  required. Optionally, select a  **Member type** to restrict access to a role within the  organization.
-    -   To share with users matching organization criteria, configure the Service  organization  criteria and Member type fields.
+    -   To share with a business organization  or a combination of business organization  and users, select a business organization  and add users as  required. Optionally, select a  **Member type** to restrict access to a role within the  organization.
+    -   To share with users matching organization criteria, configure the **Organization criteria** and **Member type** fields.
     -   To share with all users in the organization, select **Global**.
 
         **Note:** Selecting Global option hides the other fields.

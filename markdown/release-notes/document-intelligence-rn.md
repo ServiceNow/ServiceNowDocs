@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 2
 keywords: [DocIntel, Document Intelligence, DocIntel, Document Intelligence, DocIntel, Document Intelligence, DocIntel, Document Intelligence]
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # Document Intelligence release notes

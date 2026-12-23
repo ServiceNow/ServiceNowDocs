@@ -43,15 +43,15 @@ For more information about the panel, see [ServiceNow Otto panel](https://raw.gi
 
 4.  After you request the generative AI capabilities, you can summarize a case.
 
-<table id="choicetable_zrx_zlr_mbc"><thead><tr><th align="left" id="d28350e246">
+<table id="choicetable_zrx_zlr_mbc"><thead><tr><th align="left" id="d29021e246">
 
 Option
 
-</th><th align="left" id="d28350e249">
+</th><th align="left" id="d29021e249">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d28350e255">
+</th></tr></thead><tbody><tr><td id="d29021e255">
 
 **Summarize a case**
 

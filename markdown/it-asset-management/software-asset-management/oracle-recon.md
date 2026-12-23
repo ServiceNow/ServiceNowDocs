@@ -8,7 +8,7 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Software Asset Management publisher pack for Oracle, Supported software publisher licenses, Software Asset Management, IT Asset Management]
 ---
 
@@ -29,6 +29,8 @@ During reconciliation, records from the Oracle Options \[samp\_oracle\_options\]
     -   End user device, such as a computer
 
 For Oracle database and WebLogic server licensing on VMware virtualization technology, you can select the level of aggregation for your reconciliation calculation using the **Select the level of aggregation for reconciling licenses for Oracle databases and WebLogic servers on VMware** property. You can also enable Software Asset Management to account for VM-Host affinity rules during Oracle reconciliation using the **Use host affinity for reconciling licenses for Oracle databases and WebLogic servers on VMware at the vCenter\(s\) aggregation level** property. See [Software Asset Management properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/sam-properties.md) for information on these properties.
+
+If you use consumption rules for Oracle entitlements, make sure that every configuration item \(CI\) in the licensing hierarchy has the field value that the rule specifies. For example, if the rule specifies a company, set the company on the VMware vCenter cluster and datacenter CIs for your Oracle virtual machines. If a CI in the hierarchy has no matching value, reconciliation can't consume the entitlement through the consumption rule. For details, see [Consumption rule evaluation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/consumption-rule-evaluation.md).
 
 -   **[Set up domain-specific reconciliation properties for Oracle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/define-application-properties-oracle.md)**  
 Use domain separation application properties for Software Asset Management to set up Oracle reconciliation properties for specific domains.

@@ -7,9 +7,9 @@ release: zurich
 product: Event Management
 classification: event-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
-breadcrumb: [Assign Event Management admin role to group, Configure Event Management using ServiceNow Otto for Setup, Configure, Event Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Assign Event Management admin role to group, Configure Event Management using Setup Agent, Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
 # Delete admin role from group

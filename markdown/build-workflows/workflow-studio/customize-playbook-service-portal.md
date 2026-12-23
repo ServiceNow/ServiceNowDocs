@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Playbooks in Service Portal, Designing playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Playbooks in Service Portal, Customize Playbook Experience, Use, Workflow Studio, Build workflows]
 ---
 
 # Customize the playbook in Service Portal

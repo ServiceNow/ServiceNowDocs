@@ -25,52 +25,59 @@ Role required:
 
 ## About this task
 
-By opting in to the Hardware Asset Management Content Service, your data is securely shared with ServiceNow to build the content service repository. Adding to the content service allows more models be normalized automatically. These updates occur weekly.
+By opting in to the Hardware Asset Management Content Service, your data is securely shared with ServiceNow to build the content service repository. Adding to the content service allows more models be normalized automatically.
 
-The content updates are based on data from the hardware and consumable models, lifecycles, and custom hardware product models sent back to the Hardware Asset Management Content Service.
+Your instance downloads new content from the Content Service weekly. The HAM - Hardware Normalization scheduled job runs daily and normalizes your models against the latest downloaded content. The HAM - Content Upload job then sends models that aren't fully normalized to the Content Service, for the data types you haven't turned off. You might need several content downloads before normalization results improve.
 
-Any data that is retrieved by the content service remains anonymous and secure, following ServiceNow privacy policies. After the data has been reviewed, it is properly disposed of.
+Normalization updates the normalized fields on your existing models. It doesn't add, remove, or merge model records. Models you don't want stay in your instance until you delete them.
+
+The Content Service uses the data you share to improve its content. This data can include hardware and consumable models that aren’t fully normalized, external lifecycles, and custom hardware product models. You choose which data types to share on the Content Service Setup form.
+
+Any data that is retrieved by the Content Service remains anonymous and secure, following ServiceNow privacy policies. After the data has been reviewed, it is properly disposed of.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Asset** &gt; **Administration** &gt; **Hardware Model Normalization** &gt; **Content Service Setup**.
+1.  Navigate to **All** &gt; **Asset** &gt; **Hardware Model Normalization** &gt; **Content Service Setup**.
 
-2.  Read the Hardware Asset Management Content Service agreement.
+2.  Read the Content Service agreement.
 
 3.  Select **Yes, I have read and accept the Opt-In Agreement**.
 
-4.  Click **Opt-in**.
+    The Content Service Setup form opens with all data types turned on.
 
-5.  If there is any hardware model, consumable model, or lifecycle data that you want to exclude, toggle the option on the Content Service Setup form.
+4.  Select **Opt-in**.
 
-6.  Click **Save**.
+5.  To keep some data from being shared, turn off the toggle for **Hardware Models**, **Consumable Models**, **Hardware Lifecycles**, **Consumable Lifecycles**, or **Custom Product Models**.
+
+6.  If you changed a toggle, select **Save**.
+
+    A message confirms that your selections were saved.
 
 
 ## Opt-in to the Hardware Asset Management Content Service
 
 Your organization has decided to enable the Hardware Asset Management Content Service.
 
-Navigate to the Content Service Setup module and review the Hardware Asset Management Content Service agreement.
+1.  Navigate to the Content Service Setup module and review the Hardware Asset Management Content Service agreement.
 
-\[Omitted image "hardware-normalization-content-service.png"\] Alt text: Hardware Asset Management Content Service agreement
+    \[Omitted image "hardware-normalization-content-service.png"\] Alt text: Hardware Asset Management Content Service agreement
 
-Select **Yes, I have read and accept the Opt-In Agreement** to display the Content Service Setup page.
+2.  Select **Yes, I have read and accept the Opt-In Agreement** to display the Content Service Setup page.
+3.  You decide that you don't want to send hardware model data to the Hardware Asset Management Content Service. Toggle the button next to Hardware Models to opt out of sending the hardware model asset data.
 
-You decide that you don't want to send hardware model data to the Hardware Asset Management Content Service. Toggle the button next to Hardware Models to opt out of sending the hardware model asset data.
+    \[Omitted image "opt-out-hardware-model.png"\] Alt text: Opt-out of sending hardware model asset data to the Hardware Asset Management Content Service.
 
-\[Omitted image "opt-out-hardware-model.png"\] Alt text: Opt-out of sending hardware model asset data to the Hardware Asset Management Content Service.
+4.  Select **Save**.
+5.  Your organization has decided that they don't want to send any of their data and they want to opt-out of the Hardware Asset Management Content Service. To stop sending your data, toggle all the buttons off.
 
-Click **Save**.
+    A message appears verifying that you want to opt-out of using the Hardware Asset Management Content Service.
 
-Your organization has decided that they don't want to send any of their data and they want to opt-out of the Hardware Asset Management Content Service. To stop sending your data, toggle all the buttons off.
+    \[Omitted image "content-service-opt-out.png"\] Alt text: Hardware Asset Management Content Service opt-out message
 
-A message appears verifying that you want to opt-out of using the Hardware Asset Management Content Service.
+6.  Select **Opt-Out**.
 
-\[Omitted image "content-service-opt-out.png"\] Alt text: Hardware Asset Management Content Service opt-out message
+    You are returned to the Hardware Asset Management Content Service agreement and you can opt back in at anytime.
 
-Click **Opt-Out**.
-
-You are returned to the Hardware Asset Management Content Service agreement and you can opt back in at anytime.
 
 **Parent Topic:**[Work with hardware normalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/hardware-asset-management/Work-with-hardware-normalization.md)
 

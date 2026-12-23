@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 5
 breadcrumb: [Get started with Advanced Work Assignment, Configure, Advanced Work Assignment, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Move from Connect Support to Advanced Work Assignment and Agent Chat

@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: task
-last_updated: "2026-07-19"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [PopulateSALDC, stale job threshold, system property, service account, logical data center, CI tables]
 breadcrumb: [Improved query performance with direct field population in CI tables, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -29,15 +29,17 @@ The **sn\_itom\_pattern.populate\_saldc.stale\_job\_threshold\_days** system pro
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** field, search for `sn_itom_pattern.populate_saldc.stale_job_threshold_days`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **sn\_itom\_pattern.populate\_saldc.stale\_job\_threshold\_days** property.
+3.  In the **Name** field, search for `sn_itom_pattern.populate_saldc.stale_job_threshold_days`.
 
-4.  In the **Value** field, enter the number of days after which the job is considered stale.
+4.  Select the **sn\_itom\_pattern.populate\_saldc.stale\_job\_threshold\_days** property.
 
-5.  Select **Update**.
+5.  In the **Value** field, enter the number of days after which the job is considered stale.
+
+6.  Select **Update**.
 
 
 ## What to do next

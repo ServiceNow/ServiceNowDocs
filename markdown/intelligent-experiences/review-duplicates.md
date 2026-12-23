@@ -1,6 +1,6 @@
 ---
 title: Duplicate AI assets
-description: AI asset deduplication in Control Tower identifies duplicate records in the AI asset inventory for AI Stewards to review and consolidate.
+description: AI asset deduplication in Super Intelligence Control Tower identifies duplicate records in the AI asset inventory for AI Stewards to review and consolidate.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/review-duplicates.html
 release: zurich
@@ -13,7 +13,7 @@ breadcrumb: [Managing your AI asset inventory, Discover and manage AI assets, Su
 
 # Duplicate AI assets
 
-AI asset deduplication in Control Tower identifies duplicate records in the AI asset inventory for AI Stewards to review and consolidate.
+AI asset deduplication in Super Intelligence Control Tower identifies duplicate records in the AI asset inventory for AI Stewards to review and consolidate.
 
 ## AI asset deduplication
 

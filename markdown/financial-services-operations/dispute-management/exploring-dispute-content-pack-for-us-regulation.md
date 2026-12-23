@@ -37,5 +37,9 @@ Some of the key benefits of using Dispute Content Pack for US Regulations are:
 -   Helps issuers to meet the demands of US regulations.
 -   Streamlines processes to resolve disputes more efficiently, which ensures timely resolutions that benefit both issuers and cardholders.
 
+## Disclaimer
+
+**Important:** The US Regulations content pack provides preconfigured rules, timeframes, notices, and workflows based on ServiceNow's interpretation of Regulation E and Regulation Z as of the content pack's release date. It is not guaranteed to be complete, current, or compliant with all regulatory requirements, and it does not constitute legal advice. Customer is responsible for implementation of this application, including reviewing, configuring, and validating all rules, timeframes, notices, and workflows. Customer remains solely responsible for complying with applicable legal obligations, including the Electronic Fund Transfer Act and Regulation E \(12 CFR Part 1005\), the Truth in Lending Act and Regulation Z \(12 CFR Part 1026\), and any applicable state laws.
+
 **Parent Topic:**[Dispute Content Pack for US Regulations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/financial-services-operations/dispute-management/dispute-content-pack-for-us-regulation-landing-page.md)
 

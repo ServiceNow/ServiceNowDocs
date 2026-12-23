@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 6
-breadcrumb: [Legal Service Delivery release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Legal Service Delivery release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Legal Service Delivery \(LSD\) release notes
@@ -38,7 +38,7 @@ Zurich Patch 12
 
 -   Use Google Gemini and Anthropic Claude as AI model providers for Now Assist skills and AI agents in addition to Now LLM Service and Azure OpenAI.
 
-See [ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/now-assist-lsd-landing.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -50,7 +50,7 @@ See [ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubuserc
 
 -   **Browser requirements**
 
-    The ServiceNow Otto for Legal Service Delivery \(LSD\) application works with the latest stable versions of popular web browsers. To find the list of supported browsers, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+    The ServiceNow Otto for Legal Service Delivery \(LSD\) application works with the latest stable versions of popular web browsers. To find the list of supported browsers, see .
 
 
 **Parent Topic:**[Legal Service Delivery release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/lsd-rn-landing-page.md)
@@ -72,14 +72,14 @@ The ServiceNow® ServiceNow Otto for Legal Service Delivery \(LSD\) application 
 
 ### What's new
 
--   **[Submit COI request using ServiceNow Otto conversational intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/now-assist-lsd-convi.md)**
+-   ****
 
     Submit a Conflict of Interest \(COI\) request through a natural language conversation. The conversational intake for Legal Conflict of Interest is available in the base system.
 
 
 ### What's changed
 
--   **[Summarize a legal request or matter by using ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/now-assist-lsd-summarize-case.md)**
+-   ****
 
     Summarization now includes data from extended practice area tables, providing context‑rich summaries for your legal requests and matters.
 
@@ -105,7 +105,7 @@ The ServiceNow® ServiceNow Otto for Legal Service Delivery \(LSD\) application 
 
     Long term stable \(LTS\) models are part of Now LLM Service and provide longer model stability windows for regulated industries. These models can integrate with tools to provide governance, monitoring, and compliance controls.
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
     The new default behavior works as follows:
 
@@ -114,7 +114,7 @@ The ServiceNow® ServiceNow Otto for Legal Service Delivery \(LSD\) application 
 
 ### What's changed
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
     The new default behavior works as follows:
 

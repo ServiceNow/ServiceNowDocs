@@ -21,7 +21,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
 
 2.  Select the **Requests** sub-tab.
 
@@ -39,15 +39,15 @@ Role required: sn\_ai\_governance.ai\_steward
 
 6.  Approve or reject the offboarding request.
 
-<table><thead><tr><th align="left" id="d41918e131">
+<table><thead><tr><th align="left" id="d43600e131">
 
 Option
 
-</th><th align="left" id="d41918e134">
+</th><th align="left" id="d43600e134">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d41918e140">
+</th></tr></thead><tbody><tr><td id="d43600e140">
 
 **Approve the request.**
 
@@ -58,7 +58,7 @@ Description
 3.  Confirm the approval. Control Tower moves the asset into the offboarding lifecycle stage and generates the offboarding tasks defined by the offboarding playbook.
 
 
-</td></tr><tr><td id="d41918e167">
+</td></tr><tr><td id="d43600e167">
 
 **Reject the request.**
 

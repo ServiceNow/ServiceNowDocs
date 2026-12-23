@@ -232,7 +232,7 @@ The License operations view includes the following categories:
 
     -   **Devices to scan**
 
-        Specify the virtual machine \(VM\) managers, such as VMware vCenter Servers and IBM Hardware Management Consoles \(HMCs\), for which you want to track IBM licenses. You can track licenses for IBM software that is discovered within these specified VM managers only. For more information about updating the VM managers, see [Specify the virtual machine managers \(VMMs\) for which you are tracking IBM licenses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/specify-vm-managers-anglepoint-integration.md).
+        Specify the virtual machine \(VM\) managers, such as VMware vCenter Servers and IBM Hardware Management Consoles \(HMCs\), for which you want to track IBM licenses. You can track licenses for IBM software that is discovered within these specified VM managers only. For more information about updating the VM managers, see [Specify virtual machine managers for IBM licenses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/specify-vm-managers-anglepoint-integration.md).
 
     -   **Device settings**
 
@@ -245,7 +245,7 @@ The License operations view includes the following categories:
 
     -   **Peak consumption breakdown by device**
 
-        View the breakdown for the highest sub capacity and full capacity usage of your IBM software products by physical host based on the discovered device. For more information, see [View the peak usage of your IBM software products by device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/view-ibm-ilmt-v2-peak-usage-device.md).
+        View the breakdown for the highest sub capacity and full capacity usage of your IBM software products by physical host based on the discovered device. For more information, see [View peak usage of IBM software products by device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/view-ibm-ilmt-v2-peak-usage-device.md).
 
     -   **ILMT discovered computer**
 

@@ -32,6 +32,8 @@ Settings also include a default priority filter that controls which automation o
 
     -   If opening settings for the first time, select **Configure settings** on the LEAP home page.
     -   If settings have been configured before, select **Settings** in the navigation panel.
+    \[Omitted image "leap-settings.png"\] Alt text: Configure LEAP settings
+
 2.  On the settings page, choose one of the following options:
 
     -   Fresh Install

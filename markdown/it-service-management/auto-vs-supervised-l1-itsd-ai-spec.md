@@ -44,12 +44,11 @@ The general flow of supervised execution is as follows. The first three steps of
 1.  An incident is assigned to the AI specialist.
 2.  It triages the incident after analyzing the description, attachments, and relevant context.
 3.  It searches knowledge bases, past incidents, known errors, and catalog items to identify a solution. If clarifying questions are turned on, it can also ask the requester for missing information.
-4.  If a solution is found, it presents the proposed solution and asks for confirmation by a human fulfiller.
-5.  The human fulfiller reviews the solution.
-6.  If the human fulfiller accepts the solution, the AI specialist posts the solution, and the incident moves to Solution Proposed. The incident stays On Hold and is resolved automatically if the requester does not reply within the number of days set in sn\_itsm\_l1\_ais.glide.ui.autoresolve.time \(default 2\). A reply before then reopens the conversation.
-7.  If the human fulfiller doesn't accept the solution, the AI specialist returns to the investigation phase to find an alternate solution.
+4.  If a solution is found, it saves the solution as a draft. If **Internal communication when confidence is low** is turned on, it also adds the solution as a work note.
+5.  It reassigns the incident based on **Fall back to** \(a specific assignment group or person\) and sets the state to New. If no group is set, the incident stays in its current assignment group. When the target is a group, the AI specialist is no longer assigned.
+6.  A human fulfiller reviews the draft and decides whether to send it to the requester.
 
-The same communication and rerouting rules from **Autonomous** mode apply to **Supervised** mode.
+In **Supervised** mode, the AI specialist doesn't post a solution to the requester or move the incident to Solution Proposed.
 
 ## Communication with users
 

@@ -33,8 +33,8 @@ Use the preconfigured indicators or create your indicators to assess application
 
 **Note:** Enterprise Architecture supports only the Fiscal Calendar type, Standard.
 
--   **[Preconfigured indicators and their sources - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/preconfigured-indicators-and-sources.md)**  
-The preconfigured Enterprise Architecture indicators and the applications they have been sourced from help you to assess the applications across dimensions such as cost, quality, and risk. You can create additional indicators, apart from the preconfigured indicators, by copying and modifying them.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/preconfigured-indicators-and-sources.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/preconfigured-indicators-and-sources.md)**  
+
 
 **Parent Topic:**[Application assessment - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/application-assessment.md)
 
@@ -45,7 +45,7 @@ The preconfigured Enterprise Architecture indicators and the applications they h
 
 [Visualization of application performance - Legacy]()
 
-[Create or edit an application indicator - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md)
+[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md)
 
 [Create application score profiles - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-an-appln-score-profile.md)
 

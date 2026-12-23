@@ -193,8 +193,6 @@ Detailed instruction to the application owner about the task.
 |Assignment group|Task can also be assigned to users of a group.|
 |Escalation|Defaults to Normal.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

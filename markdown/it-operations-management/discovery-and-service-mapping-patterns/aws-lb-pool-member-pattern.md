@@ -105,7 +105,7 @@ Pool \[pool\]
 References the Load Balancer Pool \[cmdb\_ci\_lb\_pool\] table.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
 The Amazon AWS - LB Pool Member\(LP\) pattern creates the following relationships and references to support AWS LB Pool Member discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 

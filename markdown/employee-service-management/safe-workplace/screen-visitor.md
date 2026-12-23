@@ -39,15 +39,15 @@ A visitor must be invited before they can be screened for entry. If an uninvited
 
 3.  Take one of the following actions to perform the health screen.
 
-<table id="choicetable_pjf_l3s_zlb"><thead><tr><th align="left" id="d580146e164">
+<table id="choicetable_pjf_l3s_zlb"><thead><tr><th align="left" id="d586072e164">
 
 Option
 
-</th><th align="left" id="d580146e167">
+</th><th align="left" id="d586072e167">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d580146e173">
+</th></tr></thead><tbody><tr><td id="d586072e173">
 
 **Smartphone or tablet**
 
@@ -55,7 +55,7 @@ Action
 
 Tap **Screening** &gt; **Request Visitor Entry**.
 
-</td></tr><tr><td id="d580146e191">
+</td></tr><tr><td id="d586072e191">
 
 **Computer**
 

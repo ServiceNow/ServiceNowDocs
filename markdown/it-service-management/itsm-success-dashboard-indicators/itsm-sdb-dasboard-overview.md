@@ -45,6 +45,8 @@ Measure the key performance indicators \(KPIs\) like Self-solved percentage, Cal
 
 \[Omitted image "itsm-sd-landing-page-nov23.png"\] Alt text: Success Dashboard showing the Performance overview tab.
 
+**Note:** The ITSM Success Dashboard is configured in the Global domain and does not support domain separation. As a result, data collected in a custom domain is not displayed.
+
 ## Service quality in the ITSM Success Dashboard indicators
 
 Measure the key performance indicators \(KPIs\) like Customer satisfaction score, Mean time to resolve, % Breached SLA, and % First assignment resolution on the **Service quality** tab. For more information, see [ITSM Success Dashboard KPI definitions and formulas](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/itsm-success-dashboard-indicators/sd-kpi-formulae.md).

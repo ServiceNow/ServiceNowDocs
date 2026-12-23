@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Manage, self-configured bot, Slack, Conversational integration, Virtual Agent]
 breadcrumb: [Integrating a self-configured bot with Slack workspace, Integrate VA with Slack, Conversational Integration with Slack, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Manage the self-configured bot integration with Slack
@@ -35,7 +36,7 @@ Role required: virtual\_agent\_admin or admin
 
     When you select **Manage**, you're redirected to the Manage Slack channel page where you can manage the bots.
 
-4.  Select the Manage Bot icon \[Omitted image "manage-bot-icon.png"\], and then select **Manage Bot**.
+4.  Select the Manage Bot icon \[Omitted image "manage-bot-icon.png"\] Alt text:, and then select **Manage Bot**.
 
     You're redirected to the Bot Configuration page for the selected bot.
 

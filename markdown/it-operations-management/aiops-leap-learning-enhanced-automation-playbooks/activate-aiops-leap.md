@@ -7,7 +7,7 @@ release: zurich
 product: AIOps LEAP \(Learning-Enhanced Automation Playbooks\)
 classification: aiops-leap-learning-enhanced-automation-playbooks
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Learning Enhanced Automation Platform \(LEAP\), ServiceNow Otto for ITOM, IT Operations Management]
 ---
@@ -22,13 +22,13 @@ Role required: System admin or LEAP admin
 
 and the application scope must be LEAP.
 
-**Note:** If you require a different LLM, change it before activating LEAP. See [Change LEAP large language model \(LLM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/change-leap-large-languauge-model-llm.md).
+**Note:** If you require a different LLM, change it before activating LEAP. If you change the LLM after activation, you must reapply the LEAP skills. See [Change LEAP large language model \(LLM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/change-leap-large-languauge-model-llm.md).
 
 ## Procedure
 
 1.  Navigate to **Workspaces** &gt; **LEAP**.
 
-2.  Select **Admin** &gt; **AI Admin Hub**.
+2.  Select **Admin** &gt; **AI admin Hub**.
 
 3.  Select **AI Skills** &gt; **Platform** &gt; **LEAP**.
 
@@ -50,4 +50,8 @@ and the application scope must be LEAP.
 
     If errors are encountered, then LEAP provides links to knowledge base articles to understand the root cause and steps to resolve issues.
 
+
+## Result
+
+The LEAP skill is activated. AI agents, generative AI skills, and agentic workflows are enabled when LEAP is activated.
 

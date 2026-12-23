@@ -32,15 +32,15 @@ Role required: sn\_sec\_tisc.analyst
 
 5.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_uvs_2cc_nzb"><thead><tr><th align="left" id="d336467e98">
+<table id="choicetable_uvs_2cc_nzb"><thead><tr><th align="left" id="d344088e98">
 
 Field
 
-</th><th align="left" id="d336467e101">
+</th><th align="left" id="d344088e101">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d336467e107">
+</th></tr></thead><tbody><tr><td id="d344088e107">
 
 **Description**
 
@@ -48,7 +48,7 @@ Description
 
 Specifies the threat source from which this record is created.
 
-</td></tr><tr><td id="d336467e116">
+</td></tr><tr><td id="d344088e116">
 
 **Domain**
 
@@ -56,7 +56,7 @@ Specifies the threat source from which this record is created.
 
 Defines the scope of the object record. The value in this field is auto populated.
 
-</td></tr><tr><td id="d336467e127">
+</td></tr><tr><td id="d344088e127">
 
 **Target Indicator**
 
@@ -64,7 +64,7 @@ Defines the scope of the object record. The value in this field is auto populate
 
 Select and define the target indicator object.
 
-</td></tr><tr><td id="d336467e136">
+</td></tr><tr><td id="d344088e136">
 
 **Relationship Type**
 
@@ -76,7 +76,7 @@ A description that provides more details and context about the relationship type
 -   Direct - This is the type of relationship between the object and observable.
 
 
-</td></tr><tr><td id="d336467e156">
+</td></tr><tr><td id="d344088e156">
 
 **Source Indicator**
 

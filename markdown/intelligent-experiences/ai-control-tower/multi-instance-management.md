@@ -1,6 +1,6 @@
 ---
 title: Multi-Instance Setup
-description: The Multi-Instance Setup enables a prod \(manager\) instance to manage multiple sub-prod \(managed\) instances and facilitate communication for Control Tower.
+description: The Multi-Instance Setup enables a prod \(manager\) instance to manage multiple sub-prod \(managed\) instances and facilitate communication for Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/multi-instance-management.html
 release: zurich
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [Now Assist, generative AI]
-breadcrumb: [Configurations, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Configurations, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Multi-Instance Setup
 
-The Multi-Instance Setup enables a prod \(manager\) instance to manage multiple sub-prod \(managed\) instances and facilitate communication for Control Tower.
+The Multi-Instance Setup enables a prod \(manager\) instance to manage multiple sub-prod \(managed\) instances and facilitate communication for Super Intelligence Control Tower.
 
 ## Instance Management Hierarchy overview
 
@@ -63,7 +63,7 @@ After configuring the Multi-Instance Framework, enable AI Asset data transfer on
 
 When you configure AI Asset data transfer, the remaining values are automatically configured. No additional setup is required.
 
-**Note:** For information about configuring Multi-instance management for Control Tower, see [Configure Multi-Instance management for Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/configure-multi-instance-management-for-aict.md).
+**Note:** For information about configuring Multi-instance management for Control Tower, see [Configure multi-instance management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/configure-multi-instance-management-for-aict.md).
 
 ## AI asset Synchronization
 
@@ -71,7 +71,7 @@ The Multi-Instance Framework synchronizes assets from sub-prod instances to the 
 
 The framework also synchronizes rules from the prod instance to all sub-prod instances.
 
-**Note:** Starting with the May 2026 release, confirm that both the prod and sub-prod instances are running the same Control Tower core version \(6.2.4\), which is the minimum supported version.
+**Note:** Starting with the May 2026 release, confirm that both the prod and sub-prod instances are running the same Super Intelligence Control Tower Core version \(6.2.4\), which is the minimum supported version.
 
 Upgrade the prod instance to version 6.2.4 when you upgrade a sub-prod instance to confirm the Multi-Instance Framework functions correctly.
 
@@ -100,7 +100,7 @@ Upgrade the prod instance to version 6.2.4 when you upgrade a sub-prod instance 
 
 **Note:** All the preferences mentioned earlier for a sub-prod instance are available in read-only mode, when Multi-Instance is configured and enabled.
 
-For information on Data, see [Data sharing, processing, and security in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/data.md)
+For information on Data, see [Data sharing, processing, and security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/data.md)
 
 For more information on trust concepts and trust configuration management, see [Cross-instance application trust configuration](https://www.servicenow.com/docs/r/platform-administration/grant-access-v2.html).
 

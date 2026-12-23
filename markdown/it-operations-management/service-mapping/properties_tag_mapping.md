@@ -93,7 +93,7 @@ svc\_by\_tags.max\_ci\_limit
 
 </td><td>
 
-Set the maximum allowed number of CIs that a tag-based application service can contain.-   **Type**: integer
+Set the maximum allowed number of CIs that a tag-based service instance can contain.-   **Type**: integer
 -   **Default value**: 1000
 -   **Location**: System Property \[sys\_properties\] table
 

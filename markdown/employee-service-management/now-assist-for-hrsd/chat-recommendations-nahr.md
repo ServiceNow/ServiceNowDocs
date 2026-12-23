@@ -31,7 +31,7 @@ You can do these actions by using the ServiceNow Otto icon:
 
 **Note:** The Chat reply recommendation skill can be found in the **HRSD** tab under the **Employee** group in AI Admin Hub. To learn how to activate this skill, see [Configure ServiceNow Otto for HR Service Delivery \(HRSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/now-assist-for-hrsd/configure-now-assist-hr.md).
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 ## Procedure
 
@@ -47,15 +47,15 @@ You can do these actions by using the ServiceNow Otto icon:
 
 4.  In the chat message window, either type a response, or leave blank, and then select the ServiceNow Otto icon \[Omitted image "icon-ai-sparkle.png"\] Alt text: Sparkle icon for Now Assist.
 
-<table id="choicetable_nbt_cxv_bcc"><thead><tr><th align="left" id="d404239e186">
+<table id="choicetable_nbt_cxv_bcc"><thead><tr><th align="left" id="d409936e182">
 
 Chat message window
 
-</th><th align="left" id="d404239e189">
+</th><th align="left" id="d409936e185">
 
 ServiceNow Otto icon
 
-</th></tr></thead><tbody><tr><td id="d404239e197">
+</th></tr></thead><tbody><tr><td id="d409936e193">
 
 **Typed response**
 
@@ -67,7 +67,7 @@ Provides the option to refine your response:
 -   Shorten
 
 
-</td></tr><tr><td id="d404239e217">
+</td></tr><tr><td id="d409936e213">
 
 **Left blank**
 

@@ -40,7 +40,7 @@ Using AI to generate release notes gives you clear, well-structured release note
 
 ## How it works
 
-The release notes are generated using a Now Assist summarization skill called Generate Release Notes. This skill is available when the [ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/now-assist-for-it-service-management-itsm/now-assist-itsm.md) plugin is installed.
+The release notes are generated using a Now Assist summarization skill called Generate Release Notes. This skill is available when the [ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/now-assist-for-it-service-management-itsm/now-assist-itsm.md) plugin is installed.If a ServiceNow Otto for Platform plugin is also installed, the ITSM - Prime plugin \(sn\_ai\_itsm\_prm\) must also be installed.
 
 1.  When your release is in the readiness phase, select the option to generate release notes.
 2.  The system creates a draft using AI summarization.

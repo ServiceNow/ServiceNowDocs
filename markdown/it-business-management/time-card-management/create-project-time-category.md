@@ -24,7 +24,7 @@ Role required: timecard\_admin, it\_project\_manager
 
 1.  Navigate to **All** &gt; **Time Sheets** &gt; **Administration** &gt; **Project Time Categories**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Fill in the fields.
 

@@ -9,7 +9,7 @@ classification: delegated-development-and-deployment
 topic_type: reference
 last_updated: "2025-08-20"
 reading_time_minutes: 1
-breadcrumb: [Delegated Development, Planning your application, Building applications]
+breadcrumb: [Delegated Development, Application planning, Building applications]
 ---
 
 # Delegated Development reference
@@ -25,5 +25,5 @@ Although system admins can still manually assign and remove the user roles, they
 -   **[Domain separation and Delegated Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/delegated-development-and-deployment/domain-separation-delegated-development.md)**  
 Domain separation is unsupported in the Delegated Development feature. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
 
-**Parent Topic:**[Planning your application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/planning-applications.md)
+**Parent Topic:**[Application planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/planning-applications.md)
 

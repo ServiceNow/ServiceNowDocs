@@ -16,7 +16,7 @@ You can ask the Enterprise Architecture query agent natural language questions a
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 Before using the Enterprise Architecture query agent with CMDB relationship data, confirm that an administrator has activated the required Knowledge Graph system properties. For information, see [Enable Knowledge Graph system properties for the Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/set-kg-system-properties-ea-qna.md). Also, check if the ServiceNow Otto® panel is active. For information, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/activate-now-assist-panel.md).
 
@@ -52,7 +52,7 @@ Example questions:
     Use one of the following methods:
 
     -   Select the ServiceNow Otto® icon \(\[Omitted image "now-assist-panel-icon.png"\] Alt text:\) in the navigation bar.
-    -   Select the **Ask Otto** button on the Enterprise Architecture Workspace homepage.
+    -   Select the **Ask Otto** button on the Enterprise Architecture Workspace homepage. The button appears only when the Enterprise Architecture Explorer Query Agent is active. If an administrator deactivates the agent in AI Agent Studio, the button doesn't appear the next time the homepage loads.
     \[Omitted image "ea-qna-icons.png"\] Alt text: The Enterprise Architecture Workspace home page with the ServiceNow Otto icon and Ask Otto icons highlighted.
 
 3.  In the Ask or search for anything field, type your question in natural language.
@@ -73,8 +73,6 @@ Example questions:
 ## Result
 
 The Enterprise Architecture query agent returns a structured answer based on your enterprise architecture data. The agent retains context within a session, so follow-up questions such as `Now show me their owners` the agent interprets without requiring you to restate the original question.
-
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-managing-ea-workspace.md)
 
 **Related topics**  
 

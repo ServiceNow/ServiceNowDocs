@@ -9,6 +9,7 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 4
+keywords: [create SAP software model, SAP software model, SAP named user type, SAP license metric, SAP engine, is relevant threshold, SAP license management]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management]
 ---
 
@@ -18,9 +19,9 @@ Create software models to record SAP product information.
 
 ## Before you begin
 
-Role required: sam\_user
-
 **Important:** You can create software models in both the Software Asset Management classic application and the Software Asset Workspace. The following steps provide details on creating software models in the Software Asset Management classic application. For details on creating software models in the Software Asset Workspace, see [Create a software model in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/create-swmodels-workspace.md).
+
+Role required: sam\_user
 
 ## About this task
 
@@ -74,7 +75,7 @@ Is relevant
 
 </td><td>
 
-Some SAP engines don't require additional licensing. Select the check box if the engine requires additional licensing. Software models with **Is relevant** set to false will always be considered compliant by reconciliation.**Note:** This field appears only when an SAP engine is selected from the **Product** field.
+Some SAP engines don't require additional licensing. Select the check box if the engine requires additional licensing. Software models with **Is relevant** set to false are considered compliant by reconciliation.**Note:** This field appears only when an SAP engine is selected from the **Product** field.
 
 </td></tr><tr><td>
 
@@ -82,7 +83,7 @@ Threshold
 
 </td><td>
 
-Some SAP engines allow a certain amount of unlicensed usage before your licence position becomes not compliant. The threshold defines the allowed usage and is specific to each engine and license metric. If your engine usage exceeds your licensed amount but is less than the threshold value, the software model is still considered compliant by reconciliation.**Note:** This field appears only when an SAP engine is selected from the **Product** field.
+Some SAP engines allow a certain amount of unlicensed usage before your license position becomes not compliant. The threshold defines the allowed usage and is specific to each engine and license metric. If your engine usage exceeds your licensed amount but is less than the threshold value, the software model is still considered compliant by reconciliation.**Note:** This field appears only when an SAP engine is selected from the **Product** field.
 
 </td></tr></tbody>
 </table>3.  Select **Submit**.
@@ -120,8 +121,6 @@ Some SAP engines allow a certain amount of unlicensed usage before your licence 
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

@@ -19,7 +19,7 @@ Create a test from the Sprint Tracking view to automatically link it to a story 
 ## Before you begin
 
 -   Role required: scrum\_user or scrum\_admin
--   To add a test, you also need the sn\_test\_management.tester or sn\_test\_management.test\_manager role.
+-   The scrum\_user role includes the sn\_test\_management.tester role, so no other role is needed to add a test. Users who have only the sn\_test\_management.test\_manager role also need scrum\_user to select stories.
 -   You can create a test from the List view only when Agile Development 2.0 is installed along with Test Management 2.0.
 -   You must be a member of an agile group.
 

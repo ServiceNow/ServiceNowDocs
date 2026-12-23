@@ -36,7 +36,7 @@ Role required: sn\_apm.apm\_analyst
     -   To update a product details, select a TRM product, then select **Edit**.
 6.  On the TRM Product form, fill in the fields.
 
-    For field information, see [Create TRM product form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-new-trm-prod-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-new-trm-prod-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-new-trm-prod-form.md).
 
 7.  Select **Save**.
 

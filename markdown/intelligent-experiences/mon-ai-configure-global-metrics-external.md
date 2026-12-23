@@ -25,7 +25,7 @@ Global metric configuration determines which metrics evaluate every external AI 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
 
 2.  On the **AI evaluations** sub-tab, select **External AI systems**.
 
@@ -35,7 +35,7 @@ Global metric configuration determines which metrics evaluate every external AI 
 
     -   **Task completion**
 
-        Whether the agent avoids redundant calls and unnecessary follow-ups.
+        How efficiently the agent completes its task, based on task completion, use of tool outputs, plan adherence, redundant calls, and loops.
 
     -   **Answer relevancy**
 
@@ -43,7 +43,7 @@ Global metric configuration determines which metrics evaluate every external AI 
 
     -   **Secrets detection**
 
-        Whether the response contains leaked credentials, API keys, or other sensitive secrets.
+        Whether the prompt sent to the model contains leaked credentials, API keys, or other sensitive secrets.
 
     -   **Instruction adherence**
 
@@ -55,15 +55,15 @@ Global metric configuration determines which metrics evaluate every external AI 
 
     **Important:** Adding more metrics increases the visibility you gain into each session, but also increases assist usage to evaluate it. Select the metrics that give you the insight you need.
 
-<table id="choicetable_add_remove_metrics_ext"><thead><tr><th align="left" id="d61869e180">
+<table id="choicetable_add_remove_metrics_ext"><thead><tr><th align="left" id="d64140e180">
 
 Option
 
-</th><th align="left" id="d61869e183">
+</th><th align="left" id="d64140e183">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d61869e189">
+</th></tr></thead><tbody><tr><td id="d64140e189">
 
 **Add metrics**
 
@@ -75,7 +75,7 @@ Description
 4.  Select **Done**.
 
 
-</td></tr><tr><td id="d61869e219">
+</td></tr><tr><td id="d64140e219">
 
 **Remove metrics**
 

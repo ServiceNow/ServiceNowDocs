@@ -419,7 +419,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-**sn\_acc\_vis\_content.enable\_full\_monitoring**
+**sn\_itom\_url\_disc.enable\_full\_monitoring**
 
 </td><td>
 

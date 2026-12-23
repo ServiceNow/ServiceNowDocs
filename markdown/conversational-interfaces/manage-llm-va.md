@@ -11,6 +11,7 @@ last_updated: "2026-07-24"
 reading_time_minutes: 1
 keywords: [Servicenow, Otto, Virtual agents, Assistants, LLM]
 breadcrumb: [General chat settings, Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Manage LLM virtual agents on the Assistants screen

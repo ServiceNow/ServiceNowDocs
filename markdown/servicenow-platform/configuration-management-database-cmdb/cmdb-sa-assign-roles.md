@@ -45,7 +45,7 @@ sn\_cmdb\_admin
 
 </td><td>
 
-Required to access the CMDB success advisor. Users with the sn\_cmdb\_admin role can configure and improve CMDB data accuracy based on specific business use cases.
+Provides full access to the CMDB success advisor. Users with the sn\_cmdb\_admin role can configure and improve CMDB data accuracy based on specific business use cases.
 
 </td><td>
 
@@ -57,7 +57,7 @@ sn\_cmdb\_user
 
 </td><td>
 
-Provides read-only access to CMDB success advisor from the Insights section in Service Graph Workspace. Users with this role can view the Dashboard tab only. Users with this role can't access the Settings and Integrations tabs.
+Provides read-only access to CMDB success advisor from the Insights section in Service Graph Workspace. Users with this role can view the Dashboard tab only. Users with this role can't access the Settings and Integrations tabs.Users with this role can also open CMDB success advisor from the Home and Management views in CMDB Workspace.
 
 </td><td>
 
@@ -69,7 +69,7 @@ sn\_cmdb\_editor
 
 </td><td>
 
-Provides read-only access to CMDB success advisor from the Insights section in Service Graph Workspace. Users with this role can view the Dashboard tab only. Users with this role can't access the Settings and Integrations tabs.
+Provides read-only access to CMDB success advisor from the Insights section in Service Graph Workspace. Users with this role can view the Dashboard tab only. Users with this role can't access the Settings and Integrations tabs.Users with this role can also open CMDB success advisor from the Home and Management views in CMDB Workspace.
 
 </td><td>
 
@@ -93,7 +93,7 @@ sn\_cmdb\_advisor.scope\_editor
 
 </td><td>
 
-Required to edit dashboard scope and content template settings for SAM. The sn\_cmdb\_advisor.scope\_editor role contains the sn\_cmdb\_advisor.scope\_user role.**Note:** Also, requires the sn\_cmdb\_user role. For Data Foundations and HAM dashboards, editing scope requires the sn\_cmdb\_admin role. The scope\_editor role doesn't grant scope edit access for these products.
+Required to edit dashboard scope and content template settings for SAM. The sn\_cmdb\_advisor.scope\_editor role contains the sn\_cmdb\_advisor.scope\_user role.**Note:** Also requires the sam\_user role. For Data Foundations and HAM dashboards, editing scope requires the sn\_cmdb\_admin role. The scope\_editor role doesn't grant scope edit access for these products.
 
 </td><td>
 

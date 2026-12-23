@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [GCP AlloyDB for PostgreSQL, AlloyDB for PostgreSQL, Google Cloud Platform \(GCP\) AlloyDB for PostgreSQL, AlloyDB]
 breadcrumb: [GCP discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -204,9 +204,9 @@ IP address for the Instance, which is the endpoint for an end-user application.
 
 \[Omitted image "gcp-alloydb-postgressql-cluster-depndency-view.png"\] Alt text: AlloyDB for PostgreSQL Cluster CIs and connections on a Dependency View map
 
-## CI relationships
+## CI relationships and references
 
-Discovery creates these relationships to support the AlloyDB for PostgreSQL discovery.
+Discovery creates these relationships and references to support the AlloyDB for PostgreSQL discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -215,8 +215,11 @@ Discovery creates these relationships to support the AlloyDB for PostgreSQL disc
 |Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|Cluster of::Cluster|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
 |Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|Hosted on::Hosts|Google Datacenter \[cmdb\_ci\_google\_datacenter\]|
 |Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|Replicates::Replicated by|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
-|Key Value \[cmdb\_key\_value\]|References|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
-|Key Value \[cmdb\_key\_value\]|References|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
 
 ## Tag discovery
 

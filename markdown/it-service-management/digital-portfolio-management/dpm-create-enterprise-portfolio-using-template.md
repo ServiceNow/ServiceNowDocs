@@ -36,15 +36,15 @@ Role required: admin
 
 5.  In the dialog box, choose to build your portfolio from scratch or use a template.
 
-<table id="choicetable_k4w_m1j_q2c"><thead><tr><th align="left" id="d76791e114">
+<table id="choicetable_k4w_m1j_q2c"><thead><tr><th align="left" id="d79347e114">
 
 Option
 
-</th><th align="left" id="d76791e117">
+</th><th align="left" id="d79347e117">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d76791e123">
+</th></tr></thead><tbody><tr><td id="d79347e123">
 
 **Build your own portfolio**
 
@@ -54,7 +54,7 @@ Steps
 2.  In the form, fill in the fields.
 
 
-</td></tr><tr><td id="d76791e144">
+</td></tr><tr><td id="d79347e144">
 
 **Use a template for creating a service portfolio**
 

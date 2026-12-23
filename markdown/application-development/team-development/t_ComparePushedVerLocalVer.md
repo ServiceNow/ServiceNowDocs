@@ -9,7 +9,7 @@ classification: team-development
 topic_type: task
 last_updated: "2025-10-02"
 reading_time_minutes: 1
-breadcrumb: [Pushing changes, Working with changes, Team Development, Planning your application, Building applications]
+breadcrumb: [Pushing changes, Working with changes, Team Development, Application planning, Building applications]
 ---
 
 # Compare a pushed version to a local version

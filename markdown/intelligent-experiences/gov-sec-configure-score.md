@@ -1,11 +1,11 @@
 ---
 title: Configure the AI asset security score
-description: Customize the AI asset security score to align with your enterprise's security practices. You can omit large language model \(LLM\) guardrail categories from the score or change the weights of categories.
+description: Customize the AI asset security score in Super Intelligence Control Tower to align with your enterprise's security practices. You can omit large language model \(LLM\) guardrail categories from the score or change the weights of categories.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/gov-sec-configure-score.html
 release: zurich
 topic_type: task
-last_updated: "2026-05-02"
+last_updated: "2026-11-24"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
@@ -13,11 +13,11 @@ breadcrumb: [Configure, Managing AI asset security, Govern AI assets, Super Inte
 
 # Configure the AI asset security score
 
-Customize the AI asset security score to align with your enterprise's security practices. You can omit large language model \(LLM\) guardrail categories from the score or change the weights of categories.
+Customize the AI asset security score in Super Intelligence Control Tower to align with your enterprise's security practices. You can omit large language model \(LLM\) guardrail categories from the score or change the weights of categories.
 
 ## Before you begin
 
-Role required: AI steward \[sn\_ai\_governance.ai\_steward\]
+Role required: sn\_ai\_governance.ai\_steward
 
 ## About this task
 
@@ -38,5 +38,5 @@ Users should actively manage and review their agent assets and not rely solely o
 6.  Save the settings.
 
 
-**Parent Topic:**[Configuring security metrics in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/gov-sec-configuring.md)
+**Parent Topic:**[Configuring security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/gov-sec-configuring.md)
 

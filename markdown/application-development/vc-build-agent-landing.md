@@ -9,6 +9,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [AI-assisted development, Build Agent, vibe coding, application development, artificial intelligence, code generation, natural language, development tools, enterprise development, automated testing, developer productivity]
 breadcrumb: [Develop, Agentic development, Agentic development on the ServiceNow AI Platform, Developing your application, Building applications]
+category: AI-assisted development
 ---
 
 # AI-assisted ServiceNow AI Platform development with Build Agent

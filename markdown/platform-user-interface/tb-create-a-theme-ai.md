@@ -18,7 +18,7 @@ Use an AI-powered theme creation from within Theme Builder to generate themes fr
 
 This feature requires:
 
--   ServiceNow Otto for Creator installed. See .
+-   ServiceNow Otto for Creator installed. See [Install ServiceNow Otto for Creator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/install-now-assist-for-creator.md).
 
 Role required: admin
 

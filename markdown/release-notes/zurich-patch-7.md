@@ -7,7 +7,7 @@ release: zurich
 topic_type: reference
 last_updated: "2026-03-10"
 reading_time_minutes: 83
-breadcrumb: [Available patches and hotfixes, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Zurich Patch 7
@@ -18,15 +18,13 @@ The Zurich Patch 7 release contains important problem fixes.
     -   Build date: 03-04-2026\_1012
     -   Build tag: glide-zurich-07-01-2025\_\_patch7-02-19-2026
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
 **Note:** This ServiceNow AI Platform® major family release is now available in ServiceNow's Regulated Market environments. For more information about services available in isolated environments, see [KB0743854](https://support.servicenow.com/kb_view.do?sysparm_article=KB0743854).
 
 For a downloadable, sortable version of the fixed problems in this release, click [here](https://downloads.docs.servicenow.com/enus/zurich/rn/patches/PRBs-Z07.00.xlsx).
-
-## Overview
 
 Zurich Patch 7 includes 307 problem fixes in various categories. The chart below shows the top 10 problem categories included in this patch.
 
@@ -38,7 +36,7 @@ Zurich Patch 7 includes fixes for security-related problems that affected certai
 
 ## Changes in Zurich Patch 7
 
--   **[Associate a request header with a resource](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/associate-header-api-resource.md)**
+-   ****
 
     The request headers that you added are included in the exportable OpenAPI specification in the REST API Explorer with a "type: string" schema definition. For more information about exporting OpenAPI specifications, see .
 
@@ -48,23 +46,23 @@ Zurich Patch 7 includes fixes for security-related problems that affected certai
 
     If your instance uses Zurich Patch 7, you can edit any part of the theme from this screen.
 
--   **[Define an API resource request structure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/add-schema-rest-api-request.md)**
+-   ****
 
     Add a schema to a REST request record to define the request's expected data structure.
 
--   **[Define a REST API response header](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/define-scripted-api-response-header.md)**
+-   ****
 
     Define one or more REST API response headers in a REST API.
 
--   **[Define an API resource response structure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/add-schema-rest-api-response.md)**
+-   ****
 
     Add a schema and relevant response headers to a REST response to define the response's expected data structure.
 
--   **[Define a scripted REST API request header](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/t_DefineRESTServiceHeaders.md)**
+-   ****
 
     Define scripted REST API requestheaders to control which headers the API accepts
 
--   **[Define a REST API schema](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/define-scripted-rest-api-schema.md)**
+-   ****
 
     Specify the expected data structure for requests or responses within a REST API by defining a schema.
 
@@ -73,7 +71,7 @@ Zurich Patch 7 includes fixes for security-related problems that affected certai
 
     For Now Assist new features and changes, see [Now Assist and agentic AI release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-rn-landing.md).
 
--   **[Scripted REST APIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/c_CustomWebServices.md)**
+-   ****
 
     Schemas define a structure that can be used for API requests and responses, including data type, expected fields, and formats. You can define multiple schemas within a scripted REST API, which can be used to specify request and response contents of the resources within that API.
 
@@ -5668,5 +5666,5 @@ Unless any exceptions are noted, you can safely upgrade to this release version 
 -   [Zurich security and notable fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-security-notables.md)
 -   [All other Zurich fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-all-other-fixes.md)
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
 

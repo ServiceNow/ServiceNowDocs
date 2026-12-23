@@ -1,6 +1,6 @@
 ---
 title: AI Admin Hub roles
-description: Certain roles are required to use AI Admin Hub functionality.This user can create and update the AI Admin Hub experience by editing and configuring skills.Can access AI Admin Hub to view skills and their configurations, but can't make modifications.Users who have access to the Now Assist panel.
+description: Certain roles are required to use AI Admin Hub functionality.This user can create and update the AI Admin Hub experience by editing and configuring skills.Can access AI Admin Hub to view skills and their configurations, but can't make modifications.Users who have access to the ServiceNow Otto panel.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/roles-installed-with-now-assist-admin.html
 release: zurich
@@ -61,7 +61,7 @@ This role may be contained within other roles. Check the Contained Roles \[sys\_
 
 ## ServiceNow Otto panel user \[now\_assist\_panel\_user\]
 
-Users who have access to the Now Assist panel.
+Users who have access to the ServiceNow Otto panel.
 
 ### Contains Roles
 
@@ -77,5 +77,5 @@ None.
 
 ### Special considerations
 
-None.
+Removing the now\_assist\_panel\_user role from a user record doesn't always remove access to the ServiceNow Otto panel. If the user has another role that contains the now\_assist\_panel\_user role, they will still have access to the panel. See [KB0965712](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0965712) for more information about role management.
 

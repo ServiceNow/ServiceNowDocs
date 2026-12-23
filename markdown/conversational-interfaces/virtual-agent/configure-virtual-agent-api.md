@@ -11,6 +11,7 @@ last_updated: "2025-12-18"
 reading_time_minutes: 1
 keywords: [configure]
 breadcrumb: [Virtual Agent API, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configuring Virtual Agent API

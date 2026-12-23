@@ -32,7 +32,7 @@ You can do these actions by using ServiceNow Otto icon:
 
 **Note:** The Chat reply recommendation skill is on the Chat skill card in the Technology group.
 
-The Chat reply recommendation skill is turned on by default. The skill will be automatically available to appropriate role users for the application. When new customers install a Now Assist product, designated skills are turned on automatically. For existing users who upgrade, there will be no change to the skill activation. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+The Chat reply recommendation skill is turned on by default. The skill will be automatically available to appropriate role users for the application. When new customers install a Now Assist product, designated skills are turned on automatically. For existing users who upgrade, there will be no change to the skill activation. For more information, see .
 
 ## Procedure
 
@@ -50,15 +50,15 @@ The Chat reply recommendation skill is turned on by default. The skill will be a
 
     \[Omitted image "now-assist-itsm-write-reply.png"\] Alt text: Chat message window with ServiceNow Otto option.
 
-<table id="choicetable_mlz_kxk_1cc"><thead><tr><th align="left" id="d95423e200">
+<table id="choicetable_mlz_kxk_1cc"><thead><tr><th align="left" id="d98041e199">
 
 Chat message window
 
-</th><th align="left" id="d95423e203">
+</th><th align="left" id="d98041e202">
 
 ServiceNow Otto icon
 
-</th></tr></thead><tbody><tr><td id="d95423e211">
+</th></tr></thead><tbody><tr><td id="d98041e210">
 
 **Typed response**
 
@@ -70,7 +70,7 @@ Provides the option to refine your response.
 -   Shorten
 
 
-</td></tr><tr><td id="d95423e231">
+</td></tr><tr><td id="d98041e230">
 
 **Left blank**
 

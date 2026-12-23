@@ -89,15 +89,15 @@ Role required: sn\_shift\_planning.admin​
 
 3.  Exclude or Include specific CRUD access for users to events.
 
-<table id="choicetable_s5n_mmr_pwb"><thead><tr><th align="left" id="d224977e436">
+<table id="choicetable_s5n_mmr_pwb"><thead><tr><th align="left" id="d226767e436">
 
 To
 
-</th><th align="left" id="d224977e439">
+</th><th align="left" id="d226767e439">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d224977e445">
+</th></tr></thead><tbody><tr><td id="d226767e445">
 
 **Exclude users for which you do not want to enable specific access to event types.__Important:__ For exclusion, a __Create__ access will deny the user from creating events because it excludes that access for the user. The same principle applies to any of the CRUD operations.
 
@@ -116,7 +116,7 @@ Do this
 6.  Select **Submit**.
 
 
-</td></tr><tr><td id="d224977e502">
+</td></tr><tr><td id="d226767e502">
 
 **Include users for which you want to enable specific access to event types.__Important:__
 
@@ -162,15 +162,15 @@ Role required: sn\_shift\_planning.admin
 
 5.  Do any of the following.
 
-<table id="choicetable_oxp_qm1_xwb"><thead><tr><th align="left" id="d224977e690">
+<table id="choicetable_oxp_qm1_xwb"><thead><tr><th align="left" id="d226767e690">
 
 To
 
-</th><th align="left" id="d224977e693">
+</th><th align="left" id="d226767e693">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d224977e699">
+</th></tr></thead><tbody><tr><td id="d226767e699">
 
 **Verify user access for all your groups**
 
@@ -178,7 +178,7 @@ Do this
 
 Select **All my groups**.
 
-</td></tr><tr><td id="d224977e711">
+</td></tr><tr><td id="d226767e711">
 
 **Specific groups and team members**
 

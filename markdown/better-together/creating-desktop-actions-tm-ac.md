@@ -23,7 +23,7 @@ This feature currently supports only Excel-to-browser interactions, where data i
 
 \[Omitted image "automation-tm-ad-workflow.png"\] Alt text: Business analyst in Task Mining submits an automation request that flows through Automation Center, AI Agent Studio, and AI Desktop Actions, with technical users creating and deploying AI agents and desktop actions at each stage.
 
--   **[Stage 1: Capture and refine \(Task Mining\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-intelligence/task-mining.md)**
+-   **Stage 1: Capture and refine \(Task Mining\)**
     -   Workstation users use the Task Mining agent to capture their desktop processes end-to-end, including interactions across multiple applications for the selected project. Agent captures screenshots and UI interaction metadata of steps users perform.
     -   Business analyst runs a mining job on the project to generate an analysis of the collected data \(desktop activities\).
     -   Captured desktop activities are stored as tasks in Task Mining.
@@ -157,14 +157,6 @@ Executing desktop actions
 
 
 [bundle-par.create-task-mining-project]
-
-[Create a Task Mining project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-intelligence/create-task-mining-projects.md)
-
-[Install the Task Mining agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-intelligence/install-agent.md)
-
-[Categorize workstation activities to simplify analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-intelligence/define-default-categorization-rules.md)
-
-[Task Mining agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-intelligence/task-mining-agent-features-and-workarounds.md)
 
 [Defined path desktop actions in AI Desktop Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/desktop-actions-designer-workspace-ad.md)
 

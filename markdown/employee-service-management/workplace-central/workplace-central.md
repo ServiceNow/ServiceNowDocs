@@ -8,7 +8,7 @@ product: Workplace Central
 classification: workplace-central
 topic_type: concept
 last_updated: "2026-03-25"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Workplace Central, Workplace Service Delivery, Employee Service Management]
 ---
 
@@ -64,6 +64,8 @@ Monitor multiple workplace moves at a time seamlessly using the Move Management 
 As a workplace case manager, manage all your workplace cases from a single place using the Case management workspace in the Workplace Central workspace.
 -   **[Kiosk Indoor Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-central/kiosk-indoor-mapping.md)**  
 Enhance visitor and employee experiences by providing indoor maps in kiosks across your workplace.
+-   **[Workplace entities in Workplace Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-central/workplace-entities-in-workplace-central.md)**  
+Use workplace entities to plan space, model changes in scenarios, and control neighborhood access by business group.
 
 **Parent Topic:**[Workplace Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-central/workplace-central-feat.md)
 

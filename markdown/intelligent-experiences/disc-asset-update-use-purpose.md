@@ -27,7 +27,7 @@ Use and purpose values describe how an AI system operates and what outcome it pr
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory**.
 
 2.  Open the asset record for the AI asset that you want to update.
 

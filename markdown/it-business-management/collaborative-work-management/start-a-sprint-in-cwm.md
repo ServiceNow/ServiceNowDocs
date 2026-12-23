@@ -20,6 +20,8 @@ Start a sprint so that your team can start work on the planned items. After your
 
 Role required: sn\_cwm.cwm\_user
 
+Owner or Editor access to the Space that contains the Board.
+
 ## Procedure
 
 1.  Navigate to **Workspaces** &gt; **Collaborative Work Management**.

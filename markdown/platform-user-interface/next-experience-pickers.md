@@ -22,9 +22,9 @@ The instance tools icon \( \[Omitted image "icon-instance-tools.png"\] Alt text:
 
 -   **Application scope**: Enables application developers to view and select the application where their changes apply. For more information, see [Application scope](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/c_ApplicationScope.md).
 -   **Domain scope**: Defines what users can access. Only users with access to domain separation see the domain scope picker. For more information, see [Domain scope](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/c_DomainScope.md).
--   **Update set**: Enables admin users to choose an update set for making and tracking customizations. For more information, see .
+-   **Update set**: Enables admin users to choose an update set for making and tracking customizations. For more information, see [Exploring System Update Sets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-system-update-sets.md).
 
--   **Crypto module selector**: Enables users with more than one cryptographic module to select a module when entering data. This picker displays instead of the encryption context selector when the Key Management Framework is enabled through the **com.glide.kmf.global** system property and the system property **glide\_encryption.cle\_replatforming\_with\_kmf sys\_prop** is set to **opt\_in**. For more information, see [Create a cryptographic module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/create-cryptographic-module.md).
+-   **Crypto module selector**: Enables users with more than one cryptographic module to select a module when entering data. This picker displays instead of the encryption context selector when the Key Management Framework is enabled through the **com.glide.kmf.global** system property and the system property **glide\_encryption.cle\_replatforming\_with\_kmf sys\_prop** is set to **opt\_in**. For more information, see Create a cryptographic module.
 
 
 **Parent Topic:**[Configuring the Next Experience UI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-user-interface/next-experience-ui-admin.md)

@@ -34,15 +34,15 @@ You can create custom event types and add or remove the desired fields. For more
 
 5.  Create an event.
 
-<table id="choicetable_yff_2rw_1nb"><thead><tr><th align="left" id="d105423e118">
+<table id="choicetable_yff_2rw_1nb"><thead><tr><th align="left" id="d107213e118">
 
 To
 
-</th><th align="left" id="d105423e121">
+</th><th align="left" id="d107213e121">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d105423e127">
+</th></tr></thead><tbody><tr><td id="d107213e127">
 
 **Create a meeting, training, or time-off request.**
 
@@ -67,7 +67,7 @@ In the **Attendees** field, start typing the name of each of the attendees for t
     6.  In the **Description** field, enter a description for the meeting.
 
 
-</td></tr><tr><td id="d105423e233">
+</td></tr><tr><td id="d107213e233">
 
 **Create a work shift**
 

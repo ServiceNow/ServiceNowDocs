@@ -32,8 +32,8 @@ The MCP Server provides the following tools:
 |CMDB Search|Searches the CMDB for CIs based on the user utterance.|
 |Get Similar CI Classes|Finds CI classes that match a specified name or keyword. Use this tool before creating a CI to identify the correct technical class name and its required attributes.|
 |Create CI|Creates a new CI for a specified CI class with the provided attributes. Before using this tool, use Get Similar CI Classes to confirm the correct class name and required fields.|
-|Get Impacted Items|Returns the CIs, services, and teams impacted by a given change request, using the Impact Analysis Skill capability.|
-|Get CI Topology|Returns the CI topology as nodes and edges, including upstream and downstream relationships.|
+|Get Impacted Items|Lists the CIs and services that a task record, such as a change request, impacts. Each item shows the impact level, impact type, and confidence.|
+|Get CI Topology|Returns a map of how the CIs that a task record, such as a change request or incident, impacts connect to each other, as nodes and edges.|
 |Explain CMDB Data Model|Answers natural language questions about the CMDB data model, including classes, tables, fields, and relationships, using the Data Model Navigator \(DMN\) agent.|
 
 For detailed input and output specifications for each tool, including example utterances, see [CMDB MCP Server tools reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-mcp-server-ref.md).

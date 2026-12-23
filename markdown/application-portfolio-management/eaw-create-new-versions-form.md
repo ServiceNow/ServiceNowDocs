@@ -58,9 +58,7 @@ Attachments
 Select the attachment that you want to add to the new architectural artifact. This field is only available when you select **Attachment** in the **File type** field.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [eaw-add-an-architectural-artifact-version]

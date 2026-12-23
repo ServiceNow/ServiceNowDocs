@@ -1,6 +1,6 @@
 ---
 title: Verify that Service Mapping is set up properly
-description: Before you start mapping application services, verify that you configured MID Servers to discover application services and provided all the necessary host and application credentials.
+description: Before you start mapping service instances, verify that you configured MID Servers to discover service instances and provided all the necessary host and application credentials.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/check-service-mapping-readiness-for-mapping.html
 release: zurich
@@ -14,7 +14,7 @@ breadcrumb: [Configuring Service Mapping, Service Mapping, ITOM Visibility, IT O
 
 # Verify that Service Mapping is set up properly
 
-Before you start mapping application services, verify that you configured MID Servers to discover application services and provided all the necessary host and application credentials.
+Before you start mapping service instances, verify that you configured MID Servers to discover service instances and provided all the necessary host and application credentials.
 
 ## Before you begin
 
@@ -34,9 +34,9 @@ Service Mapping performs an automatic scan of the following resources and config
 -   \(Optional\) There are at least three load balancers recently discovered during horizontal discovery.
 -   \(Optional\) There are at least 100 hosts discovered by the horizontal discovery in the last 14 days.
 -   \(Optional\) The data collection using Netflow or VPC Flow Logs is configured. This configuration is necessary to enhance the traffic-based discovery in Service Mapping. For more information, see [Data collection and discovery using Netflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/data-collection-netflow-mapping.md) and [Data collection and discovery using VPC Flow Logs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/data-collection-vpc-mapping.md).
--   \(Optional\) Cloud Discovery is activated and configured. This setting is necessary to discover application service based on IaaS.
+-   \(Optional\) Cloud Discovery is activated and configured. This setting is necessary to discover service instance based on IaaS.
 
-If an optional resource or configuration is missing, you can still map application service, but it may result in partial discovery of some CIs and connections.
+If an optional resource or configuration is missing, you can still map service instance, but it may result in partial discovery of some CIs and connections.
 
 In addition, Service Mapping performs the readiness check for mapping functionality based on Predictive Intelligence.
 

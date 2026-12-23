@@ -45,8 +45,6 @@ You must republish a TRM catalog to reflect the changes such as updates to the T
 
 The knowledge base catalog reflects the latest TRM data and publishing configuration.
 
-**Parent Topic:**[Working with the publishing center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/working-with-publishing-center.md)
-
 **Related topics**  
 
 

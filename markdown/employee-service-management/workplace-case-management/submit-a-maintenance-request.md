@@ -24,15 +24,15 @@ Role required: sn\_wsd\_core.workplace\_user
 
 1.  Navigate to the portal from one of the following locations.
 
-<table id="choicetable_presence_dashboard"><thead><tr><th align="left" id="d468726e57">
+<table id="choicetable_presence_dashboard"><thead><tr><th align="left" id="d474571e57">
 
 Location
 
-</th><th align="left" id="d468726e60">
+</th><th align="left" id="d474571e60">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d468726e66">
+</th></tr></thead><tbody><tr><td id="d474571e66">
 
 **Workplace Service Portal**
 
@@ -52,7 +52,7 @@ The portal homepage opens.
 3.  Select **Submit a maintenance request**.
 
 
-</td></tr><tr><td id="d468726e136">
+</td></tr><tr><td id="d474571e136">
 
 **Employee Center**
 

@@ -235,7 +235,7 @@ N
 
     **Note:** The availability of each option depends on the status of the attestation that is opened in the designer.
 
-<table id="choicetable_gdn_d5c_rw"><tbody><tr><td id="d92609e535">
+<table id="choicetable_gdn_d5c_rw"><tbody><tr><td id="d94929e535">
 
 **New Attestation**
 
@@ -243,7 +243,7 @@ N
 
 Opens a fresh canvas for a new attestation.
 
-</td></tr><tr><td id="d92609e544">
+</td></tr><tr><td id="d94929e544">
 
 **Load Attestation**
 

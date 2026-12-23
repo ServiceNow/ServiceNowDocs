@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: reference
 last_updated: "2025-08-13"
 reading_time_minutes: 3
-breadcrumb: [Evaluation dashboard References, Reference \(legacy\), Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Evaluation dashboard References, Reference \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Components installed with the Evaluation dashboard

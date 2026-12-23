@@ -32,7 +32,7 @@ The Review Team activity allows the assignment of one or multiple groups who wil
 
 2.  Select the group.
 
-    A merit review group must already have been configured for them to show up in this step. For more information on configuring external review groups, see .
+    A merit review group must already have been configured for them to show up in this step. For more information on configuring external review groups, see [Configure a external \(merit\) review group in Grants Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/government-industry/psds-config-gmp-merit-review-group.md).
 
 3.  Select **Save**, then select **Mark Complete**.
 

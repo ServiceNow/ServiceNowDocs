@@ -1,6 +1,6 @@
 ---
 title: AI Service Graph Connector for Amazon
-description: The AI Service Graph Connector for Amazon enables you to discover and import AI assets from your AWS environment into ServiceNow Control Tower.
+description: The AI Service Graph Connector for Amazon enables you to discover and import AI assets from your AWS environment into ServiceNow Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/aws\_0.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 12
-breadcrumb: [Service Graph Connectors for AI Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Service Graph Connectors for AI Control Tower, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI Service Graph Connector for Amazon
 
-The AI Service Graph Connector for Amazon enables you to discover and import AI assets from your AWS environment into ServiceNow Control Tower.
+The AI Service Graph Connector for Amazon enables you to discover and import AI assets from your AWS environment into ServiceNow Super Intelligence Control Tower.
 
 The connector integrates with your AWS account \(Amazon Bedrock, Amazon SageMaker, Amazon CloudWatch, and Amazon Bedrock AgentCore\) to catalog AI systems, agents, models,prompts, and tools. Usage data is automatically collected and populated into the Control Tower value dashboard, providing comprehensive visibility and governance of your AI operations.
 

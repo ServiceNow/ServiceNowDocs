@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 3
 keywords: [NLU, Virtual agent]
 breadcrumb: [Debug a Virtual Agent topic, Getting started with Assistant Designer Asset library, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Natural Language Understanding topic discovery logic in Virtual Agent

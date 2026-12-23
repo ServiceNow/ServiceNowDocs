@@ -50,8 +50,6 @@ Installing the May 2026 EA Workspace update registers the TRM catalog as an inde
 
 Previously published TRM catalog records are indexed and searchable through the Now Assist panel.
 
-**Parent Topic:**[AI Search on the TRM catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/ai-search-trm-cat.md)
-
 **Related topics**  
 
 

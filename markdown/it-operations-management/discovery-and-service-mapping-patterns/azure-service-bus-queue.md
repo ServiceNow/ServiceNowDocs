@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Azure, Discovery, ITOM, Pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -74,16 +74,19 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 |Type \[type\]|Type of resource. The value is set to **Microsoft.ServiceBus/namespaces/queues**.|
 
-## CI relationships
+## CI relationships and references
 
-The pattern creates these relationships to support discovery.
+The pattern creates these relationships and references to support discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Contains::Contained by|Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|
 |Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
-|Azure Service Bus - Queue \[cmdb\_azure\_service\_bus\_queue\]|References|Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Azure Service Bus - Queue \[cmdb\_azure\_service\_bus\_queue\]|Configuration Item \[configuration\_item\]|Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|
 
 **Parent Topic:**[Microsoft Azure Cloud discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-cloud-discovery-patterns.md)
 

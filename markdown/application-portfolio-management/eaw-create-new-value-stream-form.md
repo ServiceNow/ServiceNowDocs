@@ -19,8 +19,6 @@ Create a new value stream to visualize the flow of a process from start to finis
 |Name|Name of the value stream.|
 |Value stream category|The category with which the values stream is associated with.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

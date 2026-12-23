@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [Have I Been Pwned, installation, security incident response]
 breadcrumb: [Have I been pwned? integration setup, Have I been pwned? integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -20,7 +21,7 @@ The Integration Configuration feature allows you to quickly activate and set up 
 
 -   The Threat Intelligence plugin must be installed and activated before you can use the Security Operations Have I been pwned? Integration.
 
-Role required: sn\_si\_admin
+Role required: sn\_si.admin
 
 ## Procedure
 

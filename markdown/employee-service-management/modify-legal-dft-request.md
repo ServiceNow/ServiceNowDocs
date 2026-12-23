@@ -30,15 +30,15 @@ Role required: sn\_lg\_ops.legal\_user
 
 4.  On the Standard Ticket page, review and edit the request details or cancel the request.
 
-<table id="choicetable_pdc_mqj_znb"><thead><tr><th align="left" id="d234774e99">
+<table id="choicetable_pdc_mqj_znb"><thead><tr><th align="left" id="d239976e99">
 
 Action
 
-</th><th align="left" id="d234774e102">
+</th><th align="left" id="d239976e102">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d234774e108">
+</th></tr></thead><tbody><tr><td id="d239976e108">
 
 **Edit request details**
 
@@ -61,7 +61,7 @@ Steps
 4.  Click **Back** to return to the Standard Ticket page.
 The digital forensic request is updated with the new information. The changes appear as comments in the Additional Comments section of the request.
 
-</td></tr><tr><td id="d234774e202">
+</td></tr><tr><td id="d239976e202">
 
 **Cancel the request**
 
@@ -77,15 +77,15 @@ The request is canceled and the cancellation comments appear in the Additional C
 
 6.  Manage documents supporting your request.
 
-<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d234774e250">
+<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d239976e250">
 
 Option
 
-</th><th align="left" id="d234774e253">
+</th><th align="left" id="d239976e253">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d234774e259">
+</th></tr></thead><tbody><tr><td id="d239976e259">
 
 **If the Attachments tab is visible**
 
@@ -96,7 +96,7 @@ Steps
 -   To remove an attached file, select the delete icon \(\[Omitted image "delete-icon.png"\] Alt text: Delete icon.\).
 
 
-</td></tr><tr><td id="d234774e298">
+</td></tr><tr><td id="d239976e298">
 
 **If the Documents tab is visible**
 

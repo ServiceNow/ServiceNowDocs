@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 7
 keywords: [Configuring, Virtual Agent, Conversational Interfaces Console, Agent Chat]
 breadcrumb: [Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configuring Virtual Agent

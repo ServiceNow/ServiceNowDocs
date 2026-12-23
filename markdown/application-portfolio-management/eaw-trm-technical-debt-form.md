@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/application-portfolio-ma
 release: zurich
 topic_type: reference
 last_updated: "2026-08-24"
-reading_time_minutes: 3
+reading_time_minutes: 2
 keywords: [TRM technical debt, technical debt form, technology reference model]
 breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture \(formerly Application Portfolio Management\)]
 ---
@@ -147,8 +147,6 @@ Level \(Product or Product Lifecycle\) at which the technical debt is created.
 The **Discovered Technology** related list shows the TLM discovered technology records that this technical debt was created from.
 
 Use this related list as your starting point to investigate and remediate the technical debt. Open a discovered technology record from the list. Use its **Number** field to open the full TPM Discovered Technology record, or its **TLM technology lifecycle** field to open the associated technology lifecycle record. From there, you can identify and update the underlying TRM product or TRM product lifecycle that's causing the debt.
-
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
 
 **Related topics**  
 

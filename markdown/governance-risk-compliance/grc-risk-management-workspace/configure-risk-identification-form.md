@@ -100,7 +100,7 @@ Risk manager group
 
 </td><td>
 
-Group which reviews the risk identification workflow. The users who belong to this group must have the sn\_risk.manager and sn\_compliance.manager roles.
+Group which reviews the risk identification workflow. The users who belong to this group must have the sn\_risk.manager and sn\_compliance.manager roles. Only members of this group can start the questionnaire.
 
 </td></tr><tr><td>
 
@@ -116,7 +116,7 @@ Inherent assessment
 
 </td><td>
 
-Option to perform inherent assessment or business impact analysis \(BIA\) assessment.
+Option to perform inherent assessment or business impact analysis \(BIA\) assessment. The inherent assessment state appears on the risk identification form only if this option is turned on, and the record has moved past the Review state.
 
 </td></tr><tr><td>
 

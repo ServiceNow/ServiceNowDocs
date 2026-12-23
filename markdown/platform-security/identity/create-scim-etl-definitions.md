@@ -20,7 +20,7 @@ Use the SCIM ETL definitions to map the custom attributes with the sys\_user or 
 
 Role required: scim\_admin
 
-**Warning:** Grant this role carefully. The scim\_admin role is equivalent to giving the user the admin role, where the scmin\_admin role can insert new records into the tables that can bypass business logic or ACL protection.
+**Warning:** Grant this role carefully. The scim\_admin role is equivalent to giving the user the admin role, where the scim\_admin role can insert new records into the tables that can bypass business logic or ACL protection.
 
 **Note:**
 
@@ -29,7 +29,7 @@ Role required: scim\_admin
 
 ## Procedure
 
-1.  Follow the instructions in Create Extract Transform Load \(ETL\) definitions.
+1.  Follow the instructions in [Create Extract Transform Load \(ETL\) definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/integrate-applications/create-etl-definitions.md).
 
 2.  Open the newly created record and view the details.
 
@@ -213,5 +213,5 @@ These ETL definitions and mappings enable you to extract data from a source tabl
 **Related topics**  
 
 
-[bundle-crint.create-etl-definitions]
+[Create Extract Transform Load \(ETL\) definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/integrate-applications/create-etl-definitions.md)
 

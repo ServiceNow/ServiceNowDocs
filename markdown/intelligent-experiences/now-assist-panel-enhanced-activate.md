@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/
 release: zurich
 topic_type: task
 last_updated: "2025-09-26"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Configuring AI skills, AI Admin Hub, Enable AI experiences]
 ---
 
@@ -22,7 +22,7 @@ Role required: sn\_nowassist\_admin.nsa\_admin
 
 ## About this task
 
-You must have the now\_assist\_panel\_user role to have access to the ServiceNow Otto panel once you turn it on.
+You must have the now\_assist\_panel\_user role to access the ServiceNow Otto panel once you turn it on. Removing the now\_assist\_panel\_user role from a user record doesn't always remove access to the ServiceNow Otto panel. If the user has another role that contains the now\_assist\_panel\_user role, they will still have access to the panel. See [KB0965712](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0965712) for more information about role management.
 
 To learn more about the ServiceNow Otto panel, and how it can assist your agents, see [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/now-assist-panel-overview.md).
 

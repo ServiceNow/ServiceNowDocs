@@ -20,7 +20,7 @@ Activate the **GRC case summarization** skill from the AI Admin Hub to generate 
 
 Role required: sn\_nowassist\_admin.nsa\_admin and sn\_nowassist\_admin.user
 
-**Note:** The skill is turned on by default if you have ServiceNow Otto for Privacy Management installed. The skill is automatically available to appropriate role users for the applications. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Note:** The skill is turned on by default if you have ServiceNow Otto for Privacy Management installed. The skill is automatically available to appropriate role users for the applications. For more information, see .
 
 ## Procedure
 

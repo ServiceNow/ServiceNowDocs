@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-12-10"
 reading_time_minutes: 12
 breadcrumb: [ServiceNow Otto for Virtual Agent reference, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Assistant analytics dashboard indicator details

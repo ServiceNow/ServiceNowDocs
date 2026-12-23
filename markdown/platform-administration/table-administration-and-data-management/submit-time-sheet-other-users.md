@@ -26,15 +26,15 @@ Role required: timecard\_approver
 
 1.  Navigate to **All** &gt; **Time Sheets** &gt; **Time Sheet Portal**.
 
-2.  Click **My Time Sheet** choice list and select the user for whom you want to approve or reject time sheet for under **My Resources**.
+2.  Select **My Time Sheet** list and select the user for whom you want to approve or reject time sheet for under **My Resources**.
 
     The **My Resources** section lists the time card users reporting to you.
 
-    **Note:** The choice list with **My Time Sheet** is available only for a user manager.
+    **Note:** The list with **My Time Sheet** is available only for a user manager.
 
 3.  [Create time cards and log time through Time Sheet Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/table-administration-and-data-management/create-timecards-through-worker-portal.md) as required.
 
-4.  Click **Submit**.
+4.  Select **Submit**.
 
 
 ## Result
@@ -45,7 +45,7 @@ Role required: timecard\_approver
 
 ## What to do next
 
-Once you have submitted the time sheet for your resource, you can click **Approve** or **Reject** to approve or reject it. Only the time cards that are routed to the user manager, are approved or rejected. The routing for approval happens based on the **Non-project time approver** and **Project time approver** fields in the time sheet policy of the time card user.
+Once you have submitted the time sheet for your resource, you can select **Approve** or **Reject** to approve or reject it. Only the time cards that are routed to the user manager, are approved or rejected. The routing for approval happens based on the **Non-project time approver** and **Project time approver** fields in the time sheet policy of the time card user.
 
 **Parent Topic:**[Time Sheet Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/table-administration-and-data-management/worker-portal.md)
 

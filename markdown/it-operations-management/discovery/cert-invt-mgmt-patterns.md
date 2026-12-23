@@ -1,6 +1,6 @@
 ---
 title: Certificate Inventory and Management patterns
-description: Efficiently manage your Certificate Inventory with patterns to streamline the management of digital certificates. Patterns reduce the risk of vulnerabilities by bolstering security, compliance, and efficient life cycle control.
+description: Patterns for Certificate Inventory and Management support the discovery and import of digital certificates from multiple certificate authorities \(CAs\) and cloud providers.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/discovery/cert-invt-mgmt-patterns.html
 release: zurich
@@ -14,7 +14,7 @@ breadcrumb: [Reference, Certificate Inventory and Management, ITOM Visibility, I
 
 # Certificate Inventory and Management patterns
 
-Efficiently manage your Certificate Inventory with patterns to streamline the management of digital certificates. Patterns reduce the risk of vulnerabilities by bolstering security, compliance, and efficient life cycle control.
+Patterns for Certificate Inventory and Management support the discovery and import of digital certificates from multiple certificate authorities \(CAs\) and cloud providers.
 
 <table id="table_vph_p4w_31c"><thead><tr><th>
 
@@ -30,7 +30,7 @@ GoDaddy – Certificate Management pattern
 
 </td><td>
 
-Part of the Certificate Inventory and Management application. Allows you to import and scan for certificates from your GoDaddy certificate authority \(CA\).
+Part of the Certificate Inventory and Management application. You can import and scan for certificates from your GoDaddy CA.
 
 </td></tr><tr><td>
 
@@ -38,7 +38,7 @@ DigiCert – Certificate Management pattern
 
 </td><td>
 
-Part of the Certificate Inventory and Management application. Allows you to import and scan for certificates from your DigiCert CA.
+Part of the Certificate Inventory and Management application. You can import and scan for certificates from your DigiCert CA.
 
 </td></tr><tr><td>
 
@@ -46,7 +46,7 @@ Entrust - Certificate Management pattern
 
 </td><td>
 
-Part of the Certificate Inventory and Management application. Allows you to import and scan for certificates from your Entrust CA.
+Part of the Certificate Inventory and Management application. You can import and scan for certificates from your Entrust CA.
 
 </td></tr><tr><td>
 
@@ -54,15 +54,15 @@ Sectigo - Certificate Management pattern
 
 </td><td>
 
-Part of the Certificate Inventory and Management application. Allows you to import and scan for certificates from your Sectigo CA.
+Part of the Certificate Inventory and Management application. You can import and scan for certificates from your Sectigo CA.
 
 </td></tr><tr><td>
 
-Import SSL Certificate pattern
+Import SSL Certificates
 
 </td><td>
 
-Allows you to discover certificates by importing certificates from files. [Run certificate discovery via certificate file import](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/run-cert-inventory-mgmt-import.md).
+Discover certificates by importing them from files. [Run certificate discovery via certificate file import](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/run-cert-inventory-mgmt-import.md).
 
 </td></tr><tr><td>
 
@@ -74,11 +74,7 @@ Discovers certificates issued by your Microsoft CA server. For more information,
 
 </td></tr><tr><td>
 
-**Amazon AWS - Certificate Manager** pattern and **Amazon AWS - Collect Certificates Tags** shared library.
-
- Certificate Inventory and Management, at least 3.4.0.
-
- Discovery and Service Mapping Patterns, at least 1.12.0.
+Amazon AWS - Certificates Manager
 
 </td><td>
 
@@ -86,9 +82,7 @@ Discovers certificates as part of AWS Cloud discovery. [AWS Certificate Manager 
 
 </td></tr><tr><td>
 
-**Google Cloud Platform \(GCP\) - Certificate Manager Certificates** pattern and **Google Cloud Platform \(GCP\) - Classic Certificates** pattern.
-
- Certificate Inventory and Management, at least 3.4.0.
+Google Cloud Platform \(GCP\) - Certificate Manager Certificates pattern and Google Cloud Platform \(GCP\) - Classic Certificates pattern.Certificate Inventory and Management, at least 3.4.0.
 
  Discovery and Service Mapping Patterns, at least 1.12.0.
 
@@ -98,15 +92,21 @@ Discovers certificates as part of GCP Cloud discovery. [GCP Certificate Manager 
 
 </td></tr><tr><td>
 
-**Azure – Key Vault Certificates** pattern.
-
- Certificate Inventory and Management, at least 3.4.0.
+Azure – Key Vault Certificates pattern.Certificate Inventory and Management, at least 3.4.0.
 
  Discovery and Service Mapping Patterns, at least 1.12.0.
 
 </td><td>
 
 Discovers certificates as part of Azure Cloud discovery. [Azure Key Vault certificate discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/azure-certificate-discovery-pattern.md).
+
+</td></tr><tr><td>
+
+Parse Certificate Details
+
+</td><td>
+
+Parses and extracts detailed attributes from certificate files discovered during certificate inventory operations.
 
 </td></tr><tr><td>
 

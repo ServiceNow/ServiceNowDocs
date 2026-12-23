@@ -52,7 +52,15 @@ SAFe\_scrum\_user
 -   Use the data to plan for upcoming sprints
 
 </td></tr></tbody>
-</table>## Indicators
+</table>## Data requirements
+
+The Sprint Burndown and Sprint Burnup reports plot scores that the \[SAFe\] Daily Data Collection job records each day of a sprint. Each score adds up the story points of stories that are linked to the sprint and are not canceled.
+
+The job is inactive by default, so the reports have no scores until you activate it. The reports also have no scores if no stories were linked to the sprint while it ran. Activating the job later doesn't add scores for past days.
+
+For more information, see [Enable daily data collection for Essential SAFe dashboards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/scaled-agile-framework-safe/enable-safe-daily-data-collection-job.md).
+
+## Indicators
 
 -   **SAFe: Sum of story points of all stories in the current sprint**
 

@@ -23,17 +23,15 @@ Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner
 
 You can associate a business application with an AI system either while creating the AI system asset, or afterward by editing an existing AI system's relationships.
 
-This association requires the Enterprise Architecture for AICT plugin, which installs automatically with Control Tower Core at the required version. For upgrade-order considerations, see [Enterprise Architecture for AICT plugin installation and upgrade considerations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-ea-common-upgrade-considerations.md).
+This association requires the Enterprise Architecture for AICT plugin, which installs automatically with Super Intelligence Control Tower Core at the required version. For upgrade-order considerations, see [Enterprise Architecture for AICT plugin installation and upgrade considerations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-ea-common-upgrade-considerations.md).
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower** &gt; **Inventory**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Assets**.
 
 2.  On the Inventory page, select **Add AI asset**.
 
-    The Add AI asset dialog box appears.
-
-3.  In the dialog box, select **Enter asset details**.
+3.  In the Add AI asset dialog box, select **Enter asset details**.
 
 4.  From the list of available asset types, select **AI system**.
 

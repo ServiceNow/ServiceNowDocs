@@ -1,6 +1,6 @@
 ---
-title: Request translations in Localization Workspace: Scope
-description: Select specific documents to add to a translation request in Localization Workspace.
+title: Request translations in Language Governance Center: Scope
+description: Select specific documents to add to a translation request in Language Governance Center.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/platform-administration/localization-workspace/lw-request-translations-scope.html
 release: zurich
@@ -9,12 +9,12 @@ classification: localization-workspace
 topic_type: task
 last_updated: "2026-06-08"
 reading_time_minutes: 2
-breadcrumb: [Requesting translations in Localization Workspace, Localization Workspace, Translation and localization, Configure core features, Administer]
+breadcrumb: [Requesting translations in Language Governance Center \(formerly Localization Workspace\), Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, Administer]
 ---
 
-# Request translations in Localization Workspace: Scope
+# Request translations in Language Governance Center: Scope
 
-Select specific documents to add to a translation request in Localization Workspace.
+Select specific documents to add to a translation request in Language Governance Center.
 
 ## Before you begin
 

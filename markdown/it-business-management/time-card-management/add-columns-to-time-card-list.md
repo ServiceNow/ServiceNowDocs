@@ -67,7 +67,7 @@ Column width in percentage in the logged time card list.
 </td></tr></tbody>
 </table>    **Note:** To add more than one column, separate each column configuration with a comma. The columns are added in the same order as you add them in the code.
 
-4.  Click **Update**.
+4.  Select **Update**.
 
 
 ## Example

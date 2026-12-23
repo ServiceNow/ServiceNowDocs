@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [Palo Alto WildFire, observable enrichment, security incident response, get WildFire data enrichment, Palo Alto WildFire, security incident response, SecOps integration, Palo Alto WildFire, security incident response, SecOps integration, Palo Alto WildFire, security incident response, SecOps integration, Wildfire flow actions, get XML action]
 breadcrumb: [Palo Alto Networks - WildFire integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 

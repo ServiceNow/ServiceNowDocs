@@ -82,6 +82,8 @@ Role required: sn\_wsd\_wc.admin
 
 [View Space Optimization metrics]()
 
+[Analyze space utilization by workplace entity]()
+
 [View Lease Administration metrics]()
 
 [View Maintenance Management metrics]()

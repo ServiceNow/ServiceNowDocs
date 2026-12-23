@@ -16,7 +16,7 @@ Use the AI Gateway settings page to control global transaction processing for al
 
 Role required: sn\_ai\_governance.ai\_steward
 
-The AI Gateway settings page is the administrative control center for the AI Gateway in Control Tower. From this page, you can:
+The AI Gateway settings page is the administrative control center for the AI Gateway in Super Intelligence Control Tower. From this page, you can:
 
 -   Pause or resume global transaction processing across all MCP servers simultaneously.
 -   Monitor the connection status of individual MCP servers in real time.

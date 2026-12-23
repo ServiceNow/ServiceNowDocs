@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-12-09"
 reading_time_minutes: 1
 breadcrumb: [Configure, Virtual Agent API, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure output response REST endpoint and outbound authentication for the Virtual Agent API \(v4.1 or following\)

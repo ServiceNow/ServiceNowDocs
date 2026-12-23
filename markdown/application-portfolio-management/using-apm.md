@@ -62,8 +62,8 @@ If you are an Enterprise Architecture user, you should use the Business Applicat
 You can approve requests raised by an Enterprise Architecture user either for a new business application or retire an application that the user no longer requires.
 -   **[Request an architecture review - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/balm-request-arb-review.md)**  
 You can request a review of your new architecture design proposal on the technology of a business application by presenting it to the architecture review board.
--   **[Create or edit an application indicator - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md)**  
-Application indicators are business metrics that assess the applications across dimensions such as cost, quality, technical risk, investments, user satisfaction, and business value.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md)**  
+
 -   **[Create application score profiles - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-an-appln-score-profile.md)**  
 You can create an application score profile and update the default application profile with new profile indicators per your requirements. After you create a score profile, you have to associate it with indicators.
 -   **[View application indicator scores - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/view-application-indicator-scores.md)**  

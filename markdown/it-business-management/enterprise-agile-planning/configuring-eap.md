@@ -7,8 +7,8 @@ release: zurich
 product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: concept
-last_updated: "2025-07-31"
-reading_time_minutes: 2
+last_updated: "2026-12-14"
+reading_time_minutes: 3
 breadcrumb: [Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
 ---
 
@@ -28,7 +28,7 @@ Activate a configuration, add teams to your Agile structure, and define your pla
 
 1.  [Create a planning calendar in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/enterprise-agile-planning/create-planning-calendar-type-in-eap.md).
 2.  [Override planning calendar in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/enterprise-agile-planning/override-planning-calendar-in-eap.md).
-3.  [Create calendar entries for iterations in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/enterprise-agile-planning/create-calendar-entries-in-eap.md).
+3.  [Create calendar entries for iterations in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/enterprise-agile-planning/create-calendar-entries-in-eap.md).This step is optional. Teams can create iterations directly from the Backlog. For more information, see [Creating iterations for teams in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/enterprise-agile-planning/simplified-iteration-creation-in-eap.md).
 
 ## Backlog and Planning board configuration
 

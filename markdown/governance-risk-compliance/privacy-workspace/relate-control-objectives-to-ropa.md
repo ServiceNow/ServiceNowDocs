@@ -41,15 +41,15 @@ You can relate control objectives to an assessment question only if the question
 
 2.  Click and open the required assessment template.
 
-<table id="choicetable_rlk_wqh_sqb"><thead><tr><th align="left" id="d81123e110">
+<table id="choicetable_rlk_wqh_sqb"><thead><tr><th align="left" id="d83455e110">
 
 Type of questions
 
-</th><th align="left" id="d81123e113">
+</th><th align="left" id="d83455e113">
 
 Steps to map controls
 
-</th></tr></thead><tbody><tr><td id="d81123e119">
+</th></tr></thead><tbody><tr><td id="d83455e119">
 
 **Boolean, Template**
 
@@ -64,7 +64,7 @@ To create and apply controls for a response, perform the following steps.1.  Sel
 4.  Click **Save**.
 
 
-</td></tr><tr><td id="d81123e154">
+</td></tr><tr><td id="d83455e154">
 
 **Choice, Image scale, Numeric, Ranking**
 

@@ -8,7 +8,7 @@ product: Field Service Scheduling
 classification: field-service-scheduling
 topic_type: task
 last_updated: "2025-01-30"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Setting up a travel estimate provider, Create a scheduling attribute, Schedule Optimization, Setting up a Field Service scheduling method, Configure, Field Service Management]
 ---
 
@@ -106,7 +106,7 @@ Use map provider time of day
 
 </td><td>
 
-When selected, sends the travel band's day and time window to the map provider to return a travel time estimate based on historical traffic data for that period.
+When selected, sends the travel band's time window to the map provider, which returns a travel time estimate for that time of day. **Note:** Beans.ai does not use the day of the week to calculate travel time. It returns the same estimate for a given time of day on every day, based on traffic averaged across all weekdays and holidays. Selecting different days in Days of week doesn't change the travel time that Beans.ai returns.
 
 </td></tr></tbody>
 </table>    5.  Select **Submit**.

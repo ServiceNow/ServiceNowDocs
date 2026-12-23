@@ -36,15 +36,15 @@ An attended robot is mapped to only one user.
 
 2.  Create a robot by doing one of the following actions.
 
-<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d569387e109">
+<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d574810e109">
 
 Option
 
-</th><th align="left" id="d569387e112">
+</th><th align="left" id="d574810e112">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d569387e118">
+</th></tr></thead><tbody><tr><td id="d574810e118">
 
 **From the list icon**
 
@@ -55,7 +55,7 @@ Action
 3.  Select **New**.
 
 
-</td></tr><tr><td id="d569387e157">
+</td></tr><tr><td id="d574810e157">
 
 **From the plus icon**
 
