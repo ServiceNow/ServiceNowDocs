@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-app-engine-impact-value-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform App Engine version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the Impact Value Management - App Engine application on the 
 
 ## Version history
 
+-   **Version 4.0.2 - December 2026**
+    -   This release modernizes the underlying architecture of the Data Collection app for App Engine to the ServiceNow Fluent framework, improving maintainability and long-term supportability.
+    -   Compatible: Australia, Brazil
 -   **Version 3.0.1 - October 2026**
 
     Compatible: Zurich, Australia, Brazil

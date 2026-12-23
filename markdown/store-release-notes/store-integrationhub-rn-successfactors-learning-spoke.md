@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-successfactors-learning-spoke.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the SuccessFactors Learning Spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 1.1.2 - December 2026**
+    -   Fixed minor defects:
+        -   1. Failed or non-201 responses without an error body are reported as success with empty outputs
+        -   2. Unused KMF crypto scope privileges and caller policy shipped without a call path
 -   **Version 1.1.1 - September 2026**
 
     Fixed Minor Issues

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-acc-framework.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 22
 breadcrumb: [ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,15 @@ Version history for the IT Operations Management Agent Client Collector Framewor
 
 ## Version history
 
+-   **Version 7.1.6 - December 2026**
+    -   Fix:
+        -   Addresses multiple security vulnerabilities including OpenSSL &amp; Libssl, go, ruby and brotli library.
+        -   Upgraded:
+            -   Go 1.26.10 → 1.26.11
+            -   Brotli Library v1.2.2 → v1.2.7
+            -   Ruby 3.3.13 → 3.3.14
+            -   Openssl 3.5.9 → 3.5.10
+            -   zlib 1.2.13 → 1.4
 -   **Version 7.1.2 - November 2026**
     -   Fix:
         -   1. Fixed an issue where some Windows hosts were registered as generic Computer CIs instead of Windows Server, because ACC was not collecting the OS fields.

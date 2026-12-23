@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-build-agent-trial.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 8
+last_updated: "2026-12-17"
+reading_time_minutes: 11
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,69 @@ Version history for the Build Agent Trial on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 2.8.0 - December 2026**
+    -   New:
+        -   Spec Mode accepts more than one source, such as a PRD plus a backlog.
+        -   Stopped work items retry automatically up to three times before asking you to step in.
+    -   Changed:
+        -   Build Agent skills now ship turned off. Turn on the skills you want to use.
+        -   Build Agent keeps more context in long conversations instead of trimming older messages.
+        -   Agent output messages are shorter and easier to read.
+        -   Stopping a work item is clearer.
+        -   Interview cards submit when you pick a single-select option, show tooltips, and collapse as soon as you answer.
+        -   ATF test failures in the work item log are easier to read.
+    -   Fixed:
+        -   Autonomous Engineer
+            -   Stopped work items no longer look like they’re still running.
+            -   Work items no longer get stuck in “Ready to execute,” including when a sub-plan is in Standby.
+            -   A sub-plan completes when its remaining work items finish after others are removed.
+            -   A work item can’t be completed while an ATF test has failed.
+            -   Plan details and the Dashboard refresh as soon as the plan changes.
+            -   Global-only work items in a scoped-app plan no longer get an extra scoped app.
+            -   Acceptance criteria and steps keep their formatting.
+            -   “Updated” times use your time zone.
+            -   Standby icons and Work Item Log text display correctly.
+            -   Checkpoint features no longer appear in Autonomous Engineer mode.
+            -   Rework and Reopen show a clear error when an earlier update set holds records another scope can’t delete.
+            -   Accessibility fixes in plan panels.
+        -   Chat &amp; files
+            -   Planning interview questions appear in chat history.
+            -   The Welcome page no longer shows duplicate recent chats.
+            -   Typing no longer slows the chat, and switching chats keeps your draft.
+            -   Conversations with heavy sub-agent use no longer hit “too large to continue” early.
+            -   Sub-agents no longer time out when reading large reference files.
+            -   Attached files stay available across turns, reloads and plans.
+            -   Spec Mode reads workbooks and large files in full.
+            -   An invalid PDF used as a PRD shows a clear message instead of a raw model error.
+            -   You can’t change the model while a tool call is waiting for approval.
+            -   Post-deployment configuration steps appear with every model.
+            -   You now get a warning before reaching the trial’s prompt limit.
+            -   New chats no longer assume an app scope.
+            -   Reloading no longer shows “Page not found.”
+        -   Checkpoints
+            -   Restoring after a manual edit works.
+            -   Restore buttons are disabled during a restore.
+            -   Checkpoint counts match between the chat, the Checkpoints tab and the Conversation Change Log.
+            -   Rollback shows a clear error when the worker limit is reached.
+            -   “Show 10 more” now shows that 10 more files loaded.
+        -   Building &amp; installing
+            -   A new app’s first build no longer fails.
+            -   Apps can be initialized without access to npmjs.org.
+            -   Build and install reports errors instead of success.
+            -   Configuration projects are no longer converted to Fluent unexpectedly after a failed build.
+            -   Deleted If/Else flow logic no longer comes back after build and install.
+            -   Build Agent asks before changing an app’s version, and the app record updates correctly.
+            -   Build Agent no longer installs scoped Business Rules that call restricted APIs on global tables.
+            -   Build Agent updates global system properties that belong to other packages.
+            -   Malformed URLs are fixed.
+            -   UI Diagnostics reports console errors, empty pages and missing pages.
+            -   CRM Fluent types are available in Autonomous Engineer mode.
+        -   Access &amp; settings
+            -   Users can access Build Agent when the admin role is an elevated privilege.
+            -   Rejecting a move to a user skill no longer deletes the original instance skill.
+            -   The Rules and Skills tabs in Settings show current information.
+            -   Sign-in token refresh works, including after instance upgrades.
+        -   Security improvements.
 -   **Version 2.7.1 - October 2026**
     -   New
         -   New model support

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-itbm-rn-strategic-planning.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 31
 breadcrumb: [ServiceNow Store - Strategic Portfolio Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Strategic Planning application on the ServiceNow Store.
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 4.20.1 - December 2026**
+
+    Fixed: Resolved minor defects.
 
 -   **Version 4.20.0 - November 2026**
     -   New:

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-tsom-event-mgmt-connectors.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Telecommunications Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,15 @@ Version history for the ServiceNow® TSOM Event Management Connectors applicatio
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 4.3.0 - December 2026**
+    -   Fortinet: A pull connector can now collect from multiple ADOMs. The administrator lists the ADOMs, and an empty list collects from all ADOMs. Existing single-ADOM connectors behave as before.
+    -   Meraki: Configuration-change events now include a configurable severity \(default: Warning\) and the time that the change occurred.
+    -   Nokia: Slice metrics now attach to the correct network slice.
+    -   Nokia: Cell metrics now attach to the cell instead of its baseband unit.
+    -   Nokia: The end-to-end latency collector now reads the data format that Nokia sends. Previously, the collector could skip every document and collect no data.
+    -   Nokia: After an upgrade, existing Nokia connectors now show a Collection counter setting under Additional Parameters. Previously, this setting was missing.
+    -   Uplink throughput percentages: The look-back window increased from about 17 minutes to 30 minutes to account for late-arriving data, which reduces gaps.
+    -   Now supported on the Zurich release.
 -   **Version 4.2.2 - November 2026**
     -   Nokia alarm integration: Nine AdditionalInfo attributes in the TMF688 description. Adds operational attributes to alarm descriptions.
     -   Nokia alarm integration: ClearedAlarmTime millisecond precision. Fixes a timestamp bug in alarm handling across all connectors.

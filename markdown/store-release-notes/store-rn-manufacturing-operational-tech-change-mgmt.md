@@ -72,5 +72,5 @@ Version history for the Operational Technology Change Management application on 
     The ServiceNow Operational Technology Change Management application enables your team members to work collaboratively on changes to Operational Technology or industrial equipment configurations. These changes include any optimizations, alterations in the production process, or vulnerability fixes.
 
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-operational-technology.md)
 

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-coaching.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - IT Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,9 @@ Version history for the ITSM Coaching application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 9.10.1 - December 2026**
+    -   Coaching Assessments and Coaching Opportunities now support the Next Experience UI, including creating an assessment directly from an incident.
+    -   Fixes for survey results, coach assignment, button labels and access checks.
 -   **Version 9.9.3 - October 2026**
 
     Fixed an issue where some coaching-related files failed to install correctly during upgrades.

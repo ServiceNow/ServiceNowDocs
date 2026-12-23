@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-ai-sgc-snowflake.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the ServiceNow® AI Service Graph Connector for Snowflake ap
 
 ## Version history
 
+-   **Version 2.1.2 - December 2026**
+    -   Fixed:
+        -   Ability to upload a certificate for the Snowflake connection
+        -   User Friendly error messages
 -   **Version 2.0.7 - November 2026**
     -   New:
         -   Improved error messaging

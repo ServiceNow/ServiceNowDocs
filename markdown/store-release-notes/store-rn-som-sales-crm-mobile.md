@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-som-sales-crm-mobile.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the ServiceNow® Sales CRM Mobile application on the Service
 
 ## Version history
 
+-   **Version 1.1.3 - December 2026**
+    -   Fixed:
+        -   The Calendar tab in My Day &gt; Quick Access shows only meetings where you are the organizer or an invitee.
+        -   Meeting cards in Today's Meetings now show Started when the start time has passed and Starts for upcoming meetings. Previously, cards for meetings that had already started or ended showed "Starts at &lt;n&gt; mins ago."
+        -   The list title for Opportunities in focus &gt; Critical now reads Critical Opportunities.
 -   **Version 1.1.1 - November 2026**
     -   New:
         -   Sales CRM Mobile users can now view and browse CRM Touchpoints directly from the mobile app

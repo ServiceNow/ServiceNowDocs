@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-case-playbook-csm.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,13 @@ Version history for the Playbooks for Customer Service Management on the Service
 
 ## Version history
 
+-   **Version 6.9.1 - December 2026**
+    -   Defect fixes:
+        -   Playbook tab displays correctly for workspace users, including agents.
+        -   Related party cards load correctly in "Add related parties," so Edit is available.
+        -   Rich text editor is restored in Contextual Side Panel comments in the Activity Stream when a playbook is configured.
+        -   Playbook screen conditions and macroponents use the supported API in place of GlideForm \(g\_form\).
+        -   Translation metadata has been corrected.
 -   **Version 6.8.1 - October 2026**
     -   Changed: Added Fluent SDK supportfor the Playbooks for Customer Service Management application.
     -   Fixed: Fixed the issue related to downloading the file from Activity Stream in the Contextual Side Panel.

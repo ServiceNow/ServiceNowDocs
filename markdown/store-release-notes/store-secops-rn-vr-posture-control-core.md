@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-posture-control-core.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,12 @@ Version history for the Vulnerability Response Security Posture Control applicat
 
 ## Version history
 
+-   **Version 7.2.6 - December 2026**
+    -   New: The sn\_sec\_spc\_core.is\_multisource\_data\_on\_gateway\_db system property \(default: false\) specifies whether the CMDB multisource data table \(cmdb\_multisource\_data\) is hosted on a gateway database. When it is set to true, the asset cache is populated without the database joins that a gateway database doesn't support.
+    -   Fixed:
+        -   Security Posture Control policy runs no longer fail on every run with the error "Cannot find function isValidField in object". If closing findings fails after findings are disabled for a policy, the test result job no longer re-creates those findings, and assets that are still reported are no longer flagged for deletion.
+        -   Populating the asset cache no longer runs an invalid query when the CMDB multisource data table is hosted on a gateway database.
+        -   The Criticality list in the SPC Workspace no longer shows inactive choices when you edit policy details, which matches the classic UI.
 -   **Version 7.2.5 - November 2026**
     -   Changed:
         -   Accessibility updates:

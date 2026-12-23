@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-teams.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-12-17"
 reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,19 @@ Version history for the Integration Hub Microsoft Teams Graph Spoke on the Servi
 
 ## Version history
 
+-   **Version 4.5.4 - December 2026**
+    -   Fixed:
+        -   Added a choice input user\_role \(member default, owner\) to Add Member to Team as in Add Member to Channel
+        -   Error message for a false alarm with an already installed MS Teams Graph Spoke
+        -   Pagination for Look up Meetings Stream acton
+        -   Error message and provide more accurate description for Post Message to Chat, Post Message, Post Reply to Message, Post Change Details, and Post Record Details actions
+        -   MSTeamsGraphMeetingUtils \(sys\_script\_include\) for checkMandatoryFields and handleErrors
+        -   MSTeamsUtil \(sys\_script\_include\) for processSubscriptionResponse and processMentions
+        -   snapshot-only injection check for Send Channel Message, Update Message, and Reply To Message actions
+        -   Mention hints for Post Message, Post Message to Chat, and Post Reply to Message
+        -   Every affected action so the snapshot internal\_name equals the definition \(\_v2\), or align the definition to the snapshot and rename the deprecated sibling's internal name
+        -   Several action descriptions to match their actual behavior
+        -   Deactivated AI Agents by default
 -   **Version 4.5.2 - August 2026**
 
     Fixed - Query parameter token visibility and timing oracle

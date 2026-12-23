@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-int-wiz.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 15
+last_updated: "2026-12-17"
+reading_time_minutes: 17
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,36 @@ Version history for the Vulnerability Response Integration with Wiz application 
 
 ## Version history
 
+-   **Version 32.10.1 - December 2026 \(USEM\)**
+    -   Changed: The description of the system property that controls whether the chained Wiz container integrations run.
+    -   Fixed:
+        -   Improved the ingestion speed of the Wiz Container Vulnerability integration.
+        -   Fixed an issue where the "Hosted on" relationship was not set for Wiz AI assets.
+        -   Added the AI asset record count field to the Wiz configuration form. You can now set the Security Graph page size from the UI.
+        -   Fixed an issue where a configuration item's last scan time reflected the first finding instead of the most recent one.
+        -   Fixed an issue where Wiz Issues omitted descriptions for cloud configuration and cloud event rules, and where compliance findings overwrote existing remediation text.
+        -   Fixed an issue where the Wiz Issues integration failed on every run because its data source could not load pages. Changes from Wiz were never applied.
+        -   Fixed an issue where CVSS v3 vector fields were not populated for Wiz entries without a CVE.
+        -   Fixed an issue where setting the Wiz vulnerability Status filter to "--None--" also imported findings with a Rejected status.
+        -   Fixed an issue where the Analyzed After filter was applied to the Test Results Comprehensive integration.
+        -   Fixed an issue where Projects were not populated on Discovered Items in Wiz host test results.
+        -   Fixed an issue where host vulnerability detections stored the Wiz asset display name in the DNS field.
+        -   Fixed an issue where the CVSS v3 Privileges Required value was missing for CVE/NVD entries in the Wiz host vulnerability integration.
+        -   Fixed an issue where open detections were created for Wiz findings with a Rejected status.
+        -   Fixed incorrect First seen and Last seen values on Wiz test results.
+        -   Fixed an issue where the Display value was never populated on Wiz test results.
+        -   Fixed an issue where AI Security model-risk findings were sent without a state, so findings resolved in Wiz were never closed. The first-found timestamp also lost its time of day.
+        -   Fixed an issue where Wiz software package names were truncated to 40 characters.
+        -   Fixed an issue where the "Resource Deleted" resolution reason was lost when an existing configuration finding was deleted.
+        -   Fixed an issue where "Import Since" used the record's created time instead of the start time of the run.
+        -   Fixed an issue where Cloud Resource Type was not populated.
+        -   Fixed an issue where unmatched configuration items were created with the resource ID as the hostname.
+        -   Fixed an issue where a migration could fail when a record had an empty source ID.
+        -   Fixed blank Actual and Expected values on Wiz configuration test results. Wiz does not provide this evidence for host configuration findings, so these values remain blank on host test results.
+    -   Removed: The unused "Import Since" tab from the Wiz Container Grouped Vulnerability and Deployment Context Vulnerability integrations.
+-   **Version 4.3.2 - December 2026**
+    -   Changed: Wiz API requests now include a User-Agent header that identifies the integration making the request.
+    -   Fixed: An issue where Wiz storage volume snapshots were classified as generic cloud resources. They are now classified as storage volume snapshots.
 -   **Version 32.9.1 - October 2026**
     -   New: Added evidence mapping for the Wiz AI Security Findings integration. Updated the import set dictionary, REST message function, and "WizAISecurityFindingsProcessor" script include to capture and map finding evidence data from Wiz.
     -   Fixed

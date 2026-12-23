@@ -22,11 +22,11 @@ Version history for the ServiceNow® AI Agent Topology Mapping application on th
     -   New:
         -   Microsoft Foundry \(new\) discovery
             -   Discovers AI Agents, Models, Prompts, and Tags
-            -   Creates Product and Asset Models for each discovered item, with AICT populated
+            -   Creates Product and Asset Models for each discovered item, with Control Tower populated
             -   Establishes relationships between Agent and Model
         -   Microsoft Foundry Hub discovery
             -   Discovers AI Assistants, Prompts, Models, Hub Projects, and Tags
-            -   Creates Product and Asset Models for each discovered item, with AICT populated
+            -   Creates Product and Asset Models for each discovered item, with Control Tower populated
             -   Establishes relationships between Assistant and Model, and between Assistant and Hub Project
     -   Changed:
         -   Amazon Bedrock
@@ -43,7 +43,7 @@ Version history for the ServiceNow® AI Agent Topology Mapping application on th
             -   Microsoft Foundry Models
 -   **Version 2.0.0 - April 2026**
     -   As organizations rapidly embrace AI technologies, the number of AI agents operating across diverse cloud platforms such as Amazon Bedrock, Microsoft Foundry, Google Vertex AI, and others continues to grow. This surge brings new regulatory challenges, with frameworks like the EU AI Act, Colorado AI Act, and Canada’s Artificial Intelligence and Data Act \(AIDA\) requiring greater transparency and oversight of AI agents, including clear tracking of their business ownership.
-    -   Leveraging AI Agent Topology Mapping, enterprises can achieve comprehensive visibility into their deployed AI agents across hyperscaler environments. Powered by ITOM discovery technology, this solution systematically collects detailed inventories of AI agents, large language models, and essential system prompts, all of which are crucial for enabling robust AI Control Tower outcomes and meeting compliance obligations.
+    -   Leveraging AI Agent Topology Mapping, enterprises can achieve comprehensive visibility into their deployed AI agents across hyperscaler environments. Powered by ITOM discovery technology, this solution systematically collects detailed inventories of AI agents, large language models, and essential system prompts, all of which are crucial for enabling robust Super Intelligence Control Tower outcomes and meeting compliance obligations.
 
 **Parent Topic:**[ServiceNow Store - IT Operations Management version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-itom.md)
 

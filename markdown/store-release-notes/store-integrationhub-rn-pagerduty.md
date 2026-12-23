@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-pagerduty.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the PagerDuty spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 1.6.2 - December 2026**
+    -   Fixed:
+        -   AI agents marked active=false by default, users can mark them active before consumption
+        -   Actions: Look up Incident by ID, Run Look up Incidents Stream, Update Webhook Subscriptions,
 -   **Version 1.6.1 - November 2026**
 
     Fixed: Webhook setup issues

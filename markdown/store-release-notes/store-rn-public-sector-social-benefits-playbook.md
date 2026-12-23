@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-public-sector-social-benefits-playbook.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Public Sector Industry version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,10 @@ Version history for the Social Benefits Playbook application on the ServiceNow S
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 3.1.5 - December 2026**
+
+    Intake, review and decision improvements. Fixes across intake, eligibility questions, document verification, financial items, notifications, Items Received, case task actions, Move to Decision, and accessibility on the Upload documents page.
 
 -   **Version 3.0.1 - September 2026**
     -   L3 compliance support.The Social Benefits Playbook now supports Level 3 compliance, enabling agencies to meet advanced regulatory requirements.

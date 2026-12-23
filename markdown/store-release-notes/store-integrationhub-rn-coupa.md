@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-coupa.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,23 @@ Version history for the Integration Hub Coupa Spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 4.17.3 - December 2026**
+    -   Fixed:
+        -   Enhanced Create Purchase Order and Revise Purchase Order actions with new fields. Deprecated both the existing action
+        -   Updated the dependency version of Utility Spoke to 1.4.1
+        -   Remote Table by calling the latest action
+        -   Pagination for Look up Invoices Stream and Look up Legal Entities Stream actions
+        -   Supplier Total input field mapping for Update Invoice action
+        -   Invoice line Accounting Total logic in CoupaUtils's createInvoiceLineArray\(\) script-includes, and its resulting Create Invoice and Update Invoice actions
+        -   CoupaUtils.checkInputs's Query Text logic and its resulting actions
+        -   Supplier Details output object by adding documented Commodity, Enterprise and Tax Code fields
+        -   Void Invoice is active but in draft state
+        -   Sourcing Line IDs carrying a trailing space
+        -   Approval lookup filter by document type
+        -   Config template by registering both core.approval.write twice and core.requisition.write as an OAuth entity scope accordingly
+        -   Stream Script Parser by detecting Coupa error responses
+        -   Deactivated AI Agents by default
+        -   Deprecated existing Create Sourcing Event and changed the output structure of the action
 -   **Version 4.17.1 - September 2026**
 
     Added: Look up Commodities Stream

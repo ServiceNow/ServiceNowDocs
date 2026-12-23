@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-healthcare-mgmt-core.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 8
+last_updated: "2026-12-17"
+reading_time_minutes: 9
 breadcrumb: [ServiceNow Store - Healthcare and Life Sciences version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,10 @@ Version history for the Healthcare and Life Sciences Service Management Core app
 
 ## Version history
 
+-   **Version 11.9.2 - December 2026**
+    -   Changed:
+        -   Case assignment and editing actions are enhanced. The case record screen now provides an Assignment action \(visible only while unassigned\) and an Edit action covering eight key fields. The "Assign task" action is renamed "Assignment" and now sets both assignment group and assignee. Only active group members can be assigned, and the system enforces this restriction.
+        -   Case action visibility is restricted to authorized users. "Close Case," "Cancel," and "Assign to me" actions now appear only for users with permission to update the case. Declarative actions on case records now enforce user access rights for related updates.
 -   **Version 11.9.0 - October 2026**
     -   Changed:
         -   Patient data access in virtual agent conversations: Stronger access controls for case status conversations.

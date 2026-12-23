@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-atf-cloud-runner.html
 release: store
 topic_type: reference
-last_updated: "2026-07-09"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the ATF Test Generator and Cloud Runner on the ServiceNow St
 
 ## Version history
 
+-   **Version 3.3.1 - December 2026**
+    -   New: Added cloud runner region-unavailable modal, which displays when a customer tries to access cloud runner in regions where it is not available.
+    -   Changed: The auth mechanism is now updated from mTLS to JWT token based.
+    -   Fixed: Fixed an issue where test generations took an excessively long time to complete.
 -   **Version 3.1.1 - July 2026 \(Australia\)**
     -   Added the role sn\_atf\_tg.cloud\_runner\_admin which allows users to set the cloud user and start test generations without needing the admin role themselves
     -   Added asynchronous option to Test Runner Rest API which returns the root tracker id and does not wait for the Browser Orchestration Queue record to be inserted

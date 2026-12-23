@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-user-experience-analytics-funnel.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,14 @@ Version history for the Usage Insights Funnel on the ServiceNow Store.
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 6.5.5 - December 2026**
+    -   Fixed:
+        -   Date Filtering: Fixed an issue where the default Yesterday date filter did not work and display the expected data on the widgets when selected.
+        -   Funnel Analytics: Corrected inaccurate values when switching between session-based and user-based views.
+-   **Version 6.5.2 - November 2026**
+
+    Added additional querying support for event properties, funnel features.
 
 -   **Version 6.4.2 - September 2026**
     -   Page properties support to get granular insights of pages.

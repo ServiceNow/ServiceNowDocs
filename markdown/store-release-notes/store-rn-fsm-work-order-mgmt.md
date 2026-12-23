@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fsm-work-order-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Field Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,20 @@ Version history for the ServiceNow® FSM: Work Order Management application on t
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 3.1.6 - December 2026**
+    -   Changed: Service Location records now respect the viewing user's access permissions.- Dynamic Scheduling components were reorganised to resolve installation errors.
+    -   Fixed:
+        -   Corrected territory, assignment group, state and scheduling behaviour on work order tasks.
+        -   Travel duration and multi-day task calculations corrected, including for crew-assigned tasks.
+        -   Resolved appointment booking and rescheduling failures from the portal.
+        -   Corrected agent relocation and Dynamic Scheduling agent selection.
+        -   Service Location no longer accepts invalid latitude and longitude values.
+        -   Improved performance and stability of agent time-off re-assignment and schedule calculations.
+        -   Added Arabic translations across work order, appointment and configuration screens.
+-   **Version 2.1.8 - December 2026**
+
+    Fixed: For the agent persona, Close Incomplete on  Work Order Task now works with Follow-up both on and off.
 
 -   **Version 3.1.3 - November 2026**
 

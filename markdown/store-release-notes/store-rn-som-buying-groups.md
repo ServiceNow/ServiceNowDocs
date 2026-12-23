@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-som-buying-groups.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the ServiceNow® Buying Groups application on the ServiceNow
 
 ## Version history
 
+-   **Version 1.2.11 - December 2026**
+    -   Fixed:
+        -   When linking a buying group to an opportunity, the selection field now shows the buying group name alongside its number, and a confirmation message appears once the buying group is linked
+        -   The buying group name is now automatically populated in the header based on the account and product offering family \(for example, "Boxeo-FSM"\)
 -   **Version 1.2.0 - September 2026**
 
     Changed : Platform and infrastructure improvements for enhanced performance and stability. Internal framework upgrades to improve application reliability and future extensibility

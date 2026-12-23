@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-public-sector-psds-investigative-case-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Public Sector Industry version history release notes, ServiceNow Store version history release notes]
 ---
@@ -16,6 +16,11 @@ Version history for the ServiceNow® PSDS Investigative Case Management applicat
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 3.1.0 - December 2026**
+    -   Defect fixes: Resolution of reported issues affecting investigative workflows.
+    -   Accessibility improvements: Enhancements to keyboard navigation, screen reader support, and responsive layouts.
+    -   Usability enhancements: Improvements to application behavior and user interface consistency.
+    -   Stability improvements: General fixes to improve application reliability.
 -   **Version 3.0.1 - October 2026**
     -   Added lead management capabilities for lead submission, intake, triage, assignment, tracking, and investigation workflows, including portal experiences for submitting and monitoring leads.
     -   Introduced Knowledge Graph and Link Analysis capabilities, including AI-powered relationship exploration and entity-centric investigative analysis.

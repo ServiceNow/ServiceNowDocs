@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-operational-resilience.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the GRC: Operational Resilience on the ServiceNow Store.
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 23.4.3 - December 2026 \(Brazil\)**
+
+    Scenario analysis workflow enhancements: Add Incidents as a source with Downtime estimation as output from the modelScenario analysis steps are configurable and flexible
 
 -   **Version 23.0.9 - September 2026 \(Brazil\)**
 

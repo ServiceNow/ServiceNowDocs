@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-risk-mgmt-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 13
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Risk Management Workspace application on the ServiceNow 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 23.4.1 - December 2026 \(Brazil\)**
+
+    Changed: We made internal updates to Risk workspace pages so they can be reused in other workspaces. Existing Risk workspace behavior is unchanged.
 
 -   **Version 23.1.0 - October 2026 \(Brazil\)**
 

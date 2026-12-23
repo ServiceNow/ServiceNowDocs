@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-config-compl.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 25
+last_updated: "2026-12-17"
+reading_time_minutes: 28
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,38 @@ Version history for the Security Operations Configuration Compliance application
 
 ## Version history
 
+-   **Version 30.9.0 - December 2026 \(USEM\)**
+    -   New:
+        -   Added a Priority rating field \(P1–P6 or None\) to configuration test results and remediation tasks. Vulnerability Managers can optionally configure a Priority Calculator to assign priorities based on organizational risk factors and business context, helping teams align remediation urgency with business risk and SLA requirements. Priority ratings roll up from test results to remediation tasks, sync with linked Vulnerability Response remediation tasks, and appear on workspace forms and in the activity stream.
+        -   You can now configure remediation target dates to recalculate when a field specified in the remediation target rule changes, such as the assignment group. This ensures that remediation deadlines reflect the applicable SLA for the updated assignment. Changes to different fields made in separate saves are also retained.
+    -   Changed:
+        -   The remediation owner role \(sn\_vulc.remediation\_owner\) now includes the sn\_vul\_cmn\_ws.read\_admin\_rules role.
+        -   The Configuration Compliance &gt; Approval Rules module is now visible only to users with Configuration Compliance roles.
+        -   Configuration Compliance remediation owners can now create remediation tasks from the workspace Bulk Edit list.
+        -   Users with the sn\_vulc.read or sn\_vulc.read\_assigned role can now run the list view data broker when Vulnerability Response is active, allowing workspace list view and Bulk Edit states to persist after a reload.
+        -   Renamed the "Has impacted services" field to "\(Deprecated\) Has impacted" services. The job that updates this field no longer runs business rules
+    -   Fixed:
+        -   Authoritative source records are now matched using the source and source ID, so changes to a record's short description update the existing record instead of causing failed inserts and repeated import warnings.
+        -   When the configuration item of a discovered item changes, only its associated test results are moved to the new configuration item, preventing duplicate test results during subsequent imports.
+        -   Imports no longer update test results closed with the Invalid CI resolution. If an import matches only a test result with this resolution, a new open test result is created.
+        -   All work notes added to a remediation task in quick succession are now copied to its test results, including on large remediation tasks.
+        -   When a remediation task moves to Awaiting Implementation, its commitment date and remediation plan are now applied to its test results, including when the task is processed in the background.
+        -   Post Integration jobs are no longer queued when one is already pending, preventing unnecessary job backlogs after integration runs.
+        -   Test results created directly in the Closed state with the Fixed resolution no longer receive a Last opened date.
+        -   Imports no longer fail with the "Cannot find function isValidField" error when a discovered item cannot be resolved.
+        -   The Remediation Task Rule field now references the correct table, and an upgrade fix corrects existing configurations.
+        -   Links on the Overview tabs of test results and remediation tasks are now underlined, making them distinguishable without relying on color alone.
+        -   New installations no longer create six demo approver levels that reference nonexistent approval rules.
+        -   Corrected the text of the Request exception questionnaire and property descriptions. Update your custom translations to reflect the revised text.
+-   **Version 15.11.2 - December 2026**
+    -   Changed: Approval requests submitted from Configuration Compliance remediation tasks, including false positive, exception, and unassign requests, now run as the requesting user, who is also displayed in the Created by field on approval records and in the Approvals panel.
+    -   Fixed:
+        -   Remediation target dates are now recalculated correctly for test results without a stored target date, and a one-time post-upgrade job clears invalid target dates from affected records.
+        -   All work notes added to a remediation task in quick succession are now copied to its test results, including tasks with more than 200 test results.
+        -   When the configuration item of a discovered item changes, only its associated test results are moved to the new configuration item, preventing duplicate test results during subsequent imports.
+        -   Imports no longer update the Last seen date of test results closed with the Invalid CI resolution.
+        -   Test results created directly in the Closed state with the Fixed resolution no longer receive a Last opened date.
+        -   Corrected spelling and wording errors in user-visible messages; update your custom translations to reflect the revised text.
 -   **Version 30.8.1 - November 2026 \(USEM\)**
     -   New: Assistive technology and screen reader users can now perform bulk edits on configuration test results with improved accessibility in the bulk edit dialog. Record selection and State field labels are properly connected to their fields, the required nature of record selection is communicated, focus remains within the dialog when assigning an assignment group or selecting a date, and cell content is relayed when navigating through configuration items.
     -   Fixed:

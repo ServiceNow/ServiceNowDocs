@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-psm-now-assist-spo.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 9
+last_updated: "2026-12-17"
+reading_time_minutes: 10
 breadcrumb: [ServiceNow Store - Sourcing and Procurement Operations version history release notes, ServiceNow Store - Source-to-Pay Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,22 @@ Version history for the Now Assist for Sourcing and Procurement Operations \(SPO
 
 ## Version history
 
+-   **Version 11.0.4 - December 2026**
+    -   AI skills, AI agents, and AI specialist in Source-to-Pay Operations are now turned off by default on new installations.  AI features now appear only when the related skill or agent is active.
+    -   AI skills:
+        -   Email response for procurement case, procurement task, sourcing event, sourcing request, sourcing task, negotiation, purchase requisition, and acknowledgement task.
+        -   Summarization for sourcing request, sourcing event, negotiation, procurement case, and purchase requisition.
+        -   Knowledge article generation for procurement case.
+        -   Sentiment analysis for procurement case.
+        -   Supplier recommendation.
+        -   SPO Case Activity Response in NACM.
+    -   AI agents: Procurement inquiry analysis, Supplier Optimization Opportunity Finder, Procurement request tracking, Spend categorization, Procurement request path recommendation, Spend Optimization Opportunity Finder, Contract Optimization Opportunity Finder, and Procurement sourcing plan.
+    -   AI workflow, triggers, and specialist:
+        -   The "Conversational intake for sourcing and procurement" use case \(agentic workflow\) is now off by default.
+        -   The related agent triggers are inactive.
+        -   The AI specialist is inactive.
+        -   When a skill is inactive, its UI actions don't appear. For example, the "Use Otto to Generate a message" button is not shown in the email composer.
+        -   Features that start inactive agents or skills now do nothing instead of calling them. This covers the Sentiment analysis scheduled job, Learn more and Create pipeline conversations, and the weekly Savings opportunity job.
 -   **Version 11.0.2 - November 2026**
 
     Changed: SPO MCP Server tools now carry standard MCP tool annotations \(read-only and destructive hints\), and the execute-task-action tool supports idempotency.

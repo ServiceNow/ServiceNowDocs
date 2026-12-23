@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-legal-contract-mgmt-pro.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 13
+last_updated: "2026-12-17"
+reading_time_minutes: 14
 breadcrumb: [ServiceNow Store - Legal Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,19 @@ Version history for the Legal Contract Management Pro application on the Service
 
 ## Version history
 
+-   **Version 1.7.16 - December 2026**
+    -   Fixed:
+        -   When a signer declines a signature, the signer task now stays active and shows up in the related list of the contract request. The state of signer task is set to Declined
+        -   Docusign Send for Signature no longer fails when the email subject is over 100 characters after translationSubmitting an amendment request no longer shows a 'no configuration found' message.
+        -   Assigning a contract owner on a contract record no longer shows a query range access error.
+        -   The document name is now populated on the contract repository record, even when short description is blank, for an executed amendment request.
+        -   For supporting documents,  attach document popup now indicates which fields are mandatory.
+        -   When a Legal Request is cancelled while its DocuSign signature process is paused, the pending signer is correctly removed, and no pause message appears.
+        -   Contract reviewers can now open the review task list in Contract Workspace when a review task is assigned to them.
+        -   Users with the contract configuration role can now add a contract model when creating a contract type.
+        -   Contract requestors can now see the Initiate offline signature option in the BU workspace.
+        -   Security fixes
+        -   UI improvements
 -   **Version 1.7.15 - October 2026**
     -   New:
         -   Contract requests can now be created and processed as standalone requests, without requiring a parent record such as a purchase request, sourcing event, or legal request.

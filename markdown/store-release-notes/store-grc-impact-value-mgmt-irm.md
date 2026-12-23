@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-impact-value-mgmt-irm.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the Impact Value Management - IRM on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 5.0.2 - December 2026**
+    -   This release modernizes the underlying architecture of the Data Collection app for Governance, Risk, and Compliance \(IRM\) to the ServiceNow Fluent framework, improving maintainability and long-term supportability.
+    -   Compatible: Australia, Brazil
 -   **Version 4.0.1 - October 2026**
     -   As part of this update, the IRM data collection apps are renamed toGovernance, Risk, and Compliance aligned to Product Line. This change only affects how the apps are presented; the underlying data collection functionality itself remains unchanged.
     -   Compatible: Zurich, Australia, Brazil

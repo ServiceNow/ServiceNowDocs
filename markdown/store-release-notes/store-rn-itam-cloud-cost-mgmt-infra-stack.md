@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itam-cloud-cost-mgmt-infra-stack.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - IT Asset Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,9 @@ Version history for the Cloud Cost Management Infra Stack application on the Ser
 
 ## Version history
 
+-   **Version 11.1.0 - December 2026**
+    -   This release supports the integration between AI Cost Management and Cloud Cost Management \(CCM\). It doesn't include any new CCM features.
+    -   If you use the AI Cost Management and CCM integration, install this version. If you don't use that integration, you don't need to install this version.
 -   **Version 11.0.0 - September 2026**
     -   The version 11.0 release introduces AI-powered summarization of cloud spend reports, standardized business context for unified cost reporting with total cost of ownership \(TCO\), business insights using the Unit Economics dashboard, and a reorganized Cloud Cost Management Workspace with enhanced navigation and reusable saved views.
     -   What's new

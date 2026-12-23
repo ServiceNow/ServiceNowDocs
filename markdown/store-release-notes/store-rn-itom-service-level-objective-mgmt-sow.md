@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-service-level-objective-mgmt-sow.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,19 @@ Version history for the Service Level Objective Management for Service Operation
 
 ## Version history
 
+-   **Version 2.4.1 - December 2026**
+    -   Fixed issues:
+        -   Reliability status REST API returns the correct response for blocked artifacts.The Reliability status REST API returned an incorrect response when ACLs blocked access to artifacts. The API now returns the correct response in that case.
+        -   SLO standalone tabs are hidden on new service records.The Overview and Service Reliability tabs appeared on a new service record. They no longer show until the record exists.
+        -   AI Pill renders for the srm.manager role.The AI Pill did not render for users with the srm.manager role. It now displays as expected.
+    -   Localization fixes \(i18n\):
+        -   The following SLO Management content now respects the user's language and preferences:
+            -   Service-level indicators accordion
+            -   Edit SLO dialog
+            -   Error budget policy dates
+            -   Related configuration item
+            -   Summary and SLO history
+            -   SLO state change message
 -   **Version 2.3.0 - October 2026**
 
     Fixed: Added missing translations for threshold type and policy action values in the Error Budget Policy table.

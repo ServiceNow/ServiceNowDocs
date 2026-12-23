@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-s4-hana-rfc.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the SAP S4 HANA RFC Spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 2.7.1 - December 2026**
+    -   Fixed:
+        -   Aligned status output choice values more accurately
+        -   Error Message output mapping for Look up Purchase Order Attachments action
+        -   Look up Asset Category action to send the Optionstab under the correct parameter name
 -   **Version 2.7.0 - June 2026**
 
     Security patch for non-glide ACLs

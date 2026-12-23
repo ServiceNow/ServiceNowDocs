@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-financial-services-payment-operations.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Financial Services Operations Financial Services Payment
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 3.3.0 - December 2026 \(Australia\)**
+
+    Removed: Removed an unused access rule that was assigned to the Claim Agent role in the Payment app. The access rule pointed to a rule that no longer exists, so no one's access changes.
 
 -   **Version 3.2.0 - November 2026**
 

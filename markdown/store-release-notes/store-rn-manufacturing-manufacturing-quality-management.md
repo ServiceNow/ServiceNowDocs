@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-manufacturing-manufacturing-quality-management.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
-breadcrumb: [ServiceNow Store - Operational Technology version history release notes, ServiceNow Store version history release notes]
+breadcrumb: [ServiceNow Store - Manufacturing version history release notes, ServiceNow Store version history release notes]
 ---
 
 # Manufacturing Quality Management release notes
@@ -15,6 +15,18 @@ breadcrumb: [ServiceNow Store - Operational Technology version history release n
 Version history for the ServiceNow® Manufacturing Quality Management application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 6.14.0 - December 2026 \(Brazil\)**
+
+    No release notes.
+
+-   **Version 6.13.0 - December 2026 \(Australia\)**
+
+    No release notes.
+
+-   **Version 6.12.1 - December 2026 \(Zurich\)**
+
+    No release notes.
 
 -   **Version 6.11.0 - November 2026 \(Brazil\)**
 
@@ -93,5 +105,5 @@ Version history for the ServiceNow® Manufacturing Quality Management applicatio
         -   Manufacturing Quality Management
             -   The Manufacturing Quality Management plugin provides the foundation for managing Non-Conformances \(NCs\) and Quality Issues \(QIs\) across products, assets, and manufacturing operations. It enables teams to consistently capture quality problems, coordinate investigation activities, and collaborate with the right stakeholders throughout the resolution process.
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Manufacturing version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
 

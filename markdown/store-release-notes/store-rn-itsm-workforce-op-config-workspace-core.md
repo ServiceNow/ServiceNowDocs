@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-workforce-op-config-workspace-core.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - IT Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,12 @@ Version history for the Workforce Optimization Configurable Workspace Core on th
 
 ## Version history
 
+-   **Version 1.15.0 - December 2026**
+    -   New: Breadcrumbs on forecast adjustment pages: When you open a Volume, Time, or Staffing adjustment from WFO Forecasting, a breadcrumb trail shows where you are and lets you navigate back in one click. The trail shows each adjustment's name and doesn't fill up with duplicates when you save.
+    -   Fixed:
+        -   Managers can see the team roles. On a Team's profile, the Roles tab now displays the roles of the groups the manager manages. Previously, it showed an access error.
+        -   Skill overview headings are now translated. The card headings and the experts heading on the Skill overview page now appear in the user's language.
+        -   Spacing on the User overview page. The sections on a user's overview page now have proper margins and no longer run to the edges of the screen.
 -   **Version 1.14.2 - October 2026**
 
     Fixes: Made minor defect fixes for this release.

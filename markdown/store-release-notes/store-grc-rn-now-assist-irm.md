@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-now-assist-irm.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,10 @@ Version history for the ServiceNow Otto for IRM application on the ServiceNow St
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 23.4.0 - December 2026 \(Brazil\)**
+
+    Changed: Deactivating all AI assets for new installations. Existing customers who upgrade are not affected.
 
 -   **Version 23.1.1 - October 2026 \(Brazil\)**
     -   Changed: Adding support for NowLLM gemma

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-govnotify.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the GovNotify spoke integration on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 1.3.1 - December 2026**
+    -   Fixed:
+        -   Marked AI Agents active=false by default, users can mark them active before consumption
+        -   Configuration template
+        -   Webhook script
 -   **Version 1.3.0 - June 2026**
 
     Security patch for non-glide ACLs

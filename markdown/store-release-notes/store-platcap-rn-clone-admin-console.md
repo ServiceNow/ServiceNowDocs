@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-clone-admin-console.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Clone Admin Console application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 2.4.1 - December 2026**
+    -   Cleanup Script Status improvements
+    -   Multi-Instance View improvements
+    -   Usability and UI fixes
 -   **Version 2.3.0 - August 2026**
     -   New:
         -   Enhanced authentication:Clone Admin Console now uses OAuth-based authentication. When you place your next clone, a guided experience automatically prompts you to set up the new mechanism between your instances.

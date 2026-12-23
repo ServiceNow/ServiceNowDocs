@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-manufacturing-recall-claim-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
-breadcrumb: [ServiceNow Store - Operational Technology version history release notes, ServiceNow Store version history release notes]
+breadcrumb: [ServiceNow Store - Manufacturing version history release notes, ServiceNow Store version history release notes]
 ---
 
 # Manufacturing Recall Claim Management release notes
@@ -17,6 +17,18 @@ Version history for the Manufacturing Recall Claim Management application on the
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 5.8.0 - December 2026 \(Brazil\)**
+
+    No release notes.
+
+-   **Version 5.7.0 - December 2026 \(Australia\)**
+
+    No release notes.
+
+-   **Version 5.6.1 - December 2026 \(Zurich\)**
+
+    No release notes.
 
 -   **Version 5.5.0 - November 2026 \(Brazil\)**
 
@@ -102,5 +114,5 @@ Version history for the Manufacturing Recall Claim Management application on the
         -   Manage Recall Campaigns:
             -   Streamline collaboration with dealers to efficiently resolve claims related to product recalls. Dealers can submit repair claims for work performed as part of recall campaigns, while OEM assessors benefit from a playbook-guided experience that simplifies and standardizes claim resolution.
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Manufacturing version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
 

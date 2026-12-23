@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-intel-now-assist-admin-console.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 20
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the AI Admin Hub Console application on the ServiceNow Store
 
 ## Version history
 
+-   **Version 12.0.4 - December 2026**
+    1.  Defect Fixes
+    2.  Dependent Skills as Prerequisites
 -   **Version 11.1.3 - November 2026**
 
     Defect Fixes

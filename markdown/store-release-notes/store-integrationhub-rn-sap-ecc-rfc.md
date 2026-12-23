@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-ecc-rfc.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,13 @@ Version history for the SAP ECC RFC Spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 2.13.0 - December 2026**
+    -   Enhanced: Added 2 new actions
+        -   Look up Receipts
+        -   Look up Purchase Order and Purchase Order Lines
+    -   Fixed:
+        -   Look up Asset Category action to send Optionstab with the right RFC parameter
+        -   Error message for Look up Receipts with a PO Number action
 -   **Version 2.12.1 - October 2026**
     -   Added 1 action: Authorize Payment for Non-PO Invoice
     -   Fixed: Create Non Purchase Order Invoice - Added the Payment Block field in Vendor item \(IT\_ACCOUNTPAYABLE\)

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-ai-risk-compliance-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 8
+last_updated: "2026-12-17"
+reading_time_minutes: 10
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,24 @@ Version history for the AI Risk and Compliance Management application on the Ser
 
 ## Version history
 
+-   **Version 23.4.0 - December 2026 \(Brazil\)**
+    -   New:
+        -   Persona-based routing for assessment tasks: Impact, risk and conformity assessment tasks open the appropriate page based on the user's persona in the Control Tower 1.0 workspace, Control Tower 2.0 Activity Center and the AI asset onboarding playbook.
+        -   Assessment approval task field locking: Impact, risk and conformity approval tasks now lock the Assigned to, Due date and Priority fields in Control Tower 1.0 and 2.0.
+        -   Ready-for-deployment task actions by persona.
+        -   Control attestation task visibility for Control Tower 2.0: Control attestation tasks now show their attestation checklist across the task's full lifecycle, not just during review.
+        -   Configurable AI risk management decision table: Users with the AICT admin role can now edit the shipped decision table directly to set which risk tasks the onboarding playbook creates. Previously it was read-only.
+        -   Restart the onboarding playbook: AI Stewards can now restart the AI asset onboarding playbook using a new "Restart playbook" option on the AIUX lifecycle page.
+        -   Control Tower 2.0 asset record revamp: Missing governance detail fields have been added.
+    -   Fixed:
+        -   Playbook status errors are now dynamic and state the cause.
+        -   Risk "Remove" button: The confirmation message was clarified. Removing a risk or control unlinks it from the AI asset and changes its status to Retired. The confirmation now says so.
+        -   IRM standalone: Playbook Phase and Playbook Status are hidden. Related Entity now maps correctly in the AIRC workspace. The Risk &amp; Compliance tab is hidden on Unmanaged AI asset record pages.
+        -   Risk management subflow and decision table: The subflow no longer creates duplicate risk tasks on re-run. Tasks now follow the decision table's fields, and edits to the table show consistently in the AIRC workspace.
+        -   Assessments: Impact, risk and bulk assessments now handle scope, assignees, approvers, overdue dates and risk classification correctly. Duplicate Smart Assessments are no longer created, and questionnaires now close properly.
+        -   Lifecycle and configuration: Lifecycle tasks and reject requests now behave consistently. CI checks, RAM validation and CCM scoring now work as expected, and Foundation-only customers can see the risk statement skills.
+        -   UI, accessibility and localization: Record visibility is now consistent across Control Tower 1.0 and 2.0. Buttons have accessible names, and translation and truncation issues are resolved.
+        -   All the AI skills and agents are shipped inactive by default.
 -   **Version 23.2.1 - November 2026 \(Brazil\)**
 
     Fixed: Playbook and lifecycle experiences, including query conditions on the lifecycle tab and decision-table lists were not working as expected.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-box.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Integration Hub Box spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 3.7.3 - December 2026**
+    -   Fixed:
+        -   AI Agents marked as false by default. Customers can make them active again for consumption.
+        -   Order By &amp; Use Index inputs used in metadata query
 -   **Version 3.7.0 - June 2026**
 
     Security patch for non-glide ACLs

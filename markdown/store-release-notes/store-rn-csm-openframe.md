@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-openframe.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the CSM Openframe application on the ServiceNow Store.
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 30.7.0 - December 2026**
+
+    New: Agents can now download in-memory session logs for OpenFrame in Workspace. Logging is opt-in and controlled by admins, who can set logging level, user access, and entry limits. Sensitive values are redacted, and logs are cleared on page reload.  The agent can download logs from the More Actions menu when logging is enabled.
 
 -   **Version 30.6.0 - November 2026 \(Brazil\)**
 

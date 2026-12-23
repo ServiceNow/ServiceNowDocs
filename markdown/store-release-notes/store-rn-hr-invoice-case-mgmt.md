@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-invoice-case-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Accounts Payable Operations version history release notes, ServiceNow Store - Source-to-Pay Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Invoice Case Management application on the ServiceNow St
 
 ## Version history
 
+-   **Version 13.3.3 - December 2026**
+    -   Automatic Case Reopening with Configurable Reply Window:
+        -   Automatically reopen closed invoice inquiry cases when suppliers respond within a configurable time window \(72 hours by default\). Responses received after this period create new cases linked to the original, preserving conversation history and ensuring follow-up inquiries are tracked. This capability reduces duplicate cases, minimizes manual intervention, and improves AP team efficiency.
+-   **Version 11.5.1 - December 2026 \(Zurich\)**
+    -   Automatic Case Reopening with Configurable Reply Window:
+        -   Automatically reopen closed invoice inquiry cases when suppliers respond within a configurable time window \(72 hours by default\). Responses received after this period create new cases linked to the original, preserving conversation history and ensuring follow-up inquiries are tracked. This capability reduces duplicate cases, minimizes manual intervention, and improves AP team efficiency.
 -   **Version 13.2.4 - September 2026**
     -   Support email exclusion rules for case creation: Enable AP teams to define and auto-enforce email suppression rules that filter non-invoice emails \(confirmations, OOO replies, duplicates\) before case creation
     -   Manual Case Reopening: Reopen closed case enables AP teams to manually restore closed invoice cases to WIP status while preserving all historical context and data, eliminating the need to create duplicate cases for recurring issues.

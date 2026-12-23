@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-salesforce-marketing-cloud.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Salesforce Marketing Cloud Spoke on the ServiceNow Store
 
 ## Version history
 
+-   **Version 1.6.4 - December 2026**
+    -   Fixed:
+        -   Look up Attribute Groups Stream action's Schema ID input field mapping
+        -   Look up Subscribers Stream action that enforces the mandatory Properties properly
+        -   Mapping for Update Script action's Category ID and Status ID fields
 -   **Version 1.6.2 - August 2026**
 
     Enhanced security for the OOTB sample webhook

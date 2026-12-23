@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-customer-service-case-types.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,10 +18,18 @@ Version history for the Customer Service Case Types application on the ServiceNo
 
 ## Version history
 
--   **Version 4.5.3 - September 2026**
+-   **Version 4.5.4 - December 2026**
+
+    Customer Service Case Types v4.5.4 includes the following fixes. The "Create using the Guided Application Creator" option in the Create New Case Type wizard opened an outdated app creation tool. It now opens ServiceNow Studio and is relabeled "Create using the ServiceNow Studio." On the Service Definition form, the User service catalog item and Customer service type fields had no tooltips. They now have them, and the Subtype field on the Case Type form has a clearer one. On the Case Type Selection table, the Order field label now starts with a capital letter, matching the other fields. This label change applies to new installations only; upgraded instances keep the existing lowercase label. In CSM Workspace, the Cancel button on a record producer did nothing when you created a case from an Interaction through the case type selector. Cancel now closes the record producer and returns you to the parent Interaction, whatever the record producer's Can Cancel setting is.
+
+-   **Version 4.5.3 - September 2026 \(Australia, Brazil\)**
     -   Changed:
         -   1. Enhancements to service definition handling and access control to improve form customization and maintain security across dependent plugins.
         -   2. Added support for configuring form views per service to optimize case intake experiences.
+    -   Notes:
+        -   CTS-based Create Case and New DAs are enabled by default so the Service Selector is available.
+        -   A system property \(sn\_csm\_case\_types.enable\_service\_selector\) is introduced to control whether this experience is enabled. You can set this property to false if it isn't needed.
+        -   When enabled, legacy UI actions are hidden to avoid duplicate case-creation entry points.
 -   **Version 4.4.1 - July 2026**
 
     Maintenance release. Contains internal code updates with no impact to existing functionality or user-facing behavior.

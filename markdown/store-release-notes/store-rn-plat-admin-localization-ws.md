@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-admin-localization-ws.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Admin version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,17 @@ Version history for the Localization Workspace application on the ServiceNow Sto
 
 ## Version history
 
+-   **Version 4.1.0 - December 2026**
+    -   Changes:
+        -   Product name has been changed to "Language Governance Center"
+        -   Roles have been streamlined
+    -   Defect fixes:
+        -   Fixed permissions on sn\_lw.user role
+        -   Fixed guide tours not being available
+        -   Fixed missing info when creating new translation providers
+        -   Fixed terminology manager missing the sn\_lw.user role
+        -   Fixed "Select all" checkbox in scope screen not checked even when all articles are selected by default
+        -   Fixed bulk select not working correctly when using search in Language Governance Center
 -   **Version 4.0.4 - September 2026**
 
     New: Terminology managers can create glossary using AI with a new AI skill named Generate Glossary.

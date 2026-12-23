@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-retail-in-store-ops.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Retail version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,15 @@ Version history for the Retail In-Store Operations application on the ServiceNow
 
 ## Version history
 
+-   **Version 5.1.2 - December 2026 \(Brazil\)**
+    -   Improved store plan execution performance -- task creation no longer blocks on synchronous work-order creation \(up to ~8x faster per case\).
+    -   Fixed a padding/alignment issue on the Save and Continue buttons in the HQ communications playbook.
+    -   Fixed inconsistent asterisk sizing and an incorrect store auto-population issue on the ad-hoc case creation form in Retail Mobile.
+    -   Questionnaire templates are now filtered by type when creating a store plan.
+-   **Version 4.12.2 - December 2026 \(Australia\)**
+    -   Changed:
+        -   On the Report an Issue form \(for example from RSM Mobile\), the Store field is now pre-filled when the user has exactly one store. Users with several stores still choose one.
+        -   Qualifying the work order for an in-store task now runs asynchronously, so saving the task is no longer held up by it. It also no longer fails when the task's parent is missing or isn't a work order.
 -   **Version 5.1.0 - October 2026 \(Brazil\)**
     -   Changed
         -   Changes have been made to replace usage of the “Origin” field with the new “Template item” field.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-itbm-rn-project-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 18
 breadcrumb: [ServiceNow Store - Strategic Portfolio Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the Project Workspace application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 7.8.0 - December 2026**
+    -   Fixed: A few defects have been fixed.
+    -   Changed: On the Project Workspace Home page, switch between the List and Gallery views by using the Select a layout control, which replaces the custom view icons.
 -   **Version 7.7.4 - November 2026**
 
     Fixed: A few workspace defects are fixed as part of this release

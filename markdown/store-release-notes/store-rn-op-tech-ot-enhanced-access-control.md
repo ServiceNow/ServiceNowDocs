@@ -23,5 +23,5 @@ Version history for the ServiceNow® OT Enhanced Access Control application on t
     Enhanced Access Control for Operational Technology \(OT\) utilizes deny unless access control rules \(ACLs\) to help enforce IT and OT separation and site-based access. Installing this plugin turns on Enhanced Role Based Access Control for Operational Technology Manager.
 
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-operational-technology.md)
 

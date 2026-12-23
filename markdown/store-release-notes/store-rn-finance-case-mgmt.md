@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-finance-case-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Finance Close Automation version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Finance Case Management application on the ServiceNow St
 
 ## Version history
 
+-   **Version 1.7.1 - December 2026**
+    -   Fixed issues in existing product:
+        -   Case closure and tasks: Closure options now show correctly, closing a case keeps each task's existing closed state, and closure writes a single audit entry per task.
+        -   Request info and SLAs: Request info now updates the case state, pauses the SLA, and confirms the action in the workspace. SLA times are locked for finance specialists.
+        -   Channel and intake: Cases created from the catalog, Employee Center, Virtual Agent, or chat now record the correct channel, and you can create more than one case from the same interaction.
+        -   Notifications, UI, and localization: The task assigned email link and description now work, the Finance Inquiry modal is translated
 -   **Version 1.6.10 - September 2026**
     -   Changed: Updated branding for ServiceNow Otto.
     -   Fixed: Fixed defects.

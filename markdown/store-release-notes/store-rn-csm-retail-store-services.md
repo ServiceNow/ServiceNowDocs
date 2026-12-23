@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-retail-store-services.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Retail version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,16 @@ Version history for the Retail Store Services application on the ServiceNow Stor
 
 ## Version history
 
+-   **Version 5.1.2 - December 2026 \(Brazil\)**
+
+    Fixed a keyboard-navigation accessibility issue with the KPI card number boundary on the RSP.
+
+-   **Version 4.2.2 - December 2026 \(Australia\)**
+    -   Changed:
+        -   Break-fix cases raised for a device now ask for confirmation when that device already has open cases. The user sees each open case with its link before deciding whether to create a new one.
+        -   The case creation response now includes a confirmation message and a direct link to the new case.
+        -   Searching cases now returns the user's own cases and cases raised by colleagues at the same store, with a "raised by me" indicator. Results are limited to the user's stores.
+        -   Case search can now be filtered by date opened, device and raised-by-me, and free-text search also matches the case description. Each result now shows the state, opened date, device and who raised the case.
 -   **Version 5.1.0 - October 2026 \(Brazil\)**
     -   New: Moveworks Webhooks: Added MoveworksWebhookHelper, MoveworksAuthStrategy, an async Business Rule, and a Connection &amp; Credential Alias to dispatch lifecycle events to Moveworks.
     -   Changed

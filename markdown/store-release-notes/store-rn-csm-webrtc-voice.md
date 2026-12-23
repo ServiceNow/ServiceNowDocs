@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-webrtc-voice.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,14 @@ Version history for the ServiceNow® WebRTC Voice application on the ServiceNow 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 1.1.1 - December 2026**
+
+    Fixed: Errors appear when creating a new module on instances running an older version of Engagement Messenger
+
+-   **Version 1.1.0 - November 2026**
+
+    Added guest user authentication for WebRTC calls. Guests can enter a PIN on the dial pad to authenticate.
 
 -   **Version 1.0.7 - September 2026**
 

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-itbm-rn-now-assist-ea.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Strategic Portfolio Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the ServiceNow Otto for Enterprise Architecture \(EA\) appli
 
 ## Version history
 
+-   **Version 7.7.1 - December 2026**
+    -   Changed: ServiceNow Otto for EA skills, AI agents, and agentic workflows are turned off by default, and an administrator must turn them on.
+    -   Fixed: The Ask Otto button on the Enterprise Architecture Workspace homepage now appears only when the Enterprise Architecture Explorer Query Agent is active.
 -   **Version 7.6.1 - October 2026**
     -   New:
         -   Analyze how configuration items, such as databases, servers, and storage devices, affect application services, business applications, and business capabilities by using the Enterprise Architecture query agent.

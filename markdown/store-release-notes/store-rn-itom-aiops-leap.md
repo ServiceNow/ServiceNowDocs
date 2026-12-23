@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-aiops-leap.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - ITOM AIOps version history release notes, ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,13 @@ Version history for the AIOps LEAP application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 4.4.3 - December 2026**
+    -   Changed: Starting with the December release, LEAP AI assets \(AI skills and agents\) are off by default.They turn on only with consent when you activate the LEAP installer. Automation Projects also require consent to be start analysis.
+    -   See LEAP documentation for more information.
+-   **Version 4.4.2 - December 2026**
+    -   Changed:
+        -   Starting with the December release, LEAP AI assets \(AI skills and agents\) are off by default.They turn on only with consent when you activate the LEAP installer. Automation Projects also require consent to be start analysis.
+        -   See LEAP documentationfor more information.
 -   **Version 4.4.0 - October 2026**
     -   New: October 3P Model support is now available across all LEAP skills. The LEAP platform introduces Gemma 4 26B A4B IT as a new NowLLM model for the October release, set as the default within NowLLM's model pool for all skills. Admins can enable and configure 3P Model support, and users can utilize expanded GenAI model catalog capabilities as intended.
     -   Removed:

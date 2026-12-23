@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-s4-hana-odata-spoke.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,15 @@ Version history for the SAP S4 HANA OData Spoke application on the ServiceNow St
 
 ## Version history
 
+-   **Version 1.13.2 - December 2026**
+    -   Fixed:
+        -   Lookup actions with TypeError when optional Select/Expand Properties arrays are left empty
+        -   Suppliers output object for Look up Suppliers Stream
+        -   Net price and quantities with the exact value per SAP validated currency scale for Create Line Item on Existing Purchase Order action
+        -   Purchase Orders remote table now calls the updated action
+        -   Align Update related actions with the required schema fields that SAP PATCH requires
+        -   Success/Failure HTTP code accuracy for Update Purchase Order action
+        -   Create Non Purchase Order Invoice action's Invoice Receipt Date output field mapping
 -   **Version 1.13.0 - October 2026**
     -   Added 3 actions to support SAP 1909 EH8 and 2023 S/4HANA
         -   Look up Payment Terms Stream

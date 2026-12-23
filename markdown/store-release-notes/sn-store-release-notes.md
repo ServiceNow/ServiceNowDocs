@@ -316,6 +316,8 @@ The ServiceNow Store contains GRC content packs.
 The ServiceNow Store contains Healthcare and Life Sciences applications.
 -   **[ServiceNow Store - Impact version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-impact-highlight.md)**  
 The ServiceNow Store contains Impact products.
+-   **[ServiceNow Store - Industrial Connected Workforce version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-icw.md)**  
+The ServiceNow Store contains Industrial Connected Workforce applications.
 -   **[ServiceNow Store - IT Asset Management version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-itam-highlight.md)**  
 The ServiceNow Store contains IT Asset Management products.
 -   **[ServiceNow Store - IT Operations Management version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-itom.md)**  
@@ -324,8 +326,10 @@ The ServiceNow Store contains IT Operation Management dashboards and other conte
 The ServiceNow Store contains IT Service Management applications.
 -   **[ServiceNow Store - Operational Sustainability Management version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-esg-highlight.md)**  
 The ServiceNow Store contains Operational Sustainability Management applications.
--   **[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)**  
+-   **[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-operational-technology.md)**  
 The ServiceNow Store contains Operational Technology applications.
+-   **[ServiceNow Store - Manufacturing version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)**  
+The ServiceNow Store contains Manufacturing applications.
 -   **[ServiceNow Store - Mobile release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-mobile-highlight.md)**  
 The ServiceNow Store contains version history Mobile products.
 -   **[ServiceNow Store - Platform Analytics version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-air.md)**  
@@ -346,8 +350,8 @@ The ServiceNow Store contains ServiceNow AI Platform Capabilities products.
 The ServiceNow Store contains ServiceNow AI Platform Security products.
 -   **[ServiceNow Store - ServiceNow AI Platform UI version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-plat-ui.md)**  
 The ServiceNow Store contains ServiceNow AI Platform UI products.
--   **[ServiceNow Store - ServiceNow Otto for Setup version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-implementation-agent.md)**  
-The ServiceNow Store contains ServiceNow Otto for Setup products.
+-   **[ServiceNow Store - Setup Agent version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-implementation-agent.md)**  
+The ServiceNow Store contains Setup Agent products.
 -   **[ServiceNow Store - Source-to-Pay Operations version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-source-to-pay-ops.md)**  
 The ServiceNow Store contains Source-to-Pay Operations applications.
 -   **[ServiceNow Store - Strategic Portfolio Management version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-itbm-highlight.md)**  

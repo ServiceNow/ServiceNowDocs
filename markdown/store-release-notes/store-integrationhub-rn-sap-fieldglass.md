@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-fieldglass.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Integration Hub SAP Fieldglass spoke on the ServiceNow S
 
 ## Version history
 
+-   **Version 1.3.4 - December 2026**
+    -   Fixed:
+        -   Required input field's date format for Upload Time Sheets action
+        -   Descriptions for Configuration template's hints and defaults
 -   **Version 1.3.1 - August 2026**
 
     Fixed: Approve and Reject action needs to be modified because dynamic inputs cannot be selected for reference-type fields. The input type should be changed from Reference to String to enable dynamic value mapping during workflow execution

@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-manufacturing-remediation-core.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
-breadcrumb: [ServiceNow Store - Operational Technology version history release notes, ServiceNow Store version history release notes]
+breadcrumb: [ServiceNow Store - Manufacturing version history release notes, ServiceNow Store version history release notes]
 ---
 
 # Remediation Core release notes
@@ -15,6 +15,18 @@ breadcrumb: [ServiceNow Store - Operational Technology version history release n
 Version history for the ServiceNow® Remediation Core application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 6.11.0 - December 2026 \(Brazil\)**
+
+    No release notes.
+
+-   **Version 6.10.0 - December 2026 \(Australia\)**
+
+    No release notes.
+
+-   **Version 6.9.1 - December 2026 \(Zurich\)**
+
+    No release notes.
 
 -   **Version 6.8.0 - November 2026 \(Brazil\)**
 
@@ -86,5 +98,5 @@ Version history for the ServiceNow® Remediation Core application on the Service
         -   Manufacturing Quality Management
         -   Remediation Management: The Remediation Management plugin extends Quality Issue Management by enabling organizations to analyze root causes and execute structured remediation plans covering both operational and financial actions. It supports immediate containment and corrective actions as well as long-term corrective and preventive measures, ensuring issues are resolved effectively and sustainably.
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Manufacturing version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
 

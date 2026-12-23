@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-lease-admin.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,10 @@ Version history for the Workplace Lease Administration application on the Servic
 
 ## Version history
 
+-   **Version 1.8.13 - December 2026**
+    -   Fixed:
+        -   The Adjust button on lease contracts opened from Workplace Central did not work, although it worked in the standard interface.
+        -   In some cases, no lease contracts were shown, although lease contracts existed.
 -   **Version 1.8.9 - September 2026**
 
     Fixed: Fixed the issue occurring on Australia platform version - 'Expiring lease notifications' not showing lease as per expiration schedule

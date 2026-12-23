@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-flow-designer-designer.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 5
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,22 @@ Version history for the Workflow Studio - Designer application on the ServiceNow
 
 ## Version history
 
+-   **Version 30.2.2 - December 2026 \(Brazil\)**
+    -   Fixed:
+        -   This release includes defect fixes
+        -   PRB2139571  - Disable Try Enhanced view and skip welcome modal when the required LUX experience is unavailable
+        -   PRB2139719  - Alberta permanent daylight time causes 1-hour offset in Flow Designer UI
+        -   PRB2139561  - Cannot Drag and Drop sys ID data pill to look up record action due to error: "Sys ID \(GUID\) is not allowed here"
+        -   PRB2096542  - adding data pill after upgrade removes condition only data pill is visible caused by predicate builder
+        -   PRB2128322  - Workflow Studio blank screen when opening any Flow, Subflow due to duplicate order values
+-   **Version 29.8.5 - December 2026 \(Australia\)**
+    -   Fixed:
+        -   This release includes defect fixes
+        -   PRB2139571  - Disable Try Enhanced view and skip welcome modal when the required LUX experience is unavailable
+        -   PRB2139719  - Alberta permanent daylight time causes 1-hour offset in Flow Designer UI
+        -   PRB2139561  - Cannot Drag and Drop sys ID data pill to look up record action due to error: "Sys ID \(GUID\) is not allowed here"
+        -   PRB2096542  - adding data pill after upgrade removes condition only data pill is visible caused by predicate builder
+        -   PRB2128322  - Workflow Studio blank screen when opening any Flow, Subflow due to duplicate order values
 -   **Version 30.2.0 - November 2026 \(Brazil\)**
     -   Fixed:
         -   This release includes fixes to critical PRBs including: PRB2099889: Flow actions ran but still showing as Not Run.

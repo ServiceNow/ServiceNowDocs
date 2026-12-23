@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-sir-fireeye-hx.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Security Incident Response integration with FireEye HX o
 
 ## Version history
 
+-   **Version 1.1.3 - December 2026**
+    -   Fixed:
+        -   Running a FireEye HX Data Acquisition additional action now records its outcome on the security incident: "… is successful" when the archive is collected, or "… has failed. Error: …" when the download fails or the appliance reports an error. Previously, it recorded only the "has started" note.
+        -   Get Network Statistics now stores the remote IP address in Remote address and the remote port in Remote port. Previously, the two values were swapped. If you edited this mapping to work around the issue, revert it to the base version.
+        -   When a FireEye HX Remove Isolation request times out or the appliance rejects the release, the failure is now recorded in the Security Incident's Automation Activity.
+        -   The FireEye HX configuration form now shows an error and no longer saves when the credentials are rejected.
 -   **Version 1.1.2 - August 2026**
 
     Fixed: FireEyeHx MID scripts under iPKI/JWT auth by removing the unsupported config lookups.

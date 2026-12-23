@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-now-assist-dex.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - IT Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -15,6 +15,10 @@ breadcrumb: [ServiceNow Store - IT Service Management version history release no
 Version history for the ServiceNow® Now Assist for Digital End-user Experience Self-service \(DEX\) application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 5.4.0 - December 2026**
+
+    Governed by default — The AI specialist and its team of AI agents is automatically registered and kept current in Super Intelligence Control Tower, alongside the rest of your governed systems.
 
 -   **Version 5.3.0 - November 2026**
 

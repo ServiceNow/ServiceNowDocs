@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-intune.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the Integration Hub Microsoft Intune spoke on the ServiceNow
 
 ## Version history
 
+-   **Version 1.4.3 - December 2026**
+    -   New: Configuration template for easy spoke setup
+    -   Fixed: The Look up Managed Devices action
 -   **Version 2.0.1 - August 2026**
 
     Fixed: Subflow Look up Application Details

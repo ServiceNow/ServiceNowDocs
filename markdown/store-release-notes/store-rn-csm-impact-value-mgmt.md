@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-impact-value-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,13 @@ Version history for the Impact Value Management - CSM application on the Service
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 4.0.2 - December 2026**
+    -   This release modernizes the underlying architecture of the Data Collection app for Customer Service Management \(CSM\) to the ServiceNow Fluent framework, improving maintainability and long-term supportability.
+    -   Compatible: Australia, Brazil
+-   **Version 3.1.1 - November 2026**
+
+    This release resolves an issue in the Data Collection app for Customer Service Management \(CSM\) that caused data collection jobs to fail. Compatible: Zurich, Australia, Brazil
 
 -   **Version 3.0.4 - October 2026**
     -   This release upgrades the Data Collection App for Customer Service Management \(CSM\) with an expanded set of value-measurement metrics.

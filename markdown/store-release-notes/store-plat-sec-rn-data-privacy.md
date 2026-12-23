@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-plat-sec-rn-data-privacy.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform Security version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,20 @@ Version history for the Data Privacy application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 9.1.2 - December 2026**
+    -   This patch release improves stability and usability for policy management, tokenization, role-based access, localization and upgrades. It doesn’t add any new features.
+    -   Policy management
+        -   You can now publish channel-based real-time anonymization policies.
+        -   The policy multi-select dropdown now stays open while you select several entries, and results filter as you type.
+    -   Tokenization
+        -   When you save a tokenization policy, its table settings no longer change unexpectedly.
+        -   Privacy admins can now trigger de-tokenization jobs as well as create them.
+        -   Fixed display issues and button behavior in the tokenization experience.
+    -   Roles and access
+        -   Users with the data\_discovery\_adminrole can now delete data patterns.
+        -   Users with the now\_assist\_data\_privacy\_adminrole can now create and edit policies.
+    -   Localization: Some interface labels were translated when they shouldn’t have been. They now display correctly in localized instances.
+    -   Upgrade: Fixed an issue that caused a UI component to be skipped when upgrading from version 9.1.1. Upgrading to 9.1.2 now applies all updates as expected.
 -   **Version 9.1.1 - October 2026**
     -   Admins can now configure policies for job-based anonymization - data/tables and catalog variables without using Active Data Patterns &amp; Target tables: Flexibility to define anonymization policies for jobs and catalog items without referencing Active Data Patterns or Target Tables.
     -   AICT Default Anonymization Policy to scrub sensitive data in traces and spans: Default anonymization policy to anonymize sensitive data in AICT span tables. The policy is defined on any AICT instance with DP or Vault license; requires user to manually trigger anonymization job before policy can act on sensitive data in the AICT tables.

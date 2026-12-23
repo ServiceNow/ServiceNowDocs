@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-qualys-integration.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 15
+last_updated: "2026-12-17"
+reading_time_minutes: 19
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,56 @@ Version history for the Qualys Integration for Security Operations on the Servic
 
 ## Version history
 
+-   **Version 30.10.0 - December 2026 \(USEM\)**
+    -   New:
+        -   Qualys Host List Detection 2.0 integration enables ingestion from the new Qualys HLD API. This is a new host-detection import with its own data source, staging tables and roles. It includes optimized record reads, platform-only payload truncation, and fixes for retries on HTTP 400 and token refresh.
+        -   Added First Found and Last Found dates to Qualys Ticket integration vulnerable items, so these items show when they were first and last detected.
+        -   Added the Policy Compliance and PCRS integrations to non-default Qualys instances.
+    -   Changed:
+        -   Updated Qualys REST API calls to supported API versions, replacing end-of-life versions.
+        -   Improved OAuth and Basic-auth handling for VR integrations by simplifying the authentication check and refreshing access tokens when Qualys returns a 401 response.
+        -   Made the Knowledge Base import skip malformed entries, including source blocks with an empty source name.
+        -   Improved host detection import speed by caching vulnerability entry lookups and skipping updates that change nothing.
+        -   Added save validation for QVS Score and Knowledge Base integrations: batch days must be a whole number from 2 to 15, and max delta days must be a whole number of 1 or greater.
+        -   Updated the Qualys Integration Run Status dashboard to show the last 30 days.
+    -   Fixed:
+        -   Qualys Integration General
+            -   Stopped Qualys-specific fields from appearing for other products, and cleared the default value of Affect Running Kernel.
+            -   Stopped duplicate post-integration exploit roll-up jobs from being queued.
+        -   Host List Detection
+            -   Removed the parameter from the host detection request that caused incorrect requests.
+            -   Corrected retry handling for HTTP 400 responses and token refresh in Host List Detection 2.0.
+        -   Knowledge Base Import
+            -   Corrected the max delta day setting.
+            -   Corrected the import so it no longer reruns after a failed run.
+            -   Corrected stale CVE cleanup to trim padded CVE IDs, handle missing IDs, and continue past orphaned rows from earlier runs.
+            -   Corrected log messages in the Qualys integration scripts.
+        -   Policy Compliance \(PC and PCRS\)
+            -   Corrected the Qualys PC Controls integration, which failed when repeated control IDs triggered rate-limit errors from Qualys.
+            -   Corrected the PCRS delta pull to filter by status change date instead of last evaluation date.
+            -   Corrected PCRS so it logs a warning instead of creating test results for hosts without a matching configuration item.
+            -   Improved PCRS error reporting so a failed policy check shows a clear error message and logs a warning instead of throwing an error.
+        -   Configuration, Messages and Dashboards
+            -   Corrected failed-run messages in the Notes column of the Integrations list so they no longer show raw system messages or truncated troubleshooting links.
+            -   Granted read access to the integration statistics list for the Qualys read role, so users can open it from the chart.
+    -   Removed:
+        -   Removed unnecessary info logs from the Knowledge Base import.
+        -   Removed the Host-List-only information note from Qualys integration records in the SEM workspace.
+-   **Version 12.25.2 - December 2026**
+    -   New:
+        -   Qualys Host List Detection 2.0 integration enables ingestion from the new Qualys HLD API. This is a new host-detection import with its own data source, staging tables and roles. It includes optimized record reads, platform-only payload truncation, and fixes for retries on HTTP 400 and token refresh.
+        -   Qualys Ticket integration vulnerable items now show First Found and Last Found dates. A one-time job fills in the dates on existing items.
+    -   Fixed:
+        -   Corrected a blank First Found date on older Qualys Ticket integration vulnerable items.
+        -   Removed the vuln\_detection\_source parameter from the host detection request. A fix script cleans it up on existing installs.
+        -   Corrected the Knowledge Base import to honor the max\_delta\_day setting on non-USEM instances.
+        -   Improved the Knowledge Base and host imports to skip malformed entries, such as those with a missing source name, CVE or reference ID, malware ID, QID, or threat-intel ID, instead of saving "undefined" values or failing the import.
+        -   Corrected the host import so it no longer fails when a host has no DNS name.
+        -   Corrected log messages in the Qualys integration scripts.
+        -   Restored the 6 Policy Compliance and PCRS jobs on Qualys instances created before the Configuration Compliance templates existed. A fix script adds them to existing instances.
+        -   Improved PCRS integrations to log a clear warning, instead of an error, when the policy check fails. This applies to the PCRS policy host and test result imports.
+        -   Corrected the troubleshooting link in Qualys error messages so the full URL displays instead of being cut off.
+        -   Removed an informational note that appeared on every Qualys integration record in the SEM workspace.
 -   **Version 30.9.1 - October 2026 \(USEM\)**
     -   Fixed:
         -   Improved memory efficiency for large Qualys import operations. Importing large Host, Host List, Appliance, and Asset Group reports now uses less memory, enabling faster processing of larger datasets.

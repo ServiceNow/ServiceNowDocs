@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-plat-sec-rn-data-discovery.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform Security version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Data Discovery on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 9.1.1 - December 2026**
+    -   This patch release makes configuration, policy management and localization more usable. It doesn’t add any new features.
+    -   Granular configuration: After you select tables in the selector, the list of child tables now refreshes right away.
+    -   Policy management: The policy multi-select dropdown now stays open while you select several entries, and results filter as you type.
+    -   Localization: Some interface labels were translated when they shouldn’t have been. They now display correctly in localized instances.
 -   **Version 9.1.0 - October 2026**
 
     New: AICT admins can now enable PII redaction for existing AI Control Tower traces and spans. two changes made in Data Discovery to meet AICT requirements:1. Added the Luhn Sum check logic to our Credit Card data patterns to improve detection accuracy / reduce false positives2. Enable test functionality for3. Defined additional synthetic data for each data pattern &amp; added synthetic data for NER data patterns

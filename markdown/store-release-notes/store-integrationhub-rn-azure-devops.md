@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-azure-devops.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,15 @@ Version history for the Integration Hub Microsoft Azure DevOps Boards spoke on t
 
 ## Version history
 
+-   **Version 3.1.4 - December 2026**
+    -   Fixed:
+        -   Error messages for API failures
+            -   Error messages for authentication, authorization, and server failures are now clearer and point to the correct resolution steps.
+            -   Responses that previously displayed raw or empty error content now show a readable message.
+        -   Delete Link between Work Items
+            -   Unlinking work items now reports a clear message when the items are not linked, instead of failing with an internal error.
+            -   Unlinking now targets only the intended work item link.
+        -   Look up Projects Stream: Organizations with more projects than one page now receive the complete project list.
 -   **Version 3.1.3 - September 2026**
 
     Fixed: Action: Update Work Item

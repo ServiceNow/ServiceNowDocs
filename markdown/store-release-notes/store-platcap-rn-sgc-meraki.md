@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-sgc-meraki.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Configuration Management Database \(CMDB\) version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,9 @@ Version history for the ServiceNow® Service Graph Connector for Meraki applicat
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 4.3.0 - December 2026**
+    -   Discovery now continues when a Meraki device reports no uplink data. Previously, one such device could cause the entire group of 10 devices to be rejected.
+    -   Added the security configuration that the MID Server message firewall requires, so the connector continues to work when the firewall is enabled.
 -   **Version 4.2.0 - November 2026**
     -   What's Changed \(Meraki-related\)
     -   Meraki SGC: firmware\_version populated for IP cameras and industrial sensors. Previously, these devices had no firmware\_version value.

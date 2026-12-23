@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-security-exposure-mgmt-ws.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Security Operations Shared apps version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,23 @@ Version history for the ServiceNow® Security Exposure Management Workspace appl
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 30.10.0 - December 2026 \(USEM\)**
+    -   Changed:
+        -   Manually refreshing a dashboard on the home page now requires write access to that dashboard. Users without that access see a message that they don't have permission to refresh the dashboard.
+        -   Saving the Cloud exposure dashboard configuration now requires the sn\_vul\_cmn.write role.
+        -   For users who aren't remediation administrators, the Remediation overview widgets are now always limited to findings that are assigned to them or to their groups.
+        -   The deprecated Has impacted services field is no longer offered as a Group by field for dashboard widgets.
+        -   Columns in the Cloud exposure view grids can now be grouped, except tag columns.
+    -   Fixed:
+        -   The Findings with exploits and Findings by Vulnerability Classification widgets on the home page now open the findings list with the correct filter. During the upgrade, the default widget grouping templates are reapplied, and a one-time job rebuilds the data for these widgets, and for the Findings by cloud resource widget, on existing dashboards.
+        -   Findings lists that are opened from dashboard widgets or from Preview rules now show the list title with the record count, and the total number of records in the footer.
+        -   On the Findings tab of the Remediation overview, selecting a chart segment now filters the findings list for remediation administrators.
+        -   The Assets tab of the Remediation overview no longer shows errors caused by a condition on a field that the impacted configuration items list doesn't have.
+        -   Create remediation task is now available on the Findings tab of the Remediation overview, and its confirmation message always links to the created task or to the job status.
+        -   In the Cloud exposure view, the Unassigned, Overdue, In review, and Approaching target drill-downs now show only cloud asset findings and misconfigurations, so they match the widget counts.
+        -   Accessibility: findings lists such as All Active Findings now have a title, so screen readers no longer announce an unnamed table. The Remediation overview list heading is now a level-2 heading. The link in the dashboard refresh notification has a descriptive name. The Cloud exposure view data grids, its asset count cards \(Compute, Network, Storage, and Other assets\), and its Cloud resources with active findings carousel now have accessible names. At 200% zoom, the home page header controls and the Cloud exposure view summary tiles wrap instead of overlapping.
+        -   More workspace text can now be translated, including widget empty states, the dashboard description, Remediation overview chart titles, list titles and tab names, finding type pills, the dashboard editor steps, and the dashboard refresh notification.
+        -   Corrected "Fx Intelligence" to "Fix Intelligence" and the wording of the delete dashboard confirmation. If you have custom translations of these texts, update them for the new text.
 -   **Version 30.9.1 - November 2026 \(USEM\)**
 
     Fixed: The SEM Workspace Show Count now updates correctly after applying additional list filters. Previously, the count did not reflect filtered results.

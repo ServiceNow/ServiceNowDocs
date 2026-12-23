@@ -20,14 +20,14 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 Version history for the ServiceNow® Action Status Automation application on the ServiceNow Store.
 -   **[Activity Timer Reporting release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-csm-activity-timer-reporting.md)**  
 Version history for the ServiceNow® Activity Timer Reporting application on the ServiceNow Store.
+-   **[AI Specialists for Customer Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-csm-ai-specialists-csm.md)**  
+Version history for the ServiceNow® AI Specialists for Customer Service Management application on the ServiceNow Store.
 -   **[Advanced Work Assignment for CSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-csm-advanced-work-assignment-csm.md)**  
 Version history for the ServiceNow® Advanced Work Assignment for CSM application on the ServiceNow Store.
 -   **[Agency Support Model release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-csm-agency-support-model.md)**  
 Version history for the Agency Support Model application on the ServiceNow Store.
 -   **[Agent Forecast release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-itsm-agent-forecast.md)**  
 Version history for the Agent Forecast application on the ServiceNow Store.
--   **[AI Agents for CSM - Major Issue Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-csm-ai-agents-csm-mim.md)**  
-Version history for the ServiceNow® AI Agents for CSM - Major Issue Management application on the ServiceNow Store.
 -   **[AI Search integration for customer and consumer service portals release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-csm-ai-search-customer-service-portals.md)**  
 Version history for the AI Search integration for customer and consumer service portals on the ServiceNow Store.
 -   **[Assignment Workbench release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-csm-assignment-workbench.md)**  

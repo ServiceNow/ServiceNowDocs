@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-sow-synthetic-monitoring.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - ITOM AIOps version history release notes, ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,10 @@ Version history for the SOW Synthetic Monitoring application on the ServiceNow S
 
 ## Version history
 
+-   **Version 1.9.8 - December 2026**
+    -   Fixed:
+        -   This patch release delivers security, compliance, and platform fixes for Synthetic Monitoring: vulnerable libraries, data model and read-only field requirements, API access controls, MID Server security and ECC Queue authorization, API Insight data handling, and synthetic monitor status display.
+        -   These updates strengthen security, compliance, and platform alignment without introducing new monitoring capabilities.
 -   **Version 1.9.4 - October 2026**
     -   Changed:
         -   Synthetic Monitoring is updated to address platform and compliance requirements that include alignment with data model and read-only field requirements, API access controls for Stats API and GraphQL Aggregate API calls, and removal of unsupported data model exceptions.

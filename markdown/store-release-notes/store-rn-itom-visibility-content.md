@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-visibility-content.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 42
+last_updated: "2026-12-17"
+reading_time_minutes: 45
 breadcrumb: [ServiceNow Store - ITOM Visibility version history release notes, ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,10 +18,35 @@ Version history for the ITOM Visibility Content application on the ServiceNow St
 
 ## Version history
 
--   **Version 6.35.0 - September 2026**
+-   **Version 6.36.0 - December 2026**
+    -   New: Discover Oracle Databases running on Linux or UNIX based OS using one Oracle Wallet on the MID Server host, instead of a Oracle wallet on each database host. The MID Server must run on Windows. You can still use a wallet on each database host instead, but not both methods at once.
+    -   Changed: The HP-UX classifier now sets the Operating System field to HP-UX instead of HP/UX when the glide.discovery.hpux.use\_uname\_os\_name property is set to true. \(PRB2085066\)
+    -   Fixed:
+        -   The glide.discovery.skip.enhanced\_ipflipflap.classes property ignores child classes of the listed classes in IP flip-flap detection. \(PRB2094717\)
+        -   The "Jboss" pattern fails with a ClassCastException when the standalone directory is accessible to the discovery user. \(PRB2076877\)
+        -   The "Jboss" pattern resolves the wrong base directory for JBoss EAP 7+ instances that use a named configuration file, run in domain mode, or run on Windows, and for EAP 5 and 6 instances started without a configuration file, so the install directory, version, and application data aren't discovered. \(PRB2085761\)
+        -   The "Delivery Controller" pattern doesn't send the name and type attributes, causing IRE to reject the payload with MISSING\_MATCHING\_ATTRIBUTES, and no Delivery Controler \[cmdb\_ci\_appl\_delivery\_controler\] record is created. \(PRB2093307\)
+        -   The "MSSql DB On Windows" pattern populates the TCP port\(s\) field in the MSFT SQL Instance \[cmdb\_ci\_db\_mssql\_instance\] table with the localhost-only dedicated admin connection port 1434 instead of the SQL Server listener port. \(PRB2054560\)
+        -   The "F5 Load Balancer", "F5 Load Balancer SSH", "F5REST", and "F5 REST OAuth 2.0 authentication" patterns set the Operational status field to Non-Operational for F5 BIG-IP \[cmdb\_ci\_lb\_bigip\] devices in Standby state. \(PRB2094294\)
+        -   Security fixes. \(PRB2114251\)
+        -   The "HP-UX - Hardware Serial Number" and "HP-UX - Hardware Model" patterns write the SSH channel error message to the Serial number and Model ID fields when the server has limited SSH channels. \(PRB2082541\)
+        -   The "MSSql DB On Windows" pattern sets the TCP port\(s\) field to 0 when the SQL Server dynamic port value is 0, which skips the port fallback steps and causes identification to fail. \(PRB2074293\)
+        -   The "AIX - OS Release" pattern overwrites the OS Version field with the value 1 when the oslevel command times out. \(PRB2067177\)
+        -   The "Oracle DB On Unix" pattern returns incorrect data or fails with ORA-12514 on hosts that use a tnsnames-only listener address, a non-standard TNS\_ADMIN location, or unregistered service names. \(PRB2128678\)
+        -   The "Oracle DB On Unix" pattern returns incorrect connection details on consolidated Exadata and multi-database hosts: it truncates SIDs that have no RAC instance digit, captures ephemeral ports as the listener port, and reads connection details from the wrong database. \(PRB2084933\)
+        -   The "Apache on UNIX based OS" pattern doesn't populate extended attributes in the Key Value \[cmdb\_key\_value\] table when httpd.conf contains a comment line with no text after the \# character. \(PRB2071110\)
+        -   The "IIS Virtual Directory" pattern adds website entries with an empty ID when merging the WMI log directory into the website list, causing IRE errors for IIS Website \[cmdb\_ci\_endpoint\_iis\] records. \(PRB2086079\)
+        -   The "My SQL server On Windows and Linux" pattern runs four version detection commands that fail with a "not recognized as an internal or external command" error on Windows hosts where the MySQL path contains spaces. \(PRB2074294\)
+        -   The "Azure Subscriptions Discovery For Management Group" pattern generates payloads over the size limit in environments with a large number of service accounts, causing Refresh Member Accounts to fail with a payload length error. \(PRB2083346\)
+        -   The View log button on the Discovery Pattern Logs page opens a blank page instead of the discovery log. \(PRB2080591\)
+        -   The "Google Cloud Platform \(GCP\) - Validate Service Account" pattern populates the Name field in the Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] table with the service account name instead of the folder name for GCP folders. \(PRB2071425\)
+        -   Discovery of Cisco Catalyst C9606R switches captures the motherboard serial number instead of the device serial number and doesn't classify the device as a stack switch. \(PRB1709829\)
+        -   The "Network Router" pattern classifies some switches that return unreliable SNMP data as routers. Setting the mid.discovery.router\_switch\_guard.enabled MID Server property to true keeps these devices classified as switches. \(PRB2076943\)
+-   **Version 6.35.1 - November 2026**
     -   New: Discover Oracle Databases on Windows using Oracle Wallet instead of storing applicative credentials in the ServiceNow instance.
     -   Changed: F5 BIG-IP GTM discovery now supports pool and pool member discovery.
     -   Fixed:
+        -   The serial number of a Linux Server CI changes on every Discovery run, which creates duplicate CIs when other sources match on serial number. \(PRB2141298, PRB2128486\)
         -   Cloud Discovery spends a disproportionate share of its runtime on a single inefficient database query, slowing discovery jobs. \(PRB2003240\)
         -   The "Netscaler Load Balancer NS.CONF" and "Netscaler Load Balancer SSH" patterns always set the load balancer operational status to Operational, regardless of the actual device state. \(PRB2078124\)
         -   The MSSQL pre/post script doesn't update the operational status correctly for Microsoft SQL Server instance CIs. \(PRB1661639\)

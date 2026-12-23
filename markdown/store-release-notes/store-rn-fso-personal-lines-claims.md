@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-personal-lines-claims.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,10 @@ Version history for the Personal Lines Claims application on the ServiceNow Stor
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 5.2.1 - December 2026**
+
+    Fixed: Cancelling a Personal Auto Claim now opens a dialog that asks for Work notes, so Work notes are no longer mandatory on the case form after a failed or dismissed cancellation.
 
 -   **Version 5.2.0 - October 2026**
 

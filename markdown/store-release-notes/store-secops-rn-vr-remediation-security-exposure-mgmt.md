@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-remediation-security-exposure-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,14 @@ Version history for the ServiceNow® Remediation for Security Exposure Managemen
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 31.1.0 - December 2026**
+    -   Changed:
+        -   In the Security Exposure Management Workspace administration menu, the Remediation task entry is now named Remediation task rules, which matches the rule card name.
+        -   When a finding is first created, remediation task rule processing no longer runs an unlink query for each rule that doesn't match, which reduces database work during ingestion.
+    -   Fixed:
+        -   When remediation task rules use the match-first mode, a vulnerable item that is evaluated again, for example after its configuration item or vulnerability changes or after it's reopened from Closed or Deferred, now stays linked only to the remediation task of its first matching rule. Previously, it could also be linked to a remediation task from a lower-priority rule.
+        -   If you reapply remediation task rules while another reapply operation is running, the message now says that remediation task rules are already being reapplied, links to the running operation, and asks you to wait before you try again.
+        -   Corrected the error message that appears when a remediation task rule has an invalid Assign remediation tasks by value.
 -   **Version 31.0.13 - October 2026**
 
     Fixed: An issue where re-evaluating remediation task rules didn't unlink findings from its existing remediation task, when the finding no longer matched the rule's conditions.

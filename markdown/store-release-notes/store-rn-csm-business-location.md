@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-business-location.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Business Location application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 5.8.2 - December 2026**
+    -   Fixed:
+        -   Business organization admins can now view accounts and consumers, and add users as members or managers of service organizations without errors.
+        -   Location agents now have working case summarization, correct case insights access, and proper write access to protected consumer fields.
+        -   Customer access criteria apply correctly, users without case access can see the sales view for Accounts and Consumers, and sales managers see only relevant business locations when placing Customer Orders for channel partners.
 -   **Version 5.8.1 - October 2026**
     -   New:
         -   Contract, entitlement, and product inventory information now appears directly alongside business organization records, enabling you to access related information without navigating to other records.

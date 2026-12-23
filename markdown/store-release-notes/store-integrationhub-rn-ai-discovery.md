@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ai-discovery.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the ServiceNow® AI Discovery application on the ServiceNow 
 
 ## Version history
 
+-   **Version 2.12.4 - December 2026**
+    -   New and improved
+        -   Private Stack Pro support: AI Discovery now supports Private Stack Pro.
+        -   Connector rate limiting: Configurable calls-per-minute and a sliding-window strategy, so discovery calls are throttled more predictably.
+    -   Fixes: Rate-limiter rows are no longer deleted during an active discovery, so throttling stays accurate on long runs.
 -   **Version 2.11.2 - November 2026**
     1.  Trace Collector can now discover Tools from incoming traces
     2.  Bugs fixed in this release:

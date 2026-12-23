@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-dv-core.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 17
+last_updated: "2026-12-17"
+reading_time_minutes: 19
 breadcrumb: [Data Visualization components release notes, ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,44 @@ Version history for the Data visualization core application on the ServiceNow St
 
 ## Version history
 
+-   **Version 30.1.4 - December 2026**
+    -   Fixed:
+        -   Data source with empty data doesn't show legend on time series chart.
+        -   When clicking on a label on Spline, the value does not align with records.
+        -   Tooltips in time series data visualizations are see-through.
+        -   Enable "showAiFilterAssist" for list visualization to display "apply advanced filter" options for end users.
+        -   Chart colors are being changed after updating the plugins.
+        -   Client side export of Bar charts to JPEG/PNG are failing.
+        -   Users are not able to see results from Pivot Tables migrated to the new Platform Analytics Data Visualization in a new window. Error message: "about:blank\#blocked".
+        -   Chart renders extra day in the beginning when date range + Allow time selection is used as filter and filtered with last 30 days or any daily filter.
+        -   Timeline/text overlaps on Time Series visualizations when text spacing is applied.
+        -   Platform Analytics PNG/JPG Export produces corrupted images in Chrome when browser zoom is below 100%.
+        -   Score notes \(comments\) are truncated in Data Visualization popup.
+        -   YTD filters are not following the date format set in the instance.
+        -   VoiceOver announces incorrect values for some data points with 365D RUNNING AVG aggregation.
+        -   Platform Analytics exports download without file extensions on affected dashboards.
+        -   Dot markers are not displayed in legend and tooltip icons for line/spline/step charts with patterns enabled.
+        -   Apply to hierarchy on filter is not working for list visualizations.
+-   **Version 29.1.10 - December 2026**
+    -   Fixed:
+        -   In the More Options widget menu, non-interactive 'Export as' label is being included in the item count.
+        -   Enable "showAiFilterAssist" for list visualization is showing "apply advanced filter" options for end users.
+        -   Apply to hierarchy on filter is not working for list visualizations.
+        -   Data visualization: Color picker is empty when selecting 'Single color' option.
+        -   Users are not able to see results from Pivot Tables migrated to the new Platform Analytics Data Visualization in a new window. Error message: "about:blank\#blocked".
+        -   Platform Analytics exports download without file extensions on affected dashboards.
+-   **Version 28.5.11 - December 2026**
+    -   Fixed:
+        -   Tooltips in time series data visualizations are see-through.
+        -   Chart colors are being changed after updating the plugins \(Platform analytics, Data visualization\).
+        -   Data source with empty data doesn't show legend on time series chart.
+        -   Chart has "normalized" chart variation option.
+        -   YTD filters are not following the date format set in the instance.
+        -   Symbols for tooltips are not correct when "Replace colors with patterns in charts and graphs" option is enabled.
+        -   Score note \(comments\) are truncated in Data Visualization popup.
+        -   Legend patterns for Forecast and Forecast Range are incorrectly represented when "Replace colors with patterns in charts and graphs" is enabled.
+        -   Chart renders extra day in the beginning when date range + Allow time selection is used as filter and filtered with last 30 days or any daily filter.
+        -   Data table format for visualization is no longer showing days/hours/minutes.
 -   **Version 30.1.3 - November 2026**
     -   Fixed:
         -   Show indicator scorecard score date instead of "latest score" label

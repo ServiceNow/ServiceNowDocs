@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-meet-spoke.html
 release: store
 topic_type: reference
-last_updated: "2025-11-06"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,9 +18,16 @@ Version history for the Google Meet Spoke application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 1.2.2 - December 2026**
+    -   Changed: AI Agents description, role, and proficiency
+    -   Fixed:
+        -   AI Agents marked active=false by default, users can mark them active before consumption
+        -   Actions: Look up Conferences Stream, Look up Participant Sessions Stream
+        -   Agents: Update Meeting Space, Create Meeting Space, Look up Conferences Stream, Look up Participants Stream, Look up Participant Sessions Stream
+        -   Error handling
 -   **Version 1.2.1 - November 2025**
 
-    New - AI Agents.
+    New: AI Agents.
 
 -   **Version 1.1.0 - September 2025**
 

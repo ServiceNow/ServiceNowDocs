@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-crowdstrike-falcon-insight.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,13 @@ Version history for the CrowdStrike Falcon Insight Integration for Security Oper
 
 ## Version history
 
+-   **Version 1.5.8 - December 2026**
+    -   Fixed:
+        -   Enforced mandatory filter conditions for automatic execution: empty or match-all automatic filters are rejected, and legacy profiles with no effective conditions fail closed until repaired.
+        -   Ensured only active capability implementations are selected.
+        -   Fixed capability profile selection to respect the configured order.
+        -   Added validation for the default page size system property, falling back to 100 when the configured value is invalid.
+        -   Allow/block capability approval requests now reference the current CrowdStrike request-entry table so that approvers can open new requests without hitting the stale-table security-constraint error. On upgrade, a one-time Fix Script also repairs existing approval references when the corresponding request entry exists.
 -   **Version 1.5.7 - October 2026**
 
     Fixed: The "Create Indicators" action in the CrowdStrike Create IOCs subflow that failed with the provided data does not match expected format when the instance's date\_format system property was set to a non-UTC format \(e.g. DD-MM-YYYY\). Date values are now normalized to the API-expected format regardless of the instance's date\_format setting.

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-plat-sec-rn-now-assist-vault.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform Security version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,20 @@ Version history for the ServiceNow Otto for Vault application on the ServiceNow 
 
 ## Version history
 
+-   **Version 3.1.4 - December 2026**
+    -   Changed:
+        -   Now Assist AI assets for Vault Console and Data Privacy are now turned off by default. Admins must turn them on before users can access them. \(PRB2140985, PRB2140986\)
+        -   In the Protect application sensitive data workflow, you now select a business unit from a list in the ServiceNow Otto panel. Previously, the workflow started from a predefined set of tables for each business unit. \(PRB2142381, PRB2095105\)
+    -   Fixed:
+        -   In the Field encryption and auto generate access policies agentic workflow, a tool call that timed out after 1 minute left the workflow waiting indefinitely. The workflow no longer stops responding when a timeout occurs. \(PRB2111236\)
+        -   The Field Encryption with Vault Module agentic workflow didn't run. It now runs as expected. \(PRB2101756\)
+        -   The Access Observer workflow couldn't generate configurations when the number of active configurations reached the limit set by the com.glide.data\_observer\_allowed\_number\_access\_observer\_configuration property. Configurations are now generated correctly. \(PRB2120132\)
+        -   In the Access Observer workflow, creating a configuration for the sys\_audit table showed a "table not existing" message. It now explains that the table isn't available for configuration. \(PRB2110277\)
+        -   In the Access Observer workflow, entering a table name that doesn't exist showed existing configurations. You're now asked to enter a valid table name. \(PRB2110275\)
+        -   In the Access Observer workflow, the calendar picker treated the selected end date as a past time. End dates are now accepted correctly. \(PRB2110274\)
+        -   In the Generate Custom Data Pattern workflow, links opened in different interfaces, some in Service Portal and others in the classic UI. All links now open in the same interface. \(PRB2111294\)
+        -   Data privacy prompts outside the scope of the Protect application sensitive data skill were sometimes routed to that skill. These prompts are now routed correctly. \(PRB2120103\)
+        -   Security fixes
 -   **Version 3.1.2 - October 2026**
     -   New
         -   Conversational anonymization policy creation. Create a new anonymization policy through the agent — set the policy details and data class, assign an anonymization technique per column, and, for user-specific policies, choose the user reference column. The validated policy is saved and ready for scheduling

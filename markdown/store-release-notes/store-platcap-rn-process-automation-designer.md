@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-process-automation-designer.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 15
+last_updated: "2026-12-17"
+reading_time_minutes: 16
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,16 @@ Version history for the Process Automation Designer application on the ServiceNo
 
 ## Version history
 
+-   **Version 30.2.14 - December 2026 \(Brazil\)**
+    -   Fixed:
+        -   Playbook Summarization is now off by default; admins can turn it on from AI Admin Hub.
+        -   Playbook Activity Assist is now off by default; admins can turn it on if needed.
+        -   Saving a playbook no longer fails with the "Variable 'activities' has an invalid value" error.
+-   **Version 29.7.14 - December 2026 \(Australia\)**
+    -   Fixed:
+        -   Playbook Summarization is now off by default; admins can turn it on from AI Admin Hub.
+        -   Playbook Activity Assist is now off by default; admins can turn it on if needed.
+        -   Saving a playbook no longer fails with the "Variable 'activities' has an invalid value" error.
 -   **Version 30.2.11 - November 2026 \(Brazil\)**
     -   Fixed:
         -   Defect fixes to Decision activities in Playbooks now deliver clearer branch labels, consistent golden-path highlighting, and smoother condition editing, so designers can build and review branching logic with confidence.

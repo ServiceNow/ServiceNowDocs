@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-advanced-risk.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 19
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the GRC: Advanced Risk on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 23.4.1 - December 2026 \(Brazil\)**
+    -   Fixed:
+        -   An unrelated Risk Assessment Project no longer closes when another project moves to Monitor.
+        -   After multi-entity support was introduced in Risk Assessment Projects, moving a project to Monitor closed an unrelated earlier project and its risk assessments. This issue is now fixed. A project no longer closes just because another project completes, because an earlier project might include risks that a later project doesn't reassess. Instead:
+            -   When a new risk assessment moves to Monitor, the earlier assessment in Monitor for the same entity and risk moves to Closed.
+            -   A project moves to Closed only when all of its risk assessments are closed.
 -   **Version 23.1.2 - October 2026 \(Brazil\)**
 
     \[New\]: This release adds a GRC Advisor configuration for the Risk and Risk Event tables, which enables correctness and suggestion capabilities on records in these tables. The configuration is available with the Innovation Lab release of theData Quality Optimization for Governance, Risk, and Compliance application and applies only when that application is installed.

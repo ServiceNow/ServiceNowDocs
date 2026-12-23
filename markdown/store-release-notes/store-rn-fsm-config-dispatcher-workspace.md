@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fsm-config-dispatcher-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 39
+last_updated: "2026-12-17"
+reading_time_minutes: 45
 breadcrumb: [ServiceNow Store - Field Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,84 @@ Version history for the FSM Configurable Dispatcher Workspace application on the
 
 ## Version history
 
+-   **Version 31.2.0 - December 2026**
+    -   Fixes
+        -   Resource Search and Filtering
+            -   Searching for resources now returns consistent results, and the search text is cleared when a resource filter is applied.
+            -   The Agents filter now lists ad hoc territory members when searching.
+            -   Issues with the advanced resource filter have been resolved, and its labels are now translated and localized.
+            -   After date navigation, resources are returned in the correct order when a resource is both a permanent and an ad hoc member of the same territory.
+            -   Pinned resources now work as expected when dates are not ignored.
+        -   Calendar and Drag and Drop
+            -   A task assigned by drag and drop now appears on the calendar immediately, without needing to refresh, even when the territory has no ad hoc resources.
+            -   Drag and drop no longer sets 1969/1970 dates on a task when an overlapping task has no end time or the drop time is missing or invalid.
+            -   Crew tasks can now be assigned by drag and drop when the task assignment modal is enabled.
+            -   Work shifts now appear on an added resource's own territory row when viewport scroll is enabled.
+            -   Standalone work-off-shift events no longer appear duplicated when scrolling with auto refresh on, and a time-off event now appears on the calendar the first time it is created.
+            -   Hiding off-shift time now works as expected.
+            -   The travel home bar now updates when a task is assigned.
+            -   Hovering over a work order task on a crew member's row now shows its details instead of an empty popover.
+            -   With "Allow assignment override" turned off, dropping a shared agent or crew on another territory's lane is now blocked.
+        -   Time Zones
+            -   The calendar now opens on the correct day when a deeplink is used and the dispatcher's date differs from the UTC date.
+            -   Tasks that start late at night in the task location's time zone are displayed correctly when resource time indicators are enabled.
+            -   Enabling resource time indicators no longer keeps the stacked time zones selected while it was disabled.
+            -   The task side panel now updates to the selected task instead of continuing to show the previous one.
+        -   Assignment, Crews and Bundles
+            -   Confirming an assignment from the calendar now moves a Scheduled work order task to Assigned.
+            -   The "Go to Assignment Window" action now shows the correct message.
+            -   The Unbundle action is now available only when the task is a bundle.
+            -   The Crew Related tab no longer gets stuck loading sibling and bundled tasks.
+            -   Bulk open now opens tasks from extended tables in the correct record.
+            -   Closing a task as incomplete with a follow-on task from proxy actions now works as expected.
+        -   Events
+            -   The User field no longer shows "No results found" when creating a new event for resources visible on the calendar.
+            -   Custom event types can again be used to create events.
+            -   The Show as and Type choices in event management now return to English after switching the language back.
+        -   Map
+            -   View on Map now zooms to the task location when no territory is selected and Hybrid Mode is enabled.
+            -   Auto refresh no longer fails for tasks on tables that extend the work management task table.
+        -   CSP Info and Operational Notes
+            -   The qualifiers section in assignment group information no longer loads indefinitely.
+            -   The Territory field is now available when editing a work order task from the information panel, so dispatchers can correct location errors.
+            -   Operational notes no longer appear on the edit task screen, and the Operational Notes list now appears in the Dispatching group for non-admin dispatchers.
+        -   Localization and Display
+            -   Layout discrepancies in the Dispatcher and Manager workforce views have been fixed when right-to-left languages are enabled.
+            -   The SLA timer on the task card footer no longer drifts after switching tabs.
+        -   Configuration and Extensibility
+            -   The correct Dynamic Scheduling configuration is now used when scheduling from Dispatcher Workspace.
+            -   Customizations that extend the Dispatcher Workspace client strategies no longer break the page.
+        -   Security
+            -   Strengthens default access controls on operational notes pages and on query handling so users can see only the records and pages they are authorized to access.
+-   **Version 30.4.0 - December 2026**
+    -   Fixes:
+        -   Drag and Drop
+            -   Dropping a task onto an overlapping task with no end time, or with a missing or invalid start time, no longer sets 1969/1970 dates on the task.
+            -   A task assigned by drag and drop now appears on the calendar immediately, even when the territory has no ad hoc resources, instead of only after Refresh.
+        -   Calendar Display, Auto Refresh and Events
+            -   Work shift markings now appear on an added resource's own territory row when viewport scrolling is enabled.
+            -   Auto refresh no longer fails for work order tasks that live on child tables of the task table.
+            -   Personal events that are not work force optimization \(WFO\) events no longer render twice after auto refresh.
+            -   Standalone WFO breaks no longer duplicate on the calendar when scrolling with auto refresh on.
+            -   WFO time-off events now appear on the calendar the first time they are created.
+        -   Date, Time and Settings
+            -   Opening the calendar from a deeplink for a single task now shows the correct day when the dispatcher's timezone date differs from the UTC date.
+            -   Enabling timezone-agnostic mode no longer leaves stacked timezones selected.
+        -   Resource and Agent Management
+            -   Pinned resources now work correctly when dates are not ignored.
+            -   The Agents filter in the Resource Filter now lists ad hoc territory members when searching.
+            -   Advanced resource filter issues are resolved, and applying a resource filter with Empty State off no longer causes a server-side error.
+        -   Event and Task Management
+            -   Custom FSM event types can now create events in Dispatcher Workspace.
+            -   The User field when creating a new event now lists available resources instead of "No results found".
+            -   The Territory field is available again when editing a work order task from the info panel, so location errors can be corrected by the dispatcher.
+        -   Operational Notes and Security
+            -   The Operational Notes list now appears in the Dispatching group of the CRM Workspace list view for non-admin dispatchers.
+            -   Operational notes and information page screens are now limited to the dispatcher audience.
+            -   Dispatcher Workspace now validates query input more strictly, strengthening default access controls.
+        -   General
+            -   Sorting resources by skills in the Dispatcher Workspace calendar is faster, because calendar event context menus are now built once per event.
+            -   The SLA timer component on task card footers has been updated to stay accurate.
 -   **Version 31.1.2 - November 2026**
     -   New Features and Enhancements
         -   Operational Notes

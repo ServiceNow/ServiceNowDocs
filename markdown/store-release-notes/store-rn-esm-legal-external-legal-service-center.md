@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-legal-external-legal-service-center.html
 release: store
 topic_type: reference
-last_updated: "2025-12-11"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Legal Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the External Legal Service Center application on the Service
 
 ## Version history
 
+-   **Version 1.2.3 - December 2026**
+    -   Fixed:
+        -   Attachments can now be deleted from a draft request without an error.
+        -   A notification is sent when someone tries to register with an email address that's already registered.
 -   **Version 1.2.0 - December 2025**
 
     Changed: Security enhancements.

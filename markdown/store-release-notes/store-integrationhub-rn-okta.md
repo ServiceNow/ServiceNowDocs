@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-okta.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Integration Hub Okta Spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 4.9.0 - December 2026**
+    -   Fixed:
+        -   AI Agents marked active=False by default, users can mark them active for consumption
+        -   Actions: Create User, Look up Additional Fields for User, Look up Applications Metadata, Look up Applications Stream, Look up Group ID by Name, Look up Groups by Application ID Stream, Look up Groups Metadata, Look up Groups Stream, Look up Okta Logs Stream, Look up Users by Application ID Stream, Look up User Groups Stream, Look up Users Stream
 -   **Version 4.8.3 - September 2026**
     -   Fixed:
         -   Enhanced sample webhook security

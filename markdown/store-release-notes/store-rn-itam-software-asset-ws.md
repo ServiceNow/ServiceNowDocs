@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itam-software-asset-ws.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - IT Asset Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -15,6 +15,21 @@ breadcrumb: [ServiceNow Store - IT Asset Management version history release note
 Version history for the ServiceNow® Software Asset Workspace application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 12.1.1 - December 2026**
+    -   The Software Asset Workspace now includes reliability improvements, usability updates, and security enhancements.
+        -   The software estate scheduled job on the Software Asset Analytics – Discovered Inventory page is now more reliable.
+        -   Tab names on the SAM Operations AI Specialist pages have been updated.
+        -   Hints on the SAM Operations AI Specialist reports have been updated.
+        -   Fields from related tables can now be added to list layouts in the License operations module.
+        -   Translation support for Workspace component text in localized instances has been improved.
+        -   Each series in the "License usage over time" widget on the Engineering license overview now has its own color.
+        -   Links in the AI activity log now support opening in a new tab and copying.
+        -   Security of the filter queries used in the Workspace has been improved.
+        -   Role-based access control for AI activity data in the Activity center has been enhanced.
+-   **Version 10.1.2 - December 2026 \(Zurich\)**
+
+    In this version, the Software Asset Workspace includes enhancements and defect fixes covering improved security of the filter queries used in the Workspace and enhanced access control checks for related query processing.
 
 -   **Version 12.1.0 - November 2026 \(Brazil\)**
 

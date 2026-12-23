@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-itbm-rn-enterprise-architecture-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 14
+last_updated: "2026-12-17"
+reading_time_minutes: 15
 breadcrumb: [ServiceNow Store - Enterprise Architecture version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,10 @@ Version history for the Enterprise Architecture Workspace on the ServiceNow Stor
 
 ## Version history
 
+-   **Version 10.1.6 - December 2026**
+    -   Fixed:
+        -   The Lifecycle Timelines tab on a business application record no longer shows an empty grid with a single Gantt bar. The grid now lists the business application and its related application services, and the Gantt chart shows a bar for each of them.
+        -   The Ask Otto button on the Enterprise Architecture Workspace homepage no longer appears when the Enterprise Architecture Explorer Query Agent is inactive. The button now appears only when the agent is active.
 -   **Version 10.1.5 - November 2026**
     -   Fixed:
         -   Issue where the lifecycle timeline in the Technology Reference Model \(TRM\) displayed gray placeholder bars on hierarchy rows that only group records, such as hardware model headings. Timeline bars appear only for hardware model and software product records.

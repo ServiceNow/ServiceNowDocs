@@ -19,9 +19,10 @@ Version history for the ServiceNow AI Platform capabilities CMDB and CSDM Data F
 ## Version history
 
 -   **Version 4.5.0 - September 2026**
-
-    Updated: Performance enhancements to the scheduled jobs which populate the health metrics on CMDB and CSDM Data Foundations dashboards. The previous large jobs have been separated into an individual job for each metric, enhancing stability and performance.
-
+    -   Updated:
+        -   Performance enhancements to the scheduled jobs which populate the health metrics on CMDB and CSDM Data Foundations dashboards. The previous large jobs have been separated into an individual job for each metric, enhancing stability and performance.
+        -   Each PA indicator has its own dedicated Performance Analytics collection job.
+        -   Query conditions that were defined inline on indicators have moved to Performance Analytics indicator sources. Seven new Indicator sources were created, and 18 existing indicator sources were modified to include the moved conditions. Indicators now reference their dedicated Indicator source, and descriptions on those sources are derived from their conditions.
 -   **Version 4.3.0 - June 2026**
 
     Fixed: Minor security enhancements

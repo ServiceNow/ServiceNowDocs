@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-workplace-calendar-synchronization.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 20
+last_updated: "2026-12-17"
+reading_time_minutes: 22
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,25 @@ Version history for the Workplace Service Delivery Workplace Calendar Synchroniz
 
 ## Version history
 
+-   **Version 3.6.2 - December 2026**
+    -   New:
+        -   Rich notifications for Exchange Online. Workplace now receives room calendar changes with the event details, so reservations confirm sooner without separate lookups. Existing providers keep current behavior until an admin turns the setting on.
+        -   When an admin change settings for a provider that has active Reservable Sync Configs, the system warns that it will deactivate them. After saving, the admin must reactivate them manually.
+    -   Changed:
+        -   The job that renews override subscriptions \(subscriptions that use an override connection alias\) now runs every 3 hours instead of once a day. One failed renewal no longer lets a subscription expire. A schedule that a customer changed is kept.
+        -   Deactivating a subscription now deletes it at once, on Exchange and in Workplace.
+        -   Room subscriptions that Workplace creates or activates in Exchange Online no longer request attachments or calendar ID lookups. This is not a customer setting.
+    -   Fixed:
+        -   A yearly recurring reservation created through the REST API received weekly dates and failed to sync to Outlook.
+        -   A long recurring reservation in an Outlook-synced room, created from the portal, received duplicate records and false conflicts on some dates.
+        -   A recurring series was cancelled when an Exchange room declined conflicting occurrences. The series now shows Conflicted.
+        -   A recurring series that Outlook declined stayed in Awaiting confirmation while its occurrences showed Conflicted. The series now changes to Conflicted.
+        -   A reservation stayed Conflicted after the user changed its location, although the new room accepted it. It now changes to Confirmed after the new location syncs.
+        -   In a multi-room recurring series, when automatic conflict resolution moved a room right after booking, the new room was not booked in Outlook and the other room appeared twice. Both rooms now in-sync.
+        -   Editing one date of a multi-room recurring series did not update Outlook.
+        -   After automatic conflict resolution moved an occurrence to another room, it could show Confirmed before that room's calendar received the meeting. The state is now re-evaluated against the new location.
+        -   Occurrences of a recurring series synced with Outlook were not linked to their Exchange series, and the source of the last update was not saved.
+        -   Security fixes.
 -   **Version 3.5.0 - October 2026**
     -   New:
         -   Administrators can use a new system property to choose whether outbound calendar updates to Microsoft Exchange \(create, update, and delete\) run immediately or in the background. Key steps now run immediately rather than waiting in a background queue, while background processing runs at a higher priority. The default is immediate.

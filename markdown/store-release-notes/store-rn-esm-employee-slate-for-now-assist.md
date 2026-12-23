@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-employee-slate-for-now-assist.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,16 @@ Version history for the ServiceNow® Employee Slate for Otto application on the 
 
 ## Version history
 
+-   **Version 1.7.2 - December 2026**
+    -   New:
+        -   Favorites support in EmployeeWorks. Users can now favorite knowledge base articles, catalog items, topic pages, and apps throughout EmployeeWorks, including references in assistant answers. A dedicated Favorites page is available with search and filtering by type. Mobile access is supported. Existing Employee Center favorites are automatically available in EmployeeWorks, and links to previously favorited items continue to work. Admins can configure which content types are favoritable. Access rules are enforced on every view, and actions such as adding, opening, and removing favorites are tracked.
+        -   Delegate availability in preferences tab. EmployeeWorks users can now view delegate availability directly within the preferences tab when using the Now Assist experience. The system displays delegate information in the My Delegates section, allowing users to easily identify available delegates from the preferences page.
+        -   Rewrite rules for catalog, knowledge, and topics. Card click actions now use rewrite rules for catalog, knowledge, and topic items, improving navigation and consistency across Now Assist.
+    -   Updated: Employee Slate \(built for Now Assist\) to Now Assist Virtual Agent Web App.
+-   **Version 1.6.4 - November 2026**
+    -   The fixes include:
+        -   Mobile UI improvements
+        -   Non-admin users are unable to view the case status created by them via chat
 -   **Version 1.6.2 - November 2026**
 
     Updated to support the latest version of the dependent apps.

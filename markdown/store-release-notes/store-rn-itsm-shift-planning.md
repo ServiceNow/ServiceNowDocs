@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-shift-planning.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - IT Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,42 @@ Version history for the Shift Planning application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 7.8.0 - December 2026**
+    -   New:
+        -   Team Calendar shows required staff from Workforce Forecasting. When Workforce Forecasting is enabled, the Team Calendar shows how many staff members are required for each period based on the forecast. Managers can compare these numbers with the agents they have scheduled. Users need the Workforce Forecasting user role to view these numbers.
+        -   Warning before editing a shift used in published schedules. If you update a shift that is used in current or past published schedule plans, Shift Planning displays the number of affected plans and asks you to confirm the changes.
+        -   End date adjusts automatically in the event window. When you create or edit an event in the Team Calendar or Agent Calendar and move the start date past the end date, the end date automatically adjusts to match the start date.
+        -   Break times start from the shift's times. A new break on a shift now starts with times taken from that shift, so you don't have to enter them from scratch.
+    -   Changed:
+        -   Better security for schedules and approvals. Managers can only see and act on schedules, time-off requests, shift swaps and approvals for the groups they manage. Only the approving manager can change a request's approval status.
+        -   Better checks when moving agents. The Move agents window now rejects dates outside the target schedule and end dates earlier than start dates, and shows a clear message. A one-day move is still allowed. The "Return agents" option only appears when the original schedule still has days left after the move.
+        -   Clearer errors when editing a shift. Problems now appear in two summary banners instead of a message on every field.
+        -   Time-off events now say "Requested" instead of "Draft" in the Team Calendar, which better describes a request waiting for approval.
+    -   Fixed:
+        -   Shift Planning admins can create move requests for any group, including groups they don't manage.
+        -   An active shift that is assigned to a schedule can no longer be made inactive. Before, inactive shifts could still show up in the Team Calendar.
+        -   Shift plans can no longer be saved or published without choosing the days they repeat on.
+        -   You can add breaks to a shift plan again.
+        -   Creating a work shift with the same start and end time now shows an error.
+        -   Editing or deleting a break no longer changes a Meeting or Training event in the same shift by mistake.
+        -   The Shifts page no longer shows two "no shifts" messages when a filter is applied.
+        -   Holiday conflict alerts:
+            -   Meeting, Training and Time Off events now show them.
+            -   The "No holiday conflicts detected" message no longer appears before you select any agents.
+            -   No holiday check runs when no holidays are set up for the year.
+        -   In the Team Calendar, using Today, Previous or Next and then picking a schedule now opens the schedule's dates as expected.
+        -   Schedules with a weekly pattern that has no days selected no longer cause errors. Those entries are skipped.
+        -   Layout fixes at high browser zoom \(up to 400%\):
+            -   The Schedules panel is no longer blank.
+            -   The Schedule plans side panel lays out correctly.
+            -   Calendar event pop-ups display correctly.
+        -   The Move agents form is usable.
+        -   In the Edit shift window, the Duration field lines up and the break Delete option is no longer hidden.
+        -   The Schedule plans page now fits the screen height properly.
+        -   Translation fixes for languages other than English:
+            -   Footer buttons in the Shift plan side panel no longer overlap.
+            -   The shift swap date labels, the "Auto-sync" toggle and calendar labels used by screen readers are now translated.
+        -   Screen readers now read the Cancel button in the Move agents window correctly, along with other labels in that window.
 -   **Version 7.7.0 - October 2026**
     -   New: Added move agents feature from one schedule to other schedule in shift planning as part of the Manager workspace.
     -   Fixed: Made minor defect fixes for this release.

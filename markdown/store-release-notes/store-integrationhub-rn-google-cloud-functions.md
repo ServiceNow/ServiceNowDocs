@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-functions.html
 release: store
 topic_type: reference
-last_updated: "2025-06-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Integration Hub Google Cloud Functions spoke on the Serv
 
 ## Version history
 
+-   **Version 1.0.4 - December 2026**
+    -   Fixed:
+        -   Update the dependency version of Google Cloud Storage Spoke to 1.1.1
+        -   Update the dependency version of Google Identity And Access Spoke to 1.1.1
 -   **Version 1.0.3 - June 2025**
 
     Fixed: Actions: Create Function for Event, Create Function for HTTP, Update Function.

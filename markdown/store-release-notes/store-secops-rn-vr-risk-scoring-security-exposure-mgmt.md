@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-risk-scoring-security-exposure-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,13 @@ Version history for the ServiceNow® Risk Scoring for Security Exposure Manageme
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 30.1.10 - December 2026**
+    -   Fixed:
+        -   An issue where risk scores could be calculated before classification rules ran, when both target the same table. Classification now completes first, so risk scores use the correct classification values.
+        -   An issue where a classification rule using a script to set the classification and classification type left both fields empty. The scripted values are now retained.
+        -   For improved security, access controls are now enforced when the conditions of calculator rules are reapplied.
+        -   Improved the risk score calculation performance by reducing repeated lookups of calculator configuration.
+        -   An issue where the Reapply Risk Calculators job always reported 0 items processed.
 -   **Version 30.1.9 - September 2026**
     -   Fixed:
         -   An issue where risk score calculations could fail for findings evaluated against a basic filter condition.

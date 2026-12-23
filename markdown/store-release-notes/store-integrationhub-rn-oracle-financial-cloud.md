@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-oracle-financial-cloud.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Integration Hub Oracle Financial Cloud spoke on the Serv
 
 ## Version history
 
+-   **Version 1.7.4 - December 2026**
+    -   Fixed:
+        -   Currency Rates post processing loops when an item lacks a field
+        -   OracleCloudFinancialUtils script-includes end index logic
+        -   Error message for Records Per Page of 0 logic for Look up AP Invoice Lines action
+        -   Moved hardcoded Oracle base API URL from each action step to connection attribute, reference back as the endpoint variable defined by the customer
 -   **Version 1.7.1 - September 2026**
 
     Added: Look up Chart of Accounts

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-workplace-central.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 12
+last_updated: "2026-12-17"
+reading_time_minutes: 14
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,25 @@ Version history for the WSD Workplace Central application on the ServiceNow Stor
 
 ## Version history
 
+-   **Version 1.16.37 - December 2026**
+    -   Fixed:
+        -   The information icon on a user card in the Space Planning floor map opened an empty pop-up.
+        -   Unable to select the only neighborhood on a floor on the floor plan.
+        -   Unassigning a user in the floor map left the primary workplace location on the workplace profile
+        -   Adding a second user to a selected space failed when users were added one at a time.
+        -   Adding a user to a space failed after the department or cost center was unallocated from it.
+        -   The neighborhood list for adding users to a space still included neighborhoods unallocated from that space.
+        -   Edit space details opened the space record without an option to change the form view
+        -   A move case created by moving a user between spaces on the floor map switched repeatedly between Work in progress and Awaiting approval
+        -   Reference fields on reservation records did not show the lookup and preview icons
+        -   Related lists on Workplace Central records did not allow inline editing.
+        -   Users with only the map printer role did not see the Print Map button in Space Planning.
+        -   Opening a workplace task from the related list of a case did not show the location and checklist icons in the right panel.
+        -   The Select Neighborhoods window showed checkboxes but accepted one neighborhood.
+        -   Floors in the floor list appeared in random order.
+        -   Creating a preventive maintenance plan failed after a user selected a building when the language was French and the date format used an abbreviated month.
+        -   Corrected translation issues in labels and messages.
+        -   Accessibility enhancements.
 -   **Version 1.16.30 - October 2026**
     -   Fixed:
         -   Translation strings throughout Workplace Central now display correctly across all supported languages.

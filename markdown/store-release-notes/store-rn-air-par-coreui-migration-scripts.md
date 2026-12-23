@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-air-par-coreui-migration-scripts.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 9
+last_updated: "2026-12-17"
+reading_time_minutes: 10
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,25 @@ Version history for the PAR CoreUI Migration Scripts application on the ServiceN
 
 ## Version history
 
+-   **Version 5.1.1 - December 2026**
+    -   Fixed:
+        -   Stale sys\_report.title used in migrated widget headerTitle.
+        -   Indicator Scorecard header displays incorrect "Indicator + Breakdown" label after Core UI to Platform Analytics migration.
+        -   Issues with "Group by" in data vizualization post migration.
+        -   Line/column/bar report with a renamed series and a dataset migrates as 3 series instead of 2.
+        -   Migrated Word Cloud widget renders blank in the migrated dashboard because the compatibility-mode iframe URL carries sysparm\_height=-40px.
+        -   Chart title migrated as report name instead of chart\_title for bar, bubble, heatmap, solid gauge and box plot reports.
+        -   The URL to the "CoreUI Dashboards migration - Troubleshooting and Guidelines" points to the KB creation and not the published KB doc.
+        -   Cascading filters don't migrate a second-level filter if it has sys\_ui\_hp\_reference record.
+-   **Version 4.0.10 - December 2026**
+    -   Fixed:
+        -   Indicator Scorecard header displays incorrect "Indicator + Breakdown" label after Core UI to Platform Analytics migration.
+        -   Migrated Word Cloud widget renders blank in the PAR dashboard because the compatibility-mode iframe URL carries sysparm\_height=-40px.
+        -   Issues with "Group by" in data visualization post migration.
+        -   Line/column/bar report with a renamed series and a dataset migrates as 3 series instead of 2.
+        -   Cascading filters don't migrate second-level filters if they have a sys\_ui\_hp\_reference record.
+        -   The URL to the "CoreUI Dashboards migration - Troubleshooting and Guidelines" points to the KB creation and not the published KB doc.
+        -   Chart title migrated as report name instead of chart\_title for bar, bubble, heatmap, solid gauge and box plot reports.
 -   **Version 5.1.0 - October 2026**
 
     Fixed: Stale sys\_report.title used in migrated widget headerTitle

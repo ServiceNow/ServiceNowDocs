@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-admin-security-exposure-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,19 @@ Version history for the ServiceNow® Administration for Security Exposure Manage
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 30.9.0 - December 2026**
+    -   New: Assignment Group changes now trigger automatic recalculation of Remediation Target Date. When a Finding is assigned to an Assignment Group for the first time or reassigned to a different group, the system automatically resets the Remediation Target Date based on the current Risk Rating. This recalculation is configurable and disabled by default, and all activity is recorded in the audit log.
+    -   Fixed:
+        -   New findings covered by a remediation target rule that uses the "Recalculate from risk change date and always set to earliest target date" method now get a remediation target date. They no longer show a false "Target Missed" status.
+        -   The remediation target date is now set correctly when a vulnerable item's risk rating changes and a matching remediation target rule with recalculation enabled applies. The date is no longer left empty with an "Approaching Target" status, and items already in that state are corrected after upgrade.
+        -   Deleting a remediation target rule in the UI no longer leaves it active until the next reapply finishes. Updates to findings now recompute the remediation target as expected.
+        -   Closed vulnerable items no longer show an in-flight remediation status. The status stays accurate when items are closed.
+        -   Remediation target dates are no longer one hour off when the target period crosses a daylight saving time change.
+        -   When assignment rules are reapplied, findings whose rule no longer matches now keep their assignment group and have the assignment rule cleared. They no longer end up with their previous team and a blank rule.
+        -   Reapplying assignment rules now splits the work into batches of the configured size. Vulnerable item number ranges are compared correctly, so jobs no longer process far more records than expected and no longer run for hours.
+        -   Rollup risk score jobs no longer fail on very large data volumes.
+        -   Task rollup rules now show their "Applies to" values after the USEM migration, so rollup scores are displayed as expected.
+        -   Strengthened access controls so that statistics and aggregate queries on administration data respect each user's report-view permissions.
 -   **Version 30.6.9 - November 2026**
     -   Fixed:
         -   Improved data ingestion performance by eliminating repeated metadata lookups during finding processing, significantly reducing database load for large imports.

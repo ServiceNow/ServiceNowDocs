@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-slm-purchase-order-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Supplier Lifecycle Operations version history release notes, ServiceNow Store - Source-to-Pay Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -15,6 +15,10 @@ breadcrumb: [ServiceNow Store - Supplier Lifecycle Operations version history re
 Version history for the ServiceNow® Purchase Order Management application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 3.1.2 - December 2026**
+
+    New: Multiple confirmations and supersession for purchase order lines: Purchase Order Management accepts multiple purchase order confirmations and confirmation lines for the same purchase order \(PO\) or PO line, and records each one with an accurate timestamp and sequence. Supersession ensures that only the most recent confirmation lines for a PO line are used to calculate its confirmation status.
 
 -   **Version 3.0.4 - September 2026**
 

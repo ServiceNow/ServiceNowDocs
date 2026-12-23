@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-agent-forecast.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,13 @@ Version history for the Agent Forecast application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 5.11.0 - December 2026**
+    -   Changed: The date picker and filters on the Forecasting page now look and behave like the ones in Workforce Optimization \(WFO\) Forecasting, so moving between the two is consistent.
+    -   Fixed:
+        -   In the volume forecast chart, the last time slot in the 30-minute and 60-minute views could show a lower volume than expected or zero. It now shows the correct value.
+        -   The Forecasting page now appears in your language. The labels such as 'Volume forecast', 'Data collection definition',  'Scheduled staff' in the staffing chart, and 'Required staff' legend, previously appeared in English only.
+        -   At high browser zoom levels \(200% and above\), the Forecasting filters and the Reset filters button now wrap onto the next line instead of being cut off. Screen readers now read out the model name on each forecast model card on the Forecasts tab.
+    -   Removed: The Forecasting icon no longer appears in the Manager Workspace toolbar.
 -   **Version 5.10.2 - October 2026**
 
     Fixed: Made minor defect fixes for this release.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-oracle-ebs.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,14 @@ Version history for the Integration Hub Oracle EBS Spoke on the ServiceNow Store
 
 ## Version history
 
+-   **Version 1.15.2 - December 2026**
+    -   Fixed:
+        -   Payload keys to match the declared input fields for Submit Goods Receipt - RCP with Org ID and Void Supplier Bank Account with a bank account number actions
+        -   GL Journals parser returns null Ledger ID and Period Name on journal headers and drops line Creation Date
+        -   Create Customer Account action by returning Party ID, Party Number and Profile ID from the correct response fields
+        -   Pagination logic for Look up Payment Status with Records action
+        -   Single-record getters send P\_QUERY/P\_LIMIT/P\_OFFSET with the InputParameters wrapper for Get Vendor action
+        -   Added protection policy \(read-only\) to OOB actions by default
 -   **Version 1.15.0 - October 2026**
     -   Added 3 actions:
         -   Look up Purchase Requisition

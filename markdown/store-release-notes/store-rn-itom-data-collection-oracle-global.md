@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-data-collection-oracle-global.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 10
 breadcrumb: [ServiceNow Store - ITOM Visibility version history release notes, ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,20 @@ Version history for the Data Collection for Oracle Global Licensing and Advisory
 
 ## Version history
 
+-   **Version 1.16.0 - December 2026**
+    -   New: Discover Oracle Databases running on Linux or UNIX based OS using one Oracle Wallet on the MID Server host, instead of a wallet on each database host. The MID Server must run on Windows. You can still use a wallet on each database host instead, but not both methods at once.
+    -   Fixed:
+        -   Generating a Database, Java, or Middleware GLAS report changes the Updated value and the update count on the source CPUQ, info, and opmn records in the Tracked Configuration file \[cmdb\_ci\_config\_file\_tracked\] table. \(PRB2118529\)
+        -   The "Oracle GLAS - Collect Middleware Data for Weblogic" pattern uses sudo to delete the /tmp/Collection.txt files that the discovery user already owns, requiring broader sudo permissions than necessary. \(PRB2112459\)
+        -   The "Oracle GLAS - Collect Middleware Data for Weblogic" pattern uses the same temporary Collection file in /tmp for every WebLogic process on a host, so the processes delete each other's files and the collected data is incomplete. \(PRB2072752\)
+        -   The Oracle GLAS hardware data collection doesn't run on hosts whose sudo policies block privileged commands from files in the world-writable /tmp directory. \(PRB2127327\)
+        -   Oracle GLAS V2 data collected on RAC hosts doesn't appear in the Oracle GLAS Database Audit Data \[sn\_itom\_oracleglas\_glas\_data\_for\_database\] table because the "Update Oracle Instance Reference" business rule can't match the Oracle instance CI and deletes the row. This fix requires the DB Unique Name \[db\_unique\_name\] field to be populated in the Oracle Instance \[cmdb\_ci\_db\_ora\_instance\] table. \(PRB2146048\)
+        -   The "Oracle GLAS Data Collection" pattern reports CDB root data under the name of each pluggable database \(PDB\) whose applicative credential login fails on multi-tenant Exadata hosts. \(PRB2084922\)
+        -   Oracle GLAS records OpenJDK installations as "Java" in the Software Installation \[cmdb\_sam\_sw\_install\] table, so they can't be told apart from the proprietary Oracle JDK. \(PRB2063770\)
+        -   GLAS Database, Java, and Middleware reports omit a host's CPUQ file from the zip without logging a warning when the host has no CPUQ record. \(PRB2118621\)
+        -   The "Java Installation Discovery" pattern deletes Software Installation \[cmdb\_sam\_sw\_install\] records that aren't Java, such as MSSQL instances, on the same host. \(PRB2083139\)
+        -   The "Oracle GLAS - Collect Middleware Data for Tuxedo" pattern doesn't open in Pattern Designer and displays NDL syntax errors. \(PRB2151113\)
+        -   The "Oracle GLAS Data Collection" and "Oracle GLAS Data Collection V2" patterns fail or return incorrect data when the network configuration location \(TNS\_ADMIN\) is non-standard, the listener is reachable only through the tnsnames host, output can't be written to /tmp, or a sysdba connection doesn't switch to the target container. \(PRB2128677\)
 -   **Version 1.13.0 - September 2026**
     -   New: Discover Oracle Databases on Windows using Oracle Wallet instead of storing applicative credentials in the ServiceNow instance.
     -   Fixed:

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-now-assist-health-safety.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - HR Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,14 @@ Version history for the ServiceNow Otto for Health and Safety application on the
 
 ## Version history
 
+-   **Version 1.7.0 - December 2026**
+    -   Changed:
+        -   Dependency switch
+            -   ServiceNow Otto for Health and Safety now depends on Health and Safety Core instead of the Health and Safety Incident Management application. For example, customers without Incident Management can now use the Action Planner on meetings and actions.
+            -   The incident summarization and pattern skills, along with their related prompts, access controls, AI Search data source, and demo patterns, now install only with Health and Safety Incident Management.
+        -   Skills are default-OFF
+            -   AI skills are now off by default: Health and Safety AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) are now OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. This applies to the Health and Safety skills for incident summarization, action planner, pattern summarization, pattern recommendations, and list pattern summarization.
+            -   How to turn them on: To turn on generative AI skills, use AI Admin Hub &gt; AI Skills &gt; Activate Skill. To turn on AI agents, agentic workflows, or AI specialists, use AI Agent Studio.
 -   **Version 1.6.2 - October 2026**
 
     New: Mixed AI-Native SKU entitlement support for Health and Safety AI features. Accounts holding both a legacy Pro Plus SKU and an AI-Native Health and Safety SKU can access all Health and Safety AI skills, including incident summarization and pattern recommendations. The entitlement check recognizes AI-Native subscriptions and grants access accordingly.

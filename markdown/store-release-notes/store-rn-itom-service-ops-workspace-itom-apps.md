@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-service-ops-workspace-itom-apps.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 23
+last_updated: "2026-12-17"
+reading_time_minutes: 25
 breadcrumb: [ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,25 @@ Version history for the Service Operations Workspace ITOM Apps on the ServiceNow
 
 ## Version history
 
+-   **Version 27.2.84 - December 2026**
+    -   New:
+        -   AIOps AI Specialist
+            -   AI Specialist onboarding now allows the use of Observability tools for extending investigation and retrieving data, like impact and RC, from 3rd-party sources.
+            -   AI Specialist onboarding now tells admins and managers up front when required AI skills are turned off. It lists the missing skills and explains how to ask a system administrator to activate them. Actions stay disabled until the skills are activated.
+    -   Changed:
+        -   AIOps Experience: All AI skills and agents are now turned off by default for new customers.
+        -   Alert Automation: Proactive grouping recommendations are no longer generated automatically when the plugin is installed.
+    -   Fixed:
+        -   AIOps Experience
+            -   Fixed the "Closed by AI" alert count \(last 24 hours\) on the AI Specialist card
+            -   The log viewer chart no longer gets cut off or keeps growing when the filter panel is opened.
+            -   Users without ServiceNow Otto \(Now Assist\) installed no longer see a sub-domains error message when working in sub-domains and Service Operations Workspace.
+            -   Alert insights in the Preview panel and Alert Overview now display consistently for Event Management users and team operators..
+        -   Service Operations Workspace Express List
+            -   Alerts already in a sorted Express List now move to the correct position when a sorted value, such as severity, changes.
+            -   Admin can change "Initial event generation time" to shows as a date and time when added to a Express List View, instead of a calculated duration.
+        -   Service Operations Workspace Log Analytics: Several translation gaps were mitigated \(for example, "Manage my searches", "Last refreshed a few seconds ago" and the date picker\).
+        -   Integration Launchpad: The push connector credential guide and "Last error" message now display correctly.
 -   **Version 27.2.68 - November 2026**
     -   New:
         -   Restore filter to default option added in Express List. Users can reset modified filters to their default state without refreshing the browser or switching views.

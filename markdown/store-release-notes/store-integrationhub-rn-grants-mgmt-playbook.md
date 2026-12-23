@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-grants-mgmt-playbook.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Public Sector Industry version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,17 @@ Version history for the Grants Management application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 2.0.1 - December 2026**
+    -   New:
+        -   Grant Award Record Workspace View enables comprehensive award lifecycle management. Grants Program Managers can now create, update, and track award records in the Workspace, including metadata, milestones, goals, team, budget, disbursements, agreements, and change requests. The system supports both automatic and manual award creation, real-time progress tracking, and structured visibility into award components.
+        -   Configurable Disbursement Planning for awards. Agencies can now define disbursement plans per award, select disbursement types and frequencies, allocate funds, and link disbursement tasks to milestones or deliverables. The module enforces allocation validation and supports safe regeneration of schedules.
+        -   Performance Milestone Configuration with reviewer assignment and resubmission logic. Agencies can configure milestones with categories, assign reviewers, manage deliverables, and enable resubmission workflows. Milestones are bulk-configured at the program level and instantiated per award.
+        -   Portal Award Record view for applicants. Awardees can now view all relevant award information in the portal, including award details, budget, team contacts, requests, goals, agreements, activity updates, milestones, deliverables, and disbursements.
+        -   Reclaim funds when applicant declines or does not respond to award letter. The system now reclaims funds for proposals declined or not responded to, updating proposal state and funding allocation accordingly.
+    -   Fixed:
+        -   GSM Business Profile fields for proposals and awards now ship only when the Grants Management plugin is enabled.
+        -   Program Budget form component and fix script have resolved existing issues with program budgets.
+        -   Grant program Playbook view no longer switches back to the Details view when clicking through stages.
 -   **Version 1.42.1 - September 2026**
 
     Bug fixes.

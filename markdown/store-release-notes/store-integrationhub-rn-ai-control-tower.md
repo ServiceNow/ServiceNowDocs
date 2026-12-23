@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ai-control-tower.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 9
+last_updated: "2026-12-17"
+reading_time_minutes: 11
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,56 @@ Version history for the AI Control Tower application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 7.2.0 - December 2026**
+    -   Inventory and Discovery
+        -   New
+            -   AI Discovery: Private Stack Pro support and configurable connector rate limiting.
+            -   Connectors: Salesforce sub agents, n8n and Moveworks domain separation, Microsoft Copilot Studio, LangGraph, GCP Gemini Enterprise agents, Anthropic, GitHub Copilot, Amazon self-hosted AWS.
+        -   Fixed
+            -   AI Discovery rate limiter; Snowflake, OpenAI, Microsoft, Databricks and GCP connector fixes.
+    -   Govern
+        -   New
+            -   AI Policy Framework: AI Passport revoke and reinstate, NeMo Relay policies, Policy Configuration Admin role, Private Stack Pro, threat response without deactivation.
+            -   AI Passport 1.0.1: initial release.
+            -   Control Tower app: agent passports, redesigned inventory and asset record, AI-generated descriptions.
+            -   AI risk and compliance: persona-based task routing, editable decision table, restartable onboarding playbook.
+        -   Changed
+            -   Kill switch updates Containment status; Explicit block policy type renamed Gate; policies managed through the AI policy framework.
+        -   Fixed
+            -   Azure AI Foundry and AWS AgentCore block and unblock; duplicate risk tasks and Smart Assessments.
+    -   SecureNew
+        -   AI Security and Privacy: identity-level containment with AI Passport, AI executive persona, Wiz integration.
+        -   AWH: token exchange API returns allowed tools.
+        -   Changed
+            -   Action required: Control Tower admin role now covers platform administration; add former AI steward administrators to the Control Tower Admin group.
+            -   Data Privacy settings moved to Settings &gt; Data privacy; Security Analyzer agent renamed; Flow Designer action Pull Traceloop Guardrail Spans deprecated.
+            -   AWH: client-based access control policy names must be unique across MCP servers.
+        -   Fixed
+            -   AWH security fixes; AI steward-only actions hidden from other roles.
+    -   Monitor
+        -   New
+            -   Evaluations: PII masking for external agentic traces \(Vault license\), role-based Monitor access, richer trace discovery, NeMo Relay.
+        -   Changed
+            -   Lower Assist cost for evaluations; monitor pages restricted to the AI observability admin role.
+        -   Fixed
+            -   Accessibility defects; domain-separated metric configuration.
+    -   Measure
+        -   New
+            -   Value: role-based access, step-based cost wizard, reconciliation job, user anonymization, usage APIs, in-widget guidance.
+        -   Changed
+            -   AI Insight Engine: product renamed to Super Intelligence Control Tower; clearer message when an AI agent is off.
+        -   Fixed
+            -   Creator metrics, ExtendedMetrics and Creator Dashboard memory issues.
+        -   Removed
+            -   Action required: legacy health, engagement and productivity plugins, v1 template tables, old cost wizard endpoints and old usage tables and jobs are removed.
+    -   Foundations
+        -   New
+            -   Otto for Control Tower: AI skills and agents install inactive until activated.
+            -   Control Tower app: executive Home, Activity Center viewer role, persona groups, AI Lifecycle guided setup.
+        -   Changed
+            -   Otto: three agents install inactive by default.
+        -   Fixed
+            -   App accessibility and performance fixes; AWH AI Gateway and MCP Tools Scan fixes.
 -   **Version 7.1.9 - November 2026**
     -   Inventory and Discovery
         -   New:

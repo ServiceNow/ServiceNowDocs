@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-health-safety-incident-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 5
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Health and Safety version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,28 @@ Version history for the Health and Safety Incident Management application on the
 
 ## Version history
 
+-   **Version 13.3.6 - December 2026**
+    -   Fixed
+        -   Injury picker \(Health and Safety Workspace and Employee Center\)
+            -   Removing an injury with the trash icon now stays removed and is no longer saved when you submit.
+            -   You can now add the same employee more than once, or multiple members of the public with the same name, without anyone being left out.
+            -   The injured-people table now displays correctly, with no repeated columns and no removed people still listed.
+            -   When the picker is disabled or read-only, it now tells you why.
+        -   Incident forms and playbook \(Health and Safety Workspace and Employee Center\)
+            -   The Location dropdown now shows clearly distinct options, and Area and location display correctly on the form in Employee Center.
+            -   The "New" button no longer appears on the Injury and illness list of a closed incident.
+            -   The Injured body parts column now shows the body part names.
+        -   Playbook
+            -   Fixed an issue that interrupted playbook processing.
+            -   You can now create actions on cases, inspections, and findings without being blocked.
+        -   Security and ACLs
+            -   Cleaned up conflicting access rules.
+            -   Incident managers can now add injuries to open incidents, and can no longer add them to closed ones.
+        -   Dashboard and metrics
+            -   The "Actions by state" widget and dashboards no longer show restricted access to users who should have access.
+            -   Tab counts now match the records you can see in each list.
+            -   TRIR and TRIFR now calculate correctly and match the OSHA rate.
+            -   Incident and observation counts in Now Mobile now reflect what you have access to.
 -   **Version 13.3.5 - November 2026**
     -   Fixed:
         -   Resolved the issue where the Establishment Year field was missing after selecting New.

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-now-assist-hrsd.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 5
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - HR Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,15 @@ Version history for the ServiceNow Otto for HRSD on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 13.7.1 - December 2026**
+    -   New: HR knowledge articles and their attachments can be normalized and indexed by intent, so answers and case resolution can draw on them more accurately.
+    -   Changed: HR Now Assist skills, AI agents, and agentic workflows now ship turned off by default. Admins activate them in Now Assist Admin or AI Agent Studio. Workflows in use today will stop running until they are activated.
+    -   Fixed:
+        -   Sensitivity detection now recognizes disclosures of self-harm, depression, and divorce, offering a live HR agent or a confidential case, and no longer flags generic HR questions as sensitive.
+        -   In UI16, AI-generated resolution notes can be saved on cases for all HR COEs, sentiment fields display on ER cases, and the resolution notes popup shows the Otto icon.
+        -   HR Case Summarization now works on Google Gemini, and its skill settings display correctly in Now Assist Admin, as do several other HR skills.
+        -   Access controls are tightened, so HR agents can no longer reach records outside their authorized scope.
+        -   Citations to SLA records show the SLA's title, HR case creation from an interaction in Agent Workspace works correctly, and upgrades no longer skip a skill configuration record.
 -   **Version 13.6.4 - October 2026**
     -   New: Employee Relations Case History summarizes past employee relations cases for an involved party.
     -   Changed: This version has been enabled for mixed SKU environments.

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-cmdb-rn-integration-commons.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 7
+last_updated: "2026-11-19"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Configuration Management Database \(CMDB\) version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,10 @@ Version history for the ServiceNow AI Platform capabilities Integration Commons 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 2.26.1 - November 2026**
+
+    Connectors can now supply their own logic for removing stale records through the new RecordRemovalBatchDeletionextension point. Existing connectors, including SG-Tanium, continue to behave as they did earlier.
 
 -   **Version 2.26.0 - September 2026**
     -   New:

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-impact-impact-common.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 13
+last_updated: "2026-12-17"
+reading_time_minutes: 19
 breadcrumb: [ServiceNow Store - Impact version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,72 @@ Version history for the Impact Common application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 13.0.2 - December 2026**
+    -   What's New - Starting December 17
+        -   Onboarding - Impact Setup HubSetup Hub now helps admins configure Impact, not just connect it. Choose Basic setup to get going fast, or Advanced setup to fine-tune. New steps help you:
+            1.  Assign an Impact Admin, give more of your team access and set up granular roles
+            2.  Turn on continuous platform health scanning or customize platform health settings
+            3.  Track product usage and business KPIs and tag your KPI data
+            4.  Integrate your instance stack and monitor instance performance
+            5.  Keep Accelerators and expert guidance current with automatic updates
+        -   Platform Health - Scan Engine accuracy and controlYour findings, scores and dashboards now tell the same story.
+            1.  Dashboards you can trust: Chart counts match their drill-down lists, and resolved findings are no longer double-counted when several scans run in a day. On-demand scans no longer overwrite your health score. Dashboards show definition names instead of IDs, explain where their data comes from, and work in every date format.
+            2.  Less noise: We fixed false positives on out-of-box records and in several best practice checks. We also updated checks that referenced deprecated properties and removed duplicate definitions. Findings clear when you deactivate a definition, and each resolved finding records who resolved it and when.
+            3.  Exceptions that stick: Exception reasons link to production scan results, and exceptions map to their findings for every Scan Engine user. Team leads with approver rights can approve or reject from their dashboard.
+            4.  Simpler integrations: Store Jira credentials on Scan Engine properties using a shared service account, with support for longer API tokens. Property labels and helper text now explain what each setting does.
+            5.  More reliable scans: Delta scans respect your Scan Non-Configuration Records setting. Stuck batches no longer stall a scan, rescans report status accurately, and scan results show start time and progress.
+        -   Value
+            1.  Accurate Product Value: Quarterly values, trends and missing data display correctly, with consistent chart labels and month names.
+            2.  Smoother Objectives and Outcomes: The Edit view loads cleanly, and Save turns on only when you've made changes. View-only roles no longer see fields they can't save.
+            3.  Impact Product Console: Mark as configured on estimated data definitions now updates the count on Product home.
+        -   Accelerators
+            1.  No more forced upgrades: Accelerators now come from a dedicated Impact Accelerators app, so the catalog stays current. You can start any accelerator without upgrading the Impact Content App first. If automatic updates are off, a banner tells you when an update is available.
+            2.  Gen AI accelerators for US Public Sector: Customers who already own Now Assist can see and start Gen AI accelerators within their existing contract.
+            3.  Smoother requests: Request an Accelerator validates start dates, pre-fills owner and start date, works with any date format, and lets non-admin roles start accelerators. Maturity assessments now open and score correctly for every participant.
+        -   Capabilities Map
+            1.  Usage status for more apps: Usage status is now automated for more non-critical applications, including IT Operations Management and Strategic Portfolio Management apps.
+            2.  Map fixes: New manual capabilities appear right away, Related Accelerators counts open their details, and application data stays consistent across Impact.
+-   **Version 12.2.1 - November 2026**
+    -   Impact Store App - November Release
+    -   Get more value from ServiceNow, right inside your instance. This release covers the below:
+    -   Platform Health
+        -   Scan severity breakdown: Act, Suggest, and Review counts on scan results now populate correctly and add up to the total findings. Previously some showed 0.
+        -   Failing custom definitions: A custom definition whose script errors is now reported as a failure. Previously the scan showed it as a clean pass.
+        -   Cancelled scans: Cancelled scans now stop fully and show the correct status. Previously they kept polling in the background.
+        -   Status history performance: Status history and Messages tabs on long scans no longer freeze the browser.
+        -   Message tab formatting: Scan error and "Unfinished work found" lines now use the same format as the rest of the log.
+        -   Real-time scan findings: Findings from real-time scans now appear in the definition's Instance Scan Findings list.
+        -   Rejected exceptions: These no longer show an "Approved by" value, and the rejection message has been corrected.
+        -   Approver access: Approvers in an approval group can now open exception reasons without needing an extra role.
+        -   Exceptions after rescans: Approved exceptions are no longer reset to "No Longer Required" when the same record is scanned in a different update set or rescanned in Dev.
+        -   Create Exception button: The exception reason link on finding records has been replaced with a "Create Exception" button.
+        -   Parallel scan workers: The parallel scan worker setting now rejects invalid values and has an upper limit.
+        -   Findings by team links: These links now open the list with the correct filters applied.
+        -   Role views: Fixed accessibility and UI issues in the Executive, Platform Owner, and Developer views.
+    -   Onboarding and Setup
+        -   Fresh installations: New installs now link to the Impact Setup Hub instead of showing "Complete guided setup."
+        -   "Set up manually" toggle: The toggle now stays on after a page refresh during registration.
+        -   Time estimates: Registration time estimates are now consistent across the steps.
+        -   IO seat assignment: Added guidance on IO seat assignment in the Impact app.
+        -   Migration status to IDI: Failed and final migration statuses now reach IDI reliably. Previously they could stay "In Progress."
+        -   Percentage complete: Migration percentage complete is now calculated correctly.
+    -   Value Management
+        -   Data Collection Jobs menu: Value PA Data Collection Jobs are now hidden from users without admin or PA roles.
+        -   PA indicator source: Corrected the source for the "Number of T1 CS Agent FTEs" CSM indicator.
+        -   Performance recap sorting: The Change column in Outcomes Insights now sorts by numeric value instead of as text.
+        -   View details link: On Enhanced records, "View details" now opens the Product value page.
+        -   Cancel tooltip: Fixed the tooltip on the Objective side panel's Cancel button.
+    -   Product Adoption
+    -   -   Create Roadmap button: The on-page button now opens the in-workspace options, the same as the top button.
+-   Capability map sorting: Column sorting now works and holds after a usage status change.
+-   "Empty" product group: Capabilities no longer appear under an "Empty" group in the Product groupings view.
+    -   Accelerators
+        -   Requester email mismatch: The request flow now works when the requester's email differs between their user record and their Impact contact record. Previously it broke without warning.
+        -   Participant picker: The maturity assessment picker now excludes service accounts and users without an email address.
+        -   Attachment size limits: The maximum attachment size is now the same across request and initiative pages.
+    -   Conversations and Homepage
+        -   Closed conversations: Messages can no longer be sent on closed conversations.
+        -   Curated for you: Improved load performance through database-level pagination.
 -   **Version 12.1.4 - November 2026**
     -   Get more value from ServiceNow, right inside your instance. This release streamlines setup, sharpens your health score, and helps you turn insight into action.
     -   What's New — Starting October 8

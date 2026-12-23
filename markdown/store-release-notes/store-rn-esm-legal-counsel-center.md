@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-legal-counsel-center.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Legal Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Legal Counsel Center application on the ServiceNow Store
 
 ## Version history
 
+-   **Version 2.6.3 - December 2026**
+    -   Fixed:
+        -   The Remove button on the Related Request list now removes the related request.
+        -   In Contract Management Pro for Legal Service Delivery, the correct message on the contract request is displayed when the signature type changes from Electronic Signature to Offline Signatures.
+        -   My tasks under matter tasks now show the tasks assigned to you.
+        -   UI issues
 -   **Version 2.6.1 - October 2026**
     -   New: A Contract History tab is now available in the Legal Workspace to display the renewalhistory for the contract record.
     -   Fixed:

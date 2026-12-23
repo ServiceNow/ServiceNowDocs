@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-network-inventory-core.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Telecommunications Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,17 @@ Version history for the Network Inventory Core application on the ServiceNow Sto
 
 ## Version history
 
+-   **Version 7.1.1 - December 2026**
+    -   New: You can now create IP address blocks, subnetworks and allocated IPs, IPv4 and IPv6, through a change request. It checks for duplicates and tracks lifecycle stage and status.
+    -   New: A Rack Slot Sequence field sets the slot numbering direction for each rack.
+    -   New: TMF639 can read and update individual telephone numbers \(for Bell\). A PATCH no longer clears fields that weren't sent, such as Correlation ID.
+    -   New: A top admin role, sn\_ni\_core.dc\_ops\_admin. Orphaned ACLs removed and other ACLs hardened.
+    -   Security: Closed five gaps:
+        -   A template Name Pattern could run server-side script.
+        -   template\_id could be changed through the Table API.
+        -   The CLR and IP lookups didn't check ACLs.
+        -   ^NQ injection in Resource Inventory GET.
+        -   The Multi Chassis record producers had no role checks.
 -   **Version 7.0.5 - September 2026**
     -   Catalog/Template Manager: model relationships and templates can now be created against hardware or product models
     -   Added "Physical Connections" and network interface related lists on Rack

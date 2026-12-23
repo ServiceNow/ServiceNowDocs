@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-vpc-access.html
 release: store
 topic_type: reference
-last_updated: "2022-09-01"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Integration Hub Google Cloud VPC Access spoke on the Ser
 
 ## Version history
 
+-   **Version 1.0.2 - December 2026**
+    -   Fixed:
+        -   Updated the dependency version of Google Identity And Access Spoke to 1.1.1
+        -   Updated the dependency version of Google Cloud Virtual Network Spoke to 1.0.5
 -   **Version 1.0.1 - September 2022**
 
     Fixed: Patch version of Google Cloud VPC Access Spoke for Integration Hub. This version includes a fix to improve the installation performance of the spoke.

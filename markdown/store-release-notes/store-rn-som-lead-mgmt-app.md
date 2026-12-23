@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-som-lead-mgmt-app.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,15 @@ Version history for the Lead Management Application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 6.7.2 - December 2026 \(Australia\)**
+    -   Changed:
+        -   Lead search lookup shows more detail. Earlier in CRM Workspace Lead seach lookup only showed the Lead Number. Now it shows Number, First Name, Last Name, and Short Description. You can search, filter, and sort on these columns, so leads with similar names are easier to tell apart.
+        -   Sales Ops users can see Priority Activities. Users with the lead\_viewer role, such as Sales Ops, can now see and use Priority Activities on a lead. Before, only sales agents with lead write access could.
+        -   Warning when a lead is qualified in platform view. Changing a lead's stage to Qualified in the platform \(classic\) form now shows a warning to use the Workspace for qualification. Workspace already guided users through the conversion flow, and it hasn't changed.
+    -   Fixed:
+        -   Converting a lead into an existing opportunity dropped the lead's line items. The opportunity kept only its original line items and its amount didn't change, even though the lead showed as Qualified. The lead's line items are now added to the opportunity alongside its existing ones, and the amount updates.
+        -   Create Task on a lead mishandled the "^" character in Short description. Any text after a "^" was dropped, and could even set fields that aren't on the form, such as Priority. The short description is now saved exactly as typed.
+        -   Error messages appeared behind the Create Lead dialog instead of in it. Errors now show inside the dialog, making the cause readable to the user.
 -   **Version 6.7.0 - November 2026 \(Australia\)**
     -   New:
         -   Lead Line card now available in Lead Line record pages - Users can view the same lead line carousal card within individual lead line records, providing consistent information display across lead management screens in the Sales CRM Mobile.

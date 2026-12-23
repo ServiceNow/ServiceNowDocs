@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-contractor-service-center.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - HR Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Contractor Service Center application on the ServiceNow 
 
 ## Version history
 
+-   **Version 1.0.15 - December 2026**
+    -   Changed:
+        -   New contractors no longer receive a cleartext temporary password by email.
+        -   Removed field-level sys\_choice ACLs from Contractor Service Center.
+        -   Removed an invalid index on the inherited title column in sn\_hs\_csc\_menu.
+    -   Fixed: Fixed retrieval of the user's manager from sys\_user.
 -   **Version 1.0.14 - September 2026**
     -   Changed: Added Brazil and AP5, removed Zurich
     -   Fixed: Removed unnecessary index

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-workforce-optimization-common.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - IT Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Workforce Optimization Common on the ServiceNow Store.
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 1.12.0 - December 2026**
+
+    Fixed: Table list in Filter Configuration no longer shows blank entries. Administrators set which tables can be used in Filter Configuration using the sn\_wfo\_common.filters\_supported\_tablessystem property. If the list contains stray commas, such as a trailing comma or an empty slot between two tables, blank entries could appear among the table options. These entries are now ignored, so that only the valid table names appear.
 
 -   **Version 1.11.2 - October 2026**
 

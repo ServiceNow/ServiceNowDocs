@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-workplace-indoor-mapping.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,21 @@ Version history for the Workplace Indoor Mapping application on the ServiceNow S
 
 ## Version history
 
+-   **Version 1.18.15 - December 2026**
+    -   Fixed:
+        -   Switching from card view to map view in the Location Directory left blank space where the filter panel had been.
+        -   The neighborhood display property values "Displayed by default" and "Last user selection" had no effect on the Neighborhood toggle.
+        -   With filter persistence off, the Location Directory still showed filters saved earlier.
+        -   Searching for a term such as Building caused a server error while the page kept showing old results.
+        -   After the browser window was enlarged and the view switched from card to map, the map appeared three times.
+        -   With neighborhood display set to Disabled, a direct link to a neighborhood still opened its details.
+        -   Selecting a space in the search while a Get directions route was shown removed the route.
+        -   The neighborhood name on a space card did not open the neighborhood.
+        -   On mobile, the clear buttons in the directions fields were misplaced.
+        -   The Indoor Map sync wizard failed at every Apply &amp; Next step with an error.
+        -   Spaces indicated as hidden were still displayed on the Location Directory.
+        -   The Indoor Map sync form did not refresh after Apply &amp; Next, and the admin needed to reload the page.
+        -   Improved support for keyboard and voice-control users when using buttons on the network visualization floor map.
 -   **Version 1.18.12 - October 2026**
 
     Fixed

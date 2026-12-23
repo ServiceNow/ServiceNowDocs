@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-legal-conflict-interest.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Legal Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Legal Conflict of Interest application on the ServiceNow
 
 ## Version history
 
+-   **Version 4.11.5 - December 2026**
+    -   Fixed:
+        -   The Update option in the Create New or Update Existing COI field can now be unselected.
+        -   Conflict of Interest nowvalidates the end date as soon as it is entered, so an invalid date shows an error right away instead of only onsubmit.
+        -   Addressed performance issue with selection of Secondary Employer field.
 -   **Version 4.11.3 - September 2026**
 
     Fixed: Fields are now populated when a new COI request is submitted from an existing Conflict of interest record.

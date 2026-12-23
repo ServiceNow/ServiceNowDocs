@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-integration-framework.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Vulnerability Response Integration Framework application
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 1.6.6 - December 2026**
+
+    Fixed: Cleanup rules have been configured to automatically remove outdated records from the import queue table, ensuring more efficient data management.
 
 -   **Version 1.6.4 - September 2026**
     -   Fixed: Resolved an issue where certain access control configurations in the Vulnerability Response Integration Framework referenced invalid user roles.

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-impact-scan-engine.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 8
+last_updated: "2026-12-17"
+reading_time_minutes: 13
 breadcrumb: [ServiceNow Store - Impact version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,84 @@ Version history for the ServiceNow® Scan Engine application on the ServiceNow S
 
 ## Version history
 
+-   **Version 8.0.1 - December 2026**
+    -   New:
+        -   Added a guided health score widget to start a first scan, track progress, and view the score and top findings.
+        -   Added scan failure guidance to the widget: admins can retry; other users are told to contact their admin.
+        -   Added a popover explaining how the health score is calculated.
+        -   Added Jira service account username and API token fields to Scan Engine properties \(Atlassian tokens up to 192 characters\).
+    -   Changed:
+        -   Hint text now uses Act, Recommend, and Suggest terminology.
+        -   Clarified the Enable Definition Synchronization label and help text.
+        -   Improved the Include review findings in technical debt label.
+        -   Updated Platform Owner and Team Lead dashboard tooltips.
+        -   Added a Team Leads table link to the Open findings by team empty state for Scan Engine Admins.
+        -   Added a tooltip to Outstanding Findings on the Platform Owner dashboard explaining exclusions.
+        -   Added scan type next to the last completed scan date on the Executive, Platform Owner, Team Lead, and Developer dashboards.
+        -   Added a Definition title column to Findings by impact to instance on the Platform Owner dashboard.
+        -   Executive dashboard tooltip now notes Health Score and Outstanding Findings update after the next completed scan.
+    -   Fixed:
+        -   Scans no longer stay in Complete with errors after all Rescan Batch batches succeed.
+        -   Improved handling of unresponsive batches on large tables.
+        -   Fixed Scan Findings Limit carrying to the next definition and misapplying with multiple Applies To rows on one table.
+        -   Delta scans no longer process non-configuration records when Scan Non-Configuration Records is off.
+        -   Findings are removed when their definition is deactivated.
+        -   Fixed missing start times and progress, wrong durations, and health score updates from on-demand scans.
+        -   Fixed Total Technical Debt, exception links to production results, and related list tab names in update set scans.
+        -   Initial scans no longer flag unmodified business rules as modified.
+        -   Improved Scan Engine Variables business rule performance and cut unneeded Performance Analytics collection.
+        -   Fewer best practice false positives for out-of-box ACLs, sys\_id property defaults, missing default-true properties, dot-walked conditions, GlideRecord field writes, and out-of-box catalog items and record producers.
+        -   Fixed script errors and logic in best practice checks, including checks that produced no findings.
+        -   Updated outdated system-property recommendations and corrected more check logic.
+        -   Removed duplicate and overlapping checks; reviewed high-volume checks for accuracy.
+        -   Resolved By and Resolved On now populate on resolved findings.
+        -   Fixed duplicate resolved-history entries from UI corrections.
+        -   Records with open findings can no longer be saved after editing an out-of-box client script.
+        -   Fixed undefined finding counts on the Resolved tab.
+        -   Jira and Azure DevOps tasks now show the finding, not the definition.
+        -   Fixed exception approve and reject actions for authorized team leads.
+        -   Fixed missing finding-exception links for exceptions created by Scan Engine users.
+        -   Fixed special characters in exception reasons; policy form Finding field now shows the finding number.
+        -   Fixed duplicate resolved-finding totals on the Executive dashboard for same-day scans.
+        -   Fixed Outstanding Findings showing undefined for dd-mmm-yyyy dates.
+        -   Team Lead technical debt trend now lists all members, including those with no findings.
+        -   Findings by file type counts now match drill-downs on Platform Owner and Developer dashboards when approved exceptions are excluded.
+        -   Global Scope Restricted definitions no longer delete and recreate findings, policies, and exceptions each scan.
+        -   Total technical debt resolved on the scan result form no longer shows a greyed-out '00 00 00 00'.
+    -   Removed: Removed an unused integration record with stored credentials.
+-   **Version 7.2.1 - November 2026**
+    -   New:
+        -   Added out-of-the-box user groups for Scan Engine and Code Fix, enabling administrators to grant access without manually creating groups.
+        -   Added access controls to strengthen the security of exception management.
+    -   Changed:
+        -   Replaced the Exception reason link on finding records with a Manage Exception button.
+        -   Enabled members of the exception approval group to open exception reasons without requiring an additional Scan Engine user role.
+        -   Added input validation to Scan Engine properties. Invalid values are rejected or reset to the applicable default value.
+        -   Added validation and an upper limit to the property that controls the maximum number of parallel scan workers.
+        -   Clarified scan scheduling configuration so administrators can identify the days on which scans are scheduled to run.
+        -   Updated source record links on the Platform Health Analytics Dashboard to open within the ServiceNow application header, making Fix with Now Assist available.
+    -   Fixed:
+        -   Fixed an issue where custom definitions that failed during execution weren't identified in completed scans. Failed definitions and affected records are now reported in the scan Errors journal and Summary Scan Progress.
+        -   Fixed an issue where canceled scans could remain in the Waiting state and continue background processing.
+        -   Improved the formatting of cancellation and unfinished-work messages on the Messages tab with consistent timestamps and separators.
+        -   Fixed an issue where setting the number of scan retry attempts to 0 reset the value to 2.
+        -   Fixed an issue where opening the status history of scans with large journal entries could make the browser unresponsive.
+        -   Fixed an issue where Act, Suggest, and Review totals on scan records didn't match the corresponding findings.
+        -   Fixed an issue where findings from real-time scans were missing from the definition's Instance Scan Findings related list.
+        -   Fixed an issue where findings for missing properties were incorrectly shown as resolved after delta scans.
+        -   Fixed an issue where health scores were displayed inconsistently across the Executive and Team Lead/Platform Owner views. Health scores are now rounded to the nearest whole number.
+        -   Fixed an issue where the Health Score tile on the Analytics Dashboard displayed an undefined findings percentage when no scan had been run.
+        -   Corrected finding counts across the Platform Owner, Team Lead, and Developer views so dashboard charts and grids match the underlying records.
+        -   Corrected the count displayed in the Others row of the Findings by team grid.
+        -   Corrected the filters applied when opening records from the Findings by team related list.
+        -   Fixed an issue where rescanning the same update set on a development instance could set corresponding production exceptions to No longer required.
+        -   Fixed an issue where the approval status wasn't updated correctly when an exception reason was approved.
+        -   Fixed an issue where the Approved by field displayed a value for rejected exception reasons.
+        -   Corrected the message displayed for rejected exception reasons.
+        -   Fixed an issue where unauthorized users could access Scan Engine integration credentials through the user interface or REST APIs.
+        -   Fixed an issue that prevented failed scan batches from being retried when an invalid parallel-worker value was configured.
+        -   Fixed an issue where the Scan Engine API returned a successful response when resolved\_on\_from&amp;amp;nbsp;was later than resolved\_on\_to. The API now returns 400 Bad Request&amp;amp;nbsp;for an invalid date range.
+        -   Improved security controls for the Scan Engine API.
 -   **Version 7.1.4 - November 2026**
     -   New:
         -   Category-weighted Instance Health Score: The Instance Health Score now uses a category-weighted calculation across Security, Performance, Manageability, Upgradeability, and User Experience to provide a more representative view of overall instance health.

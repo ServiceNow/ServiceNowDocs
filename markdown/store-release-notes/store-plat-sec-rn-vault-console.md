@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-plat-sec-rn-vault-console.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform Security version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,23 @@ Version history for the Vault Console application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 3.1.2 - December 2026**
+    -   Changed: In Guided Vault, skipping the data classification step now opens a confirmation dialog before you continue.
+    -   Fixed:
+        -   Users with the admin or security\_admin role couldn't assign the sn\_vault\_console.vault\_console\_admin and sn\_vault\_console.vault\_console\_auditor roles to other users. These roles can now be assigned. \(PRB2135719\)
+        -   Home page graphs included only the first 1,000 records, so counts could be understated. The graphs now include all matching records. \(PRB2079687\)
+        -   The second graph on the Classifications page didn't load. It now loads correctly. \(PRB2111250\)
+        -   In Guided Vault, the Protect data page stopped responding after the classification step, and the table stayed empty after a refresh. The page now loads and the table is populated. \(PRB2111249\)
+        -   In Guided Vault, existing data classes didn't appear under Other Classes in the classification preview. They now appear there. \(PRB2111245\)
+        -   The classification drilldown had pagination problems and gave no visual feedback during actions. Pagination and UI feedback now work correctly. \(PRB2113633\)
+        -   The data discovery drilldown didn't show the job name, the donut chart had no tooltip, and the legend values didn't match the chart. The job name and tooltip now appear, and the legend values are consistent. \(PRB2121188\)
+        -   AI Insights graphs merged tables with the same display name into a single bar and showed blank x-axis labels when a channel name was missing. Each table now has its own bar, and x-axis labels are no longer blank. \(PRB2112833\)
+        -   The AI Insights summary appeared on instances where the skill that generates it isn't available. The summary now appears only when the skill is available. \(PRB2112801\)
+        -   On the Tools page, the Classified data graph under Classification and the Continuous authentication classification status graph under Zero Trust Access showed a "visualization has not been configured" message when no classifications existed. They now show "No data." \(PRB2139169\)
+        -   Security fixes
+    -   Removed:
+        -   Code Signing graphs have been removed from Vault Console.
+        -   The refresh button on Vault Console graphs didn't work and has been removed.
 -   **Version 3.1.1 - October 2026**
     -   New:
         -   Insights, an AI-generated summary of your data security posture, at the top of the Vault Console home page, covering data discovery, classification, and data protection, with a recommended next step for each area

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-core-businessnow-assist-core-business-suite.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Core Business version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the ServiceNow® ServiceNow Otto for Core Business Suite \(C
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 3.4.1 - December 2026**
+
+    New: App-cbs-now-assist is now fully migrated to Fluent source format: All configuration records have been converted from XML to Fluent .now.ts files, enabling easier maintenance and compatibility with the latest SDK. Licensing configuration is preserved in the new format.
 
 -   **Version 3.3.2 - August 2026**
     -   Added new AI skills module under the Platform module on Configuration console. It enables admins to activate knowledge-specific skills from simplified setup.

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-health-safety-risk-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 10
+last_updated: "2026-12-17"
+reading_time_minutes: 11
 breadcrumb: [ServiceNow Store - Health and Safety version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,24 @@ Version history for the Health and Safety Risk Management application on the Ser
 
 ## Version history
 
+-   **Version 9.5.4 - December 2026**
+    -   Fixed
+        -   Inspection schedules
+            -   Weekly inspections are now created on the correct day for users in time zones west of UTC.
+            -   Schedules set to create only the next inspection now create just one. They no longer create extras or keep going past the end date.
+            -   A schedule with no days or months no longer reports success while creating nothing.
+            -   Date validation messages now clear as soon as the date is corrected.
+        -   Inspections and audits
+            -   Survey due dates are now validated correctly across supported date formats.
+            -   The “Assigned to me” list now shows all of your open inspections.
+            -   The Open inspection survey button now appears for the right amount of time, regardless of your time zone.
+            -   The audit timeline now displays correctly in all supported date formats.
+            -   In Agent Mobile, "Assign to me" and "Take inspection questionnaire" now work on group inspections with a Smart assessment.
+        -   Security fixes
+            -   Strengthened access controls across job, exposure and affected-people, and risk assessment approvals.
+        -   Lists and dashboard
+            -   "Copy URL" on a list now copies the link to that list, not the whole page.
+            -   The Risk dashboard no longer shows tabs and widgets that you don't have access to.
 -   **Version 9.5.3 - November 2026**
     -   Changed: Converted the application to ServiceNow Fluent.
     -   Fixed:

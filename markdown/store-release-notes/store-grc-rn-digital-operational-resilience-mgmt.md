@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-digital-operational-resilience-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,13 @@ Version history for the Digital Operational Resilience Management application on
 
 ## Version history
 
+-   **Version 23.4.0 - December 2026 \(Brazil\)**
+    -   Changed: Added ultimate parent code and type of code columns to third-party and third-party engagement lists
+    -   Fixed:
+        -   Added sn\_dora\_accel.csv\_boolean\_case property to export Register of Information boolean values in lowercase \(PRB2139704\)
+        -   Resolved false duplicate contract reference number error on Submit for Review \(PRB2098908\)
+        -   Fixed blank ultimate parent type of code \(B\_05.01.0120\) after Excel upload \(PRB2147808\)
+        -   Individual \(IND\) registers now list only the reporting entity's contractual arrangements \(PRB2151004\)
 -   **Version 23.1.0 - October 2026 \(Brazil\)**
     -   Changed: Removed country code prefix from third-party identification codes to align with EBA requirements
     -   Fixed: Resolved duplicate supply chain creation when establishing DORA contracts \(PRB2078675\)

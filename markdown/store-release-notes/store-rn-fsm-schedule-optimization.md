@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fsm-schedule-optimization.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Field Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,39 @@ Version history for the ServiceNow® Schedule Optimization application on the Se
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 30.0.5 - December 2026**
+    -   Intraday optimization now starts on schedule. Previously, the system could skip a run if the previous run finished a few seconds before the configured interval ended.
+    -   The system now uses your session time zone to check when the next intraday run is due.
+    -   Intraday optimization now ignores stale intraday jobs left over from earlier runs.
+    -   Intraday optimization now skips locked tasks \(tasks already committed to an agent\), including when \[insert official crew plugin name\] is active.
+    -   The system now logs a scheduling conflict when an intraday job optimizes a task that is already being optimized. Previously, the system could read the job’s configuration incorrectly, miss the task, and log no conflict.
+    -   Optimization now accounts for work schedule entries and personal events, such as appointments or time off, that overlap the optimization period.
+    -   The optimizer now selects a crew’s starting location by a defined order of priority. Previously, it could miss the location and produce inaccurate travel estimates.
+    -   Agents who belong to a crew are no longer dropped from optimization when the crew is available for only part of their shift. The optimizer now keeps their remaining availability.
+    -   The optimizer now trims agent shifts that overlap crew shifts, so it does not count the same time twice.
+    -   The system now clears the previously assigned crew before it assigns a new crew. Previously, the old and new assignments could mix.
+    -   The system now sends task bundles to the optimizer with the combined skills of their tasks \(duplicates removed\) and their combined optimization value. Previously, bundles had no skills or value, so the optimizer could not match them to qualified agents or weigh their importance.
+    -   Multi-day tasks, including locked tasks, now keep their task dependencies, such as one task finishing before another starts. Previously, an issue prevented these tasks from receiving their dependencies.
+    -   The system now ignores skill records that have no skill defined when it collects agent and task skills.
+    -   The real-time travel time configuration now applies to the correct day in all time zones. Previously, between UTC midnight and \[local\] midnight, the system could apply the configuration to the wrong day and drop it, so the optimizer used less accurate travel times.
+    -   You can no longer add the same objective to a policy twice. Duplicate objectives could skew how the optimizer weighs its goals.
+    -   Users with the Schedule Optimization Planner role can now see the Flow field and Processing window choices on Intraday configurations. Previously, these were blank for them.
+    -   Users with the Schedule Optimization Planner role can now read Work Management tasks and view the FSM Scheduling Health dashboard widgets.
+    -   The Schedule Optimization User role now includes read access to Territory Planning records. Users with this role no longer need a separate role for it.
+    -   Task filters work with work configurations: When you select a work configuration, the task table now fills in correctly.
+    -   The informational text and the “no run time found” message on the Schedule Optimization tab of the FSM Scheduling Health dashboard now meet Web Content Accessibility Guidelines \(WCAG\) color-contrast requirements. Previously, both were hard to read against their background.
+-   **Version 29.1.12 - December 2026**
+    -   Intraday optimization now runs on schedule when the previous run finishes earlier than the configured interval.
+    -   Intraday optimization now ignores stale intraday jobs.
+    -   Intraday optimization now skips locked tasks consistently, including when the crew plugin name is active.
+    -   Optimization now accounts for personal schedule events that overlap the optimization window.
+    -   The optimizer now resolves crew location correctly.
+    -   Agents who belong to a crew are no longer dropped when the crew window covers only part of their shift.
+    -   The system now clears the previously assigned crew before it reassigns a crew.
+    -   Bundled tasks now send their combined skills \(without duplicates\) and their total optimization value to the optimizer.
+    -   The real-time travel time configuration now applies correctly between UTC midnight and local midnight.
+    -   Users with the Schedule Optimization Planner role can now see the Flow field and the Processing window reference on Intraday configurations. The role now includes the wm\_basic role.
+    -   The informational text and the “no run time found” message on the Schedule Optimization tab of the FSM Scheduling Health dashboard now meet WCAG 1.4.3 Contrast \(Minimum\) requirements.
 -   **Version 29.1.11 - November 2026**
 
     New: Embedded Break support for Australia customers. The assignment workflow has been updated to process embedded break attributes directly from solver responses, improving scheduling accuracy for tasks with breaks.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-ui-builder.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 17
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,17 @@ Version history for the UI Builder application on the ServiceNow Store.
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 30.1.25 - December 2026 \(Brazil\)**
+    -   This patch release contains fixes for the issues listed below:
+        -   Catalog Item component no longer shows "\[Object Object\]" in the header, and requests can be submitted again
+        -   Component view now refreshes correctly
+        -   Column names for extended fields nested several levels deep now show correctly in the List visualization configuration panel
+        -   Delegated developers can open UI Builder
+        -   Faster loading of the table property for the case list component in Workspace Experience admin
+-   **Version 29.6.15 - December 2026 \(Australia\)**
+
+    This patch release contains fixes for the issues listed below: Route loading pulls full page records for every screen, causing out-of-memory errors
 
 -   **Version 30.1.12 - November 2026 \(Brazil\)**
     -   This patch release contains fixes for the issues listed below

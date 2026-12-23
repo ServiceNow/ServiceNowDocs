@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fsm-advanced.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Field Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,26 @@ Version history for the ServiceNow® FSM - Advanced application on the ServiceNo
 
 ## Version history
 
+-   **Version 2.3.0 - December 2026**
+    -   New:
+        -   FSM AI assets now ship switched off \(default-off\). From this release, every out-of-the-box FSM AI agent, agentic workflow and skill is inactive when installed, including its chat discovery, and customers opt in. On a fresh install, the Parts Audit and Create work order AI agents, the Validate parts and Create a work order agentic workflows, and the asset matching skills are off. The KB generation, Work Order Task Summarization and Sidebar summarization skills continue to ship inactive.
+        -   Opt in through the standard admin path. Activate skills in AI Admin Hub &gt; AI Skills &gt; Activate Skill. Activate agents and workflows in AI Agent Studio by turning on their triggers and channels; activating an agent or workflow also switches on its chat entry in ServiceNow Otto.
+        -   Upgrades keep your current settings. Upgrading does not switch off agents, workflows or skills that are already on; the on/off state you chose is preserved. The on/off records for the FSM AI agents and workflows are no longer locked, so admins can switch them.
+        -   Create work order and Validate parts are visible and discoverable in ServiceNow Otto Virtual Agent for FSM \(mobile\), and opted-in summarization is offered in FSM Virtual Agent discovery and preferred for direct summarization requests.
+    -   Changed:
+        -   Minimum supported platform versions are now Australia Patch 10 and Brazil Patch 4.
+        -   KB generation is no longer gated behind the FSM - Advanced subscription.
+        -   FSM - Foundation and FSM - Advanced can be installed directly by entitled customers, instead of failing with "This app can only be installed as a dependency".
+        -   Work order task summaries use a work order task prompt for every task state, including Cancelled, On Hold and custom states, and closed-task summaries reflect the task's final state.
+    -   Fixed:
+        -   Work order task summaries no longer state that information was sent by email.
+        -   Work order task summaries include Smart Assessment Number, Checkbox, Reference and Attachment answers.
+        -   Localized work order task summary headings are shown in the user's language again.
+        -   If closure notes generation fails in the Close Complete or Close Incomplete dialogs, an error is shown and the notes can be entered manually.
+        -   Field service agents \(wm\_agent\) can use Create work order in ServiceNow Otto without the "You don't have the required access to complete this request" error.
+    -   Removed:
+        -   The FSM - Advanced asset subscription for KB generation has been removed.
+        -   Agent team members left behind from early versions of Create a work order are removed on upgrade.
 -   **Version 2.2.1 - November 2026**
     -   New:
         -   FSM AI Native features now support GEMA model as ServiceNow-hosted option. All FSM AI skills and agents have been updated to support the GEMA model, replacing deprecated April and GPT OSS models. Guardian moderation integrations have been validated for compatibility.

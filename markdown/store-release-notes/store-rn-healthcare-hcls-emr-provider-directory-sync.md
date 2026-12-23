@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-healthcare-hcls-emr-provider-directory-sync.html
 release: store
 topic_type: reference
-last_updated: "2026-07-09"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Healthcare and Life Sciences version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the ServiceNow® EMR Provider Directory Sync application on 
 
 ## Version history
 
+-   **Version 1.2.1 - December 2026**
+    -   Fixed:
+        -   Installing EMR Provider Directory Sync will now install the HL7 FHIR Spoke.
+        -   Actions and subflows are now published out of the box.
 -   **Version 1.1.0 - July 2026**
     -   Healthcare IT and clinical operations teams rely on ServiceNow to route support requests and coordinate care team work — but that only works if location, organization, and practitioner data stays current with the EMR. Manually reconciling provider directory changes across systems is slow, and stale data leads to cases routed to the wrong unit, department, or practitioner.
     -   EMR Provider Directory Sync connects to your EMR's FHIR-based provider directory and automatically imports Locations, Organizations, Practitioners, and PractitionerRoles into ServiceNow. Locations import with normalized addresses and parent/child hierarchy so facility structure matches your EMR. Organizations import with paired Business Locations to support Customer Service Management case routing. Practitioners and their roles sync into ServiceNow users and care team assignments, so practitioners are available for care team membership and case routing without manual setup.

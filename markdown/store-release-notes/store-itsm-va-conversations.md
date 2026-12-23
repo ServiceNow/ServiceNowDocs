@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-itsm-va-conversations.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - IT Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the ServiceNow® ITSM Virtual Agent Conversations on the Ser
 
 ## Version history
 
+-   **Version 9.3.7 - December 2026**
+    -   Fixed:
+        -   The My Assigned Equipment topic is available again.
+        -   Walk-up appointment scheduling no longer repeats in a loop.
+        -   The Check IT Ticket Status demo topic no longer shows "\[code\]" tags in its responses.
 -   **Version 9.3.6 - October 2026**
 
     Fixed: A Minor string concatenation issue

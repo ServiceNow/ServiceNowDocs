@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-workplace-case-management.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 15
+last_updated: "2026-12-17"
+reading_time_minutes: 16
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,16 @@ Version history for the Workplace Service Delivery Workplace Case Management on 
 
 ## Version history
 
+-   **Version 1.29.1 - December 2026**
+    -   Fixed:
+        -   In the Event planner Schedule view, Week view kept stepping back to earlier weeks, with a spinner that never stopped, when the browser time zone differed from the calendar time zone.
+        -   Saving an edit to a catering request in the portal switched the case between Awaiting approval and Work in progress unnessesary.
+        -   Employees were incorrectly informed when service items were unavailable because of lead time. The portal informed employees to choose a different location, which did not help.
+        -   Canceling a reservation in the portal left the linked catering request in Work in progress.
+        -   Workplace template configuration conditions based on custom record producer questions never matched, so default template and assignment group could be applied.
+        -   Checkbox and Yes/No answers in the variable details of cases and tasks appeared in English for users of other languages.
+        -   When a service's preparation time conflicted with another meeting and the service could not be delivered, the case stayed in Work in progress.
+        -   Approvals for workplace service activities failed with a role error after Workplace Move Management was uninstalled.
 -   **Version 1.28.23 - October 2026**
     -   Fixed:
         -   The Workplace Central calendar view now loads correctly without displaying a "Failed to fetch calendar details" error.

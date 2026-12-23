@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-sn-addins-ms-office.html
 release: store
 topic_type: reference
-last_updated: "2026-07-09"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,17 @@ Version history for the ServiceNow Add-in for Microsoft 365 Office application o
 
 ## Version history
 
+-   **Version 7.5.2 - December 2026**
+    -   New:
+        -   Customers can now track the status of submitted requests in real time. The portal displays live updates for each request, allowing users to monitor progress without manual follow-up.
+        -   Admins can configure automated notifications for request status changes. Email alerts are sent to customers when their request moves to a new stage.
+    -   Changed:
+        -   The request submission form now supports file attachments. Customers can upload supporting documents directly when submitting a request.
+        -   Request filtering options have been expanded. Users can filter requests by status, submission date, and assigned agent.
+    -   Fixed:
+        -   The issue causing duplicate request entries has been resolved. Requests are now recorded only once per submission.
+        -   The portal now correctly displays request details for all users. Previously, some users experienced missing information on the details page.
+        -   UI improvements. Layout inconsistencies in the request list view have been corrected.
 -   **Version 7.5.1 - July 2026**
 
     Updated to support the latest version of the dependent apps.

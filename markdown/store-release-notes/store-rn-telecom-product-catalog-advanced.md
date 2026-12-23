@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-product-catalog-advanced.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Technology Provider Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,14 @@ Version history for the Product Catalog Advanced on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 10.6.3 - December 2026**
+    -   Fixed
+        -   Child orders are now created when a decomposition rule depends on a product characteristic.
+        -   MACD reconfigure now carries over only the characteristics the customer is meant to enter.
+        -   The Catalog tab in Order Management workspace now loads for suspend orders and service orders.
+        -   Object characteristics now appear in their configured order.
+        -   Configuring bundles on Sales Agreements no longer produces console errors.
+        -   Product offering lists load faster.
 -   **Version 10.6.0 - November 2026**
 
     Fixed: Includes defect fixes

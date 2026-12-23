@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-app-engine-aes.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 12
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform App Engine version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the App Engine Studio on the ServiceNow Store .
 
 ## Version history
 
+-   **Version 30.2.1 - December 2026**
+    -   Fixed:
+        -   Custom application logos are preserved when you publish to the application repository.
+        -   Flow logic loads faster in App Engine Studio.
+        -   Security improvements.
 -   **Version 30.1.2 - October 2026**
     -   Deprecate 'Upload PDF' option from Table Builder wizard.
     -   Reword "Open app in Dev Studio" link to "Open app in ServiceNow Studio" on app properties page and the link now leads to app details page in Servicenow Studio.

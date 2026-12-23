@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-common-ws.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 9
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,33 @@ Version history for the Vulnerability Response Common Workspace application on t
 
 ## Version history
 
+-   **Version 30.10.1 - December 2026 \(USEM\)**
+    -   New:
+        -   A Prioritization rules page in workspace Administration calculates the priority rating of findings. The Modify Priority action and Bulk edit set the priority rating and add the justification to work notes. A Priority rating change can trigger a remediation target date recalculation.
+        -   Remediation target rules have a new Recalculate target date option with one row per trigger field. For each field, choose Apply new target date, Apply new target date, or keep existing if earlier, or Apply new target date only if the value increased.
+        -   The Integrations administration page has a scanner data flow diagram for scanner integrations across the ingestion stages.
+    -   Changed:
+        -   Bulk edits that move host vulnerable items to Deferred, Closed \(False positive\), or a risk reduction now check eligibility first. If no record qualifies, an error appears and no remediation task, approval, or job is created.
+        -   Only the approver or an active delegate can approve or reject a change approval, and the Approve and Reject buttons stay hidden until access is known.
+        -   For the Create remediation task action, the override group list shows only the user's own groups \(admins see all groups\), and the option to reassign findings to one assignment group is hidden when sn\_sec\_exception.reassign\_approval\_required is true.
+        -   Bulk Modify risk requests made without a compensating control no longer get the Mitigating control in place substate.
+        -   Approval rules: AI scan, validation, and posture finding tables can be selected for Exception, Deferral, False positive, and Unassign rules; Applies to stays within one category; new approver levels default Assign using to User and user group; Advanced rules can't be saved without a script, and new rules start with a template; the Compensating control management rule type is no longer offered.
+        -   The Integrations list shows Frequency, Scheduled day, and Scheduled time \(with the time zone\). The Notifications tile also lists Exception Management notifications.
+        -   Read-only users can view roll-up defined values. Look-up rule records have an Activity panel.
+    -   Fixed:
+        -   Rule lists can be filtered on choice fields such as State, and the Auto delete rules count follows the table filter.
+        -   The remediation target rule form no longer shows "Component is not configured", and mode-dependent options on the Remediation task rules page work again.
+        -   Bulk edit shows the risk rating list in other languages, with English labels where no translation exists, and the compensating controls count is correct.
+        -   Bulk edit shows the Remediation task, Until, and group note labels, the state, close reason, and deferral reason lists, and the compensating control labels in the selected language. Set Patch and Close Access now reads Awaiting implementation instead of Awaiting investigation.
+        -   Request extension dates use the user's date format, long change approval headings wrap, and each group appears once in the Groups column.
+        -   Rule cards read "1 active rule", page headings match the card names, and empty rule lists say "No records to display".
+        -   Links on the Change approvals overview are underlined, and more administration and approval text is translated.
+        -   Corrected spelling and labels. If you have custom translations of the changed texts, update them.
+-   **Version 2.2.1 - December 2026**
+    -   Changed:
+        -   Added support for the Brazil release.
+        -   Corrected user-visible text: "Create save filter" now reads "Create saved filter", and the false positive questionnaire instructions now begin with "Fill out the questionnaire". If you have custom translations of these texts, update them for the new text.
+    -   Fixed: The combo box and the button on the workspace Home page now have accessible names, so screen reader users can identify them.
 -   **Version 30.9.5 - November 2026**
     -   Fixed:
         -   CI lookup rule creation in SecOps VR has been resolved. Users can now successfully create CI lookup rules for sources supporting both VR and AVR scanning. The form now displays and requires theApplies to field when needed, surfaces error messages accurately, and prevents form resets on failed saves.

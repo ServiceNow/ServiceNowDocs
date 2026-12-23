@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-source-to-pay-ops-na-slo.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Supplier Lifecycle Operations version history release notes, ServiceNow Store - Source-to-Pay Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,13 @@ Version history for the ServiceNow Otto for Supplier Lifecycle Operations \(SLO\
 
 ## Version history
 
+-   **Version 9.4.0 - December 2026**
+    -   Changed:
+        -   AI skills, AI agents, and AI specialist in Supplier Lifecycle Operations are now turned off by default on new installations. Existing configurations are retained on upgrade. All AI features now appear only when the related skill or agent is active.
+            -   AI skills: Email Response/Summary for Supplier Case &amp; Task, KB Article Generation, Sentiment Analysis, Case Summarization, Compare Suppliers, Supplier Performance Summarization, and Case Activity Response in NACM for SLO.
+            -   AI agents: Supplier Approval, Supplier Data Validator, Supplier Document Strategy Generator, and Supplier Data Steward.
+            -   AI specialist: L1 SLO Service Desk Specialist.
+        -   In the Supplier Onboarding playbook, a card with message is now displayed when the onboarding AI agents are inactive, and the playbook moves to the next step only after all the onboarding agents are active.
 -   **Version 9.0.1 - September 2026**
     -   New:
         -   1. Case-to-Knowledge article generation

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-user-experience-analytics-par-integration.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,18 @@ Version history for the User Experience Analytics PAR Integration application on
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 6.5.5 - December 2026**
+    -   Fixes:
+        -   Date Filtering: Fixed an issue where the default Yesterday date filter did not work and display the expected data on the widgets when selected.
+        -   Usage Insights in Data Visualizations: Fixed an issue where event properties did not load correctly on the Group by configuration when using the Group By configuration on creating multi-dimensional visualizations on the PAR dashboard creation functionality.
+-   **Version 6.5.4 - December 2026**
+    -   Fixes:
+        -   Date Filtering: Fixed an issue where the default Yesterday date filter did not work and display the expected data on the widgets when selected.
+        -   Usage Insights in Data Visualizations: Fixed an issue where event properties did not load correctly on the Group by configuration when using the Group By configuration on creating multi-dimensional visualizations on the PAR dashboard creation functionality.
+-   **Version 6.5.2 - November 2026**
+
+    Added additional querying support for application, event properties, funnel features.
 
 -   **Version 6.3.14 - September 2026**
 

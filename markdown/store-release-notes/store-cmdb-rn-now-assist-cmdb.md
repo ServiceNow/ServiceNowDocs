@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-cmdb-rn-now-assist-cmdb.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Configuration Management Database \(CMDB\) version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the ServiceNow Otto for CMDB application on the ServiceNow S
 
 ## Version history
 
+-   **Version 4.6.2 - December 2026**
+    -   New: Enhancements to the CMDB Staleness Agent, including the option to rerun the agent when stale CIs remain and accurate bucket counts in the remediation plans widget.
+    -   Changed: The CMDB Staleness Agent is inactive by default. Admins can activate it in AI Agent Studio.
 -   **Version 4.5.1 - October 2026**
     -   New: Stale CI remediation at scale: Use the CMDB success advisor for Data Foundations to find stale CIs in principal classes, then apply the staleness agentic workflow to remediate them. The workflow defines a single staleness threshold, then automatically rediscovers stale CIs using activity signals such as changes and incidents. It flags discovery and Service Graph Connector schedule issues, then recommends life-cycle actions such as retirement, archival, or deletion. Apply actions to a full CI group, a subset, or ignore the recommendation.
     -   Fixed

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-legal-matter-management.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 9
 breadcrumb: [ServiceNow Store - Legal Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Legal Matter Management on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 10.2.9 - December 2026**
+    -   Fixed:
+        -   The Matter name field now supports up to 100 characters, increased from 40.
+        -   Legal Matter and ad hoc Approval notification emails now display comments as formatted text, with no code markers.
+        -   The milestone page now shows each error message once.
+        -   Matter tasks now display a single, consistent message for tasks with due dates later than the milestone's due date
 -   **Version 10.2.7 - October 2026**
 
     Fixed: Fixed the issue where you could not create new artifacts for a matter in platform view \(UI16 experience\).

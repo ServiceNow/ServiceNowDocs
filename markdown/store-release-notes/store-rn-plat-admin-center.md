@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-admin-center.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,36 @@ Version history for the Admin Center application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 6.5.4 - December 2026**
+    -   New:
+        -   Manage Platform navigation
+            -   Renamed Admin to Manage Platform and split the navigation into two sections: Product Setup and Apps &amp; Tools.
+            -   Added Overview so users can always get back to Admin Home.
+            -   Added a bookmarkable All products page that stays in the navigation no matter how many products a customer owns.
+            -   Product Hubs appear under Product Setup in alphabetical order. The teams that own Apps &amp; Tools entries control the order of their entries.
+        -   Setup Agent and Setup Hub
+            -   Replaced the Otto for Setup banner with a section that explains what customers get when they install. AI customers see Setup Agent \(Otto\), and non-AI customers see Setup Hub.
+            -   Setup Agent opens App Manager in a new window for installation. When users return to Admin Home, the card shows install progress.
+            -   Setup Hub installs directly from Admin Home using the install API.
+        -   Turn on Otto/Enable AI Assistant Banner
+            -   When Otto is off and the user has the required permissions, a banner prompts them to turn on the panel before they reach the configuration state.
+            -   Added a banner that prompts users to turn on Otto before they reach the configuration state. It appears only when Otto is off and the user has the required permissions.
+                -   The banner reads "Otto can help you set up and configure your products," with a short explanation that Otto is an AI assistant that can answer questions and guide users through setup step by step.
+                -   A Learn more link gives more detail about Otto.
+                -   A Turn on Otto button turns on the panel.
+                -   Users can dismiss the banner with the close \(X\) icon.
+        -   Product cards
+            -   Product cards now have a separate title link and action button.
+            -   The title link always opens the Product Hub overview, whatever state the product is in.
+            -   For most products, the action button shows Manage when the product is ready to install or needs attention.
+            -   When the product is ready to configure, the button shows Configure and takes users directly to Configuration Console in the same window.
+        -   Impact
+            -   For customers entitled to Impact, the Impact card is pinned at the top, followed by the other product cards in alphabetical order.
+            -   Before installation, the Impact card shows an Install button and a Start here pill to guide users to it.
+            -   Once Impact is ready to configure, the button changes to Configure and the Start here pill goes away.
+-   **Version 6.4.5 - November 2026**
+    -   New: Fluent conversion: Admin Center metadata is now converted to Fluent \(ServiceNow SDK\) and ships from a dedicated Fluent-only release branch.
+    -   Changed: Version bump: Admin Center is updated to version 6.4.0 for the November 19 release.
 -   **Version 6.3.0 - October 2026**
 
     Changed: Dependency update: Upgraded

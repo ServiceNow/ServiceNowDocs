@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-support-common.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,14 @@ Version history for the Security Support Common on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 30.8.3 - December 2026**
+    -   Fixed:
+        -   The Apply Changes action in the classic UI now displays the reapply status for lookup rules.
+        -   Higher-priority CI lookup rules now re-evaluate items previously matched by lower-priority rules.
+        -   The IP address lookup rule now correctly matches IP-only assets, preventing the creation of incomplete placeholder devices.
+        -   User-reported phishing no longer silently stops email ingestion on upgraded instances when an ingestion rule has an empty rule type.
+        -   Removing a service or user link now retains the correct risk score on the security incident, and the weight of a removed service no longer affects subsequent calculations.
+        -   Discovery field information is now properly populated for unmatched configuration items when identification reconciliation fails. The discovery source is set correctly for these records.
 -   **Version 30.7.1 - October 2026**
     -   Fixed:
         -   Resolved the null pointer error for EmailUserReportedPhishing.

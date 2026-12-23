@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-sir-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 9
+last_updated: "2026-12-17"
+reading_time_minutes: 10
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,11 @@ Version history for the Security Incident Response Workspace on the ServiceNow S
 
 ## Version history
 
+-   **Version 1.12.2 - December 2026**
+    -   Fixed:
+        -   Quality Assessment improvements: The Generate new report button now has a tooltip that explains what the report does. The Publish button is now a primary button, and the Publish report dialog uses the standard primary button style.
+        -   When you link child security incidents and select "Select all N items" in this list, only the records that match your applied filter are linked.
+        -   Each user's SIR Workspace preferences in the
 -   **Version 1.12.0 - October 2026**
     -   Fixed:
         -   Resolved the page not found issue in dashboards in Security Incident Response Workspace.

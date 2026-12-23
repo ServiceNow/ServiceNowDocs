@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-microsoft-graph-security-api-alert.html
 release: store
 topic_type: reference
-last_updated: "2026-07-09"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,14 @@ Version history for the Microsoft Graph Security API Alert Ingestion integration
 
 ## Version history
 
+-   **Version 10.5.6 - December 2026**
+    -   Fixed:
+        -   If a scheduled Microsoft Graph Security alert fetch fails, the next run now fetches alerts from the last successful run, so alerts updated during the failed period are no longer skipped. A failed one-time retrieval is retried instead of being marked done.
+        -   Alert values and close notes that contain $ sequences such as $&amp; or $1 are now copied exactly into security incidents, mapping previews, and comments sent back to Microsoft. Previously, these values could hang processing or corrupt the text.
+        -   The "Microsoft Graph Security API Data Cleanup" job no longer deletes alert-to-task links for security incidents that are still open or whose closure update has not yet been sent to Microsoft. Incidents open longer than the alert-to-task expiry \(default 30 days\) now send closure status and comments to Microsoft when closed. Re-fetched alerts no longer create duplicate security incidents.
+        -   Updating a closed security incident no longer resends the closure status and comment to the Microsoft Graph alert. They are sent once when the incident is closed and again only if it is reopened and closed.
+        -   Closing a security incident now updates and comments on Microsoft Graph alerts only from linked profiles with "Close alerts upon SIR incident closure" turned on. Previously, alerts from every linked profile were updated. Closure updates already waiting for profiles with the option turned off are marked Skipped and are not sent, even if the option is turned on later.
+        -   An incident is now linked to its Microsoft Graph Security alert even when adding related details such as observables, configuration items, or MITRE techniques fails during ingestion, and the error is logged with its details. Previously, the incident was created without the link. An alert is also no longer aggregated into an unrelated incident when no matching incident is found.
 -   **Version 10.5.5 - July 2026**
 
     Fixed: Restored the buildInputValue function in the Graph Security API transform, fixing SIR fields being mapped as empty when a referenced source field is missing from the alert response.

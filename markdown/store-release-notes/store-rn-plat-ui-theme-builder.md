@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-ui-theme-builder.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform UI version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,10 @@ Version history for the Theme Builder application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 8.1.4 - December 2026 \(Brazil\)**
+    -   The color picker for secondary and neutral brand colors now opens fully within the browser window.
+    -   The Additional Brand Colors dialog now opens fully on screen.
+    -   The Editing, state, and variant labels now use clearer wording, so they translate correctly into languages such as Japanese.
 -   **Version 7.1.0 - June 2026**
 
     Upload your brand guidelines to generate theme colors.

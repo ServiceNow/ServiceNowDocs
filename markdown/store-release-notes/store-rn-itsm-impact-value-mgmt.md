@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-impact-value-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - IT Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,13 @@ Version history for the Impact Value Management - ITSM application on the Servic
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 7.0.2 - December 2026**
+    -   This release modernizes the underlying architecture of the Data Collection app for IT Service Management \(ITSM\) to the ServiceNow Fluent framework, improving maintainability and long-term supportability.
+    -   Compatible: Australia, Brazil
+-   **Version 6.1.1 - November 2026**
+
+    This release resolves an issue related to the Data Collection app for IT Service Management \(ITSM\). Compatible: Zurich, Australia, Brazil
 
 -   **Version 6.0.2 - October 2026**
     -   This release upgrades the Data Collection App forIT Service Management \(ITSM\) with an expanded set of value-measurement metrics.

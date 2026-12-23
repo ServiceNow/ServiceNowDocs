@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-ui-appt-calendar-component.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
+last_updated: "2026-11-19"
 reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform UI version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Appointment calendar component application on the Servic
 
 ## Version history
 
+-   **Version 28.2.1 - November 2026**
+    -   Fixed:
+        -   Easier Time Slot Selection for Screen Reader Users
+            -   Screen reader users did not receive guidance on how to select and set an appointment time slot. Clear instructions are now announced, and time slot selection and confirmation are announced as you move through the options.
+        -   Improved Navigation for Screen Reader and Voice Dictation Users
+            -   When the date and time picker opened, the content behind it was not fully hidden, which caused confusing navigation for screen reader and DragonSpeech users. The background is now properly suppressed while the picker is open, so navigation stays focused on the picker.
 -   **Version 28.2.0 - June 2026**
     -   New:
         -   Appointment slot pills are now configurable to display start and end times: Admins can configure the appointment calendar component to show both start and end times in each slot pill and hide the duration field globally or per slot, enabling users to view full time ranges at a glance.

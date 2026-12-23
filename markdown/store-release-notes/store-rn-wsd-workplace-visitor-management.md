@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-workplace-visitor-management.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 13
+last_updated: "2026-12-17"
+reading_time_minutes: 16
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,59 @@ Version history for the Workplace Service Delivery Workplace Visitor Management 
 
 ## Version history
 
+-   **Version 2.2.7 - December 2026**
+    -   Changed:
+        -   The visitor details panel in the receptionist portal now has an Open tasks button in its footer. It lets a receptionist complete the pre-check tasks that block check-in
+        -   Same-day visits now receive the upcoming visit email as soon as the visit is confirmed, instead of on the next hourly run
+        -   Both the host and the co-host now receive the visitor arrival email
+    -   Fixed:
+        -   A weekly recurring visit created registrations before its start date
+        -   All-day invitations ignored the configured hours
+        -   A multi-day visit arriving exactly at the end of the all-day window, or leaving at its start, got a registration to or from midnight
+        -   A time change on occurrences of a recurring visit deleted registrations, including checked-out ones
+        -   After a past date was corrected, the "visit date has passed" banner and disabled Confirm stayed until refresh
+        -   Saving visitor details failed for an internal user
+        -   In the Visitor Details step and when editing an invitation, the visitor type list ignored availability conditions
+        -   The Cancel button did not close the Visitor Registration page when the page was accessed directly by its URL
+        -   Canceling a visit could leave the invitations active
+        -   Canceling a visit through the REST API left its visitor registrations planned and active
+        -   Undo no-show set the registration back to Planned but left the invitation and visit Closed Complete and inactive, hiding Check in
+        -   A rejected state change on the receptionist portal or kiosk reported success
+        -   The policy reminder job sent duplicate emails
+        -   Visitors were not informed of a policy change while their policy confirmation was pending
+        -   An unchecked optional policy was saved as accepted and received the visitor's signature
+        -   On the visitor portal, a policy confirmation was set to Accepted even when the signature failed to save
+        -   Policy reminders could be received after the visit took place.
+        -   Rescheduling a visit kept the old policy due date, and the visit passcode reminder email was not rescheduled
+        -   Two acknowledgement items for the same policy created two confirmations and displayed the policy content twice
+        -   On the kiosk, a mandatory picture could be skipped
+        -   On the kiosk, a flow without a summary page skipped information and consent steps, and Continue stayed disabled after re-entering a valid phone number
+        -   On the kiosk, it was possible to register the visitor twice by going back and re-entering the same information
+        -   Kiosk self-registration could create visits without location or host
+        -   In the receptionist portal, an overnight visitor was missing from check-out on the check-out date
+        -   In the receptionist portal, the expected visitor details panel showed two separate action areas
+        -   On the host page, search by full name or location returned no visits, and a visit that ended earlier showed in both Upcoming and Past
+        -   On the visitor registration page, the Edit and Delete icons were not visible on small screens
+        -   The visitor portal did not display the recurring pattern for a recurring registration
+        -   The host, visitor, and receptionist portals ignored the user's date and time format
+        -   Visit time zone and date format could differ between pages and emails
+        -   The receptionist portal board failed to load at busy locations with many expected and arrived visitors
+        -   In the receptionist portal, the visitor dialog was slow to load
+        -   After a visitor was canceled, a later reservation time change reset the visit's arrival and departure to include the canceled visitor
+        -   In the receptionist portal, updating a registration by dragging could have unpredictable behavior
+        -   In bulk import, a corrected row could lose the job title and parking preference.
+        -   In bulk import, the email was dropped for non-English hosts, and duplicate column headers were silently accepted.
+        -   The bulk import error count showed a decimal
+        -   The visitor list layout included parking type and license plate columns that do not exist on the visitor table
+        -   German labels on the host page were truncated
+        -   Corrected translation issues
+        -   Security fixes
+-   **Version 1.19.27 - December 2026**
+    -   Fixed:
+        -   The visitor portal did not show upcoming visits when the visitor location could not be read.
+        -   Host search in kiosk self-registration returned no results unless the Identify Visitor plugin was installed.
+        -   Typing in the prior visitor search on the reservation form returned an error and did not filter the list.
+        -   The prior visitor dropdown kept showing "Searching" when no previous visitor matched.
 -   **Version 1.19.23 - November 2026 \(Brazil\)**
 
     Fixed: Resolved issue where Kiosk host look up would not return results if Visitor Identity was not installed.

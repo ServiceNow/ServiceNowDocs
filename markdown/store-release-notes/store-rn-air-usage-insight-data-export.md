@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-air-usage-insight-data-export.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the ServiceNow® Usage Insight Data Export application on th
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 1.0.5 - December 2026**
+
+    Fixed: Fixed a duplicate Hermes topic record \(sys\_kafka\_topic\) for data\_export\_results that could appear after the first export request. The app's Hermes service record now uses hermes-internal, so only one topic record is created.No other functional changes.
 
 -   **Version 1.0.4 - October 2026**
 

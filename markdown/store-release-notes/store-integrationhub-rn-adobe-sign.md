@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-adobe-sign.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Integration Hub Adobe Acrobat Sign spoke on the ServiceN
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 2.11.2 - December 2026**
+
+    Fixed: Actions: Activate a User, Check Agreement Status, Create Draft Agreement, Create Draft MegaSigns, Create Webhook, Deactivate a User, Look up Form Field Value from an Agreement
 
 -   **Version 2.11.0 - October 2026**
 

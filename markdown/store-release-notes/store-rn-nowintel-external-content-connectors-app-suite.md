@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-nowintel-external-content-connectors-app-suite.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,14 @@ Version history for the External Content Connectors Application Suite applicatio
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 8.2.7 - December 2026**
+
+    Fixed: Crawl jobs fail and cannot not be resumed automatically. Manual restart of the crawl is necessary.
+
+-   **Version 7.0.12 - December 2026**
+
+    Fixed: Fixed an issue that caused crawl jobs to fail and not be resumed automatically, requiring manual restart.
 
 -   **Version 9.2.6 - November 2026**
     -   New:

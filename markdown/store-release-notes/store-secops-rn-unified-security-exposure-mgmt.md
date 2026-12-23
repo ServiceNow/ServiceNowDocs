@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-unified-security-exposure-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Security Operations Shared apps version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,11 @@ Version history for the ServiceNow® Unified Security Exposure Management applic
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 31.3.3 - December 2026 \(USEM\)**
+    -   Fixed:
+        -   To identify whether an install has finished, the Migration assistant now displays when the plugin list was last refreshed, next to the refresh icon.
+        -   Locked plugins in the Migration assistant's Upgrade step now show a tooltip that explains why they are locked and what unlocks them.
+        -   The dialog shown after the USEM migration completes doesn't show two close buttons now.
 -   **Version 31.3.1 - September 2026**
     -   New:
         -   Improved the quality and clarity of exception guidance text, with validated example scripts across workflow actions.

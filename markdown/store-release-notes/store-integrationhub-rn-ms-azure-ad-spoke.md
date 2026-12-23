@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-azure-ad-spoke.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,14 @@ Version history for the Integration Hub Microsoft Entra ID Spoke on the ServiceN
 
 ## Version history
 
+-   **Version 4.8.5 - December 2026**
+    -   Fixed:
+        -   Error message for AzureADErrorHandler.isUserInGroupHandler regarding HTTP status code 404
+        -   Added a nonexistent-group scenario and IT scenario error handling for Does User Owns Group IT action
+        -   Updated Reset Password and Change Password actions
+        -   Added escapeSingleQuotes to AzureADUtil, implementing OData string-literal escaping, and applying to the related actions
+        -   Deactivated AI Agents by default
+        -   Added retry policy for HTTP status code 504 and use it in the REST steps of get\_application\_list, look\_up\_service\_principals, list\_service\_principals and list\_assignedto\_service\_principal to prevent accidental deletion of the Entra ID SSO application download from SAM SaaS License Management
 -   **Version 4.8.2 - September 2026**
     -   Changed:
         -   Actions: Look up Users Stream and Look up Incremental Changes for Users Stream by Directory: Added Action Enabled output field

@@ -172,6 +172,8 @@ Version history for the Site Reliability Metrics on the ServiceNow Store.
 Version history for the Site Reliability Metrics UX on the ServiceNow Store.
 -   **[Site Reliability Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-itsm-site-reliability-operations.md)**  
 Version history for the Site Reliability Operations on the ServiceNow Store.
+-   **[Surveys for EmployeeWorks release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-itsm-surveys-employeeworks.md)**  
+Version history for the ServiceNow® Surveys for EmployeeWorks application on the ServiceNow Store.
 -   **[Task Intelligence for ITSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-itsm-task-intelligence.md)**  
 Version history for the Task Intelligence for ITSM application on the ServiceNow Store.
 -   **[Team Performance release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-itsm-team-performance.md)**  

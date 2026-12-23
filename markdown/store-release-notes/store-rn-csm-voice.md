@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-voice.html
 release: store
 topic_type: reference
-last_updated: "2025-01-30"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the ServiceNow Voice for CSM application on the ServiceNow S
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 5.0.6 - November 2026**
+
+    Fixed: Fixed an issue that affected reliability during ServiceNow Voice call handling.
 
 -   **Version 3.8.1 - February 2025**
 

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-outsourced-customer-service.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -16,6 +16,11 @@ Version history for the ServiceNow® Outsourced Customer Service application on 
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 2.7.2 - December 2026**
+    -   Fixed:
+        -   Case transfer request access: Agents see their own service provider's transfer requests; access to others' follows their access on the related case.
+        -   Service provider membership: The groups list on a service provider's page now shows its members.
+        -   Granular admin roles: Administrators can be assigned specific roles to manage service provider members.
 -   **Version 2.7.0 - September 2026**
 
     Fixed: Made minor fixes for this release.

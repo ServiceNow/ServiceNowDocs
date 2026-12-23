@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-sir-now-assist-secops.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Now Assist for Security Operations \(SecOps\) applicatio
 
 ## Version history
 
+-   **Version 6.7.0 - December 2026**
+    -   Changed:
+        -   Generative AI skills, AI agents, and agentic workflows are now disabled by default. You can activate these capabilities as required. Previously activated capabilities remain active after an upgrade.
+        -   Users with the sn\_si.basic role can now use Security Incident Summarization, Resolution Notes Generation, and Post Incident Analysis skills to streamline incident analysis and resolution.
 -   **Version 6.6.1 - October 2026**
 
     No functional change

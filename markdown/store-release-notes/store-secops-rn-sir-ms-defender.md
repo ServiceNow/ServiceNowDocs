@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-sir-ms-defender.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,11 @@ Version history for the Security Incident Response integration with Microsoft De
 
 ## Version history
 
+-   **Version 1.3.6 - December 2026**
+    -   Fixed:
+        -   Leading and trailing spaces in the Tenant ID and Client ID fields on the Microsoft Defender for Endpoint configuration tile are now ignored, so authentication succeeds with correctly configured credentials.
+        -   Microsoft Defender for Endpoint capability profiles now reject source changes that would assign the same capability to more than one profile under the same source.
+        -   When Create Indicator fails for some observables in Microsoft Defender for Endpoint, the Security Incident work note now shows the failure reason from Defender alongside the list of failed observables. For example, Defender supports Block and Remediate only for file hashes, so it rejects these actions for IP addresses, domains, and URLs. The subflow's error message output also includes the reason.
 -   **Version 1.3.5 - June 2026**
     -   Fixed:
         -   The Isolate Host action failing with the error "No Machine id found for given CI".

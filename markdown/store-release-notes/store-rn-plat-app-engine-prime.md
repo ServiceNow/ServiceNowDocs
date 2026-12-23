@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-app-engine-prime.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform App Engine version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the ServiceNow® App Engine - Prime application on the Servi
 
 ## Version history
 
+-   **Version 30.2.5 - December 2026**
+    -   Changed: sn\_ai\_plat\_prm3.1.1 to 4.0.0. Note that it is a major bump.
+    -   Changed: sn\_now\_appengine30.2.1 to 30.2.2.
+    -   Changed: Supported platform versions now ^29.10.0 \|\| ^30.4.0. AP10 and BP4.
 -   **Version 30.2.4 - October 2026**
 
     Maintenance release.

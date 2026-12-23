@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-employee-center-pro-kiosk.html
 release: store
 topic_type: reference
-last_updated: "2025-12-11"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Employee Center Pro Kiosk application on the ServiceNow 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 2.3.5 - November 2026**
+
+    Updated to support the latest version of the dependent apps.
 
 -   **Version 2.3.4 - December 2025**
 

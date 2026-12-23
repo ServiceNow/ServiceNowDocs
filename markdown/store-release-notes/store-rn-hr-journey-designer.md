@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-journey-designer.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 9
+last_updated: "2026-12-17"
+reading_time_minutes: 10
 breadcrumb: [ServiceNow Store - HR Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,10 @@ Version history for the Journey designer application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 7.9.0 - December 2026**
+    -   New:
+        -   Creation of the Journey Progress record for Standalone LE cases
+        -   Scheduled Job to populate oldest duedate and employee oldest duedate columns in the Journey Progress table
 -   **Version 7.7.0 - October 2026**
     -   Fixed Defects:
         1.  "JNY My Next Tasks" widget hardcodes Onboarding Journey type sys\_id — breaks task display for prehires when a custamer's journey type record doesn't match the OOB demo-data sys\_id

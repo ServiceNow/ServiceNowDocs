@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-exception-mgmt-unified-security-exposure-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 9
+last_updated: "2026-12-17"
+reading_time_minutes: 10
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,17 @@ Version history for the ServiceNow® Exception Management for Unified Security E
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 30.10.3 - December 2026**
+    -   Fixed:
+        -   Rollup no longer reports an invalid finding record for records matched by exception rules.
+        -   The daily Set deferral counts job now updates deferral counts on all applicable tables.
+        -   Work notes are now added to the vulnerability, application vulnerability, container vulnerability and target records after an unassign request is approved.
+        -   A request extension or exception raised with the Remediation Owner role now creates the smart assessment instance when a questionnaire is configured.
+        -   AI finding types now have a valid approval rule type.
+        -   Date and time fields on an exception rule are now saved and displayed in the user's time zone.
+        -   Bulk approve and reject now add the comment to every selected change approval record.
+        -   A request approved at level 1 and rejected at level 2 now keeps the application vulnerable item deferred instead of reopening it.
+        -   Rejecting a change approval no longer leaves group approvals as No Longer Required.Request expiry now follows the approval rule instead of a fixed value.
 -   **Version 30.9.1 - November 2026 \(USEM\)**
     -   New: Exception approval and request extension test coverage is now mapped and automated. All approval and request extension scenarios have been reviewed, categorized, and automated in BT1, ensuring comprehensive coverage for multi-level approvals, state changes, and notification workflows.
     -   Changed: Accessibility improvements have been applied to approval request dialogs. The approvals page and request exception window now address accessibility issues, improving usability for all users.

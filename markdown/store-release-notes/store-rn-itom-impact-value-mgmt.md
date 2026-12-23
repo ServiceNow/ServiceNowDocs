@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-impact-value-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,13 @@ Version history for the Impact Value Management - ITOM application on the Servic
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 5.0.2 - December 2026**
+    -   This release modernizes the underlying architecture of the Data Collection app for IT Operations Management \(ITOM\) to the ServiceNow Fluent framework, improving maintainability and long-term supportability.
+    -   Compatible: Australia, Brazil
+-   **Version 4.1.1 - November 2026**
+
+    This release resolves an issue related to the Data Collection app for IT Operations Management \(ITOM\). Compatible: Zurich, Australia, Brazil
 
 -   **Version 4.0.3 - October 2026**
     -   As part of this update, the ITOM data collection apps are renamed to IT Operations Managementaligned to Product Line. This change only affects how the apps are presented; the underlying data collection functionality itself remains unchanged.

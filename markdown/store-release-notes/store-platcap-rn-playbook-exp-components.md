@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-playbook-exp-components.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 19
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,15 @@ Version history for the Playbook Experience Components application on the Servic
 
 ## Version history
 
+-   **Version 30.2.5 - December 2026 \(Brazil\)**
+    -   Fixed:
+        -   Workspace playbooks: Field messages now correctly appear in playbook activities.
+        -   Field editing: Free-text entry works again for Short description fields in the fields value editor.
+        -   Decision branches: Activities now run in the correct order when branch evaluation is deferred.
+        -   Activity loading: The loading indicator no longer remains on screen during transitions on Grants Proposal activities.
+        -   Zoomed-in views: The playbook stepper now scrolls and stays fully visible at 200% browser zoom.
+        -   Case task cards: Priority labels now appear on a single line in the workspace.
+        -   Now Assist summaries: The Summarize drop-down header shows the correct text.
 -   **Version 29.7.3 - November 2026 \(Australia\)**
     -   Fixed:
         -   Fixed an issue where the playbook context loaded incorrectly.

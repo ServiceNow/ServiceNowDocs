@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-industry-anomaly-detection-rule.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Public Sector Industry version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,18 @@ Version history for the ServiceNow® Anomaly Detection Rule application on the S
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 4.5.0 - December 2026 \(Brazil\)**
+
+    No release notes.
+
+-   **Version 4.4.0 - December 2026 \(Australia\)**
+
+    No release notes.
+
+-   **Version 4.3.0 - December 2026 \(Zurich\)**
+
+    No release notes.
 
 -   **Version 4.2.2 - October 2026 \(Brazil\)**
     -   Changed:

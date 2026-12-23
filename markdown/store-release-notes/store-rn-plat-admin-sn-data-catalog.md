@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-admin-sn-data-catalog.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Admin version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,42 @@ Version history for the ServiceNow® Data Catalog application on the ServiceNow 
 
 ## Version history
 
+-   **Version 2.3.1 - December 2026**
+    -   Changed:
+        -   Notification preferences: Collector notification labels have been updated to Metadata collection failed and Metadata collection succeeded for clarity.
+        -   Catalog Analytics dashboard: Improved dashboard refinements with better labels, chart titles, and a clear empty state.
+        -   Metadata Enrichment AI Agent: Added activation check for bulk enrichment to confirm the Now Assist skill and AI agent are active, with instructions on how to activate them if needed.
+        -   AI Agents: AI Agents now ship as off by default, allowing customers to decide which agents should be active.
+    -   Fixed:
+        -   Metadata collectors:
+            -   ServiceNow collector: Inherited fields \(such as State on Incident\) are now harvested. The collector now inherits multiple classification values when the Vault classification feature is enabled.
+            -   Snowflake collector: Fixed lineage parsing errors that were previously tagged as fatal. Data assets are now successfully harvested and visible in the data catalog.
+            -   Databricks collector: Fixed lineage to properly connect Databricks tables to the Data Interfaces built from them.
+        -   Catalog Analytics dashboard: Fixed undercounting or zero values in daily, weekly, and monthly active user counts. Counts are now accurate for non-admin users.
+        -   Metadata Enrichment AI Agent:  Improved enrichment review reliability when multiple stewards work simultaneously.
+        -   Accessibility: The Add table dialog now maintains keyboard focus within the dialog.
+-   **Version 2.2.2 - November 2026**
+    -   New
+        -   Customer-facing Data Catalog dashboards - two new tabs show how your catalog is performing.
+            -   Adoption shows who is starting to use the catalog, who keeps coming back, and where usage drops off.
+            -   Collectors shows whether ingestion runs, how long it takes, and where it breaks.
+        -   More collector options - new collectors and metadata types bring more of your estate into the catalog.
+            -   SQL Server Reporting Services \(SSRS\) collector brings reporting assets into the catalog.
+            -   The Databricks collector now harvests Unity Catalog metric views.
+            -   Salesforce OAuth authorization code flow - the Salesforce collector now supports this flow, aligning with External Client App requirements.
+            -   Network-connected servers now appear as catalog resources, so you can see infrastructure alongside the data it supports.
+        -   Domain separation for Data Catalog tables - all Data Catalog tables now support domain separation, so each domain sees only its own rows.
+    -   Changed
+        -   Richer metadata from your sources
+            -   ServiceNow application assets now include descriptions from the application&amp;amp;rsquo;s short description.
+        -   Localized collector UI - collector configuration strings are now translated, helping non-English-speaking administrators set up collectors themselves.
+        -   Metadata Enrichment AI Agent polish - labels, fonts, and formats are cleaner and more consistent, asset type is now visible, and &amp;amp;ldquo;asset&amp;amp;rdquo; terminology is updated.
+    -   Fixed
+        -   Metadata Enrichment AI Agent - several fixes improve usability and reliability.
+            -   The enrichment review list now shows the asset name and type.
+            -   Confidence scores now include the reasoning behind them.
+            -   Publishing or rejecting enrichments now shows accurate messages.
+            -   Email notifications are now consistent.
 -   **Version 2.1.1 - October 2026**
     -   New
         -   Enrich your catalog with AI—use Otto to accelerate catalog curation with AI-powered enrichment. Enrich asset names and descriptions across multiple assets in a single request, review AI-generated recommendations, and publish richer metadata to your catalog faster and with less manual effort.

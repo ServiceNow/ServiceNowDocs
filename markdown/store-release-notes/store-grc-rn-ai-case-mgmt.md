@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-ai-case-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the AI Case Management application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 23.4.0 - December 2026 \(Brazil\)**
+    -   New:
+        -   Converted the application code to support Fluent migration and facilitate AI-assisted development.
+        -   AI Response Assist for Smart Assessment is disabled by default and no longer activates automatically during installation or upgrade. Customers can enable it through Now Assist Admin or AI Admin Hub.
+        -   Other AI skills and agents will be inactive by default.
 -   **Version 23.1.1 - October 2026 \(Brazil\)**
 
     Fixed: Handled AI case admin access issues to AI Inquiries on AI Case Management application.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-som-customer-engagement-sequences.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,15 @@ Version history for the Customer Engagement Sequences application on the Service
 
 ## Version history
 
+-   **Version 2.3.8 - December 2026**
+    -   New: There are no new features in this release.
+    -   Changed:
+        -   Clearer error messages when creating a sequence. If a sequence process can't be created, users now see a plain, friendly error message instead of raw internal error text.
+        -   More reliable Sequence workspace behavior. Several workspace scripts now handle edge cases more consistently. For example, the playbook activity picker now gets an empty result instead of an undefined value when no playbook matches the current context.
+    -   Fixed:
+        -   Opening a Sequence Task record from Sequence → Details → Sequence Tasks and switching to the Sequence Steps tab showed "Access Denied" in the header instead of the Sequence Task number. The tab now shows the Sequence Task number and the expected steps. Users who don't have access to the page see an error message instead.
+        -   Sequence Steps record had no title. The header is now filled in from the record's Sequence field, using the CRM Workspace header configuration.
+        -   Minor security, performance fixes.
 -   **Version 2.3.1 - September 2026**
     -   New: Demo data for email-based sequences, giving teams a ready-made path to test and demo email engagement without building one from scratch.
     -   Fixed: Minor defects.

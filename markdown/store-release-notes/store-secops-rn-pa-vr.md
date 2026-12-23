@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-pa-vr.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Security Operations Performance Analytics for Vulnerabil
 
 ## Version history
 
+-   **Version 30.3.4 - December 2026**
+    -   Fixed:
+        -   After the historical data collection job is run manually, the Vulnerabilities tile on the Vulnerability Management analytics dashboard now doesn't stay blank.
+        -   Scan coverage now determines active configuration items from CSDM lifecycle fields instead of operational status.
 -   **Version 30.3.3 - September 2026**
     -   Fixed:
         -   Exception Approval dashboards have been migrated to the new data schema.

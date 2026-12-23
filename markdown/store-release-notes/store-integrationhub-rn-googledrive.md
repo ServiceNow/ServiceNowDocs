@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-googledrive.html
 release: store
 topic_type: reference
-last_updated: "2025-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,9 +18,13 @@ Version history for the Integration Hub Google Drive Spoke on the ServiceNow Sto
 
 ## Version history
 
+-   **Version 2.3.1 - December 2026**
+
+    Fixed: Deactivated Google Drive Spoke AI agents by default
+
 -   **Version 2.3.0 - September 2025**
 
-    Fixed - Required ACL\(s\) or Role\(s\) for agents.
+    Fixed: Required ACL\(s\) or Role\(s\) for agents.
 
 -   **Version 2.2.1 - July 2025**
 

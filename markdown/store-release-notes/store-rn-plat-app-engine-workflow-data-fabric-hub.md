@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-app-engine-workflow-data-fabric-hub.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Workflow Data Fabric version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,15 @@ Version history for the Workflow Data Fabric Hub application on the ServiceNow S
 
 ## Version history
 
+-   **Version 4.0.5 - December 2026 \(Australia, Brazil\)**
+    -   Fixed problems
+        -   Admins no longer get an intermittent "To create a data fabric table in the global scope, you need admin permissions" error in Data assets.
+        -   Fixed the issue that caused "Transaction cancelled: maximum execution time exceeded" errors.
+        -   Improved input validation on the Zero Copy Connector connection form.
+        -   When a refresh fails, the generated error message provides specific information on what went wrong.
+        -   Connector cards provide explanation on what the REST tag means.
+    -   Security
+        -   Strengthened access controls for connector operations and connector configuration records.
 -   **Version 4.0.3 - September 2026 \(Australia, Brazil\)**
     -   Add support for Rest based Connector Zero copy connectors \[Family release changes available in AP6, Brazil\]
     -   Add support for personal auth for Zero copy connectors \[Family release changes available in AP6, Brazil\]

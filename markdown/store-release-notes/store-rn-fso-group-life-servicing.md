@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-group-life-servicing.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Group Life Servicing on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 3.1.2 - December 2026**
+    -   Fixed:
+        -   Coverage value, new premium, new sum assured, and new number of members on Group Life case lines now reject zero and negative values. The field shows an error and clears when you enter a value, and Mark Complete is blocked if any line contains an invalid value.
+        -   Cancelling a Group Life case now collects Work notes in the confirmation dialog, so Work notes no longer stay mandatory after a cancelled attempt.
 -   **Version 3.1.1 - September 2026**
 
     Changed: Updated internal application components to support ongoing platform enhancements

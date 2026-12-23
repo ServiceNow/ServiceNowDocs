@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-app-engine-aes-table-builder.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform App Engine version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,14 @@ Version history for the Table Builder on the ServiceNow Store .
 
 ## Version history
 
+-   **Version 30.2.1 - December 2026**
+    -   Fixed:
+        -   Field Settings loads for Price fields.
+        -   Client scripts appear on Form Builder’s Policies and Rules tab.
+        -   Switching form views in Form Builder no longer causes an endless refresh.
+        -   Form Builder no longer shows an incorrect Timer warning for the Time worked field.
+        -   Updating a choice in the App Engine Studio data list view no longer changes its label.
+        -   The domain picker lists domains without your having to open the scope picker first.
 -   **Version 30.1.1 - October 2026**
 
     Deprecate PDF extractor and related trigger points.

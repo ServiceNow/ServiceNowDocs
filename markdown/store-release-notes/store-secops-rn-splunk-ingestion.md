@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-splunk-ingestion.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,19 @@ Version history for the Splunk Enterprise Event Ingestion for Security Operation
 
 ## Version history
 
+-   **Version 11.6.8 - December 2026**
+    -   Fixed:
+        -   Fixed raw event handling so a malformed record is marked as an error and the remaining records in the job continue processing.
+        -   Fixed stale field-import completion status and numeric retry arithmetic or comparison, so exhausted items are not repeatedly selected.
+        -   Applied initialization overrides correctly. Numeric settings are validated with safe defaults while retaining documented zero-value compatibility.
+        -   Read access to the queue run timeout, queue item retries, and query job count limit settings is now limited to SecOps roles.
+        -   Saving an event profile with an increment less than 1 minute is now rejected on every path, including list edit, import, and scripted updates. Previously, this check applied only on the form.
+        -   Duplicate alerts are now blocked across active event profiles, including when another active profile has no alerts selected. Previously, the duplicate could be saved.
+        -   Switching an integration’s authentication from Basic to Token now validates correctly on later saves.
+        -   Splunk V2 can exclude retired or decommissioned CIs from newly ingested Security Incidents when the installed Security Support Common app supports status-aware lookup and its retired-CI filter property for SIEM is enabled. The property defaults to true, so on upgrade, retired CIs stop attaching to new Security Incidents in those installations. Filtered CIs are not recreated as unmatched CIs.
+        -   Operational CIs continue to attach, and unknown sources continue to create unmatched CIs.
+        -   With an older Security Support Common app that lacks the status-aware API, Splunk retains legacy CI lookup and attachment behavior; filtering is not enforced.
+        -   Customization notice: Custom configuration item \(CI\) field scripts that return nil or throw an error no longer fall back to the raw source value to create an unmatched CI. Review any custom CI translations in the profile and global field mappings during the upgrade to confirm they behave as intended.
 -   **Version 11.6.7 - September 2026**
 
     Fixed: A minor issue in the configuration item and affected user values.

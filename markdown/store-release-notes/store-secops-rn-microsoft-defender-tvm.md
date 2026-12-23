@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-microsoft-defender-tvm.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,16 @@ Version history for the Security Operations Vulnerability Response Integration w
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 31.4.13 - December 2026 \(USEM\)**
+    -   Fixed:
+        -   Fixed an issue where the Microsoft TVM vulnerability \(CVE\) integration could fail intermittently, so the import now completes reliably.
+        -   Fixed an issue where Azure virtual machines imported from Microsoft TVM had no cloud resource type, which caused cloud assets to be undercounted in licensing usage.
+        -   Improved the performance of Microsoft TVM imports by reducing repeated lookups of cloud provider and asset category data.
+        -   Fixed a missing translation of the "Since" label in the Vulnerability Response integration overview time filters.
+-   **Version 3.0.7 - December 2026**
+
+    Fixed: Improved the Microsoft Threat and Vulnerability Management machine vulnerability integrations \(Delta Import and Full Import\) so you can limit what they import. You can now choose which severities to import \(Critical, High, Medium, Low\) or apply your own filter. Large tenants can also split one integration into several smaller runs by severity. By default, with no options selected, all vulnerabilities are still imported as before. Paging also continues to the next page when a page returns no results.
 
 -   **Version 31.4.11 - November 2026 \(USEM\)**
     -   Fixed:

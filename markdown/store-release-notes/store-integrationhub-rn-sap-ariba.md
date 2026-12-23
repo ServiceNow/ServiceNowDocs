@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-ariba.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,15 @@ Version history for the SAP Ariba spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 1.15.2 - December 2026**
+    -   Fixed:
+        -   Limit and Offset inputs logic for Look up Approvals Status with User action
+        -   Data mapping of Order-by input for Look up Purchase Groups Stream action
+        -   Multi-item Schema for multiple items to be properly sent for Create Requisition action
+        -   Upstream Suppliers Stream action's pagination logic
+        -   Post-processing mapping logic for Look up Export Task action
+        -   Update Event State validates Reopen with mandatory input field\(s\) of Length of Time or Unit of Time
+        -   Deactivated AI Agents by default
 -   **Version 1.15.1 - October 2026**
     -   Fixed:
         -   Create Job: Support an optional input 'Page Token'

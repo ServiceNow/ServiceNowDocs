@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-som-quote-experience.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,11 +18,21 @@ Version history for the ServiceNow® Quote Experience application on the Service
 
 ## Version history
 
--   **Version 2.3.1 - November 2026 \(Australia\)**
+-   **Version 2.4.0 - December 2026 \(Australia\)**
+    -   Create Quote from Account or Quote List: Users can create new quotes directly from an account record or the quote list, providing more flexible entry points into the quoting process.
+    -   Configurable Loading Label for Done Configuring Button: Administrators can customize the loading label displayed on theDone Configuring button in the Add Products flow to provide clearer feedback while configuration is being completed.
+    -   Automated Document Generation Configuration: Simplifies the setup of document generation in Quote Experience by automating configuration steps and reducing manual effort.
+    -   Configurable Line-Level Button Position: Quote transaction layouts now support configuring line-level buttons to appear at the beginning or end of a line, with the end as the default position.
+-   **Version 1.4.0 - December 2026 \(Zurich\)**
+    -   Create Quote from Account or Quote List: Users can create new quotes directly from an account record or the quote list, providing more flexible entry points into the quoting process.
+    -   Configurable Loading Label for Done Configuring Button: Administrators can customize the loading label displayed on theDone Configuring button in the Add Products flow to provide clearer feedback while configuration is being completed.
+    -   Automated Document Generation Configuration: Simplifies the setup of document generation in Quote Experience by automating configuration steps and reducing manual effort.
+    -   Configurable Line-Level Button Position: Quote transaction layouts now support configuring line-level buttons to appear at the beginning or end of a line, with the end as the default position.
+-   **Version 2.3.3 - November 2026 \(Australia\)**
 
     Platform Stability &amp; Performance – Addressed reported defects and implemented performance improvements to enhance system reliability and responsiveness.
 
--   **Version 1.3.1 - November 2026 \(Zurich\)**
+-   **Version 1.3.3 - November 2026 \(Zurich\)**
 
     Platform Stability &amp; Performance – Addressed reported defects and implemented performance improvements to enhance system reliability and responsiveness.
 

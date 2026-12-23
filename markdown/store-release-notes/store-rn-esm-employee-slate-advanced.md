@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-employee-slate-advanced.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,17 @@ Version history for the ServiceNow® Employee Slate Advanced application on the 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 2.6.1 - December 2026**
+    -   New:
+        -   Modernized News/Events detail page with enhanced engagement features. The News/Events detail page in EmployeeWorks now displays updated headers, improved padding, and a polished comments and reactions section. Users can view a floating panel listing those who reacted to articles, and access a sidebar with RSVP/Waitlist handling for events. The page supports mobile devices and offers customizable themes.
+        -   AIUX widgets for news/event content and engagement. New widgets display news and event content with AIUX theming, show categories, and provide engagement metrics including reactions, comments, and views. Users can interact with comments, reply, react, report, and load more comments, with a modal for reaction summaries.
+        -   Microsite publishing in EmployeeWorks topic pages. Admins can now publish rich content microsites directly to EmployeeWorks topic pages using the Content Publishing flow. Microsite content can be built, audience and visibility defined, and published for users to view within topic pages.
+        -   Favorites functionality across EmployeeWorks. Employees can now favorite KB articles, catalog items, topic pages, and apps wherever they appear. A dedicated Favorites page provides search and filtering by type. Existing Employee Center favorites are available from day one, and admin configuration controls favoritable content types.
+        -   Favorite action and filters in Applications page. The Applications page now displays a favorite action for each item, reflecting the user's saved state. Items favorited in Employee Center appear as filled, and users can filter applications by favorites.
+-   **Version 2.5.4 - November 2026**
+
+    Added the EmployeeWorks experience in Now Mobile support.
 
 -   **Version 2.5.3 - November 2026**
     -   1. View tasks, requests, and topics from all connected ServiceNow instances in EmployeeWorks.

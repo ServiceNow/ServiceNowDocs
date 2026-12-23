@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-workplace-space-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 17
+last_updated: "2026-12-17"
+reading_time_minutes: 19
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,32 @@ Version history for the Workplace Space Management application on the ServiceNow
 
 ## Version history
 
+-   **Version 1.20.37 - December 2026**
+    -   Fixed:
+        -   Creating a location without a parent copied every unassigned cost center and department allocation onto it.
+        -   The All Space Requests filter panel in Workplace Central showed each fixed filter twice after an upgrade.
+        -   Scenario plans let planners set Permanent or Flex on spaces other than workspaces and desks, and the system discarded the value on deploy.
+        -   In scenario plans, allocation colors did not appear after a planner switched floors.
+        -   A space record tab showed the unsaved-changes indicator after a user viewed Allocations and switched tabs without editing.
+        -   Open scenario plan, from My Approvals, showed "Page not found".
+        -   In Building Overview, filtering by a department with no allocations on the floor gave no feedback.
+        -   KPI configurations of the sum or average type could be saved with an empty computation field.
+        -   Scenario readers saw tabs whose lists they could not access, and the loader kept spinning.
+        -   Selecting a room in the Spaces list opened an empty default view.
+        -   A building with no map still showed the Floor map tab.
+        -   After planners allocated several spaces to a neighborhood, space colors and legend counts stayed outdated until a refresh, and clicking a space did not fill the move form.
+        -   Floor plans in Space Planning sometimes showed the wrong building or disappeared when planners zoomed.
+        -   Space assist requests appeared before the requester selected spaces from the recommendations.
+        -   Resize and move buttons in scenario planning were available to users who do not own the scenario.
+        -   At higher zoom levels, the Next and Cancel buttons in schedule plans could not be selected.
+        -   The Open Map Studio button appeared for users without the map administrator role.
+        -   Scenario readers saw the "Move to" action, and resulted in an error.
+        -   Filtering the Space Deployment Plan by Workplace case failed with an insufficient-access message
+        -   Removing a user assignment from Edit user assignments in a neighborhood scenario showed a success message but did not delete the assignment.
+        -   Assigning a user without a workplace profile location to a building and neighborhood from the Users tab of the floor map did not create a neighborhood assignment.
+        -   Selecting None of the above after receiving space recommendations closed the workplace case as Closed - Incomplete, instead of Closed - Complete..
+        -   Corrected translation issues in labels and messages.
+        -   Security fixes.
 -   **Version 1.20.30 - October 2026**
 
     Fixed: Translation strings throughout the Space Management application now display correctly across all supported languages.

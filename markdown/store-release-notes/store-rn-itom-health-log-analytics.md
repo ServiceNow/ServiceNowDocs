@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-health-log-analytics.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 14
+last_updated: "2026-12-17"
+reading_time_minutes: 15
 breadcrumb: [ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,16 @@ Version history for the Health Log Analytics application on the ServiceNow Store
 
 ## Version history
 
+-   **Version 41.0.12 - December 2026**
+    -   New:
+        -   Configurable sustain duration for alertsOperators can configure a sustain duration between 15 and 60 minutes, in 5-minute increments, when providing Sustained Alert feedback. The selected duration is displayed on the alert and can be edited.
+        -   Automated ITOM Gateway prerequisite setupHealth Log Analytics \(HLA\) Modern Context Protocol \(MCP\) tools now automate ITOM Gateway prerequisite configuration, replacing the manual setup.
+        -   Notification for missing streaming metricsThe system displays a warning banner when log streaming metrics are not being collected, informing customers of the issue and recommended actions.
+        -   Operator notifications on MID-less token statusExpiration dates for OpenTelemetry \(OTEL\) ingest integration tokens now map to status indicators. If a token is expired, activation is blocked and an error message is displayed. Users who have the Event Management admin role can now read ICS token alias records for MID-less data inputs.
+    -   Changed:
+        -   Enhanced alert creation validationThe alert creation process now validates the existence of related incidents and checks alert content for accuracy, improving reliability and grouping logic.
+        -   Improved MCP tool annotationsOTEL ingest MCP tools now include annotations and usage hints for improved clarity.
+    -   Fixed: Custom alert rules using multi-word filter values now correctly create alerts on matching logs.
 -   **Version 40.5.2 - November 2026**
     -   Fixed:
         -   PRB2088354: Fixed message label publish and test timing issues.
