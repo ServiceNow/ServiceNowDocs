@@ -123,6 +123,12 @@ ServiceNow CPQ October 30, 2026 release notes include new enhancements and bug f
 ServiceNow CPQ November 6, 2026 release notes include bug fixes.
 -   **[ServiceNow CPQ 2026/11/13 release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/other/markdown/other-release-notes/oob-rn-logik-ai-2026-11-13-.md)**  
 ServiceNow CPQ November 13, 2026 release notes include bug fixes.
+-   **[ServiceNow CPQ 2026/11/20 release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/other/markdown/other-release-notes/oob-rn-logik-ai-2026-11-20-.md)**  
+ServiceNow CPQ November 20, 2026 release notes include bug fixes.
+-   **[ServiceNow CPQ 2026/12/04 release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/other/markdown/other-release-notes/oob-rn-logik-ai-2026-12-04-.md)**  
+ServiceNow CPQ December 4, 2026 release notes include new enhancements and bug fixes.
+-   **[ServiceNow CPQ 2026/12/11 release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/other/markdown/other-release-notes/oob-rn-logik-ai-2026-12-11-.md)**  
+ServiceNow CPQ December 11, 2026 release notes include new enhancements.
 
 **Parent Topic:**[OOB Other release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/other/markdown/other-release-notes/sn-oob-rn.md)
 
