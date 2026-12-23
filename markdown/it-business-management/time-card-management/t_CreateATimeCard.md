@@ -44,7 +44,7 @@ Time cards can be created automatically or manually.
             In **Project Task**, **Incident**, **Problem**, and **Change** records, the [**Time worked**](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/time-card-management/c_RecordTimeWorked.md) field does not appear by default and must be configured on the form.
 
     -   By scheduled job: Configure time cards for the project tasks to be generated automatically for users through a [scheduled job](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/time-card-management/auto-generate-time-cards.md). Only the admin can configure a scheduled job.
-    **Note:** Time cards cannot be created automatically when you use the mobile interface. Use the desktop interface if you want to use the automatic time card feature.
+    **Note:** Time cards can't be created automatically when you use the mobile interface. Use the desktop interface if you want to use the automatic time card feature.
 
 -   Manual: Create a time card for each task and enter the time manually.
 
@@ -52,42 +52,42 @@ Time cards can be created automatically or manually.
 
 1.  Create the time card using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d174288e216">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d176922e221">
 
 Option
 
-</th><th align="left" id="d174288e219">
+</th><th align="left" id="d176922e224">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d174288e225">
+</th></tr></thead><tbody><tr><td id="d176922e230">
 
 **From the Time Sheet Portal**
 
 </td><td>
 
-1.  Navigate to **Time Sheets** &gt; **Time Sheet Portal**.
+1.  Navigate to **All** &gt; **Time Sheets** &gt; **Time Sheet Portal**.
 2.  Open the week on the **Calendar** for which you want to create the time card.
 
 
-</td></tr><tr><td id="d174288e255">
+</td></tr><tr><td id="d176922e267">
 
 **From a Time sheet related list**
 
 </td><td>
 
 1.  Open the time sheet that you want to create the time card for.
-2.  In the **Time Cards** related list, click **New**.
+2.  In the **Time Cards** related list, select **New**.
 
 
-</td></tr><tr><td id="d174288e279">
+</td></tr><tr><td id="d176922e296">
 
 **From a Time sheet related link**
 
 </td><td>
 
 1.  Open the time sheet for which you want to create the time card.
-2.  Click any of the following related links:
+2.  Select any of the following related links:
 
     -   **Generate Time Cards**: This option generates the time cards for all project tasks assigned to the user for the time sheet week. With this option, time cards are generated only for the project tasks that are in progress or planned in that week.
     -   **Copy from previous time sheet**: This option [copies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/time-card-management/copy-time-sheet.md) all the time cards \(for project and non-project tasks\) from a selected time sheet.
@@ -195,7 +195,7 @@ Select a resource assignment assigned to the user. When the time card is approve
 
 
 </td></tr></tbody>
-</table>3.  Click **Submit**.
+</table>3.  Select **Submit**.
 
 
 ## Result
@@ -205,7 +205,7 @@ Select a resource assignment assigned to the user. When the time card is approve
 
 ## What to do next
 
-After the time card is created, the hours for that task can be incremented automatically from the **Time worked** field in the task record. The time sheet policy **Auto fill time card with time worked entries** controls the way the time is updated in time cards. The policy is set to false by default. If automatic updates for time worked are not configured, the user must manually update the time card.
+After the time card is created, the hours for that task can be incremented automatically from the **Time worked** field in the task record. The time sheet policy **Auto fill time card with time worked entries** controls the way the time is updated in time cards. The policy is set to false by default. If automatic updates for time worked aren't configured, the user must manually update the time card.
 
 -   **[Copy time cards from a previous time sheet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/time-card-management/copy-time-sheet.md)**  
 You can copy time cards from an existing time sheet, which copies all the time cards \(for project and non-project tasks\) from a selected time sheet.

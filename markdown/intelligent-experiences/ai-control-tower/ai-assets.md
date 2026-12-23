@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI assets
@@ -28,7 +28,7 @@ Explore the AI assets view page and its sections:
 -   [AI strategies and goals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/ai-strategies-and-goals.md)
 -   [AI Task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/ai-task-all-security-tasks.md)
 
-For information on Control Tower playbook workflow, see [Create a Playbook workflow in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/create-a-playbook-workflow-for-now-assist-approvals.md).
+For information on Super Intelligence Control Tower playbook workflow, see [Create a Playbook workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/create-a-playbook-workflow-for-now-assist-approvals.md).
 
 For information on creating Now Assist approvals task, see .
 

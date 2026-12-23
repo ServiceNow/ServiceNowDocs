@@ -11,6 +11,7 @@ last_updated: "2026-04-21"
 reading_time_minutes: 2
 keywords: [Integrate, Now, Virtual, Agent, Google, Chat, Self-configured bot]
 breadcrumb: [Configuring your Conversational Integration with Google Chat, Conversational Integration with Google Chat, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrate Virtual Agent with Google Chat using the self-configured bot

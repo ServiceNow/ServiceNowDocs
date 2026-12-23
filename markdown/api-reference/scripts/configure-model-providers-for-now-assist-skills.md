@@ -7,7 +7,7 @@ release: zurich
 product: Scripts
 classification: scripts
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Configure, ServiceNow Otto for Code, Scripting, API implementation, API implementation and reference]
 ---
@@ -46,15 +46,15 @@ Set the default AI model providers for Now Assist skills in your instance throug
 
 4.  Select a model provider for either all skill groups or just a specific skill group.
 
-<table id="choicetable_nkr_m3k_zfc"><thead><tr><th align="left" id="d717591e197">
+<table id="choicetable_nkr_m3k_zfc"><thead><tr><th align="left" id="d720017e197">
 
 Choice
 
-</th><th align="left" id="d717591e200">
+</th><th align="left" id="d720017e200">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d717591e206">
+</th></tr></thead><tbody><tr><td id="d720017e206">
 
 **Select a model provider for all the skill groups and skills in the instance.**
 
@@ -65,7 +65,7 @@ Description
 3.  Select **Save and activate**.
  \[Omitted image "now-assist-code-llm-instance.png"\] Alt text: Select a model provider for all the skill groups and skills in the instance.
 
-</td></tr><tr><td id="d717591e242">
+</td></tr><tr><td id="d720017e242">
 
 **Select a model provider for a specific skill group.**
 
@@ -79,7 +79,7 @@ Description
 
 \[Omitted image "now-assist-code-llm-customize-skill-group.png"\] Alt text: Select model provider for a skill group.
 
-</td></tr><tr><td id="d717591e284">
+</td></tr><tr><td id="d720017e284">
 
 **Select a model provider for a specific skill.**
 

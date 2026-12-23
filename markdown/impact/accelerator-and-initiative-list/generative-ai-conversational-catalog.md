@@ -20,7 +20,7 @@ The Generative AI -Virtual Agent Conversational Catalog Accelerator provides gui
 
 Generative AI – Virtual Agent Conversational Catalog assists Impact customers in identifying request catalog items that are compatible with the conversational catalog experience in their Virtual Agent. Includes interactions with ServiceNow Impact Platform Architect and personalized content.
 
-Refer to  for additional information.
+Refer to [Catalog Conversational Coverage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/using-catalog-conversational-experience.md) for additional information.
 
 **Note:** This Accelerator is available for Impact Advanced and Total packages.
 

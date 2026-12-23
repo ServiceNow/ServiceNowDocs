@@ -40,15 +40,15 @@ Role required: sn\_sec\_tisc.analyst
     -   Another option to view the **New Node** functionality is to view from the investigation canvas page directly.
 6.  To create a node, select the appropriate **Entity Category** and **Entity Type**.
 
-<table id="choicetable_y4f_vd5_zfc"><thead><tr><th align="left" id="d135393e151">
+<table id="choicetable_y4f_vd5_zfc"><thead><tr><th align="left" id="d138906e151">
 
 Field
 
-</th><th align="left" id="d135393e154">
+</th><th align="left" id="d138906e154">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d135393e160">
+</th></tr></thead><tbody><tr><td id="d138906e160">
 
 **Entity Category**
 
@@ -56,7 +56,7 @@ Description
 
 Select the entity category such as Observable, or Object.
 
-</td></tr><tr><td id="d135393e169">
+</td></tr><tr><td id="d138906e169">
 
 **Entity Type**
 

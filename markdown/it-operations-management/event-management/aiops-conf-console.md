@@ -1,5 +1,5 @@
 ---
-title: Configure Event Management using ServiceNow Otto for Setup
+title: Configure Event Management using Setup Agent
 description: The ITOM Configuration console gives administrators a single place to complete all Event Management setup steps — from installing plugins to configuring alert automations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/event-management/aiops-conf-console.html
@@ -7,12 +7,12 @@ release: zurich
 product: Event Management
 classification: event-management
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
-# Configure Event Management using ServiceNow Otto for Setup
+# Configure Event Management using Setup Agent
 
 The ITOM Configuration console gives administrators a single place to complete all Event Management setup steps — from installing plugins to configuring alert automations.
 

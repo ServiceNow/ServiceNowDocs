@@ -38,7 +38,7 @@ If you’re having trouble installing the app, ensure that these dependent plugi
 
 ## Spoke version
 
-Amazon EBS spoke v1.0.2 is the latest version.
+Amazon EBS spoke v1.0.3 is the latest version.
 
 ## Supported version
 

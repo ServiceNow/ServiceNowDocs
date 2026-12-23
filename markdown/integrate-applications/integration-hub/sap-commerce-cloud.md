@@ -45,7 +45,7 @@ If you’re having trouble installing the app, ensure that these dependent plugi
 
 ## Spoke version
 
-[SAP Commerce Cloud Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/integration-hub/sap-commerce-cloud.md) v1.1.0 is the latest version.
+[SAP Commerce Cloud Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/integration-hub/sap-commerce-cloud.md) v1.1.2 is the latest version.
 
 ## Spoke actions
 

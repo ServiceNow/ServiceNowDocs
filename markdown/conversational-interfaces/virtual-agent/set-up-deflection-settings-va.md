@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 2
 breadcrumb: [Using the deflection topic block, Case and incident deflection, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create deflection configurations and patterns

@@ -7,8 +7,8 @@ release: zurich
 product: Cloud Account Management
 classification: cloud-account-management
 topic_type: task
-last_updated: "2025-07-31"
-reading_time_minutes: 3
+last_updated: "2026-09-10"
+reading_time_minutes: 4
 breadcrumb: [Creating a cloud account, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
 ---
 
@@ -26,7 +26,7 @@ Role required: sn\_itom\_cam.cw\_admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Cloud Workspace** &gt; **Requests**.
+1.  Navigate to **All** &gt; **Cloud Workspace** &gt; **Manage and Configure** &gt; **Requests** &gt; **All requests**.
 
 2.  On the Account requests page, select the **Approved requests** tile.
 
@@ -36,24 +36,24 @@ Role required: sn\_itom\_cam.cw\_admin
 
     |Field|Description|
     |-----|-----------|
-    |Cloud Provider|This field is automatically set to the cloud provider platform in the request.|
+    |Cloud Provider|Cloud provider platform in the request.|
     |CAM configuration|Configuration name of the cloud organization.|
-    |Organizational unit \(appears for AWS\)|Organizational unit \(OU\) are the list of units populated automatically after discovery is run.|
-    |GovCloud Organization \(appears for AWS GovCloud requests\)|The AWS GovCloud organization to which the GovCloud account will be invited.|
-    |GovCloud Organizational unit \(appears for AWS GovCloud requests\)|The Organizational unit \(OU\) to which the GovCloud account will be moved.|
-    |Management group \(appears for Azure\)|Management groups help you manage multiple subscriptions by applying governance settings that automatically apply to all subscriptions within them. This field is automatically set to the management group found after discovery is performed.|
+    |Organizational unit \(appears for AWS\)|List of units populated automatically after discovery is run.|
+    |Management group \(appears for Azure\)|Management group found after discovery is performed. Management groups help you manage multiple subscriptions by applying governance settings that automatically apply to all subscriptions within them.|
+    |Target GovCloud organization \(appears only for AWS GovCloud requests\)|GovCloud organization in which the new GovCloud account is placed.|
+    |Target GovCloud organizational unit \(appears only for AWS GovCloud requests\)|Organizational unit in the GovCloud organization to which the new GovCloud account is moved.|
 
 5.  If you are provisioning an Azure account, determine whether to use an existing billing account or create and add a new billing account.
 
-<table id="choicetable_ovb_tlr_dfc"><thead><tr><th align="left" id="d155233e217">
+<table id="choicetable_ovb_tlr_dfc"><thead><tr><th align="left" id="d162150e235">
 
 Option
 
-</th><th align="left" id="d155233e220">
+</th><th align="left" id="d162150e238">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d155233e226">
+</th></tr></thead><tbody><tr><td id="d162150e244">
 
 **Add an existing billing account**
 
@@ -61,7 +61,7 @@ Action
 
 Select an existing account from the drop-down list.
 
-</td></tr><tr><td id="d155233e235">
+</td></tr><tr><td id="d162150e253">
 
 **Create and add a new single account**
 
@@ -74,7 +74,7 @@ Select an existing account from the drop-down list.
 5.  Select **Add**.
 
 
-</td></tr><tr><td id="d155233e280">
+</td></tr><tr><td id="d162150e298">
 
 **Create and add new bulk accounts**
 
@@ -95,15 +95,15 @@ Select an existing account from the drop-down list.
 
     An enrollment account is a management unit within a billing account for organizations with an Enterprise Agreement \(EA\). It organizes and controls Azure subscriptions and resources.
 
-<table id="choicetable_x33_4wr_dfc"><thead><tr><th align="left" id="d155233e370">
+<table id="choicetable_x33_4wr_dfc"><thead><tr><th align="left" id="d162150e387">
 
 Option
 
-</th><th align="left" id="d155233e373">
+</th><th align="left" id="d162150e390">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d155233e379">
+</th></tr></thead><tbody><tr><td id="d162150e396">
 
 **Enrollment account**
 
@@ -111,7 +111,7 @@ Action
 
 Select an existing account.
 
-</td></tr><tr><td id="d155233e388">
+</td></tr><tr><td id="d162150e405">
 
 **Create and add a new single account**
 
@@ -125,7 +125,7 @@ Select an existing account.
 6.  Select **Add**.
 
 
-</td></tr><tr><td id="d155233e437">
+</td></tr><tr><td id="d162150e454">
 
 **Create and add new bulk accounts**
 
@@ -152,8 +152,18 @@ Select an existing account.
 
 9.  In the dialog box, confirm the provisioning request by selecting **Yes**.
 
+    The following email notifications are sent:
+
+    -   Request Completed Notification: sent to the requester when the request is completed.
+    -   Request Completed With Errors Notification: sent to the ITOM CW Admin Group when the request is completed with provisioning errors.
+    -   Request Error Notification: sent to the ITOM CW Admin Group when the request encounters an error.
 
 ## Result
 
-Based on the defined context, Cloud Account Management creates a subscription account within the specified cloud organization and AWS organization unit or Azure management group.
+-   Based on the defined context, Cloud Account Management creates a subscription account within the specified cloud organization and AWS organization unit or Azure management group
+-   When an Azure subscription is requested through Cloud Account Management, an alias is appended to the request name. The alias consists of an 8-character randomly generated suffix. For example: `CWSAREQ0000001-businessapp1-UEFwnlF8`.
+
+-   A monthly budget is created for both AWS accounts and Azure subscriptions when the request includes a monthly budget amount. For the recipients of budget alerts, see [New cloud account request fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/cloud-account-management/account-creation-details.md).
+
+**Parent Topic:**[Creating a cloud account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/cloud-account-management/creating-an-account.md)
 

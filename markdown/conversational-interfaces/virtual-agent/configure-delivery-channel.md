@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 2
 breadcrumb: [Configuring Virtual Agent notifications, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure a delivery channel for Virtual Agent notification

@@ -229,7 +229,7 @@ You can select a producer from the list to view detailed information for that pr
 
 \[Omitted image "sc-dash-producer-page.png"\] Alt text: User interface for an individual producer page on the Stream Connect dashboard.
 
-Each individual consumer page has the following components.
+Each individual producer page has the following components.
 
 -   **20. Producer information section**
 

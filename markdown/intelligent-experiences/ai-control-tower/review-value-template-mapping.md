@@ -1,6 +1,6 @@
 ---
 title: Review a value template mapping
-description: Review and approve value template mapping for an AI asset.
+description: Review and approve value template mapping for an AI asset in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/review-value-template-mapping.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-02-03"
 reading_time_minutes: 1
-breadcrumb: [Using value templates, Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Using value templates, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Review a value template mapping
 
-Review and approve value template mapping for an AI asset.
+Review and approve value template mapping for an AI asset in Super Intelligence Control Tower.
 
 ## Before you begin
 
@@ -33,7 +33,7 @@ The AI steward reviews and validates the AI system's Value Templates to ensure:
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From Control Tower, open the AI assets view.
 

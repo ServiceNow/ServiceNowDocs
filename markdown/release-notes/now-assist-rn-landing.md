@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/now-assist
 release: zurich
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 10
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+reading_time_minutes: 11
+breadcrumb: [Product release notes]
 ---
 
 # Now Assist and agentic AI release notes
@@ -16,7 +16,7 @@ Now Assist and agentic AI product enhancements and updates in the Zurich release
 
 Now Assist brings generative AI capabilities to the ServiceNow AI Platform. With Now Assist, you can improve the productivity and efficiency in your organization, deliver better self-service, recommend actions and provide answers, and empower your users to search more effectively.
 
-**Important:** Some generative AI skills, AI agents, and agentic workflows are turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
 
 -   **[AI Desktop Actions release notes]()**  
 The ServiceNow® AI Desktop Actions application enables you to design, configure, and manage desktop actions to automate repetitive tasks. These desktop actions are executed by AI agents created in AI Agent Studio. AI Desktop Actions is a new application in the Zurich release.
@@ -105,5 +105,5 @@ The ServiceNow® AI Skill Kit application enables AI developers to create custom
 -   **[ServiceNow AI Lens release notes]()**  
 With ServiceNow AI Lens, which is a ServiceNow® Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

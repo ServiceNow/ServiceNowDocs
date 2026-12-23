@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-01-11"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Otto for Virtual Agent reference, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Multilingual support for voice assistants

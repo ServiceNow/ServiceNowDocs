@@ -183,15 +183,15 @@ You can't edit the **Shared** option and add or remove the users in the **Author
 
 6.  Provide access to users.
 
-<table id="choicetable_uvn_mw3_wbc"><thead><tr><th align="left" id="d643436e903">
+<table id="choicetable_uvn_mw3_wbc"><thead><tr><th align="left" id="d649348e903">
 
 Option
 
-</th><th align="left" id="d643436e906">
+</th><th align="left" id="d649348e906">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d643436e912">
+</th></tr></thead><tbody><tr><td id="d649348e912">
 
 **Provide access to all users in the Managed by group**
 
@@ -199,7 +199,7 @@ Action
 
 Select the **Shared** option.
 
-</td></tr><tr><td id="d643436e924">
+</td></tr><tr><td id="d649348e924">
 
 **Provide access to the selected users in the Managed by group**
 

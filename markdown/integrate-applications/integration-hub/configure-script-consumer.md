@@ -8,7 +8,7 @@ product: Integration Hub
 classification: integration-hub
 topic_type: task
 last_updated: "2025-07-31"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Using Stream Connect for Apache Kafka, Import and stream data, Integration Hub, Workflow Data Fabric]
 ---
 
@@ -82,6 +82,18 @@ Event consumer
 </td><td>
 
 Script to use to consume the messages received from the Kafka topic.
+
+</td></tr><tr><td>
+
+Turn on ECMAScript 2021 \(ES12\) mode
+
+</td><td>
+
+The ECMAScript 2021 \(ES12\) mode enables you to use the latest supported JavaScript features in the script.
+
+ If this option is turned off, you can use only the features supported by the application’s JavaScript mode.
+
+ The ECMAScript 2021 \(ES12\) mode is turned on by default.
 
 </td></tr><tr><td>
 

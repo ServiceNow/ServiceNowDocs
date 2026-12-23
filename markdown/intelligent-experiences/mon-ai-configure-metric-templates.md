@@ -27,7 +27,7 @@ For the full list of quality and safety metrics, see [Evaluation metrics](https:
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
 
 2.  Select the **Metric templates** sub-tab.
 

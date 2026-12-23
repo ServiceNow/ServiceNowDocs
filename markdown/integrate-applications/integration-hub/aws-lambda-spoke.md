@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-AWS Lambda spoke v1.1.3 is the latest version.
+AWS Lambda spoke v1.1.4 is the latest version.
 
 ## Spoke dependencies
 

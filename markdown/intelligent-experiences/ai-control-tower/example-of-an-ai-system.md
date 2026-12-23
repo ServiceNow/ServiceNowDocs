@@ -1,6 +1,6 @@
 ---
 title: Example of an AI system
-description: The Control Tower application and the AI Risk and Compliance application play a critical role in managing and governing the responsible use of AI systems, especially in high-stakes domains such as banking and finance.
+description: The Super Intelligence Control Tower application and the AI Risk and Compliance application play a critical role in managing and governing the responsible use of AI systems, especially in high-stakes domains such as banking and finance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/example-of-an-ai-system.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [AI systems, Definitions of AI asset inventory, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AI systems, Definitions of AI asset inventory, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Example of an AI system
 
-The Control Tower application and the AI Risk and Compliance application play a critical role in managing and governing the responsible use of AI systems, especially in high-stakes domains such as banking and finance.
+The Super Intelligence Control Tower application and the AI Risk and Compliance application play a critical role in managing and governing the responsible use of AI systems, especially in high-stakes domains such as banking and finance.
 
 While AI risks extend beyond banking and finance, consider an AI system for credit scoring in loan approval as an example. This system interacts with other models, interfaces, monitoring tools, and decision rules. The Control Tower solution along with the AI Risk and Compliance application can help to ensure compliance and responsible usage when the AI system is created, built, and deployed.
 

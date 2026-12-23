@@ -9,7 +9,7 @@ classification: service-mapping
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Application service analysis and maintenance using legacy Agent Workspace, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance analysis and maintenance using legacy Agent Workspace, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
 # View the change history of application services in legacy Agent Workspace
@@ -34,7 +34,7 @@ The default timeline range is the recent week. The upper limit of the time range
 
 The time range cannot contain more than 1 thousand changes. If there are more changes within the selected range, the history scale automatically adjusts to display 1 thousand changes.
 
-To view validation status of changes and changes to related items, like tracked configuration files, use the classic Service Mapping UI. For more information, see [View the change history of application services in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_ViewCIChanges.md) and [Compare two versions of an application service in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_CompareBS.md).
+To view validation status of changes and changes to related items, like tracked configuration files, use the classic Service Mapping UI. For more information, see [View service instance change history in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_ViewCIChanges.md) and [Compare service instance versions in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_CompareBS.md).
 
 ## Procedure
 
@@ -83,5 +83,5 @@ To view validation status of changes and changes to related items, like tracked 
             \[Omitted image "ws-map-history-select-CI.png"\] Alt text: Select CI to view corresponding change record in the Change history pane
 
 
-**Parent Topic:**[Application service analysis and maintenance using legacy Agent Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/service-analysis-maintenance-legacy-workspace.md)
+**Parent Topic:**[Service instance analysis and maintenance using legacy Agent Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/service-analysis-maintenance-legacy-workspace.md)
 

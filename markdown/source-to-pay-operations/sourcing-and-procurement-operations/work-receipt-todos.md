@@ -34,15 +34,15 @@ Role required: sn\_shop.shopper
 
 5.  Do one of these actions.
 
-<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d223526e116">
+<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d225095e116">
 
 Action
 
-</th><th align="left" id="d223526e119">
+</th><th align="left" id="d225095e119">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d223526e125">
+</th></tr></thead><tbody><tr><td id="d225095e125">
 
 **Received selected**
 
@@ -54,7 +54,7 @@ Confirms receipt of the selected orders. On the **Confirm receipt** window, fill
 -   **Date received**: Date when you received the items.
 
 
-</td></tr><tr><td id="d223526e152">
+</td></tr><tr><td id="d225095e152">
 
 **Received all**
 

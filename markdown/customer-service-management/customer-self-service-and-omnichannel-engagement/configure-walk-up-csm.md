@@ -18,7 +18,7 @@ Set up Walk-up Experience to match your organization's service requirements, inc
 
 ## Before you begin
 
-Role required: admin
+Role required: sn\_csm\_walkup.walkup\_admin
 
 ## About this task
 

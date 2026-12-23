@@ -49,12 +49,13 @@ The Amazon AWS - Subnet \(LP\) pattern creates the following relationships and r
 |---|------------|---|
 |Cloud Network \[cmdb\_ci\_network\]|Contains::Contained by|Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]|
 |Availability Zone \[cmdb\_ci\_availability\_zone\]|Contains::Contained by|Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]|
+|Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]|Connects to::Connected by|AWS Outpost Infrastructure \[cmdb\_ci\_aws\_outpost\_infrastructure\]|
 
 |CI|Field|Referenced CI|
 |---|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]|
 
-## AWS Tag discovery
+## AWS tag discovery
 
 The Amazon AWS - Subnet \(LP\) pattern collects tags and populates them in the Key Value \[cmdb\_key\_value\] table.
 
@@ -65,4 +66,9 @@ The Amazon AWS - Subnet \(LP\) pattern collects tags and populates them in the K
 |Configuration item \[configuration\_item\]|References the Cloud Subnet \[cmdb\_ci\_cloud\_subnet\] table.|
 
 **Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
+
+**Related topics**  
+
+
+[AWS Outpost pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/aws-outpost-pattern.md)
 

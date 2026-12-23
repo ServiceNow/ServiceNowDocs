@@ -7,7 +7,7 @@ release: zurich
 product: Scenario Planning in SPW
 classification: scenario-planning-in-spw
 topic_type: reference
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
 ---
@@ -26,6 +26,7 @@ Ensure that Strategic Planning is integrated properly with PPM, Agile Developmen
     -   The **Alignment table filter** \(for import\) and **Execution table filter** \(for export\) conditions are met.
     -   The **Active** flag in both the alignment integration and the table map is checked.
     -   The appropriate fields and choices are configured for each table map.
+    -   The planned start date of each milestone falls between the approved start and end dates of its project. Milestones outside this range aren't synced, and the Integration error logs show the Restrict planning item milestone business rule.
 -   If you want to view the **Execution URL** field, configure the alignment planning item record to view it.
 -   If the Execution URL field in your synced planning item\(s\) is blank, navigate to **All** &gt; **Strategic Planning** &gt; **Integrations** and select the required alignment integration. If any of the execution URL is missing, select the **Fix execution URL\(s\) for planning items** related link. This runs a job and updates the execution URL field.
 

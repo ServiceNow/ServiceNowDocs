@@ -32,15 +32,15 @@ Role required: admin
 
 3.  Edit an existing widget or create a widget to use it in scenario planning.
 
-<table id="choicetable_rl1_scr_dfc"><thead><tr><th align="left" id="d267275e96">
+<table id="choicetable_rl1_scr_dfc"><thead><tr><th align="left" id="d270663e96">
 
 Choice
 
-</th><th align="left" id="d267275e99">
+</th><th align="left" id="d270663e99">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d267275e105">
+</th></tr></thead><tbody><tr><td id="d270663e105">
 
 **Edit an existing widget**
 
@@ -50,7 +50,7 @@ Description
 2.  Edit the **Script** field to customize and fetch required financial information into the widget.
 
 
-</td></tr><tr><td id="d267275e126">
+</td></tr><tr><td id="d270663e126">
 
 **Create a widget**
 

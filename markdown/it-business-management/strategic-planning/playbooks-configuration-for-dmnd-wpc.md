@@ -100,7 +100,7 @@ This overview task covers the configuration of a demand process-specific playboo
 
 8.  If you override activities or actions, add the overrides to the Demand playbook experience.
 
-    Overrides that you add to another experience aren't available when the playbook runs in Next Experience for Demand Management. For more information, see [Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/playbook-experience-admins.md).
+    Overrides that you add to another experience aren't available when the playbook runs in Next Experience for Demand Management. For more information, see [Customizing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/playbook-experience-admins.md).
 
 9.  Select **Test** to test your playbook on the selected demand record and select `Demand playbook experience` as the Playbook preview.
 
@@ -120,7 +120,7 @@ The playbook runs for demands that match its trigger. Users see it on the **Play
 
 [Building playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/building-a-process.md)
 
-[Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/playbook-experience-admins.md)
+[Customizing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/playbook-experience-admins.md)
 
 [Playbooks in Next Experience for Demand Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/strategic-planning/playbooks-in-demand-workspace.md)
 

@@ -44,7 +44,7 @@ Ensure that you have installed and configured AI search for Workplace Service De
 
 7.  Click **Get Directions** for getting directions in a workplace.
 
-    **Note:** The **Get Directions** option appears only if the workplace has a floor map and you have configured a map provider \(**Indoor Mapping** or **Mappedin**\) in the Map Properties.
+    **Note:** The **Get Directions** option appears only if the workplace has a floor map and you have configured a map provider \(**Indoor Mapping**\) in the Map Properties.
 
 
 ## Result

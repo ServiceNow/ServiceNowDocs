@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-07-24"
 reading_time_minutes: 2
 breadcrumb: [Example Asset Refresh Virtual Agent conversation with notifications, Virtual Agent chat widget interface for NLU, Explore, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create the Open Incident workflow in the Asset Refresh topic

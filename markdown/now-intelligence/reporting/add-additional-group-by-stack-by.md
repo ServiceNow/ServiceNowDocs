@@ -7,7 +7,7 @@ release: zurich
 product: Reporting
 classification: reporting
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-14"
 reading_time_minutes: 2
 breadcrumb: [Advanced Core UI reporting topics, Reporting, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
 ---
@@ -22,13 +22,13 @@ Role required: itil, report\_user
 
 ## About this task
 
-**Note:** This topic refers to Core UI reports, not Platform Analytics data visualizations.
+**Note:** This topic refers to Core UI reports, not Platform Analytics data visualizations. In Platform Analytics experience, additional group by functionality is described in the data options for each visualization type.
 
 Configure **Additional group by** and **Stack by** choices that users can select when viewing the chart. Additional group bys can be added to any report that supports group bys \(such as bar or pie\) and to list reports as columns. When you configure an additional group by to a bar or horizontal bar, it is also added as an additional stack by. You can add variables and variable groups as additional group bys.
 
 **Note:**
 
--   Available **Stack by** fields are limited to catalog variables, reference fields, choice lists, and boolean values. Date/time, integer, long, string, list, and text fields cannot be used as stacked fields.
+-   Available **Stack by** fields are limited to catalog variables, reference fields, choice lists, and Boolean values. date/time, integer, long, string, list, and text fields cannot be used as stacked fields.
 -   You can see choices in the **Additional group by** list that do not appear in the main **Group by** list. The report does not support grouping or stacking by the extra fields you see. Unlike the main **Group by** choices, the **Additional group by** fields are not filtered. If you select an unsupported field, it has no effect.
 -   When you select an Additional Group by field on a report and then export that report, the export shows only the initial group by set on the report. It does not show the additional group by that you have selected.
 

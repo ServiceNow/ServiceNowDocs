@@ -187,7 +187,7 @@ Select **Fit** to ensure that the frame fits the image, maintaining its aspect r
 
 10. In the **Descriptive elements attributes** field, select **New** and do the following:
 
-    1.  Select **DataSourceID** in the **Name** field.
+    1.  Select **DataSourceId** in the **Name** field.
     2.  In the **Value** field, select a value as listed in the data source script.
     3.  Select **Save**.
     4.  Select **ElementIdentifier** in the **Name** field.

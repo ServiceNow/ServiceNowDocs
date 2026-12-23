@@ -1,14 +1,14 @@
 ---
 title: ServiceNow AI Experience Lab for VS Code release notes
-description: The ServiceNow AI Experience Lab for VS Code extension transforms how you build on the ServiceNow AI Platform. Scaffold experiences, pages, and widgets with framework intelligence built in, cutting development time and ensuring consistency across your projects. See the following sections for release notes by version.Page collections are now page variants, including a new \_variants folder for new projects.Create a page collection for an existing route using the command palette or the file explorer, without leaving the editor.The ServiceNow AI Experience Lab for VS Code is now named ServiceNow AI Experience Lab for VS Code.
+description: The ServiceNow AI Experience Lab for VS Code extension transforms how you build on the ServiceNow AI Platform. Scaffold experiences, pages, and widgets with framework intelligence built in, cutting development time and ensuring consistency across your projects. See the following sections for release notes by version.The ServiceNow AI Experience Lab for VS Code extension enables you to clone pages and widgets from your instance as a starting point and connect to instances that use multifactor authentication.Page collections are now page variants, including a new \_variants folder for new projects.Create a page collection for an existing route using the command palette or the file explorer, without leaving the editor.The ServiceNow AI Experience Lab for VS Code is now named ServiceNow AI Experience Lab for VS Code.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/servicenow-ai-experience-lab-for-vs-code-rn.html
 release: zurich
 topic_type: topic
 last_updated: "2026-08-06"
-reading_time_minutes: 2
-keywords: [ServiceNow AI Experience Lab for VS Code, ServiceNow AI Experience Lab for VS Code release notes, AI Experience Framework, Extend ServiceNow experiences]
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+reading_time_minutes: 3
+keywords: [ServiceNow AI Experience Lab for VS Code, ServiceNow AI Experience Lab for VS Code release notes, AI Experience Framework, Extend ServiceNow experiences, Lux Lab for VS Code release notes, Clone from Existing, Multifactor authentication]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # ServiceNow AI Experience Lab for VS Code release notes
@@ -24,15 +24,15 @@ The ServiceNow® AI Experience Lab for VS Code extension transforms how you buil
 -   Access relevant experiences, pages, and widgets from your instance.
 -   Develop tailored experiences with AI tools.
 
-See [ServiceNow® AI Experience Lab for VS Code extension](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-ai-experience-lab-for-vs-code-landing.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
-**Note:** ServiceNow® AI Experience Lab for VS Code is available in the Visual Studio Code Marketplace. For details, see the following activation information.
+**Note:** ServiceNow® AI Experience Lab for VS Code is available in the Visual Studio Code Marketplace.
 
 -   **Activation information**
 
-    Install ServiceNow® AI Experience Lab for VS Code by requesting it from the Visual Studio Code Marketplace.
+    Install ServiceNow® AI Experience Lab for VS Code directly from the Visual Studio Code Marketplace.
 
 -   **Additional requirements**
 
@@ -110,11 +110,37 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade
 
 </td></tr></tbody>
 </table>
 **Parent Topic:**[App development and low-code release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/build-automate-rn-landing.md)
+
+## December 2026
+
+The ServiceNow® AI Experience Lab for VS Code extension enables you to clone pages and widgets from your instance as a starting point and connect to instances that use multifactor authentication.
+
+### What's new
+
+-   **Clone a page or widget**
+
+    Copy an existing page or widget from your connected instance into your project as a starting point. Build on what's already there instead of starting from a base template.
+
+-   **Multifactor authentication**
+
+    Connect to an instance with an account that has multifactor authentication enabled. The extension prompts you for the 6-digit code from your authenticator app.
+
+
+### What's changed
+
+-   **Create a page**
+
+    The prompts for creating a page, creating a page in an extension project, and extending a route now include a starting point choice: **Start from base template** or **Clone from existing**. Cloning enables you to build on a page that's already on your connected instance.
+
+-   **Create a page variant**
+
+    The prompts for creating a page variant now include a starting point choice: **Start from base template** or **Clone from existing**. Cloning enables you to build on a page that's already on your connected instance.
+
 
 ## November 2026
 
@@ -122,7 +148,7 @@ Page collections are now page variants, including a new `_variants` folder for n
 
 ### What's changed
 
--   **[Page collections renamed page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-page-variant-servicenow-ai-experience-lab-for-vs-code.md)**
+-   **Page collections renamed page variants**
 
     Page collections are now called page variants. The **Lux: Create page variant** command and its prompts and messages use the new name. When you create a page variant in a new project, the extension saves it in the `_variants` folder. In projects that already have a `_collections` folder, the extension continues to create page variants in `_collections`.
 
@@ -133,7 +159,7 @@ Create a page collection for an existing route using the command palette or the 
 
 ### What's new
 
--   **[Create a page variant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-page-variant-servicenow-ai-experience-lab-for-vs-code.md)**
+-   ****
 
     Support multiple page variations on the same route by creating collection pages directly from the command palette or the file explorer. Show different content to different users based on role without maintaining a separate page and URL for each audience.
 

@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [GCP Memorystore, GCP Memorystore for Redis, GCP Memorystore for Memcached, Google Cloud Platform \(GCP\) Memorystore for Redis, Google Cloud Platform \(GCP\) Memorystore for Memcached, Memorystore for Redis, Memorystore for Memcached]
 breadcrumb: [GCP discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -83,7 +83,7 @@ On the Dependency Views map, you can view all discovered Memorystore for Memcach
 
 \[Omitted image "gcp-memorystore-redis-cluster-dependency-view.png"\] Alt text: Memorystore for Redis Cluster CIs and connections on a Dependency View map
 
-## CI relationships
+## CI relationships and references
 
 The Google Cloud Platform \(GCP\) - Memorystore DB pattern creates the following relationships and references to support Memorystore discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -95,8 +95,8 @@ The Google Cloud Platform \(GCP\) - Memorystore DB pattern creates the following
 |Google Datacenter \[cmdb\_ci\_google\_datacenter\]|Contains::Contained by|Availability Zone \[cmdb\_ci\_availability\_zone\]|
 |Google Datacenter \[cmdb\_ci\_google\_datacenter\]|Hosted on::Hosts|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
 
 ## Tag discovery

@@ -7,8 +7,8 @@ release: zurich
 product: Event Management
 classification: event-management
 topic_type: task
-last_updated: "2025-07-31"
-reading_time_minutes: 2
+last_updated: "2026-11-30"
+reading_time_minutes: 3
 breadcrumb: [Configure a pull connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
@@ -18,7 +18,7 @@ Configure the Zabbix server connector instance to receiving alerts from the Zabb
 
 ## Before you begin
 
-Supported versions: from 3.0.0 up to 7.0.0
+Supported versions: from 3.0.0 up to 7.0.32
 
 The Zabbix server connector instance requires a credential that lets the instance access Zabbix server accounts. You can use an existing credential or [create a new one](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/event-management/create-credentials-zabbix.md).
 
@@ -36,20 +36,98 @@ This connector has the **logPayloadForDebug** log parameter enabled, which logs 
 
 3.  On the form, fill in the fields.
 
-    |Field|Description|
-    |-----|-----------|
-    |Name|Descriptive name for the connector.|
-    |Host IP|IP address for the Zabbix server.|
-    |Credential|Select the credential with basic authentication that you created for this connector. For more information, see [Create Zabbix server credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/event-management/create-credentials-zabbix.md).|
-    |Schedule \(seconds\)|Frequency, in seconds, that the system checks for new events from the Zabbix server.|
-    |Description|Description for the use of the Zabbix server event collection instance.|
-    |Connector Definition|Name of the connector definition. Select **Zabbix**.|
-    |Last error message|Last error message. Automatically updated.|
-    |Last run time|Last run time value. Automatically updated.|
-    |Last run status|Last run time status. Automatically updated.|
-    |MID Servers \(MID Server for Connectors section\)|Optional. Name of a MID Server. If no MID Server is specified, an available MID Server that has a matching IP range is used. In the MID Servers for Connectors section, specify a MID Server that is up and valid. You can configure several MID Servers. If the first is down, the next MID Server is used. If that MID Server is not available, the next is selected, and so on. MID Servers are sorted according to the order that their details were entered into the MID Server for Connectors section.|
+<table id="table_b4z_kr2_sbb"><thead><tr><th>
 
-4.  Right-click the form header and select **Save**.
+Field
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Name
+
+</td><td>
+
+Descriptive name for the connector.
+
+</td></tr><tr><td>
+
+Host IP
+
+</td><td>
+
+IP address for the Zabbix server.
+
+ If it's Zabbix cloud environment and the URL is `https://<node-name>.zabbix.cloud`, then set **HOST IP** as `<node-name>.zabbix.cloud`.
+
+</td></tr><tr><td>
+
+Credential
+
+</td><td>
+
+Select the credential with basic authentication that you created for this connector. For more information, see [Create Zabbix server credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/event-management/create-credentials-zabbix.md).
+
+</td></tr><tr><td>
+
+Schedule \(seconds\)
+
+</td><td>
+
+Frequency, in seconds, that the system checks for new events from the Zabbix server.
+
+</td></tr><tr><td>
+
+Description
+
+</td><td>
+
+Description for the use of the Zabbix server event collection instance.
+
+</td></tr><tr><td>
+
+Connector Definition
+
+</td><td>
+
+Name of the connector definition. Select **Zabbix**.
+
+</td></tr><tr><td>
+
+Last error message
+
+</td><td>
+
+Last error message. Automatically updated.
+
+</td></tr><tr><td>
+
+Last run time
+
+</td><td>
+
+Last run time value. Automatically updated.
+
+</td></tr><tr><td>
+
+Last run status
+
+</td><td>
+
+Last run time status. Automatically updated.
+
+</td></tr><tr><td>
+
+MID Servers \(MID Server for Connectors section\)
+
+</td><td>
+
+Optional. Name of a MID Server. If no MID Server is specified, an available MID Server that has a matching IP range is used. In the MID Servers for Connectors section, specify a MID Server that is up and valid. You can configure several MID Servers. If the first is down, the next MID Server is used. If that MID Server is not available, the next is selected, and so on. MID Servers are sorted according to the order that their details were entered into the MID Server for Connectors section.
+
+</td></tr></tbody>
+</table>4.  Right-click the form header and select **Save**.
 
     The connector instance values are added to the form and the parameters that are relevant to the connector appear.\[Omitted image "zabbix-connector-values.png"\] Alt text: Zabbix connector values
 
@@ -71,7 +149,11 @@ days\_from
 
 </td><td>
 
-Number of days for which events must be collected at the first collection cycle. Default value: `2` **Note:** The maximum number of past events that can be collected is 3,000. The first time that this connector runs, the number of past events is counted in the past from the current date.
+Number of days for which events must be collected at the first collection cycle.
+
+ Default value: `2`
+
+ **Note:** The maximum number of past events that can be collected is 3,000. The first time that this connector runs, the number of past events is counted in the past from the current date.
 
 </td></tr><tr><td>
 
@@ -79,7 +161,9 @@ port
 
 </td><td>
 
-Port number. Default: `80`
+Port number.
+
+ Default value: `80`
 
 </td></tr><tr><td>
 
@@ -87,7 +171,23 @@ protocol
 
 </td><td>
 
-Protocol type. Default: `https`
+Protocol type.
+
+ Default value: `https`
+
+</td></tr><tr><td>
+
+api\_endpoint\_suffix
+
+</td><td>
+
+Path of the Zabbix API endpoint.
+
+ Default value: `/zabbix/api_jsonrpc.php`
+
+ For Zabbix Cloud environments: As the Zabbix frontend is served from the root URL \(`https://<node-name>.zabbix.cloud`\), set its value to `/api_jsonrpc.php`.
+
+ For custom paths: If your Zabbix frontend URL uses a different subpath, enter that subpath followed by `/api_jsonrpc.php` \(for example, `/custompath/api_jsonrpc.php`\).
 
 </td></tr></tbody>
 </table>6.  Right-click the form header and select **Save**.

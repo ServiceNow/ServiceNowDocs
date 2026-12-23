@@ -206,9 +206,7 @@ Review date
 The date on which the target is to be reviewed.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Exploring goals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-goals.md)

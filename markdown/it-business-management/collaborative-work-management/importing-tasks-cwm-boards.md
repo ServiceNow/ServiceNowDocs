@@ -8,7 +8,7 @@ product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: concept
 last_updated: "2026-05-29"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [Import tasks, ServiceNow Otto, CWM, bulk import]
 breadcrumb: [Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
 ---
@@ -39,7 +39,7 @@ The import feature on a CWM Board lets you bring that existing work in from a fi
 
 -   **Reset to AI mapping**
 
-    If you have adjusted mappings manually and need to start over, you can reset the entire mapping to the original ServiceNow Otto proposal.
+    If you have adjusted a mapping manually, you can reset that source column to the original ServiceNow Otto proposal. Reset applies to one source column at a time.
 
 -   **Preview before import**
 
@@ -58,6 +58,10 @@ Each row of your file is imported as a record into CWM. Choose one of these reco
 -   Story
 
 The available target columns in the mapping step depend on the record type that you choose.
+
+When you import stories, the Story work item type is enabled on the Board if it isn't enabled already. Work item types that are already enabled on the Board stay enabled.
+
+Some columns can't be selected as mapping targets: **Parent**, **Number**, and formula columns. When you import CWM tasks, system columns and columns that hold a list of values, such as a watch list, are also unavailable.
 
 ## Considerations
 

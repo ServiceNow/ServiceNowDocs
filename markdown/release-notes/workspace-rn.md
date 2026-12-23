@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 6
 keywords: [Workspace, Workspace UI, Workspace, Workspace UI, Workspace, Workspace UI]
-breadcrumb: [ServiceNow AI Platform user interface release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [ServiceNow AI Platform user interface release notes, Product release notes]
 ---
 
 # Configurable Workspace release notes
@@ -33,7 +33,7 @@ See [Workspace UI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/z
 
 -   **Browser requirements**
 
-    Configurable Workspace doesn’t support mobile devices, Internet Explorer, or Microsoft Edge. Instead, use Microsoft Edge, Chromium or one of the other supported browsers that are listed in [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+    Configurable Workspace doesn’t support mobile devices, Internet Explorer, or Microsoft Edge. Instead, use Microsoft Edge, Chromium or one of the other supported browsers that are listed in Browser support.
 
 
 ## Accessibility and localization

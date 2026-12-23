@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AWS, Discovery, ITOM, Pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -154,14 +154,17 @@ Description \[short\_description\]
 Type of resource. The value is set to **AWS::Elastic Compute Cloud::Reserved Instance**.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-The Amazon AWS - Elastic Compute Cloud Reserved Instance - Extended Inventory \(LP\) pattern creates these relationships to support Amazon EC2 Reserved Instance discovery.
+The Amazon AWS - Elastic Compute Cloud Reserved Instance - Extended Inventory \(LP\) pattern creates these relationships and references to support Amazon EC2 Reserved Instance discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
-|AWS Elastic Compute Cloud - Reserved Instance \[cmdb\_aws\_elastic\_cloud\_compute\_reserved\_instance\]|References|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|AWS Elastic Compute Cloud - Reserved Instance \[cmdb\_aws\_elastic\_cloud\_compute\_reserved\_instance\]|Configuration Item \[configuration\_item\]|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
 
 ## AWS tag discovery
 

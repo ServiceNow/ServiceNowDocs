@@ -26,7 +26,7 @@ A dataset is a collection of data used for training, fine-tuning, or evaluating 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory****Assets**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory****Assets**.
 
 2.  On the Inventory page, select **Add AI asset**.
 

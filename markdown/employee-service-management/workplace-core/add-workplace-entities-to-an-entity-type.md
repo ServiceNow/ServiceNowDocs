@@ -52,7 +52,7 @@ The workplace entity is created and assigned to the selected parent and entity t
 
 ## What to do next
 
-For more information about how workplace entities and other allocations work, refer to [Allocation - types, setting, and impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
+For more information about how workplace entities and other allocations work, refer to [Allocation types and their impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
 
 To populate the Entity-mapping column for existing workplace entities, the application provides you with the following flows:
 

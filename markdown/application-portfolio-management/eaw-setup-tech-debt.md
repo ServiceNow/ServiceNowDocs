@@ -34,7 +34,7 @@ An organization early in its technology governance practice might not be concern
 -   **[Configure technical debt settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-configure-tech-debt.md)**  
 Configure whether the server is part of a technical debt record's identity and select which reasons the scheduled job uses to create technical debt.
 
-**Parent Topic:**[Configure EA Workspace using the Setup page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-config-eaw-using-setup-page.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

@@ -42,5 +42,7 @@ Business rules are added with Contract Management.
 
 [Condition check definitions]()
 
+[Contract model types]()
+
 [Domain separation and Contract Management]()
 

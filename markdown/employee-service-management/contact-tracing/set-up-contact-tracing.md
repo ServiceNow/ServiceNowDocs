@@ -8,23 +8,13 @@ product: Contact Tracing
 classification: contact-tracing
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [Contact Tracing, Safe Workplace, Health and Safety, Employee Service Management]
 ---
 
 # Setting up Contact Tracing
 
 Configure system properties, scheduled jobs, script includes, Wi-Fi access log integration, and outreach notifications to aggregate contact tracing information for various data sources.
-
-In Contact Tracing version 1.29.4. and above, the navigation path is not available in the application context menu search \(**All** &gt; **Contact Tracing**\) for Zebra MotionWorks and Devvio. The following application modules are not available in the application search context menu Contact Tracing version 1.29.4:
-
--   Handheld/Wearable Access Management \(separator\)
--   Wearable Access Register
--   Devvio \(Separator\)
--   Devvio Users Risk Report
--   Devvio Users Risk Report Import Set
-
-The navigation path is available if you are using Contact Tracing 1.29.2 and later versions.
 
 Get contact tracing information from various data sources such as workplace locations, work shifts and reservations, badge scans, Wi-Fi access logs, and self-reporting logs. Use these data sources to identify potentially exposed users by running the diagnostic request in the Emergency Exposure Management application.
 
@@ -60,8 +50,6 @@ Configure an Emergency Outreach notification to send email and mobile push notif
 Configure Contact Tracing so case managers can view the vaccination status of potentially exposed contacts in the contact tracing visualization.
 -   **[Setting up data privacy consent settings for Contact Tracing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/contact-tracing/set-up-privacy-consent-settings.md)**  
 As an admin, you can configure privacy consent templates, location-based privacy configurations, email notifications, and outreach notifications for sending privacy consent alerts in Contact Tracing.
--   **[Map handheld computing devices assigned to employees](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/contact-tracing/add-user-handheld-devices.md)**  
-Map handheld computing devices that are assigned to employees and running the Zebra MotionWorks software to record proximity logs for contact tracing using those devices.
 -   **[Configure KINEXON integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/contact-tracing/configure-kinexon-integration.md)**  
 Configure Contact Tracing and enable the KINEXON SafeZone tracing system to use data from KINEXON wearable devices in diagnostic requests. This data enables the identification of potentially exposed contacts based on the interactions and proximity of users with KINEXON wearable devices.
 -   **[Virtual Agent conversations for Contact Tracing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/contact-tracing/contact-tracing-va-sms.md)**  

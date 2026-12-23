@@ -1,6 +1,6 @@
 ---
-title: AI strategy tab in Control Tower
-description: The AI strategy tab includes information about all the AI-related priorities, goals, planning items, and execution items—projects and demands in the Control Tower workspace.
+title: AI strategy tab
+description: The AI strategy tab includes information about all the AI-related priorities, goals, planning items, and execution items—projects and demands in the Super Intelligence Control Tower workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/ai-strategy-aict.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2025-12-09"
 reading_time_minutes: 2
-breadcrumb: [Control Tower Home, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Home, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# AI strategy tab in Control Tower
+# AI strategy tab
 
-The **AI strategy** tab includes information about all the AI-related priorities, goals, planning items, and execution items—projects and demands in the Control Tower workspace.
+The **AI strategy** tab includes information about all the AI-related priorities, goals, planning items, and execution items—projects and demands in the Super Intelligence Control Tower workspace.
 
 This tab helps you track and monitor AI-related work across various sections—Strategy, Costs, Prioritized AI work, and AI Risks, Issues, Decisions, Actions, and Request Changes \(RIDAC\)—enabling you to make informed decisions. The tab displays the AI-related work defined in ServiceNow® Goal Framework, the ServiceNow® Strategic Planning, and ServiceNow® PPM Standard.
 

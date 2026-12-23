@@ -25,5 +25,3 @@ By analyzing information objects, you can understand how data is structured and 
 
 [Add or edit an information object](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-create-new-information-object.md)
 
-[Exploring data domains](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-data-domains.md)
-

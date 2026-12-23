@@ -18,7 +18,7 @@ When you implement the change task, you can close the task from the Mobile Agent
 
 ## Before you begin
 
-To close a change task, you must have a write access to the change task record. The itil and sn\_change\_write roles provide this access. For the full list of Change Management roles and what each role allows, see [Components installed with ITSM Roles - Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/installed-with-cm-itsm-roles.md).
+To close a change task, you must have a write access to the change task record. The itil and sn\_change\_write roles provide this access. For the full list of Change Management roles and what each role allows, see [Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/installed-with-cm-itsm-roles.md).
 
 Role required: itil or sn\_change\_write
 

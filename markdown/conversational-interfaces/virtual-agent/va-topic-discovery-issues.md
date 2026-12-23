@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 12
 breadcrumb: [Debug a Virtual Agent topic, Getting started with Assistant Designer Asset library, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Resolve Natural Language Understanding \(NLU\) topic discovery issues

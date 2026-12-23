@@ -34,15 +34,15 @@ Role required: tag\_governance\_admin
 
 3.  Add or delete a tag category.
 
-<table id="choicetable_eks_y2x_yfc"><thead><tr><th align="left" id="d716269e127">
+<table id="choicetable_eks_y2x_yfc"><thead><tr><th align="left" id="d735385e127">
 
 Action
 
-</th><th align="left" id="d716269e130">
+</th><th align="left" id="d735385e130">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d716269e136">
+</th></tr></thead><tbody><tr><td id="d735385e136">
 
 **Add a tag category**
 
@@ -61,7 +61,7 @@ Description
 8.  Select **Submit** on the CI tag category - New Record page.
 
 
-</td></tr><tr><td id="d716269e198">
+</td></tr><tr><td id="d735385e198">
 
 **Delete a tag category**
 

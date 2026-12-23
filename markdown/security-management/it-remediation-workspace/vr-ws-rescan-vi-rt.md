@@ -22,7 +22,7 @@ Rescan is supported for the following integrations in the IT Remediation Workspa
 
 -   [Rescan Qualys vulnerable items from the Vulnerability Response workspaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/it-remediation-workspace/ws-qualys-rescan.md)
 -   [Rescan Rapid7 vulnerable items from the Vulnerability Response workspaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/it-remediation-workspace/ws-rapid7-rescan.md)
--   [Rescan Tenable.io and Tenable.sc vulnerable items from the Vulnerability Response workspaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/it-remediation-workspace/ws-tenable-rescan.md)
+-   [Rescan Tenable Vulnerability Management and Tenable Security Center vulnerable items from the Vulnerability Response workspaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/it-remediation-workspace/ws-tenable-rescan.md)
 
 Roles required: sn\_vul.remediation\_owner for the IT Remediation Workspace.
 

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Proactive Triggers reference, Proactive Triggers, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Domain separation and Proactive Triggers

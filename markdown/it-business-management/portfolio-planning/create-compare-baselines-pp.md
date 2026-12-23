@@ -32,15 +32,15 @@ Role required: sn\_align\_ws.spw\_financial\_user
 
 3.  Create or compare baselines.
 
-<table id="choicetable_xd3_bdk_2zb"><thead><tr><th align="left" id="d226698e120">
+<table id="choicetable_xd3_bdk_2zb"><thead><tr><th align="left" id="d229730e120">
 
 Option
 
-</th><th align="left" id="d226698e123">
+</th><th align="left" id="d229730e123">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d226698e129">
+</th></tr></thead><tbody><tr><td id="d229730e129">
 
 **Create a baseline**
 
@@ -57,7 +57,7 @@ Create financial baseline window appears with the Name field is auto-populated w
 
 **Note:** You can [activate a scheduled job](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/scenario-planning-in-spw/baseline-scheduler-job.md) to automatically create financial baselines.
 
-</td></tr><tr><td id="d226698e179">
+</td></tr><tr><td id="d229730e179">
 
 **Compare baselines**
 

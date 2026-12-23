@@ -1,20 +1,20 @@
 ---
-title: Components installed with Localization Workspace
-description: Several types of components are installed with activation of the Localization Workspace plugin, including tables, user roles, and scheduled jobs.
+title: Components installed with Language Governance Center \(formerly Localization Workspace\)
+description: Several types of components are installed with activation of the Language Governance Center plugin, including tables, user roles, and scheduled jobs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/platform-administration/localization-workspace/lw-components-installed-with.html
 release: zurich
 product: Localization Workspace
 classification: localization-workspace
 topic_type: reference
-last_updated: "2025-12-08"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
-breadcrumb: [Localization Workspace reference, Localization Workspace, Translation and localization, Configure core features, Administer]
+breadcrumb: [Language Governance Center reference, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, Administer]
 ---
 
-# Components installed with Localization Workspace
+# Components installed with Language Governance Center \(formerly Localization Workspace\)
 
-Several types of components are installed with activation of the Localization Workspace plugin, including tables, user roles, and scheduled jobs.
+Several types of components are installed with activation of the Language Governance Center plugin, including tables, user roles, and scheduled jobs.
 
 ## Roles installed
 
@@ -32,13 +32,13 @@ Contains roles
 
 </th></tr></thead><tbody><tr><td>
 
-Localization Workspace user
+Language Governance Center user
 
  \[sn\_lw.user\]
 
 </td><td>
 
-Assign this role to any user working in Localization Workspace.
+Assign this role to any user working in Language Governance Center.
 
 </td><td>
 
@@ -155,7 +155,7 @@ Translation Target Group Info \(from version 2.0.2\)
 \[sn\_lw\_target\_group\_info\]
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Localization Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/localization-workspace-reference.md)
+</table>**Parent Topic:**[Language Governance Center reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/localization-workspace-reference.md)
 
 **Related topics**  
 

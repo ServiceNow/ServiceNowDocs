@@ -19,7 +19,7 @@ Use the Help repair hardware assets agentic workflow, driven by AI agents, to ha
 
 ## Help repair hardware assets agentic workflow overview
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 The AI agents in the Help repair hardware assets agentic workflow offers these benefits:
 

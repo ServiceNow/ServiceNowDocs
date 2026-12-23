@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/customer-service-management/sharing-task-plan-template.html
 release: zurich
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -28,20 +28,20 @@ Sharing task plan template features include;
 -   Notifications when access is granted
 -   API and ACL configurations for automated access provisioning
 
-Templates can be marked as global or non-global, activated, or deactivated, and shared with users, groups, or service organizations.
+Templates can be marked as global or non-global, activated, or deactivated, and shared with users, groups, or business organizations.
 
 **Note:** Query rules can be used with the CSM plugin to grant access to tables within Task Plan templates. Alternatively, non-query rules are available for scenarios where the CSM plugin is used independently.
 
 ## Template sharing and access management
 
-Sharing task plan templates is designed to ensure that only authorized users can access, edit, or share templates, maintaining operational integrity and avoid misuse. Access is managed at multiple levels—user, group, service organization, and service organization criteria—with each entity able to receive read, write permissions. Member Type is a key field when sharing templates with service organizations or based on service organization criteria.
+Sharing task plan templates is designed to ensure that only authorized users can access, edit, or share templates, maintaining operational integrity and avoid misuse. Access is managed at multiple levels—user, group, business organization, and organization criteria—with each entity able to receive read, write permissions. Member Type is a key field when sharing templates with business organizations or based on organization criteria.
 
 Task plan admin role: \(sn\_task\_plan.admin\)
 
-The task plan admin role is responsible for overseeing and managing templates within the system. Admins can set templates as global or non-global, activate, or deactivate templates. Admins can assign access to users, groups, service organizations, or based on service organization criteria. Admins have the authority to update template owners and they can apply global sharing rules and validations.
+The task plan admin role is responsible for overseeing and managing templates within the system. Admins can set templates as global or non-global, activate, or deactivate templates. Admins can assign access to users, groups, business organizations, or based on organization criteria. Admins have the authority to update template owners and they can apply global sharing rules and validations.
 
 |Field Names|Descriptions|
 |-----------|------------|
-|Owner field|Task plan template owners are responsible for sharing templates with users, groups, or service organizations, granting read, write access. They can view and manage access permissions and publish, clone, or deactivate shared templates. Owners can change the owner of a template and to switch a template’s status between global and non-global.|
-|User, Groups, Service Org, Service Org Criteria, and Member type fields|Users, groups, service org, and service orgs filtered by service organization criteria are able to view and write to shared templates. They can filter and search for templates and receive notifications whenever access is granted. Member Type is a key field enabled only when sharing templates with service organizations or based on service organization criteria. Member type enables owners and admins to specify the exact role or type of members like Location Agent, Listed Member. These member type should have access to a template.|
+|Owner field|Task plan template owners are responsible for sharing templates with users, groups, or business organizations, granting read, write access. They can view and manage access permissions and publish, clone, or deactivate shared templates. Owners can change the owner of a template and to switch a template’s status between global and non-global. To share a template, an owner must have the sn\_task\_plan.creator role.|
+|User, Groups, Business Organization, Organization Criteria, and Member type fields|Users, groups, business organizations, and business organizations filtered by organization criteria are able to view and write to shared templates. They can filter and search for templates and receive notifications whenever access is granted. Member Type is a key field enabled only when sharing templates with business organizations or based on organization criteria. Member type enables owners and admins to specify the exact role or type of members like Location Agent, Listed Member. These member type should have access to a template.|
 

@@ -44,15 +44,15 @@ You can build your skill taxonomy from scratch or use the sample data provided w
 
 6.  Add sub-categories or skills.
 
-<table id="choicetable_fnj_ytd_hhb"><thead><tr><th align="left" id="d508637e135">
+<table id="choicetable_fnj_ytd_hhb"><thead><tr><th align="left" id="d513965e135">
 
 To add
 
-</th><th align="left" id="d508637e138">
+</th><th align="left" id="d513965e138">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d508637e144">
+</th></tr></thead><tbody><tr><td id="d513965e144">
 
 **Sub-categories**
 
@@ -62,7 +62,7 @@ Do this
 -   In the **Name** field, enter a unique name for the category.
 
 
-</td></tr><tr><td id="d508637e171">
+</td></tr><tr><td id="d513965e171">
 
 **Skills**
 

@@ -22,7 +22,7 @@ You create an event profile by configuring event types, mappings and import sche
 
 ## Before you begin
 
-Role required: sn\_si\_admin
+Role required: sn\_si.admin
 
 ## Procedure
 
@@ -128,15 +128,15 @@ Optional description for this event profile.
 
 11. Select one of the import type and how often you want to import event data.
 
-<table id="choicetable_ehs_bq4_b2c"><thead><tr><th align="left" id="d137507e415">
+<table id="choicetable_ehs_bq4_b2c"><thead><tr><th align="left" id="d141018e415">
 
 Option
 
-</th><th align="left" id="d137507e418">
+</th><th align="left" id="d141018e418">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d137507e424">
+</th></tr></thead><tbody><tr><td id="d141018e424">
 
 **Ongoing Events Ingestion**
 
@@ -147,7 +147,7 @@ Option to import events at a regular interval that is defined with a start date,
 -   **Input initial Ingestion Time**
 
 
-</td></tr><tr><td id="d137507e448">
+</td></tr><tr><td id="d141018e448">
 
 **One Time Retrieval**
 

@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [IBM QRadar, installation, configuration]
 breadcrumb: [IBM QRadar - Incident Enrichment Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -18,7 +19,7 @@ IBM QRadar is an enterprise security information and event management \(SIEM\) p
 
 ## Before you begin
 
-Role required: sn\_si\_admin
+Role required: sn\_si.admin
 
 ## Procedure
 

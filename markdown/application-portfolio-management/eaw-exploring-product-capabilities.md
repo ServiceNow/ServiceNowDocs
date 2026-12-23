@@ -32,8 +32,6 @@ To fulfill this business capability, the organization uses an attendance and pay
 -   Payroll calculation: Computes salary based on attendance, leaves taken, and applicable tax laws.
 -   conformance reporting: Generates reports for tax and labor law conformance.
 
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/explore-eaw.md)
-
 **Related topics**  
 
 

@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AWS, Discovery, ITOM, Pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -64,16 +64,19 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Cluster \[cluster\]|References the Cloud Database Cluster \[cmdb\_ci\_cloud\_db\_cluster\] table.|
 |Description \[short\_description\]|Description of the node: DynamoDB Cluster Node.|
 
-## CI relationships
+## CI relationships and references
 
-The Amazon AWS - DynamoDB Cluster - Extended Inventory \(LP\) pattern creates these relationships to support Amazon DynamoDB Cluster discovery.
+The Amazon AWS - DynamoDB Cluster - Extended Inventory \(LP\) pattern creates these relationships and references to support Amazon DynamoDB Cluster discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
 |Cluster Node \[cmdb\_ci\_cluster\_node\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
 |Cluster Node \[cmdb\_ci\_cluster\_node\]|Cluster of::Cluster|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
-|Cluster Node \[cmdb\_ci\_cluster\_node\]|References|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Cluster Node \[cmdb\_ci\_cluster\_node\]|Cluster \[cluster\]|Cloud DataBase Cluster \[cmdb\_ci\_cloud\_db\_cluster\]|
 
 ## AWS tag discovery
 

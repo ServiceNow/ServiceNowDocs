@@ -27,7 +27,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Dropbox Business spoke v1.1.0 is the latest version.
+Dropbox Business spoke v1.1.1 is the latest version.
 
 ## Supported versions
 

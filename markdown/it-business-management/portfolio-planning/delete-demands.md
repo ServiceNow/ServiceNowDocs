@@ -1,6 +1,6 @@
 ---
 title: Delete demands
-description: Delete demands to remove them from Next Experience for Demand Management. Demands can be deleted only while in the Pending state.
+description: Delete a demand to remove it and all related data from Next Experience for Demand Management.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-business-management/portfolio-planning/delete-demands.html
 release: zurich
@@ -14,15 +14,23 @@ breadcrumb: [Manage demands, Use, Next Experience for Demand Management in Portf
 
 # Delete demands
 
-Delete demands to remove them from Next Experience for Demand Management. Demands can be deleted only while in the Pending state.
+Delete a demand to remove it and all related data from Next Experience for Demand Management.
 
 ## Before you begin
 
 Role required: it\_demand\_user or it\_demand\_manager
 
+Users with these roles can delete demands in the Draft or Incomplete state.
+
+Only users with the it\_demand\_manager role can delete a demand that has risks, decisions, or resource plans.
+
+A demand that has classicassessment results can't be deleted, regardless of role.
+
 ## About this task
 
-Deleting a demand removes all related data, including risks, demand tasks, requirements, and decisions. Stakeholders remain in the Stakeholder Register \[dmn\_stakeholders\_register\] table.
+Deleting a demand removes all related data, including risks, demand tasks, requirements, decisions, and resource plans. Stakeholders remain in the Stakeholder Register \[dmn\_stakeholders\_register\] table.
+
+Any open assessments for the demand are cancelled.
 
 If a project has already been created from a demand, its reference is removed from the project along with the data related to the demand.
 

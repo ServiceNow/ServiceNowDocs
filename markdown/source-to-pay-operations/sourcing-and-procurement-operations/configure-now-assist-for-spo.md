@@ -139,15 +139,15 @@ On the skill card that you want to activate, select **Activate skill**.
 
 10. Select **Define availability** and choose one of the following options.
 
-<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d220499e677">
+<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d222080e677">
 
 Option
 
-</th><th align="left" id="d220499e680">
+</th><th align="left" id="d222080e680">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d220499e686">
+</th></tr></thead><tbody><tr><td id="d222080e686">
 
 **Skill is always available**
 
@@ -155,7 +155,7 @@ Description
 
 Skill is continuously available to users.
 
-</td></tr><tr><td id="d220499e695">
+</td></tr><tr><td id="d222080e695">
 
 **Customize skill availability**
 
@@ -168,15 +168,15 @@ The skill is available only when the certain conditions are met \(Default\).Use 
 
 12. Choose **Select display** to determine where you'd like to display the skill.
 
-<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d220499e731">
+<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d222080e731">
 
 Option
 
-</th><th align="left" id="d220499e734">
+</th><th align="left" id="d222080e734">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d220499e740">
+</th></tr></thead><tbody><tr><td id="d222080e740">
 
 **In-product desktop**
 
@@ -184,7 +184,7 @@ Description
 
 AI skills are displayed on forms and workspaces.
 
-</td></tr><tr><td id="d220499e749">
+</td></tr><tr><td id="d222080e749">
 
 **ServiceNow Otto panel**
 

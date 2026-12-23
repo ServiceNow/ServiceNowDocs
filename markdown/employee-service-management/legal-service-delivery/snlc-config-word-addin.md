@@ -30,15 +30,15 @@ Role required: admin
 
 4.  Configure the add-in.
 
-<table id="choicetable_qfz_dkb_yyb"><thead><tr><th align="left" id="d332344e100">
+<table id="choicetable_qfz_dkb_yyb"><thead><tr><th align="left" id="d337660e100">
 
 System
 
-</th><th align="left" id="d332344e103">
+</th><th align="left" id="d337660e103">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d332344e109">
+</th></tr></thead><tbody><tr><td id="d337660e109">
 
 **macOS**
 
@@ -52,7 +52,7 @@ Steps
 6.  Navigate to the menu **Home**.
 
 
-</td></tr><tr><td id="d332344e162">
+</td></tr><tr><td id="d337660e162">
 
 **Windows**
 
@@ -66,7 +66,7 @@ Steps
 6.  Navigate to the **Home** menu.
 
 
-</td></tr><tr><td id="d332344e219">
+</td></tr><tr><td id="d337660e219">
 
 **Microsoft Word Online**
 

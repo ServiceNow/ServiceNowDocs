@@ -33,5 +33,3 @@ The Business Stakeholder role is designed to give users read-only access to all 
 
 Users with the Business stakeholder role for Enterprise Architecture Workspace \(sn\_apm.apm\_read\) have view-only access to all pages. They can't create or update any data in Enterprise Architecture Workspace.
 
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/explore-eaw.md)
-

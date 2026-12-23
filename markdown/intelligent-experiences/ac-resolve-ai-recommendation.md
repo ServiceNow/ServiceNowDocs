@@ -21,7 +21,7 @@ Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_st
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Recommendations**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Recommendations**.
 
 2.  Identify the recommendation that you want to resolve.
 
@@ -33,15 +33,15 @@ Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_st
 
 4.  Resolve the recommendation using AI automation, AI review, or resolve the issue yourself.
 
-<table><thead><tr><th align="left" id="d49694e114">
+<table><thead><tr><th align="left" id="d51681e114">
 
 Option
 
-</th><th align="left" id="d49694e117">
+</th><th align="left" id="d51681e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d49694e123">
+</th></tr></thead><tbody><tr><td id="d51681e123">
 
 **Automate using AI**
 
@@ -52,7 +52,7 @@ Description
 3.  Monitor progress in the side panel. The **Focused** view shows the steps the agent is taking and the estimated time to complete. The recommendation status moves to **In progress** while the agent runs and to **Complete** when the agent is finished.
 
 
-</td></tr><tr><td id="d49694e159">
+</td></tr><tr><td id="d51681e159">
 
 **Review with AI**
 
@@ -62,7 +62,7 @@ Description
 2.  Close the conversation when the agent reports that the recommendation is resolved. The recommendation status moves to **Complete**.
 
 
-</td></tr><tr><td id="d49694e180">
+</td></tr><tr><td id="d51681e180">
 
 **Open**
 

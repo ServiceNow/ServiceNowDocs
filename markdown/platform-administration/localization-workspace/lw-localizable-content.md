@@ -1,28 +1,28 @@
 ---
-title: Types of Localizable content in Localization Workspace
-description: Localization Workspace collects available translatable content from across your instance when you create a translation request. You can make your content available by configuring permissions and creating an artifact record.
+title: Types of Localizable content in Language Governance Center
+description: Language Governance Center \(formerly Localization Workspace\) collects available translatable content from across your instance when you create a translation request. You can make your content available by configuring permissions and creating an artifact record.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/platform-administration/localization-workspace/lw-localizable-content.html
 release: zurich
 product: Localization Workspace
 classification: localization-workspace
 topic_type: reference
-last_updated: "2026-02-02"
+last_updated: "2026-12-11"
 reading_time_minutes: 2
-breadcrumb: [Localization Workspace reference, Localization Workspace, Translation and localization, Configure core features, Administer]
+breadcrumb: [Language Governance Center reference, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, Administer]
 ---
 
-# Types of Localizable content in Localization Workspace
+# Types of Localizable content in Language Governance Center
 
-Localization Workspace collects available translatable content from across your instance when you create a translation request. You can make your content available by configuring permissions and creating an artifact record.
+Language Governance Center \(formerly Localization Workspace\) collects available translatable content from across your instance when you create a translation request. You can make your content available by configuring permissions and creating an artifact record.
 
 ## Prerequisites for availability
 
-The availability of a content type is subject to its table and application scope permissions. Localization Workspace retrieves untranslated or partially translated documents when the following prerequisites are fulfilled.
+The availability of a content type is subject to its table and application scope permissions. Language Governance Center retrieves untranslated or partially translated documents when the following prerequisites are fulfilled.
 
--   If you have created a custom artifact, be sure to set cross-scope privileges to ensure that a content type can be selected in Localization Workspace. For more information see [Cross-scope privileges for Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-cross-scope-privilege.md).
--   If the target tables are restricted, set Restricted Caller Access privileges to ensure that a content type can be selected in Localization Workspace. For more information see [Restricted Caller Access for Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-restricted-caller-access.md)
--   For Content Publishing artifacts, add the role sn\_cd.content\_admin to your Localization Workspace group in the sys\_user\_group table. This role is needed to see artifacts related to Content Publishing from Localization Workspace.
+-   If you have created a custom artifact, set cross-scope privileges to ensure that the corresponding content type can be selected in Language Governance Center. For more information see [Cross-scope privileges for Language Governance Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-cross-scope-privilege.md).
+-   If the target tables are restricted, set Restricted Caller Access privileges to ensure that a content type can be selected in Language Governance Center. For more information see [Restricted Caller Access for Language Governance Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-restricted-caller-access.md)
+-   For Content Publishing material, add the role sn\_cd.content\_admin to your Language Governance Center group in the sys\_user\_group table. This role is needed to access Content Publishing items from Language Governance Center.
 
 ## Translatable content
 
@@ -30,9 +30,9 @@ A document may be considered partially translated when its original is updated a
 
 ## Content available by default
 
-The following table lists the artifact types that are available by default when you install Localization Workspace. These are preconfigured with artifact records and cross-scope permissions.
+The following table lists the content types that are available by default when you install Language Governance Center. These are preconfigured with artifact records and cross-scope permissions.
 
-You can also configure your own custom artifacts. For more information, see [Dynamic artifact detection in Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-dynamic-artifact-detection.md).
+You can also configure your own custom artifacts. For more information, see [Dynamic artifact detection in Language Governance Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-dynamic-artifact-detection.md).
 
 In this table the **Filter** column shows the query used to retrieve untranslated or partially translated content.
 
@@ -214,7 +214,7 @@ asmt\_metric\_type
 
 </td><td>
 
-active=true **Note:** Surveys are an available content type for Localization Workspace from the Yokohama Patch 7 release.
+active=true **Note:** Surveys are an available content type for Language Governance Center from the Yokohama Patch 7 release.
 
 </td></tr><tr><td>
 
@@ -229,12 +229,12 @@ sys\_cs\_topic
 active=true
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Localization Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/localization-workspace-reference.md)
+</table>**Parent Topic:**[Language Governance Center reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/localization-workspace-reference.md)
 
 **Related topics**  
 
 
-[Dynamic artifact detection in Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-dynamic-artifact-detection.md)
+[Dynamic artifact detection in Language Governance Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/lw-dynamic-artifact-detection.md)
 
 [Supported artifacts in Localization Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-framework/supported-artifacts-lf.md)
 

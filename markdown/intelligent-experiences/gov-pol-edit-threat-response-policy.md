@@ -25,7 +25,7 @@ You can change the threat type, which agents it applies to, and more by editing 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies**.
 
 2.  Find the Threat Response policy you want to edit.
 

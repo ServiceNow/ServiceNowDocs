@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [CrowdStrike Falcon Host, installation, configuration, Activate and configure the CrowdStrike Falcon Host integration]
 breadcrumb: [CrowdStrike Falcon Host integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -21,7 +22,7 @@ The Integration Configuration feature allows you to quickly activate and set up 
 -   If you are upgrading CrowdStrike Falcon Host integration from a previous version, then you must delete the existing configuration and set up a new configuration. The new integration supports OAUTH2 authentication. This update requires you to enter the **API Client ID** and the **API Client Secret** to authenticate and complete the configuration.
 -   In the CrowdStrike Falcon Host portal **API Scopes**, enable the **Read** and **Write** setting for **IOCs \(Indicators of Compromise\)**.
 
-Role required: sn\_si\_admin
+Role required: sn\_si.admin
 
 ## Procedure
 

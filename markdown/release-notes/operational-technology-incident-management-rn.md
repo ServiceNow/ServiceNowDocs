@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Operational Technology release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Operational Technology release notes, Product release notes]
 ---
 
 # Operational Technology Incident Management release notes

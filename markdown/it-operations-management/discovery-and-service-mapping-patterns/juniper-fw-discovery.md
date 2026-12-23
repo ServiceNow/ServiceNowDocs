@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -128,7 +128,7 @@ The Dependency Views map on the Juniper Firewall Device CI shows the Juniper Fir
 
 \[Omitted image "juniper-fw-dependency-views.png"\] Alt text: CIs and connections on a Dependency Views map
 
-## CI relationships
+## CI relationships and references
 
 The Next-Generation Juniper Network Firewall pattern creates the following relationships and references to support Juniper network firewall discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -144,8 +144,8 @@ The Next-Generation Juniper Network Firewall pattern creates the following relat
 |Firewall Manager \[cmdb\_ci\_firewall\_manager\]|Manages::Managed by|Firewall Device \[cmdb\_ci\_firewall\_device\]|
 |Firewall Manager \[cmdb\_ci\_firewall\_manager\]|Contains::Contained by|Firewall Security Policy \[cmdb\_ci\_firewall\_security\_policy\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|CI/Table|Field|Referenced CI|
+|--------|-----|-------------|
 |Serial Number \[cmdb\_serial\_number\]|Configuration item \[configuration\_item\]|Juniper Firewall Device \[cmdb\_ci\_firewall\_device\_juniper\]|
 |Network Adapter \[cmdb\_ci\_network\_adapter\]|Configuration Item \[cmdb\_ci\]|Juniper Firewall Device \[cmdb\_ci\_firewall\_device\_juniper\]|
 |Router Interface \[dscy\_router\_interface\]|Configuration Item \[cmdb\_ci\]|Juniper Firewall Device \[cmdb\_ci\_firewall\_device\_juniper\]|

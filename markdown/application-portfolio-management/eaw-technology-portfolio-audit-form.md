@@ -152,9 +152,7 @@ Technology lifecycle
 TLM technology lifecycle information of the software product or hardware model.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Working with technology portfolio audit details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-view-technology-portfolio-audit-risk.md)

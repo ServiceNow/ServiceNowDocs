@@ -25,6 +25,8 @@ Install the following plugins:
 -   Workplace Space Management
 -   For Floor map view, the floor maps must be created using Workplace Indoor Mapping Map studio.
 
+**Note:** To print the map, you must have the `sn_map_core.map_printer` role.
+
 -   **[Edit a building's spaces using a map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-central/edit-space-details-for-buildings.md)**  
 Space planners and administrators can update space attributes and allocation changes using interactive floor maps. Select and edit a single space or update bulk spaces via floor maps. Add, change, or remove space allocations as required. The updated space attributes and association changes are reflected in real-time on a floor map.
 -   **[Move employees on a floor or to a different floor using the map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-central/move-employees-on-a-floor-or-to-a-different-floor-using-the-map.md)**  

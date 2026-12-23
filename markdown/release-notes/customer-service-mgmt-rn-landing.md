@@ -7,7 +7,7 @@ release: zurich
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 2
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Customer Service Management release notes
@@ -31,5 +31,5 @@ With self-service and omnichannel applications in the ServiceNow® Customer Serv
 -   **[Workforce Optimization for Customer Service CSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/workforce-optimization-csm-rn.md)**  
 The ServiceNow® Workforce Optimization for Customer Service application enables you to efficiently route work to your team, manage your team's skills and schedules, and monitor their performance. Workforce Optimization for Customer Service was enhanced and updated in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

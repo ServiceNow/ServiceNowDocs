@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Customer Service Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Customer Service Management release notes, Product release notes]
 ---
 
 # Customer Contracts and Entitlements release notes

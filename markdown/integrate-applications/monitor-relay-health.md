@@ -17,7 +17,7 @@ View the heartbeat status of a private relay to verify connectivity.
 
 ## Before you begin
 
-The private relay must be deployed and registered. The registration status in the Relay \[sn\_zc\_tunnel\_relay\] table must be Successful.
+The private relay must be deployed and registered. The registration status in the Relay \[sn\_zc\_tunnel\_relay\] table must be successful.
 
 Role required: sn\_zc\_tunnel.relay\_manager
 
@@ -31,6 +31,11 @@ Role required: sn\_zc\_tunnel.relay\_manager
 
     |Field|Description|
     |-----|-----------|
+    |Status|Whether the relay is Up or Down. The relay is Up if its last heartbeat arrived within three times the configuration poll interval, which is 90 seconds by default. A scheduled job refreshes the status every 30 seconds.|
     |Last Seen|Date and time of the last successful heartbeat from the relay, shown with relative age. Updated in real time.|
 
+
+## What to do next
+
+If the relay isn't connected, see [Troubleshooting Reverse Tunnel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/reverse-tunnel-troubleshooting.md).
 

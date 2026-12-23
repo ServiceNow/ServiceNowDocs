@@ -7,8 +7,8 @@ release: zurich
 product: Service Operations Workspace for ITOM Apps
 classification: service-operations-workspace-for-itom-apps
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 1
+last_updated: "2026-11-25"
+reading_time_minutes: 2
 breadcrumb: [Express List, Use, Service Operations Workspace for ITOM, ITOM AIOps, IT Operations Management]
 ---
 
@@ -18,7 +18,7 @@ The Service Operations Workspace interface displays an alerts list and details o
 
 When you click an alert in the alerts list, the **Details** tab of the selected alert appears. The issue that caused the alert appears in the alert title. Only the sub tabs relevant to the alert appear on the resulting page. For example, the **Alerts in Group** option appears in the **Related Records** tab only for alert groups.
 
-View the alerts that Azure grouped into the issue in the alert list. The **Source** column displays `A` for these alerts.\[Omitted image "em-related-record-azure-issue.png"\] Alt text: Azure monitor issue alerts
+View the alerts that Azure grouped into an Issue or that Datadog grouped into a Case in the alert list. The **Source** column displays `A` for the Azure alerts and `D` for the Datadog alerts.\[Omitted image "em-related-record-azure-issue.png"\] Alt text: Azure monitor issue alerts
 
 \[Omitted image "alert-details-tab-sow.png"\] Alt text: Details of an open alert.
 
@@ -73,7 +73,9 @@ Related Records tab
 
 </td><td>
 
-Displays lists of records linked to the alert, grouped into categories: events, impacted services, service offerings, changes, configuration items, remediation tasks, incidents, and similar alerts.**Note:** ServiceNow represents an Azure Issue as a single alert. You can view the alerts that Azure grouped into the Issue in this tab.
+Displays lists of records linked to the alert, grouped into categories: events, impacted services, service offerings, changes, configuration items, remediation tasks, incidents, and similar alerts.**Note:** ServiceNow represents an Azure Issue or a Datadog Case as a single alert. You can view the alerts that Azure or Datadog grouped into it in this tab.
+
+Related alerts appear for any alert that has them, regardless of the source. The relationship works in both directions: the Issue or Case alert lists its related alerts, and each related alert lists the Issue or Case alert.
 
 \[Omitted image "em-related-record-preview-azure-issue.png"\] Alt text: Azure monitor issue alert
 

@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-03-05"
 reading_time_minutes: 4
-breadcrumb: [Security Operations release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Security Operations release notes, Product release notes]
 ---
 
 # Cloud Exposure View release notes

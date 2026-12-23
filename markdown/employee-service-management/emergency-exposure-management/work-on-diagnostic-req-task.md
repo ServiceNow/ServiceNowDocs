@@ -1,6 +1,6 @@
 ---
 title: Fetch potentially exposed user data from a data source
-description: Work on the diagnostic request task to get information about potentially impacted users from a selected data source and populate the corresponding related lists on the Diagnostic Request form.Fetch potentially exposed user information from the Cisco Wi-Fi access log data and populate the corresponding related lists on the Diagnostic Request form.Upload a spreadsheet containing the Zebra MotionWorks proximity data to fetch a list of potentially exposed users and populate the corresponding related lists on the Diagnostic Request form.
+description: Work on the diagnostic request task to get information about potentially impacted users from a selected data source and populate the corresponding related lists on the Diagnostic Request form.Fetch potentially exposed user information from the Cisco Wi-Fi access log data and populate the corresponding related lists on the Diagnostic Request form.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/employee-service-management/emergency-exposure-management/work-on-diagnostic-req-task.html
 release: zurich
@@ -8,7 +8,7 @@ product: Emergency Exposure Management
 classification: emergency-exposure-management
 topic_type: task
 last_updated: "2025-07-31"
-reading_time_minutes: 3
+reading_time_minutes: 2
 breadcrumb: [Identify potentially exposed users, Emergency Exposure Management, Emergency Response Management, Workplace Service Delivery, Employee Service Management]
 ---
 
@@ -57,15 +57,15 @@ Role required: sn\_imt\_diagnosis.diagnostics\_admin or admin
 
 1.  Access the potentially exposed user information through an attachment having the Cisco Wi-Fi access log data or by generating a report through the Cisco DNA Spaces portal.
 
-<table id="choicetable_gsw_cnz_qmb"><thead><tr><th align="left" id="d419102e187">
+<table id="choicetable_gsw_cnz_qmb"><thead><tr><th align="left" id="d424877e187">
 
 Options
 
-</th><th align="left" id="d419102e190">
+</th><th align="left" id="d424877e190">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d419102e196">
+</th></tr></thead><tbody><tr><td id="d424877e196">
 
 **Attach a Wi-Fi access log file**
 
@@ -77,7 +77,7 @@ Steps
 4.  Click **Update**.
  The state of the diagnostic request task updates to Close.
 
-</td></tr><tr><td id="d419102e238">
+</td></tr><tr><td id="d424877e238">
 
 **Generate a report and post data through the Cisco portal**
 
@@ -98,29 +98,4 @@ Steps
 ### Result
 
 Cisco Wi-Fi access log data includes the proximity level of the users connected to the Cisco Wi-Fi network in the workplace. Based on the proximity level options set by the **sn\_imt\_tracing.wifi\_proximity\_preference** property \(within 30 feet of the router, on the same floor, or in the same building\), the potentially impacted users are identified from the Cisco Wi-Fi access logs. The information about these potentially exposed users populates the corresponding related list on the Diagnostic Request form.
-
-## Fetch potentially exposed user data from Zebra MotionWorks proximity report
-
-Upload a spreadsheet containing the Zebra MotionWorks proximity data to fetch a list of potentially exposed users and populate the corresponding related lists on the Diagnostic Request form.
-
-### Before you begin
-
-You must have downloaded the Microsoft Excel file from the Zebra MotionWorks Portal.
-
-Role required: sn\_imt\_diagnosis.diagnostics\_admin or admin
-
-### Procedure
-
-1.  Click the manage attachments icon \(\[Omitted image "icon-manage-attachments.png"\] Alt text: Manage attachments icon\).
-
-2.  In the Attachments window, click **Choose file** and select a Zebra MotionWorks proximity report spreadsheet.
-
-3.  Select **Closed** in the State list.
-
-4.  Click **Update**.
-
-
-### Result
-
-The Zebra MotionWorks proximity report contains a list of users equipped with handheld or wearable devices who were in close proximity to the affected user. The users who were inclose proximity for more than the permissible time with the affected user during the specified dates are identified from this proximity report. The information about these potentially exposed users populates the corresponding related list on the Diagnostic Request form.
 

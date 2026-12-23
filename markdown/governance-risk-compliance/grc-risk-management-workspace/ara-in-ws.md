@@ -49,6 +49,10 @@ If you are assigned a risk assessment that must be assessed by another user, you
 
 As a first line risk assessor, you may need to view the qualitative weight, the qualitative score, and the quantitative score of a factor. You can easily access this information by clicking **Overall rating**.
 
+## Enter a risk response
+
+A risk response is the strategy you select for a risk: Accept, Avoid, Mitigate, or Transfer. After the target assessment, select **Next**, and select the response strategy. To create a task for the response, select **Create task**. For more information, see [Perform advanced risk assessment in the Risk Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/governance-risk-compliance/grc-risk-management-workspace/perform-ara-workspace.md).
+
 **Parent Topic:**[GRC Risk Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/governance-risk-compliance/grc-risk-management-workspace/risk-workspace.md)
 
 **Related topics**  

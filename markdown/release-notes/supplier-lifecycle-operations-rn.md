@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 4
-breadcrumb: [Source-to-Pay Operations release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Source-to-Pay Operations release notes, Product release notes]
 ---
 
 # Supplier Lifecycle Operations release notes
@@ -73,7 +73,7 @@ The ServiceNow® Supplier Lifecycle Operations application enables you to quickl
 
     This feature enhances supplier governance in SLO by enabling the mapping of multiple internal stakeholders such as legal, business, technical, and risk teams to suppliers, improving visibility and management of supplier relationships.
 
--   **[Universal Request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/source-to-pay-operations/universal-request.md)**
+-   **[Universal Request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/source-to-pay-operations/universal-request-slo.md)**
 
     Supplier contacts can create generic cases by selecting **Request Help** in the Supplier Collaboration Portal, if they can't find the relevant search results or are unsure of which department to contact for help. These cases are triaged and routed internally to appropriate case types. Universal requests remove ambiguity and improve efficiency for both suppliers and internal operations.
 

@@ -20,9 +20,9 @@ Setting up Proactive Engagement enhances the issue resolution capabilities of th
 
 **Note:** Proactive Engagement integrates with ServiceNow DEX to proactively detect the digital experience issues.
 
--   Activate the Glide Virtual Agent plugin \(Id: com .glide.cs.chatbot\).
+-   The Glide Virtual Agent plugin `com.glide.cs.chatbot` must be active.
 -   Install the ServiceNow Proactive Engagement application from the ServiceNow® Store.
--   Activate the Remedial actions framework plugin to use remedial actions as a resolution type.
+-   To use remedial actions as a resolution type, install the Remedial actions framework `sn_reacf` store application.
 -   Ensure that the application and all of its associated ServiceNow Store applications have valid ServiceNow entitlements. For more information, see [Get entitlement for a ServiceNow product or application](https://store.servicenow.com/$appstore.do).
 -   Review the Proactive Engagement application listing in the ServiceNow® Store for information on dependencies, licensing or subscription requirements, and release compatibility.
 
@@ -31,11 +31,11 @@ Setting up Proactive Engagement enhances the issue resolution capabilities of th
 -   To view the Virtual Agent notifications:
 
     -   Set the system property **com.glide.cs.notification\_newuser\_webclient** to **True**.
-    -   Navigate to **sys\_cs\_live\_agent\_setup.do?sys\_id=f0acbc4c5f091300e6333654de7313c8** and **enable** the notifications for all users.
--   To ensure no additional Virtual Agent conversations are triggered when an active conversation with the Virtual Agent:
-    -   Enable the system property **sn\_pren.continue\_engagement\_if\_user\_is\_in\_active\_VA\_conversation** to ensure that no new Virtual Agent conversations are triggered when there's already an active conversation with Virtual Agent.
+    -   Navigate to `sys_cs_live_agent_setup.do?sys_id=f0acbc4c5f091300e6333654de7313c8` and turn on the notifications for all users.
+-   To avoid triggering additional Virtual Agent conversations during an active Virtual Agent conversation:
+    -   Turn on the system property **sn\_pren.continue\_engagement\_if\_user\_is\_in\_active\_VA\_conversation** so that no new Virtual Agent conversations are triggered when a conversation with Virtual Agent is already active.
 
-        When you are in an active conversation with the virtual agent, if a new conversation is triggered, an alert is created and an experience issue is created. Enabling this system property ensures to close the experience issue to **close\_skipped** state. All the close\_skipped experience issues will be triggered again if the issue still persists after 72 hrs.
+        When you are in an active conversation with the virtual agent, if a new conversation is triggered, an alert is created and an experience issue is created. Turning on this system property closes the experience issue in the **close\_skipped** state. All close\_skipped experience issues are triggered again if the issue persists after 72 hours.
 
 
 Role required: admin
@@ -46,7 +46,7 @@ Role required: admin
 
 2.  Find the Proactive Engagement application \(com.snc.proactive\_engagement\) using the filter criteria and search bar.
 
-    **Note:** You can search for the application by its name or ID. If you cannot find the application, you must request it from the ServiceNow® Store. In the list next to the **Install**, the available versions are displayed.
+    **Note:** You can search for the application by its name or ID. If you cannot find the application, you must request it from the ServiceNow® Store. The available versions appear in the list next to the **Install** button.
 
 3.  Select a version from the list and select **Install**.
 

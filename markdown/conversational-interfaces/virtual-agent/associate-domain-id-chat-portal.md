@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 1
 keywords: [Associate, Domain, ID, chat, portal]
 breadcrumb: [Domain separation and Virtual Agent, Virtual Agent technical reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Associate a domain ID with a chat portal

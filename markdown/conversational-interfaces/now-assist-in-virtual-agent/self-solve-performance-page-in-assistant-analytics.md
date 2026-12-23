@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-01-06"
 reading_time_minutes: 5
 breadcrumb: [Analyzing assistants, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Self-Solve Performance page in Assistant analytics

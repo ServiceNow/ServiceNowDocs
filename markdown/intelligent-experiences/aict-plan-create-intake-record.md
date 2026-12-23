@@ -20,7 +20,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home 2.0**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home 2.0**.
 
 2.  Expand the **Plan** menu and select **Prioritize**.
 

@@ -9,7 +9,7 @@ classification: delegated-development-and-deployment
 topic_type: concept
 last_updated: "2025-08-20"
 reading_time_minutes: 1
-breadcrumb: [Explore, Delegated Development, Planning your application, Building applications]
+breadcrumb: [Explore, Delegated Development, Application planning, Building applications]
 ---
 
 # Delegated Development application-specific permissions

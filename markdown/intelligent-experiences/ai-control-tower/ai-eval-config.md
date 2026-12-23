@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2025-09-02"
 reading_time_minutes: 1
-breadcrumb: [Evaluation tab, Control Tower Home, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Evaluation dashboard, Home, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Configuring evaluations

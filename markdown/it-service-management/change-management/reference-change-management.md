@@ -25,7 +25,7 @@ After you create a change request, you can assess and analyze the risk and impac
 -   **[Success Probability definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/success-probability-definition.md)**  
 Success Probability definition is a configuration that defines the probability and the matching conditions of a change request.
 -   **[Calculated Risk Score](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/risk-lookup.md)**  
-Risk lookup table is to get the risk value corresponding to the success probability value and impact value.
+The risk lookup table maps each combination of success probability value and impact to a risk value for the change request.
 -   **[Change management integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/change-mgmt-integrations.md)**  
 You can integrate Change Management with other ServiceNow applications such as Discovery, Software Asset Management, and Hardware Asset Management.
 -   **[Domain separation and Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/domain-separation-change-mgt.md)**  

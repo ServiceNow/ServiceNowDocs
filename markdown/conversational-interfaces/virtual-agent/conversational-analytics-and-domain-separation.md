@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-11-03"
 reading_time_minutes: 2
 breadcrumb: [Conversational Analytics dashboard reference, Conversational Analytics dashboard, Analyze VA performance, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Domain separation and Conversational Analytics

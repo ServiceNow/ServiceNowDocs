@@ -7,7 +7,7 @@ release: zurich
 topic_type: reference
 last_updated: "2026-10-08"
 reading_time_minutes: 126
-breadcrumb: [Available patches and hotfixes, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Zurich Patch 13
@@ -18,7 +18,7 @@ The Zurich Patch 13 release contains important problem fixes.
     -   Build date: 10-06-2026\_0908
     -   Build tag: glide-zurich-07-01-2025\_\_patch13-09-17-2026
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
@@ -42,8 +42,7 @@ Zurich Patch 13 includes fixes for security-related problems that affected certa
 
 -   **[Monitoring Now Assist usage in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/monitoring-now-assist-usage.md)**
     -   Track Now Assist usage, including Moveworks Assists, across your production and non-production instances.
-    -   View Moveworks assists broken down by skill. Moveworks skill names are distinguished by the "MW" prefix.
--   **[Subscription Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/subscription-management-rn.md)**
+    -   -   **[Subscription Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/subscription-management-rn.md)**
 
     Starting in Zurich patch 13, Moveworks consumption can now be measured as part of your Assist meter, following the same subscription rules as other assist-based products. For more information about the timeline and required steps for integration, see [Moveworks Assist in Subscription Management: Rollout Timeline, Customer Actions &amp; FAQ \[KB3147691\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3147691) on the Now Support Knowledge Base.
 
@@ -7800,10 +7799,15 @@ This issue occurs when an instance has Zero Trust Access \(ZTA\) policies config
 
 Unless any exceptions are noted, you can safely upgrade to this release version from any of the versions listed below. These prior versions contain PRB fixes that are also included with this release. Be sure to upgrade to the latest listed patch that includes all of the PRB fixes you are interested in.
 
+-   [Zurich Patch 12m W43](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3227177)
+-   [Zurich Patch 12m W41](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3222558)
 -   [Zurich Patch 12m W40](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3220899)
 -   [Zurich Patch 12m W39](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3159455)
 -   [Zurich Patch 12m W38](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3157848)
 -   [Zurich Patch 12m W37](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3156077)
+-   [Zurich Patch 12 W43](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3227175)
+-   [Zurich Patch 12 W41](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3222559)
+-   [Zurich Patch 12 W40 Hotfix 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-12-w40-hf-1-PO.md)
 -   [Zurich Patch 12 W40](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3220898)
 -   Zurich Patch 12 W39 Hotfix 1
 -   [Zurich Patch 12 W39](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3159454)
@@ -7816,7 +7820,6 @@ Unless any exceptions are noted, you can safely upgrade to this release version 
 -   [Zurich Patch 12 W33](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3147948)
 -   [Zurich Patch 12](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-12.md)
 -   [Zurich Patch 11 Hotfix 6](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-11-hf-6-PO.md)
--   [Zurich Patch 11 Hotfix 5](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-11-hf-5-PO.md)
 -   [Zurich Patch 11 Hotfix 4](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-11-hf-4-PO.md)
 -   [Zurich Patch 11 Hotfix 3 W35](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3152175)
 -   [Zurich Patch 11 Hotfix 3 W34](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3150682)
@@ -7824,12 +7827,13 @@ Unless any exceptions are noted, you can safely upgrade to this release version 
 -   [Zurich Patch 11 Hotfix 3](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3146433)
 -   [Zurich Patch 11](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-11.md)
 -   [Zurich Patch 10 Hotfix 8](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-10-hf-8-PO.md)
--   [Zurich Patch 10 Hotfix 7](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-10-hf-7-PO.md)
 -   [Zurich Patch 10 Hotfix 5b W38](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-10-hf-5b-w38-PO.md)
 -   [Zurich Patch 10 Hotfix 5 W35](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3152176)
 -   [Zurich Patch 10 Hotfix 5 W34](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3150683)
 -   [Zurich Patch 10 Hotfix 5 W33](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3147947)
 -   [Zurich Patch 10 Hotfix 5 W32](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3146427)
+-   [Zurich Patch 10 Hotfix 4b W43](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3227179)
+-   [Zurich Patch 10 Hotfix 4b W41](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3222557)
 -   [Zurich Patch 10 Hotfix 4b W40](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3220901)
 -   [Zurich Patch 10 Hotfix 4b W39](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3159456)
 -   [Zurich Patch 10 Hotfix 4b W38](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3157849)
@@ -7857,5 +7861,5 @@ Unless any exceptions are noted, you can safely upgrade to this release version 
 -   [Zurich security and notable fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-security-notables.md)
 -   [All other Zurich fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-all-other-fixes.md)
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
 

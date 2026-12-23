@@ -9,7 +9,7 @@ classification: configuration-management-database-cmdb
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 2
-breadcrumb: [Create an application service, Application services, Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [Create a service instance, Application services, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
 # Use top-down discovery to populate application services

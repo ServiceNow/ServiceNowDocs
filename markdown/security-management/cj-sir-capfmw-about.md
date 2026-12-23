@@ -7,6 +7,7 @@ release: zurich
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 12
+keywords: [Capability Framework with an installed integration, Capability implementation]
 breadcrumb: [Security Operations Integration Reference, Security Operations common functionality, Security Operations]
 ---
 
@@ -26,7 +27,7 @@ Benefits from the enhanced framework implementation include:
 -   Ability to configure conditional triggering of the capabilities or the integrations. This provides flexibility to automatically launch automations based on incident category.
 -   A default filter condition has been introduced on all capabilities to filter allow listed observables before inputs are provided to the integrations.
 
-**Note:** This new capability framework does not upgrade the current capability framework. Both frameworks can work in parallel. For instructions on how to leverage the new capability framework, see [Using the new Capability Framework with an installed integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/cj-sir-capfmw-about.md) and [Using the new Capability Framework with a Flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/cj-sir-capfmw-about.md).
+**Note:** This new capability framework does not upgrade the current capability framework. Both frameworks can work in parallel. For instructions on how to leverage the new capability framework, see [Capability Framework for installed integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/cj-sir-capfmw-about.md) and [Using the new Capability Framework with a Flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/cj-sir-capfmw-about.md).
 
 **Parent Topic:**[Security Operations Integration Reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/secops-integ-ref.md)
 
@@ -267,38 +268,30 @@ The default sighting search queries that can be executed.
 </table>    Select the Name link in the Filter Conditions section to configure the conditions defined for the implementation. Add or delete filter conditions, modify the script if required and update the record.
 
 
-## Using the new Capability Framework with an installed integration
+## Capability Framework for installed integration
 
 This section describes how to use the new capability framework for an existing integration.
 
-Use the steps below to enable an already installed and configured integration \(see supported list of Integrations in [Supported integrations and components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/cj-sir-capfmw-about.md)\) to use the new capability framework.
+Use these steps to enable an already installed and configured integration \(see supported list of Integrations in [Supported integrations and components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/cj-sir-capfmw-about.md)\) to use the new capability framework.
 
 **Note:** Integration Capability Framework 2.0 available with Security Incident Response 10.0.2 supports implementations for the **Threat Lookup** and **Enrich Observable** capabilities. Implementations for other capabilities will be made available in a future release.
 
-**Before you begin**
-
--   Role required: sn\_si.admin
--   Security Incident Response 10.0.2
+**Before you begin** Role required: sn\_si.admin
 
 1.  Navigate to **Security Operations** &gt; **Integrations** &gt; **Capabilities**.
-2.  Click on **Threat Lookup** capability.
-3.  Click the Capabilities Implementation tab.
+2.  Select **Threat Lookup** capability.
+3.  Select the Capabilities Implementation tab.
 
     \[Omitted image "cj-sir-capfmw-new-cap.png"\] Alt text: Capability framework: New capability
 
 4.  4. View the Capability Implementation record for the integration of interest \(example: Crowdstrike Falcon Intelligence\). The **Active** column should have the value as **False**.
-5.  Click the **Name** link to view the implementation record.
-
-    \[Omitted image "cj-sir-capfmw-new-cap-det.png"\] Alt text: Capability framework: New capability implementation record
-
+5.  Select the **Name** link to view the implementation record.
 6.  Select the **Active** check box.
-7.  Ensure the implementation record is pointing to the right configuration record \(the tile name for the integration in **Integration Configurations** &gt; **Show Configurations \(Yes\)**\).
+7.  Verify if the implementation record is pointing to the right configuration record \(the tile name for the integration in **Integration Configurations** &gt; **Show Configurations \(Yes\)**\).
 
     \[Omitted image "cj-sir-capfmw-config-tile.png"\] Alt text: Capability Framework: Configuration Tile
 
 8.  The implementation is enabled for use with the new framework.
-
-**Note:** All supported Integrations when installed with Security Incident Response 10.0.2 will automatically be enabled under the new Integration Capability framework.
 
 ## Using the new Capability Framework with a Flow
 

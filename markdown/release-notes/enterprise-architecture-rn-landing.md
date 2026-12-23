@@ -7,7 +7,7 @@ release: zurich
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Enterprise Architecture release notes
@@ -19,5 +19,5 @@ The ServiceNow® Enterprise Architecture application unites strategic and operat
 -   **[ServiceNow Otto for Enterprise Architecture \(EA\) release notes]()**  
 The ServiceNow® ServiceNow Otto for Enterprise Architecture \(EA\) application introduces generative AI skills into the Enterprise Architecture Workspace. ServiceNow Otto for Enterprise Architecture \(EA\) was enhanced and updated in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

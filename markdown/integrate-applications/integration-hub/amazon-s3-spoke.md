@@ -8,7 +8,7 @@ product: Integration Hub
 classification: integration-hub
 topic_type: concept
 last_updated: "2026-08-03"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
 
@@ -28,6 +28,20 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 Amazon S3 spoke v1.3.2 is the latest version.
 
+## Spoke dependencies
+
+If you’re having trouble installing the app, ensure that these dependent plugins are installed:
+
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+-   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow IntegrationHub Action Step - XML Parser \(com.glide.hub.action\_step.xmlparser\)
+-   [AWS IAM Spoke]() \(sn\_aws\_iam\_spoke\)
+
+**Note:** Some of these plugins are licensable features and require an appropriate license if used outside the spoke implementation. For information on licenses, contact your account manager.
+
 ## Supported version
 
 This spoke was built for API version 2010-03-31, but may be compatible with later versions.
@@ -42,6 +56,20 @@ Currently, the spoke does not support the government or federal government regio
 -   Access Key ID and Secret Access Key of the user. Record these values for later use.
 
 For information about creating and accessing keys, see the [AWS Security Credentials](https://docs.aws.amazon.com/general/latest/gr/aws-security-credentials.html) documentation.
+
+## Spoke dependencies
+
+If you’re having trouble installing the app, ensure that these dependent plugins are installed:
+
+-   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow IntegrationHub Action Step - XML Parser \(com.glide.hub.action\_step.xmlparser\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   AWS IAM Spoke \(sn\_aws\_iam\_spoke\)
+
+**Note:** Some of these plugins are licensable features and require appropriate licenses, if used outside the spoke implementation.
 
 ## Spoke actions
 

@@ -58,9 +58,7 @@ Business application
 Name of the business application. Select a business application to create the hierarchy map for it.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Create diagram for a business hierarchy map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-modeling-ba-map.md)

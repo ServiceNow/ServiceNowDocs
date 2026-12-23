@@ -112,7 +112,7 @@ Generate documents from the Enterprise Modeling and Visualization diagrams page.
 -   **[View documents for a diagram](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/view-docs-for-diagram.md)**  
 View documents that are generated for a diagram from the Enterprise Modeling and Visualization diagrams page.
 
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-managing-ea-workspace.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

@@ -117,7 +117,7 @@ Build apps smarter and deliver them faster with the new ServiceNow Studio. Servi
 ## Applications and features
 
 -   [Learning about developing on the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/getting-started-with-building-applications.md)
--   [Planning your application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/planning-applications.md)
+-   [Application planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/planning-applications.md)
 -   [Developing your application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/developing-applications.md)
 -   [Testing and debugging applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/testing-and-debugging-applications.md)
 -   [Deploying applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/deploying-applications.md)

@@ -39,5 +39,5 @@ Run a scheduled job to fetch the technology lifecycle data for your technology p
 -   **[Schedule a job to generate TLM technology risk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-schedule-job-generate-tpm-risk.md)**  
 Run the **Populate Technology Lifecycle Risks** scheduled job to generate the TLM technology lifecycle risks and populate the TLM Technology Lifecycle Risks \[sn\_apm\_tpm\_technology\_risk\] table.
 
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-managing-ea-workspace.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/ea-workspace.md)
 

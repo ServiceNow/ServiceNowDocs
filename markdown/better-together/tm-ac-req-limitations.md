@@ -33,7 +33,5 @@ Learn about requirements and limitations for this unified journey.
 **Related topics**  
 
 
-[Data collected by Task Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-intelligence/data-management.md)
-
-[Task Mining agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-intelligence/task-mining-agent-features-and-workarounds.md)
+[bundle-par.data-management]
 

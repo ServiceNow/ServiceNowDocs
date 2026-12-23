@@ -1,6 +1,6 @@
 ---
 title: Create a new value template mapping
-description: Create a value template mapping for an AI asset to standardize the usage of templates.
+description: Create a value template mapping for an AI asset to standardize the usage of templates in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/create-value-template-mapping.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2025-11-24"
 reading_time_minutes: 1
-breadcrumb: [Using value templates, Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Using value templates, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create a new value template mapping
 
-Create a value template mapping for an AI asset to standardize the usage of templates.
+Create a value template mapping for an AI asset to standardize the usage of templates in Super Intelligence Control Tower.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: AI steward \[sn\_ai\_g overnance\_ai\_steward\]
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From Control Tower, open the AI assets view.
 

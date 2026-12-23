@@ -18,7 +18,7 @@ The ServiceNow AI Engagement dashboard provides visibility into user adoption, u
 
 The ServiceNow AI Engagement dashboard displays real-time and historical metrics that help administrators and stakeholders understand how AI systems are being adopted and used across the organization. Use this dashboard to track engagement trends, identify underutilized systems, and measure the productivity improvements delivered by AI automation.
 
-To view the ServiceNow AI Engagement dashboard on Control Tower, navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Engagement**.\[Omitted image "aict-snow-ai-engmnt.png"\] Alt text: The ServiceNow AI Engagement dashboard displaying the insights with different widgets.
+To view the ServiceNow AI Engagement dashboard on Super Intelligence Control Tower, navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Engagement**.\[Omitted image "aict-snow-ai-engmnt.png"\] Alt text: The ServiceNow AI Engagement dashboard displaying the insights with different widgets.
 
 ## Total AI actions
 

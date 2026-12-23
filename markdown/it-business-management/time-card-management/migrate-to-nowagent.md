@@ -26,15 +26,15 @@ The Mobile Time Sheets app must be installed in your system.
 
 1.  Navigate to **All** &gt; **System Mobile** &gt; **Navigation Bar**.
 
-2.  Click **Now Mobile Nav**.
+2.  Select **Now Mobile Nav**.
 
 3.  From the **Navigation Tabs** related list, delete the time sheet record.
 
 4.  Navigate to **System Mobile &gt; Navigation Bar**.
 
-5.  Click **Now Agent**.
+5.  Select **Now Agent**.
 
-6.  Create a new record for the time sheet in the **Navigation Tabs** related list.
+6.  Create record for the time sheet in the **Navigation Tabs** related list.
 
 7.  Download and enable the Now Mobile app.
 

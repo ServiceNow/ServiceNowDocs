@@ -8,6 +8,7 @@ topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Retail organization data model, Reference, Retail]
+category: translation-type:source
 ---
 
 # Retail organization data model tables

@@ -1,6 +1,6 @@
 ---
 title: Create an AI connection for IBM
-description: Create an AI connection for IBM in Control Tower using the  AI Service Graph Connector for IBM.
+description: Create an AI connection for IBM in Super Intelligence Control Tower using the  AI Service Graph Connector for IBM.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/create-ai-connection-for-ibm.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-07-06"
 reading_time_minutes: 1
-breadcrumb: [IBM, Service Graph Connectors for AI Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [IBM, Service Graph Connectors for AI Control Tower, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create an AI connection for IBM
 
-Create an AI connection for IBM in Control Tower using the  AI Service Graph Connector for IBM.
+Create an AI connection for IBM in Super Intelligence Control Tower using the  AI Service Graph Connector for IBM.
 
 ## Before you begin
 

@@ -8,7 +8,7 @@ product: Web Services
 classification: web-services
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Integrate, Access your ServiceNow data using Live Connect, Additional integration resources, Web services, API implementation, API implementation and reference]
 ---
 
@@ -48,8 +48,8 @@ Use to authenticate with a user account \(personal or service account\). Service
 
 </td><td>
 
--   Complete steps 4–7
--   skip steps 8–9
+-   Complete step 7
+-   Skip step 8
 
 
 </td></tr><tr><td>
@@ -62,7 +62,9 @@ Use to authenticate with OAuth credentials
 
 </td><td>
 
-Skip steps 4–7 and complete steps 8–9
+-   In step 7, complete only substep a \(Database URL\)
+-   Complete step 8
+
 
 </td></tr></tbody>
 </table>
@@ -96,9 +98,9 @@ Step-by-step instructions for third-party tools are illustrative. Consult tool-s
 
 6.  Select and double-click \(or use the keyboard shortcut\) the newly created driver \(SN Driver 1\).
 
-7.  In the Connection window, configure the connection details for basic authentication.
+7.  In the Connection window, configure the connection details.
 
-    **Note:** Skip this step if you're using OAuth; proceed to step 8.
+    **Note:** If you're using OAuth, complete only substep a, and then go to step 8.
 
     1.  In the **Database URL** field, enter the JDBC connection string for your ServiceNow instance:
 
@@ -107,6 +109,8 @@ Step-by-step instructions for third-party tools are illustrative. Consult tool-s
         ```
 
         Replace `<servicenow_instance_url>` with your instance name. For example, if your instance is `exampleinstance.service-now.com`, enter `exampleinstance`.
+
+        Don't add query parameters to the URL. The driver ignores them. Enter credentials in the **Database Userid** and **Database Password** fields, and enter any other settings on the **Properties** tab.
 
     2.  In the **Database Userid** field, enter the user ID of your personal account or service account.
 
@@ -118,14 +122,15 @@ Step-by-step instructions for third-party tools are illustrative. Consult tool-s
 
     **Note:** Complete this step only if you selected OAuth as your authentication method; skip if using basic authentication.
 
-    1.  Enter the following OAuth properties obtained from your ServiceNow OAuth Application Registry:
+    1.  Enter the following OAuth properties:
 
-        -   **oauthclientid** — Client ID from OAuth Application Registry
-        -   **oauthclientsecret** — Client Secret from OAuth Application Registry
-        -   **oauthrefreshtoken** — Refresh token for obtaining new access tokens
+        -   **oauthclientid** — Client ID from the JWT bearer integration on your instance
+        -   **oauthjwtprivatekeypath** — Path to the unencrypted PKCS\#8 private key file on the client machine
+        -   **oauthjwtsubject** — User the driver connects as, matching the user field on the JWT bearer integration. The user can't have the admin role. If you don't set it, the driver uses the **user** property.
+        -   **oauthclientsecret** — Client secret that the JWT bearer integration on your instance generates
     2.  Set the **useoauth** property value to `true`.
 
-        For detailed OAuth setup instructions, see .
+        For detailed OAuth setup instructions, see [Configure JWT bearer OAuth for Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/api-reference/web-services/enable-oauth-for-live-connect.md).
 
 9.  Select **Connect**.
 

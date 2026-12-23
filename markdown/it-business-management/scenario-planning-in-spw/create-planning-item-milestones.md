@@ -7,7 +7,7 @@ release: zurich
 product: Scenario Planning in SPW
 classification: scenario-planning-in-spw
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace, roadmap]
 breadcrumb: [Plan roadmaps, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
@@ -37,15 +37,15 @@ However, any existing milestones of the project are visible on the roadmap if yo
 
 1.  Navigate to **Workspaces** &gt; **Strategic Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d254365e139">
+<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d257694e139">
 
 Roadmap type
 
-</th><th align="left" id="d254365e142">
+</th><th align="left" id="d257694e142">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d254365e148">
+</th></tr></thead><tbody><tr><td id="d257694e148">
 
 **Portfolio plan roadmap**
 
@@ -55,7 +55,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d254365e169">
+</td></tr><tr><td id="d257694e169">
 
 **Free-form roadmap**
 
@@ -79,6 +79,8 @@ From the Free-form Roadmaps tab, select a roadmap.
 5.  On the form, fill in the fields.
 
     For field information, see [Planning item milestone form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/scenario-planning-in-spw/planning-item-milestone-form.md).
+
+    **Note:** The due date must fall within the approved start and end dates of the planning item. Otherwise, the milestone moves to an error state.
 
 6.  Select **Save**.
 

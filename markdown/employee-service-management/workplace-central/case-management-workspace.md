@@ -65,3 +65,5 @@ As an admin or a case admin, you can cancel a case if it’s no longer required.
 
 [Kiosk Indoor Mapping]()
 
+[Workplace entities in Workplace Central]()
+

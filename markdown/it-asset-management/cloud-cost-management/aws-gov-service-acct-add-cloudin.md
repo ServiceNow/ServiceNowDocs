@@ -18,14 +18,14 @@ If your organization uses AWS GovCloud \(US\) regions, you create a service acco
 
 ## Before you begin
 
-Role required: sn\_cmp.cloud\_admin
-
 -   AWS GovCloud \(US\) credentials for each GovCloud region.
 -   AWS GovCloud \(US\) account ID \(from the AWS Management Console\).
 
+Role required: discovery\_admin
+
 ## About this task
 
-A service account holds the credential and account information that you created in your provider account. A cloud\_admin can add an AWS GovCloud service account. Be sure to set up download jobs for billing and price sheet data for the service account.
+AWS GovCloud accounts are separate from standard AWS accounts, and you can't use them directly for billing or support. You must create a mapping to link a GovCloud account to its associated standard AWS account. The mapping enables Cloud Cost Management to consolidate usage data and provide accurate cost recommendations for your government cloud environment. For further details on the AWS GovCloud \(US\) accounts, see [AWS GovCloud \(US\) Billing and Payment](https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/usage-and-payment.html).
 
 ## Procedure
 

@@ -25,7 +25,7 @@ An AI agent needs to meet all the prerequisites criteria to be eligible to get p
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Inventory**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Inventory**.
 
 2.  Open an AI agent.
 

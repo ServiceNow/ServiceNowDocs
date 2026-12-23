@@ -7,7 +7,7 @@ release: zurich
 product: Now Assist for Software Asset Management \(SAM\)
 classification: now-assist-for-software-asset-management-sam
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, ServiceNow Otto for Software Asset Management \(SAM\), Software Asset Management, IT Asset Management]
 ---
@@ -50,21 +50,20 @@ The ServiceNow Otto for SAM application supports the following languages:
 
 ## Application information
 
-Activate the ServiceNow Otto for Software Asset Management \(SAM\) store app \(sn\_now\_assist\_sam\) to use the Software Asset Management skills.
+Activate the ServiceNow Otto for Software Asset Management \(SAM\) store app \(sn\_now\_assist\_sam\) to use the Software Asset Management AI skills and agentic workflows.
 
 This store app has the following dependencies:
 
 -   Software Asset Management Professional \(com.snc.samp\)
 -   Software Asset Workspace \(sn\_sam\_workspace\)
--   ServiceNow Otto for Platform \(sn\_genai\_platform\)
--   AI Agents \(sn\_aia\)
+-   ServiceNow Otto for Platform \(com.sn\_genai\_platform\)
+-   ServiceNow Otto AI Agents \(sn\_aia\)
 -   AI Agents for ITAM \(sn\_itam\_aia\)
 
 Activate the applications in the following order:
 
 -   Software Asset Management Professional
 -   Software Asset Workspace
--   ServiceNow Otto for Platform
 -   ServiceNow Otto for Software Asset Management \(SAM\)
 
 **Parent Topic:**[Exploring ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/now-assist-for-software-asset-management-sam/exploring-now-assist-sam.md)

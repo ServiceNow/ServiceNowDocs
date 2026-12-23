@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Reference, Retail Task Management, Retail]
+category: translation-type:source
 ---
 
 # Components installed with Retail Task Management

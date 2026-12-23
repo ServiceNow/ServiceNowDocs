@@ -8,7 +8,7 @@ product: Workforce Optimization for Field Service
 classification: workforce-optimization-for-field-service
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Set up workforce, Configure, Field Service Management]
 ---
 
@@ -44,6 +44,14 @@ Auto-assignment of tasks in dynamic scheduling is enabled for work order tasks t
 
 -   A constraint helps prevent unassigning the task when it requires a crew.
 -   The auto-assigment feature helps prevent assigning tasks to the agents who are part of a crew at the same time for which the task is set to be scheduled.
+
+## Schedule Optimization for planned crews
+
+Use Schedule Optimization to assign tasks to planned crews based on crew schedules and locations.
+
+A planned crew is a crew that you've already created in Field Service Management, with assigned members, a schedule, and a location. Schedule Optimization assigns tasks only to planned crews.
+
+Schedule Optimization doesn't support ad hoc task-specific crews, which you create for a single task. To use Schedule Optimization with planned crews, activate the Field Service Crew Operations plugin and create crews with a location and schedule. The optimization engine uses the crew schedule and location to match tasks to available crews by time and geography.
 
 ## Configuration overview
 

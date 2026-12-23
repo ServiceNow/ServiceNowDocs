@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/zurich-pat
 release: zurich
 topic_type: reference
 last_updated: "2025-10-15"
-reading_time_minutes: 106
-breadcrumb: [Available patches and hotfixes, Learn about the Zurich release, Zurich release notes]
+reading_time_minutes: 105
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Zurich Patch 2
@@ -18,15 +18,13 @@ The Zurich Patch 2 release contains important problem fixes.
     -   Build date: 10-12-2025\_0904
     -   Build tag: glide-zurich-07-01-2025\_\_patch2-09-24-2025
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
 **Note:** This ServiceNow AI Platform® major family release is now available in ServiceNow's Regulated Market environments. For more information about services available in isolated environments, see [KB0743854](https://support.servicenow.com/kb_view.do?sysparm_article=KB0743854).
 
 For a downloadable, sortable version of the fixed problems in this release, click [here](https://downloads.docs.servicenow.com/enus/zurich/rn/patches/PRBs-Z02.00.xlsx).
-
-## Overview
 
 Zurich Patch 2 includes 375 problem fixes in various categories. The chart below shows the top 10 problem categories included in this patch.
 
@@ -35,15 +33,6 @@ Zurich Patch 2 includes 375 problem fixes in various categories. The chart below
 ## Security-related fixes
 
 Zurich Patch 2 includes fixes for security-related problems that affected certain ServiceNow® applications and the ServiceNow AI Platform®. We recommend that customers upgrade to this release for the most secure and up-to-date features. For more details on security problems fixed in Zurich Patch 2, refer to [KB2533678](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2533678).
-
-## Changes in Zurich Patch 2
-
--   **[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-operations-management/data-discovered-aws-patterns.md)**
--   **[Discover datacenters only for new cloud accounts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-operations-management/discover-datacenter-only-new-account.md)**
-
-    If you have multiple cloud accounts and datacenters in AWS and Azure, you can discover datacenters for new cloud accounts only, instead of refreshing the entire list.
-
--   **[Microsoft Azure Cloud discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-operations-management/azure-cloud-discovery-patterns.md)**
 
 ## Notable fixes
 
@@ -7474,10 +7463,12 @@ Exact match should only show KBs that pass certain conditions, but queries alway
 
 Unless any exceptions are noted, you can safely upgrade to this release version from any of the versions listed below. These prior versions contain PRB fixes that are also included with this release. Be sure to upgrade to the latest listed patch that includes all of the PRB fixes you are interested in.
 
+-   [Zurich Patch 1 Hotfix 2](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-1-hf-2-PO.md)
+-   [Zurich Patch 1 Hotfix 1a](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2556047)
 -   [Zurich Patch 1 Hotfix 1](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2524158)
 -   [Zurich Patch 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-1.md)
 -   [Zurich security and notable fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-security-notables.md)
 -   [All other Zurich fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-all-other-fixes.md)
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
 

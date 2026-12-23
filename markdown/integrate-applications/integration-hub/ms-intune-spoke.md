@@ -7,7 +7,7 @@ release: zurich
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2026-01-12"
+last_updated: "2026-12-14"
 reading_time_minutes: 4
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-The Microsoft Intune spoke v1.4.2 is the latest version.
+The Microsoft Intune spoke v1.4.3 is the latest version.
 
 **Note:** Deployment of applications on Android devices isn’t supported.
 
@@ -79,6 +79,10 @@ Action
 
 Description
 
+</th><th>
+
+Permission delegated and application types \(from least to most privileged\)
+
 </th></tr></thead><tbody><tr><td rowspan="3">
 
 Application Management
@@ -91,6 +95,10 @@ Get Managed Application
 
 Retrieves the details of an application.
 
+</td><td>
+
+DeviceManagementApps.Read.All, or DeviceManagementApps.ReadWrite.All, DeviceManagementConfiguration.Read.All, DeviceManagementConfiguration.ReadWrite.All
+
 </td></tr><tr><td>
 
 Look up Application Assignments
@@ -99,6 +107,10 @@ Look up Application Assignments
 
 Retrieves the application assignment data from the Microsoft Intune server.
 
+</td><td>
+
+DeviceManagementApps.Read.All, or DeviceManagementApps.ReadWrite.All, DeviceManagementConfiguration.Read.All, DeviceManagementConfiguration.ReadWrite.All
+
 </td></tr><tr><td>
 
 Look up Managed Applications
@@ -106,6 +118,10 @@ Look up Managed Applications
 </td><td>
 
 Retrieves a list of all the applications.
+
+</td><td>
+
+DeviceManagementApps.Read.All, or DeviceManagementApps.ReadWrite.All, DeviceManagementConfiguration.Read.All, DeviceManagementConfiguration.ReadWrite.All
 
 </td></tr><tr><td rowspan="7">
 
@@ -119,6 +135,10 @@ Delete Managed Device
 
 Deletes a managed device.
 
+</td><td>
+
+DeviceManagementManagedDevices.ReadWrite.All
+
 </td></tr><tr><td>
 
 Get Managed Device
@@ -126,6 +146,10 @@ Get Managed Device
 </td><td>
 
 Retrieves the details of a managed device.
+
+</td><td>
+
+DeviceManagementManagedDevices.Read.All, or .ReadWrite.All
 
 </td></tr><tr><td>
 
@@ -135,6 +159,10 @@ Look up Managed Devices
 
 Retrieves the details of a managed device.
 
+</td><td>
+
+DeviceManagementManagedDevices.Read.All, or .ReadWrite.All
+
 </td></tr><tr><td>
 
 Look up Managed Devices By Application
@@ -142,6 +170,10 @@ Look up Managed Devices By Application
 </td><td>
 
 Retrieves the details of a managed device within an application.
+
+</td><td>
+
+DeviceManagementManagedDevices.Read.All, or .ReadWrite.All
 
 </td></tr><tr><td>
 
@@ -151,6 +183,10 @@ Sync Managed Device
 
 Forces a managed device to check in with Microsoft Intune to retrieve and apply any pending actions, policies, and configuration updates.
 
+</td><td>
+
+DeviceManagementManagedDevices.PrivilegedOperations.All
+
 </td></tr><tr><td>
 
 Look up Managed Devices By User
@@ -159,6 +195,10 @@ Look up Managed Devices By User
 
 Retrieves the details of a managed device for a user.
 
+</td><td>
+
+DeviceManagementManagedDevices.Read.All, or .ReadWrite.All
+
 </td></tr><tr><td>
 
 Update Managed Device
@@ -166,6 +206,10 @@ Update Managed Device
 </td><td>
 
 Updates the details of a managed device.
+
+</td><td>
+
+DeviceManagementManagedDevices.ReadWrite.All
 
 </td></tr><tr><td>
 
@@ -179,6 +223,10 @@ Look up Application ID
 
 Returns the Application ID for the dynamic input of the Lookup Managed Devices By Application action.
 
+</td><td>
+
+DeviceManagementManagedDevices.Read.All, or .ReadWrite.All
+
 </td></tr><tr><td rowspan="2">
 
 Data Management**Important:** To use these actions, install the [Client Software Distribution 2.0 application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/integration-hub/csd-app-2.md).
@@ -191,6 +239,10 @@ Look up Configuration Data
 
 Retrieves the configuration data from a requested item or software configuration.
 
+</td><td>
+
+Not applicable.
+
 </td></tr><tr><td>
 
 Prepare Software Data
@@ -198,6 +250,10 @@ Prepare Software Data
 </td><td>
 
 Prepares the software data for the specified requested item that can be used for deployment or revocation.
+
+</td><td>
+
+Not applicable.
 
 </td></tr></tbody>
 </table>## Spoke module

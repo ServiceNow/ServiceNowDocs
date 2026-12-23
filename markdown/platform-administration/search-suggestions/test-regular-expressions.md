@@ -36,7 +36,7 @@ The Exclusion List Rule and Search Suggestion Relations \[m2m\_blacklist\_search
 
     For more information, see [Preventing suggestions in special cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/search-suggestions/preventing-suggestions.md).
 
-3.  In a search field, for example, on the ServiceNow® Service Portal, enter words that satisfy the regular expression pattern.
+3.  In a search field, for example, on the ServiceNow Service Portal, enter words that satisfy the regular expression pattern.
 
 4.  Run the script that builds the search suggestions.
 

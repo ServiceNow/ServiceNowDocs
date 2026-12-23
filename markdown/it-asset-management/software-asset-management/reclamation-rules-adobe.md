@@ -16,9 +16,109 @@ breadcrumb: [References, Software Asset Management, IT Asset Management]
 
 Reclamation rules for Adobe integration set the minimum usage threshold for a subscription. If a subscription remains inactive for a specified period, the Software Asset Management application marks the subscription as a potential reclamation candidate.
 
-The Software Asset Management application automatically provides base system reclamation rules when you create an integration profile for Adobe Cloud. You can customize these rules based on your specific activity thresholds, such as 15, 30, 90, or 180 days. For more information, see [Review a software reclamation rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/saas-license-management/add-reclamation-rule-sub.md).
+**Important:** Before these rules can run, you must check the following conditions:
 
-By default, a threshold of three single apps is set to determine whether an Adobe Creative Cloud All Apps subscription should be used instead of Single App or individual products subscriptions. However, you can review and adjust this threshold based on your requirements.
+-   Adobe must send last activity dates. Without them, no inactivity reclamation candidates are created.
+-   Usage records must be linked to a user. Usage that isn't linked to a user, such as usage data from a third-party tool, can't be used for reclamation.
 
-**Parent Topic:**[Software Asset Management references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/references.md)
+<table><thead><tr><th>
+
+Rule
+
+</th><th>
+
+Condition
+
+</th><th>
+
+Result
+
+</th><th>
+
+Threshold
+
+</th></tr></thead><tbody><tr><td>
+
+Inactivity
+
+</td><td>
+
+A subscription has no activity for the configured threshold period.
+
+</td><td>
+
+Flagged as reclamation candidate
+
+</td><td>
+
+ConfigurableOptions: 15, 30, 45, 60, 90, 120, or 180 days
+
+Default is 60 days
+
+</td></tr><tr><td>
+
+All Apps consolidation
+
+</td><td>
+
+A user has three or more Single App subscriptions.
+
+</td><td>
+
+Optimization recommendation to assign Creative Cloud All Apps
+
+</td><td>
+
+ConfigurableDefault is three
+
+</td></tr><tr><td>
+
+Dual license
+
+</td><td>
+
+A user has Creative Cloud All Apps assigned and also has Single App subscriptions.
+
+</td><td>
+
+Flagged as reclamation candidate for the Single App subscriptions
+
+</td><td>
+
+Not configurable
+
+</td></tr><tr><td>
+
+Actively used, three or more
+
+</td><td>
+
+A user actively uses three or more Single App subscriptions.
+
+</td><td>
+
+Flagged as reclamation candidates for the individual subscriptions, and an optimization recommendation to assign Creative Cloud All Apps
+
+</td><td>
+
+ConfigurableDefault is three
+
+</td></tr><tr><td>
+
+Actively used, fewer than three
+
+</td><td>
+
+A user has Creative Cloud All Apps assigned but actively uses fewer than three individual products.
+
+</td><td>
+
+Flagged as reclamation candidate for Creative Cloud All Apps, and an optimization recommendation to assign the actively used Single App subscriptions
+
+</td><td>
+
+ConfigurableDefault is three
+
+</td></tr></tbody>
+</table>**Parent Topic:**[Software Asset Management references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/references.md)
 

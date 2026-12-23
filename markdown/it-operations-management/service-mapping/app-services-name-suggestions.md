@@ -80,5 +80,5 @@ Name suggestions taken from the top three application fingerprints associated wi
 
 [Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/auto-serv-suggest.md)
 
-[Map application services based on Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/map-application-suggestion.md)
+[Map service instances based on Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/map-application-suggestion.md)
 

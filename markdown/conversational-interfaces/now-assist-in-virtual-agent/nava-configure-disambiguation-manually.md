@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-30"
 reading_time_minutes: 1
 breadcrumb: [Configuring assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure disambiguation

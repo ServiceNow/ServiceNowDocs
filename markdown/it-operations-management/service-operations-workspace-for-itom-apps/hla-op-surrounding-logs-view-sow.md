@@ -1,6 +1,6 @@
 ---
-title: Analyze log lines that surround an anomaly in Health Log Analytics
-description: View the log lines around an anomaly to help you identify the root cause of a Log Analytics alert.
+title: Analyze log lines around an anomaly
+description: Inspect the log lines around an anomaly to help you identify the root cause of a Log Analytics alert.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-operations-workspace-for-itom-apps/hla-op-surrounding-logs-view-sow.html
 release: zurich
@@ -12,11 +12,13 @@ reading_time_minutes: 1
 breadcrumb: [Review logs that surround the anomaly, Log Analytics in SOW for ITOM, Use, Service Operations Workspace for ITOM, ITOM AIOps, IT Operations Management]
 ---
 
-# Analyze log lines that surround an anomaly in Health Log Analytics
+# Analyze log lines around an anomaly
 
-View the log lines around an anomaly to help you identify the root cause of a Log Analytics alert.
+Inspect the log lines around an anomaly to help you identify the root cause of a Log Analytics alert.
 
 ## Before you begin
+
+\[Omitted video\] Description: Inspecting logs around an anomaly.
 
 Role required: evt\_mgmt\_operator or evt\_mgmt\_admin
 

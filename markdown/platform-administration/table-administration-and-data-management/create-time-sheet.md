@@ -30,30 +30,30 @@ A user can create only one time sheet per week.
 
 1.  Create the time sheet with one of these options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d221177e78">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d223891e78">
 
 Option
 
-</th><th align="left" id="d221177e81">
+</th><th align="left" id="d223891e81">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d221177e87">
+</th></tr></thead><tbody><tr><td id="d223891e87">
 
 **From the time sheet menu**
 
 </td><td>
 
-Navigate to **Time Sheets** &gt; **My Time Sheets** &gt; **Current \(This Week\)**.The time sheet form for the current week opens.
+Navigate to **All** &gt; **Time Sheets** &gt; **My Time Sheets** &gt; **Current \(This Week\)**.The time sheet form for the current week opens.
 
-</td></tr><tr><td id="d221177e111">
+</td></tr><tr><td id="d223891e114">
 
 **From the time sheet list**
 
 </td><td>
 
-1.  Navigate to **Time Sheets** &gt; **My Time Sheets** &gt; **All** &gt; **New**.
-2.  Click **New**.
+1.  Navigate to **All** &gt; **Time Sheets** &gt; **My Time Sheets** &gt; **All** &gt; **New**.
+2.  Select **New**.
 
 
 </td></tr></tbody>
@@ -116,7 +116,7 @@ Notes
 Any additional information.
 
 </td></tr></tbody>
-</table>3.  Click **Submit**.
+</table>3.  Select **Submit**.
 
 
 ## What to do next
@@ -143,7 +143,7 @@ Time Cards
 
 </td><td>
 
-List of the time cards that are part of the time sheet. To create a time card, click **New**.
+List of the time cards that are part of the time sheet. To create a time card, select **New**.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Time Sheets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/table-administration-and-data-management/time-sheets.md)

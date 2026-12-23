@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Zoom spoke v4.8.1 is the latest version.
+Zoom spoke v5.0.3 is the latest version.
 
 ## Supported versions
 

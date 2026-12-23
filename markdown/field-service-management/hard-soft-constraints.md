@@ -353,5 +353,8 @@ Enable agent dependent task durations
 The estimated duration for completing a task is determined by considering the primary skills required for the task and agent efficiency.**Note:** The Field Service Agent Efficiency \(com.snc.fsm\_agent\_efficiency\) plugin must be installed to use this feature.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Schedule Optimization components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/field-service-management/schedule-optimization-components.md)
+</table>-   **[How objective weights affect optimization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/field-service-management/how-objective-weights-affect-optimization.md)**  
+Understand how objective weights influence optimization results when objectives use different measures.
+
+**Parent Topic:**[Schedule Optimization components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/field-service-management/schedule-optimization-components.md)
 

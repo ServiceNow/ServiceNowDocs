@@ -38,7 +38,7 @@ Each of the buttons generates survey instances assigned to the appropriate users
 
 3.  Complete one of the following actions.
 
-<table id="choicetable_yzz_24g_45"><tbody><tr><td id="d633265e123">
+<table id="choicetable_yzz_24g_45"><tbody><tr><td id="d639480e123">
 
 **Assign a survey to users listed in the Survey Users related list**
 
@@ -46,7 +46,7 @@ Each of the buttons generates survey instances assigned to the appropriate users
 
 Click **Send invitations**.
 
-</td></tr><tr><td id="d633265e135">
+</td></tr><tr><td id="d639480e135">
 
 **Assign a survey to any user**
 

@@ -139,7 +139,7 @@ The ​AI Risk and Compliance User can perform the following tasks:-   Create AI
 -   sn\_smart\_asmt.assessment\_reader
 -   sn\_risk\_advanced.risk\_asmt\_project\_reader
 
-**Note:** For more information on Control Tower roles, see [Control Tower roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/roles-installed-with-ai-control-tower.md).
+**Note:** For more information on Control Tower roles, see [Roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/roles-installed-with-ai-control-tower.md).
 
 </td></tr><tr><td>
 

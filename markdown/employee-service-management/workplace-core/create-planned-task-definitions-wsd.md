@@ -1,20 +1,20 @@
 ---
 title: Create planned task definitions
-description: Create planned task definitions in Workplace Core to help workplace managers easily generate tasks that are often repeated and independent of shifts such as cleaning coffee vending machines or cleaning floors. You can quickly specify the task details and the frequency at which the task is to be performed.
+description: Create planned task definitions in Workplace Core to help workplace managers generate recurring, shift-independent tasks such as cleaning coffee machines or floors. Specify the task details and the frequency at which the task is performed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/employee-service-management/workplace-core/create-planned-task-definitions-wsd.html
 release: zurich
 product: Workplace Core
 classification: workplace-core
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-11-29"
 reading_time_minutes: 2
 breadcrumb: [Managing workplace tasks, Manage, Workplace Core, Workplace Service Delivery, Employee Service Management]
 ---
 
 # Create planned task definitions
 
-Create planned task definitions in Workplace Core to help workplace managers easily generate tasks that are often repeated and independent of shifts such as cleaning coffee vending machines or cleaning floors. You can quickly specify the task details and the frequency at which the task is to be performed.
+Create planned task definitions in Workplace Core to help workplace managers generate recurring, shift-independent tasks such as cleaning coffee machines or floors. Specify the task details and the frequency at which the task is performed.
 
 ## Before you begin
 
@@ -91,17 +91,17 @@ Date and time when the task should start.
 
 5.  If you accessed the form from Workplace Service Portal, on the verification page, you can create another planned task definition or generate planned tasks from this definition immediately.
 
-    **Note:** You can also use this definition to generate planned tasks later. See the instructions in the [Generate planned tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-core/create-planned-task-definitions-wsd.md) topic.
+    **Note:** You can also use this definition to generate planned tasks later. For more information, see [Generate planned workplace tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/workplace-core/generate-planned-workplace-tasks-wsd.md).
 
-<table id="choicetable_hkt_5l1_xlb"><thead><tr><th align="left" id="d338328e257">
+<table id="choicetable_hkt_5l1_xlb"><thead><tr><th align="left" id="d343598e259">
 
 Option
 
-</th><th align="left" id="d338328e260">
+</th><th align="left" id="d343598e262">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d338328e266">
+</th></tr></thead><tbody><tr><td id="d343598e268">
 
 **Create another planned task definition**
 
@@ -109,7 +109,7 @@ Action
 
 Select **Add another task definition**.
 
-</td></tr><tr><td id="d338328e278">
+</td></tr><tr><td id="d343598e280">
 
 **Generate planned tasks immediately**
 

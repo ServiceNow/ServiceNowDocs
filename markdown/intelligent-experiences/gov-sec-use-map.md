@@ -1,19 +1,19 @@
 ---
 title: Discover your agent network with the map
-description: Use the agent map to visualize your entire agentic ecosystem, including ServiceNow and third-party AI assets.
+description: Use the agent map to visualize your entire agentic ecosystem in Super Intelligence Control Tower, including ServiceNow and third-party AI assets.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/gov-sec-use-map.html
 release: zurich
 topic_type: task
-last_updated: "2026-05-02"
-reading_time_minutes: 2
+last_updated: "2026-11-24"
+reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
 ---
 
 # Discover your agent network with the map
 
-Use the agent map to visualize your entire agentic ecosystem, including ServiceNow and third-party AI assets.
+Use the agent map to visualize your entire agentic ecosystem in Super Intelligence Control Tower, including ServiceNow and third-party AI assets.
 
 ## About this task
 
@@ -25,7 +25,9 @@ All of your managed agentic AI assets are listed after the map.
 
 ## Before you begin
 
-Role required: AI steward \[sn\_ai\_governance.ai\_steward\]
+Role required: sn\_ai\_governance.ai\_steward
+
+If the Veza connection alias uses the authorization code-based OAuth credential, the AI steward role additionally requires the `oauth_user` role to authenticate with Veza and view access intelligence data.
 
 Configure Veza access intelligence to show risk score and other information for each AI asset in the map. For more information, see [Configure Veza access intelligence in the agent map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/gov-sec-configure-veza-access-intelligence.md).
 
@@ -71,7 +73,9 @@ The user of the AI agent or model.
 The creator of the AI agent or model.
 
 </td></tr></tbody>
-</table><table><thead><tr><th>
+</table>    **Note:** If you haven't yet authenticated with Veza, or your access token has expired, you're prompted to select **Re-Authenticate** to reconnect before you can view risk score and other access intelligence information.
+
+<table><thead><tr><th>
 
 Node
 

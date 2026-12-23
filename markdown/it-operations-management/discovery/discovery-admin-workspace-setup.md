@@ -1,13 +1,13 @@
 ---
 title: Discovery Admin Workspace Settings
-description: The Settings page enables you to customize and manage high-level Discovery properties so they’re tailored to meet your specific needs.
+description: The Settings page enables you to customize and manage high-level Discovery properties so they're tailored to meet your specific needs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/discovery/discovery-admin-workspace-setup.html
 release: zurich
 product: Discovery
 classification: discovery
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-09-10"
 reading_time_minutes: 12
 keywords: [Discovery, Admin, Workspace]
 breadcrumb: [Discovery Admin Workspace, Exploring Discovery, Discovery, ITOM Visibility, IT Operations Management]
@@ -15,7 +15,7 @@ breadcrumb: [Discovery Admin Workspace, Exploring Discovery, Discovery, ITOM Vis
 
 # Discovery Admin Workspace Settings
 
-The Settings page enables you to customize and manage high-level Discovery properties so they’re tailored to meet your specific needs.
+The Settings page enables you to customize and manage high-level Discovery properties so they're tailored to meet your specific needs.
 
 To access the Discovery Admin Workspace Settings page, navigate to **Workspaces** &gt; **Discovery Admin Workspace** &gt; **Settings**.
 
@@ -78,7 +78,7 @@ The Anomaly Detection settings control how Discovery identifies and surfaces irr
 
 The IPAM settings manage how Discovery integrates with your IPAM sources, controlling schedule creation and connection behavior within the workspace. For more information, see [IPAM Discovery integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/ipv6-ipam-disco-integration.md).
 
-**Important:** This feature requires the ServiceNow AI Platform to be running on the Brazil release, the Australia release, the Zurich release starting with Patch 8, or the Yokohama release starting with Patch 13. You must also install and configure Service Graph Connector Central \(SGC Central\), starting with v2.4.0, and Service Graph Connector for Infoblox, starting with v1.5.0. For more information, see [Configuring SGC Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/sgcc-configuring.md) and [Configure Service Graph Connector for Infoblox using SGC Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/sgcc-configure-infoblox-integ.md).
+**Important:** This feature requires the ServiceNow AI Platform to be running on the Zurich release, the Australia release, the Zurich release starting with Patch 8, or the Yokohama release starting with Patch 13. You must also install and configure Service Graph Connector Central \(SGC Central\), starting with v2.4.0, and Service Graph Connector for Infoblox, starting with v1.5.0. For more information, see [Configuring SGC Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/sgcc-configuring.md) and [Configure Service Graph Connector for Infoblox using SGC Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/sgcc-configure-infoblox-integ.md).
 
 -   **Auto-create Discovery schedules**
 
@@ -121,7 +121,7 @@ To synchronize your IP data immediately instead of waiting for the next refresh 
 
 Discovery notifications enable administrators to receive real-time alerts or daily summaries of critical Discovery errors and schedule failures through Microsoft Teams and email, directly from the Discovery Admin Workspace.
 
-**Important:** This feature requires the ServiceNow AI Platform to be running on the Brazil, Australia, Zurich, or the Yokohama release starting with Patch 6. Before you can set up notifications, you must configure the Microsoft Teams Graph spoke. For more information, see [Set up the](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/integrate-applications/set-up-msteams.md).
+**Important:** This feature requires the ServiceNow AI Platform to be running on the Zurich, Australia, Zurich, or the Yokohama release starting with Patch 6. Before you can set up notifications, you must configure the Microsoft Teams Graph spoke. For more information, see .
 
 -   **Notification destinations**
 
@@ -133,7 +133,7 @@ Discovery notifications enable administrators to receive real-time alerts or dai
 
     Select **Send test notification** to validate the integration. A failed test displays an error message, while a successful test sends a notification to your Teams channel. After you send the test notification and select **Save**, the connection status updates. A successfully validated channel URL displays a **Connected** status. If validation fails, the status changes to **Disconnected** and includes a timestamp for the last attempted connection.
 
-    For email, enter a valid email address in the text box and select **Add**. There’s no limit to the number of recipients that you can add. To remove a recipient, select **X**. Recipients can opt out of email notifications by selecting the **Unsubscribe** link in the email and sending the auto-generated response.
+    For email, enter a valid email address in the text box and select **Add**. There's no limit to the number of recipients that you can add. To remove a recipient, select **X**. Recipients can opt out of email notifications by selecting the **Unsubscribe** link in the email and sending the auto-generated response.
 
     **Note:** The **Unsubscribe** option is available only if the recipient's email address is associated with a sys\_user record.
 
@@ -156,16 +156,16 @@ Discovery notifications enable administrators to receive real-time alerts or dai
 
 ## URL discovery
 
-The URL Discovery settings control how Agent Client Collector for Visibility \(ACC-VC\) collects web usage data from managed Windows and macOS devices. You can enable broad URL monitoring and manage targeted URLs to monitor from this page.
+The URL discovery settings control how Agent Client Collector for Visibility \(ACC-VC\) collects web usage data from managed Windows and macOS devices. You can enable broad URL monitoring and manage targeted URLs to monitor from this page.
 
-**Important:** This feature requires the ServiceNow AI Platform to be running on the Brazil, Australia, Zurich, or the Yokohama release starting with Patch 6. Other app dependencies include:
+**Important:** This feature requires the ServiceNow AI Platform to be running on the Zurich, Australia, or the Zurich release starting with Patch 6. Other dependencies include:
 
 -   Software Asset Management Professional plugin \(com.snc.samp\)
 -   ITOM URL Discovery, starting with v1.1.0
 -   Discovery Admin Workspace, starting with v1.14.0
--   Agent Client Collector for Visibility \(ACC-VC\), starting with v1.8.0
+-   Agent Client Collector for Visibility Content \(ACC-VC\), starting with v1.8.0
 
-The browser extension must be enabled on the host.
+The browser extension version 4.1.0 or later must be enabled on the host. For more information, see [Browser extension discovery and categorization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/agent-client-collector/acc-browser-extension-discovery.md).
 
 -   **Broad URL Discovery**
 
@@ -173,7 +173,7 @@ The browser extension must be enabled on the host.
 
     **Important:** To enable or disable the **Discover all URLs** toggle, the application scope must be set to **ITOM URL Discovery**. If another scope is selected, the toggle doesn't work.
 
-    This feature is inactive by default. Data is captured only for your targeted URLs. When enabled, data is captured for all URLs accessed on Chrome-based browsers across managed devices and any targeted URLs. Data is kept for a maximum of 30 days. Data is deleted if a URL is removed or if the discovery type is changed.
+    This feature is inactive by default. The system captures data only for your targeted URLs. When enabled, the system captures data for all URLs accessed on Chrome-based browsers across managed devices and any targeted URLs. Data is kept for a maximum of 7 days. Data is deleted if a configured URL is removed or if the discovery type is changed.
 
     **Warning:** Enabling this feature captures data for all URLs accessed on managed devices. This method may not be compliant with EU General Data Protection Regulation \(GDPR\) and other privacy regulations. Review your company policies before enabling.
 
@@ -192,20 +192,20 @@ The browser extension must be enabled on the host.
         2.  Add file: Select a `.csv` or `.xlsx` file to upload. Select **+ Add another file** to include additional files. Select **Next** when at least one file is attached.
         3.  Review: Review the parsed URL entries in the snapshot preview table before submitting. The table displays the URL or URL Domain, Internal or External classification, Category, Product, Publisher, and Application Service for each entry, along with a total URL count. Select **Add** to submit all URLs. Or, select **Cancel** at any step to close the dialog without saving.
 
-            **Important:** Beginning with URL Discovery v1.2.1, when you add a URL, the following rules apply:
+            **Important:** Beginning with URL Discovery v1.2.1.2, when you add a URL, the following rules apply:
 
             -   A URL with no application and no product is added as a standalone domain.
             -   A URL with an application but no product creates the application without a SAM product.
-            -   Selecting a **Product** makes the **Application Service** field required.
+            -   Selecting a value in the **Product** field makes the **Application Service** field required.
             -   A product without an application is rejected.
-            -   A duplicate URL \(same normalized host and source\) is rejected.
+            -   A duplicate URL \(with complete URL, host, path, and source\) is rejected. When you add a URL from the ITOM URL Discovery UI, the source is set to `sn_acc_vis_content`. A URL with this source is rejected if an identical entry already exists.
     Edit an individual URL by selecting the URL or URL domain hyperlink.
 
     **Note:**
 
     -   Mapping a SAM product to a URL requires the sam\_user role.
     -   No changes are applied until you select **Save**.
-    To remove a URL from the targeted monitoring list, select the corresponding check box and then select **Remove**. Confirm the removal when prompted. The URL is removed from the list immediately and is no longer actively monitored. Historical monitoring data for the removed URL is retained for 30 days before being deleted.
+    To remove a URL from the targeted monitoring list, select the corresponding check box and then select **Remove**. Confirm the removal when prompted. The URL is removed from the list immediately and is no longer actively monitored. Historical monitoring data for the removed URL is retained for 7 days before being deleted.
 
     Select the filter icon \(\[Omitted image "filter-icon-daw.png"\]\) to apply filters to the table.
 

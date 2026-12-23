@@ -9,6 +9,7 @@ classification: project-workspace
 topic_type: task
 last_updated: "2026-07-01"
 reading_time_minutes: 3
+keywords: [RIDAC by Type, create RIDAC record, create risk, create issue, change request]
 breadcrumb: [Manage RIDAC, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
 ---
 

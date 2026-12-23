@@ -18,7 +18,7 @@ Configure a REST message for all outbound calls for a particular SCIM Provider.
 
 ## Before you begin
 
-Role required: admin
+Role required: scim\_client\_config\_admin
 
 ## Procedure
 

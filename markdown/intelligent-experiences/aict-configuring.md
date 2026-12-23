@@ -24,7 +24,7 @@ Govern, secure, and measure the value of your AI assets across the enterprise by
 -   **[Guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-guided-setup.md)**  
 Configure Super Intelligence Control Tower in a logical sequence and track your progress from a single summary page, instead of navigating separate Settings pages.
 -   **[Configure users and roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/configure-users-and-roles.md)**  
-Add and manage role to a user group to grant its members the corresponding permissions in Control Tower.
+Add and manage role to a user group to grant its members the corresponding permissions in Super Intelligence Control Tower.
 -   **[Configuring integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-configuring-integrations.md)**  
 Connect Super Intelligence Control Tower to external AI platforms so you can discover AI assets, collect trace data for monitoring, and synchronize governance across multiple ServiceNow instances.
 -   **[Configuring rules and templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-rules-and-templates.md)**  

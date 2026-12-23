@@ -7,7 +7,7 @@ release: zurich
 product: AI Search
 classification: ai-search
 topic_type: concept
-last_updated: "2025-07-28"
+last_updated: "2026-12-11"
 reading_time_minutes: 3
 breadcrumb: [AI Search, Search administration, Configure core features, Administer]
 ---
@@ -16,13 +16,15 @@ breadcrumb: [AI Search, Search administration, Configure core features, Administ
 
 Learn how AI Search features and behavior affect indexing and search. Gain insight into AI Search behavior by reviewing log messages, ingestion history for indexed sources, and session debugging messages.
 
-## AI Search and performance testing
+## Cloning, restoring, and upgrading considerations for AI Search
 
-Understand how the AI Search topology affects performance testing on instances created with System Clone.
+When you clone an instance, the clone target provisions a new AI Search node at the end of the clone process and reindexes all of its data. The reindexing process can take some time, and AI Search may not return search results until it finishes.
+
+After a clone, backup restore, or upgrade, check the status of AI Search on your instance by navigating to **All** &gt; **AI Search** &gt; **AI Search Status**. If AI Search is not enabled or not healthy, create a Customer Service and Support case at [https://support.servicenow.com/now?draw=case](https://support.servicenow.com/now?draw=case) to report its status. For more information on AI Search status, see [KB0867751](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0867751).
 
 **Warning:**
 
-Be careful when testing AI Search performance in cloned non-production instances. The same dedicated AI Search nodes handle search query traffic from all of your instances. As a result, search queries on non-production instances may impact search query performance in your production instance.
+Be careful when testing AI Search performance in cloned non-production instances. The same dedicated AI Search nodes handle search query traffic from all of your instances. Search queries on non-production instances can impact search query performance in your production instance.
 
 -   **[Lemma and Unicode normalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/lemma-unicode-normalization-ais.md)**  
 AI Search normalizes inflected words and Unicode glyphs during indexing and at search query time. Normalization improves search recall and enables users to find content with variant forms of their search query terms.

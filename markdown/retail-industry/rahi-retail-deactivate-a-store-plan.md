@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-03-05"
 reading_time_minutes: 1
 breadcrumb: [Manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Delete or deactivate a store plan

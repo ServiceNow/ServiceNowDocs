@@ -35,15 +35,15 @@ Role required: employee \[sn\_egd\_act.employee\] or manager \[sn\_egd\_act.mana
 
 3.  Use the widget that corresponds to your role within your organization to select the conversation that you want to update.
 
-<table id="choicetable_k4c_xgc_xzb"><thead><tr><th align="left" id="d111709e155">
+<table id="choicetable_k4c_xgc_xzb"><thead><tr><th align="left" id="d116992e155">
 
 Role
 
-</th><th align="left" id="d111709e158">
+</th><th align="left" id="d116992e158">
 
 Widget
 
-</th></tr></thead><tbody><tr><td id="d111709e164">
+</th></tr></thead><tbody><tr><td id="d116992e164">
 
 **Employee**
 
@@ -51,7 +51,7 @@ Widget
 
 Your conversations
 
-</td></tr><tr><td id="d111709e173">
+</td></tr><tr><td id="d116992e173">
 
 **Manager**
 

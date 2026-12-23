@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 2
 breadcrumb: [Localizing Virtual Agent conversations, Localization options for Virtual Agent, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Language support for NLU services

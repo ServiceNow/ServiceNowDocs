@@ -17,6 +17,6 @@ After client registration is complete, configure your AI agents to connect to MC
 This configuration confirms all agent traffic is governed, secured, and observable. The configuration approach depends on how the MCP server was registered:
 
 -   Register via AI Agent Studio: Update the existing agent to route through AI Gateway.
--   Register via Control Tower: Register the server in AI Agent Studio and then add it as a tool.
+-   Register via Super Intelligence Control Tower: Register the server in AI Agent Studio and then add it as a tool.
 -   External agent platforms: For agents created on external platforms such as Microsoft Copilot Studio, Google Gemini, Amazon Bedrock, and others, set AI Gateway as the MCP Server endpoint.
 

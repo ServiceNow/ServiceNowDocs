@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Oracle Autonomous DB spoke v1.0.6 is the latest version.
+Oracle Autonomous DB spoke v1.0.7 is the latest version.
 
 ## Supported versions
 

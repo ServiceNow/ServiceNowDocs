@@ -32,7 +32,7 @@ To view the user mappings list, you must elevate to the ais\_high\_security\_adm
 -   Adobe Experience Manager as a Cloud Service external content connector
 -   Amazon S3 external content connector
 -   Cornerstone external content connector
--   ServiceNow® product documentation external content connector
+-   ServiceNow product documentation external content connector
 -   Slack external content connector
 -   Trello external content connector
 -   Webcrawler external content connector

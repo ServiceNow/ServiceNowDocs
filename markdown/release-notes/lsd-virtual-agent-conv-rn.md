@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-01-28"
 reading_time_minutes: 1
-breadcrumb: [Legal Service Delivery release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Legal Service Delivery release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # Legal Virtual Agent Conversations release notes
@@ -30,6 +30,6 @@ The ServiceNow® Legal Virtual Agent Conversations application uses machine-lear
 
     The following plugins are planned for deprecation in a future release:
 
-    [Legal Virtual Agent Conversations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/legal-va-conversations.md) \(sn\_lg\_virtual\_agent\): Planned for deprecation in C release.There is no replacement for this plugin.
+     \(sn\_lg\_virtual\_agent\): Planned for deprecation in C release.There is no replacement for this plugin.
 
 

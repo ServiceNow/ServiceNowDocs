@@ -1,20 +1,20 @@
 ---
 title: Workday Learning Spoke
-description: The Workday HR spoke is built by Bristlecone, Inc. Manage approvals, courses, and user in the Workday Learning instance from your ServiceNow instance.
+description: The Workday Learning spoke is built by Bristlecone, Inc. Manage approvals, courses, and user in the Workday Learning instance from your ServiceNow instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/integrate-applications/integration-hub/wd-learning-spk.html
 release: zurich
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 5
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
 
 # Workday Learning Spoke
 
-The Workday HR spoke is built by Bristlecone, Inc. Manage approvals, courses, and user in the Workday Learning instance from your ServiceNow instance.
+The Workday Learning spoke is built by Bristlecone, Inc. Manage approvals, courses, and user in the Workday Learning instance from your ServiceNow instance.
 
 ## Request apps on the Store
 
@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Workday Learning spoke v1.1.4 is the latest version.
+Workday Learning spoke v1.1.6 is the latest version.
 
 ## Supported versions
 

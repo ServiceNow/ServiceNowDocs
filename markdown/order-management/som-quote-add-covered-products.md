@@ -40,15 +40,15 @@ When converting quotes to orders, the covered product relationships are transfer
 
     There are three types of covered products types that you can add to a line item:
 
-<table id="choicetable_lyy_34l_wbc"><thead><tr><th align="left" id="d92512e147">
+<table id="choicetable_lyy_34l_wbc"><thead><tr><th align="left" id="d93337e147">
 
 Covered product type
 
-</th><th align="left" id="d92512e150">
+</th><th align="left" id="d93337e150">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d92512e156">
+</th></tr></thead><tbody><tr><td id="d93337e156">
 
 **Covered quote line item**
 
@@ -56,7 +56,7 @@ Description
 
 Select a quote line item to be added as a covered product.
 
-</td></tr><tr><td id="d92512e165">
+</td></tr><tr><td id="d93337e165">
 
 **Covered sold product**
 
@@ -64,7 +64,7 @@ Select a quote line item to be added as a covered product.
 
 Select a covered sold product to be added as a covered product.
 
-</td></tr><tr><td id="d92512e177">
+</td></tr><tr><td id="d93337e177">
 
 **Covered install base item**
 

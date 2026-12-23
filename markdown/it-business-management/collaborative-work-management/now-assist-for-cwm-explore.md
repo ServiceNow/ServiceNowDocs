@@ -8,7 +8,7 @@ product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: concept
 last_updated: "2026-06-08"
-reading_time_minutes: 7
+reading_time_minutes: 8
 keywords: [explore]
 breadcrumb: [Explore, Collaborative Work Management, Strategic Portfolio Management]
 ---
@@ -36,7 +36,15 @@ ServiceNow Otto introduced AI on the platform. As that experience has evolved, t
 
     You can review and edit AI-generated tasks before adding them to your story. There is no limit on the number of tasks generated, giving you flexibility to capture all necessary work breakdown items. This capability reduces the time spent on repetitive task creation and helps teams establish a consistent starting point for sprint execution.
 
-    \[Omitted image "na-cwm-scrum-tasks-generated.png"\] Alt text: Generated scrum tasks for a user story displayed in ServiceNow Otto for CWM.
+    \[Omitted image "na-cwm-scrum-tasks-generated.png"\] Alt text: Generate scrum tasks for a user story displayed in ServiceNow Otto for CWM.
+
+-   **[Import tasks or stories into CWM Boards from files](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/collaborative-work-management/importing-tasks-cwm-boards.md)**
+
+    Bring existing work from a spreadsheet, document, or image into a Board, instead of recreating each row manually. Upload a file and choose whether to import the rows as CWM tasks or stories. The file is analyzed by AI, and a target Board column is proposed for each source column.
+
+    Review the proposed mapping, adjust it or add custom columns where needed, and preview the tasks before you confirm. The import runs in the background, and a workspace notification reports the number of records added to your Board.
+
+    \[Omitted image "cwm-import-ai-column-mapping.png"\] Alt text: Field mapping step showing the AI-proposed Board column for each source column.
 
 -   **[Generate acceptance criteria for stories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/collaborative-work-management/generate-acceptance-criteria-for-stories-in-cwm.md)**
 
@@ -44,7 +52,7 @@ ServiceNow Otto introduced AI on the platform. As that experience has evolved, t
 
     You can review and refine the suggested options to ensure they meet your story requirements without slowing down planning. By helping you streamline generating acceptance criteria as a process, this skill helps save time, improve quality, and speed up delivery with cleaner backlogs and better collaboration.
 
-    \[Omitted image "na-cwm-acc-criteria.png"\] Alt text: Sprint planning view in CWM showing a story detail panel with the Acceptance criteria field open and the ServiceNow Otto menu displaying the Generate acceptance criteria option.
+    \[Omitted image "na-cwm-acc-criteria.png"\] Alt text: Sprint planning view in CWM showing a story detail panel with the Acceptance criteria field open and the Generate acceptance criteria option.
 
 -   **[CWM Doc generation and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/collaborative-work-management/generate-summarize-and-refine-content-of-docs-with-now-assist.md)**
 

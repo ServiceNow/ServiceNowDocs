@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
+keywords: [McAfee ePO, integration profile, configuration]
 breadcrumb: [Configure settings, Capability profiles, McAfee ePO integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -30,15 +31,15 @@ Define the conditions that automatically trigger the McAfee ePO capabilities tha
 
 2.  On the form, fill the fields
 
-<table id="choicetable_pn4_pqb_cgb"><thead><tr><th align="left" id="d200064e84">
+<table id="choicetable_pn4_pqb_cgb"><thead><tr><th align="left" id="d205110e90">
 
 Option
 
-</th><th align="left" id="d200064e87">
+</th><th align="left" id="d205110e93">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d200064e93">
+</th></tr></thead><tbody><tr><td id="d205110e99">
 
 **Enable alternate CI trigger field**
 
@@ -50,7 +51,7 @@ Select this check box if you believe the CI field will not be populated upon inc
 
 For more information on the alternate CI trigger field, see [Defining triggering conditions with a Configuration item \(CI\) field](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/security-incident-response/mcafee-epo-alternate-ci.md).
 
-</td></tr><tr><td id="d200064e125">
+</td></tr><tr><td id="d205110e131">
 
 **Display Tags**
 
@@ -58,7 +59,7 @@ For more information on the alternate CI trigger field, see [Defining triggering
 
 Security tags are displayed on security incidents. Default is cleared.When this check box is cleared, and the tagging option is disabled, no security tag names are displayed on the configuration form, and tags are not displayed on related security incidents. For this example, the security tags option is disabled.
 
-</td></tr><tr><td id="d200064e137">
+</td></tr><tr><td id="d205110e143">
 
 **Auto trigger based on incident**
 
@@ -72,7 +73,7 @@ A common example of a filter for a profile that runs enrichment queries is `Cate
 
 These filter settings remain saved until you change them, and they are available for editing during the preview and test incident step of the configuration.
 
-</td></tr><tr><td id="d200064e159">
+</td></tr><tr><td id="d205110e165">
 
 **Require approval**
 

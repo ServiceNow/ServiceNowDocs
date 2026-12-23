@@ -25,8 +25,6 @@ The create a stakeholder form captures information about individuals or teams wi
 |Influence level|Rating of the stakeholder's ability to impact the organization or a specific project. Examples: High, Medium, or Low.|
 |Description|Explanation of the stakeholder's interests, influence, and relationship to the organization.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

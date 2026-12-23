@@ -7,7 +7,7 @@ release: zurich
 product: Cloud Account Management
 classification: cloud-account-management
 topic_type: reference
-last_updated: "2026-06-09"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
 ---
@@ -42,7 +42,7 @@ Check-box to request an AWS GovCloud account.
 
 </td></tr><tr><td>
 
-Desired cloud provider
+Cloud provider
 
 </td><td>
 
@@ -50,15 +50,15 @@ Name of the cloud provider platform such as AWS or Azure.
 
 </td></tr><tr><td>
 
-Cloud account name suffix
+Account name suffix
 
 </td><td>
 
-Suffix a name for easier tracking.
+The suffix a name for easier tracking.
 
 </td></tr><tr><td>
 
-Cloud account name
+Account name
 
 </td><td>
 
@@ -66,19 +66,20 @@ Auto-generated name derived from the cost center, business unit, business applic
 
 </td></tr><tr><td>
 
-Monthly Budget Limit
+Monthly budget amount \($\)
 
 </td><td>
 
-Monthly budget for this account. **Note:**
+Monthly budget for this account. When the budget threshold is reached, an email alert is sent based on the cloud provider.
 
-If the budget threshold is reached, an email alert is sent to the root user of the AWS organization account and owner of the newly created account.
+-   For AWS accounts, an alert is sent to the root user of the AWS organization account and owner of the newly created account.
+-   For Azure subscriptions, an alert is sent to the contact email preconfigured in the config form.
 
 Even if the threshold is exceeded, there are no restrictions in accessing the account but you can’t create resources for the suspended account.
 
 </td></tr><tr><td>
 
-Project/ application service
+Project/Application service
 
 </td><td>
 
@@ -142,7 +143,7 @@ The account owner information is propagated to all assets for this account.
 
 </td></tr><tr><td>
 
-Primary teams
+Primary teams managing this account
 
 </td><td>
 
@@ -150,14 +151,14 @@ The teams that will manage the account and assets, acting as the responsible par
 
 </td></tr><tr><td>
 
-Secondary teams
+Secondary teams supporting this account
 
 </td><td>
 
 The secondary team that will support the account.
 
 </td></tr></tbody>
-</table>**Note:** For AWS and AWS GovCloud accounts, the values entered in the **Cost center**, **Business Unit**, **Department**, **Project/Application service**, **Business application**, and **Environment** fields are synced to AWS as tags. AWS restricts tag values to letters, numbers, spaces, and the following special characters: `+ - = . _ : / @`. Any other characters are automatically replaced with spaces. If all characters in a field value are unsupported, the tag is skipped. A tooltip on the form indicates this behavior. These actions are recorded in the execution log.
+</table>**Note:** For AWS and AWS GovCloud accounts, the values entered in the **Cost center**, **Business Unit**, **Department**, **Project/Application service**, **Business application**, and **Environment** fields are synced to AWS as tags. AWS restricts tag values to letters, numbers, spaces, and the following special characters: `+ - = . _ : / @`. Any other characters are automatically replaced with spaces. If all characters in a field value are unsupported, the tag is skipped. A tooltip on the form indicates this behavior. These actions are recorded in the execution log, which you can view in the request details page.
 
 To return to the procedure, see [Request a cloud account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/cloud-account-management/request-account.md).
 

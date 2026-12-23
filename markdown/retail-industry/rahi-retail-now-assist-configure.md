@@ -5,9 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/retail-industry/rahi-retail-now-assist-configure.html
 release: zurich
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Otto for Retail Service Management \(RSM\), Retail]
+category: translation-type:source
 ---
 
 # Configure ServiceNow Otto for Retail Service Management \(RSM\)

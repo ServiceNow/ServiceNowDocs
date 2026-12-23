@@ -41,7 +41,7 @@ To access the agentic workflow in AI Agent Studio:
 
 The Analyze alert impact page lets you manage the agentic workflow, including defining key requirements, defining security controls, and adding triggers.
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 ## AI agents used in the analyze alert impact agentic workflow
 

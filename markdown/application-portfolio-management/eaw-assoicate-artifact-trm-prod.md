@@ -32,7 +32,7 @@ Role required: sn\_apm.apm\_analyst
 
 5.  On the form, fill in the fields.
 
-    For field information, see [Create architectural artifact form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-new-arch-artifact-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-new-arch-artifact-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-new-arch-artifact-form.md).
 
     To edit any existing artifact, select the artifact and make the necessary changes.
 

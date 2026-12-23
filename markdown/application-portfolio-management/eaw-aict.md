@@ -133,7 +133,7 @@ To view the **AI systems** tab on a business application record, you must have t
 **Related topics**  
 
 
-[Control Tower Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/ai-control-tower-home-page.md)
+[Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/ai-control-tower-home-page.md)
 
 [Exploring the AI Portfolio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-exploring-the-ai-portfolio.md)
 

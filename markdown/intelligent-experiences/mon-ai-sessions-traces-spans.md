@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/
 release: zurich
 topic_type: concept
 last_updated: "2026-04-03"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Explore, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Enable AI experiences]
 ---
@@ -28,7 +28,9 @@ To investigate a low quality or safety score, you can dig deeper into a session 
 Different metrics are evaluated at different levels because each level captures different aspects of behavior.
 
 -   Trace-level metrics \(such as Overall task completeness for ServiceNow AI systems and Answer relevancy for external AI systems\) assess whether a single turn achieved its intended outcome.
--   Span-level metrics \(such as Tool error\) assess whether the AI system made good decisions at the individual step level, including whether the correct tool was called with valid parameters.
+-   Span-level metrics \(such as Tool calling correctness for ServiceNow AI systems and Tool error for external AI systems\) assess an individual step, such as whether a tool call used valid parameters or ended in an error. Tool metrics are scored only on tool calls.
+
+Metrics that check a prompt or response, such as Secrets detection and Profanity, run on the LLM call that produced it. Metrics that evaluate the whole trace use the conversation across all the LLM calls in the trace. For what each metric evaluates, see [Evaluation metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/mon-ai-evaluation-metrics-reference.md).
 
 ## Telemetry data on traces
 

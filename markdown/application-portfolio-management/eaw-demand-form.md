@@ -92,9 +92,7 @@ Business applications that you add to the demand.
 You can select any business application in your enterprise, irrespective of it being related or not related to the capability that you’ve selected in the **Business capabilities** field.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Create a demand using the bubble chart](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-create-a-demand-using-the-bubble-chart.md)

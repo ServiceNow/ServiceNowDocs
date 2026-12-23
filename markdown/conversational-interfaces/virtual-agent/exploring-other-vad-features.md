@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 6
 keywords: [Virtual Agent, features, link unfurling, code reuse, Workflow studio, Agent Chat]
 breadcrumb: [Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring other Virtual Agent features

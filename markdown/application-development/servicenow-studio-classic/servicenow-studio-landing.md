@@ -8,7 +8,7 @@ product: ServiceNow Studio Classic
 classification: servicenow-studio-classic
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [Developing your application, Building applications]
 ---
 
@@ -125,25 +125,9 @@ Ready to give ServiceNow Studio a try? You can test it out using your own Person
 
 Some ServiceNow resources that can provide you with helpful information are:
 
--   **\[Omitted image "bus-video-play.svg"\] Alt text: Video**
-
-    Watch [App Engine Academy: Platform capabilities and data modeling for custom applications](https://www.youtube.com/watch?v=Y3MClPNjBzI).
-
--   **\[Omitted image "bus-video-play.svg"\] Alt text: Video**
-
-    Watch [App Engine Academy: Using ServiceNow Studio for Multi-Level Table Inheritance](https://www.youtube.com/watch?v=ZOz5a-Dvi5Y).
-
 -   **\[Omitted image "dcx-icon-community.svg"\]ServiceNow Community**
 
     Learn [Instance help for your personal developer instance \(PDI\)](https://www.servicenow.com/community/instance-help/ct-p/instance-help)
-
--   **\[Omitted image "bus-video-play.svg"\] Alt text: Video**
-
-    Watch [App Engine Academy \#1: Custom App Development Best Practices](https://www.youtube.com/watch?v=--nkVtilSEY)
-
--   **Customer Admin Support**
-
-    Contact your company's Customer Admin to unlock or add user accounts, perform restores or zBoots, and more.
 
 -   **Known Error Portal**
 

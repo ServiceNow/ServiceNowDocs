@@ -18,7 +18,7 @@ Manually initiate renewal requests for certificates using the Service Catalog fo
 
 ## Before you begin
 
-Ensure that the Certificate Management catalog is enabled.
+Ensure that the Certificate Management catalog is enabled and that a routing policy is created.
 
 Role required: sn\_disco\_certmgmt.certificate\_requester or sn\_disco\_certmgmt.pki\_user
 
@@ -46,5 +46,5 @@ The Certificate task is generated and submitted for approval. The approval field
 
 **Note:** The notification process for certificate renewal exclusively supports manual flow and does not involve automated certificate management. For CSR information, you must use automated certificate management.
 
-When monitoring the status of a certificate order, if there's a configuration-related issue, the task may get stuck as a work in progress. The PKI Admin is responsible for resolving such issues. For example, if the MID Server is down during the scheduled job tracking the certificate order status, the system waits for the next scheduled job instead of logging an error. If the MID Server is brought back up before the subsequent job, the certificate retrieval proceeds accordingly.
+When monitoring the status of a certificate order, if there's a configuration-related issue, the task may get stuck as a work in progress. The PKI Admin is responsible for resolving such issues. For example, if the MID Server is down during the Track Certificate Order Status scheduled job, the system waits for the next scheduled job instead of logging an error. If the MID Server is brought back up before the subsequent job, the certificate retrieval proceeds accordingly.
 

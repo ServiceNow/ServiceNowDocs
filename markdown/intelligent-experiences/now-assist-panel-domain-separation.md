@@ -26,6 +26,11 @@ Sample use case: When a service provider \(SP\) uses chat to respond to a tenant
 
 For more information on support levels, see [Application support for domain separation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/domain-separated-apps.md).
 
+## Additional information for skills and AI agents
+
+-   Skill and agent visibility: Users in a child domain see only the skills and agents authorized for that domain.
+-   Execution context: Skills and AI agents run in the target record's domain, not just the user's session domain.
+
 **Parent Topic:**[AI Admin Hub reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/now-assist-reference-landing.md)
 
 **Related topics**  

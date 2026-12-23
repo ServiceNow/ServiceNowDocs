@@ -40,7 +40,7 @@ Adding this connection has two parts: first you create a connection and credenti
 
     The Connection &amp; Credential Alias record now has this credential attached.
 
-5.  Navigate to **Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
+5.  Navigate to **Super Intelligence Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
 
 6.  On the **Available connectors** sub-tab, select **Azure AI Foundry**.
 

@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Kubernetes spoke v1.4.0 is the latest version.
+Kubernetes spoke v1.4.1 is the latest version.
 
 ## Spoke dependencies
 

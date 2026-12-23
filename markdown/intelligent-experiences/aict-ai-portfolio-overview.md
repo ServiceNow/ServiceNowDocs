@@ -34,7 +34,7 @@ The AI steward \[sn\_ai\_governance.ai\_steward\] or AI asset owner \[sn\_ai\_as
 
 ## Accessing the overview
 
-Access an overview of your AI portfolio on the **Home** page in Control Tower by navigating to **All** &gt; **Control Tower** &gt; **Home**.
+Access an overview of your AI portfolio on the **Home** page in Control Tower by navigating to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
 ## Use cases
 

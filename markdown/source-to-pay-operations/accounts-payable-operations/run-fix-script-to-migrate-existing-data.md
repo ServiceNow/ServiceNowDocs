@@ -1,6 +1,6 @@
 ---
 title: Run glide fix script to migrate existing data
-description: When you upgrade the instance from Washington DC to Zurich release, you must manually run the glide fix to update the invoice and invoice line tables to their respective base tables.
+description: After upgrading the instance from Washington DC to Zurich release, manually run the glide fix script. This updates the invoice and invoice line tables to their respective base tables.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/source-to-pay-operations/accounts-payable-operations/run-fix-script-to-migrate-existing-data.html
 release: zurich
@@ -9,12 +9,13 @@ classification: accounts-payable-operations
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 2
+keywords: [re-parenting invoice tables]
 breadcrumb: [Post upgrade tasks for APO, Upgrade Accounts Payable Operations, Components installed with Accounts Payable Invoice Processing, Install Accounts Payable Invoice Processing, Configure, Accounts Payable Operations, Finance and Supply Chain]
 ---
 
 # Run glide fix script to migrate existing data
 
-When you upgrade the instance from Washington DC to Zurich release, you must manually run the glide fix to update the invoice and invoice line tables to their respective base tables.
+After upgrading the instance from Washington DC to Zurich release, manually run the glide fix script. This updates the invoice and invoice line tables to their respective base tables.
 
 ## Before you begin
 
@@ -96,7 +97,11 @@ The base invoice and base invoice line tables were introduced in Xanadu. This on
 
 10. Select **Run Fix Script**.
 
-11. Verify that the re-parenting succeeded. Navigate to **All** &gt; **System Definition** &gt; **Tables**, open `sn_shop_invoice`, and confirm that **Extends table** shows `sn_fin_base_invoice`. Repeat for `sn_shop_invoice_line`, which must extend `sn_fin_base_invoice_line`.
+11. Navigate to **All** &gt; **System Definition** &gt; **Tables** and verify that the re-parenting succeeded.
+
+    1.  Open `sn_shop_invoice` table and confirm that **Extends table** shows `sn_fin_base_invoice`.
+
+    2.  Repeat for `sn_shop_invoice_line`, which must extend `sn_fin_base_invoice_line`.
 
     If either table still shows no parent table, check the system log for warnings from this fix script. For guidance on unmigrated invoice data, see [Restructured Invoice table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/accounts-payable-operations/restructured-apo-invoice-table.md).
 

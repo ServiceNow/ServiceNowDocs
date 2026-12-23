@@ -21,7 +21,7 @@ The MCP server setup process consists of several key workflows:
 1.  MCP server intake: The MCP server can be added in three different ways:
     -   Automatic discovery: Add an MCP server from AI Agent Studio.
     -   MCP Catalog: Add an MCP server from MCP Catalog.
-    -   Manual registration: Add an MCP server manually from Control Tower.
+    -   Manual registration: Add an MCP server manually from Super Intelligence Control Tower.
 2.  AI Steward playbook approval: The AI Steward moves the MCP server through the onboarding lifecycle.
 3.  Client registration and AI Gateway setup: After the MCP server is approved, register the clients that connect to it through AI Gateway.
 

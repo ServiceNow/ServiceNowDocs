@@ -36,6 +36,8 @@ Role required: pa\_admin or admin
 
     2.  Set the **Run as** field to pa\_admin, pa\_data\_collector or admin roles.
 
+        Use an active user account that is not locked out. If the Run as user is inactive or locked out, the job does not run and collects no scores. The job log shows the error "User name is not active" or "User name is locked out". To avoid missed collection, use a dedicated service account instead of a personal account. For more information, see .
+
     3.  Verify that the time zone in the **Run As tz** field is appropriate for your organization.
 
         This timezone is used for the following:

@@ -1,5 +1,5 @@
 ---
-title: Configure Control Tower
+title: Configure Super Intelligence Control Tower
 description: Configuring the Control Tower for ServiceNow Otto from the Configurations page.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/configuring-ai-governance.html
@@ -10,10 +10,10 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Now Assist, Gen AI, Generative AI, AI Governance, Now LLM, large language model]
-breadcrumb: [Configure, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Configure, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Configure Control Tower
+# Configure Super Intelligence Control Tower
 
 Configuring the Control Tower for ServiceNow Otto from the **Configurations** page.
 
@@ -23,7 +23,7 @@ Role required: AI steward \[sn\_ai\_governance.ai\_steward\]
 
 ## Procedure
 
-1.  Navigate to the **All &gt;** **Control Tower &gt;** **Configuration** view in the Control Tower.
+1.  Navigate to the **Workspaces &gt;** **Super Intelligence Control Tower \(Legacy\) &gt;** **Configuration** view in the Control Tower.
 
 2.  Expand **Data** and select **Opt in** under **Data sharing**.
 

@@ -105,7 +105,7 @@ Group by
 
 </td><td>
 
-The column on the findings table which provides the score for the widgets or categorizes the data.
+The column on the findings table which provides the score for the widgets or categorizes the data.**Note:** Dot-walking is not supported for this field.
 
 </td></tr><tr><td>
 

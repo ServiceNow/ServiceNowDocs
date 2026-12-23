@@ -1,16 +1,16 @@
 ---
-title: New features and products in Zurich
+title: What's new
 description: Cumulative release notes summary on new Zurich features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/rn-summary-new-features.html
 release: zurich
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 443
-breadcrumb: [Release notes summaries for Zurich features, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 440
+breadcrumb: [Release summaries]
 ---
 
-# New features and products in Zurich
+# What's new
 
 Cumulative release notes summary on new Zurich features and products.
 
@@ -327,6 +327,10 @@ Preserve your search state in portal search and global/workspace search by confi
 
 Preserve your search state in portal search and global/workspace search by configuring display of search result title links as standard HTML anchors. With this setting configured, you can open search results in new browser tabs using your browser's native right-click or long-press functionality.
 
+-   **[Display Genius Result citation links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/display-genius-result-links-standard.md-anchors.md)**
+
+Preserve your search state in portal search and global/workspace search by configuring display of Genius Result citation links as standard HTML anchors. With this setting configured, you can open Genius Result citations in new browser tabs using your browser's native right-click or long-press functionality.
+
 
 -   **[ServiceNow Otto for AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/now-assist-ais.md)**
 
@@ -452,7 +456,7 @@ Methods
 
 </th></tr></thead><tbody><tr><td>
 
-[GlideCurrencyCode - Scoped, Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/GlideCurrencyCodeBothAPI.md)
+
 
 </td><td>
 
@@ -461,7 +465,7 @@ Methods
 
 </td></tr><tr><td>
 
-[GlideCurrencySymbol - Scoped, Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/GlideCurrencySymbolBothAPI.md)
+
 
 </td><td>
 
@@ -470,7 +474,7 @@ Methods
 
 </td></tr><tr><td>
 
-[GlideQueryCondition - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_GlideQueryConditionScopedAPI.md)
+
 
 </td><td>
 
@@ -481,7 +485,7 @@ Methods
 
 </td></tr><tr><td>
 
-[GlideRecord - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_GlideRecordScopedAPI.md)
+
 
 </td><td>
 
@@ -496,7 +500,7 @@ Methods
 
 </td></tr><tr><td>
 
-[GlideSysAttachment - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_GlideSysAttachmentScopedAPI.md)
+
 
 </td><td>
 
@@ -511,7 +515,7 @@ Methods
 
 </td></tr><tr><td>
 
-[GlideSystem - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_GlideSystemScopedAPI.md)
+
 
 </td><td>
 
@@ -531,7 +535,7 @@ Methods
 
 </th></tr></thead><tbody><tr><td>
 
-[GlideDynamicAttribute - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/GlideDynamicAttributeAPI.md)
+
 
 </td><td>
 
@@ -539,7 +543,7 @@ Updated content to remove support for dynamic attribute groups.New method getNam
 
 </td></tr><tr><td>
 
-[GlideDynamicAttributeStore - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/GlideDynamicAttStoreAPI.md)
+
 
 </td><td>
 
@@ -550,7 +554,7 @@ Updated content to remove support for dynamic attribute groups.New methods:
 
 </td></tr><tr><td>
 
-[GlideDynamicNamespace - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/GlideDynamicNamespaceAPI.md)
+
 
 </td><td>
 
@@ -560,7 +564,7 @@ Updated content to remove support for dynamic attribute groups.New methods:
 
 </td></tr><tr><td>
 
-[GlideQueryCondition - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_GlideQueryConditionAPI.md)
+
 
 </td><td>
 
@@ -571,7 +575,7 @@ Updated content to remove support for dynamic attribute groups.New methods:
 
 </td></tr><tr><td>
 
-[GlideRecord - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_GlideRecordAPI.md)
+
 
 </td><td>
 
@@ -586,7 +590,7 @@ Updated content to remove support for dynamic attribute groups.New methods:
 
 </td></tr><tr><td>
 
-[GlideSysAttachment - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/GlideSysAttachmentGlobalAPI.md)
+
 
 </td><td>
 
@@ -601,7 +605,7 @@ Updated content to remove support for dynamic attribute groups.New methods:
 
 </td></tr><tr><td>
 
-[GlideSystem - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_GlideSystemAPI.md)
+
 
 </td><td>
 
@@ -612,7 +616,7 @@ Added support for additional message types to display at the top of forms:-   ad
 
 </td></tr><tr><td>
 
-[Message - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/sn_i18n.messageAPI.md)
+
 
 </td><td>
 
@@ -630,7 +634,7 @@ Methods
 
 </th></tr></thead><tbody><tr><td>
 
-[GlideForm \(g\_form\) - Client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/c_GlideFormAPI.md)
+
 
 </td><td>
 
@@ -659,7 +663,7 @@ Methods
 
 </td></tr><tr><td>
 
-[GlideModal \(Next Experience\) - Client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/GModClientAPINX.md)
+
 
 </td><td>
 
@@ -677,7 +681,7 @@ Methods
 
 </td></tr><tr><td>
 
-[GlideNavigation \(Next Experience\) - Client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/GlideNavigationClientAPINX.md)
+
 
 </td><td>
 
@@ -685,7 +689,7 @@ refreshNavigator\(\)
 
 </td></tr><tr><td>
 
-[StopWatch \(Next Experience\) - Client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/StopWatchAPINX.md)
+
 
 </td><td>
 
@@ -696,7 +700,7 @@ refreshNavigator\(\)
 
 </td></tr><tr><td>
 
-[GlideForm \(Next Experience\) - Client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/GlideFormAPINX.md)
+
 
 </td><td>
 
@@ -720,7 +724,7 @@ refreshNavigator\(\)
 
 </td></tr><tr><td>
 
-[GlideUser \(Next Experience\) - Client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/GlideUserAPINX.md)
+
 
 </td><td>
 
@@ -737,7 +741,7 @@ Endpoints
 
 </th></tr></thead><tbody><tr><td>
 
-[Conversation Member API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/conversation-member-api.md)
+
 
 </td><td>
 
@@ -746,7 +750,7 @@ Endpoints
 
 </td></tr><tr><td>
 
-[Omnichannel Callback API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/omichannel-callback-api.md)
+
 
 </td><td>
 
@@ -756,7 +760,7 @@ Endpoints
 
 </td></tr><tr><td>
 
-[CSM Pricing API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/csm-pricing-api.md)
+
 
 </td><td>
 
@@ -1057,16 +1061,16 @@ App Engine Management Center
 
 </td><td>
 
--   **[ReleaseOps integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-aemc.md)**
+-   **ReleaseOps integration**
 
 Starting with version 28.2.1 of AEMC, you can deploy using ReleaseOps. ReleaseOps enables the deployment of update sets via a pipeline and leverages the automation capabilities of ServiceNow Playbooks.
 
--   **[Migrate App Engine pipelines to ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/migrating-ae-pipelines-to-releaseops-aemc.md)**
+-   **Migrate App Engine pipelines to ReleaseOps**
 
 Starting with version 28.2.1 of AEMC, migrate your existing App Engine pipelines to ReleaseOps to take advantage of ReleaseOps features without disrupting your existing pipeline and deployment process.
 
 
--   **[Use AEMC to manage app delegation, development, and deployment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/app-engine-management-center.md)**
+-   **Use AEMC to manage app delegation, development, and deployment**
 
 AEMC is a centralized tool for IT admins and developers to manage the entire app development life cycle, from idea submission to deployment and monitoring. AEMC enhances efficiency and governance, and provides clear insights into custom app usage and developer productivity.
 
@@ -1077,39 +1081,39 @@ Applicant Center
 
 </td><td>
 
--   **[Applicant Center home page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/applicant-portal-home-page.md)**
+-   ****
 
 The Applicant Center home page is the dedicated and personalized space for applicants that provides them with a complete hiring experience.
 
--   **[View a job application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/view-a-job-application.md)**
+-   ****
 
 As an applicant, open a job application and view the details.
 
--   **[Share scheduling preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/share-availability-applicant-ac.md)**
+-   ****
 
 As an applicant, when requested by recruiters, share your scheduling preferences to help them schedule interviews accordingly.
 
--   **[Select an interview slot to self-schedule your interview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/select-interview-slot-applicant.md)**
+-   **Select an interview slot to self-schedule your interview**
 
 Select an interview time slot from a list of proposed slots shared by the recruiter to automatically schedule your interview.
 
--   **[Request to reschedule interview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/request-to-reschedule-interview-applicant.md)**
+-   ****
 
 Request the recruiter to reschedule a proposed or scheduled interview.
 
--   **[Tasks in Applicant Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/applicant-tasks-applicnts.md)**
+-   ****
 
 View, track, and complete all your assigned hiring tasks from the Applicant Center home page.
 
--   **[Applicant survey](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/applicant-feedback.md)**
+-   ****
 
 Provide feedback about your hiring experience in Applicant Center.
 
--   **[Set accessibility preference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/set-accessibility-preference.md)**
+-   ****
 
 Enable keyboard accessibility for your profile to navigate through Applicant Center using keyboard tabs.
 
--   **[Configure pre-hire experience on applicant center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/access-journey-accelerator-from-applicant-centre.md)**
+-   ****
 
 Start your onboarding journey from Applicant Center even before your first day. Complete all your pre-hire tasks easily and seamlessly.
 
@@ -1304,11 +1308,11 @@ Automated Test Framework
 
 </td><td>
 
--   **[ATF failure insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/atf-test-triage.md)**
+-   **ATF failure insights**
 
 Reduce the time to resolve your ATF test failures with actionable support from the new ATF failure insights feature.
 
--   **[Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/atf-conf-ws.md)**
+-   **Configurable Workspace**
 
 Enable simplified test creation through direct component interaction on Configurable Workspace pages via the Page Inspector.
 
@@ -1351,31 +1355,31 @@ Build Agent
 
 </td><td>
 
--   **[New model support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-models-versions.md)**
+-   **New model support**
 
 Use OpenAI GPT 6.1 Sol and Google Gemini 3.8 Flash models with Build Agent.
 
--   **[Opus 5.5 model support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-models-versions.md)**
+-   **Opus 5.5 model support**
 
 Use the Anthropic Claude Opus 5.5 model with Build Agent.
 
 
--   **[New model support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-models-versions.md)**
+-   **New model support**
 
 Build Agent supports the Google Gemini 3.7 Flash model in the October 2026 release.
 
--   **[Additional metadata support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-supported-metadata.md)**
+-   **Additional metadata support**
 
 The following metadata are now supported in Build Agent:
 
     -   Assessments
     -   Database views
     -   Sys wizard answers
--   **[Support for SPP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-limitations.md)**
+-   **Support for SPP**
 
 Build Agent now supports regulated markets through the ServiceNow Protected Platform for Australia, the EU, and Singapore, a cloud offering that stores and processes all customer data in-country on Microsoft Azure infrastructure.
 
--   **[Expanded support for Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-playbooks.md)**
+-   **Expanded support for Playbooks**
 
 Build Agent now include the following updates to Playbook support:
 
@@ -1387,7 +1391,7 @@ Build Agent now include the following updates to Playbook support:
     -   Image attachment support for Image to playbook generation
     -   Configure golden path settings and define the ideal path through decision nodes
 
--   **[Playbook support updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-update-sets.md)**
+-   **Playbook support updates**
 
 Build Agent includes the following updates to Playbook support:
 
@@ -1397,159 +1401,159 @@ Build Agent includes the following updates to Playbook support:
     -   Build Agent can now configure agentic fields on form-based and record-based activities when the AI Agent plugin is active.
     -   Build Agent can now generate on-demand playbook launcher configurations.
     -   Build Agent can now define optional activities in a playbook.
--   **[New model support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-models-versions.md)**
+-   **New model support**
 
 Build Agent now supports the following models:
 
     -   Azure OpenAI GPT 5.6 Sol
     -   Anthropic Claude Opus 5
--   **[Test suite authoring and execution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-testing.md)**
+-   **Test suite authoring and execution**
 
 Create and run ATF test suites from Build Agent. Group multiple tests under a single suite and execute the suite to run regression testing without selecting individual tests. Execution status and any errors are reported in the chat panel.
 
--   **[ATF list step support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-testing.md)**
+-   **ATF list step support**
 
 Test Agent can now generate ATF tests that use list and related list test steps, including validate related list visibility and apply filter to list. List step support extends test coverage beyond form-based interactions to include the full list view experience on the ServiceNow AI Platform.
 
--   **[Support for Box MCP server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/accelerate-design-to-development-with-figma-mcp-server.md)**
+-   **Support for Box MCP server**
 
 Build Agent now supports integrations with Box MCP server.
 
--   **[Domain separation for ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-domain-separation.md)**
+-   **Domain separation for ServiceNow Fluent**
 
 ServiceNow Fluent, which Build Agent uses to create apps, now supports domain separation on records and APIs. You can set the **sys\_domain** field and use **sys\_override** fields when working with records in domain-separated environments, so ServiceNow Fluent operates correctly across domains in your instance.
 
--   **[Additional metadata support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-supported-metadata.md)**
+-   **Additional metadata support**
 
 The following metadata are now supported in Build Agent:
 
     -   Service Catalog dependent question support
     -   Transition condition
     -   UI style
--   **[Right-click to configure ServiceNow AI Platform metadata](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/access-build-agent.md)**
+-   **Right-click to configure ServiceNow AI Platform metadata**
 
 When you right-click a record or artifact and select **Configure**, the metadata editor now opens in ServiceNow Studio.
 
--   **[Automatic upgrades for Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/install-build-agent.md)**
+-   **Automatic upgrades for Build Agent**
 
 Build Agent now supports automatic upgrades through the ServiceNow Store. Instances running Australia Patch 5 and later releases or Zurich Patch 12 and later releases that have Build Agent installed receive automatic upgrades when a new version is published.
 
 
--   **[Automatic test maintenance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-testing.md)**
+-   **Automatic test maintenance**
 
 Test Agent in Build Agent automatically updates or removes Automated Test Framework tests that are outdated as your application changes, keeping the test suite aligned with the current state of your code. UI tests don't run automatically during updates, because they can take additional time and interrupt the development flow. To automatically keep tests synced, you must enable the new **Sync ATF tests with app** setting in Build Agent.
 
--   **[UI testing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-testing.md)**
+-   **UI testing**
 
 Generate comprehensive UI tests for applications you build with Build Agent. UI testing extends the existing functional test capability to cover browser-level interactions, such as multi-step page navigation flows. To run UI tests automatically on update, you must enable the **Run UI ATF tests** setting in Test Agent.
 
 **Note:** You can also prompt Build Agent to generate UI tests.
 
--   **[Get prompted to test](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-testing.md)**
+-   **Get prompted to test**
 
 After each development action, Build Agent can prompt you to generate ATF tests for what you just built. Accept or decline the prompt at each step to keep test coverage in sync with your development work.
 
 **Note:** You must enable getting prompted to test in the Build Agent settings.
 
--   **[SDK test execution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-testing.md)**
+-   **SDK test execution**
 
 Execute ATF tests from the ServiceNow SDK. Test execution and troubleshooting were previously available only in ServiceNow Studio and the ServiceNow IDE.
 
--   **[Updated model support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-models-versions.md)**
+-   **Updated model support**
 
 The following new models are supported for Build Agent:
 
     -   Gemini 3.5 is now the default model for Google
     -   GPT 5.5 is now the default model for Azure OpenAI
     -   Opus 4.8
--   **[Change model version in chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-models-versions.md)**
+-   **Change model version in chat**
 
 Change the AI model versions in Build Agent without navigating out to the table on the ServiceNow AI Platform.
 
--   **[Define custom skills and rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-configure-custom-skills-rules.md)**
+-   **Define custom skills and rules**
 
 Create custom skills and rules to control how Build Agent behaves during a session.
 
     -   Custom rules are injected into the system prompt on every run, so Build Agent behaves consistently at the scope you choose.
     -   Custom skills provide internal guidelines for specific tasks. You can apply skills and rules at the instance level, application level, or user level.
--   **[Background script execution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-tools.md)**
+-   **Background script execution**
 
 Run server-side scripts as part of app-building flows in Build Agent using the new run script and rollback script tools. Before a script runs, an approval prompt shows the generated script, its stated intent, and the target application scope so you can review the operation before approving.
 
--   **[Conversation handoff to Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/access-build-agent.md)**
+-   **Conversation handoff to Build Agent**
 
 Build applications by receiving context from ServiceNow Otto \(formerly Now Assist\) conversations and continuing work in Build Agent without repeating yourself. The full conversation transcript is attached to the session so you can reference details beyond the summary. Conversation handoff is available only in ServiceNow Studio.
 
--   **[Use Build Agent in a sandbox](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/access-build-agent.md)**
+-   **Use Build Agent in a sandbox**
 
 Use Build Agent in Developer Sandboxes to isolate development and provide admin access to developers in a protected environment.
 
--   **[View MCP tools per server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/accelerate-design-to-development-with-figma-mcp-server.md)**
+-   **View MCP tools per server**
 
 View the list of tools available on each connected MCP server in the Build Agent settings panel.
 
--   **[Knowledge base access metadata support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-supported-metadata.md)**
+-   **Knowledge base access metadata support**
 
 Work with the knowledge base access metadata type in Build Agent.
 
 
--   **[Web search tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-tools.md)**
+-   **Web search tool**
 
 Access public web content from Build Agent using two new search tools. Use the web search tool to find information on the public web, and use the web fetch tool to retrieve content from a URL that you supply.
 
--   **[Consolidated update sets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-update-sets.md)**
+-   **Consolidated update sets**
 
 Track changes generated by Build Agent and manual edits in update sets for checkpointing and rollback. Update sets can be merged into a single update set before deployment. All changes to your application are captured in the same scope, making it easier to review what was modified and merge updates to other environments.
 
--   **[Expanded metadata support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-supported-metadata.md)**
+-   **Expanded metadata support**
 
 Work with more metadata types in Build Agent, which now supports connection and credential alias, data lookup, playbooks, rest message/HTTP method, and user criteria.
 
 
--   **[MCP server support in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-connct-mcp-server.md)**
+-   **MCP server support in ServiceNow Studio**
 
 Connect Build Agent to external MCP servers in ServiceNow Studio. Previously, MCP server connectivity was only available in the ServiceNow IDE.
 
--   **[Additional MCP server integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/accelerate-design-to-development-with-figma-mcp-server.md)**
+-   **Additional MCP server integrations**
 
 Integrate Build Agent with newly supported MCP servers.
 
--   **[Access update sets from Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-update-sets.md)**
+-   **Access update sets from Build Agent**
 
 View update sets created by Build Agent from within the chat panel in ServiceNow Studio. Each checkpoint includes a button that opens the relevant update set in a new tab.
 
--   **[UI validation tool in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-tools.md)**
+-   **UI validation tool in ServiceNow Studio**
 
 Validate user interface output during app creation with the UI validation tool in Build Agent, available in ServiceNow Studio.
 
--   **[Search retrieval tool support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-about-creating-in-app-agents.md)**
+-   **Search retrieval tool support**
 
 Use the Search retrieval tool to enable agents to fetch and present relevant information from configured data sources in response to user queries. Agents can retrieve knowledge articles, catalog items, and other indexed content directly within the agentic workflow, reducing the need for users to navigate to separate search interfaces.
 
--   **[Support for more file types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-supported-file-types.md)**
+-   **Support for more file types**
 
 Upload more types of files to Build Agent to describe what you want to build, including images, documents, and text and code files.
 
 
--   **[Expanded metadata support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-supported-metadata.md)**
+-   **Expanded metadata support**
 
 Work with more metadata types in Build Agent, which now supports assignment rules, forms, and data policies.
 
 
--   **[Additional metadata support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-supported-metadata.md)**
+-   **Additional metadata support**
 
 Work with more metadata types in Build Agent, which now supports email.
 
 
--   **[Build Agent in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-in-servicenow-studio.md)**
+-   ****
 
 Access Build Agent in ServiceNow Studio to build apps conversationally in a consolidated development environment.
 
--   **[Improved LLM support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **Improved LLM support**
 
 Use AWS Claude Opus 4.6 and Sonnet 4.5 in Build Agent for contextual conversations.
 
--   **[New metadata support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-supported-metadata.md)**
+-   **New metadata support**
 
 Work with more metadata types, as Build Agent now supports the following:
 
@@ -1776,7 +1780,7 @@ Career Conversations
 
 </td><td>
 
--   **[Streamline feedback collection and review using the Employee feedback collection AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/employee-feedback-agent.md)**
+-   **Streamline feedback collection and review using the Employee feedback collection AI agent**
 
 As an admin, create reusable feedback templates using the Platform Surveys tool allowing managers to select and preview templates when requesting feedback, and help them quickly view a summarized snapshot of a reportee’s recent feedback with easy navigation to the feedback page in Manager Hub.
 
@@ -1840,7 +1844,7 @@ Classic Workflow
 
 </td><td>
 
--   **[Restrict access to Workflow Editor with a new role](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/r_WorkflowRoles.md)**
+-   **Restrict access to Workflow Editor with a new role**
 
 Grant access to the Workflow editor by giving users the snc\_required\_script\_writer\_permission role.
 
@@ -2396,7 +2400,7 @@ Contract Management Pro for Legal Service Delivery
 
 </td><td>
 
--   **[Contract amendments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/snlc-amend-req-landing.md)**
+-   ****
 
 Contract amendments enable you to formally change, add, or remove terms in an existing contract without replacing the entire agreement. The Amendment feature enhances contract lifecycle management by enabling you to initiate, track, and finalize amendments to existing contracts with audit trail.
 
@@ -2485,10 +2489,6 @@ Change who an Explicit Block policy blocks, what they're blocked from using, or 
 -   **[Block AI usage by department](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/gov-pol-create-explicit-block-policy.md)**
 
 Scope an Explicit Block policy to a department so everyone in that department is blocked from a specific AI agent, model, or domain.
-
--   **[Use new role to contain AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/gov-sec-manage-ai-agents-using-kill-switch-protocol.md)**
-
-Perform AI agent containment \(kill switch\) with the AI Security Operator role. You can deactivate an AI agent without requiring full AI Steward–level access.
 
 -   **Check whether the Security Analyzer agent is enabled**
 
@@ -2582,7 +2582,7 @@ Discover and import Anthropic AI Models and track usage data \(per-user AI asset
 Configure and create automation rules to set AI assets as managed assets.
 
 
--   **[Security &amp; privacy tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/security-privacy-tab.md)**
+-   **[Security &amp; privacy tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/security-privacy-tab.md)**
     -   Measure whether your model's output or behavior potentially violates predefined LLM guardrail policies using the Data integrity incident detection chart.
     -   Review potential threats in AI agent output in Agent goal deviation, Output with PII detected, and Agentic output injection detection charts.
     -   Monitor MCP server access by AI Gateway with these new charts: Clients connecting to MCP servers, authorized access attempts, and failed access attempts.
@@ -2617,7 +2617,7 @@ In addition, create offboarding requests for the following additional AI asset t
     -   Datasets
     -   MCP servers
 
--   **[Security &amp; privacy tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/security-privacy-tab.md)**
+-   **[Security &amp; privacy tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/security-privacy-tab.md)**
     -   Identify ServiceNow® AI assets that impact your security posture using the ServiceNow® AI security score and AI insights. AI insights highlight key metric changes, recommend next steps, enabling you to quickly understand the impacts and take action.
     -   Access and monitor security for AWS Bedrock agents running as privileged users, autonomous vs. supervised tools, and dormant agents.
     -   Monitor sensitive data detection, prompt injection, and offensive content metrics to help identify and mitigate AI-driven security and compliance risks before they impact workflows or expose sensitive information. AI security tasks are created automatically from Dormant AI systems metrics to streamline your workflow and quickly resolve issues. You can also create AI security tasks directly from more areas, such as access issues and privileged AI agents metrics.
@@ -2679,13 +2679,13 @@ Display the risk classification of AI assets and the compliance posture for sele
     -   Use enhanced impact assessment templates to help manage and oversee compliance with regulatory requirements.
     -   Perform bulk control attestations using Core UI to validate multiple controls across AI assets, improving efficiency for large-scale assessments.
     -   Adopt a proactive approach by leveraging comprehensive AI risk and compliance scoring across the entire AI asset inventory.
--   **[AI cases tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/ai-cases-tab-aict.md)**
+-   **[AI cases tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/ai-cases-tab-aict.md)**
 
 Gain a centralized overview of all your AI asset cases and inquiries by using the AI cases. On the **AI cases** tab, you see a list of records that include the case details such as the status, priority, owner, and timeline of your AI cases. You can monitor the progression of a case, stay informed about ongoing investigations, follow up on pending actions, and help to ensure timely resolutions. On this tab, you can also find filtering and sorting options that help you to prioritize cases that require immediate attention.
 
     -   Use the enhanced home page to access a single, unified view of all AI-related cases and inquiries.
     -   Track, manage, and respond to AI-related cases more efficiently through centralized case visibility.
--   **[Security &amp; privacy tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/security-privacy-tab.md)**
+-   **[Security &amp; privacy tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/security-privacy-tab.md)**
 
 Review your AI security health metrics in the **Security and Privacy** tab. Use the access map for a comprehensive overview of agentic workflows, tools, and agent details. The map helps to show how AI agents interface with workflows and tools to accomplish a task. Additionally, you can analyze current AI access, investigate ongoing access issues, and review your AI usage metrics.Control which third-party models OEM by ServiceNow are enabled for Now Assist AI implementation and how they’re used.
 
@@ -2740,25 +2740,25 @@ Creator Studio
 
 </td><td>
 
--   **[Customizable email notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/crs-admining-notifications.md)**
+-   **Customizable email notifications**
 
 Promote consistent branding by having admins create custom email notifications and templates, which are sent when users request something from an app or the request was changed or closed. In support, several of the standard email notification activities are now in the public scope, and a new Configure email notifications item is available in Guided Setup.
 
--   **[New playbook activity to update record fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/creator-studio-add-activities-automation.md)**
+-   **New playbook activity to update record fields**
 
 Enable apps to change several fields automatically on the submitted record using the new Update submission playbook activity. In support, a new Configure playbook activities item is available in Guided Setup.
 
--   **[New question types for forms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/creator-studio-form-elements-ref.md)**
+-   **New question types for forms**
 
 Two new question types are available for forms: Duration and Attachment.
 
     -   Duration enables users to specify a length of time.
     -   Attachment enables users to upload an attachment as a question. The **Attachment** field differs from the **Add attachment** option for the form, because the Attachment question type can be used in dynamic behavior questions.
--   **[Granular configuration admin roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/roles-creator-studio.md)**
+-   **Granular configuration admin roles**
 
 Several new granular admin roles enable developers to complete administrative configuration tasks without requiring the full admin role.
 
--   **[Delete unpublished forms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/crs-delete-form.md)**
+-   **Delete unpublished forms**
 
 You can now delete unpublished forms from Creator Studio, which completely removes the record for the form from the ServiceNow AI Platform.
 
@@ -3078,29 +3078,29 @@ Developer Sandboxes
 
 </td><td>
 
--   **[Exploring Developer Sandboxes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-sandboxes.md)**
+-   ****
 
 View the total, available, and allocated sandboxes in your instance by using the Sandbox Management home dashboard. The dashboard also displays information about each sandbox, including the status, data utilization, owner, when the sandbox was last accessed, and when the sandbox was allocated.
 
--   **[Using sandbox templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-sandbox-template.md)**
+-   ****
 
 Enable your delegated developers to reuse the data so that they can test their changes without manually inputting the data every time.
 
--   **[Create a Data Generation Profile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-data-generation-profile.md)**
+-   ****
 
 Enable your customers to generate the data for testing within the context of developer sandboxes, but also independently of sandboxes.
 
 **Note:** Developer Sandboxes can't copy all the instance data. Data generation profiles enable a statistical sampling of data from selected tables with curated mappings to populate the sandbox with the data needed for building an application.
 
--   **[Allocate a sandbox](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/allocating-sandboxes.md)**
+-   ****
 
 Allocate the sandboxes that were created to your development teams.
 
--   **[Retire Developer Sandboxes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/retire-sandboxes.md)**
+-   ****
 
 Retire outdated sandboxes to make room for the new sandboxes in your instance.
 
--   **[Automatically backed up update sets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/dev-sbx-clone-upgrade-info.md)**
+-   **Automatically backed up update sets**
 
 If you install Developer Sandboxes on an instance after Zurich Patch 5, update sets are automatically backed up when the instance is upgraded.
 
@@ -3355,44 +3355,44 @@ Employee Center
 
 </td><td>
 
--   **[Check latest company news and events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/check-company-newsevent-ai-agent-for-emp-exp.md)**
+-   **Check latest company news and events**
 
 Use the **Company News and Events AI Agent** to enable employees to check their company-related news and any upcoming events using the Now Assist in Virtual Agent.
 
 
--   **[ServiceNow Otto for Employee Experience plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/now-assisit-employee-exp.md)**
+-   **ServiceNow Otto for Employee Experience plugin**
 
 Enable employees to resolve and approve tasks easily through chat conversation using the ServiceNow Otto for Employee Experience plugin with Now Assist in Virtual Agent.
 
--   **[Browser Extension for Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/ecbe-intro.md)**
+-   ****
 
 View and manage content and other company resources through the Browser Extension for Employee Center. Access the extension as a pop-up window, or select the Browser Extension for Employee Center icon on the portal to open it in a new page.
 
--   **[Enhanced Requests Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/my-requests-update-intro.md)**
+-   ****
 
 Enhance the My Requests experience with features like easy segmentation, filtering, and keyword search. These features create a dynamic and scalable experience on the Employee Center portal for your admins, service, process, and experience owners.
 
--   **[Portal performance optimization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/ec-load-experience-optimization.md)**
+-   ****
 
 Control how your portal pages load, such as all at once or as needed, by using the new deferred and lazy load preferences. Lazy loading is enabled by default and displays content dynamically, reducing page load time.
 
--   **[High-traffic experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/ec-load-high-traffic.md)**
+-   ****
 
 Communicate the information about heavy usage and slower network conditions during high usage scenarios, such as live events and major announcements.
 
--   **[Taxonomy and connected content](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/track-new-content.md)**
+-   ****
 
 Streamline the cleanup and syncing of outdated or invalid content, helping admins maintain a high-quality, well-performing portal with less manual effort.
 
--   **[Mega menu load](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/config-mega-menu-async-load.md)**
+-   **Mega menu load**
 
 Load the Mega Menu in the background to speed up home page interactivity and enable your users to engage with visible content faster during first-time visits.
 
--   **[Notifications for Employee Center enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/notifications-ec.md)**
+-   **Notifications for Employee Center enhancements**
 
 Get Notifications for Employee Center in Content engagement that is available with Employee Center Pro. For more information, see [Employee Center Pro release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/employee-center-pro-rn.md).
 
--   **[Quick start tests for Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/quick-start-tests-employee-center.md)**
+-   **Quick start tests for Employee Center**
 
 After upgrades and deployments of new applications or integrations, run quick start tests to verify that Employee Center works as expected. If you customized Employee Center, copy the quick start tests and configure them for your customizations.
 
@@ -3403,22 +3403,22 @@ Employee Center Pro
 
 </td><td>
 
--   **[Portal performance optimization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/ec-load-experience-optimization.md)**
+-   ****
 
 Communicate information about heavy usage and slower network conditions during high usage scenarios, such as live events and major announcements.
 
--   **[Notifications for Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/notifications-ec.md) enhancements**
+-   ** enhancements**
 
 Get the Notifications for Employee Center feature in Content engagement. Add reactions and comments to published news articles to help improve user involvement.
 
--   **[Integrated experience and service feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/ex-fdback-ovrvw.md)**
+-   ****
 
 Configure features flexibly as an admin and submit detailed experience feedback as an employee with the Integrated experience and Service feedback enhancements. With the enhancements, you can do the following:
 
     -   Use new themes for experience feedback.
     -   Add comments in addition to a rating when submitting experience feedback.
     -   Review submitted feedback on the Feedback Analytics Dashboard.
--   **[Quick start tests for Employee Center Pro](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/quick-start-tests-employee-center-pro.md)**
+-   **Quick start tests for Employee Center Pro**
 
 After upgrades and deployments of new applications or integrations, run quick start tests to verify that Employee Center Pro works as expected. If you customized Employee Center Pro, copy the quick start tests and configure them for your customizations.
 
@@ -3429,72 +3429,72 @@ Employee Slate
 
 </td><td>
 
--   **[Tasks and requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/emp-slate-inbox.md)**
+-   ****
 
 Manage long task and request lists using date-range filters for requests and due date, task type, and sort options for tasks, and apply or clear filters conversationally using chat. Use the Now sidekick to assist in handling the tasks and requests in split view.
 
--   **[Browse and topic pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/eslate-topic-pages.md)**
+-   ****
 
 Activate the AIX menu item to surface Explore section menu items on topic pages. Customize the Explore page header, topic page header, and widget head text directly in Admin editor.
 
 
--   **[Conversation-first experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/eslate-conversation-first.md)**
+-   ****
 
 Replaces traditional browse navigation with an AI-powered search bar and personalized canvas, supporting service delivery across departments.
 
--   **[Configure EmployeeWorks home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/emp-slate-home-page.md)**
+-   ****
 
 Provides a homepage centered on an AI-powered search bar with five configurable widgets: To-dos, Employee Communications, Trending Content, Quick Links, and Holiday Calendar.
 
--   **Interactive split view [Configure EmployeeWorks home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/emp-slate-home-page.md)**
+-   **Interactive split view **
 
 Displays content alongside the conversation for seamless interaction with forms, articles, and tasks.
 
--   **[Personalized canvas](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/eslate-personalized-canvas.md)**
+-   ****
 
 Employees can drag, drop, resize, and remove widgets; administrators can lock widgets to keep critical information visible.
 
--   **[Tasks and requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/emp-slate-inbox.md)**
+-   ****
 
 Consolidates tasks, requests, approvals, and to-dos from multiple departments and external applications, with AI summaries from Now Assist.
 
--   **[Employee org chart](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/emp-slate-orgchart.md)**
+-   ****
 
 Displays organizational hierarchies with employee details and supports contextual AI questions through Now Assist.
 
--   **[Employee communications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/eslate-employee-comms.md)**
+-   ****
 
 Displays targeted banner announcements on the homepage, linked to knowledge articles or other resources.
 
--   **Visual content authoring [Configure EmployeeWorks home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/emp-slate-home-page.md)**
+-   **Visual content authoring **
 
 Provides a content library accessible from the profile icon where authors can create, filter, and publish announcements, with Now Assist generating content from a prompt.
 
--   **[EmployeeWorks notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/emp-slate-notifications.md)**
+-   ****
 
 Delivers 14 pre-configured notification types for approvals, tasks, and requests, with support for bulk actions and grouping.
 
--   **[Configure branding and theme](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/eslate-config-admin-console.md)**
+-   ****
 
 Applies a logo, primary color, and accent color consistently across the portal, Moveworks, and Now Assist experiences, with a live preview panel.
 
--   **[AI-powered widget builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/eslate-ai-widget-builder.md)**
+-   **AI-powered widget builder**
 
 Builds custom widgets through a prompt-driven interface using a model context protocol \(MCP\) with built-in design components and accessibility support.
 
--   **[Analytics and reporting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/eslate-analytics-reporting.md)**
+-   ****
 
 Tracks session details, page visits, and widget interactions in a dedicated Employee Slate destination within User Experience Analytics. Measures announcement impressions, clicks, and top-performing content through the communications analytics dashboard in User Experience Analytics.
 
--   **[Conversation-first catalog and knowledge](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/eslate-conversational-catalog.md)**
+-   ****
 
 Integrates search results directly into chat responses, with a side panel for filtering and exploration across all configured connectors. Chat pre-fills catalog form fields from conversation context and opens forms in split view for review and completion.
 
--   **[Moveworks enterprise search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/employee-slate-moveworks.md)**
+-   **Moveworks enterprise search**
 
 Searches documents across enterprise systems including SharePoint, OneDrive, Google Drive, Slack, and Outlook through the Moveworks assistant.
 
--   **[Calendar and schedule management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/eslate-calendar-schedule.md)**
+-   ****
 
 Provides time-aware information through calendar management with My Calendar widget in Canvas displaying the meetings from your schedule. And the Upcoming Holiday widget displays the next relevant holiday on the home page.
 
@@ -3930,7 +3930,7 @@ Retrieve searchable content and metadata from individual drives in your Microsof
 
 Retrieve searchable content and metadata from conversations in your Microsoft Viva Engage source system's communities.
 
--   **[ServiceNow® instance external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/servicenow-instance-external-content-connector.md)**
+-   **[ServiceNow instance external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/servicenow-instance-external-content-connector.md)**
 
 Retrieve searchable content and metadata from KB articles in your ServiceNow AI Platform instance.
 
@@ -4056,66 +4056,66 @@ Flows, subflows, and actions in Workflow Studio
 
 </td><td>
 
--   **[Support Now LLM Long Term Stable models \(LTS\) with Flow generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/exploring-flow-generation.md)**
+-   **Support Now LLM Long Term Stable models \(LTS\) with Flow generation**
 
 Support the Now LLM Long Term Stable models \(LTS\) for Flow generation.
 
--   **[Support Now LLM Long Term Stable models \(LTS\) with Flow summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/flow-summarization.md)**
+-   **Support Now LLM Long Term Stable models \(LTS\) with Flow summarization**
 
 Support the Now LLM Long Term Stable models \(LTS\) for Flow summarization.
 
--   **[Use an AI agent action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/use-an-ai-agent-action.md)**
+-   ****
 
 Use flow data to run an AI agent and configure the expected agent output for use later in the flow.
 
 
--   **[Use conversational subflows and actions by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/conversational-subflows.md)**
+-   **Use conversational subflows and actions by default**
 
 Use conversational subflows and actions when you install any Now Assist product. This skill is active by default.
 
 
--   **[Create a skill for conversational subflows and actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/create-conversational-subflow-skill.md)**
+-   **Create a skill for conversational subflows and actions**
 
 Create a skill for the conversational subflow and action and make the skill discoverable in conversations. You can have multiple skills for the same subflow or action.
 
--   **[Enhancements in the subflow and action conversational settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/configure-subflow-conversation-settings.md)**
+-   **Enhancements in the subflow and action conversational settings**
 
 To make the error messages more useful in a conversation, you can show specific error messages from the subflow or action rather than showing generic error messages. Additionally, if you override an input with reference, you can apply a filter to limit the number of records in the Reference field.
 
--   **[Use your preferred LLM to generate descriptions for subflow or action skill, input, and output](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/configure-llm-for-conversational-subflow.md)**
+-   **Use your preferred LLM to generate descriptions for subflow or action skill, input, and output**
 
 Leverage generative AI to generate descriptions for the subflow or action skill, inputs, and outputs. You can configure a default LLM to generate the descriptions.
 
 
--   **[Create and manage external event sources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/manage-external-event-sources.md)**
+-   **Create and manage external event sources**
 
 Create an external event source on your ServiceNow instance that listens to events occurring in an application or system outside of the ServiceNow AI Platform®. Based on the external event source, you can define one or more external trigger definitions in your instance and then associate the external trigger definitions with the external event source. When an event that you specified in the external trigger definition occurs, the external trigger definition executes one or more flows. You can update or remove external event sources that you create.
 
--   **[Create a domain-separated saved external trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/create-saved-external-trigger.md)**
+-   **Create a domain-separated saved external trigger**
 
 Create a domain-separated saved external trigger. Configurations that you make to the trigger are auto-saved. After the trigger is published, you can edit only the **Label** field values.
 
--   **[Create a reusable scheduled trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/create-scheduled-trigger.md)**
+-   **Create a reusable scheduled trigger**
 
 Create a scheduled trigger that starts your flow when you need. Use the trigger across your flows.
 
--   **[Make a flow wait for an email reply](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/wait-for-email-reply-action.md)**
+-   **Make a flow wait for an email reply**
 
 Pause a flow until an email reply is received to an outbound email record
 
--   **[Show subflow stages in a parent flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/show-subflow-stages-in-a-parent-flow.md)**
+-   ****
 
 Show subflow stages as part of the execution details of a parent flow.
 
--   **[Save flows, subflows, and actions automatically](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/save-as-you-go-flows.md)**
+-   **Save flows, subflows, and actions automatically**
 
 Save flows, subflows, and actions automatically as you work on them.
 
--   **[View flow history](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/flow-history.md)**
+-   **View flow history**
 
 View and manage the history of a flow. See past configurations of a flow to copy, restore, or remove them.
 
--   **[View subflow history](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/subflow-history.md)**
+-   **View subflow history**
 
 View and manage the history of a subflow. See past configurations of a subflow to copy, restore, or remove them.
 
@@ -4186,7 +4186,7 @@ HR Multi Instance Integration
 
 </td><td>
 
--   **[HR Multi Instance Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/multi-instance-int.md)**
+-   ****
 
 Partners and service providers for HR service fulfillment often are running their own instance of HR Service Delivery. HR Multi Instance Integration provides inter-instance communication and hybrid HR services with fulfillment in different instances through the following capabilities:
 
@@ -4293,23 +4293,23 @@ Hiring
 
 </td><td>
 
--   **[Create a job requisition as a hiring manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/request-req-hm.md)**
+-   ****
 
 As a hiring manager, request a job requisition for a vacancy in your organization that you want to fill.
 
--   **[Tracking a job requisition in the Hiring tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/view-status-my-request.md)**
+-   ****
 
 View the status and details of a job requisition, compare applications, and perform other actions as needed.
 
--   **[Tracking an application record from the Hiring tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/application-record-details-hiring.md)**
+-   ****
 
 Track an application on a job requisition, provide recommendations for the application, monitor interviews and feedback, and more.
 
--   **[Collaborate with the recruiter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/collab-recruiter.md)**
+-   ****
 
 Engage with recruiters to collaborate and identify what needs your immediate attention, helping you manage job requisitions more effectively.
 
--   **[View hiring content](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/view-hiring-content.md)**
+-   ****
 
 Refer to the various hiring materials available under the Hiring tab to get a better understanding of the hiring policies and processes.
 
@@ -4700,11 +4700,11 @@ Configure a delay for parallel loading in custom data sources. When the data sou
 
 AI agents that implement different agentic workflows are available for various spokes. Use these spoke-specific AI agents to execute agentic workflows.
 
--   **[Save draft, publish, update external trigger definition, and support domain separation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/create-saved-external-trigger.md)**
+-   **Save draft, publish, update external trigger definition, and support domain separation**
 
 The external trigger definition is updated to match the trigger builder so that the external trigger definition supports the saving of draft, publishing, updating external trigger definition, and supporting domain separation.
 
--   **[Create and manage external event sources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/manage-external-event-sources.md)**
+-   **Create and manage external event sources**
 
 Define and manage custom trigger definitions after creating external event sources.
 
@@ -4779,7 +4779,7 @@ Interview management
 
 </td><td>
 
--   **[Substitute yourself as an interviewer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/substitute-interviewer-self.md)**
+-   ****
 
 Substitute yourself in interviews when you cannot attend it, to eliminate the time and effort of offline coordination. Initiate the substitution directly from the calendar invite or the application record page in Employee Center.
 
@@ -4788,47 +4788,47 @@ Substitute yourself in interviews when you cannot attend it, to eliminate the ti
 Proactively monitor interview health, identify issues, and prioritize resolutions. A configurable, extensible framework is used to define scenarios that help identify items that needs recruiters' attention on an interview record.
 
 
--   **[Define your interview setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/add-interview-phase.md)**
+-   **Define your interview setup**
 
 Configure interview phases with custom names, durations, and other key parameters, and then use them to efficiently schedule interviews, enhancing transparency and saving time.
 
--   **[Request applicant to share scheduling preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/request-applicant-availability.md)**
+-   ****
 
 Request applicants on a job requisition to share their scheduling preferences to plan a seamless interview process.
 
--   **[Request interviewer to share scheduling preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/request-interviewer-availability.md)**
+-   ****
 
 Request interviewers on a job requisition to share their scheduling preferences to plan a seamless interview process.
 
--   **[Share scheduling preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/share-availability-interviewer.md)**
+-   ****
 
 As an interviewer, when requested by recruiters, share your scheduling preferences to help them schedule interviews accordingly.
 
--   **[View applicant's scheduling preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/view-applicant-availability.md)**
+-   ****
 
 View the scheduling preferences shared by applicants to schedule interviews accordingly.
 
--   **[View interviewer's scheduling preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/view-interviewer-availability.md)**
+-   ****
 
 View the scheduling preferences shared by interviewers and schedule interviews accordingly.
 
--   **[Schedule an interview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/schedule-interview.md)**
+-   ****
 
 Schedule interview with applicants on a job requisition to get started with the interview journey.
 
--   **[Manage interviews as a recruiter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/manage-interviews-recruiter.md)**
+-   **Manage interviews as a recruiter**
 
 As a recruiter or recruitment coordinator, manage interviews for a job requisition as needed. You can update the interview status, view feedback, send reminders, complete or cancel interviews, and more.
 
--   **[Manage interviews as an interviewer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/manage-interviews-interviewer.md)**
+-   **Manage interviews as an interviewer**
 
 As an interviewer, view the details of all the interviews that you’re a part of and manage them as required.
 
--   **[Provide interview feedback as a recruiter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/provide-interview-feedback-recruiter.md)**
+-   **Provide interview feedback as a recruiter**
 
 As a recruiter or recruitment coordinator, provide feedback for interviews that you're a part of.
 
--   **[Provide interview feedback as an interviewer or hiring manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/provide-interview-feedback-hm-interviewer.md)**
+-   **Provide interview feedback as an interviewer or hiring manager**
 
 As an interviewer or hiring manager, provide timely and constructive feedback on the interviews in which you participate, to support application comparison and well-informed hiring decisions.
 
@@ -4839,12 +4839,12 @@ Journey designer
 
 </td><td>
 
--   **[Offboarding knowledge transfer plan generation agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/offboarding-knowledge-x-agentic-wf.md)**
+-   **Offboarding knowledge transfer plan generation agentic workflow**
 
 The offboarding knowledge transfer plan generation agentic workflow captures and organizes critical knowledge when employees leave. AI agents interact with managers to collect requirements, discover documents from the specified time period, categorize content into meaningful work areas, and facilitate employee review before sharing with successors.
 
 
--   **[Generate onboarding ramp-up agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/onboarding-ramp-up-plan-agentic-wf.md)**
+-   **Generate onboarding ramp-up agentic workflow**
 
 Use the Generate onboarding ramp-up plan agentic workflow to establish an efficient process for generating onboarding plans that are personalized for each new employee joining your organization.
 
@@ -5021,13 +5021,13 @@ Legal Conflict of Interest
 
 </td><td>
 
--   **[Configure risk assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/lsd-coi-config-risk-fac.md)**
+-   ****
 
 The risk assessment utility evaluates conflict of interest disclosures against predefined risk factors to calculate a risk score and determine the risk level \(Low, Medium, or High\). The risk level automatically triggers the appropriate approval workflow. The utility supports three evaluation types: Condition, Subflow, and AI skill.
 
 **Note:** AI skill evaluation is available once you have installed and configured ServiceNow Otto for Legal Service Delivery \(LSD\).
 
--   **[Submit COI request using ServiceNow Otto conversational intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/now-assist-lsd-convi.md)**
+-   ****
 
 Using natural language to submit a conflict of interest request from Now Assist in the Virtual Agent interface reduces the effort required to fill in form fields because details provided in natural language are automatically populated into the intake form. Achieve faster resolution due to automated risk assessment that routes requests to the appropriate approval workflow based on calculated risk scores.
 
@@ -5040,7 +5040,7 @@ Legal Hold Notification
 
 </td><td>
 
--   **[Legal hold matter management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/lg-hold-notif-landing-page.md)**
+-   **Legal hold matter management**
 
 Manage legal hold matters by submitting, updating, tracking, and closing them through a streamlined process that reduces effort and ensures organizational compliance.
 
@@ -5051,7 +5051,7 @@ Legal Matter Management
 
 </td><td>
 
--   **[Attorney-Client Privilege](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/lsd-acp-landing.md)**
+-   ****
 
 Protect sensitive legal information by marking legal matters as Privileged &amp; Confidential, helping to ensure access is restricted to only authorized stakeholders.
 
@@ -5062,7 +5062,7 @@ Legal Request Management
 
 </td><td>
 
--   **[Attorney Client Privilege](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/lmm-acp-landing.md)**
+-   ****
 
 Protect sensitive legal information by marking legal matters as Privileged &amp; Confidential, helping to ensure access is restricted to only authorized stakeholders.
 
@@ -5073,7 +5073,7 @@ Lifecycle Events
 
 </td><td>
 
--   **[Lifecycle Events logging](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/le-logging.md)**
+-   ****
 
 Capture events that occur in a Lifecycle Events case by enabling logging for the Lifecycle Events application. Give organization administrators the ability to view the event logs that are generated to identify errors or to acquire information about the processes that ran in a Lifecycle Events case.
 
@@ -5086,11 +5086,11 @@ Localization Workspace
 
 -   **Guided Setups for [Configuring Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/configuring-localization-workspace.md)**
 
-Two Guided Setups are available in the interface to assist admins with configuration of Localization Workspace. Guided Setups provide an outline and actionable steps for the configuration process. From version 2.0.2.
+Two Guided Setups are available in the interface to assist admins with configuration of Language Governance Center. Guided Setups provide an outline and actionable steps for the configuration process. From version 2.0.2.
 
 -   **[Configuration hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/lw-configuration-hub.md)**
 
-Configuration Hub provides centralized access to the tables and properties often used by admins. You can update the tables and properties of dependent applications such as Dynamic Translation without leaving the Localization Workspace interface. From version 2.0.2.
+Configuration Hub provides centralized access to the tables and properties often used by admins. You can update the tables and properties of dependent applications such as Dynamic Translation without leaving the Language Governance Center interface. From version 2.0.2.
 
 -   **[Language Groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/lw-configure-language-groups.md)**
 
@@ -5098,11 +5098,11 @@ You can optionally preconfigure language groups. Your users save time and effort
 
 -   **[Bulk select or deselect for content items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/lw-request-translations-scope.md)**
 
-When users create a translation request, Localization Workspace retrieves and displays all translatable documents for a content type. A bulk select/deselect option is available on the retrieved list to enhance efficiency. From version 2.0.2.
+When users create a translation request, Language Governance Center retrieves and displays all translatable documents for a content type. A bulk select/deselect option is available on the retrieved list to enhance efficiency. From version 2.0.2.
 
 -   **[Text search for content items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/lw-request-translations-scope.md)**
 
-When users create a translation request, Localization Workspace retrieves and displays translatable content items in a list. You can search for terms in the titles of content items to filter the retrieved list. From version 2.0.2.
+When users create a translation request, Language Governance Center retrieves and displays translatable content items in a list. You can search for terms in the titles of content items to filter the retrieved list. From version 2.0.2.
 
 -   **[Optional due date field for translation requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/lw-estimate.md)**
 
@@ -5436,7 +5436,7 @@ Use generative AI to identify duplicates for your active host vulnerable items t
 Use generative AI to analyze available remediation options pulled from integrated third-party products like Red Hat, Tenable for Vulnerability Response, or internal solution management systems. Evaluate each option against the specific configuration item context, for example, the OS version or software version, and get recommendations for the most viable fix for implementation.
 
 
--   **[Using agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/using-now-assist-ai-agents-vr.md)**
+-   **[AI agents and agentic workflows with USEM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/using-now-assist-ai-agents-vr.md)**
 
 The assess vulnerability exposure agentic workflow enables vulnerability managers to determine your exposure to vulnerabilities.
 
@@ -5483,41 +5483,41 @@ Now Assist in Contract Management
 
 </td><td>
 
--   **[Export conversational search results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-agentic-use-conv-search.md)**
+-   **Export conversational search results**
 
 Export search results from conversational search in multiple file formats. The export includes all search results and uses the columns configured in your list view. Customize the exported columns using the Personalize fields option.
 
 
--   **[Feedback for Now Assist contract analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-review-contract-document.md)**
+-   **Feedback for Now Assist contract analysis**
 
 Provide feedback on AI-identified non-standard and missing clauses to help improve AI accuracy over time. When reviewing contracts using Now Assist contract analysis, you can indicate whether the AI suggestions were helpful or not helpful by using the thumbs up or thumbs down feedback options. You can also provide optional qualitative feedback with comments. The feedback option is available in both the workspace and Microsoft Word add-in.
 
 The feedback provided on each clause is captured in the **Contracts Gen AI Feedback** table.
 
--   **[Automatically navigate to non-standard clauses in Microsoft Word add-in](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-review-contract-document.md)**
+-   **Automatically navigate to non-standard clauses in Microsoft Word add-in**
 
 Locate non-standard clauses easily in Microsoft Word. The document scrolls to the relevant section using AI citations when you select a Now Assist suggestion in the Microsoft Word add-in.
 
 
--   **[Automated obligation extraction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-na-reminder-agentic-wf.md#section_tgm_mt3_dhc)**
+-   **Automated obligation extraction**
 
 Use the manage contract repository agentic workflow to automatically identify and capture key contractual obligations from signed contracts and create obligation records in the contract repository. The AI agent in the manage contract repository agentic workflow uses the Now Assist Contract obligation extraction skill to extract key contractual obligations from contracts.
 
--   **[Using contract playbook to review AI-extracted obligations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-na-review-obligations.md)**
+-   **Using contract playbook to review AI-extracted obligations**
 
 Review extracted obligations in the contract playbook, with options to edit, approve, or reject each obligation. Approved obligations are added as obligation records in the contract repository while rejected obligations are deactivated.
 
--   **[Contract obligation extraction skill in Now Assist in Contract Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cncore-conf-obligation-extraction.md)**
+-   **Contract obligation extraction skill in Now Assist in Contract Management**
 
 Configure and map use cases for obligation extraction skill in the AI Admin Hub console to automatically extract key contractual obligations from signed contracts. The AI agent in the manage contract repository agentic workflow uses the Now Assist Contract obligation extraction skill to extract key contractual obligations from contracts.
 
--   **[Use conversational contract search and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-agentic-use-conv-search.md)**
+-   ****
 
 Contract documents are often complex and stored across multiple formats and repositories, making keyword-based search inefficient and error-prone. The new Now Assist powered conversational search feature enables you to search contract documents using natural language and dialogue-driven queries.
 
 The conversational search feature does not support searching within contract documents that are scanned PDFs.
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -5528,7 +5528,7 @@ The new default behavior works as follows:
 Long term stable \(LTS\) models are part of Now LLM Service and provide longer model stability windows for regulated industries. These models can integrate with tools to provide governance, monitoring, and compliance controls.
 
 
--   **[Using contract playbook to review AI-extracted metadata and contract reminder date](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-na-review-ai.md)**
+-   **Using contract playbook to review AI-extracted metadata and contract reminder date**
 
 Use the playbook within a contract repository record to review the metadata extracted by the AI agents in the manage contract repository agentic workflow. You can make necessary changes to the extracted information, and submit it to update the contract repository. If the contract end date is available, the **Review contract reminders** tab appears in the playbook, enabling you to review and update the AI-calculated contract reminder date and specify recipients for contract renewal or terminations.
 
@@ -5540,7 +5540,7 @@ Google Gemini and AWS Claude are available for generative AI skills and AI agent
 
 Google Gemini and AWS Claude are available for generative AI skills and AI agents, in addition to Now LLM Service and Azure OpenAI.
 
--   **[Select large language models for use cases in Now Assist in Contract Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-na-manage-llm.md)**
+-   ****
 
 Select a large language model \(LLM\) provider for a contract analysis or metadata extraction use case. The selected LLM is applicable only for the specific use case and overrides the LLM selected for Now Assist in Contract Management skills.
 
@@ -6380,19 +6380,19 @@ Performance Analyzer
 
 </td><td>
 
--   **[Filter by duration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/filter-application-metrics-by-duration.md)**
+-   **Filter by duration**
 
 Select a duration from the last fifteen minutes to the last seven days to view the aggregate data from that time period for each of your applications. The aggregate data includes total UI time, download time, trends, and a comparison to previous performance over that duration.
 
--   **[Application metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/get-application-metrics.md)**
+-   **Application metrics**
 
 Select an application to filter metrics by total UI time and download time, as well as view page route performance.
 
--   **[Page route metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/get-page-route-metrics.md)**
+-   **Page route metrics**
 
 Select a page route within an application to view interaction metrics including timestamps, interaction types, total UI time, download time, and record.
 
--   **[Interaction metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/get-interaction-metrics.md)**
+-   **Interaction metrics**
 
 Select an interaction within a page route to view a waterfall with details for each resource on the page during that interaction.
 
@@ -6427,38 +6427,38 @@ Playbooks in Workflow Studio
 
 </td><td>
 
--   **[Playbook as an MCP tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/playbook-as-mcp-tool.md)**
+-   **Playbook as an MCP tool**
 
 Expose a playbook as a tool in an MCP server, enabling MCP clients to trigger and execute the playbook through the Model Context Protocol \(MCP\).
 
--   **[AI agents autonomous support configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/create-activity-definition.md)**
+-   **AI agents autonomous support configurations**
 
 Configure in the activity definition how you want autonomous support from AI agents for that activity. The additional configurations help you gain more control on the activity in a playbook.
 
 
--   **[Playbook generation from a KB article](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/playbook-generation-from-kb.md)**
+-   **Playbook generation from a KB article**
 
 Generate a playbook directly from an existing knowledge base article to reduce manual effort when creating playbooks for documented processes.
 
 
--   **[Playbook summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/playbook-summarization.md)**
+-   **Playbook summarization**
 
 Generate an AI-powered summary of a playbook from the Workflow Studio canvas. The summary covers the playbook's stages, activities, triggers, and inputs, helping you understand quickly about its purpose and flow without reading through each activity individually.
 
--   **[Use AI skill as an activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/use-ai-skill-as-activity.md)**
+-   **Use AI skill as an activity**
 
 Add an existing AI skill as an activity in your playbook to run lightweight, focused AI tasks as part of the playbook flow. When the playbook reaches the activity, the skill executes, produces structured outputs, and passes those outputs to subsequent activities automatically.
 
--   **[Use custom agent in Agentic Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/configure-agentic-playbooks.md)**
+-   **Use custom agent in Agentic Playbooks**
 
 In addition to the default AI Agents, you can add your custom AI Agent for an activity. Choose how you want to use the AI Agents in the activity- Collaborative or Autonomous.
 
 
--   **[Set child variants to evaluate later in a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/set-evaluation-point.md)**
+-   **Set child variants to evaluate later in a playbook**
 
 Instead of evaluating immediately after the trigger, set a playbook's child variants to be evaluated after a specific activity in the playbook.
 
--   **[Create decision branches for stages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/create-decision-stage.md)**
+-   **Create decision branches for stages**
 
 Add a decision node between stages to determine which stage to run next, based on runtime conditions.
 
@@ -6469,31 +6469,31 @@ Send runtime users to a stage based off of the trigger record or input that user
 
 
 
--   **[Agentic Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/agentic-playbooks.md)**
+-   **Agentic Playbooks**
 
 Enable AI agents to assist users with activities during runtime.
 
--   **[Add permissions for playbook authors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/user-access-playbooks.md)**
+-   **Add permissions for playbook authors**
 
 Control which playbook authors can create, edit, and view playbooks in Workflow Studio
 
--   **[Add permissions for runtime users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/create-process-definition.md)**
+-   **Add permissions for runtime users**
 
-Control whether runtime users can [view a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/create-process-definition.md), [add optional activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/optional-activities.md), [restart a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/restart.md), and [complete work within specific stages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/add-configure-stage.md).
+Control whether runtime users can view a playbook, add optional activities, restart a playbook, and [complete work within specific stages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/add-configure-stage.md).
 
--   **[Set multiple triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/process-automation-designer-triggers.md)**
+-   **Set multiple triggers**
 
 Configure a playbook to run based on any one of multiple triggers.
 
--   **[Schedule when a playbook should trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/create-scheduled-trigger-definition.md)**
+-   **Schedule when a playbook should trigger**
 
 Configure a playbook to run based on a schedule.
 
--   **[Choose your LLM for playbook generation and recommendations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/change-default-llm-playbook-generation.md)**
+-   **Choose your LLM for playbook generation and recommendations**
 
 Choose between NowLLM, OpenAI ChatGPT4-o, Gemini, Claude for playbook generation and recommendations.
 
--   **[Generate a playbook with a trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/playbook-assist.md)**
+-   **Generate a playbook with a trigger**
 
 Generate a playbook with both a trigger and activities.
 
@@ -6855,44 +6855,44 @@ Recruitment workspace
 
 </td><td>
 
--   **[Substitute interviewer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/manage-interviews-recruiter.md)**
+-   **Substitute interviewer**
 
 Substitute an interviewer for any interview on a job where you're part of the hiring team, from Recruitment workspace. You don't need to reschedule the interview or update invites.
 
--   **[List view in Recruitment workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/list-view-recruit-workspace.md)**
+-   ****
 
 Monitor interview health from the Needs attention list view in Recruitment workspace.
 
 
--   **[Create a job requisition as a recruiter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/request-job-hiring.md)**
+-   ****
 
 Create a job requisition for a vacancy that you want to fill in your organization.
 
--   **[Track a job requisition in the Recruitment workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/job-req-details-re-workspace.md)**
+-   ****
 
 Track a job requisition and view the job details, associated applications, hiring team, interview phases, approvers, and prospects.
 
--   **[Manage hiring team](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/manage-hiring-team.md)**
+-   ****
 
 Add, edit, or remove hiring team members from a job requisition.
 
--   **[Add a job description to a requisition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/add-job-description.md)**
+-   ****
 
 Manually add a description to a job requisition or use predesigned templates to fill it out faster.
 
--   **[Manage the job requisitions as a recruiter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/manage-job-reqs.md)**
+-   ****
 
 Update or duplicate a job requisition, put it on hold, send it for approval, or close it from the Recruitment workspace.
 
--   **[Tracking an application in the Recruitment workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/application-record-details-re-workspace.md)**
+-   ****
 
 Track an application for a job requisition and its corresponding applicant and interview details as a recruiter or recruitment coordinator.
 
--   **[Hiring tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/applicant-tasks-recruitr.md)**
+-   ****
 
 Create and assign tasks to your job applicants or internal stakeholders, and manage them within the Recruitment workspace.
 
--   **[Collaborate with the hiring manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/collab-hiring-manager.md)**
+-   ****
 
 Collaborate with the hiring manager on the job requisition in the activity stream.
 
@@ -6900,7 +6900,7 @@ Collaborate with the hiring manager on the job requisition in the activity strea
 
 Send targeted emails to the internal and external talent types from different access points in the Recruitment workspace for effective communication.
 
--   **[View the Talent Acquisition Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/access-kpi-ta.md)**
+-   ****
 
 Understand the hiring trend in your organization with the Talent Acquisition dashboard.
 
@@ -6947,35 +6947,35 @@ ReleaseOps
 
 </td><td>
 
--   **[Pipelines in ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/releaseops-pipeline-environments.md)**
+-   ****
 
 A pipeline is the flow of a deployment in ReleaseOps. A pipeline's flow is defined within playbooks, which enables you to customize as needed.
 
--   **[Releases in ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/releases-in-release-ops.md)**
+-   ****
 
 Scheduled and on-demand releases are how changes are deployed to target instances with ReleaseOps. Releases can contain one or more deployment requests.
 
--   **[Deployment requests in ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/deployment-requests.md)**
+-   ****
 
 Deployment requests contain one or more update sets, and are contained in a release.
 
--   **[Configure a new ReleaseOps ecosystem](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/configure-new-releaseops-ecosystem.md)**
+-   ****
 
 Configure a new ReleaseOps ecosystem using the sample pipelines and playbooks to begin deploying changes from your development to test to production instances.
 
--   **[Create a custom pipeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-release-ops-pipeline.md)**
+-   ****
 
 Create a custom pipeline to move changes through your production environment to testing by duplicating one of the ReleaseOps playbooks.
 
--   **[Promote an update set for deployment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/promote-update-set-for-deployment.md)**
+-   ****
 
 When you're ready to deploy your changes, promote your update set to begin the deployment process.
 
--   **[Create a deployment request for a scheduled release](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-a-new-deployment-request.md)**
+-   ****
 
 Create a deployment request for a scheduled release to contain your update set and enable your changes to move through the pipeline for deployment.
 
--   **[Create a release](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-a-release.md)**
+-   ****
 
 Specify the details for your release, including the target instance that the changes deploy to and when the release should occur.
 
@@ -7133,7 +7133,7 @@ As a profile admin:
     -   Map Cortex XSIAM **Incident**, **Alert**, and **Event** fields to SIR security incident fields.
     -   Aggregate incidents to existing open security incidents to avoid having to create duplicate security incidents.
     -   Synchronize ServiceNow instance Work notes with Palo Alto Networks XSIAM comments.
--   **[Setup ServiceNow Security Operations Event Ingestion Addon for Splunk ES](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/splunk-es-addon.md)**
+-   **[Setup ServiceNow Security Operations Event Ingestion add-on for Splunk ES](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/splunk-es-addon.md)**
 
 The ServiceNow Security Operations Event Ingestion Add-on for Splunk ES enables seamless integration between Splunk and ServiceNow Security Operations, allowing you to send security-related events from Splunk ES to a ServiceNow security incident.
 
@@ -7198,7 +7198,7 @@ Use generative AI to help your developers create SPC API connectors quickly with
 
     -   You have the option to automate the steps for selecting API templates, populating request and header parameters, and response field mapping with generative AI.
 
-**Note:** You must install Zurich Patch 4 of the ServiceNow Otto for Unified Security Exposure Management application to have access to the generative AI skill for the Connector builder framework. See the [ServiceNow Otto for Security Incident Response \(SIR\) \(SIR\) release notes]() and [Supporting information for Unified Security Exposure Management AI skills and agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/supporting-information-now-assist-vr.md) for more information.
+**Note:** You must install Zurich Patch 4 of the ServiceNow Otto for Unified Security Exposure Management application to have access to the generative AI skill for the Connector builder framework. See the [ServiceNow Otto for Security Incident Response \(SIR\) \(SIR\) release notes]() and [Supporting information for ServiceNow Otto for Unified Security Exposure Management AI skills and agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/supporting-information-now-assist-vr.md) for more information.
 
     -   Use your custom API connector to integrate with security tools and import asset data that is based on the unique requirements of your environment.
     -   Help your cybersecurity teams monitor your overall security posture and identify assets that are missing key security tools with the API connectors that you build.
@@ -7581,17 +7581,17 @@ ServiceNow AI Platform core feature
 The Feature Preview Program provides a centralized location to discover, activate, and test pre-release capabilities on your instance. When a pre-release feature is added to your instance, you receive a notification and can access the Feature Preview Program to review feature details, activate features for testing, and provide feedback.
 
 
--   **[Enhance instance security for sandbox scripts with guarded script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/scripts/guarded-script.md)**
+-   **Enhance instance security for sandbox scripts with guarded script**
 
 The guarded script evaluator restricts the JavaScript features and APIs available to untrusted, client-generated scripts running in the script sandbox environment. Beginning with the Zurich Patch 9 release, incompatible scripts sent to the server by guest users are rejected on all instances by default. Scripts sent by authenticated users are evaluated using a phased approach to enforcement that varies by the type of instance to provide time to detect and review incompatible scripts before rejecting them. Scripts that use unsupported features are recorded in the Incompatible Guarded Scripts list, where you can rewrite them or create exemptions for scripts that can't be rewritten.
 
 
--   **[Automatically generate request definitions for scripted REST API resources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/autogenerate-api-request-definitions.md)**
+-   **Automatically generate request definitions for scripted REST API resources**
 
 Use sample requests made to an API resource to generate request header associations, query parameter associations, and a request schema for that resource and the related scripted REST API service.
 
 
--   **[Use schemas to define the structure and format of REST API responses and requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/define-scripted-rest-api-schema.md)**
+-   **Use schemas to define the structure and format of REST API responses and requests**
 
 When you define a schema in the ServiceNow AI Platform, the schema can be used to define the structure of requests and responses within the associated REST API. The schema data for the requests and responses is then available in the exportable OpenAPI specification for the API.
 
@@ -7600,7 +7600,7 @@ When you define a schema in the ServiceNow AI Platform, the schema can be used t
 
 Help enable innovation by trying new ServiceNow® feature variants in your instance. Only single customer instances or Gen AI Innovation Program participants have early access to new innovations via experimentation framework. You can opt out of specific experiments or turn off the framework entirely.
 
--   **[Monitor requestors' API usage rates through the Inbound API Integration Usage dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/web-services/inbound-api-integration-usage-dashboard.md)**
+-   **Monitor requestors' API usage rates through the Inbound API Integration Usage dashboard**
 
 Inbound integrations track web service requests for OAuth registered applications and user accounts making those requests.
 
@@ -7724,11 +7724,11 @@ ServiceNow IDE
 
 </td><td>
 
--   **[Clone a repository that contains multiple applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/clone-git-repository-servicenow-ide.md)**
+-   **Clone a repository that contains multiple applications**
 
 Clone a Git repository that contains multiple applications that support development in source code. The repository must contain at least one `package.json` file and one `now.config.json` file.
 
--   **[Default to using the latest version of the ServiceNow SDK in new or converted applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-ide-properties.md)**
+-   **Default to using the latest version of the ServiceNow SDK in new or converted applications**
 
 Configure whether to use the bundled version or the latest version of the ServiceNow SDK when creating or converting applications in the ServiceNow IDE with the **sn\_glider.default\_to\_bundled\_sdk** system property. By default, the latest version of the ServiceNow SDK is used.
 
@@ -7739,7 +7739,7 @@ ServiceNow Lux Lab for VS Code
 
 </td><td>
 
--   **[Create a page variant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-page-variant-servicenow-ai-experience-lab-for-vs-code.md)**
+-   ****
 
 Support multiple page variations on the same route by creating collection pages directly from the command palette or the file explorer. Show different content to different users based on role without maintaining a separate page and URL for each audience.
 
@@ -8056,17 +8056,17 @@ ServiceNow Otto for App Engine
 
 </td><td>
 
--   **[Custom app record summarization skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/custom-app-record-summarization-na-for-app-engine.md)**
+-   ****
 
 Generate summaries for records in custom applications and tables with the custom app record summarization skill.
 
--   **[Configure the custom app record summarization skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/configure-custom-app-record-summarization-na-for-app-engine.md)**
+-   ****
 
 Configure the custom app record summarization skill so that it generates summaries for the tables and records that you specify. You can add context about the table or tables and describe the purpose of the table, so that Now Assist can use that information when generating summaries.
 
--   **[Summarize a record in-product using ServiceNow Otto for App Engine](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/summarize-record-in-product-na-for-app-engine.md)**
+-   ****
 
-Select the **Summarize** button on a record in-product to generate a summary. You can also summarize a record through chat in the Now Assist panel. See [Summarize a record through chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/summarize-record-through-chat-na-for-app-engine.md) for more information.
+Select the **Summarize** button on a record in-product to generate a summary. You can also summarize a record through chat in the Now Assist panel. See  for more information.
 
 
 -   **[New third-party AI model provider options available for Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/manage-large-language-models.md)**
@@ -8123,32 +8123,32 @@ ServiceNow Otto for Creator
 
 Upload brand guidelines as a PDF to the Theme Builder theme creation workflow to generate themes aligned with your brand.
 
--   **[Test Agent for Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-testing.md)**
+-   **Test Agent for Build Agent**
 
 The Test Agent can now execute Automated Test Framework \(ATF\) tests right from the Build Agent chat panel for test artifacts created in the same session. When tests fail, the tests and test results generated by Test Agent after execution are saved in the standard ATF record tables and can be scheduled for continued regression testing for the app. If tests were edited by the test agent after troubleshooting, those edits are automatically saved to the test records.
 
--   **[Semantic search for instance artifact discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-tools.md)**
+-   **Semantic search for instance artifact discovery**
 
 Use semantic search in Build Agent to locate relevant instance artifacts, including tables, scripts, and business rules during build and edit tasks. Find files, applications, and knowledge on your instance based on meaning instead of requiring exact keywords.
 
--   **[UI validation tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **UI validation tool**
 
 Validate user interface output automatically during Build Agent app creation using the integrated UI validation, which runs Playwright-based UI checks on Cloud Runner and surfaces failures with diagnostic context directly in the Build Agent panel.
 
--   **[Create agentic workflows, agents, and skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-custom-ai-agent.md)**
+-   ****
 
 Turn business requirements into fully configured agents, skills, and agentic workflows for your custom applications. Build Agent inspects your app's existing tables, roles, business rules, and metadata to create tailored in-app agents, complete with the tools needed to support your specific use case.
 
 
--   **[Build Agent in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-in-servicenow-studio.md)**
+-   ****
 
 Access Build Agent in ServiceNow Studio to build apps conversationally in a consolidated development environment.
 
--   **[Improved LLM support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **Improved LLM support**
 
 Support for Opus 4.6 and Sonnet 4.5 is now available in Build Agent to provide better contextual conversations.
 
--   **[New metadata support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-supported-metadata.md)**
+-   **New metadata support**
 
 Work with more metadata types, as Build Agent now supports working with the following:
 
@@ -8177,19 +8177,19 @@ Use Now Assist to create new UI policies, update existing ones, and deactivate t
 When creating or editing a catalog item, you can use plain language to assign values for catalog, category, or topic. If the value you provide matches an existing entry, Now Assist automatically applies it to the item, helping to streamline the process and reduce manual data entry.
 
 
--   **[Configure AI model providers for ServiceNow Otto for Code skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/scripts/configure-model-providers-for-now-assist-skills.md)**
+-   ****
 
 Choose a model provider for ServiceNow Otto for Code skills in the script editor. You can choose from the models that are enabled in the Control Tower.
 
--   **[Planning tool available with the Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **Planning tool available with the Build Agent**
 
 Build a detailed, step-by-step plan for your application development with the Build Agent planning tool. You can refine the plan iteratively by prompting for changes and providing feedback until you reach a final version.
 
--   **[Build Agent supports Azure OpenAI and Google Gemini](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/install-build-agent.md)**
+-   **Build Agent supports Azure OpenAI and Google Gemini**
 
 Use Build Agent with Azure OpenAI and Google Gemini in addition to Anthropic Claude.
 
--   **[Use images as prompts in Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **Use images as prompts in Build Agent**
 
 Attach images, such as architectural diagrams or UI wireframes, to provide context for prompts in the Build Agent.
 
@@ -8201,25 +8201,25 @@ Create catalog items and record producers efficiently using the conversational i
 
 Preview catalog items during the creation process. Quick previews enable you to verify that catalog items appear and function as intended before publication.
 
--   **[Getting help with the Now Assist panel in UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/uib-now-assist-panel.md)**
+-   ****
 
 Create pages using natural language text prompts with Now Assist in UI Builder. Quickly add layouts, components, and content to your pages without manually configuring each element. You can also quickly analyze page structure and data flow by asking questions using natural language.
 
--   **[Key features of UI Builder agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/key-features-of-ui-builder-agent.md)**
+-   ****
 
 Ask your questions about using UI Builder to the UI Builder agent. The UI Builder agent provides an overview of page configuration, such as the structure and interconnections of page elements. You can also use the UI Builder agent to apply different layouts, configure components, and update styling.
 
--   **[ATF troubleshooting agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/atf-troubleshooting-agent-landing-page.md)**
+-   ****
 
 Accelerate troubleshooting and resolve test failures quickly by using ATF troubleshooting agent on covered metadata.
 
 
--   **[MCP connections and Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/accelerate-design-to-development-with-figma-mcp-server.md)**
+-   ****
 
 You can now connect the Build Agent to the Figma MCP server. The Figma MCP server enables the Build Agent to access the structured data within Figma files. This connection accelerates the transition from application design to development, helping to make the developer workflow more efficient.
 
 
--   **[New Build Agent \(Trial\) available](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **New Build Agent \(Trial\) available**
 
 A trial version of the Build Agent is now available with Build Agent \(Trial\). With Build Agent \(Trial\), you can explore limited interactions with the Build Agent for free.
 
@@ -8228,7 +8228,7 @@ A trial version of the Build Agent is now available with Build Agent \(Trial\). 
 
 Google Gemini 2.0 Flash, Google Gemini 2.5 Pro, and AWS Claude 3.7 Sonnet are available for Now Assist skills and AI agents in addition to Now LLM Service and Azure OpenAI GPT-4.1 and GPT-4.1 mini.
 
--   **[Build Agent, an autonomous AI agent for ServiceNow application development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **Build Agent, an autonomous AI agent for ServiceNow application development**
 
 The Build Agent, located in a chat panel within the ServiceNow IDE, functions as an autonomous AI agent capable of independently generating a complete ServiceNow application. It can handle various code-related tasks, such as rewriting tables, explaining code, validating and improving existing applications, fixing application errors, and more.
 
@@ -8469,44 +8469,44 @@ ServiceNow Otto for HR Service Delivery \(HRSD\)
 
 </td><td>
 
--   **[ER Interview Summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/now-assist-hrsd-er-interview.md)**
+-   **ER Interview Summarization**
 
 Use the ER interview summarization skill to obtain summary of the ER case interview, which includes details such as quick recap, key assertions and responses.
 
--   **[Self-scheduling option in Schedule interviews agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/use-ai-agents-to-schedule-interviews.md)**
+-   **Self-scheduling option in Schedule interviews agentic workflow**
 
 Recruiters and recruitment coordinators can now use self-scheduling to streamline interview scheduling by presenting applicants with available time slots to choose from. This option reduces the time to schedule in the absence of overlapping applicant-declared availability and minimizes the probability of manual handover to recruiter. The workflow recommends self-scheduling when beneficial, offers panelist-compatible slots sorted by confidence level, and automatically schedules interviews once applicants select their preferred time.
 
--   **[Offboarding knowledge transfer plan generation agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/offboarding-knowledge-x-agentic-wf.md)**
+-   **Offboarding knowledge transfer plan generation agentic workflow**
 
 The offboarding knowledge transfer plan generation agentic workflow captures and organizes critical knowledge when employees leave. AI agents interact with managers to collect requirements, discover documents from the specified time period, categorize content into meaningful work areas, and facilitate employee review before sharing with successors.
 
--   **[Generate onboarding ramp-up plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/onboarding-ramp-up-plan-agentic-wf.md)**
+-   **Generate onboarding ramp-up plan**
 
 The generate onboarding ramp-up plan workflow has been enhanced to create more relevant and personalized ramp-up plans for new hires. The workflow now recommends additional Journey services \(catalogs and order guides\) based on previously completed journeys and services requested by peers in similar roles. Managers can review these recommendations in Now Assist in Virtual Agent and add new services through a conversational experience.
 
 
--   **[Predict service and transfer HR cases agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/predict-transfer-hrcase.md)**
+-   ****
 
 Analyze an HR case and automatically route it to the most appropriate HR service with the predict service and transfer HR cases agentic workflow.
 
--   **[Resolve noncritical HR cases agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/employee-issue-resolver-na.md)**
+-   ****
 
 Use the resolve noncritical HR cases agentic workflow to assess the criticality of HR cases, and automatically respond to noncritical inquiries without human intervention. Human agent intervention is required when the request is identified as critical.
 
--   **[Resolve critical HR case agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/employee-issue-resolve-critical.md)**
+-   ****
 
 Resolve critical HR requests efficiently with the resolve critical HR case agentic workflow. This workflow generates a tailored fulfillment plan for an HR case using fulfillment instructions, KB articles, or resolution notes of similar past cases. It helps accelerate the resolution process by providing planning support to HR agents.
 
--   **[Summarize an ER case using ServiceNow Otto for HRSD](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/now-assist-hrsd-summarize-er-case.md)**
+-   ****
 
 Use the ER case summarization skill to obtain a comprehensive overview of the ER case, which includes key details, such as allegations, evidences, and interviews.
 
--   **[Help resolve tuition reimbursement requests agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/resolve-tuition-reimbursement-requests.md)**
+-   ****
 
 Use the policy based HR evaluator skill to automatically compare employee tuition reimbursement submissions against company policies and return a decision of approval, denial, or request for additional information.
 
--   **[HR AI voice agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/now-assist-hrsd-voice-ai-agents.md)**
+-   ****
 
 Help employees handle self-service HR issues, such as creating cases, checking case status, and requesting time off, using real-time voice interactions with HR AI voice agents. With advanced speech-to-text and text-to-speech capabilities, configurable caller authentication, and seamless integration with Contact Center as a Service \(CCaaS\) providers, such as Twilio and Genesys, the agents can deliver an efficient and personalized experience for employees.
 
@@ -8515,24 +8515,24 @@ Help employees handle self-service HR issues, such as creating cases, checking c
 
 Enable security settings to run AI agents and agentic workflows by using ACLs and user identities. You can configure and manage the ACLs in AI Agent Studio.
 
--   **[HCM AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/conversational-agents.md)**
+-   ****
 
 Use AI agents to enable employees to place requests to the HCM system, such as apply for time off or update details.
 
--   **[Resolve HR cases agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/employee-issue-resolver-na.md)**
+-   **Resolve HR cases agentic workflow**
 
 Generate a fulfillment plan in a series of steps for an HR case by selecting the **Generate Plan** button on the HR case. HR agents can add prompts to further refine the AI-generated fulfillment plan before the plan is published to the work notes of the case.
 
--   **[HR case sentiment analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/analyze-sentiments-now-assist.md)**
+-   **HR case sentiment analysis**
 
 Prioritize cases by the sentiment score and monitor sentiment trends over time. HR agents can review a brief summary to understand the reasoning for the sentiment score for each HR case.
 
--   **[Schedule interviews agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/use-ai-agents-to-schedule-interviews.md)**
+-   ****
 
 Use AI agents to automate the interview scheduling process from the Now Assist panel and use the inputs from recruiters or recruitment coordinators to send out interview invites.
 
 
--   **[Some Now Assist skills are now turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some Now Assist skills are now turned on by default**
 
 The new default behavior works as follows:
 
@@ -8890,7 +8890,7 @@ ServiceNow Otto for Legal Service Delivery \(LSD\)
 
 </td><td>
 
--   **[Submit COI request using ServiceNow Otto conversational intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/now-assist-lsd-convi.md)**
+-   ****
 
 Submit a Conflict of Interest \(COI\) request through a natural language conversation. The conversational intake for Legal Conflict of Interest is available in the base system.
 
@@ -8899,7 +8899,7 @@ Submit a Conflict of Interest \(COI\) request through a natural language convers
 
 Long term stable \(LTS\) models are part of Now LLM Service and provide longer model stability windows for regulated industries. These models can integrate with tools to provide governance, monitoring, and compliance controls.
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -9408,7 +9408,7 @@ If you have the third‑party assessment reviewer role \[sn\_vdr\_risk\_asmt.ven
 
 If you have the third-party assessor role \[sn\_vdr\_risk\_asmt.vendor\_assessor\] role and have installed the ServiceNow Otto for Third-party Risk Management \(TPRM\) for TPRM application, you can use generative AI to automatically summarize complex issue records. The TPRM Issue Summarization skill works across all issue states including New, Analyze, Review, Finalize, and Closed and can help reduce manual review time, improve consistency in issue descriptions and remediation guidance, and accelerate triage and reporting for customers managing high volumes of third-party risk data.
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -9440,16 +9440,16 @@ ServiceNow Otto for Workplace Service Delivery \(WSD\)
 
 </td><td>
 
--   **[Summarize a workplace case using ServiceNow Otto for WSD](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/summarize-workplace-case.md)**
+-   ****
 
 Use the case summarization skill to summarize the case context and take appropriate action.
 
 
--   **[Optimize cleaning activities agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/optimize-cleaning-activities-agent.md)**
+-   ****
 
 Use the optimize cleaning activities agentic workflow to manage cleaning and maintenance schedules of a maintenance case based on the space utilization rate of the location where a maintenance case is created.
 
--   **[Automate map updates agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/automate-map-updates-agent-ai.md)**
+-   ****
 
 Use the automate map updates agentic workflow to configure the map during bulk updates to Indoor Mapping.
 
@@ -9462,90 +9462,90 @@ ServiceNow SDK
 
 </td><td>
 
--   **[Flow API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-fluent-api-reference.md)**
+-   **Flow API - ServiceNow Fluent**
 
 Use the Flow API to create flows and subflows \[sys\_hub\_flow\] that automate business processes with reusable multiple-step components.
 
--   **[Service Catalog API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-fluent-api-reference.md)**
+-   **Service Catalog API - ServiceNow Fluent**
 
 Use the Service Catalog API to define catalog items \[sc\_cat\_item\] and related aspects of service catalogs.
 
--   **[Email Notification API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-fluent-api-reference.md)**
+-   **Email Notification API - ServiceNow Fluent**
 
 Use the Email Notification API to define notifications \[sysevent\_email\_action\] that send automated emails.
 
--   **[Service Level Agreement API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-fluent-api-reference.md)**
+-   **Service Level Agreement API - ServiceNow Fluent**
 
 Use the Service Level Agreement API to define service level agreements \(SLAs\) \[contract\_sla\] that set the amount of time for a task to reach a specified condition.
 
--   **[Dashboard API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-fluent-api-reference.md)**
+-   **Dashboard API - ServiceNow Fluent**
 
 Use the Dashboard API to define dashboards \[par\_dashboard\] for organizing and sharing data visually.
 
--   **[Workspace API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-fluent-api-reference.md)**
+-   **Workspace API - ServiceNow Fluent**
 
 Use the Workspace API to define configurable workspace experiences for organizing and sharing data visually.
 
--   **[Allow access to ServiceNow APIs for third-party modules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/building-applications-source-code.md#application-structure)**
+-   **Allow access to ServiceNow APIs for third-party modules**
 
 Configure which third-party library modules to identify as trusted and have access to ServiceNow APIs with the `trustedModules` parameter in an application's `now.config.json` file.
 
 
--   **[Import Sets API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/fluent-import-sets-api.md)**
+-   ****
 
 Use the Import Sets API to define transform maps \[sys\_transform\_map\] that specify how to transform and map data from the import set staging table to target tables.
 
--   **[UI Policy API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/fluent-ui-policy-api.md)**
+-   ****
 
 Use the UI Policy API to define user interface policies \[sys\_ui\_policy\] that dynamically change the behavior of information on a form and control custom process flows for tasks.
 
--   **[Attach user images to records from source code](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/fluent-constructs.md)**
+-   **Attach user images to records from source code**
 
 Attach user images to records associated with metadata defined in source code with the `Now.attach` construct.
 
--   **[Use utility functions for additional type validation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-fluent-api-reference.md)**
+-   **Use utility functions for additional type validation**
 
 Use utility types that help validate values for properties that support the Duration \(Duration\(\)\), Time \(Time\(\)\), Field List \(FieldList\(\)\), and Template Value \(TemplateValue\(\)\) field types in ServiceNow Fluent APIs. Utility types provide validation at build time for tables both within and outside of an application.
 
--   **[Generated ServiceNow Fluent code organized in taxonomy-based directories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/building-applications-source-code.md#application-structure)**
+-   **Generated ServiceNow Fluent code organized in taxonomy-based directories**
 
 Configure a custom directory structure for metadata transformed into ServiceNow Fluent code with the `taxonomy` parameter in an application's `now.config.json` file. By default, generated ServiceNow Fluent files are organized in a taxonomy-based directory structure within the `fluent/generated` directory.
 
 
--   **[Specify which files to build as JavaScript modules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/building-applications-source-code.md#application-structure)**
+-   **Specify which files to build as JavaScript modules**
 
 Configure which files to include or exclude when building JavaScript modules with the `serverModulesIncludePatterns` and `serverModulesExcludePatterns` parameters in an application's `now.config.json` file.
 
 
--   **[Develop a user interface with React](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ui-development-react.md)**
+-   **Develop a user interface with React**
 
 Develop a user interface with the React library and the UI Page API to build a full-stack application in source code.
 
--   **[Script Action API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/fluent-script-action-api.md)**
+-   ****
 
 Use the Script Action API to define script actions \[sysevent\_script\_action\] that run when an event occurs.
 
--   **[Script Include API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/fluent-script-include-api.md)**
+-   ****
 
 Use the Script Include API to define script includes \[sys\_script\_include\] that store JavaScript functions and classes for use by server-side scripts.
 
--   **[Service Portal API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/fluent-service-portal-api.md)**
+-   ****
 
 Use the Service Portal API to create custom widgets \[sp\_widget\] for portal pages.
 
--   **[UI Action API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/fluent-ui-action-api.md)**
+-   ****
 
 Use the UI Action API to configure custom user interface actions \[sys\_ui\_action\], such as buttons, links, and context menu items on forms and lists.
 
--   **[UI Page API - ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/fluent-ui-page-api.md)**
+-   ****
 
 Use the UI Page API to configure custom user interface pages \[sys\_ui\_page\] that display forms, dialogs, lists, and other UI components.
 
--   **[Download application metadata from an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-sdk-cli-commands.md)**
+-   **Download application metadata from an instance**
 
 Download application metadata \(XML\) from a ServiceNow instance to compare it with the metadata in your local application using the `now-sdk download` command.
 
--   **[Clean or package an application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-sdk-cli-commands.md)**
+-   **Clean or package an application**
 
 Remove the build artifacts that were output with the previous build using the `now-sdk clean` command. You can also package the build artifacts that were output with the previous build into an installable ZIP file using the `now-sdk pack` command.
 
@@ -9556,52 +9556,52 @@ ServiceNow Studio
 
 </td><td>
 
--   **[Create an application in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-an-application-in-servicenow-studio.md)**
+-   ****
 
 As of version 28.2.1, you can use Now Assist or Creator Studio to begin creating your applications. You can also view the App Gallery for more inspiration.
 
--   **[Elevate your role in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/elevate-your-role-in-servicenow-studio.md)**
+-   ****
 
 As of version 28.2.1, you can elevate your role to security\_admin without having to leave ServiceNow Studio. Users with the security\_admin role can make changes to other roles and to access control lists \(ACLs\).
 
--   **[ServiceNow Studio personas and roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/sn-studio-personas-roles.md)**
+-   ****
 
 As of version 28.2.1, several new granular admin roles enable developers to complete administrative configuration tasks without requiring the full admin role in ServiceNow Studio.
 
--   **[Opening files in your preferred editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/opening-files-in-your-preferred-editor.md)**
+-   ****
 
 As of version 28.2.1, for file types that open in a builder, decide whether you want to edit the file in the builder or in the classic UI16 view.
 
--   **[Bookmark lists in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/bookmark-lists-in-sns.md)**
+-   ****
 
 As of version 28.2.1, access your favorite lists by bookmarking them.
 
--   **[AppSee support in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-servicenow-studio.md)**
+-   **AppSee support in ServiceNow Studio**
 
 As of version 28.2.1, AppSee is supported in ServiceNow Studio.
 
--   **[Create an app file in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/sn-studio-create-app-file.md)**
+-   ****
 
 As of version 28.2.1, you can create files directly from an app open in the Navigator panel.
 
 
--   **[Add AI files to your apps in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-studio-file-navigator-taxonomy.md)**
+-   **Add AI files to your apps in ServiceNow Studio**
 
 You can add agentic workflows, AI Agents, and skills to your apps in ServiceNow Studio.
 
--   **[Link an app to source control in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/link-app-to-source-control.md)**
+-   ****
 
 Use source control operations on the App details page to link an application to a Git repository.
 
--   **[App details page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/app-details-page.md)**
+-   ****
 
 View and manage app files and metadata on the enhanced App details page. You can also link your app to source control from the App details page and create new files for your application.
 
--   **[Focus the Navigator panel on an app or app file](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/qs-focus-navigator-panel-on-app-app-file.md)**
+-   ****
 
 Improve efficiency as you work in ServiceNow Studio by focusing the Navigator panel on any file or application open in an integrated tab.
 
--   **[Personalize your UI with dark theme](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-studio-user-interface.md)**
+-   **Personalize your UI with dark theme**
 
 Dark theme is now supported in ServiceNow Studio. Access user preferences to switch between dark and light mode on your instance.
 
@@ -9672,6 +9672,11 @@ Migrate question dependencies with an improved migration utility, which now supp
 Software Asset Management
 
 </td><td>
+
+-   **[Identify SaaS software installs without subscriptions using a new predefined report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-asset-management/installs-without-matching-subs-report.md)**
+
+Address SaaS governance gaps using the new predefined report in the Software Asset Management application to identify SaaS software installs not linked to a user subscription and users with installs but no active subscription. Filter and export the report data to support SaaS governance and inventory cleanup. Refresh report data on demand or on a schedule to keep the results current.
+
 
 -   **[Manage all reclamation candidates from a consolidated Reclamation tab on the License usage view in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-asset-management/sam-workspace-workbench.md)**
 
@@ -10003,7 +10008,7 @@ This feature enables automated data collection, KPI template modifications, and 
 
 This feature enhances supplier governance in SLO by enabling the mapping of multiple internal stakeholders such as legal, business, technical, and risk teams to suppliers, improving visibility and management of supplier relationships.
 
--   **[Universal Request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/source-to-pay-operations/universal-request.md)**
+-   **[Universal Request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/source-to-pay-operations/universal-request-slo.md)**
 
 Supplier contacts can create generic cases by selecting **Request Help** in the Supplier Collaboration Portal, if they can't find the relevant search results or are unsure of which department to contact for help. These cases are triaged and routed internally to appropriate case types. Universal requests remove ambiguity and improve efficiency for both suppliers and internal operations.
 
@@ -10070,35 +10075,35 @@ Talent profile
 
 </td><td>
 
--   **[Create Talent pools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/create-talent-pool.md)**
+-   ****
 
 Create talent pools to organize similar talent profiles in one place for particular hiring requirements. You can share and collaborate using talent pools and also send out communications to all talent profiles in the pool at once.
 
--   **[Copy talent to pool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/copy-talent-other-pool.md)**
+-   ****
 
 Use existing talent pools to associate suitable talent profiles from the pools to your talent pool.
 
--   **[Remove talent profiles from a pool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/remove-talent-from-pool.md)**
+-   ****
 
 As an owner of the pool or one of the collaborators, remove the talent profiles that are no longer required.
 
--   **[Delete a Talent pool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/delete-talent-pool.md)**
+-   ****
 
 Delete a talent pool when it has served its purpose or is no longer relevant.
 
--   **[Create talent profiles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/create-talent-ta.md)**
+-   ****
 
 Create talent profiles to add it to the talent profile repository of your organization and use it for an optimized hiring process.
 
--   **[Filter talent profiles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/filter-tp.md)**
+-   ****
 
 Use filter options to find relevant talent profiles more efficiently in the **Talent pool** tab.
 
--   **[Add talent profiles to a Talent pool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/add-talent-to-pool.md)**
+-   ****
 
 Add similar talent profiles to a talent pool to streamline communication to all the profiles during a particular hiring drive.
 
--   **[Copy talent profiles as job prospects](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/copy-talent-to-leads.md)**
+-   ****
 
 Copy talent profiles from a talent pool to a particular job requisition as prospects.
 
@@ -10339,25 +10344,25 @@ UI Builder
 
 </td><td>
 
--   **[Build pages and gain page insights using the Now Assist panel in UI Builder.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/using-ui-builder-agent.md)**
+-   **Build pages and gain page insights using the Now Assist panel in UI Builder.**
 
 As of UI Builder Version 28.2, use Now Assist to add components, bind data, adjust layouts, and get page insights such as number of components, data resource information, and access permissions.
 
--   **[Add test values in Component Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/component-builder.md)**
+-   **Add test values in Component Builder**
 
 As of UI Builder Version 28.2, define simulated page parameters to preview and validate how customer components behave during development.
 
 
--   **[Utilize AI on pages you are building](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/add-skill.md)**
+-   **Utilize AI on pages you are building**
 
 Easily add generative AI capabilities to any page, component, or controller
 
--   **[Get conversational help with the Now Assist panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/uib-now-assist-panel.md)**
+-   **Get conversational help with the Now Assist panel**
 
 Ask questions directly in the Now Assist panel to receive immediate AI-driven guidance without leaving UI Builder.
 
 
--   **[Build and customize components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/component-builder.md)**
+-   **Build and customize components**
 
 Build custom components and configure them to be used across pages and experiences.
 
@@ -10671,12 +10676,12 @@ When you reapply Lookup rules, Discovered items \(DIs\) that have been inactive 
     -   The scheduled job to create reconcile unmatched discovered items feature is deprecated. You can "Reapply Look up Rules" for selected or filtered items in the discovered items table view.
 -   **[Tenable.cs integrations with the Vulnerability Response and Container Vulnerability Response application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/tenable-cs-integrations-list.md)**
 
-The Vulnerability Response Integration with Tenable application now supports data ingestion from Tenable.cs, enabling you to bring in cloud and container vulnerabilities directly into ServiceNow. This integration enhances your ability to prioritize and remediate vulnerabilities identified in Tenable cloud resources and container images. Key capabilities are:
+The Vulnerability Response Integration with Tenable application now supports data ingestion from Tenable Cloud Security, enabling you to bring in cloud and container vulnerabilities directly into ServiceNow. This integration enhances your ability to prioritize and remediate vulnerabilities identified in Tenable cloud resources and container images. Key capabilities are:
 
-    -   Importing vulnerabilities discovered by Tenable.cs in cloud hosts and container images into ServiceNow automatically.
+    -   Importing vulnerabilities discovered by Tenable Cloud Security in cloud hosts and container images into ServiceNow automatically.
     -   Enabling remediation workflows to triage, assign, and resolve the most critical vulnerabilities across cloud-native and containerized environments.
     -   Using the Setup Assistant to easily configure credentials and integration parameters—get started with minimal manual setup.
-    -   Scheduling jobs to run periodically to import findings from Tenable.cs, create vulnerable items \(for cloud hosts\), create container vulnerable items and associate them with the relevant cloud resources and container image records.
+    -   Scheduling jobs to run periodically to import findings from Tenable Cloud Security, create vulnerable items \(for cloud hosts\), create container vulnerable items and associate them with the relevant cloud resources and container image records.
 -   **[Assess vulnerability exposure by publisher](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/vr-ws-exposure-publisher.md)**
 
 Starting with v5.0 of Vulnerability Exposure Assessment, a publisher-based assessment is introduced that enables you to assess the vulnerability impact by vendor. For example, Microsoft, and Red Hat. By focusing on recently disclosed vulnerabilities from critical vendors, you can prioritize remediation and proactively address threats, improving your overall security posture.
@@ -10685,7 +10690,7 @@ Starting with v5.0 of Vulnerability Exposure Assessment, a publisher-based asses
 
 Starting with v25.0.3 of Vulnerability Response, the system property **sn\_sec\_cmn.risk\_score\_changes\_add\_worknotes** is inactive by default. If you enable it, only then you can see all the changes related to the risk score of a vulnerable item in the Work notes section. Additionally, the work notes are updated only if there’s a change in the risk score.
 
--   **[Quick Start Tests for Vulnerability Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/available-quick-start-tests.md)**
+-   **Quick Start Tests for Vulnerability Response**
 
 After upgrades and deployments of new applications or integrations, run quick start tests to verify that Vulnerability Response works as expected. If you customized Vulnerability Response, copy the quick start tests and configure them for your customizations.
 
@@ -10696,7 +10701,7 @@ After upgrades and deployments of new applications or integrations, run quick st
     -   Exception rules don’t create remediation tasks. VITs are deferred directly and aren’t associated with a remediation task.
 -   **[Tenable's endpoint scanning integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/tenable-io-integrations-list.md)**
 
-Support for Tenable's endpoint scanning integration to retrieve scan metadata. The integration fetches scan details using the last\_schedule\_id from existing asset data in Tenable.io.
+Support for Tenable's endpoint scanning integration to retrieve scan metadata. The integration fetches scan details using the last\_schedule\_id from existing asset data in Tenable Vulnerability Management.
 
 -   **Reopened Count field on vulnerable items**
 
@@ -10769,7 +10774,7 @@ Discover ERP database table information and identify relevant ERP Data Product m
 
 More easily identify SAP objects like tables, BAPI endpoints, and OData endpoints that can then be used to query the data you need with the ERP Data Query skill. Query SAP standard database tables for data and transactional records using the ERP Data Discovery skill.
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -10779,7 +10784,7 @@ The new default behavior works as follows:
 
 Apply roles and user group names to control access to create, read, and update model operations.
 
--   **[More easily create model operation entity inputs and outputs using scriptable API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/sn_erp_integrationBothAPI.md)**
+-   **More easily create model operation entity inputs and outputs using scriptable API**
 
 Query complex request/response structures faster and easier using scriptable Glide APIs for models instead of Flow Designer.
 
@@ -10817,5 +10822,5 @@ View debug logs from within Zero Copy Connector for ERP to obtain information ab
 
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Zurich features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/release-notes-summaries.md)
 

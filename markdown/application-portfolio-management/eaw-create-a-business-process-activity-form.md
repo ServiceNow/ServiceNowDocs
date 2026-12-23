@@ -23,8 +23,6 @@ Fields for creating and configuring business process activities that represent d
 |Owned by|User who owns the business process activity.|
 |Managed by group|Group that manages the business process activity.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 3
 keywords: [Virtual Agent, Secure, Input, Custom, Control]
 breadcrumb: [Customizing Virtual Agent with custom controls, Exploring other Virtual Agent features, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Secure custom input properties sheet

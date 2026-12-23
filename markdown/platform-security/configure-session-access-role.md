@@ -75,8 +75,8 @@ Action
 
 </td><td>
 
-**Remove Roles** or **Limit to Roles**.-   **Remove Roles**: When the configured user logs in, the list of roles provided in the Role or Group List are removed for the session.
--   **Limit To Roles**: When the configured user logs in, only the selected roles are provided to the user and all other roles are removed for the session.
+**Remove Roles** or **Limit to Roles**.-   **Remove Roles**: When the configured user logs in, the roles in the Role or Group List and their child roles are removed for the session. You don't need to add child roles to the list separately.
+-   **Limit To Roles**: When the configured user logs in, only the selected roles and the roles they contain are provided to the user, and all other roles are removed for the session. If you select a parent role, you don't need to add its child roles separately.
 
 
 </td></tr><tr><td>

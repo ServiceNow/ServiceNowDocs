@@ -16,7 +16,7 @@ breadcrumb: [Monitoring and evaluating AI systems, Monitor AI assets, Super Inte
 Reference topics provide additional information about the evaluation metrics in Super Intelligence Control Tower.
 
 -   **[Evaluation metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/mon-ai-evaluation-metrics-reference.md)**  
-All evaluation metrics available in Super Intelligence Control Tower, with their categories, evaluation levels, scoring formats, and descriptions.
+All evaluation metrics available in Super Intelligence Control Tower, with their categories, evaluation levels, scoring formats, what they evaluate, and descriptions.
 
 **Parent Topic:**[Monitoring and evaluating AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/mon-ai-landing.md)
 

@@ -355,7 +355,7 @@ Hardware Model Library
 
 </td><td>
 
-Product details such as product and model number.
+Hardware models supplied by the Hardware Asset Management Content Service, with details such as product and model number. The table is populated by automatic content delivery or by importing content ZIP files, and the HAM - Apply latest content changes job processes the content. Don't edit the records in this table.**Note:** Custom Hardware Model Library \[sn\_hamp\_custom\_hw\_prod\_model\]: This table extends the Hardware Model Library table. Records that you create in it also appear in the Hardware Model Library table.
 
 </td></tr><tr><td>
 

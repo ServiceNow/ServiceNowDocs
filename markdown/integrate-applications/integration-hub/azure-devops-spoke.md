@@ -8,7 +8,7 @@ product: Integration Hub
 classification: integration-hub
 topic_type: concept
 last_updated: "2025-09-03"
-reading_time_minutes: 9
+reading_time_minutes: 7
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
 
@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Azure DevOps Boards spoke v3.1.3 is the latest version.
+Azure DevOps Boards spoke v3.1.4 is the latest version.
 
 ## Supported versions
 
@@ -79,29 +79,10 @@ The Azure DevOps Boards spoke provides actions manage work items when events occ
 |Look up Work Item Types|Gets the list of all work item types in a required Azure DevOps project.|
 |Look up Work Item Type Fields by Process|Gets the list of all fields of a Work Item Type by a process from Azure DevOps.|
 |Post Iteration to Team|Adds an Azure DevOps iteration to an Azure DevOps team.|
-|Reporting Work Items Revisions|Adds reporting work-item revisions for batch processing.|
 |Update Iteration|Updates an Azure DevOps iteration.|
-|Look up Projects Stream|Retrieves the list of all Azure DevOps projects.|
-|Get Work Item Types By Process|Retrieves the list of all Work Item types in a required Azure DevOps process.|
-|Get Work Item Types|Retrieves the list of all Work Item types in a required Azure DevOps project.|
 |Look up Area by Path|Retrieves the area of a project by its path.|
-|Look up Area Path of a Team|Gets all the area paths of a Team.|
-|Look up Area Paths|Get all the area paths in a Project.|
-|Look up Creatable Fields|Gets the list of all the fields in a required Azure DevOps project.|
-|Look up Editable Fields|Gets the list of all fields in a required Work Item for editing.|
-|Look up Iteration by Path|Gets Iteration by Path.|
-|Look up Iteration Paths|Gets all the Iteration Paths in a Project.|
-|Look up Iteration Paths of a Team|Gets all Iteration Paths of a Team.|
-|Look up Processes|Gets the list of all Azure DevOps Processes.|
 |Look up Work Items|Retrieves the list of work items.|
-|Look up Team Settings|Gets the Backlog and Default Iteration settings of a team.|
-|Look up Teams|Gets all Teams in a Project.|
-|Look up Work Item Data by ID|Gets all Data of a Work Item.|
-|Look up Work Item Relations by ID|Gets all relations of a Work Item.|
-|Look up Work Item Type Fields by Process|Gets the list of all Fields of a Work Item Type by a Process from Azure DevOps.|
-|Look up Work Item Types|Gets the list of all Work Item types in a required Azure DevOps project.|
 |Look up Work Item Types by Process|Get the list of all Work Item Types by a Process from Azure DevOps.|
-|Look up Queries by Wiql|Gets the results of the query given its Wiql.|
 |Work Item Management|Create Link between Work Items|Creates parent-child relationships between the Work Items.|
 |Create Work Item|Creates a new Work Item on your instance of the Azure DevOps cloud. The Work Item can be of a specific Work Item type or custom Work Item type, depending on how your organization has customized Azure DevOps.|
 |Create Service Hook|Creates a new subscription to an Azure DevOps Service Hook.|

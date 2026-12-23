@@ -37,5 +37,7 @@ It is important to note the following points when you assign a delegate.
 -   The delegate can create risk response tasks and request approval.
 -   All activity performed by the delegate is captured in the activity stream.
 
+To assign an assessor to a risk assessment project, see [Create a risk assessment project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/governance-risk-compliance/grc-risk-management-workspace/create-risk-assessment-project.md). To change the assessor on an assessment, see [Reassign assessor for a risk assessment project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/governance-risk-compliance/grc-risk-management-workspace/reassign-assessor-for-risk-assessment-project.md).
+
 **Parent Topic:**[Advanced Risk Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/governance-risk-compliance/grc-risk-management-workspace/advanced-risk-assessment.md)
 

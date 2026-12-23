@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Security Response Center spoke v1.3.0 is the latest version.
+Microsoft Security Response Center spoke v1.3.1 is the latest version.
 
 ## Supported versions
 

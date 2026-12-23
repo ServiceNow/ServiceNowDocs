@@ -40,5 +40,5 @@ You can view the application indicator score details of the business application
 **Related topics**  
 
 
-[Create or edit an application indicator - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md)
+[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-application-indicators.md)
 

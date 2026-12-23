@@ -1,6 +1,6 @@
 ---
 title: Service Mapping
-description: The ServiceNow Service Mapping application discovers all application services in your organization and builds a comprehensive map of all devices, applications, and configuration profiles used in these application services.
+description: The ServiceNow Service Mapping application discovers all service instances in your organization and builds a comprehensive map of all devices, applications, and configuration profiles used in these service instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/c\_ServiceMappingOverview.html
 release: zurich
@@ -14,7 +14,7 @@ breadcrumb: [ITOM Visibility, IT Operations Management]
 
 # Service Mapping
 
-The ServiceNow® Service Mapping application discovers all application services in your organization and builds a comprehensive map of all devices, applications, and configuration profiles used in these application services.
+The ServiceNow® Service Mapping application discovers all service instances in your organization and builds a comprehensive map of all devices, applications, and configuration profiles used in these service instances.
 
 \[Omitted image "sm-landing-page.png"\] Alt text: CIs mapped to service instances or a unified map, therefore adding service context.
 
@@ -26,7 +26,7 @@ Service Mapping enables IT departments of companies, organizations, and cloud co
 
 ## Reach time to value quickly
 
-Shorten the mapping process and improve accuracy with out-of-the-box options. Service Mapping deploys different methods for collecting information about configuration items \(CIs\) and organizing them into application services. The available mapping methods are: pattern-based, tag-based, traffic-based, and discovery based on Predictive Intelligence.
+Shorten the mapping process and improve accuracy with out-of-the-box options. Service Mapping deploys different methods for collecting information about configuration items \(CIs\) and organizing them into service instances. The available mapping methods are: pattern-based, tag-based, traffic-based, and discovery based on Predictive Intelligence.
 
 ## Deliver on your multicloud strategy
 

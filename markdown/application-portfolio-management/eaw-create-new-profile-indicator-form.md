@@ -75,5 +75,4 @@ Weightage
 Numeral value for the indicator. The weight provided in the application score profile for an indicator contributes to the total score of the application.All indicator weight within a scoring profile must add up to 100.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
+</table>

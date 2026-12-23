@@ -18,6 +18,10 @@ Create a business rule to enable export from your new custom map configuration o
 
 ## Before you begin
 
+Create a Team Integration Settings record that associates an Azure DevOps team with the assignment group of the records that you want to export. See [Associate Azure DevOps projects with assignment groups in Agile Development 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/microsoft-azure-devops-integrations-comm/set-up-import-export-azure-agile.md).
+
+If the assignment group has no Team Integration Settings record, the integration doesn't export new records and shows no error.
+
 Role required: admin
 
 ## About this task

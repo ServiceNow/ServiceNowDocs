@@ -112,6 +112,14 @@ Implementation plan
 
 Pre-populated with preferred solution information if it is available. View the solution or enter a justification plan.
 
+</td></tr><tr><td>
+
+Created date
+
+</td><td>
+
+This feild is populated based on the change request form created date
+
 </td></tr></tbody>
 </table>**Parent Topic:**[IT Remediation Workspace reference information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/it-remediation-workspace/it-remediation-workspace-reference.md)
 

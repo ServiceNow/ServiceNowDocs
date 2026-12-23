@@ -28,9 +28,11 @@ Role required: sn\_dex.user
 
 ## About this task
 
-ServiceNow Otto for Zoom Call Issues analyzes Zoom telemetry such as audio, video, jitter, latency, packet loss, or other issues along with device and application data to identify root causes. It reviews supporting evidence and provides resolutions such as remedial actions, self-help instructions, and relevant knowledge articles to resolve the Zoom call issues.
+ServiceNow Otto for Zoom Call Issues analyzes Zoom telemetry — including audio, video, jitter, latency, and packet loss — along with device and application data to identify root causes.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+It reviews supporting evidence and provides resolutions such as remedial actions, self-help instructions, and relevant knowledge articles to resolve Zoom call issues.
+
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 ## Procedure
 

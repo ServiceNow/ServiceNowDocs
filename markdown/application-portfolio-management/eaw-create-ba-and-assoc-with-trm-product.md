@@ -36,7 +36,7 @@ Role required: sn\_apm.apm\_analyst
 
 8.  In the Create New Business Application page, fill in the form fields.
 
-    For field information, see [Business application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-business-application-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-business-application-form.md).
 
 9.  Select **Save**.
 

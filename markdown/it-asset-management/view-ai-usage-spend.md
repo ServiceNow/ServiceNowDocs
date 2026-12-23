@@ -1,6 +1,6 @@
 ---
-title: View your AI spend and usage
-description: View and analyze your AI spend and usage so that you can optimize your AI licensing costs and plan for future AI investments. You can view your AI spend and usage by account, product, model, cost center, department, or user.
+title: View AI spend and usage
+description: View and analyze AI spend and usage so that you can optimize AI licensing costs and plan for future AI investments. You can view AI spend and usage by account, product, model, cost center, department, or user.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-asset-management/view-ai-usage-spend.html
 release: zurich
@@ -10,9 +10,9 @@ reading_time_minutes: 2
 breadcrumb: [Monitoring your AI spend and usage, AI Cost Management, IT Asset Management]
 ---
 
-# View your AI spend and usage
+# View AI spend and usage
 
-View and analyze your AI spend and usage so that you can optimize your AI licensing costs and plan for future AI investments. You can view your AI spend and usage by account, product, model, cost center, department, or user.
+View and analyze AI spend and usage so that you can optimize AI licensing costs and plan for future AI investments. You can view AI spend and usage by account, product, model, cost center, department, or user.
 
 ## Before you begin
 
@@ -21,6 +21,8 @@ Role required: ai\_cost\_admin
 ## About this task
 
 **Note:** The AI Cost Management application populates AI spend in USD only.
+
+**Note:** Cloud spend displays different data. ForIf you have the AICM user role, see [View your team's AI spend](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/view-team-ai-spend.md).
 
 ## Procedure
 

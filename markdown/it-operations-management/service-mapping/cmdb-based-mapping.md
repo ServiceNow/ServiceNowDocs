@@ -1,6 +1,6 @@
 ---
 title: CMDB-based mapping
-description: Using data stored in the Configuration Management Database \(CMDB\), you can run top-down discovery and map your organization's application services without having to access a MID Server.
+description: Using data stored in the Configuration Management Database \(CMDB\), you can run top-down discovery and map your organization's service instances without having to access a MID Server.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/cmdb-based-mapping.html
 release: zurich
@@ -14,7 +14,7 @@ breadcrumb: [Choose the right method for discovering and mapping services, Explo
 
 # CMDB-based mapping
 
-Using data stored in the Configuration Management Database \(CMDB\), you can run top-down discovery and map your organization's application services without having to access a MID Server.
+Using data stored in the Configuration Management Database \(CMDB\), you can run top-down discovery and map your organization's service instances without having to access a MID Server.
 
 Top-down discovery begins with an IP address and retrieves the associated host. It then tries to locate an available MID Server. If a MID Server isn’t available and CMDB-based mapping is active, it is initiated. This feature uses incoming traffic already registered in the CMDB to pinpoint the target process running on an identified IP address. It then searches for an application linked to that process. The application is then mapped as a node on the service map.
 

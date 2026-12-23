@@ -7,7 +7,7 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2025-10-07"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setup Splunk environment, ServiceNow Security Operations add-on for Splunk overview, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
@@ -19,6 +19,12 @@ Create security events and incidents directly from Splunk alerts after setting u
 ## Before you begin
 
 Role required: sn\_si.integration\_user, sn\_si.analyst
+
+**Note:**
+
+-   For Basic Authentication, users need the list\_storage\_passwords capability in Splunk.
+-   For OAuth, users need the list\_storage\_passwords and edit\_storage\_passwords capabilities.
+-   The Splunk admin role has these capabilities by default.
 
 ## Procedure
 
@@ -42,7 +48,7 @@ Role required: sn\_si.integration\_user, sn\_si.analyst
 
     -   **Create ServiceNow Security Incident**: Incidents are stored in the sn\_si\_incident table.
 
-        **Note:** The mapping is pre defined as we don't have a profile for this add-on.
+        **Note:** The mapping is predefined as we don't have a profile for this add-on.
 
     \[Omitted image "splunk-event-actions.png"\] Alt text: Event actions in Splunk enterprise
 

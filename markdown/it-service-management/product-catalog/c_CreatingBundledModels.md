@@ -24,7 +24,7 @@ Bundled models can be abstract or concrete.
 
 -   **Abstract**
 
-    Permits use of one model in multiple bundles. The abstract bundle is created as a container. One asset in the bundle is specified as the main component. Model categories define which assets can be included in a bundle. Model categories also define what can be the main component of a bundle.
+    Permits use of one model in multiple bundles. The abstract bundle is created as a container. One asset in the bundle is specified as the main component. Model categories define which assets can be included in a bundle. Model categories also define what can be the main component of a bundle. The **Allow in bundle** option on the model category determines whether its models and assets can be part of a bundle. The **Allow as main** option determines whether they can be the main component. When you create an asset against an abstract bundle, the system reclassifies the asset based on the main component of the bundle.
 
     Add a main component to make it easier to track the bundle components. For example, create an abstract bundle adding a computer as the main component and a mouse and keyboard as additional components. When the bundle is assigned to a user, the asset record for the computer shows the computer, mouse, and keyboard all assigned to the user. Abstract bundles are used more often than concrete bundles.
 

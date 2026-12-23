@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-12-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Azure - Local Network Gateway \(LP\), Azure Local Network Gateways, Azure discovery, Azure patterns]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -33,15 +33,18 @@ Discovery populates the data in the CMDB when running the Azure - Local Network 
 |IP Address \[ip\_address\]|The IP address of the on-premises VPN device that the Local Network Gateway connects to.|
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 
-## CI relationships
+## CI relationships and references
 
-The Azure - Local Network Gateway \(LP\) pattern creates these relationships to support Azure Local Network Gateway discovery.
+The Azure - Local Network Gateway \(LP\) pattern creates these relationships and references to support Azure Local Network Gateway discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Virtual Private Gateway \[cmdb\_ci\_virtual\_pvt\_gateway\]|
 |Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|Hosted on::Hosts|Virtual Private Gateway \[cmdb\_ci\_virtual\_pvt\_gateway\]|
-|Key Value \[cmdb\_key\_value\]|References|Virtual Private Gateway \[cmdb\_ci\_virtual\_pvt\_gateway\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Virtual Private Gateway \[cmdb\_ci\_virtual\_pvt\_gateway\]|
 
 ## Azure Tag discovery
 

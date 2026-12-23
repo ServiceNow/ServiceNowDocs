@@ -42,15 +42,15 @@ Role required:
 
 6.  In the Remediate dialog box, choose which method you want to use for remediation, and then select **Remediate**.
 
-<table id="choicetable_khq_wpd_fzb"><thead><tr><th align="left" id="d270793e178">
+<table id="choicetable_khq_wpd_fzb"><thead><tr><th align="left" id="d275917e178">
 
 Choice
 
-</th><th align="left" id="d270793e181">
+</th><th align="left" id="d275917e181">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d270793e187">
+</th></tr></thead><tbody><tr><td id="d275917e187">
 
 **Use the Duplicate CI Remediator**
 
@@ -60,7 +60,7 @@ Use the Duplicate CI Remediator built on Core UI to remediate the task.
 
  To continue with this choice of remediation, see [Remediate a de-duplication task \(manual\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/reconcile-dup-task.md).
 
-</td></tr><tr><td id="d270793e209">
+</td></tr><tr><td id="d275917e209">
 
 **Use the Duplicate CI Remediator \(AI\)**
 
@@ -70,7 +70,7 @@ Use the De-duplication task resolution assistant skill to make suggestions for t
 
  The De-duplication task resolution assistant skill skips directly to the final dashboard of the Duplicate CI Remediator where you can review the selections made by the skill.
 
-</td></tr><tr><td id="d270793e227">
+</td></tr><tr><td id="d275917e227">
 
 **Use the Duplicate CI Remediator in Restricted Mode**
 
@@ -80,7 +80,7 @@ Appears only if the **glide.duplicate\_ci\_remediator.enable\_restricted\_mode**
 
  To continue with this choice, see [Remediate a de-duplication task \(manual\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/reconcile-dup-task.md). Skip to step \#5 in the procedure.
 
-</td></tr><tr><td id="d270793e259">
+</td></tr><tr><td id="d275917e259">
 
 **Remediate using a template**
 

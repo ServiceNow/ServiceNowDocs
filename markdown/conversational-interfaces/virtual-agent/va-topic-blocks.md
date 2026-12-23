@@ -11,6 +11,7 @@ last_updated: "2025-08-06"
 reading_time_minutes: 4
 keywords: [Virtual Agent, topic block, utility]
 breadcrumb: [Assistant Designer Asset library utilities, Assistant Designer Asset library interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Topic Block utility

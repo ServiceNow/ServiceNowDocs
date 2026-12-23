@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-01-16"
 reading_time_minutes: 1
 breadcrumb: [Configuring Omnichannel Callback, Omnichannel Callback, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Copy subflow template for callback routing

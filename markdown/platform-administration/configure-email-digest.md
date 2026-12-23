@@ -35,15 +35,15 @@ When you [create or update a notification](https://raw.githubusercontent.com/Ser
 
 3.  Select the **Digest type**.
 
-<table id="choicetable_jb2_kxp_1fc"><thead><tr><th align="left" id="d257662e165">
+<table id="choicetable_jb2_kxp_1fc"><thead><tr><th align="left" id="d261906e165">
 
 Digest Type
 
-</th><th align="left" id="d257662e168">
+</th><th align="left" id="d261906e168">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d257662e174">
+</th></tr></thead><tbody><tr><td id="d261906e174">
 
 **Single target record**
 
@@ -51,7 +51,7 @@ Description
 
 Allows this notification to be sent in an email digest when it is triggered multiple times during the selected interval for a single target record, for example INC001 only.
 
-</td></tr><tr><td id="d257662e190">
+</td></tr><tr><td id="d261906e190">
 
 **Multiple target record**
 

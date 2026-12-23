@@ -8,7 +8,7 @@ topic_type: reference
 last_updated: "2025-12-05"
 reading_time_minutes: 114
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
-breadcrumb: [Available patches and hotfixes, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Zurich Patch 4
@@ -19,15 +19,13 @@ The Zurich Patch 4 release contains important problem fixes.
     -   Build date: 12-03-2025\_1405
     -   Build tag: glide-zurich-07-01-2025\_\_patch4-11-14-2025
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
 **Note:** This ServiceNow AI Platform® major family release is now available in ServiceNow's Regulated Market environments. For more information about services available in isolated environments, see [KB0743854](https://support.servicenow.com/kb_view.do?sysparm_article=KB0743854).
 
 For a downloadable, sortable version of the fixed problems in this release, click [here](https://downloads.docs.servicenow.com/enus/zurich/rn/patches/PRBs-Z04.00.xlsx).
-
-## Overview
 
 Zurich Patch 4 includes 476 problem fixes in various categories. The chart below shows the top 10 problem categories included in this patch.
 
@@ -43,7 +41,6 @@ Zurich Patch 4 includes fixes for security-related problems that affected certai
 
     The Discovery Sensitive Data Filters \[discovery\_sensitive\_data\_filter\] table provides a way to help prevent sensitive information from being exposed in the Configuration Management Database \(CMDB\) by applying redaction rules during data collection.
 
--   ****
 -   **[Show borders between search result cards in portal search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/show-borders-search-result-cards-portal-search.md)**
 
     Display borders between search result cards on the search results page for portal search applications.
@@ -56,8 +53,6 @@ Zurich Patch 4 includes fixes for security-related problems that affected certai
 
     The **Okta Verify** app push notification enables users to securely approve authentication requests directly on their enrolled mobile devices.
 
--   **[Soft PIN authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/softpin-authentication.md)**
--   **[SMS One-time passcode \(OTP\) authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/sms-otp-authentication.md)**
 -   **[Granular admin roles required to secure your instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/roles-within-platform-security.md)**
 
     Verify proper access management by assigning roles that define user permissions and responsibilities. By doing so, organizations can maintain security, enforce conformance, and optimize their operations effectively.
@@ -9229,13 +9224,13 @@ Unless any exceptions are noted, you can safely upgrade to this release version 
 
 -   [Zurich Patch 3 Hotfix 2](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-3-hf-2.md)
 -   [Zurich Patch 3](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-3.md)
+-   [Zurich Patch 2 Hotfix 3](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-2-hf-3-PO.md)
 -   [Zurich Patch 2 Hotfix 2](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-2-hf-2-PO.md)
 -   [Zurich Patch 2 Hotfix 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-2-hf-1-PO.md)
 -   [Zurich Patch 2](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-2.md)
--   [Zurich Patch 1 Hotfix 1b](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2612279)
 -   [Zurich Patch 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-patch-1.md)
 -   [Zurich security and notable fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-security-notables.md)
 -   [All other Zurich fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/zurich-all-other-fixes.md)
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
 

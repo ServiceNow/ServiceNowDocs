@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/application-portfolio-management/eaw-tpm.html
 release: zurich
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-11-19"
 reading_time_minutes: 10
 breadcrumb: [Exploring Technology Portfolio view, Explore, Enterprise Architecture Workspace, Enterprise Architecture \(formerly Application Portfolio Management\)]
 ---
@@ -46,11 +46,11 @@ The following are the indicators for Technology Lifecycle Management \(TLM\) in 
 
 |Indicator|Description|
 |---------|-----------|
-|Technology Lifecycle Risk \[sn\_apm\_tpm\_technology\_risk\]|Calculates the lifecycle risk score for business applications.|
+|\[sn\_apm\_tpm\_technology\_risk\]|Calculates the lifecycle risk score for business applications.|
 
 ## TLM reference model in EA Workspace
 
-In EA Workspace, the Technology Lifecycle Management enables you to align technologies using the **Update TPM data** action from a business application record or using the schedule job **Populate TPM Discovered Technologies and Lifecycles**.
+In EA Workspace, the Technology Lifecycle Management enables you to align technologies using the action from a business application record or using the schedule job **Populate TPM Discovered Technologies and Lifecycles**.
 
 \[Omitted image "new-tpm-ref-model.png"\] Alt text: TLM Reference Model in Enterprise Architecture Workspace
 
@@ -133,7 +133,7 @@ Assess the technology risks of your business applications by calculating their r
 -   **[Working with technology portfolio audit details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-view-technology-portfolio-audit-risk.md)**  
 The **Technology portfolio audit** tab shows audit information for your applications. An entry in this table indicates that at least one lifecycle for that software product or hardware model was either approximated, or not found, or doesn’t exist.
 
-**Parent Topic:**[Exploring Technology Portfolio view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-technology-portfolio-view.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

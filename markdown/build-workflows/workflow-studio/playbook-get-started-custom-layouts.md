@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 6
-breadcrumb: [Customize the Playbook Experience, Designing playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Customize the Playbook Experience, Customize Playbook Experience, Use, Workflow Studio, Build workflows]
 ---
 
 # Customize a playbook in UI Builder

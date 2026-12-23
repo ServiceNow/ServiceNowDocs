@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-15"
 reading_time_minutes: 2
-breadcrumb: [Playbook record generator, Designing playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Playbook record generator, Customize Playbook Experience, Use, Workflow Studio, Build workflows]
 ---
 
 # Configure a playbook record generator

@@ -7,7 +7,7 @@ release: zurich
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Platform Analytics release notes
@@ -27,5 +27,5 @@ The ServiceNow® Process Mining application enables analysts and process owners 
 -   **[Usage Insights release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/user-experience-analytics-rn.md)**  
 The ServiceNow® Usage Insights application enables you to monitor usage analytics of ServiceNow® Next Experience web applications and ServiceNow® Virtual Agent, ServiceNow® ServiceNow mobile, and ServiceNow® Service Portal applications. Usage Insights was enhanced and updated in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

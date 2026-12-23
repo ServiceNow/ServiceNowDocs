@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 4
-breadcrumb: [Designing playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Customize Playbook Experience, Use, Workflow Studio, Build workflows]
 ---
 
 # Customize the Playbook Experience
@@ -118,5 +118,5 @@ Add playbook custom layout bundles to a new or an existing UI Builder standard r
 -   **[Enable Guided activity view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/enable-guided-activity-view.md)**  
 Guide end users through a playbook, step-by-step.
 
-**Parent Topic:**[Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-experience-admins.md)
+**Parent Topic:**[Customizing Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-experience-admins.md)
 

@@ -30,7 +30,7 @@ Role required: sn\_apm.apm\_analyst
 
 5.  Select the business application that you want to remove the TRM products for.
 
-6.  Select **TRM Products**.
+6.  Select .
 
 7.  Select the check box next to the TRM product that you want to remove and select **Remove**.
 

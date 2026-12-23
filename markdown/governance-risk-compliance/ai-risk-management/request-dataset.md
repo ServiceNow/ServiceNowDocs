@@ -28,15 +28,15 @@ Datasets are critical inputs for AI systems and models. Requesting a dataset ini
 
 1.  Request a dataset using one of the following options.
 
-<table><thead><tr><th align="left" id="d83086e71">
+<table><thead><tr><th align="left" id="d85414e71">
 
 Option
 
-</th><th align="left" id="d83086e74">
+</th><th align="left" id="d85414e74">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d83086e80">
+</th></tr></thead><tbody><tr><td id="d85414e80">
 
 **Employee Center**
 
@@ -47,7 +47,7 @@ Description
 3.  Select the **Request a dataset** card.
  **Note:** AI Risk and Compliance Business User and AI Asset owner can complete this option.
 
-</td></tr><tr><td id="d83086e131">
+</td></tr><tr><td id="d85414e131">
 
 **AI Control Tower**
 
@@ -80,7 +80,7 @@ AI Product Owner or Requester \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_user
 
 AI Steward or AI Center of Excellence \(AI CoE\) \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager, sn\_ai\_asset\_mgmt.ai\_asset\_owner\]: Review submitted requests for business and strategy alignment, initiate the review process and trigger required assessments as applicable, and coordinate cross‑functional reviews. Continue to oversee the dataset through its life cycle, including inventory tracking, governance activities, and collaboration across stakeholders.
 
-For more information, see [Control Tower dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/ai-governance.md).
+For more information, see [Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/ai-governance.md).
 
 Risk and Compliance Manager \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager\]: Assess the dataset for regulatory, policy, and risk considerations. Assign risk assessments, recommend controls and attestations, and monitor compliance throughout the dataset and associated AI system life cycle.
 

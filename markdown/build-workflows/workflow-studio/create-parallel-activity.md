@@ -72,5 +72,3 @@ Add and configure the [stage](https://raw.githubusercontent.com/ServiceNow/Servi
 
 [Add dynamic inputs to an activity]()
 
-[Playbook activity state mapping]()
-

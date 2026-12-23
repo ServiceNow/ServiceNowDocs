@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-02-23"
 reading_time_minutes: 1
 breadcrumb: [Track In-store operations cases and tasks, Manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Track an In-store operations case created from a store plan

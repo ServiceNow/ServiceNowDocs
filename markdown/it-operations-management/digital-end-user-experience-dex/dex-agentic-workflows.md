@@ -26,15 +26,15 @@ To access the DEX issue diagnosis and resolution agentic workflow, make sure tha
 
 **Note:**
 
--   Before you begin, review these [Important considerations for using ServiceNow Otto for IT Service Management \(ITSM\) agentic AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/important-considerations-itsm-agentic-ai.md).
--   For all available ITSM agentic AI applications, see [Use agentic AI in ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/now-assist-itsm-ai-agents-use-cases.md).
+-   Before you begin, review these .
+-   For all available ITSM agentic AI applications, see .
 
-The DEX issue diagnosis and resolution agentic workflow enables service desk agents to diagnose common issues based on real-time insights into device and application health and resolve these issues by providing targeted resolution plans that can be implemented directly from the workspace. It helps to reduce the resolution time for incidents and enhance overall service desk agent experience.
+The DEX issue diagnosis and resolution agentic workflow enables service desk agents to diagnose common issues based on real-time insights into device and application health. Service desk agents can resolve these issues by implementing targeted resolution plans directly from the workspace. It helps to reduce the resolution time for incidents and enhance overall service desk agent experience.
 
 The DEX issue diagnosis and resolution agentic workflow uses two AI agents to conduct root cause analysis for incidents and provide issue resolution plans.
 
 -   DEX diagnosis AI agent
 -   DEX resolution plan AI agent
 
-For more information, see [DEX issue diagnosis and resolution agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/now-assist-itsm-dex-diagnosis-resolution-workflow.md).
+For more information, see .
 

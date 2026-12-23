@@ -44,7 +44,7 @@ Following are the conditions to update or delete a capability:
 
 3.  Fill in the form fields.
 
-    For field information, see [Business capability form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-capability-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-capability-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-capability-form.md).
 
 4.  Select **Submit**.
 

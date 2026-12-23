@@ -32,8 +32,10 @@ Dashboards consolidate data from multiple sources into a single, easily digestib
 
 3.  Select a tab to view its data and metrics.
 
-4.  Select a widget to view more details in list view.
+4.  Select a widget to view more.
 
-    If you have edit access, you can update the details of an individual record directly from the list view.
+    -   For some widgets, a list of the records opens.
+    -   For some widgets, the record page of a record opens.
+    If you have edit access, you can update the widgets.
 
 

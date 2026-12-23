@@ -25,7 +25,7 @@ Trace and span detail for a session is available only for a limited time. To rev
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and select the **Evaluated sessions** tab.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and select the **Evaluated sessions** tab.
 
 2.  In the Evaluated sessions list, find the session that you want to investigate.
 

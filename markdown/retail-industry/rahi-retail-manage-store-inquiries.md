@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 3
 breadcrumb: [Retail]
+category: translation-type:source
 ---
 
 # Manage store inquiries

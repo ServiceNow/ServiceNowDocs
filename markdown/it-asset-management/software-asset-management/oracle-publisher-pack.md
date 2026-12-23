@@ -164,8 +164,8 @@ Oracle reconciliation keeps your Oracle license positions accurate and up-to-dat
 You can use the Oracle Infrastructure report to gain visibility into your Oracle infrastructure. This report includes information about the Oracle databases that you are running and the configuration items that are supporting these databases.
 -   **[Oracle Database Deployments per Agreement report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/oracle-server-agreement.md)**  
 You can use the Oracle Database Deployments per Agreement report to gain visibility into your Oracle Database deployments across hybrid infrastructures, based on the agreement type.
--   **[Software Publisher Analytics dashboard for Oracle in Software Asset Management classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/dashboard-oracle.md)**  
-View compliance analysis results related to Oracle on the Software Publisher Analytics dashboard in the Software Asset Management classic application.
+-   **[Usage indicators for Oracle Database Options and Management Pack report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/oracle-usage-indicators-report.md)**  
+Lists the Oracle features that triggered usage reporting for each Oracle database option or management pack.
 -   **[Publisher overview for Oracle in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/publisher-overview-oracle.md)**  
 View license usage information related to Oracle in the publisher overview for Oracle in the Software Asset Workspace.
 

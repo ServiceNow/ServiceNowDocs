@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 3
 keywords: [Virtual Agent, Conversational, Platform, Analytics, improve, deflection, rate, dashboard, experience]
 breadcrumb: [Conversational Analytics dashboard, Analyze VA performance, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring the Conversational Analytics dashboard

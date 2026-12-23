@@ -1,6 +1,6 @@
 ---
-title: Compare two versions of an application service in classic Service Mapping
-description: You can see a summary of application service changes at a glance by comparing two versions of an application service. This feature is useful for checking the application service status before and after a certain change or problem.
+title: Compare service instance versions in classic Service Mapping
+description: You can see a summary of service instance changes at a glance by comparing two versions of a service instance. This feature is useful for checking the service instance status before and after a certain change or problem.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/servicenow-platform/configuration-management-database-cmdb/t\_CompareBS.html
 release: zurich
@@ -8,13 +8,13 @@ product: Configuration Management Database \(CMDB\)
 classification: configuration-management-database-cmdb
 topic_type: task
 last_updated: "2025-07-31"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [Application services, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Compare two versions of an application service in classic Service Mapping
+# Compare service instance versions in classic Service Mapping
 
-You can see a summary of application service changes at a glance by comparing two versions of an application service. This feature is useful for checking the application service status before and after a certain change or problem.
+You can see a summary of service instance changes at a glance by comparing two versions of a service instance. This feature is useful for checking the service instance status before and after a certain change or problem.
 
 ## Before you begin
 
@@ -22,9 +22,9 @@ Role required: admin, app\_service\_admin, app\_service\_user, service\_mapping\
 
 ## About this task
 
-Specify two points in time for which to compare the two versions of an application service. Use the change indicators on the timeline to specify one point in time before a change and another after it. For example, if the application service started to fail at a certain time, compare a version from before the failure with one from after. This comparison shows the summary of changes that possibly led to the problem.
+Specify two points in time for which to compare the two versions of a service instance. Use the change indicators on the timeline to specify one point in time before a change and another after it. For example, if the service instance started to fail at a certain time, compare a version from before the failure with one from after. This comparison shows the summary of changes that possibly led to the problem.
 
-Service Mapping, if deployed, tracks and shows all changes to a CI including configuration files associated with a CI. When you compare two versions of an application service, you can see changes made to configuration files as changes to CIs. You can also compare two versions of a configuration file to see the actual changes in the files, during the time range specified for the comparison.
+Service Mapping, if deployed, tracks and shows all changes to a CI including configuration files associated with a CI. When you compare two versions of a service instance, you can see changes made to configuration files as changes to CIs. You can also compare two versions of a configuration file to see the actual changes in the files, during the time range specified for the comparison.
 
 ## Procedure
 
@@ -42,15 +42,15 @@ Service Mapping, if deployed, tracks and shows all changes to a CI including con
 
 3.  On the history timeline, set the time range of changes that you want to view.
 
-<table id="choicetable_dnx_mtk_51b"><thead><tr><th align="left" id="d468625e184">
+<table id="choicetable_dnx_mtk_51b"><thead><tr><th align="left" id="d473849e205">
 
 Option
 
-</th><th align="left" id="d468625e187">
+</th><th align="left" id="d473849e208">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d468625e193">
+</th></tr></thead><tbody><tr><td id="d473849e214">
 
 **To set the time range of the history timeline**
 
@@ -58,7 +58,7 @@ Action
 
 Click the hour, day, week, or month icons.\[Omitted image "MapHistoryTimeRangeIcons.png"\] Alt text: Click Hours, Days, Weeks, or Months to set the time range of the history scale.
 
-</td></tr><tr><td id="d468625e208">
+</td></tr><tr><td id="d473849e229">
 
 **To increase or decrease the time range**
 
@@ -66,7 +66,7 @@ Click the hour, day, week, or month icons.\[Omitted image "MapHistoryTimeRangeIc
 
 Click the zoom in and zoom out icons.\[Omitted image "MapHistoryPlusMinusIcons.png"\] Alt text: Click Zoom in and Zoom out to change the time range.
 
-</td></tr><tr><td id="d468625e223">
+</td></tr><tr><td id="d473849e244">
 
 **To change the upper limit on your history range**
 
@@ -138,7 +138,7 @@ You cannot set the lower limit on your history range to a time before this servi
 **Related topics**  
 
 
-[View the change history of application services in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/t_ViewCIChanges.md)
+[View service instance change history in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/configuration-management-database-cmdb/t_ViewCIChanges.md)
 
 [Compare versions of CI configuration files](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-operations-management/compare-configuration-files.md)
 

@@ -359,6 +359,8 @@ The scim\_admin role is required to access the SCIM-specific tables and the priv
 
 The SCIM service has four ACLs for accessing the Sys Scim User \[sys\_scim\_user\] table and the Sys Scim Group \[sys\_scim\_group\] table that enable create, delete, read, and write. These ACLs are only mapped to the scim\_admin role.
 
+The scim\_config\_admin role is required to configure the SCIM custom schema and system properties. The scim\_client\_config\_admin role is required to configure the SCIM Client.
+
 **Parent Topic:**[REST API reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/api-reference/rest-apis/api-rest.md)
 
 ## SCIM - DELETE /scim/Groups/\{group\_id\}

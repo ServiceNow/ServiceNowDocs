@@ -7,7 +7,7 @@ release: zurich
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Certificate alerts and notifications, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
 ---
@@ -18,7 +18,9 @@ Configure certificate notifications to be delivered via email to relevant recipi
 
 ## Before you begin
 
-Role required: Certificate administrator \(glide.discovery.certs.cert\_admin\_user\_id\) or PKI Admin \(pki\_admin\).
+The **glide.discovery.certs.cert\_admin\_user\_id** property must be set to the user\_name of the certificate administrator user.
+
+Role required: pki\_admin or admin
 
 ## About this task
 
@@ -53,11 +55,11 @@ Certificate Inventory and Management sends email notifications for certificate l
         The available notification types in the **Certificate notification policy** \[sn\_disco\_certmgmt\_notification\_policy\] table are:
 
         -   Auto-Renewal Failed notification
-        -   Certificate Completed Failed notification
+        -   Certificate Completed \| Failed notification
         -   Certificate Expired notification
         -   Certificate Expiring notification
         -   Certificate Renewal Task Created notification
-        -   Certificate Task Creation notification
+        -   Certificate Task Created notification
     3.  Select the Edit form icon \[Omitted image "edit-icon-workspace.png"\] Alt text: for the relevant notification type.
 
     4.  Verify the **Email enabled** check box is selected.

@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-05-13"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AWS Step Functions State Machine, AWS Step Functions discovery, AWS patterns, Step Functions Extended Inventory]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -63,7 +63,7 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 
-## CI relationships
+## CI relationships and references
 
 The Amazon AWS - Step Functions State Machine - Extended Inventory \(LP\) pattern creates the following relationships and references to support AWS Step Functions State Machine discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -71,8 +71,8 @@ The Amazon AWS - Step Functions State Machine - Extended Inventory \(LP\) patter
 |---|------------|---|
 |Cloud Function \[cmdb\_ci\_cloud\_function\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |AWS Step Functions State Machine \[cmdb\_aws\_step\_functions\_state\_machine\]|Configuration Item \[configuration\_item\]|Cloud Function \[cmdb\_ci\_cloud\_function\]|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Function \[cmdb\_ci\_cloud\_function\]|
 

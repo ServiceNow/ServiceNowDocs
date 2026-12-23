@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 2
 keywords: [Transfer, Whatsapp, Live agent, Advanced Work Assignment, AWA, Twilio, Service channels, Application picker, Conversational Messaging]
 breadcrumb: [Using, Conversational Integration with WhatsApp \(powered by Twilio\), Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Transfer WhatsApp chat conversations to live agents

@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 2
 keywords: [Virtual, Theme, Builder, Agent, catalogs, branding, web, client]
 breadcrumb: [Using catalogs and autopilot in Virtual Agent, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Set up catalog branding

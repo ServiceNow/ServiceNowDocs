@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Utility Actions spoke v1.4.1 is the latest version.
+Utility Actions spoke v1.4.2 is the latest version.
 
 ## Supported versions
 

@@ -15,6 +15,19 @@ breadcrumb: [L1 IT Service Desk AI Specialist, IT Service Management]
 
 Configure the name, skills, assignment groups, roles, language proficiencies, and tasks of the L1 IT Service Desk AI Specialist.
 
+## Before you begin
+
+Ensure the following plugins are installed and activated:
+
+-   IT Service Management for AI Agent Collection \[sn\_itsm\_aia\] 5.1 or later
+-   Service Operations Workspace \(SOW\) for ITSM 8.4 or later
+-   Zero Touch Service Desk \[sn\_ztsd\] 3.2.2 or later
+-   \[sn\_itsm\_gen\_ai\] 15.3.2 or later
+-   Coaching \[sn\_coaching\] 9.9.1 or later
+-   AI Agents \[sn\_aia\]
+-   DEX gen AI \[sn\_dex\_gen\_ai\]
+-   Okta spoke \[sn\_okta\_spoke\]
+
 ## Configuration overview
 
 1.  Install the L1 IT Service Desk AI Specialist by requesting it from [the ServiceNow Store](https://store.servicenow.com/store/app/61208b9347b203d439e06507e26d4353).

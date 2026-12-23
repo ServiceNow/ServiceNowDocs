@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-07-10"
 reading_time_minutes: 1
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Classic Workflow release notes
@@ -19,7 +19,7 @@ The ServiceNow® classicWorkflow application is a legacy application that provid
 -   Added the snc\_required\_script\_writer\_permission role to all Workflow tasks.
 -   Removed the legacy workflows created and published by ServiceNow, Inc. from new customer installations.
 
-See [Classic Workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/c_WorkflowOverview.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -45,7 +45,7 @@ The ServiceNow® classicWorkflow application is a legacy application that provid
 
 ### What's new
 
--   **[Restrict access to Workflow Editor with a new role](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/r_WorkflowRoles.md)**
+-   **Restrict access to Workflow Editor with a new role**
 
     Grant access to the Workflow editor by giving users the snc\_required\_script\_writer\_permission role.
 

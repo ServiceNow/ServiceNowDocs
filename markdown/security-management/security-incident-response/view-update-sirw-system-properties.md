@@ -24,6 +24,8 @@ Configure the refresh interval for security incident lists for automatic update 
 Configure whether the contextual menu panel for a security incident is expanded or collapsed by default.
 -   **[Configure the preview modal for attachment upload](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/security-incident-response/configure-attachment-upload-preview-modal.md)**  
 Configure whether the preview modal appears when security analysts attach files to a security incident record.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/security-incident-response/configure-details-tab-layout.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/security-incident-response/configure-details-tab-layout.md)**  
+
 
 **Parent Topic:**[Configuring SIR Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/security-incident-response/configuring-security-incident-response-workspace.md)
 

@@ -1,52 +1,94 @@
 ---
 title: Create a PaCE Eligibility Policy from a template
-description: Use an existing policy template created to quick-start the creation of a new eligibility policy with a similar set of data sources.
+description: Use an existing policy template to quick-start a new eligibility policy that shares a similar set of data sources.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/government-industry/psds-config-sbp-pace-policy-from-template.html
 release: zurich
 topic_type: task
-last_updated: "2026-03-26"
-reading_time_minutes: 1
-breadcrumb: [Create an eligibility policy, Configure Eligibility Rules Engine Policies, Configure Eligibility Rules Engine, Social Benefits Playbook, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+last_updated: "2026-12-15"
+reading_time_minutes: 2
+breadcrumb: [Create a PaCE eligibility policy, Configure Eligibility Rules Engine Policies, Configure Eligibility Rules Engine, Social Benefits Playbook, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
 ---
 
 # Create a PaCE Eligibility Policy from a template
 
-Use an existing policy template created to quick-start the creation of a new eligibility policy with a similar set of data sources.
-
-## About this task
-
-Use an existing policy template created to quick-start the creation of a new eligibility policy with a similar set of data sources.
+Use an existing policy template to quick-start a new eligibility policy that shares a similar set of data sources.
 
 ## Before you begin
-
-Ensure the template is activated before. For more information on activating a policy template, see [Activate a Pace policy template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/government-industry/psds-sbp-ef-create-eligibility-templ.md).
 
 Role required: admin
 
 ## Procedure
 
-1.  From the Public Sector Workspace sidebar, navigate to the **Policy Home** and select **All Policies**.
+1.  From the CSM Configurable Workspace sidebar, navigate to the **Policy Home** &gt; **Templates** &gt; **All Templates** and select the desired template.
 
-2.  Select **New**.
+2.  Right-click and select **Reload**.
 
-3.  Select the desired template.
+3.  Select **Activate**.
 
-4.  Update the policy details with the details of the policy you are creating.
+4.  In the **Activate Template** dialog box, select **Activate**.
 
-5.  Select the **Policy Builder** tab.
+5.  Select **Policy Home**, then select **All Policies**.
 
-6.  On the **If** form, fill in the fields.
+6.  Select **New**, and select the newly-created template.
 
-7.  On the **Or** form, fill in the fields.
+7.  On the form, fill in the fields with the details of the policy you are creating.
 
-8.  On the **Then** form, fill in the fields.
+    The following are example values for a criterion that validates state of primary residence against a list of eligible states:
 
-9.  Select **Add else**, and fill in the fields.
+    |Field|Value|
+    |-----|-----|
+    |Policy Name|Residency Check|
+    |Description|Applicant is a resident within the State|
 
-10. Select **Save**.
+8.  Select the **Policy Builder** tab.
 
-11. Select **Publish**, and on the pop-up modal, select the checkbox for **Activate this Policy**, then **Publish without testing** to confirm activation of the policy.
+9.  On the **If** form, fill in the fields.
+
+    The following are example values for the **If** condition for a criterion that checks state of primary residence:
+
+    |Field|Value|
+    |-----|-----|
+    |Condition description|Applicant is a state resident|
+    |Source|Record references &gt; Primary Applicant &gt; State / Province|
+    |Operator|contains|
+    |Value|CA|
+
+10. On the **Or** form, fill in the fields.
+
+    The following are example values for the **Or** condition for a criterion that checks state of primary residence:
+
+    |Field|Value|
+    |-----|-----|
+    |Source|Record references &gt; Primary Applicant &gt; State / Province|
+    |Operator|contains|
+    |Value|California|
+
+11. On the **Then** form, fill in the fields.
+
+    The following are example values for the **Then** condition for a criterion that checks state of primary residence:
+
+    |Field|Value|
+    |-----|-----|
+    |Decision|Compliant|
+    |Output type|Result|
+    |Data|Applicant is a resident of CA|
+
+12. Select **Add else**, and fill in the fields.
+
+    The following are example values for the **Add else** condition for a criterion that checks state of primary residence:
+
+    |Field|Value|
+    |-----|-----|
+    |Decision|Non-compliant|
+    |Output type|Result|
+    |Data|Applicant is NOT resident of CA, indicated state in application is: API variables &gt; Case Reference &gt; State|
+
+    **Note:** Use the data pill picker to add API variables &gt; Case Reference &gt; State.
+
+13. Select **Save**, then select **Publish**.
+
+14. On the pop-up modal, select the check box for **Activate this Policy**, then select **Publish without testing** to confirm activation of the policy.
 
 
 ## Result

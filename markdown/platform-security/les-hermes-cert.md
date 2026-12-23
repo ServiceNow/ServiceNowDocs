@@ -27,7 +27,7 @@ Make sure the following setup is in place:
 
 Role required: hermes\_admin, sn\_kmf.cryptographic\_manager, or admin
 
-For details on assigning KMF roles, see [Roles installed with Key Management Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/kmf-roles.md).
+For details on assigning KMF roles, see .
 
 ## Procedure
 
@@ -35,15 +35,15 @@ For details on assigning KMF roles, see [Roles installed with Key Management Fra
 
 2.  Control access to topics by configuring Access Control Lists \(ACLs\) at the namespace or topic-level.
 
-<table id="choicetable_ebz_1jn_zyb"><thead><tr><th align="left" id="d119888e135">
+<table id="choicetable_ebz_1jn_zyb"><thead><tr><th align="left" id="d119406e125">
 
 Option
 
-</th><th align="left" id="d119888e138">
+</th><th align="left" id="d119406e128">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d119888e144">
+</th></tr></thead><tbody><tr><td id="d119406e134">
 
 **Apply ACLs to namespaces**
 
@@ -56,7 +56,7 @@ Description
 5.  Select **Add**.
 
 
-</td></tr><tr><td id="d119888e186">
+</td></tr><tr><td id="d119406e176">
 
 **Apply ACLs to defined topics**
 

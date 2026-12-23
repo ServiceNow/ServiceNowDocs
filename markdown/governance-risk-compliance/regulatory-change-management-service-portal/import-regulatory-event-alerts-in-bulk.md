@@ -27,7 +27,7 @@ Importing the regulatory alerts in bulk offers the following benefits:
 
 ## Before you begin
 
-Role required: sn\_grc\_reg\_change.admin, sn\_grc\_reg\_change.it\_admin
+Role required: sn\_grc\_reg\_change.admin
 
 ## About this task
 

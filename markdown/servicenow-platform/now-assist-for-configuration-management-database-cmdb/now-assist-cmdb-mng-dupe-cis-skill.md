@@ -18,7 +18,7 @@ Resolve deduplication tasks with support from the ServiceNow Otto Manage duplica
 
 ## Before you begin
 
-Role required: cmdb\_dedup\_admin and now\_assist\_panel\_user
+Role required: sn\_cmdb\_user, cmdb\_dedup\_admin, and now\_assist\_panel\_user
 
 ## About this task
 
@@ -71,15 +71,15 @@ Without actually running the remediation process, ServiceNow Otto generates a pr
 </td></tr></tbody>
 </table>3.  Provide feedback, copy the response text to the clipboard, or refresh the response.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d516785e234">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d522127e234">
 
 Option
 
-</th><th align="left" id="d516785e237">
+</th><th align="left" id="d522127e237">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d516785e243">
+</th></tr></thead><tbody><tr><td id="d522127e243">
 
 **Provide feedback for the summary**
 
@@ -87,7 +87,7 @@ Procedure
 
 If you think that the response was helpful, select thumbs-up \[Omitted image "icon-thumbs-up.png"\]. If you think that it wasn’t helpful, select thumbs-down \[Omitted image "icon-thumbs-down.png"\].This feedback improves the agentic AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated response and stores it in the agentic AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d516785e258">
+</td></tr><tr><td id="d522127e258">
 
 **Copy the summary**
 
@@ -95,7 +95,7 @@ If you think that the response was helpful, select thumbs-up \[Omitted image "ic
 
 Select the copy to clipboard icon \[Omitted image "icon-clipboard.png"\] to use the response information for another purpose, such as pasting into an email.
 
-</td></tr><tr><td id="d516785e269">
+</td></tr><tr><td id="d522127e269">
 
 **Refresh the summary**
 

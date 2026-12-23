@@ -8,7 +8,7 @@ product: Integration Hub
 classification: integration-hub
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 6
+reading_time_minutes: 7
 breadcrumb: [Alerting, Using Stream Connect for Apache Kafka, Import and stream data, Integration Hub, Workflow Data Fabric]
 ---
 
@@ -54,6 +54,8 @@ Severity level for the alert.
 
  Default: CRITICAL
 
+ IGNORED means an alert is not triggered for this event. IGNORED disables the alert.
+
 </td></tr><tr><td>
 
 Time interval, in seconds, required between two detections to have them count as separate events.
@@ -91,9 +93,9 @@ Threshold, in seconds, for the queue depth processing time estimate to be consid
 
 If the estimated queue processing time is greater than this value, generate an alert with a severity of INFO.
 
- Default: 0 seconds
+ Default: empty
 
- A value of 0 disables the alert at the specified severity level. To completely disable the alert, set the value to 0 for all three severity levels \(INFO, WARNING, and CRITICAL\).
+ A value of 0 or empty disables the alert at the specified severity level. To completely disable the alert, set the value to 0 for all three severity levels \(INFO, WARNING, and CRITICAL\).
 
 </td></tr><tr><td>
 
@@ -161,6 +163,8 @@ Severity level for the alert.
 
  Default: CRITICAL
 
+ IGNORED means an alert is not triggered for this event. IGNORED disables the alert.
+
 </td></tr><tr><td>
 
 Time interval, in seconds, required between two detections to have them count as separate events.
@@ -207,6 +211,8 @@ Severity level for the alert.
 
  Default: WARNING
 
+ IGNORED means an alert is not triggered for this event. IGNORED disables the alert.
+
 </td></tr><tr><td>
 
 Time interval, in seconds, required between two detections to have them count as separate events.
@@ -244,9 +250,9 @@ Threshold, in seconds, for the topic replication failed age estimate to be consi
 
 Triggered when the topic replication status remains FAILED for longer than the specified value. With a MID Server cluster, this alert is triggered if any of the MID Servers in the cluster has a topic replication status that remains FAILED for longer than the specified value.
 
- Default: 0 seconds
+ Default: empty
 
- A value of 0 disables the alert at the specified severity level. To completely disable the alert, set the value to 0 for all three severity levels \(INFO, WARNING, and CRITICAL\).
+ A value of 0 or empty disables the alert at the specified severity level. To completely disable the alert, set the value to 0 for all three severity levels \(INFO, WARNING, and CRITICAL\).
 
 </td></tr><tr><td>
 
@@ -305,7 +311,9 @@ Threshold, in seconds, for the topic replication inactivity estimate to be consi
 
 If there are no messages replicated between the source and destination topic by any server for longer than this value, generate an alert with a severity of INFO.
 
-Default: 14400 seconds
+ Default: 14400 seconds
+
+ A value of 0 or empty disables the alert at the specified severity level. To completely disable the alert, set the value to 0 for all three severity levels \(INFO, WARNING, and CRITICAL\).
 
 </td></tr><tr><td>
 
@@ -315,6 +323,8 @@ Threshold, in seconds, for the topic replication inactivity estimate to be consi
 
 If topic replication is inactive for longer than this value, generate an alert with a severity of WARNING.
 
+ The value for this threshold is empty by default. When empty, this alert's max severity level is INFO. If you want to receive alerts at the WARNING level, set this threshold value.
+
 </td></tr><tr><td>
 
 Threshold, in seconds, for the topic replication inactivity estimate to be considered critical.
@@ -322,6 +332,8 @@ Threshold, in seconds, for the topic replication inactivity estimate to be consi
 </td><td>
 
 If topic replication is inactive for longer than this value, generate an alert with a severity of CRITICAL.
+
+ The value for this threshold is empty by default. When empty, this alert's max severity level is INFO. If you want to receive alerts at the CRITICAL level, set this threshold value.
 
 </td></tr><tr><td>
 

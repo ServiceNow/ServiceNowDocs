@@ -32,15 +32,15 @@ For example, if you are reserving four workplaces for four different employees. 
 
 1.  Navigate to the Make a Reservation page from any of the following starting points.
 
-<table id="choicetable_ewc_11d_vrb"><thead><tr><th align="left" id="d547423e73">
+<table id="choicetable_ewc_11d_vrb"><thead><tr><th align="left" id="d553184e73">
 
 Location
 
-</th><th align="left" id="d547423e76">
+</th><th align="left" id="d553184e76">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d547423e82">
+</th></tr></thead><tbody><tr><td id="d553184e82">
 
 **From application navigator search context menu**
 
@@ -48,7 +48,7 @@ Steps
 
 Navigate to **All** &gt; **Workplace Reservation Management** &gt; **Portal** &gt; **New Reservation**.
 
-</td></tr><tr><td id="d547423e106">
+</td></tr><tr><td id="d553184e106">
 
 **Employee Center**
 

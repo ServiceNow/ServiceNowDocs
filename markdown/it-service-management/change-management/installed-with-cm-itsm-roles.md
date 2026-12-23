@@ -1,5 +1,5 @@
 ---
-title: Components installed with ITSM Roles - Change Management
+title: Components installed with ITSM Roles — Change Management
 description: Several user roles are installed with the activation of the ITSM Roles — Change Management plugin \(com.snc.itsm.roles.change\_management\). Security ACLs to support the security model for Change Management and related functionality are also installed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-service-management/change-management/installed-with-cm-itsm-roles.html
@@ -7,12 +7,12 @@ release: zurich
 product: Change Management
 classification: change-management
 topic_type: reference
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Request ITSM Roles for Change Management, Plugins, Configure, Change Management, IT Service Management]
 ---
 
-# Components installed with ITSM Roles - Change Management
+# Components installed with ITSM Roles — Change Management
 
 Several user roles are installed with the activation of the ITSM Roles — Change Management plugin \(com.snc.itsm.roles.change\_management\). Security ACLs to support the security model for Change Management and related functionality are also installed.
 
@@ -35,6 +35,32 @@ Description
 Contains roles
 
 </th></tr></thead><tbody><tr><td>
+
+Change admin\[sn\_change\_admin\]
+
+</td><td>
+
+Provides configuration and authorization access for system properties in the Change Management application. Provides a granular, application-specific write access replacing the global admin role.
+
+</td><td>
+
+-   sn\_change\_write
+-   sn\_change\_cab.cab\_manager
+-   change\_manager
+
+</td></tr><tr><td>
+
+ 
+
+</td><td>
+
+ 
+
+</td><td>
+
+ 
+
+</td></tr><tr><td>
 
 Change read\[sn\_change\_read\]
 

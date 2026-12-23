@@ -18,9 +18,7 @@ Configure the Qualys test result granularity to ensure the system imports result
 
 ## Before you begin
 
-Role required:
-
--   sn\_vulc.admin
+Roles required: sn\_vul\_cmn.configure\_granularity, and sn\_vul\_cmn.read to open the form
 
 ## Procedure
 

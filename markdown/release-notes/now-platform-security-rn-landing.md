@@ -7,7 +7,7 @@ release: zurich
 topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 2
-breadcrumb: [Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Product release notes]
 ---
 
 # ServiceNow AI Platform security release notes
@@ -39,5 +39,5 @@ The ServiceNow Vault application provides a set of data security tools that prot
 -   **[Now Assist for Vault release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-vault-rn.md)**  
 The ServiceNow® Now Assist for Vault application generates custom data patterns, checks role access for an encrypted column, and schedules data discovery jobs. Now Assist for Vault can make it easier for admins to run common tasks without going to multiple systems. Now Assist for Vault is a new application in the Zurich release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/new-features-changes.md)
 

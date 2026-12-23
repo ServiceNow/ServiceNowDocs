@@ -1,16 +1,16 @@
 ---
-title: Combined product release notes for upgrades from Washington DC to Zurich
+title: Upgrade from Washington DC
 description: To help you upgrade from Washington DC to Zurich, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/zurich-washingtondc-combined-release-notes.html
 release: zurich
 topic_type: reference
 last_updated: "2020-06-26"
-reading_time_minutes: 9
-breadcrumb: [Release notes for upgrading from Washington DC, Learn about the Zurich release, Zurich release notes]
+reading_time_minutes: 10
+breadcrumb: [Combined release notes]
 ---
 
-# Combined product release notes for upgrades from Washington DC to Zurich
+# Upgrade from Washington DC
 
 To help you upgrade from Washington DC to Zurich, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 
@@ -3331,4 +3331,5 @@ Zing text indexing and search engine
 [Link](https://www.servicenow.com/docs/r/zurich/delta-washingtondc-zurich/zurich-washingtondc-zingtextindexingandsearchengine-release-notes.html)
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Combined release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/combined-rn-landing-page.md)
+

@@ -33,7 +33,7 @@ An agent can do these actions by using the ServiceNow Otto icon:
 
 **Note:** The email reply recommendation skill can be found in the **HRSD** tab under the **Employee** group in AI Admin Hub.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 You can make a copy of this skill to configure it to meet your business needs. For more information, see [Make a copy of AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/make-a-copy-of-a-now-assist-skill.md).
 
@@ -43,15 +43,15 @@ You can make a copy of this skill to configure it to meet your business needs. F
 
 2.  Choose how to compose an email.
 
-<table id="choicetable_tbz_hyv_bcc"><thead><tr><th align="left" id="d202636e151">
+<table id="choicetable_tbz_hyv_bcc"><thead><tr><th align="left" id="d207894e147">
 
 Method
 
-</th><th align="left" id="d202636e154">
+</th><th align="left" id="d207894e150">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d202636e160">
+</th></tr></thead><tbody><tr><td id="d207894e156">
 
 **Compose email from More actions**
 
@@ -64,7 +64,7 @@ Description
 5.  Get a recommendation that is based on the existing context.
 
 
-</td></tr><tr><td id="d202636e211">
+</td></tr><tr><td id="d207894e207">
 
 **Compose an email from Activity stream**
 
@@ -78,15 +78,15 @@ Description
 </td></tr></tbody>
 </table>3.  In the email message window, either type a response, or leave blank, and then select the ServiceNow Otto \[Omitted image "icon-ai-sparkle.png"\] Alt text: Sparkle icon for Now Assist..
 
-<table id="choicetable_e5x_3yv_bcc"><thead><tr><th align="left" id="d202636e268">
+<table id="choicetable_e5x_3yv_bcc"><thead><tr><th align="left" id="d207894e264">
 
 Email message window
 
-</th><th align="left" id="d202636e271">
+</th><th align="left" id="d207894e267">
 
 ServiceNow Otto icon
 
-</th></tr></thead><tbody><tr><td id="d202636e280">
+</th></tr></thead><tbody><tr><td id="d207894e276">
 
 **Typed response**
 
@@ -96,7 +96,7 @@ Provides the option to refine your response:-   Elaborate
 -   Shorten
 
 
-</td></tr><tr><td id="d202636e297">
+</td></tr><tr><td id="d207894e293">
 
 **Left blank**
 
@@ -104,7 +104,7 @@ Provides the option to refine your response:-   Elaborate
 
 Generates a recommended email reply that is based on the context of the email up to this point.
 
-</td></tr><tr><td id="d202636e306">
+</td></tr><tr><td id="d207894e302">
 
 **Use template**
 

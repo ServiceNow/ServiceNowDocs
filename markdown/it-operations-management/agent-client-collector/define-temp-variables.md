@@ -9,7 +9,7 @@ classification: agent-client-collector
 topic_type: task
 last_updated: "2025-12-07"
 reading_time_minutes: 1
-breadcrumb: [Generate a Pattern allowlist, ACC deployment - endpoints, Agent Client Collector, IT Operations Management]
+breadcrumb: [Generate a Pattern allow list, ACC deployment - endpoints, Agent Client Collector, IT Operations Management]
 ---
 
 # Define temporary variables for a pattern allowlist

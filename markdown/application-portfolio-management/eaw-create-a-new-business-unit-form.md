@@ -22,8 +22,6 @@ Create a business unit to define your organizational functions.
 |Description|A description of the business unit.|
 |Parent|Refers to another business unit. The **Parent** field makes the business unit a hierarchy element.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

@@ -9,7 +9,7 @@ classification: team-development
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Resolving collisions, Team Development, Planning your application, Building applications]
+breadcrumb: [Resolving collisions, Team Development, Application planning, Building applications]
 ---
 
 # Resolve multiple collisions

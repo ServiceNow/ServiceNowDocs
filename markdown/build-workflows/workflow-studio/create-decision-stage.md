@@ -182,5 +182,3 @@ Complete and test the playbook. For more information, see [Test a playbook](http
 
 [Add dynamic inputs to an activity]()
 
-[Playbook activity state mapping]()
-

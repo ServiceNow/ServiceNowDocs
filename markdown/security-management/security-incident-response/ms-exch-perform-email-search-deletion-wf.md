@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
+keywords: [Microsoft Exchange on-premises, email security, security incident response, Microsoft Exchange - Perform Email Search and Deletion flow, Microsoft Exchange on-premises, security incident response, SecOps integration, Microsoft Exchange on-premises, security incident response, SecOps integration, Microsoft Exchange on-premises, response actions, security incident response, Microsoft Exchange on-premises, response actions, security incident response, Microsoft Exchange on-premises, security incident response, SecOps integration]
 breadcrumb: [Microsoft Exchange On-Premises integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 

@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-12-09"
 reading_time_minutes: 10
-breadcrumb: [Security Operations release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Security Operations release notes, Product release notes]
 ---
 
 # Configuration Compliance release notes

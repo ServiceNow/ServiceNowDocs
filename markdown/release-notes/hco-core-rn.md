@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-11-04"
 reading_time_minutes: 1
-breadcrumb: [Healthcare and Life Sciences release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Healthcare and Life Sciences release notes, Product release notes]
 ---
 
 # Healthcare Operations Core release notes

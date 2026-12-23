@@ -20,7 +20,7 @@ Generate AI-suggested safety actions in Action planner to quickly identify and c
 
 Verify that the ServiceNow Otto for Health and Safety application \(sn\_hs\_gen\_ai\) is installed.
 
-**Important:** The **H&amp;S Action Planner** skill is turned on by default with the ServiceNow Otto for Health and Safety application. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** The **H&amp;S Action Planner** skill is turned on by default with the ServiceNow Otto for Health and Safety application. The skill will be automatically available to appropriate role users for the application. For more information, see .
 
 Role required: sn\_ohs\_im.action\_writer
 

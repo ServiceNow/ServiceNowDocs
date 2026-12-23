@@ -8,7 +8,7 @@ product: GRC: Risk Management Workspace
 classification: grc-risk-management-workspace
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Manage risks, risk statements, and risk frameworks, Explore, Risk Management, Governance, Risk, and Compliance]
 ---
 
@@ -55,9 +55,9 @@ This is the state of a risk when a risk is created by the second line of defense
 </td><td>
 
 -   **Save**
--   **Assess**: Pushes the workflow and initiates the risk assessment.
+-   **Assess**: Pushes the workflow and initiates the risk assessment. Available to users with the sn\_risk.user role on classic risk. On advanced risk, the assessment starts from the risk assessment methodology.
 -   **Monitor**: If you do not want to assess the risk but want to monitor the risk.
--   **Retire**: The risk is retired along with all underlying risk assessment and risk response.
+-   **Retire**: The risk is retired along with all underlying risk assessment and risk response. Available to users with the sn\_risk.manager role.
 -   **Navigate to assessment scope**: Shortcut to risk assessment scope. The primary risk assessment methodology is passed.
 -   **360 degree**: View the complete 360-degree relationships for the risk.
 
@@ -74,8 +74,8 @@ This is the state of a risk when advanced risk assessment is initiated and being
 -   **Save**
 -   **View assessment**: Navigates to the actual risk assessment form.
 -   **Cancel assessment**: If you want to cancel the current assessment. The respective risk assessor is notified about the canceled assessment.
--   **Return to draft**: Cancels the current assessments and returns the risk to the previous state.
--   **Retire**
+-   **Return to draft**: Cancels the current assessments and returns the risk to the previous state. Available to users with the sn\_risk.manager role.
+-   **Retire**: Available to users with the sn\_risk.manager role.
 -   **Navigate to assessment scope**
 -   **360 degree**
 
@@ -91,10 +91,10 @@ This is the state of the risk when the risk response task is in progress. Once t
 
 -   **Save**
 -   **Assess**: Pushes the workflow back in the workflow. The in-progress risk response task would be canceled.
--   **Retire**
+-   **Retire**: Available to users with the sn\_risk.manager role.
 -   **Navigate to assessment scope**
 -   **360 degree**
--   **Return to draft**
+-   **Return to draft**: Available to users with the sn\_risk.manager role.
 
 </td></tr><tr><td>
 
@@ -108,10 +108,10 @@ This is the state of the risk when the risk has been assessed and the response t
 
 -   **Save**
 -   **Assess**: Moves the risk back to Assess state and initiates the risk assessment.
--   **Retire**
+-   **Retire**: Available to users with the sn\_risk.manager role.
 -   **Navigate to assessment scope**
 -   **360 degree**
--   **Return to draft**
+-   **Return to draft**: Available to users with the sn\_risk.manager role.
 
 </td></tr><tr><td>
 
@@ -124,7 +124,7 @@ This is the state of the risk when the risk is no longer valid but the organizat
 </td><td>
 
 -   **360 degree**
--   **Activate**: Reactivates the risk and moves it back to Draft state.
+-   **Activate**: Reactivates the risk and moves it back to Draft state. Available to users with the sn\_risk.user role.
 -   **Navigate to assessment scope**.
 
 </td></tr></tbody>

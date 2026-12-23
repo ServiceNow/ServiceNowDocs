@@ -199,15 +199,15 @@ Role required: sn\_channel\_mgmt.admin
 
 1.  To add KPIs to a queue, do one of the following.
 
-<table id="choicetable_tmd_vh5_tlb"><thead><tr><th align="left" id="d220720e842">
+<table id="choicetable_tmd_vh5_tlb"><thead><tr><th align="left" id="d222518e842">
 
 To
 
-</th><th align="left" id="d220720e845">
+</th><th align="left" id="d222518e845">
 
 Do This
 
-</th></tr></thead><tbody><tr><td id="d220720e851">
+</th></tr></thead><tbody><tr><td id="d222518e851">
 
 **Add from a service channel**
 
@@ -219,7 +219,7 @@ Do This
 4.  Select a queue.
 
 
-</td></tr><tr><td id="d220720e893">
+</td></tr><tr><td id="d222518e893">
 
 **Add from a queue**
 

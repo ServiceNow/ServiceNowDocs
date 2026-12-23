@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-02-23"
 reading_time_minutes: 1
 breadcrumb: [Manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Track In-store operations cases and tasks

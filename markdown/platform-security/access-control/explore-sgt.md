@@ -25,6 +25,8 @@ To manage this feature, ServiceNow AI Platform provides the **Scripting Governan
 
 Scripting can read and write data across tables, bypass business logic, and alter platform behavior at a fundamental level making scripting access one of the most important permissions to govern on any instance.
 
+Scripting access is a high-privilege permission. On a domain-separated instance, a user with scripting access can also work across domains. For example, from a background script, they can query users in other domains, change the session domain, and impersonate users in other domains. These actions aren't available through the UI. Grant scripting access only to users who need it.
+
 Before Zurich, scripting access was controlled solely by ACLs on individual script fields. To determine which users could edit scripts, administrators had to check each ACL individually. There was no single place to view or manage scripting access across the instance.
 
 Scripting governance feature addresses it by adding a required second layer of access control on top of existing ACL-based permissions. Satisfying a field-level ACL alone is no longer sufficient to edit a script field. With this feature, security administrators can manage scripting access centrally by adding or removing users from the **Conditional Script Writer** group.

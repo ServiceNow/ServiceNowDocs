@@ -432,7 +432,7 @@ It enables you to perform the following tasks:
 
 **Note:** To learn more about how to use and activate the Virtual Agent, see:
 
--   Virtual Agent
+-   [Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/conversational-interfaces/virtual-agent-landing-page.md)
 -   [Activate the ISC Virtual Agent interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/activating-virtual-agent-interface.md)
 
 -   **[Instance Security Center to ServiceNow Security Center migration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/instance-security-center-to-security-center-migration.md)**  

@@ -8,7 +8,7 @@ product: Integration Hub
 classification: integration-hub
 topic_type: task
 last_updated: "2025-07-31"
-reading_time_minutes: 5
+reading_time_minutes: 6
 breadcrumb: [Adobe Sign Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
 
@@ -43,6 +43,12 @@ Complete these steps from your Adobe Sign account. See the [Adobe Sign developme
 
 1.  From your Adobe Sign account, create an application.
 
+    Ensure that you select the required scopes and modifiers as shown here.
+
+    \[Omitted image "adobe-sign-scopes.png"\] Alt text: Adobe Sign OAuth application scopes and modifiers
+
+    **Important:** Ensure that you don't select scopes beyond these mentioned scopes. These scopes are needed to use all spoke actions. If you do not want to use any of the spoke actions, you can skip the that action's associated scope.
+
 2.  Copy and record the Application ID and Application Secret for later use.
 
     These details are required to register the application as a third-party OAuth provider on your ServiceNow instance.
@@ -62,21 +68,13 @@ Role required: admin
 
 ### About this task
 
-If the scope of the Adobe Sign application is Account, use the same webhook for all the groups defined within the account scope. If the scope of the Adobe Sign application is Group, you must configure for each group.
+If the Adobe Sign application's scope is **Account**, the same webhook applies to all groups defined within that account. If the scope is **Group**, you must configure a separate webhook for each group. An account-scoped webhook sends events for every agreement in the Adobe account, not just those created from ServiceNow. To limit events to a single group, use a group-scoped application and create the webhook within that specific group.
 
 ### Procedure
 
-1.  From your Adobe Sign account, create a webhook with these configurations.
+1.  In your ServiceNow instance, add the client details.
 
-    1.  Enter the target URL in **URL** in this format: `https://<instance-name>.service-now.com/api/sn_adobesign_spoke/adobesign_webhook`.
-
-    2.  Enter `Agreement all events` and `Mega Sign all events` in **Events**.
-
-    3.  Select all the required agreement events in **Notification Parameters**.
-
-        See the [Adobe Sign development](https://www.adobe.io/apis/documentcloud/sign/docs.html) documentation for more information about creating webhooks in your Adobe Sign account.
-
-2.  In your ServiceNow instance, add the client details.
+    These values are used to register the webhook in Adobe Sign and to validate the webhook response.
 
     1.  Navigate to **Adobe Sign Spoke** &gt; **Client Details**.
 
@@ -84,17 +82,49 @@ If the scope of the Adobe Sign application is Account, use the same webhook for 
 
     3.  On the form, fill these values.
 
-        |Field|Description|
-        |-----|-----------|
-        |Authentication Key|Key to authenticate. Enter `UB7E5BXCXY`.|
-        |Client ID|Application ID created during the Adobe Sign account configuration.|
+<table id="table_j2k_hq3_nlc"><thead><tr><th>
 
-    4.  Click **Update**.
+Field
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Authentication Key
+
+</td><td>
+
+Key to authenticate. Enter `UB7E5BXCXY`.**Note:** This is a static value, used only when the webhook is created from the Adobe Sign UI rather than the webhook API. When the API is used instead, this key isn't needed, and validation relies on the Client ID alone.
+
+</td></tr><tr><td>
+
+Client ID
+
+</td><td>
+
+Application ID created during the Adobe Sign account configuration.
+
+</td></tr></tbody>
+</table>    4.  Click **Update**.
+
+2.  From your Adobe Sign account, create a webhook with these configurations.
+
+    1.  Enter the target URL in **URL** in this format: `https://<instance-name>.service-now.com/api/sn_adobesign_spoke/adobesign_webhook`.
+
+    2.  Enter `Agreement all events` and `Mega Sign all events` in **Events**.
+
+    3.  Select all the required agreement events in **Notification Parameters**.
+
+        See the [Adobe Sign development](https://helpx.adobe.com/sign/web/developers/webhooks/create.html) documentation for more information about creating webhooks in your Adobe Sign account.
 
 
 ### Result
 
-Webhook is created in your Adobe Sign account and signing events in Adobe Sign are updated in the tables of the Adobe Sign spoke.
+Adobe Sign creates the webhook in your account, and the registration handshake with the spoke is completed successfully.
+
+**Note:** If the handshake fails, an error message is logged indicating that Adobe Sign rejected the webhook registration handshake, along with the reason for the failure.
 
 ## Configure a connection for the Adobe Sign spoke
 
@@ -239,4 +269,13 @@ Ensure that the groups are setup and configured with their respective connection
 ### Result
 
 Details of all documents specific to the required Adobe Sign groups are synchronized with ServiceNow.
+
+**Note:**
+
+If the agreement status isn't updating or participants aren't being added, check the following
+
+1.  Confirm that the webhook is configured correctly. An incorrect configuration prevents the status from updating.
+2.  Confirm that the webhook is actually being received from Adobe Sign.
+3.  If the webhook is received but the update still doesn't happen, it may be failing validation.
+4.  To check validation, review the client details table. Validation is performed using the Client ID or the Auth Key from the webhook headers.
 

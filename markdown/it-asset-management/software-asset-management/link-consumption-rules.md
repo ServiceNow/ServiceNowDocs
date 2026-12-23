@@ -7,7 +7,7 @@ release: zurich
 product: Software Asset Management
 classification: software-asset-management
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
 breadcrumb: [Using Software Asset Workspace, Software Asset Management, IT Asset Management]
 ---
@@ -17,6 +17,11 @@ breadcrumb: [Using Software Asset Workspace, Software Asset Management, IT Asset
 After you've created a consumption rule, you must link the rule to one or more entitlements.
 
 ## Before you begin
+
+Make sure that the following items exist:
+
+-   A consumption rule. For more information, see [Create consumption rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/create-consumption-rule.md).
+-   A software entitlement that uses a license metric that supports consumption rules.
 
 Consumption rules aren't supported for the following license metrics:
 
@@ -31,7 +36,7 @@ Role required: sam\_user
 
 ## Procedure
 
-1.  Navigate to **Software Asset Workspace** &gt; **License operations**.
+1.  Navigate to **Software Asset Workspace** &gt; **License operations** &gt; **Licensing** &gt; **Software entitlements**.
 
 2.  Open the entitlement to which you want to link the consumption rule.
 
@@ -43,13 +48,42 @@ Role required: sam\_user
 
 5.  On the form, fill in the fields.
 
-    |Field|Description|
-    |-----|-----------|
-    |**Software entitlement**|The software entitlement to which you’re linking the consumption rule.|
-    |**Consumption rule**|The consumption rule that you want to link this entitlement to.|
-    |**License pool**|License pool associated to the consumption rule. A license pool is a reservation of rights for a group entity defined on a consumption rule.|
+<table id="choicetable_opb_b1n_jvb"><thead><tr><th align="left" id="d248968e138">
 
-6.  Select **Save**,
+Field
+
+</th><th align="left" id="d248968e141">
+
+Description
+
+</th></tr></thead><tbody><tr><td id="d248968e147">
+
+**Software entitlement**
+
+</td><td>
+
+The software entitlement to which you’re linking the consumption rule.
+
+</td></tr><tr><td id="d248968e156">
+
+**Consumption rule**
+
+</td><td>
+
+The consumption rule that you want to link this entitlement to.
+
+</td></tr><tr><td id="d248968e165">
+
+**License pool**
+
+</td><td>
+
+Number of rights to reserve for the entities defined in the consumption rule. This field is optional. If you leave it empty, the entities can still consume rights, but no rights are set aside for them.**Note:** If the **Unrestricted consumption** check box is selected on the entitlement, every consumption rule linked to the entitlement must have a license pool.
+
+For more information about license pools, see [Reconciliation of licenses across global entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/reconcile-licenses-global-entities.md).
+
+</td></tr></tbody>
+</table>6.  Select **Save**.
 
     The consumption rule appears in the Entitlement Consumption Rules related list.
 

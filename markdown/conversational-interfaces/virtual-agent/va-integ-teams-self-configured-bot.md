@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-07-13"
 reading_time_minutes: 3
 breadcrumb: [Specialized VA integrations for Teams, Integrate VA with Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrating Virtual Agent with Microsoft Teams using the self-configured bot

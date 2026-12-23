@@ -52,6 +52,8 @@ Role required: sn\_apw\_advanced.eap\_user
 
     4.  Select **Apply**.
 
+        **Note:** Filter conditions apply only to the team you're viewing. When you select a different team, the filter resets, and you must apply the conditions again.
+
 5.  For an ART, you can personalize the grouping of the work items by Planning Interval or Team.
 
     \[Omitted image "eap-backlog-art-personalize.png"\] Alt text: Group items on ART Backlog by team or planning interval.

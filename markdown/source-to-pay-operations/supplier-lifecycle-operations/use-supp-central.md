@@ -45,7 +45,7 @@ As a supplier contact, you can start a chat session from the Supplier Collaborat
 Manage documents by uploading, updating and downloading the required documents from the Supplier Collaboration Portal.
 -   **[Complete a risk assessment from the Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/supplier-lifecycle-operations/complete-risk-assessments.md)**  
 As a supplier contact, you can view and complete your assigned risk assessments to help the supplier manager in evaluating a supplier before onboarding them.
--   **[Create a Universal Request from the Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/sourcing-and-procurement-operations/create-universal-request.md)**  
+-   **[Create a Universal Request from the Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/supplier-lifecycle-operations/create-universal-request-slo.md)**  
 Create a Universal Request to raise issues that do not fit into predefined case types or involve multiple departments.
 
 **Parent Topic:**[Use Supplier Lifecycle Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/supplier-lifecycle-operations/use-supp-mgmt.md)

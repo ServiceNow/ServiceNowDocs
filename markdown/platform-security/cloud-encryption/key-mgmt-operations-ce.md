@@ -62,7 +62,7 @@ Roles required: sn\_kmf.admin or sn\_kmf.cryptographic\_manager
 
 5.  Return to the Key Management Operations screen to refresh the Cloud Encryption Key Metadata table.
 
-    Entries are listed for the current active key and the key that is being generated to rotate in place of the current active key. See [Key Management Framework key life-cycle states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/key-life-cycle-states.md) for the different available states.
+    Entries are listed for the current active key and the key that is being generated to rotate in place of the current active key. See  for the different available states.
 
     The active key is listed with a key version of 0 and the generated key has a version of 1.
 

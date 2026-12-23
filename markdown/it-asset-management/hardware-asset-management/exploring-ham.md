@@ -20,8 +20,6 @@ Learn more about Hardware Asset Management by reviewing the benefits that it can
 
 Hardware Asset Management enables you to track and manage the end-to-end life-cycle of all your organizational assets such as hardware and consumables. You can simplify every stage of the asset life-cycle with prescriptive workflows and tasks. Asset tagging, assigning ownership, and location tracking of the asset mitigate the risk of asset loss. Hardware Asset Management can also identify unapproved hardware assets and ensure compliance with established policies and regulations of your organization.
 
-\[Omitted image "ham-architecture-dia.svg"\] Alt text: HAM architecture diagram showing the HAM tables, workflows, and better together solutions
-
 ## Hardware Asset Management benefits
 
 |Benefit|Feature|Users|
@@ -47,6 +45,8 @@ Hardware Asset Management enables you to track and manage the end-to-end life-cy
 |Receive hardware and consumable assets at stockrooms from any workflow at a centralized location|[Receiving hardware and consumable assets at stockrooms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/hardware-asset-management/stockroom-receiving-ham.md)|Asset managers/ Inventory users|
 |Assess how effectively and efficiently assets fulfill their intended functions within your organization using the Asset performance reports.|[Asset performance reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/hardware-asset-management/asset-performance-reports-ham.md)|Asset managers|
 |Track and manage stockrooms efficiently by evaluating the inventory reports.|[Inventory reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/hardware-asset-management/manage-stockroom-inventory-report-ham.md)|Inventory users|
+
+**Note:** To know more about HAM tables, workflows, and better together solutions, see [Hardware Asset Management architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/hardware-asset-management/ham-architecture.md).
 
 ## Using Guided Setup to implement Hardware Asset Management
 

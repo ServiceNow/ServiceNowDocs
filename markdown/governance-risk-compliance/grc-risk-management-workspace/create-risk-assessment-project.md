@@ -86,7 +86,7 @@ Assessors
 
 </td><td>
 
-User who is responsible for assessing the project. This field appears only when **Users** is selected from **Assessor type**.
+User who is responsible for assessing the project. This field appears only when **Users** is selected from **Assessor type**. The user must have the sn\_risk\_advanced.ara\_assessor role.
 
 </td></tr><tr><td>
 
@@ -140,7 +140,9 @@ Watchlist users from entity
 Watchlist users from the assessable entity stakeholders list. This field appears only when **Entity stakeholder** is selected from **Watchlist type**.
 
 </td></tr></tbody>
-</table>        The project moves to the Scope risk stage and you can see a list of risks mapped from the underlying entities.
+</table>        To assign the assessor, select the assessor type, and then fill in the field that matches it. When the project moves to the Assess stage, the assessor is set on each assessment.
+
+        The project moves to the Scope risk stage and you can see a list of risks mapped from the underlying entities.
 
 6.  To add risks in the Scope risk stage, you can do the following:
 

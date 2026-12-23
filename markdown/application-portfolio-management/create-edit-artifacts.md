@@ -28,7 +28,7 @@ Role required: sn\_apm.apm\_user
     -   To edit an existing artifact, click the name of that artifact.
 3.  On the form, fill in the fields.
 
-    For field information, see [Create architectural artifact form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/architectural-artifact-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/architectural-artifact-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/architectural-artifact-form.md).
 
 4.  Click **Submit** or **Update**.
 

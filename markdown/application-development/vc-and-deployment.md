@@ -9,6 +9,7 @@ last_updated: "2026-06-05"
 reading_time_minutes: 5
 keywords: [vibe coding, AI-assisted development, deployment, workflow, collaborative design, AI-driven app development, review and testing, deployment approval, autonomous checks, Git-based source control, update sets, application packaging, scoped applications, CI/CD]
 breadcrumb: [Develop, Agentic development, Agentic development on the ServiceNow AI Platform, Developing your application, Building applications]
+category: Application Development
 ---
 
 # Agentic development and deployment

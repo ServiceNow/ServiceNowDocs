@@ -1,6 +1,6 @@
 ---
 title: Datasets
-description: Explore the datasets in detail with examples.
+description: Explore the datasets in Super Intelligence Control Tower in detail with examples.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/ai-datasets.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Definitions of AI asset inventory, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Definitions of AI asset inventory, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Datasets
 
-Explore the datasets in detail with examples.
+Explore the datasets in Super Intelligence Control Tower in detail with examples.
 
 A dataset is a collection of data used to train or evaluate an AI model. You can think of it as a large spreadsheet with rows representing examples and columns for features or labels. Datasets can also come in other formats, such as images, audio, or video. They help models learn patterns and decide.
 

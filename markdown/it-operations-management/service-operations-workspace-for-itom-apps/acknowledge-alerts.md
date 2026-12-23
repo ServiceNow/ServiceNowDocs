@@ -36,15 +36,15 @@ Use Acknowledge to denote that the alert is known, and can temporarily be ignore
 
     You can acknowledge alerts regardless of whether you are working in the main pane or in the preview panel. The preview panel opens only when a single alert or alert group is selected.
 
-<table id="choicetable_s4j_1yg_vzb"><thead><tr><th align="left" id="d538805e97">
+<table id="choicetable_s4j_1yg_vzb"><thead><tr><th align="left" id="d553503e97">
 
 Location
 
-</th><th align="left" id="d538805e100">
+</th><th align="left" id="d553503e100">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d538805e106">
+</th></tr></thead><tbody><tr><td id="d553503e106">
 
 **The Express List pane**
 
@@ -61,7 +61,7 @@ To display the individual alerts inside a group, select the chevron icon \(\[Omi
 2.  From the **Close** drop-down list at the top right of the alert list, select **Acknowledge**.
 
 
-</td></tr><tr><td id="d538805e159">
+</td></tr><tr><td id="d553503e159">
 
 **The Express List preview panel for group alerts**
 

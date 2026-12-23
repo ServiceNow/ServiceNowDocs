@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 2
-breadcrumb: [Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Using value templates
@@ -69,15 +69,15 @@ Daily AI use case invocations \(Usage\) x average time per invocation \(Time\) x
 
 </td></tr></tbody>
 </table>-   **[Create a new value template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/create-new-value-template.md)**  
-Add a value template to define, calculate, and track the value delivered by an AI asset.
+Add a value template to define, calculate, and track the value delivered by an AI asset in Super Intelligence Control Tower.
 -   **[Edit a value template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/edit-value-template.md)**  
-Edit a value template to update how value is calculated for AI assets.
+Edit a value template in Super Intelligence Control Tower to update how value is calculated for AI assets.
 -   **[Create a new value template mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/create-value-template-mapping.md)**  
-Create a value template mapping for an AI asset to standardize the usage of templates.
+Create a value template mapping for an AI asset to standardize the usage of templates in Super Intelligence Control Tower.
 -   **[Assign a default template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/assign-default-template.md)**  
-Assign a template as default to an AI system.
+Assign a template as default to an AI system in Super Intelligence Control Tower.
 -   **[Review a value template mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/review-value-template-mapping.md)**  
-Review and approve value template mapping for an AI asset.
+Review and approve value template mapping for an AI asset in Super Intelligence Control Tower.
 
-**Parent Topic:**[Using Control Tower \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/using-ai-control-tower.md)
+**Parent Topic:**[Using Super Intelligence Control Tower \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/using-ai-control-tower.md)
 

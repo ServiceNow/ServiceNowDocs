@@ -8,7 +8,7 @@ product: SaaS License Management
 classification: saas-license-management
 topic_type: concept
 last_updated: "2025-08-12"
-reading_time_minutes: 9
+reading_time_minutes: 8
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management]
 ---
 
@@ -212,15 +212,15 @@ If you’re using Software Asset Workspace, the option to create the Google Work
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d42290e716">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d44234e716">
 
 Interface
 
-</th><th align="left" id="d42290e719">
+</th><th align="left" id="d44234e719">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d42290e725">
+</th></tr></thead><tbody><tr><td id="d44234e725">
 
 **Core UI**
 
@@ -231,7 +231,7 @@ Action
 3.  Select **Google Workspace Integration Profile**.
 
 
-</td></tr><tr><td id="d42290e767">
+</td></tr><tr><td id="d44234e767">
 
 **Software Asset Workspace**
 
@@ -261,12 +261,6 @@ Action
     -   The **Download subscriptions** check box is selected by default and you can't clear it.
 
     -   The **Download Activity** check box is selected by default. If you clear it, the activity scheduled job **SAM - Refresh &lt;displayname&gt; Events** isn't created.
-
-        In the **Analyze user activity from** field, you can also select the date and time starting from when you want to analyze the user activity. By default, you can analyze user activity up to 60 days before the current date and view events performed by individual users from the time you create this profile.
-
-        **Note:** Software Asset Management pulls the events from the time that you start analyzing user activity irrespective of the profile creation date.
-
-        You can modify this value in the Last activity threshold field of your software reclamation rules. For more information, see [Review a software reclamation rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/saas-license-management/add-reclamation-rule-sub.md).
 
     -   The **Reclaim subscriptions** check box is selected by default. If you don't want to reclaim subscriptions, you can clear this check box. If you clear it, the removal candidates are created but the reclaim subscription subflow isn't triggered or the reclamation process isn't initiated.
 

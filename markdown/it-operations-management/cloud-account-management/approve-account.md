@@ -7,7 +7,7 @@ release: zurich
 product: Cloud Account Management
 classification: cloud-account-management
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Creating a cloud account, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
 ---
@@ -20,14 +20,23 @@ Approve or deny a cloud account request as an approver. A notification email is 
 
 Role required: sn\_itom\_cam.cw\_approver
 
+## About this task
+
+Approvers don't have access to the Cloud Workspace home page. As an approver, you work from the list of requests that are pending your approval.
+
 ## Procedure
 
-1.  Navigate to **All** &gt; **Cloud Workspace** &gt; **View accounts**.
+1.  Navigate to **All** &gt; **Cloud Workspace** &gt; **Manage and Configure** &gt; **Requests** &gt; **Pending approvals**.
 
-2.  Select **Requests** &gt; **Pending approvals**.
+2.  Review the request and select **Approve** or **Deny**.
 
-3.  Review the request and select **Approve** or **Deny**.
+3.  Confirm your decision.
 
-4.  Confirm your decision.
+    The following email notifications are sent:
 
+    -   SA Approved Notification: sent to the requester when the request is approved for provisioning.
+    -   Approved Notification: sent to the ITOM CW Admin Group when the request is approved for provisioning.
+    -   Denied Notification: sent to the requester when the request is denied.
+
+**Parent Topic:**[Creating a cloud account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/cloud-account-management/creating-an-account.md)
 

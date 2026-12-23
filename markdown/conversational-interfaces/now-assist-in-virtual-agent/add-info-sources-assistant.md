@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-03-18"
 reading_time_minutes: 6
 breadcrumb: [Create a chat assistant, View assistants, Configuring assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Assign search sources to a chat assistant
@@ -40,7 +41,7 @@ Each assistant has its own search configuration. If you have configured AI Searc
     -   Knowledge base articles
     **Note:** By default, portals and mobile apps that use enhanced chat with a dynamic, movable, and resizable chat window inherit the search sources assigned to the assistant, as listed in the following table. This configuration helps ensure that answers returned in portals and mobile apps are consistent with those returned by the assistant.
 
-    If you need different search behavior for portals or mobile apps, you can turn off this setting. When deactivated, enhanced chat uses the portal or mobile app search profile instead of the assistant's search sources, allowing the portal/mobile experience to return answers that differ from the assistant.
+    If you need different search behavior for portals or mobile apps, turn off the **For portals or mobile experiences using enhanced chat, override portal/mobile search sources with these sources** setting. When deactivated, enhanced chat uses the portal or mobile app search profile instead of the assistant's search sources, allowing the portal/mobile experience to return answers that differ from the assistant.
 
     In the **Include AI Responses** column:
 

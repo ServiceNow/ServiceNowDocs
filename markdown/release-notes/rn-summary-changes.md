@@ -1,16 +1,16 @@
 ---
-title: Changes to Zurich features and products
+title: What's changed
 description: Cumulative release notes summary on changes to Zurich features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/rn-summary-changes.html
 release: zurich
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 257
-breadcrumb: [Release notes summaries for Zurich features, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 256
+breadcrumb: [Release summaries]
 ---
 
-# Changes to Zurich features and products
+# What's changed
 
 Cumulative release notes summary on changes to Zurich features and products.
 
@@ -283,7 +283,7 @@ Methods
 
 </th></tr></thead><tbody><tr><td>
 
-[GlideSysAttachment - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_GlideSysAttachmentScopedAPI.md)
+
 
 </td><td>
 
@@ -295,7 +295,7 @@ Support for copying any attributes from source attachment records and deleting a
 
 </td></tr><tr><td>
 
-[IdentificationEngine - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/IdentificationEngineScopedAPI.md)
+
 
 </td><td>
 
@@ -305,7 +305,7 @@ Enable the **referenceItems** properties of the incoming payload to be populated
 
 </td></tr><tr><td>
 
-[ProducerV2 - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/ProducerV2ScopedAPI.md)
+
 
 </td><td>
 
@@ -313,7 +313,7 @@ send\(\) - Added a return value and error handling.
 
 </td></tr><tr><td>
 
-[RESTMessageV2 - Scoped, Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_RESTMessageV2API.md)
+
 
 </td><td>
 
@@ -330,7 +330,7 @@ Methods
 
 </th></tr></thead><tbody><tr><td>
 
-[GlideAggregate - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_GlideAggregateAPI.md)
+
 
 </td><td>
 
@@ -345,7 +345,7 @@ Remove support for groups in Dynamic Schema.-   addAggregate\(\)
 
 </td></tr><tr><td>
 
-[GlideDynamicAttribute - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/GlideDynamicAttributeAPI.md)
+
 
 </td><td>
 
@@ -361,7 +361,7 @@ Remove GlideTransientDynamicAttribute API documentation because GlideDynamicAttr
 
 </td></tr><tr><td>
 
-[GlideRecord - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_GlideRecordAPI.md)
+
 
 </td><td>
 
@@ -380,7 +380,7 @@ Remove support for groups in Dynamic Schema.-   addQuery\(\)
 
 </td></tr><tr><td>
 
-[GlideSysAttachment - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/GlideSysAttachmentGlobalAPI.md)
+
 
 </td><td>
 
@@ -392,7 +392,7 @@ Support for copying any attributes from source attachment records and deleting a
 
 </td></tr><tr><td>
 
-[IdentificationEngineScriptableApi - Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_IdentEngineScriptAPI.md)
+
 
 </td><td>
 
@@ -402,7 +402,7 @@ Enable the **referenceItems** properties of the incoming payload to be populated
 
 </td></tr><tr><td>
 
-[RESTMessageV2 - Scoped, Global](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/server-api-reference/c_RESTMessageV2API.md)
+
 
 </td><td>
 
@@ -481,7 +481,7 @@ The Downstream risks related list on the entity record page has been renamed Ris
 In the classic UI, the Summary section on the risk event record has been renamed Impacts.In the Risk Workspace, the Summary section on the risk event overview page has been renamed Impacts and approvals.
 
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
 The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -608,7 +608,7 @@ App Engine Management Center
 
 </td><td>
 
--   **[Release management tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/aemc-user-interface.md)**
+-   **Release management tab**
 
 Starting with version 28.2.1 of AEMC, you can manage your ReleaseOps deployments in the **Release management** tab of AEMC.
 
@@ -619,7 +619,7 @@ App Engine Studio
 
 </td><td>
 
--   **[Granular configuration admin roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/aes-personas-roles.md)**
+-   **Granular configuration admin roles**
 
 Several new granular admin roles enable developers to complete administrative configuration tasks without requiring the full admin role.
 
@@ -758,7 +758,7 @@ Build Agent
 The input field for Build Agent prompts and instructions now expands to accommodate longer text entries.
 
 
--   **[Build Agent in ServiceNow Studio UI updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/access-build-agent.md)**
+-   **Build Agent in ServiceNow Studio UI updates**
 
 Several changes have been made to how you access Build Agent in ServiceNow Studio:
 
@@ -766,37 +766,37 @@ Several changes have been made to how you access Build Agent in ServiceNow Studi
     -   To open an existing conversation, select the Conversations icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel.
     -   The Build Agent panel now opens on the Navigator panel of ServiceNow Studio.
 
--   **[Organized settings with tabs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-configure-settings.md)**
+-   **Organized settings with tabs**
 
 Find Build Agent easier now that the Settings panel has tabs: **General**, **Skills**, **Rules**, and **MCP**.
 
 
--   **[ServiceNow Otto rebrand](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **ServiceNow Otto rebrand**
 
 ServiceNow Otto is the new AI experience brand. This change is reflected in the name of ServiceNow products, including Build Agent. Your product entitlements remain unchanged. Check your entitlements to determine your access to specific features.
 
--   **[Licensing change for in-app agents and skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-about-creating-in-app-agents.md)**
+-   **Licensing change for in-app agents and skills**
 
 Only users with Build Agent - Prime can create agents and skills.
 
 
--   **[Enhanced semantic metadata search tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/build-agent-tools.md)**
+-   **Enhanced semantic metadata search tool**
 
 An updated semantic metadata search tool improves performance replaces the previous semantic search tool.
 
 
--   **[New button prompt to add AI to an app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-a-new-application-using-build-agent.md)**
+-   **New button prompt to add AI to an app**
 
 A new **Add AI** button when you first open the Build Agent chat panel starts a guided conversation to help you define and generate a skill or agent.
 
 **Note:** You must have a ServiceNow Otto for Creator license for the new button to appear.
 
--   **[Open Build Agent from ServiceNow Studio banner](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/access-build-agent.md)**
+-   **Open Build Agent from ServiceNow Studio banner**
 
 A new icon in the ServiceNow Studio application banner provides another way to access Build Agent.
 
 
--   **[Improved checkpoint and update set management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ba-conversational-change-log.md)**
+-   **Improved checkpoint and update set management**
 
 Build Agent handles checkpoints and update sets differently in the following ways:
 
@@ -804,16 +804,16 @@ Build Agent handles checkpoints and update sets differently in the following way
     -   Checkpoint 1 is the base update set for all subsequent changes.
     -   Update sets use human-readable naming.
 
--   **[Generated artifact preview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/edit-an-existing-application-using-build-agent.md)**
+-   **Generated artifact preview**
 
 Preview generated tables, flows, and scripts that Build Agent creates in ServiceNow Studio so you can review and approve changes inline before saving or committing them to the application.
 
 
--   **[Build Agent version parity for PDIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **Build Agent version parity for PDIs**
 
 Personal development instances \(PDIs\) are now updated to match the latest Build Agent version, delivering a consistent experience across both personal and production-track instances. Developers testing and building on PDIs have access to the same capabilities available in production environments.
 
--   **[Updated interaction limits](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **Updated interaction limits**
 
 To provide developers more room to iterate, the following Build Agent limits have been increased:
 
@@ -824,7 +824,7 @@ To provide developers more room to iterate, the following Build Agent limits hav
 
 
 
--   **[Support for global scope](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/exploring-build-agent.md)**
+-   **Support for global scope**
 
 Build apps and metadata in the global scope.
 
@@ -906,7 +906,7 @@ Career Conversations
 
 </td><td>
 
--   **[AI Agents button to create a growth conversation using Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/agentic-wf-conversations-na-td.md)**
+-   **AI Agents button to create a growth conversation using Now Assist**
 
 A **Plan conversation with AI** button is added to the Career Conversations home page.
 
@@ -1398,9 +1398,9 @@ Use Control Tower on a domain-separated instance. In Security, detail pages for 
 
 Agent status is renamed to Access posture on the Security tab for an AI asset. Also, Detection time is now the first column in the list of events.
 
--   **[Design-time metrics reorganized into subtabs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/gov-sec-reference.md)**
+-   **[Design-time metrics reorganized into sub-tabs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/gov-sec-reference.md)**
 
-Design-time metrics are organized into three subtabs: AI security posture, AI vulnerabilities, and AI validation. If the AI Security Exposure Management plugin isn't installed, use the source dropdown to filter the metrics by asset source \(for example, ServiceNow or AWS Bedrock\).
+Design-time metrics are organized into three sub-tabs: AI security posture, AI vulnerabilities, and AI validation. If the AI Security Exposure Management plugin isn't installed, use the source dropdown to filter the metrics by asset source \(for example, ServiceNow or AWS Bedrock\).
 
 -   **[Governing AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/gov-sec-ai-asset.md)**
 
@@ -1501,7 +1501,7 @@ You can now modify asset details fields directly on the **Details** tab of your 
 The lists of related assets in each AI asset record has moved from the **Related assets** tab to the **Details** tab.
 
 
--   **[Security &amp; privacy tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/security-privacy-tab.md)**
+-   **[Security &amp; privacy tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/security-privacy-tab.md)**
     -   The Autonomous vs. supervised AI tools chart has been removed.
     -   The Prompt injection, Offensive content, and Sensitive data tabs have been removed and replaced by Access and Guardrails tabs. Metrics have been reorganized into those two tabs.
     -   In **Configurations**, under **Data**, the **Data privacy** tab was renamed to **Security &amp; privacy**. In that tab, the data leak detection and anonymization section was renamed to sensitive data input and anonymization.
@@ -1528,7 +1528,7 @@ Creator Studio
 
 </td><td>
 
--   **[Deleting questions from unpublished forms removes the record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/creator-studio-delete-forms-questions.md)**
+-   **Deleting questions from unpublished forms removes the record**
 
 When you delete a question from an unpublished form, the record for the question is now also removed from the ServiceNow AI Platform.
 
@@ -1705,11 +1705,11 @@ Decision tables
 
 </td><td>
 
--   **[Manage decision tables in Excel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/manage-decision-tables-ms-excel.md)**
+-   ****
 
 Decision table exports now apply the access control lists \(ACLs\) to the data that's exported. Access is determined by the ACLs on the referenced table. This issue is related to PRB2067404.
 
--   **[Decision tables roles and permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/configuring-decision-builder.md)**
+-   ****
 
 Delegated developers can now create, read, edit, and delete decision tables that belong to an application they have delegated developer access to. This issue is related to PRB2065210.
 
@@ -1805,7 +1805,7 @@ Developer Sandboxes
 
 </td><td>
 
--   **[Upgrade enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/dev-sbx-clone-upgrade-info.md)**
+-   **Upgrade enhancements**
 
 Automatic backups for upgrades are now working correctly. This issue is related to PRB2017438.
 
@@ -2109,7 +2109,7 @@ Employee Slate
 
 </td><td>
 
--   **[Edit widgets inline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/eslate-configure-browse-pages-inline-config.md)**
+-   ****
 
 Instance options to customize widgets on the home page and topic pages are no longer available. Customize your portal pages with the Admin editor.
 
@@ -2136,11 +2136,11 @@ Encryption Key Management
 Coral is now the default theme for new portal, web, and mobile experiences with Next Experience or Core UI enabled. This theme provides a fresh look and feel, featuring brand-neutral illustrations to enhance your user experience. A dark theme option is available for web and mobile experiences.
 
 
--   **[Updates to GlideEncrypter functionality](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/glideencrypter-deprecation.md)**
+-   **Updates to GlideEncrypter functionality**
 
 The GlideEncrypter API has been updated to use AES256-GCM encryption via the Key Management Framework. If needed, your instance can be changed to use legacy 3DES encryption, but this task can only be done by ServiceNow support.
 
--   **[Disable GlideEncrypter on your instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/check-3des.md)**
+-   **Disable GlideEncrypter on your instance**
 
 GlideEncrypter can be enabled or turned off using the **glide.security.glideencrypter.allow** system property. This property is unavailable on new Zurich instances, but administrators with the security\_admin role can edit this property in upgraded instances. When this system property is set to **false**, users see this error when attempting to run GlideEncrypter.
 
@@ -2574,23 +2574,23 @@ Flows, subflows, and actions in Workflow Studio
 
 Coral is now the default theme for new portal, web, and mobile experiences with Next Experience or Core UI enabled. This theme provides a fresh look and feel, featuring brand-neutral illustrations to enhance your user experience. A dark theme option is available for web and mobile experiences.
 
--   **[Display flow recommendations in flow diagramming view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/exploring-flow-recommendations.md)**
+-   **Display flow recommendations in flow diagramming view**
 
 Get a list of recommendations for the next item in your flow while in a flow diagramming view.
 
--   **[Launch the flow debugger from an updated button](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/flow-debugger.md)**
+-   **Launch the flow debugger from an updated button**
 
 Start the flow debugger from an updated button.
 
--   **[Open conversational subflow settings from an updated button](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/configure-subflow-conversation-settings.md)**
+-   **Open conversational subflow settings from an updated button**
 
 The option to open subflow conversational settings has moved from the more action menu to the sidebar.
 
--   **[Open conversational action settings from an updated button](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/configure-action-conversation-settings.md)**
+-   **Open conversational action settings from an updated button**
 
 The option to open action conversational settings has moved from the more action menu to the sidebar.
 
--   **[See event sources from a new menu](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/manage-external-event-sources.md)**
+-   **See event sources from a new menu**
 
 Create, read, update, or delete external event sources with the Event sources menu. An Event sources menu has been added to a panel of the spokes page that appears after you select a spoke under the **Integrations** tab.
 
@@ -3026,7 +3026,7 @@ Coral is now the default theme for new portal, web, and mobile experiences with 
 
 Enable more detailed logging in the Stream Connect logs with the **glide.ih.kafka.stream\_connect.debug** property. This property replaces the **glide.ih.kafka.debug.consume** property.
 
--   **[Spoke Generator license changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/spoke-builder.md)**
+-   **Spoke Generator license changes**
 
 Starting with Zurich, the Spokes list page and Spoke details pages are a part of the ServiceNow Integration Hub Starter Pack. To create a spoke using OpenAPI or Postman collection specification or Now Assist, you need a ServiceNow Integration Hub Professional license in your prod and sub-prod environments.
 
@@ -3052,11 +3052,11 @@ Interview management
 
 </td><td>
 
--   **[Schedule an interview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/schedule-interview.md)**
+-   ****
 
 Schedule interviews more efficiently with auto-populated template variables that reduce manual email editing.
 
--   **[Manage interviews](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/manage-interviews-recruiter.md)**
+-   ****
 
 Track applicants' responses to interview invites on interviews records directly.
 
@@ -3071,7 +3071,7 @@ Journey designer
 
 Coral is now the default theme for new portal, web, and mobile experiences with Next Experience or Core UI enabled. This theme provides a fresh look and feel, featuring brand-neutral illustrations to enhance your user experience. A dark theme option is available for web and mobile experiences.
 
--   **[Cancel Journey Accelerator Journeys](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cancel-ja-journeys.md)**
+-   **Cancel Journey Accelerator Journeys**
 
 Journey owners having access to Journey Accelerator only journeys now have a **Cancel** option instead of the **Delete** option in the Employee Center portal.
 
@@ -3158,7 +3158,7 @@ Lifecycle Events
 
 </td><td>
 
--   **[HR Lifecycle Events Case Logs table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/le-logging.md#section_jjn_ffv_rfc)**
+-   **HR Lifecycle Events Case Logs table**
 
 Lifecycle Events records each log entry to the HR Lifecycle Events Case Logs \[sn\_hr\_le\_case\_log\] table. Lifecycle Events administrators can access this table by selecting **Show execution logs** from the Related Links section in a Lifecycle Events case.
 
@@ -3176,11 +3176,11 @@ Coral is now the default theme for new portal, web, and mobile experiences with 
 
 -   **[Dynamic artifact detection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/lw-dynamic-artifact-detection.md)**
 
-Dynamic artifact detection enables Localization Workspace to identify all translatable content, including your custom artifacts. From version 1.1.0.
+Dynamic artifact detection enables Language Governance Center to identify all translatable content, including your custom artifacts. From version 1.1.0.
 
 -   **[Status synchronization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/lw-status-synchronization.md)**
 
-With status synchronization, you see the same status for your translation request in Localization Workspace as you see for the corresponding project in Localization Framework \(Submitted, In progress, Complete\). From version 1.1.0.
+With status synchronization, you see the same status for your translation request in Language Governance Center as you see for the corresponding project in Localization Framework \(Submitted, In progress, Complete\). From version 1.1.0.
 
 
 </td></tr><tr><td>
@@ -3229,7 +3229,7 @@ Mentoring
 
 </td><td>
 
--   **[Create a Mentoring program](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/create-mentoring-pgm.md)**
+-   ****
 
 The multiple mentoring program enables mentor admins to configure multiple programs that can run at the same time. It enables admins to restrict access based on employee criteria. The multiple mentoring program enables employees to choose and enroll in available mentoring programs, edit their preferences, search for mentors, and send connection requests.
 
@@ -3405,7 +3405,7 @@ Now Assist for Vulnerability Response
 Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -3463,16 +3463,16 @@ The Now LLM Service is no longer the default model provider for new or inactive 
 The default model provider for contract metadata extraction, contract analysis, and contract obligation extraction is Azure OpenAI.
 
 
--   **[Improved missing clause detection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cncore-NA-review-land.md)**
+-   **Improved missing clause detection**
 
 Missing clause detection in contract revision using the contract analysis skill has been enhanced for accuracy. The setup, configuration, and review experience remains unchanged across all supported workspaces.
 
 
--   **[Configure use case mappings for metadata and obligation extraction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-na-usecase-mappings-me.md)**
+-   **Configure use case mappings for metadata and obligation extraction**
 
 Clear the **Contracts created from contract request** check box on the use case mapping forms for the contract metadata extraction and contract obligation extraction skills to extract metadata and obligations form signed contracts that are uploaded directly on a contract record.
 
--   **[Use conversational contract search and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-agentic-use-conv-search.md)**
+-   ****
 
 The Now Assist powered conversational search feature's improved experience enables you to:
 
@@ -3486,13 +3486,13 @@ The conversational search feature does not support searching within contract doc
 Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
     -   New customers: When you install an AI product, designated skills are turned on automatically.
     -   Existing customers who are upgrading \(starting with Australia Early Access\): Any previously unconfigured skill is turned on automatically \(the skill was never configured and turned on, then turned off again\). Previously configured skills that were turned on, then off, remain inactive.
--   **[Enhanced Manage contract repository agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-na-reminder-agentic-wf.md)**
+-   **Enhanced Manage contract repository agentic workflow**
 
 The manage contract repository agentic workflow has been optimized for enhanced performance. It now utilizes a single agent, the Contract Repository AI agent to extract both contract metadata and obligations from signed contracts, and retrieve required information to calculate the contract reminder date.
 
@@ -3501,11 +3501,11 @@ The manage contract repository agentic workflow has been optimized for enhanced 
 Agentic workflows and AI agents included with your applications require additional security configuration. If you select **Users with selected roles** for your user access security controls for an agentic workflow or AI agent, you must add the installed roles, or they will not execute. See the documentation for the agentic workflow or AI agent for the specific roles you must add.
 
 
--   **[Extract metadata from signed contracts automatically](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/cmpro-na-reminder-agentic-wf.md)**
+-   **Extract metadata from signed contracts automatically**
 
 Use the AI agents in the manage contract repository agentic workflow to automatically extract metadata from signed contracts and calculate the contract reminder dates for contract renewal or termination. You can review the AI results in the contract playbook and update it if necessary before saving it.
 
--   **[Contract metadata extraction use cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/metadata-extraction-use-case.md)**
+-   ****
 
 Support for 14 additional metadata fields in the CM Pro - Contract Metadata Extraction use case is available in the base system.
 
@@ -3538,7 +3538,7 @@ The file size limit for uploading a file using the attachment summarization feat
 
 The document and visual intelligence capabilities used to leverage extraction, question answering, and summarization capabilities for skills created with AI Skill Kit are available to users with the appropriate role\(s\).
 
--   **[Now Assist in Document Intelligence skills are now turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Now Assist in Document Intelligence skills are now turned on by default**
 
 The new default behavior works as follows:
 
@@ -3813,7 +3813,7 @@ Now Assist for Operational Technology Manager \(OTM\) was renamed to Operational
 Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
 The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -3992,15 +3992,15 @@ Playbooks in Workflow Studio
 
 </td><td>
 
--   **[Activate playbooks without a trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/process-automation-designer-triggers.md)**
+-   **Activate playbooks without a trigger**
 
 Configure and activate playbooks without specifying triggers, so that playbooks are only triggered programmatically.
 
--   **[Implement playbooks that are callable by a scriptable API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/process-automation-designer-triggers.md)**
+-   **Implement playbooks that are callable by a scriptable API**
 
 Configure a playbook that executes with an input object instead of requiring the configuration of a trigger record reference and trigger conditions.
 
--   **[Decision activity enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/create-a-decision-activity.md)**
+-   **Decision activity enhancements**
 
 User experience improvements to decision activities:
 
@@ -4011,7 +4011,7 @@ User experience improvements to decision activities:
 
 Enter a combination of text and multiple pills in any rich text / HTML editor container, such as an email body.
 
--   **[ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/now-assist-for-creator-landing.md)**
+-   **ServiceNow Otto**
 
 ServiceNow Otto is the new AI experience brand. This change is reflected in the name of ServiceNow products, including Playbooks. Your product entitlements remain unchanged. Check your entitlements to determine your access to specific features.
 
@@ -4080,7 +4080,7 @@ Privacy Management
 
 </td><td>
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -4273,7 +4273,7 @@ Recruitment workspace
 
 </td><td>
 
--   **[Get overview of recruitment workload](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/recruitment-workspace-oveview.md)**
+-   ****
 
 View all the job requisitions where you're listed as an additional recruiter or recruitment coordinator, on the home page cards and list view in Recruitment workspace. Previously, only the primary recruiter saw these requisitions in Recruitment workspace.
 
@@ -4786,7 +4786,7 @@ The AI indicator is a visual cue that identifies form fields in configurable wor
 Coral is now the default theme for new portal, web, and mobile experiences with Next Experience or Core UI enabled. This theme provides a fresh look and feel, featuring brand-neutral illustrations to enhance your user experience. A dark theme option is available for web and mobile experiences.
 
 
--   **[ECMAScript 2021 \(ES12\) JavaScript mode supports additional scripting features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/api-reference/scripts/javascript-engine-feature-support.md)**
+-   **ECMAScript 2021 \(ES12\) JavaScript mode supports additional scripting features**
 
 Use additional scripting features, including Promises and Async await, in applications or scripts that use the ECMAScript 2021 \(ES12\) JavaScript mode.
 
@@ -4895,7 +4895,7 @@ ServiceNow IDE
 
 </td><td>
 
--   **[New developer themes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-ide-user-interface.md)**
+-   **New developer themes**
 
 Use the Developer Light \(default\) and Developer Dark themes in the ServiceNow IDE. Select a theme from the user settings in the ServiceNow IDE or with the `Preferences: Color Theme` command from the command palette.
 
@@ -4908,7 +4908,7 @@ ServiceNow Lux Lab for VS Code
 
 </td><td>
 
--   **[Page collections renamed page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-page-variant-servicenow-ai-experience-lab-for-vs-code.md)**
+-   **Page collections renamed page variants**
 
 Page collections are now called page variants. The **Lux: Create page variant** command and its prompts and messages use the new name. When you create a page variant in a new project, the extension saves it in the `_variants` folder. In projects that already have a `_collections` folder, the extension continues to create page variants in `_collections`.
 
@@ -4948,7 +4948,7 @@ Starting with Australia Early Access, AI usage measurement is transitioning from
 The **Analytics** tab is now renamed to **Performance**.
 
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -5030,7 +5030,7 @@ Starting with Australia Early Access, AI usage measurement is transitioning from
 
 Agentic workflows and AI agents included with your applications require additional security configuration. If you select **Users with selected roles** for your user access security controls for an agentic workflow or AI agent, you must add the installed roles, or they will not execute. See the documentation for the agentic workflow or AI agent for the specific roles you must add.
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
 The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -5076,7 +5076,7 @@ ServiceNow Otto for Collaborative Work Management \(CWM\) \(CWM\)
 Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -5109,7 +5109,7 @@ Starting with Australia Early Access, AI usage measurement is transitioning from
 
 Agentic workflows and AI agents included with your applications require additional security configuration. If you select **Users with selected roles** for your user access security controls for an agentic workflow or AI agent, you must add the installed roles, or they will not execute. See the documentation for the agentic workflow or AI agent for the specific roles you must add.
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -5227,7 +5227,7 @@ Starting with Australia Early Access, AI usage measurement is transitioning from
 
 Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/aia-role-masking.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/define-sec-controls-aw.md).
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
 The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -5309,15 +5309,15 @@ The Now LLM Service is no longer the default model provider for new or inactive 
 Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
--   **[Functional change](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/employee-issue-resolver-na.md)**
+-   **Functional change**
 
 The resolve HR cases agentic workflow has been broken down into three agentic flows:
 
-    -   [Predict service and transfer HR cases agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/predict-transfer-hrcase.md)
-    -   [Resolve noncritical HR cases agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/employee-issue-resolver-na.md)
-    -   [Resolve critical HR case agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/employee-issue-resolve-critical.md)
+    -   
+    -   
+    -   
 
--   **[Flow name](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/employee-issue-resolver-na.md)**
+-   **Flow name**
 
 The resolve noncritical HR cases workflow has been renamed to the resolve HR cases workflow.
 
@@ -5348,7 +5348,7 @@ The Now LLM Service is no longer the default model provider for new or inactive 
 Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
 The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -5378,7 +5378,7 @@ Starting with Australia Early Access, AI usage measurement is transitioning from
 
 Four AIOps AI agents have been removed from the analyze alert impact agentic workflow because they're now available in the manage alerts autonomously agentic workflow. AI agents for Dynatrace, Kentik, and New Relic remain in the analyze alert impact agentic workflow to help you learn about and respond to alerts.
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
 The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -5500,7 +5500,7 @@ ServiceNow Otto for Legal Service Delivery \(LSD\)
 ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
 
 
--   **[Summarize a legal request or matter by using ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/now-assist-lsd-summarize-case.md)**
+-   ****
 
 Summarization now includes data from extended practice area tables, providing context‑rich summaries for your legal requests and matters.
 
@@ -5510,7 +5510,7 @@ Summarization now includes data from extended practice area tables, providing co
 Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -5548,7 +5548,7 @@ ServiceNow Otto for Operational Sustainability Management Management
 Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
 The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -5804,7 +5804,7 @@ The **Troubleshoot** button is available for alls SaaS integrations on the error
 Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
 The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -5831,7 +5831,7 @@ ServiceNow Otto for Source-to-Pay Operations
 Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -5874,7 +5874,7 @@ The email project summary skill has been renamed to the project insights generat
     -   The **Identify similar demands** button has been added to the demand form to identify and view any similar demands with the identify similar demands skill.
     -   The Similar Demands related list has been added, which displays the list of similar demand records identified by Now Assist.
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
 The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -5962,30 +5962,30 @@ ServiceNow SDK
 
 </td><td>
 
--   **[Get type checking and validation of client-side TypeScript files](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/ui-development-react.md)**
+-   **Get type checking and validation of client-side TypeScript files**
 
 Full-stack TypeScript applications support type checking and validation of `.ts` and `.tsx` files in the `src/client` directory when building applications.
 
 
--   **[Manage dependencies with additional parameters on the dependencies command](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-sdk-cli-commands.md)**
+-   **Manage dependencies with additional parameters on the dependencies command**
 
 Control which dependencies and TypeScript definitions to download with additional parameters on the `now-sdk dependencies` command.
 
--   **[Use additional column types with ServiceNow Fluent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/table-api-now-ts.md)**
+-   **Use additional column types with ServiceNow Fluent**
 
 Use the following additional types of table columns with ServiceNow Fluent APIs: Password2Column, GuidColumn, JsonColumn, NameValuePairsColumn, UrlColumn, EmailColumn, HTMLColumn, FloatColumn, MultiLineTextColumn, DurationColumn, TimeColumn, FieldListColumn, SlushBucketColumn, TemplateValueColumn, and ApprovalRulesColumn.
 
 
--   **[Download TypeScript definitions for script includes used in JavaScript modules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/downloading-dependencies-now-sdk.md)**
+-   **Download TypeScript definitions for script includes used in JavaScript modules**
 
 Download TypeScript definitions for script includes imported in JavaScript modules from an instance using the `now-sdk dependencies` command.
 
--   **[Apply a template to an existing application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-sdk-cli-commands.md)**
+-   **Apply a template to an existing application**
 
 Add template files and directories for development in ServiceNow Fluent using the `--template` parameter with the `now-sdk init` command in an existing application.
 
 
--   **[Automated Test Framework API supports additional test steps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/atf-test-now-ts.md)**
+-   **Automated Test Framework API supports additional test steps**
 
 Use the following test steps with the ServiceNow Fluent Automated Test Framework API.
 
@@ -5994,7 +5994,7 @@ Use the following test steps with the ServiceNow Fluent Automated Test Framework
     -   atf.server.addAttachmentsToExistingRecord
     -   atf.server.runServerSideScript
     -   atf.server.setOutputVariables
--   **[Build command doesn't package build artifacts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/servicenow-sdk-cli-commands.md)**
+-   **Build command doesn't package build artifacts**
 
 Use the `now-sdk pack` or `now-sdk install` commands to package build artifacts. The `now-sdk build` command compiles the source files but doesn't package the build artifacts.
 
@@ -6005,12 +6005,12 @@ ServiceNow Studio
 
 </td><td>
 
--   **[App details page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/app-details-page.md)**
+-   ****
 
 As of version 28.2.1, access to source control integration and collaboration functions on each App details page has moved into the More actions menu. Some icon placement depends on the configuration for each application.
 
 
--   **[Open in Creator Studio link](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/viewing-app-origination-information-in-sns.md)**
+-   **Open in Creator Studio link**
 
 The link to open an app in Creator Studio was previously available on the App details page in the app metadata section. The link is now in the More actions menu.
 
@@ -6021,7 +6021,7 @@ Skills Foundation
 
 </td><td>
 
--   **[Skills Foundation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/employee-service-management/skills-intelligence.md)**
+-   ****
 
 Skills search is powered by AI Search capability instead of machine learning models. You can configure the skill search to be indexed based on the skill name or description or both. For Pro Plus License \(i.e. LLM Integration\) customers, AI search with RAG configuration is provided to power skill search.Multilingual skill support is limited to the languages supported by AI Search, which is fewer than the previously supported 23 languages.Resume parsing is done using Now Assist.ITSM skills previously stored in the CDS plugin were moved back to the seed data plugin.
 
@@ -6223,7 +6223,7 @@ Table Builder
 
 </td><td>
 
--   **[Accessing Table Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/accessing-form-builder.md#section_ulg_1wr_w2c)**
+-   ****
 
 In the search input, enter `tablename.builder`, `tablename.view`, `tablename.sheet`, or `tablename.flow` to access the table directly.
 
@@ -6454,15 +6454,15 @@ UI Builder
 
 </td><td>
 
--   **[Use the floating Now Assist panel to streamline your workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/uib-now-assist-panel.md)**
+-   **Use the floating Now Assist panel to streamline your workflow**
 
 As of UI Builder version 28.2, the fixed Now Assist panel has been replaced with a drag-enabled floating panel improving layout flexibility and workflow visibility.
 
--   **[Specify your page type in the Create a page wizard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/create-page.md)**
+-   **Specify your page type in the Create a page wizard**
 
 As of UI Builder version 28.2, the Create a page wizard now includes a page**Type** dropdown field. This new field helps you to later identify and filter important pages within the Experience view list, especially helpful in large experiences with many pages.
 
--   **[Explore the newly enhanced Experience view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/nav-uib.md)**
+-   **Explore the newly enhanced Experience view**
 
 As of UI Builder version 28.2, the Experience view has improved usability in the following ways:
 
@@ -6471,11 +6471,11 @@ As of UI Builder version 28.2, the Experience view has improved usability in the
     -   Search by name, URL, URL type, or variant, and toggle between filters for a cleaner, more intuitive page list.
     -   Pagination is automatically enabled when 10 or more pages are present.
 
--   **[Add events to track components with unsaved changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/dirty-state-event.md)**
+-   **Add events to track components with unsaved changes**
 
 Use an event to quickly identify modified components.
 
--   **[Configure alerts to auto-dismiss](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/uib-configure-alerts.md)**
+-   **Configure alerts to auto-dismiss**
 
 Enable alerts to auto-dismiss across an experience by configuring all of them in the experience settings or individually through an event.
 
@@ -6713,5 +6713,5 @@ On an entity card, view where data was retrieved from, the scope used during ret
 
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Zurich features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/release-notes-summaries.md)
 

@@ -8,7 +8,7 @@ product: AI Search
 classification: ai-search
 topic_type: concept
 last_updated: "2026-02-13"
-reading_time_minutes: 6
+reading_time_minutes: 7
 breadcrumb: [AI Search, Search administration, Configure core features, Administer]
 ---
 
@@ -32,9 +32,9 @@ Description
 
 </td><td>
 
-Assign the ais\_admin role to users who need to create, read, update, and delete content indexing and search settings for AI Search. Assign the ais\_high\_security\_admin elevated privilege role to users who need to access High Security settings for AI Search.
+Assign the ais\_admin role to users so they can create, read, update, and delete content indexing and search settings for AI Search. Assign the ais\_high\_security\_admin elevated privilege role to users so they can access High Security settings for AI Search.
 
- Assign the search\_application\_admin to users who need to create, read, update, and delete search application configurations.
+ Assign the search\_application\_admin to users so they can create, read, update, and delete search application configurations.
 
 </td></tr><tr><td>
 
@@ -42,7 +42,7 @@ Assign the ais\_admin role to users who need to create, read, update, and delete
 
 </td><td>
 
-Create and configure an indexed source for each ServiceNow AI Platform® table that has content you want to make searchable. Index source tables to add their searchable content to the AI Search index. The base system includes pre-configured indexed sources for the Catalog Item, Knowledge, and User tables.
+Create and configure an indexed source for each ServiceNow AI Platform® table that has content you want to make searchable. Index source tables to add their searchable content to the AI Search index. The base system includes preconfigured indexed sources for a number of tables, including the Catalog Item, Knowledge, and User tables.
 
 </td></tr><tr><td>
 
@@ -50,7 +50,7 @@ Create and configure an indexed source for each ServiceNow AI Platform® table t
 
 </td><td>
 
-Apply filter conditions to indexed sources to define search sources that users can access in your search experiences. The base system includes pre-configured search sources that reference the default indexed sources.
+Apply filter conditions to indexed sources to define search sources that users can access in your search experiences. The base system includes preconfigured search sources that reference the default indexed sources.
 
 </td></tr><tr><td>
 
@@ -58,7 +58,7 @@ Apply filter conditions to indexed sources to define search sources that users c
 
 </td><td>
 
-Create and publish a search profile for each distinct search experience that you want to offer in search applications. Specify the data that users can search by linking search sources to the search profile. Control search behavior by configuring synonyms, stop words, typo handling settings, Genius Results, and result improvement rules. The base system includes pre-configured search profiles for use with Service Portal, Now Mobile, and the AI Search Assist Service Portal widget.
+Create and publish a search profile for each distinct search experience that you want to offer in search applications. Specify the data that users can search by linking search sources to the search profile. Control search behavior by configuring synonyms, stop words, typo handling settings, Genius Results, and result improvement rules. The base system includes preconfigured search profiles for use with applications including Service Portal, Now Mobile, and the AI Search Assist Service Portal widget.
 
 </td></tr><tr><td>
 
@@ -66,7 +66,7 @@ Create and publish a search profile for each distinct search experience that you
 
 </td><td>
 
-Create a configuration for each ServiceNow AI Platform application that supports AI Search. Select a search profile for the application to use. Configure application-specific search settings. The base system includes pre-configured search application configurations for Service Portal, Virtual Agent, and the AI Search Assist Service Portal widget.
+Create a configuration for each ServiceNow AI Platform application that supports AI Search. Select a search profile for the application to use. Configure application-specific search settings. The base system includes preconfigured search application configurations for applications including Service Portal, Virtual Agent, and the AI Search Assist Service Portal widget.
 
 </td></tr><tr><td>
 
@@ -105,6 +105,14 @@ Search profiles contain settings for a search experience, including synonyms, st
 A search application configuration specifies the search engine and settings to use for search in a ServiceNow AI Platform® application. When you choose AI Search as an application's search engine, you can select a search profile for the application and configure its search result display and refinement settings.
 -   **[Activate fuzzy numeric search in AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/activate-fuzzy-numeric-search-ais.md)**  
 Activate fuzzy numeric search to let users find indexed records by their Number field values without needing to enter alphabetic prefixes or leading zeroes.
+-   **[Specify which browser tab to open Genius Result and search result links in by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/specify-link-browser-tab-global.md)**  
+Configure search result links and Genius Result answer links to open in the existing browser tab where your search results appear, instead of opening in a new browser tab. This setting applies globally but can be overridden for individual search applications or Search Result EVAM cards.
+-   **[Display search result links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/display-search-result-links-standard-html-anchors.md)**  
+Increase search flexibility by configuring AI Search to display search result links as standard HTML anchors. You can open these search result links in new browser tabs using your browser's right-click or long-press functionality.
+-   **[Display Genius Result citation links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/display-genius-result-links-standard-html-anchors.md)**  
+Increase search flexibility by configuring AI Search to display Genius Result citation links as standard HTML anchors. You can open these Genius Result citation links in new browser tabs using your browser's right-click or long-press functionality.
+-   **[Display search suggestion links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/display-search-suggestion-links-standard-html-anchors.md)**  
+Increase search flexibility by configuring AI Search to display search suggestion links as standard HTML anchors. You can open these search suggestion links in new browser tabs using your browser's right-click or long-press functionality.
 -   **[Configure EVAM display settings for search results in AI Search applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/configure-search-result-card-opts.md)**  
 Customize display settings for Search Result EVAM \(Entity View Action Mapping\) cards in portal and non-portal AI Search applications.
 -   **[Show borders between search result cards in portal search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/show-borders-search-result-cards-portal-search.md)**  

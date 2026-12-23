@@ -48,7 +48,7 @@ The AI steward \[sn\_ai\_governance.ai\_steward\] or AI system owner \[sn\_ai\_a
 
 ## Accessing the AI asset inventory
 
-Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
+Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
 
 ## AI systems
 

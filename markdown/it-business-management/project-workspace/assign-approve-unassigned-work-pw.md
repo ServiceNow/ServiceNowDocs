@@ -47,15 +47,15 @@ In Project Workspace, when you select **Resources** page from the left menu, you
 
 5.  You can assign work using one of the following ways.
 
-<table id="choicetable_qth_yqy_khc"><thead><tr><th align="left" id="d245466e158">
+<table id="choicetable_qth_yqy_khc"><thead><tr><th align="left" id="d248770e158">
 
 Assign work choices
 
-</th><th align="left" id="d245466e161">
+</th><th align="left" id="d248770e161">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d245466e167">
+</th></tr></thead><tbody><tr><td id="d248770e167">
 
 **Auto Assign**
 
@@ -63,7 +63,7 @@ Description
 
 The system automatically identifies all resources based on the selected primary attributes and distributes the work equally among the resources.In the Assign resources window, select **Assign resources automatically** from the Assign resources list.
 
-</td></tr><tr><td id="d245466e181">
+</td></tr><tr><td id="d248770e181">
 
 **Manual Assign**
 

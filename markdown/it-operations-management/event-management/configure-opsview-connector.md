@@ -8,7 +8,7 @@ product: Event Management
 classification: event-management
 topic_type: task
 last_updated: "2025-07-31"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Configure a pull connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
@@ -151,11 +151,17 @@ Optional. Name of a MID Server. If no MID Server is specified, an available MID 
 
         Default value is 80.
 
-        .
-
     6.  **protocol**.
 
         The default protocol type is HTTPS.
+
+    7.  **event\_visibility\_buffer\_sec**
+
+        Specifies the number of seconds to hold back the end of each event query window. The Opsview REST API can take 30 to 100 seconds to make new events visible. Use this buffer to help prevent the connector from missing events that are not yet visible. Adding a buffer delays events showing up in your instance by the same number of seconds.
+
+        The default value is 0, which means no buffer. The valid values are 0 to 180 seconds.
+
+        If you enter a negative or invalid value, the connector uses 0. If you enter a value greater than 180, the connector uses 180.
 
 5.  Right-click the form header and select **Save**.
 

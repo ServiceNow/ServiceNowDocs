@@ -1,6 +1,6 @@
 ---
 title: Administration cards
-description: The administration cards provide you with the capability to monitor and manage applications, where you can add, enable, or disable as necessary. You can get insights into the policies applied for compliance, view the list of DEX users and DEX administrators, manage the metric rules and devices with Agent Client Collector installed for data analysis.
+description: Use the administration cards to monitor and manage applications, policies, users, administrators, metric rules, and devices with Agent Client Collector installed. View compliance policies and manage DEX users and administrators from a single location.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/digital-end-user-experience-dex/administration-cards.html
 release: zurich
@@ -14,7 +14,7 @@ breadcrumb: [DEX Application and Device Health reference, Reference, Digital End
 
 # Administration cards
 
-The administration cards provide you with the capability to monitor and manage applications, where you can add, enable, or disable as necessary. You can get insights into the policies applied for compliance, view the list of DEX users and DEX administrators, manage the metric rules and devices with Agent Client Collector installed for data analysis.
+Use the administration cards to monitor and manage applications, policies, users, administrators, metric rules, and devices with Agent Client Collector installed. View compliance policies and manage DEX users and administrators from a single location.
 
 <table id="table_rjd_p1l_1xb"><thead><tr><th>
 

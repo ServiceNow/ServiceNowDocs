@@ -83,7 +83,7 @@ The administrator role. This role has access to all system features, functions, 
 
     Grant this privilege carefully. If you have sensitive information, such as HR records, that you must protect, create a custom admin role for that area. Train any users authorized to see those records to act as the administrator. Also note the [Special Administrative Roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/user-administration/r_SpecialAdministrativeRoles.md).
 
-    **Note:** Users with roles related to the Key Management Framework can only be modified by admins with the kmf\_admin role. For details on KMF roles, see [Roles installed with Key Management Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/kmf-roles.md).
+    **Note:** Users with roles related to the Key Management Framework can only be modified by admins with the kmf\_admin role. For details on KMF roles, see .
 
 
 ## Agent administrator \[agent\_admin\]

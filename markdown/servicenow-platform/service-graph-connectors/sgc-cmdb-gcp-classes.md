@@ -7,7 +7,7 @@ release: zurich
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-12-03"
 reading_time_minutes: 21
 breadcrumb: [GCP, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -397,7 +397,9 @@ The following attributes in the Hardware Type \[cmdb\_ci\_compute\_template\] ta
 |vCPUs|vcpus|
 |Zone|zone|
 
-**Note:** If the **sn\_itom\_pattern.use a single hardware type for cloud data centers** system property is set to `true`, the **className** is set to Cloud Hardware Type \[cmdb\_ci\_cloud\_hardware\_type\]. If the property is set to `false`, the **className** is set to Hardware Type \[cmdb\_ci\_compute\_template\].
+**Note:** If the **sn\_itom\_pattern.use a single hardware type for cloud data centers** system property is set to `true`, the **className** is set to Cloud Hardware Type \[cmdb\_ci\_cloud\_hardware\_type\] and hardware type data is added to the Cloud Hardware Type \[cmdb\_ci\_cloud\_hardware\_type\] table, instead of being added to the Hardware Type \[cmdb\_ci\_compute\_template\] table. For more information, see the [Service Graph Connector For GCP - Migrating to a new hardware type model \[KB1899584\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1899584) article in the Now Support Knowledge Base.
+
+If the property is set to `false`, the **className** is set to Hardware Type \[cmdb\_ci\_compute\_template\].
 
 |Parent class|Relationship type|Child class|
 |------------|-----------------|-----------|
@@ -416,7 +418,9 @@ The following attributes in the Image \[cmdb\_ci\_os\_template\] table are popul
 |Install Status|install\_status|
 |Operational status|operational\_status|
 
-**Note:** If the **sn\_cmdb\_ci\_class.use\_single\_cloud\_os\_image** system property is set to `true`, the **className** is set to Cloud Image \[cmdb\_ci\_cloud\_os\_image\]. If the property is set to `false`, the **className** is set to Image \[cmdb\_ci\_os\_template\].
+**Note:** If the **sn\_cmdb\_ci\_class.use\_single\_cloud\_os\_image** system property is set to `true`, the **className** is set to Cloud Image \[cmdb\_ci\_cloud\_os\_image\], and image type data is added to the Cloud Image \[cmdb\_ci\_cloud\_os\_image\] table, instead of being added to the Image \[cmdb\_ci\_os\_template\] table. For more information, see the [Service Graph Connector For GCP - Migrating to a new Cloud OS Image model \[KB1983751\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1983751) article in the Now Support Knowledge Base.
+
+If the property is set to `false`, the **className** is set to Image \[cmdb\_ci\_os\_template\].
 
 |Parent class|Relationship type|Child class|
 |------------|-----------------|-----------|
@@ -504,7 +508,6 @@ The following attributes in the Kubernetes Cluster \[cmdb\_ci\_kubernetes\_clust
 |---------------|--------------|
 |Cluster Resource ID|cluster\_resource\_id|
 |IP Address|ip\_address|
-|Kubernetes UID|k8s\_uid|
 |Name|name|
 |Port|port|
 |Cluster Version|cluster\_version|
@@ -859,12 +862,17 @@ The following attributes in the Server \[cmdb\_ci\_server\] table are populated 
 |Is Virtual|virtual|
 |Operating System|os|
 |Operational status|operational\_status|
+|OS Domain|os\_domain|
 |OS Version|os\_version|
 |RAM \(MB\)|ram|
 
-**Note:** If GCP VM Manager is set up for VM instances, then based on the Operating System \(OS\) details obtained through OS inventory management, the server records are populated in either the Linux Server \[cmdb\_ci\_linux\_server\] class or the Windows Server \[cmdb\_ci\_win\_server\] class. The Server \[cmdb\_ci\_server\] class is the parent class of the Linux Server \[cmdb\_ci\_linux\_server\] and the Windows Server \[cmdb\_ci\_win\_server\] classes. See [Set up VM Manager](https://docs.cloud.google.com/compute/vm-manager/docs/setup).
+**Note:**
 
-If GCP VM Manager isn't set up, the connector populates the server records in the Server \[cmdb\_ci\_server\] class.
+-   If GCP VM Manager is set up for VM instances, then based on the Operating System \(OS\) details obtained through OS inventory management, the server records are populated in either the Linux Server \[cmdb\_ci\_linux\_server\] class or the Windows Server \[cmdb\_ci\_win\_server\] class. The Server \[cmdb\_ci\_server\] class is the parent class of the Linux Server \[cmdb\_ci\_linux\_server\] and the Windows Server \[cmdb\_ci\_win\_server\] classes. See [Set up VM Manager](https://docs.cloud.google.com/compute/vm-manager/docs/setup).
+
+    If GCP VM Manager isn't set up, the connector populates the server records in the Server \[cmdb\_ci\_server\] class.
+
+-   The OS Domain \[os\_domain\] attribute is populated only if deep discovery is enabled.
 
 |Parent class|Relationship type|Child class|
 |------------|-----------------|-----------|
@@ -1034,7 +1042,6 @@ The following attributes in the VNIC Endpoint \[cmdb\_ci\_endpoint\_vnic\] table
 
 |Attribute label|Attribute name|
 |---------------|--------------|
-|Host|host|
 |Name|name|
 |Object ID|object\_id|
 |Install Status|install\_status|

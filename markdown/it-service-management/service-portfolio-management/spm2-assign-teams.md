@@ -7,8 +7,8 @@ release: zurich
 product: Service Portfolio Management
 classification: service-portfolio-management
 topic_type: task
-last_updated: "2025-07-31"
-reading_time_minutes: 1
+last_updated: "2026-11-23"
+reading_time_minutes: 2
 breadcrumb: [Service offerings in Service Portfolio Management, Use, Service Portfolio Management, IT Service Management]
 ---
 
@@ -22,7 +22,7 @@ Role required: service\_editor
 
 ## About this task
 
-The service offering team table \[cmdb\_rel\_team\] enables multiple groups to be related to a single service offering. While in the offering record, use the **Team** tab to assign a support group to the offering. Use the Related Links **Teams** tab to add more support groups to the service offering. You can also edit the group type of the teams that you add in the Related Links **Teams** tab.
+The service offering team table \[cmdb\_rel\_team\] enables multiple groups to be related to a single service offering. While in the offering record, use the **Team** tab to assign a support group to the offering. Use the Related Links **Teams** tab to add more support groups to the service offering. Each team on a CI must have a different group type. Use the Primary flag to mark the main support group.
 
 ## Procedure
 
@@ -36,7 +36,9 @@ The service offering team table \[cmdb\_rel\_team\] enables multiple groups to b
 
     After you save the page, the support group that you selected displays in the second **Teams** tab, in the Related Links area. The Related Links **Teams** tab has three columns: **User group** \(the support group name that you selected in the first teams tab\), **Group type**, and **Primary**. You can set the primary entry to true or false, indicating that the user group is the primary support group.
 
-4.  In the Related Links **Teams** tab, add more support groups \(of the same group type\) to the **User group** list.
+4.  In the Related Links **Teams** tab, add more support groups to the **User group** list.
+
+    Each team must have a different group type from the other teams on the CI. Set the Primary flag on the main group.
 
     \[Omitted image "spm2-teams-rl1.png"\] Alt text: Add more support groups in Related Links
 
@@ -50,7 +52,7 @@ The service offering team table \[cmdb\_rel\_team\] enables multiple groups to b
 
     \[Omitted image "spm2-teams-newgroup.png"\] Alt text: View added support group in Related Links
 
-    You can select any team in the **User group** column to change the team. You can also select any **Group type** to change it to one of the other options: Support Group, Approver Group, Change Group, or Managed By Group.
+    You can select any team in the **User group** column to change the team. You can change the **Group type** of a team to any option that no other team on the CI uses: Support Group, Approver Group, Change Group, or Managed By Group.
 
 
 **Parent Topic:**[Service offerings in Service Portfolio Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/service-portfolio-management/SPM2-service-offerings.md)

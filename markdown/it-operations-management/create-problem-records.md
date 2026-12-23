@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/create-problem-records.html
 release: zurich
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [C]
 ---
@@ -54,6 +54,6 @@ The automated data transfer is characterized with:
 
     \[Omitted image "create-leap-problem-record-updated.png"\] Alt text: Create problem records
 
-    Another option is to invoke the LEAP AI agent by selecting the \[Omitted image "ask-Otto-button.png"\] Alt text: Ask Otto Ask Otto button and creating problem record.
+    Another option is to invoke the LEAP AI agent by selecting the \[Omitted image "ask-Otto-button.png"\] Alt text: Ask Otto button and creating problem record.
 
 

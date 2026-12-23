@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 4
 keywords: [More Information, Asset Refresh, topic, workflow, KB, AI Search]
 breadcrumb: [Example Asset Refresh Virtual Agent conversation with notifications, Virtual Agent chat widget interface for NLU, Explore, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create the More Information workflow in the Asset Refresh topic

@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-02-19"
 reading_time_minutes: 1
-breadcrumb: [Platform Analytics release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Platform Analytics release notes, Product release notes]
 ---
 
 # Performance Analytics release notes

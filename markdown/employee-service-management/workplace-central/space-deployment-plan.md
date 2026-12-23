@@ -140,3 +140,7 @@ Workplace case record that is created for allocation changes to the workplace lo
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+

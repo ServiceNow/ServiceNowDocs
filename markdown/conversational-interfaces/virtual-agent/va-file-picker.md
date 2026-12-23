@@ -11,6 +11,7 @@ last_updated: "2026-04-29"
 reading_time_minutes: 5
 keywords: [Virtual Agent, file picker, user input]
 breadcrumb: [Assistant Designer user input controls, Assistant Designer Asset library interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # File Picker user input control

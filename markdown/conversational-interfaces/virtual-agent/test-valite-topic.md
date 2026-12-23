@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 1
 keywords: [Virtual Agent, ITSM, IT Service Management, Lite, Conversation Topics]
 breadcrumb: [Virtual Agent Lite, Explore, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Preview and test ITSM Virtual Agent Lite topics

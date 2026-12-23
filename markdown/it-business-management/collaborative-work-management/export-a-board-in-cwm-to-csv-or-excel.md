@@ -34,15 +34,15 @@ Role required: sn\_cwm.cwm\_user
 
 4.  In the Export dialog, select the Board view that you want to export and the file type.
 
-<table id="choicetable_jqy_k2k_bdc"><thead><tr><th align="left" id="d254137e128">
+<table id="choicetable_jqy_k2k_bdc"><thead><tr><th align="left" id="d257467e128">
 
 Option
 
-</th><th align="left" id="d254137e131">
+</th><th align="left" id="d257467e131">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d254137e137">
+</th></tr></thead><tbody><tr><td id="d257467e137">
 
 **Current board view**
 
@@ -52,7 +52,7 @@ Description
 -   From the File type drop-down list, select **CSV** or **Excel**.
 
 
-</td></tr><tr><td id="d254137e163">
+</td></tr><tr><td id="d257467e163">
 
 **Complete board view**
 

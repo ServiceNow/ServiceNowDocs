@@ -38,11 +38,7 @@ Assessing business capabilities within the indicator framework and based on the 
 
     The **Regenerate application indicator scores** pop-up window appears.
 
-7.  In the **Fiscal Period** box, enter the fiscal period that you want to generate the indicator score for.
-
-    You can also select the lookup using list icon \[Omitted image "lookup-using-list-icon.png"\] Alt text: Lookup using list icon. to view the list of available fiscal periods.
-
-8.  Select **OK**.
+7.  Select **OK**.
 
     This action doesn’t update the existing capability indicator scores but deletes them and generates new scores.
 

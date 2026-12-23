@@ -30,7 +30,7 @@ The tile shows the product name, icon, and short description defined in the SPO 
 
 ## Prerequisite application
 
-The ServiceNow Otto for Setup application \(sn\_ia\) must be installed on your instance before the SPO tile can display. If this application is not yet installed, Admin Home shows an installation banner instead, and the SPO tile remains hidden until installation completes. See [Install plugins for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
+The Setup Agent application \(sn\_ia\) must be installed on your instance before the SPO tile can display. If this application is not yet installed, Admin Home shows an installation banner instead, and the SPO tile remains hidden until installation completes. See [Install plugins for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
 
 For the procedure to install SPO after locating the tile, see [Install Sourcing and Procurement Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/source-to-pay-operations/sourcing-and-procurement-operations/install-spo-ai.md).
 

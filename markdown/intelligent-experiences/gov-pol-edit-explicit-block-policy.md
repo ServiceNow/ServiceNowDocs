@@ -25,7 +25,7 @@ Narrow or widen an existing block by editing the policy instead of replacing it.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies**.
 
 2.  Select the Explicit Block policy you want to edit.
 

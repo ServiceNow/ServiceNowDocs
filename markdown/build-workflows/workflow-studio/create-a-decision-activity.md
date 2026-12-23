@@ -164,5 +164,3 @@ You've added and configured decision branches between activities.
 
 [Add dynamic inputs to an activity]()
 
-[Playbook activity state mapping]()
-

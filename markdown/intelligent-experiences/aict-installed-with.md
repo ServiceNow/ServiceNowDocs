@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/aict-installed-with.html
 release: zurich
 topic_type: reference
-last_updated: "2026-10-09"
+last_updated: "2026-11-20"
 reading_time_minutes: 8
 keywords: [Control Tower, installed components, plugins, roles, tables]
 breadcrumb: [Reference, Super Intelligence Control Tower, Enable AI experiences]
@@ -17,15 +17,15 @@ Several types of components are installed with activation of Control Tower, incl
 
 ## Plugins installed
 
-The plugins in the [Core plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-installed-with.md) table are installed with AI Native Experience for AI Control Tower. The plugins in the [Additional plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-installed-with.md) table are installed with AI Control Tower \(`sn_aict`\), which is part of AI Control Tower for Enterprise AI Foundation. If `sn_aict` is already on your instance when you install AI Native Experience for AI Control Tower, you already have these plugins.
+The plugins in the [Core plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-installed-with.md) table are installed with AI Native Experience for Super Intelligence Control Tower. The plugins in the [Additional plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/aict-installed-with.md) table are installed with Super Intelligence Control Tower \(`sn_aict`\), which is part of Super Intelligence Control Tower for Enterprise AI Foundation. If `sn_aict` is already on your instance when you install AI Native Experience for Super Intelligence Control Tower, you already have these plugins.
 
 |Plugin|Plugin ID|Description|
 |------|---------|-----------|
-|Control Tower Core|`sn_ai_governance`|Centralizes AI governance across the enterprise by combining AI assets and controls in a single hub.|
+|Super Intelligence Control Tower Core|`sn_ai_governance`|Centralizes AI governance across the enterprise by combining AI assets and controls in a single hub.|
 |AI Asset Management|`sn_ai_asset_mgmt`|Tracks and manages the lifecycle of AI assets such as systems, models, datasets, and prompts.|
-|AICT UI Application|`sn_app_aict_ui`|Provides the Control Tower user interface.|
+|Super Intelligence Control Tower UI Application|`sn_app_aict_ui`|Provides the Control Tower user interface.|
 |AI Experience - Core|`com.glide.ai_experience`|Provides the services that Control Tower uses to render pages and cards, apply themes, and save card configuration changes.|
-|AI Control Tower - Evaluations|`sn_ai_observe`|Enables the evaluation framework, scoring engine, and monitoring components for your AI systems.|
+|Super Intelligence Control Tower - Evaluations|`sn_ai_observe`|Enables the evaluation framework, scoring engine, and monitoring components for your AI systems.|
 |AI Policy Framework|`sn_ai_policy_fwk`|Authors and enforces policies for AI agents and systems, including automatic containment.|
 |AI Security and Privacy|`sn_ai_security`|Provides security and privacy monitoring for AI assets.|
 |AWH for Control Tower|`sn_awh_config`|Configures the Agent Workspace Hub for Control Tower.|
@@ -54,7 +54,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-AI Control Tower
+Super Intelligence Control Tower
 
 </td><td>
 
@@ -158,7 +158,6 @@ Leads the execution of Control Tower initiatives and coordinates governance acti
 -   sn\_ai\_governance.workspace\_user
 -   sn\_ai\_opty\_engine.ai\_insight\_user
 -   sn\_ai\_policy\_fwk.admin
--   sn\_ai\_security.operator
 -   sn\_ai\_security.viewer
 -   sn\_aia.viewer
 -   sn\_awh\_config.awh\_admin
@@ -265,20 +264,6 @@ Views and reports on AI Policy Framework connectors, actions, and instances, and
 </td><td>
 
 None
-
-</td></tr><tr><td>
-
-AI Security Operator
-
- \[sn\_ai\_security.operator\]
-
-</td><td>
-
-Deactivates and reinstates AI agents using kill switch protocol. Also views the agent containment list. Every AI Steward has this role.
-
-</td><td>
-
-sn\_ai\_security.viewer
 
 </td></tr><tr><td>
 

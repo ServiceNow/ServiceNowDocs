@@ -22,8 +22,6 @@ Create a sub-capability and add it to the capability hierarchy map.
 |Description|A short description of the sub-capability.|
 |Parent|Name of the parent capability for the sub-capability that you’re creating.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

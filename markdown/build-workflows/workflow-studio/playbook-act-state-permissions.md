@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Playbook activity state mapping, Stages and activities, Building playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Playbook activity state mapping, Customize Playbook Experience, Use, Workflow Studio, Build workflows]
 ---
 
 # Playbook activity state-mapping permissions

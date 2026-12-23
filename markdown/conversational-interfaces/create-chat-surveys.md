@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 3
 keywords: [Survey Designer, Virtual Agent, Agent Chat, surveys, questionnaires, pre-chat, post-chat]
 breadcrumb: [General chat settings, Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create chat surveys

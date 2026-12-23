@@ -1,5 +1,5 @@
 ---
-title: Install ITOM AIOps apps using ServiceNow Otto for Setup
+title: Install ITOM AIOps apps using Setup Agent
 description: Install two plugins to enable ITOM AIOps functionality: ITOM AIOps and ServiceNow Otto for ITOM.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/event-management/install-aiops-plugins.html
@@ -10,10 +10,10 @@ topic_type: task
 last_updated: "2026-04-22"
 reading_time_minutes: 1
 keywords: [ITOM AIOps, plugin installation, Now Assist, IT Operations Management, apps]
-breadcrumb: [Configure Event Management using ServiceNow Otto for Setup, Configure, Event Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Configure Event Management using Setup Agent, Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
-# Install ITOM AIOps apps using ServiceNow Otto for Setup
+# Install ITOM AIOps apps using Setup Agent
 
 Install two plugins to enable ITOM AIOps functionality: ITOM AIOps and ServiceNow Otto for ITOM.
 

@@ -46,15 +46,15 @@ Role required: sn\_eam.asset\_technician
 
     You can only add enterprise assets that are in your personal stockroom and that aren't reserved and aren't part of any workflows.
 
-<table id="choicetable_p5z_d2w_tfc"><thead><tr><th align="left" id="d280872e158">
+<table id="choicetable_p5z_d2w_tfc"><thead><tr><th align="left" id="d284902e158">
 
 UI option
 
-</th><th align="left" id="d280872e161">
+</th><th align="left" id="d284902e161">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d280872e167">
+</th></tr></thead><tbody><tr><td id="d284902e167">
 
 **Add assets button**
 
@@ -67,7 +67,7 @@ Action
 3.  Tap **Submit**.
 
 
-</td></tr><tr><td id="d280872e208">
+</td></tr><tr><td id="d284902e208">
 
 **Assets tab**
 

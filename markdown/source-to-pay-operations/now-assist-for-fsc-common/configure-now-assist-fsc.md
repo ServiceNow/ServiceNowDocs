@@ -65,15 +65,15 @@ The following table lists the ServiceNow Otto for Finance and Procurement and sk
 
 11. Select **Define Availability** and choose one of the following options.
 
-<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d175142e370">
+<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d176613e370">
 
 Option
 
-</th><th align="left" id="d175142e373">
+</th><th align="left" id="d176613e373">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d175142e379">
+</th></tr></thead><tbody><tr><td id="d176613e379">
 
 **Skill is always available**
 
@@ -81,7 +81,7 @@ Description
 
 Skill is always available to users.
 
-</td></tr><tr><td id="d175142e388">
+</td></tr><tr><td id="d176613e388">
 
 **Customize skill availability**
 
@@ -94,15 +94,15 @@ The skill is available only when the certain conditions are met \(Default\).Use 
 
 13. Choose **Select display** to determine where you'd like to display the skill.
 
-<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d175142e424">
+<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d176613e424">
 
 Option
 
-</th><th align="left" id="d175142e427">
+</th><th align="left" id="d176613e427">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d175142e433">
+</th></tr></thead><tbody><tr><td id="d176613e433">
 
 **In-product desktop**
 
@@ -110,7 +110,7 @@ Description
 
 The Purchase order summarization for fulfiller skillis displayed in the Source-to-Pay Workspace for Sourcing and Procurement Operations, Supplier Lifecycle Operations, and Accounts Payable Operations.
 
-</td></tr><tr><td id="d175142e454">
+</td></tr><tr><td id="d176613e454">
 
 **ServiceNow Otto panel**
 

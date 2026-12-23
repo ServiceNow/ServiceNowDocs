@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-10-02"
 reading_time_minutes: 2
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # CPQ Configurator release notes

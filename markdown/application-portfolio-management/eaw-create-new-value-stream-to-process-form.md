@@ -21,8 +21,6 @@ Add a value stream to a process to create an efficient workflow.
 |Order|The sequence of the activity within the value stream with which the business process is to be associated.|
 |Value stream stage|The specific stage of the value stream that is to be associated with the business process.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

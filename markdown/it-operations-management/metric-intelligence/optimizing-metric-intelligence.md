@@ -16,8 +16,6 @@ breadcrumb: [Metric Intelligence, IT Operations Management]
 
 You can perform a variety of tasks to optimize your use of Metric Intelligence.
 
--   **[Anomaly model testing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/metric-intelligence/anomaly-model-test-concepts.md)**  
-Use anomaly model testing to apply and evaluate anomaly detection for a small set of CIs and metrics, using actual metric data. Compare test results to expected results, then fine-tune the anomaly detection model before enabling anomaly detection for the tested CIs and metrics in the production environment.
 -   **[Create an anomaly test rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/metric-intelligence/anomaly-model-testing.md)**  
 To use the anomaly model testing, create an anomaly test rule in which you specify up to 20 metric series to test anomaly detection for. Run the anomaly test, and after it completes, use the provided URL to open the Insights Explorer which is pre-loaded with the model testing results.
 -   **[Specify custom upper and lower metric bounds](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/metric-intelligence/override-metric-bounds.md)**  

@@ -1,6 +1,6 @@
 ---
 title: AI Service Graph Connector for Databricks
-description: The AI Service Graph Connector for Databricks enables you to discover and import AI assets from your Databricks environment into ServiceNow Control Tower.
+description: The AI Service Graph Connector for Databricks enables you to discover and import AI assets from your Databricks environment into ServiceNow Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/ai-service-graph-connector-for-databricks.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-05-03"
 reading_time_minutes: 3
-breadcrumb: [Service Graph Connectors for AI Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Service Graph Connectors for AI Control Tower, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI Service Graph Connector for Databricks
 
-The AI Service Graph Connector for Databricks enables you to discover and import AI assets from your Databricks environment into ServiceNow Control Tower.
+The AI Service Graph Connector for Databricks enables you to discover and import AI assets from your Databricks environment into ServiceNow Super Intelligence Control Tower.
 
 The connector integrates with your Databricks account to catalog AI systems, agents, models, and prompts. Usage data is automatically collected and populated into the Control Tower value dashboard, providing comprehensive visibility and governance of your AI operations.
 

@@ -24,7 +24,7 @@ Publishing a TRM catalog generates knowledge base content that you can browse an
 
 ## How TRM content is structured in the knowledge base
 
-Each TRM product is published as a Knowledge Base article with predefined sections. Common sections include:
+Each TRM product is published as a knowledge article with predefined sections. Common sections include:
 
 -   General Information- This section presents high‑level product details, such as:
     -   Product name
@@ -50,12 +50,10 @@ Access to the published TRM catalog depends on how the catalog and Knowledge Bas
 
 **Note:** The knowledge base content is always read‑only. To make changes, update TRM data or publishing configuration, and publish or republish the catalog.
 
-**Parent Topic:**[Working with the publishing center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/working-with-publishing-center.md)
-
 **Related topics**  
 
 
-[Publish a TRM catalog to the knowledge base](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/publish-trm-cat-to-kb.md)
+[Publish a TRM catalog to the knowledge portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/publish-trm-cat-to-kb.md)
 
 [Create a configuration to publish TRM data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/config-trm-data-to-publish.md)
 

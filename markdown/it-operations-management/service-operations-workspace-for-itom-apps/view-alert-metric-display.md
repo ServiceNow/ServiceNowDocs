@@ -32,15 +32,15 @@ Role required: evt\_mgmt\_operator, evt\_mgmt\_admin
 
 4.  Choose where to view the anomaly chart.
 
-<table id="choicetable_kfx_rzl_33c"><thead><tr><th align="left" id="d425092e104">
+<table id="choicetable_kfx_rzl_33c"><thead><tr><th align="left" id="d437606e104">
 
 Option
 
-</th><th align="left" id="d425092e107">
+</th><th align="left" id="d437606e107">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d425092e113">
+</th></tr></thead><tbody><tr><td id="d437606e113">
 
 **View the chart in the preview panel**
 
@@ -51,7 +51,7 @@ Procedure
 
 A chart with a visual representation of the anomaly appears.
 
-</td></tr><tr><td id="d425092e136">
+</td></tr><tr><td id="d437606e136">
 
 **View the chart in the alert record**
 

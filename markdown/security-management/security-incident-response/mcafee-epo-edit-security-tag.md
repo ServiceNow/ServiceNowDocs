@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [McAfee ePO, security tags, security incident response]
 breadcrumb: [McAfee ePO integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -36,15 +37,15 @@ As a user with the sn\_si.admin role, you may prefer to edit the colors and name
 
     In the record that is displayed, edit the fields.
 
-<table id="choicetable_ohy_xpv_bgb"><thead><tr><th align="left" id="d95418e119">
+<table id="choicetable_ohy_xpv_bgb"><thead><tr><th align="left" id="d98630e125">
 
 Field
 
-</th><th align="left" id="d95418e122">
+</th><th align="left" id="d98630e128">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d95418e128">
+</th></tr></thead><tbody><tr><td id="d98630e134">
 
 **Name**
 
@@ -52,7 +53,7 @@ Description
 
 Enter a name for the security tag.
 
-</td></tr><tr><td id="d95418e137">
+</td></tr><tr><td id="d98630e143">
 
 **Color**
 
@@ -60,7 +61,7 @@ Enter a name for the security tag.
 
 Security tag color. Select a color from the choice list.
 
-</td></tr><tr><td id="d95418e146">
+</td></tr><tr><td id="d98630e152">
 
 **Security Tag Group**
 
@@ -68,7 +69,7 @@ Security tag color. Select a color from the choice list.
 
 Enter a name of the security tag group. Click the information icon to view the available groups. Default is Metatag group.
 
-</td></tr><tr><td id="d95418e155">
+</td></tr><tr><td id="d98630e161">
 
 **Enforce restricted access**
 
@@ -76,7 +77,7 @@ Enter a name of the security tag group. Click the information icon to view the a
 
 Select this check box to assign read and write roles needed by users to read or write to records that have this security tag. Default is cleared.
 
-</td></tr><tr><td id="d95418e165">
+</td></tr><tr><td id="d98630e171">
 
 **Order**
 
@@ -84,7 +85,7 @@ Select this check box to assign read and write roles needed by users to read or 
 
 Specify the order the tag appears on forms or within a list. Default is 100.To set the order on the list, enter a value. For example, 100, 200, 300, 400. The tag with the lowest the number is displayed first on the list. The profile with the highest number is displayed last.
 
-</td></tr><tr><td id="d95418e177">
+</td></tr><tr><td id="d98630e183">
 
 **Active**
 
@@ -92,7 +93,7 @@ Specify the order the tag appears on forms or within a list. Default is 100.To s
 
 Turn the tag on or off.
 
-</td></tr><tr><td id="d95418e186">
+</td></tr><tr><td id="d98630e192">
 
 **Description**
 

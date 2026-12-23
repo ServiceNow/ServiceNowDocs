@@ -19,7 +19,7 @@ You can view the list of all available business processes in the Enterprise Arch
 -   **[Add or edit a business process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-create-business-process.md)**  
 .A Business process is a collection of related, structured activities performed to achieve a specific business outcome. Use business processes to model how your organization operates and to associate the business applications that support those activities.
 -   **[Manage architectural artifacts of a business process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-assoicate-artifact-bp.md)**  
-You can create new, add, or remove the artifacts that are associated with a business process.
+You can create, add, or remove the artifacts that are associated with a business process.
 -   **[View value stream stages associated with a business process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-view-vs-stages-assoc-with-bp.md)**  
 You can view the value stream stages associated with a business process to understand which steps in your value stream the business process supports.
 -   **[Add a business unit to a business process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-add-business-unit-to-business-process.md)**  

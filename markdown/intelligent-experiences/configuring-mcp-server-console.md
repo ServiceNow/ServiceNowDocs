@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/
 release: zurich
 topic_type: concept
 last_updated: "2026-07-29"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [configure]
 breadcrumb: [MCP Server Console, Enable AI experiences]
 ---
@@ -23,7 +23,18 @@ Create a Model Context Protocol \(MCP\) server and configure the tools and input
 
 2.  [Creating tools for a Model Context Protocol server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/creating-tools-mcp-server.md)
 
-    If additional tools are needed, the AI administrator identifies which functionality to expose and creates tools based on AI skills. From the tools, they configure which fields are exposed to clients as tool inputs.
+    -   Out-of-box tools
+        -   Access the out-of-box tools of platform and business specific types to manage capabilities that AI agents and other clients can use through your MCP servers.
+        -   You can also clone these default tools into fully editable copies by selecting **Create like** option.
+
+            **Important:** The minimum version required to access this feature is Australia patch 6 and Brazil patch 0.
+
+            \[Omitted image "image.mcp-server-clone-tool"\] Alt text: Clone default MCP tool
+
+            When the OOB source tool is updated, the clone owner gets a notification and can easily pull the update into their copy.
+
+    -   If additional tools are needed, the AI administrator identifies which functionality to expose and creates tools based on AI skills. From the tools, they configure which fields are exposed to clients as tool inputs.
+    **Tip:** Creation of custom tools requires configuring the tool's from the scratch. However, cloning a default tool presents pre-filled fields on the tools creation form.
 
 3.  [Create an MCP app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/create-an-mcp-app.md)
 

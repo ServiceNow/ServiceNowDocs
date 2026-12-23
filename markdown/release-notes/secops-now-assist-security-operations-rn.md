@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-01-28"
 reading_time_minutes: 7
-breadcrumb: [Now Assist and agentic AI release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Now Assist and agentic AI release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Security Incident Response \(SIR\) \(SIR\)release notes
@@ -82,7 +82,7 @@ Zurich Early Availability
     -   Security incident shift handover AI agent
     -   Security incident wrap up generator AI agent
     -   Security metrics analysis AI agent
-    For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)
+    For more information, see 
 
     **Note:** Upgrading the Now Assist plugins activates any designated skills that were previously untouched by the customer.
 

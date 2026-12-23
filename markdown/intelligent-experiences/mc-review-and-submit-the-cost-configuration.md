@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/mc-review-and-submit-the-cost-configuration.html
 release: zurich
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Cost, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
 ---
@@ -43,7 +43,7 @@ Your Cost Framework configuration is complete and active. The system calculates 
 
 Verify that the Cost Framework is active in the dashboards:
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Insights** &gt; **Value**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Insights** &gt; **Value**.
 2.  The Productivity Gains widget shows total money saved, not just hours. The Net AI Returns widget displays total calculated returns. The Total AI Cost widget presents aggregated vendor costs.
 3.  Verify that these values match the values on the Cost setup page.
 

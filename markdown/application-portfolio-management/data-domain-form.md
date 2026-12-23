@@ -64,7 +64,5 @@ Indicator that the data domain is at the lowest level of the hierarchy.
 
 [Create a data domain - Legacy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-data-domain-info-architecture.md)
 
-[eaw-add-or-edit-a-data-domain-from-the-portfolio-page]
-
 [Add or edit an information data domain](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-add-edit-info-data-domain.md)
 

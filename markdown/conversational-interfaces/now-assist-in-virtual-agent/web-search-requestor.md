@@ -11,6 +11,7 @@ last_updated: "2025-06-03"
 reading_time_minutes: 2
 keywords: [Web search, Websearch]
 breadcrumb: [Using ServiceNow Otto for Virtual Agent, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Web search

@@ -25,7 +25,7 @@ Role required: sn\_cwm.cwm\_user
 
 ## About this task
 
-Space owner or the dashboard owner can delete a dashboard.
+Any user with write access to the Space, can delete a dashboard.
 
 You can't delete the predefined dashboards: Team progress and Team sprint tracker.
 

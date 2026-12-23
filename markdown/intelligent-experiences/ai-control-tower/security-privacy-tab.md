@@ -1,6 +1,6 @@
 ---
-title: Security &amp; privacy tab in Control Tower
-description: Review AI asset security metrics such as access issues, dormant and privileged AI agents, and map the relationships of your agents, agentic workflows, and tools.
+title: Security &amp; privacy tab
+description: Review AI asset security metrics in Super Intelligence Control Tower, such as access issues, dormant and privileged AI agents, and map the relationships of your agents, agentic workflows, and tools.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/security-privacy-tab.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 9
-breadcrumb: [Control Tower Home, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Home, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Security &amp; privacy tab in Control Tower
+# Security &amp; privacy tab
 
-Review AI asset security metrics such as access issues, dormant and privileged AI agents, and map the relationships of your agents, agentic workflows, and tools.
+Review AI asset security metrics in Super Intelligence Control Tower, such as access issues, dormant and privileged AI agents, and map the relationships of your agents, agentic workflows, and tools.
 
 The **Security &amp; privacy** tab of Control Tower offers a dashboard-based overview of your AI asset security metrics. The dashboard contains several visualizations detailing AI asset security metrics. In addition to tracking metrics, the **Security &amp; privacy** tab contains the access map, a tool that gives a node-graph visualization of the relationships between your ServiceNow agents, agentic workflows, and tools. You can use the map to investigate the relationships between your AI agents and workflows further.
 
@@ -139,19 +139,19 @@ MCP server access metrics include MCP client-server interactions routed through 
 
 -   **Data integrity incident detection**
 
-    The Data integrity incident detection chart is designed to help show potential violations of certain LLM guardrail policies. We analyze the AI agent's output from each of its tasks deterministically to detect potential violations. You can choose to include or omit these policies. For more information about how to configure data for this chart, see [Data sharing, processing, and security in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/data.md).
+    The Data integrity incident detection chart is designed to help show potential violations of certain LLM guardrail policies. We analyze the AI agent's output from each of its tasks deterministically to detect potential violations. You can choose to include or omit these policies. For more information about how to configure data for this chart, see [Data sharing, processing, and security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/data.md).
 
 -   **Agent goal deviation**
 
-    The Agent goal deviation chart is designed to help identify when AI agents may have deviated from their intended role or objective during execution. Deviations include but aren’t limited to unauthorized actions or prompt injection attempts. The data is collected by analyzing agent execution history and then evaluated by AI. You can choose the data models to include or omit. Due to the probabilistic nature of the analysis by data model, not all occurrences may be identified. For information on how to configure data for this chart, see [Data sharing, processing, and security in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/data.md).
+    The Agent goal deviation chart is designed to help identify when AI agents may have deviated from their intended role or objective during execution. Deviations include but aren’t limited to unauthorized actions or prompt injection attempts. The data is collected by analyzing agent execution history and then evaluated by AI. You can choose the data models to include or omit. Due to the probabilistic nature of the analysis by data model, not all occurrences may be identified. For information on how to configure data for this chart, see [Data sharing, processing, and security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/data.md).
 
 -   **AI agent output with PII detected**
 
-    The AI agent output with PII detected chart shows when agents' AI task output potentially contains personally identifiable information \(PII\). The data is collected by analyzing LLM output for PII sensitive data patterns specified in Data Privacy and additional PII patterns. For example, U.S. phone number, credit card number, or Social Security number. You can choose to include or omit potential PII patterns to detect. For information on how to configure data for this chart, see [Data sharing, processing, and security in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/data.md).
+    The AI agent output with PII detected chart shows when agents' AI task output potentially contains personally identifiable information \(PII\). The data is collected by analyzing LLM output for PII sensitive data patterns specified in Data Privacy and additional PII patterns. For example, U.S. phone number, credit card number, or Social Security number. You can choose to include or omit potential PII patterns to detect. For information on how to configure data for this chart, see [Data sharing, processing, and security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/data.md).
 
 -   **Agentic output injection detection**
 
-    The Agentic output injection detection chart shows when agents' LLM output potentially contains known security-vulnerable patterns. These patterns are Eval-Function-Audit, Html-Tag-injection, Non-printable-class, Script-Tag-injection, SQL-query-injection, and Terminal-RCE from the sn\_data\_discovery\_data\_pattern table in the AI Security and Privacy application. We analyze the AI agent's output from each of its tasks deterministically based on the patterns listed to find out potential security vulnerabilities. For example, HTML tags shouldn't have scripts associated with them for cross-site script attacks \(XSS\), or stacked SQL queries could result in SQL injection attacks. You can choose to include or omit potential patterns to detect. For information on how to configure data for this chart, see [Data sharing, processing, and security in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/data.md).
+    The Agentic output injection detection chart shows when agents' LLM output potentially contains known security-vulnerable patterns. These patterns are Eval-Function-Audit, Html-Tag-injection, Non-printable-class, Script-Tag-injection, SQL-query-injection, and Terminal-RCE from the sn\_data\_discovery\_data\_pattern table in the AI Security and Privacy application. We analyze the AI agent's output from each of its tasks deterministically based on the patterns listed to find out potential security vulnerabilities. For example, HTML tags shouldn't have scripts associated with them for cross-site script attacks \(XSS\), or stacked SQL queries could result in SQL injection attacks. You can choose to include or omit potential patterns to detect. For information on how to configure data for this chart, see [Data sharing, processing, and security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/data.md).
 
     **Note:** These security-vulnerable patterns are ever-evolving, so not all patterns may be identified.
 

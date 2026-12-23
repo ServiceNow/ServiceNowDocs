@@ -1,6 +1,6 @@
 ---
 title: Product idea form
-description: Learn about the fields of the Product idea form. Use this form to create or edit the details of a product idea in Control Tower.
+description: Learn about the fields of the Product idea form. Use this form to create or edit the details of a product idea in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/aict-product-idea-form.html
 release: zurich
@@ -12,7 +12,7 @@ breadcrumb: [Reference, Plan AI strategy, prioritize, and execute, Plan your AI 
 
 # Product idea form
 
-Learn about the fields of the Product idea form. Use this form to create or edit the details of a product idea in Control Tower.
+Learn about the fields of the Product idea form. Use this form to create or edit the details of a product idea in Super Intelligence Control Tower.
 
 <table id="table_khf_t1b_cjc"><thead><tr><th>
 

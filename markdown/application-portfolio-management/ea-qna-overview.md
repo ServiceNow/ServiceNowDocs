@@ -16,7 +16,7 @@ The Enterprise Architecture query agent answers natural language questions about
 
 \[Omitted image "ea-qna.png"\] Alt text: Enterprise Architecture Workspace home page with the ServiceNow Otto panel open, displaying a prompt to enter a natural language question about enterprise architecture.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 The Enterprise Architecture Explorer Query Agent is a ServiceNow Otto agent for Enterprise Architecture. It lets architects and portfolio managers query their EA data using natural language, without navigating dashboards or building reports manually.
 
@@ -185,6 +185,8 @@ To get the most accurate responses from the agent, remember the following:
 
 The Enterprise Architecture query agent is available through the ServiceNow Otto panel across Enterprise Architecture Workspace. Select the ServiceNow Otto icon to open the panel and start a conversation with the agent directly.
 
+You can also open the panel by selecting the **Ask Otto** button on the Enterprise Architecture Workspace homepage. The button appears only when the Enterprise Architecture Explorer Query Agent is active. If an administrator deactivates the agent in AI Agent Studio, the button doesn't appear the next time the homepage loads.
+
 \[Omitted image "ea-qna-icons.png"\] Alt text: The Enterprise Architecture Workspace home page with the ServiceNow Otto icon and Ask Otto icons highlighted.
 
 ## ServiceNow Knowledge Graph dependency
@@ -208,8 +210,6 @@ For information on the ServiceNow Knowledge Graph see the links.
 -   [Exploring Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/exploring-knowledge-graph.md)
 -   [Setting up Enterprise graph in sub-production instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/setting-up-global-graph-in-production-instance.md)
 -   [Configuration item relationships and Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/ci-relationships-knowledge-graph.md)
-
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/explore-eaw.md)
 
 **Related topics**  
 

@@ -7,7 +7,7 @@ release: zurich
 product: Time Card Management
 classification: time-card-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Time Card management, Project Portfolio Management, Strategic Portfolio Management]
 ---
@@ -35,17 +35,17 @@ For example:
 
 1.  Navigate to **All** &gt; **Time Sheets** &gt; **Administration** &gt; **Rate Types**.
 
-2.  Click **New** and fill the form.
+2.  Select **New** and fill the form.
 
-<table id="choicetable_vbp_jpj_l1b"><thead><tr><th align="left" id="d111947e109">
+<table id="choicetable_vbp_jpj_l1b"><thead><tr><th align="left" id="d114521e109">
 
 Field
 
-</th><th align="left" id="d111947e112">
+</th><th align="left" id="d114521e112">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d111947e118">
+</th></tr></thead><tbody><tr><td id="d114521e118">
 
 **Name**
 
@@ -53,7 +53,7 @@ Description
 
 Provide a suitable name for the rate type.
 
-</td></tr><tr><td id="d111947e127">
+</td></tr><tr><td id="d114521e127">
 
 **Description**
 
@@ -61,7 +61,7 @@ Provide a suitable name for the rate type.
 
 \(Optional\) Summarize the purpose of the rate type.
 
-</td></tr><tr><td id="d111947e136">
+</td></tr><tr><td id="d114521e136">
 
 **Active**
 

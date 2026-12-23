@@ -12,6 +12,7 @@ reading_time_minutes: 1
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, idoc, entity, entities, execution, payload, segment, handler, utility, api, segment handler, payload creation, JSON, script]
 audience: administrator
 breadcrumb: [Create and change SAP business entities with IDoc, Add an entity to a model, Building models, Use, Zero Copy Connector for ERP overview, Workflow Data Fabric]
+category: Integration
 ---
 
 # Create payload for execution with segment handler utility

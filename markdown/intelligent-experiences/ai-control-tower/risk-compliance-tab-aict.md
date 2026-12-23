@@ -1,6 +1,6 @@
 ---
-title: Risk and compliance tab in Control Tower
-description: The Risk and compliance tab on the Control Tower displays the risk classification of an AI asset inventory and the compliance posture for the selected authority documents and policies.
+title: Risk and compliance tab
+description: The Risk and compliance tab in Super Intelligence Control Tower displays the risk classification of an AI asset inventory and the compliance posture for the selected authority documents and policies.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/risk-compliance-tab-aict.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Control Tower Home, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Home, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Risk and compliance tab in Control Tower
+# Risk and compliance tab
 
-The Risk and compliance tab on the Control Tower displays the risk classification of an AI asset inventory and the compliance posture for the selected authority documents and policies.
+The Risk and compliance tab in Super Intelligence Control Tower displays the risk classification of an AI asset inventory and the compliance posture for the selected authority documents and policies.
 
 AI assets refer to the various components and resources that are essential for the development, deployment, and operation of artificial intelligence systems. These assets can include:
 

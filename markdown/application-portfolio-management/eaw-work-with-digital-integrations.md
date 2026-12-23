@@ -14,16 +14,3 @@ breadcrumb: [Working with digital integration management in Enterprise Architect
 
 Add or edit a digital integration, manage architectural artifacts, and information objects of a digital integration in Enterprise Architecture Workspace.
 
--   **[Register a digital integration conversationally](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/register-digital-integration-using-conv-exp.md)**  
-Use the conversational experience of ServiceNow Otto in Virtual Agent to register a digital integration from any application that supports Virtual Agent.
--   **[View all digital integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-view-all-dig-integ.md)**  
-View the list of all your digital integrations in the Enterprise Architecture Workspace.
--   **[Add or edit a digital integration in the EA Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-create-digital-integ.md)**  
-Add a digital integration or edit an existing digital integration in the EA Workspace. The digital integration is a design object used by the Enterprise Architects. It describes a connection between two business applications or between a business application and an external service \(for example: AWS, Yahoo, a TimeZone Conversion service\) that provides an interface \(API\) to interact with.
--   **[Manage architectural artifacts of a digital integration in EA Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-assoicate-artifact-dig-intgn.md)**  
-You can create new, add, or remove the architectural artifacts that are associated with a digital integration.
--   **[Associate an information object to a digital integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-dig-integ-add-info-object.md)**  
-Associate an information object to a digital integration in the Enterprise Architecture Workspace.
-
-**Parent Topic:**[Working with digital integration management in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-work-with-digital-integ-mngmnt.md)
-

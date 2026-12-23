@@ -19,26 +19,7 @@ Use the Security Incident Response AI agentic workflows to complete your tasks 
 
 Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/aia-role-masking.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/define-sec-controls-aw.md).
 
-**Important:** Some generative AI skills, agents, and agentic workflows are turned on by default. The default behavior works as follows:
-
--   **New customers**
-
-    When you install an AI product, designated generative AI skills, AI agents, or agentic workflows are turned on automatically.
-
--   **Existing customers who are upgrading \(starting with Zurich Patch 4\)**
-
-    There is no change to skills, agents, or agentic workflows that are currently enabled and customized.
-
-    An AI asset is turned on if:
-
-    -   The AI plugin is installed, but the asset was never turned on.
-    -   An admin has never adjusted roles for the skill.
-    An AI asset is not turned on if:
-
-    -   The asset was previously turned on, and then turned off again.
-    -   An admin has adjusted roles for the asset.
-
-For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+Beginning with the December 2026 release, AI assets \(including generative AI skills, AI agents, agentic workflows, and AI specialists\) are turned off by default.
 
 <table id="table_fsq_52h_m2c"><thead><tr><th>
 

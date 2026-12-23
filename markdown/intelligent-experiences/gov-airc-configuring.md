@@ -1,6 +1,6 @@
 ---
-title: Configuring Risk and Compliance in Control Tower
-description: Risk and Compliance information appears in Control Tower only when the required governance applications, frameworks, and data are available in your environment.
+title: Configuring Risk and Compliance
+description: Risk and Compliance information appears in Super Intelligence Control Tower only when the required governance applications, frameworks, and data are available in your environment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/gov-airc-configuring.html
 release: zurich
@@ -11,9 +11,9 @@ keywords: [configure]
 breadcrumb: [Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
 ---
 
-# Configuring Risk and Compliance in Control Tower
+# Configuring Risk and Compliance
 
-Risk and Compliance information appears in Control Tower only when the required governance applications, frameworks, and data are available in your environment.
+Risk and Compliance information appears in Super Intelligence Control Tower only when the required governance applications, frameworks, and data are available in your environment.
 
 ## Configuration overview
 

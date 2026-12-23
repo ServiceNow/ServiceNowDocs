@@ -64,7 +64,7 @@ Publish
 
 </td><td>
 
-Selecting **Publish** moves an active task plan template from the Draft state to Published. When a task plan template is in the Published state, the fields on the Task Plan Template form are read-only.Publishing a task plan requires the sn\_task\_plan\_template.writer role.
+Selecting **Publish** moves an active task plan template from the Draft state to Published. When a task plan template is in the Published state, the fields on the Task Plan Template form are read-only.Publishing a task plan template requires the sn\_task\_plan.writer, sn\_task\_plan.creator, or sn\_task\_plan.admin role.
 
 **Note:** The system displays a confirmation message when publishing a task plan template. When the user confirms the action, the system publishes the task plan template.
 
@@ -101,7 +101,7 @@ Deactivate
 
 </td><td>
 
-Select the task plan template in the list and then select **Deactivate** to disable the **Active** field on the Task Plan Template form.Deactivating a task plan template requires the sn\_task\_plan\_template.writer role.
+Select the task plan template in the list and then select **Deactivate** to disable the **Active** field on the Task Plan Template form.Deactivating a task plan template requires the sn\_task\_plan.writer, sn\_task\_plan.creator, or sn\_task\_plan.admin role. A user with only the sn\_task\_plan.writer role can deactivate only the templates they own.
 
 **Note:** The system displays a confirmation message before deactivating a task plan template. When the user confirms the action, the system disables the **Active** field on the task plan template.
 

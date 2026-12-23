@@ -7,8 +7,9 @@ release: zurich
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [Microsoft Exchange Online, security tags, security incident response]
 breadcrumb: [Microsoft Exchange Online integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -38,15 +39,15 @@ Role required: sn\_si.admin
 
 6.  In the record that is displayed, edit the fields.
 
-<table id="choicetable_ohy_xpv_bgb"><thead><tr><th align="left" id="d177184e156">
+<table id="choicetable_ohy_xpv_bgb"><thead><tr><th align="left" id="d182222e162">
 
 Option
 
-</th><th align="left" id="d177184e159">
+</th><th align="left" id="d182222e165">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d177184e165">
+</th></tr></thead><tbody><tr><td id="d182222e171">
 
 **Name**
 
@@ -54,7 +55,7 @@ Description
 
 Unique name for the security tag.
 
-</td></tr><tr><td id="d177184e174">
+</td></tr><tr><td id="d182222e180">
 
 **Color**
 
@@ -62,7 +63,7 @@ Unique name for the security tag.
 
 Security tag color. Select a color from the choice list.
 
-</td></tr><tr><td id="d177184e183">
+</td></tr><tr><td id="d182222e189">
 
 **Security Tag Group**
 
@@ -70,7 +71,7 @@ Security tag color. Select a color from the choice list.
 
 Name of the security tag group. Click the information icon to view the available groups. Default is Metatag group.
 
-</td></tr><tr><td id="d177184e192">
+</td></tr><tr><td id="d182222e198">
 
 **Enforce restricted access**
 
@@ -78,7 +79,7 @@ Name of the security tag group. Click the information icon to view the available
 
 Select this option to assign read and write roles needed by users to read or write to records that have this security tag. Default is cleared.
 
-</td></tr><tr><td id="d177184e202">
+</td></tr><tr><td id="d182222e208">
 
 **Order**
 
@@ -86,7 +87,7 @@ Select this option to assign read and write roles needed by users to read or wri
 
 Specify the order the tag appears on forms or within a list. Default is 100.To set the order on the list, enter a value. For example, 100, 200, 300, 400. The tag with the lowest the number is displayed first on the list. The profile with the highest number is displayed last.
 
-</td></tr><tr><td id="d177184e214">
+</td></tr><tr><td id="d182222e220">
 
 **Active**
 
@@ -94,7 +95,7 @@ Specify the order the tag appears on forms or within a list. Default is 100.To s
 
 Turn this tag on or off. Default is selected \(active\)
 
-</td></tr><tr><td id="d177184e223">
+</td></tr><tr><td id="d182222e229">
 
 **Description**
 

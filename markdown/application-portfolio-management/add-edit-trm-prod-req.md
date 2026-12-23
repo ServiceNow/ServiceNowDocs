@@ -32,7 +32,7 @@ Role required: sn\_apm.apm\_user
     -   To edit an existing TRM product request, select the name of the product request.
 3.  On the form, fill in the fields.
 
-    For field information, see [Request TRM product form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-request-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-request-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-request-form.md).
 
 4.  Select **Submit** or **Update**.
 

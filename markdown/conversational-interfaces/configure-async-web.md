@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Using Asynchronous Chat in messaging channels, Channels in Conversational Interfaces, Exploring Conversational Interfaces Console, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure asynchronous chat for the web channel

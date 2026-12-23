@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 4
-breadcrumb: [Create an AI issue in the Control Tower, Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Create an AI issue, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create new AI issue form
@@ -351,5 +351,5 @@ Functional domain
 Functional domain that the issue belongs to. For example, an issue may belong to the AI Risk and Compliance domain.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Create an AI issue in the Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/create-an-ai-issue-in-the-ai-control-tower.md)
+</table>**Parent Topic:**[Create an AI issue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/create-an-ai-issue-in-the-ai-control-tower.md)
 

@@ -39,7 +39,7 @@ BIG-IP 13.1.0.
 
 ## Spoke version
 
-F5 BIG-IP spoke v1.3.0 is the latest version.
+F5 BIG-IP spoke v1.3.1 is the latest version.
 
 ## Spoke flows
 

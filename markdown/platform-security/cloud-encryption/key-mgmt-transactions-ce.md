@@ -85,7 +85,7 @@ Key life-cycle state
 
 </td><td>
 
-See [Key Management Framework key life-cycle states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/key-life-cycle-states.md) for definitions.
+See  for definitions.
 
 </td></tr><tr><td>
 

@@ -286,7 +286,7 @@ The floor is added to the building.
 
 [Create a view-by configuration]()
 
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

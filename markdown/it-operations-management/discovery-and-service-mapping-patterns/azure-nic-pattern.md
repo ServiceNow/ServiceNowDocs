@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-06-17"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Azure NIC, Azure network interface, Azure discovery, Azure patterns, NIC pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -48,7 +48,7 @@ Discovery populates the data in the CMDB when running the Azure - NIC \(LP\) pat
 |Public DNS \[public\_dns\]|The public DNS name of the network interface.|
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 
-## CI relationships
+## CI relationships and references
 
 The Azure - NIC \(LP\) pattern creates the following relationships and references to support Azure NIC discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -58,8 +58,8 @@ The Azure - NIC \(LP\) pattern creates the following relationships and reference
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Cloud Mgmt Network Interface \[cmdb\_ci\_nic\]|
 |Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]|Contains::Contained by|Cloud Mgmt Network Interface \[cmdb\_ci\_nic\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Mgmt Network Interface \[cmdb\_ci\_nic\]|
 
 ## Azure Tag discovery

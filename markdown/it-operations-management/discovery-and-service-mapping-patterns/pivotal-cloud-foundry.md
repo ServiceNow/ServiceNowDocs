@@ -713,9 +713,9 @@ deployment\_type
 The type of the deployed product.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-These relationships are created to support Pivotal Cloud Foundry discovery.
+These relationships and references are created to support Pivotal Cloud Foundry discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 <table id="table_vkt_ywd_rdb"><thead><tr><th>
 
@@ -893,116 +893,20 @@ cmdb\_ci\_pcf\_droplet
 
 Key Value \[cmdb\_key\_value\]
 
-</td></tr><tr><td>
-
-cmdb\_key\_value
-
-</td><td>
-
-Reference only.For example: configuration\_item
-
-</td><td>
-
-cmdb\_ci\_pcf\_droplet
-
-</td></tr><tr><td>
-
-cmdb\_key\_value
-
-</td><td>
-
-Reference only.For example: configuration\_item
-
-</td><td>
-
-cmdb\_ci\_pcf\_organization
-
-</td></tr><tr><td>
-
-cmdb\_key\_value
-
-</td><td>
-
-Reference only.For example: configuration\_item
-
-</td><td>
-
-cmdb\_ci\_pcf\_space
-
-</td></tr><tr><td>
-
-cmdb\_key\_value
-
-</td><td>
-
-Reference only.For example: configuration\_item
-
-</td><td>
-
-cmdb\_ci\_pcf\_domain
-
-</td></tr><tr><td>
-
-cmdb\_key\_value
-
-</td><td>
-
-Reference only.For example: configuration\_item
-
-</td><td>
-
-cmdb\_ci\_pcf\_route
-
-</td></tr><tr><td>
-
-cmdb\_key\_value
-
-</td><td>
-
-Reference only.For example: configuration\_item
-
-</td><td>
-
-cmdb\_ci\_pcf\_appl
-
-</td></tr><tr><td>
-
-cmdb\_key\_value
-
-</td><td>
-
-Reference only.For example: configuration\_item
-
-</td><td>
-
-cmdb\_ci\_pcf\_service
-
-</td></tr><tr><td>
-
-cmdb\_key\_value
-
-</td><td>
-
-Reference only.For example: configuration\_item
-
-</td><td>
-
-cmdb\_ci\_pcf\_service\_plan
-
-</td></tr><tr><td>
-
-cmdb\_key\_value
-
-</td><td>
-
-Reference only.For example: configuration\_item
-
-</td><td>
-
-cmdb\_ci\_pcf\_space\_instance
-
 </td></tr></tbody>
-</table>## Pivotal Cloud Foundry BOSH relationships
+</table>|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_pcf\_droplet|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_pcf\_organization|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_pcf\_space|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_pcf\_domain|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_pcf\_route|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_pcf\_appl|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_pcf\_service|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_pcf\_service\_plan|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_pcf\_space\_instance|
+
+## Pivotal Cloud Foundry BOSH relationships
 
 These relationships are created to support Pivotal Cloud Foundry BOSH extension section discovery.
 

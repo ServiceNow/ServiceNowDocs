@@ -5,8 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/application-development/ba-config-testing.html
 release: zurich
 topic_type: task
-last_updated: "2026-07-30"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
+keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Build Agent, Agentic development on the ServiceNow AI Platform, Developing your application, Building applications]
 ---
 
@@ -17,6 +18,10 @@ Configure test settings to enable automatic test prompting and execution of UI t
 ## Before you begin
 
 Role required: admin
+
+## About this task
+
+For details on running tests in Build Agent, see [Test what you built with Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/build-agent-testing.md).
 
 ## Procedure
 

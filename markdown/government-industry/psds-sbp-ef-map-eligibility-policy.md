@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/government-industry/psds-sbp-ef-map-eligibility-policy.html
 release: zurich
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-15"
 reading_time_minutes: 1
 breadcrumb: [Configure Eligibility Rules Engine Policies, Configure Eligibility Rules Engine, Social Benefits Playbook, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
 ---
@@ -22,13 +22,15 @@ Role required: admin
 
 1.  From the Public Sector Workspace sidebar, navigate to the **Policy Home**.
 
-2.  Select **Mappings** &gt; **Static Mappings** &gt; **New**.
+2.  Select **Mappings** &gt; **Static Mappings** &gt; **Add**.
 
-3.  Select the social benefit model that you wish to map to from the dropdown.
+3.  Select the target social benefit model from the dropdown.
 
-    Objects available for mapping are displayed.
+    Only objects available for mapping are displayed.
 
-4.  Select the policy that you wish to map the social benefit model to.
+4.  Select the policies to map to the social benefit model and its policies.
+
+5.  Select **Done**.
 
 
 ## Result

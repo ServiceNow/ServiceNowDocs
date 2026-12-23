@@ -47,3 +47,5 @@ Role required: sn\_dex.admin
 
 [Add an alert action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/digital-end-user-experience-dex/add-alert-action.md) \(Optional\).
 
+**Parent Topic:**[Creating a metric rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/digital-end-user-experience-dex/create-metric-rules-dex.md)
+

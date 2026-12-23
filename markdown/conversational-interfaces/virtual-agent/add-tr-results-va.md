@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 2
 keywords: [Add, topic recommendations, intents, Virtual Agent, NLU, Natural Language Understanding]
 breadcrumb: [Using Virtual Agent Topic Recommendations, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Add recommended topics and intents to Virtual Agent

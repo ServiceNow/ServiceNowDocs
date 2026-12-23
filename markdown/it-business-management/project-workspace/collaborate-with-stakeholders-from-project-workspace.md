@@ -32,15 +32,15 @@ Browse and upload files from your computer. Add comments and tag stakeholders fo
 
 2.  Attach files to your project or project task.
 
-<table id="choicetable_sj5_5hz_hsb"><thead><tr><th align="left" id="d142424e92">
+<table id="choicetable_sj5_5hz_hsb"><thead><tr><th align="left" id="d145072e92">
 
 Option
 
-</th><th align="left" id="d142424e95">
+</th><th align="left" id="d145072e95">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d142424e101">
+</th></tr></thead><tbody><tr><td id="d145072e101">
 
 **Project**
 
@@ -55,7 +55,7 @@ If you have attachment, select the Add file icon \(\[Omitted image "icon-add-fil
     2.  Browse and upload a file.
 
 
-</td></tr><tr><td id="d142424e145">
+</td></tr><tr><td id="d145072e145">
 
 **Project task**
 
@@ -76,15 +76,15 @@ If you have attachment, select the Add File icon \(\[Omitted image "icon-add-fil
 
     You can add comments directly at the project level or for a project task.
 
-<table id="choicetable_fx3_gjz_hsb"><thead><tr><th align="left" id="d142424e198">
+<table id="choicetable_fx3_gjz_hsb"><thead><tr><th align="left" id="d145072e198">
 
 Option
 
-</th><th align="left" id="d142424e201">
+</th><th align="left" id="d145072e201">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d142424e207">
+</th></tr></thead><tbody><tr><td id="d145072e207">
 
 **Project**
 
@@ -98,7 +98,7 @@ If you want to address your comments to a user, @-mention their name in the comm
 3.  Select **Post Comments**.
 
 
-</td></tr><tr><td id="d142424e240">
+</td></tr><tr><td id="d145072e240">
 
 **Project task**
 

@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 6
 keywords: [Channels, Conversational Interfaces, Chat, Messaging, Live Agent]
 breadcrumb: [Exploring Conversational Interfaces Console, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Channels in Conversational Interfaces

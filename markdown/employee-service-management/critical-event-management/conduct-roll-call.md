@@ -28,15 +28,15 @@ Role required: sn\_critical.responder
 
 3.  Mark the status of the impacted people.
 
-<table id="choicetable_pgz_fm4_ndc"><thead><tr><th align="left" id="d264487e78">
+<table id="choicetable_pgz_fm4_ndc"><thead><tr><th align="left" id="d269734e78">
 
 Status
 
-</th><th align="left" id="d264487e81">
+</th><th align="left" id="d269734e81">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d264487e87">
+</th></tr></thead><tbody><tr><td id="d269734e87">
 
 **Accounted**
 
@@ -46,7 +46,7 @@ Choose one of the following:-   Select the check mark \(\[Omitted image "green-c
 -   Select the More actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text: More actions icon\) and select **Accounted**.
 
 
-</td></tr><tr><td id="d264487e124">
+</td></tr><tr><td id="d269734e124">
 
 **Need Help**
 

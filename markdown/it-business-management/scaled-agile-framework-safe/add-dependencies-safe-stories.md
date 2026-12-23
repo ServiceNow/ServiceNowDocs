@@ -28,15 +28,15 @@ Prerequisite stories are the stories that must be completed before the current s
 
 1.  Navigate to a story by using any of the following options.
 
-<table id="choicetable_txj_1mx_4lb"><thead><tr><th align="left" id="d123169e64">
+<table id="choicetable_txj_1mx_4lb"><thead><tr><th align="left" id="d125752e64">
 
 Option
 
-</th><th align="left" id="d123169e67">
+</th><th align="left" id="d125752e67">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d123169e73">
+</th></tr></thead><tbody><tr><td id="d125752e73">
 
 **From the Stories module**
 
@@ -46,7 +46,7 @@ Steps
 2.  Click the story that you want to add dependencies to.
 
 
-</td></tr><tr><td id="d123169e100">
+</td></tr><tr><td id="d125752e100">
 
 **From the SAFe planning board**
 

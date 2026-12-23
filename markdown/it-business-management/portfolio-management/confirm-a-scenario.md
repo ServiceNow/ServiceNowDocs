@@ -26,15 +26,15 @@ Role required: it\_portfolio\_manager
 
 1.  Navigate to Portfolio Planning Workbench from either of two starting points.
 
-<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d170891e66">
+<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d173529e66">
 
 Location
 
-</th><th align="left" id="d170891e69">
+</th><th align="left" id="d173529e69">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d170891e75">
+</th></tr></thead><tbody><tr><td id="d173529e75">
 
 **From application navigator**
 
@@ -44,7 +44,7 @@ Steps
 2.  From the **Portfolio** list, select the portfolio that you want to perform the planning for.
 
 
-</td></tr><tr><td id="d170891e108">
+</td></tr><tr><td id="d173529e108">
 
 **From the portfolio list**
 

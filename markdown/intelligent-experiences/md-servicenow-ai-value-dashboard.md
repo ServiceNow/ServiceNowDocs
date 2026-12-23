@@ -18,7 +18,7 @@ The ServiceNow AI Value dashboard provides a comprehensive view of AI system per
 
 The ServiceNow AI Value dashboard aggregates data from all AI systems in your organization. You can monitor AI value delivery, track usage trends, and assess return on investment. The dashboard updates continuously and provides configurable time-range filtering for trend analysis.
 
-To view the ServiceNow AI Value dashboard on Control Tower, navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Value**.\[Omitted image "aict-snow-ai-value-dashboard.png"\] Alt text: The ServiceNow AI Value dashboard with different widgets displaying the insights.
+To view the ServiceNow AI Value dashboard on Super Intelligence Control Tower, navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Value**.\[Omitted image "aict-snow-ai-value-dashboard.png"\] Alt text: The ServiceNow AI Value dashboard with different widgets displaying the insights.
 
 ## AI Value delivered
 

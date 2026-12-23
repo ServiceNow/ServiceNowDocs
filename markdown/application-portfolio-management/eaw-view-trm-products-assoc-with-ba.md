@@ -30,7 +30,7 @@ Role required: sn\_apm.apm\_user
 
 5.  Select the business application that you want to view the TRM products for.
 
-6.  Select **TRM Products**.\[Omitted image "trm-product-related-list-for-ba.png"\] Alt text: TRM products tab displayed as a related list for business applications.
+6.  Select .\[Omitted image "trm-product-related-list-for-ba.png"\] Alt text: TRM products tab displayed as a related list for business applications.
 
 
 ## Result

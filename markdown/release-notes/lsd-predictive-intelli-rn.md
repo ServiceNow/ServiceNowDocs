@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-01-28"
 reading_time_minutes: 1
-breadcrumb: [Legal Service Delivery release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Legal Service Delivery release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # Predictive intelligence for Legal Service Delivery release notes

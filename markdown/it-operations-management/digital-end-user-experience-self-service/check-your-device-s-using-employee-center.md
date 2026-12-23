@@ -24,15 +24,15 @@ Role required: none
 
 1.  Open Device health check from Employee Center using one of the following options.
 
-<table id="choicetable_lhy_ttn_z2c"><thead><tr><th align="left" id="d796645e75">
+<table id="choicetable_lhy_ttn_z2c"><thead><tr><th align="left" id="d817631e75">
 
 Option
 
-</th><th align="left" id="d796645e78">
+</th><th align="left" id="d817631e78">
 
 Steps to open Device heath check
 
-</th></tr></thead><tbody><tr><td id="d796645e84">
+</th></tr></thead><tbody><tr><td id="d817631e84">
 
 **Hardware or Software pages**
 
@@ -48,7 +48,7 @@ The Device heath check widget appears, displaying device health categories with 
 5.  Select a category to see more details in the Device health check page.
 
 
-</td></tr><tr><td id="d796645e161">
+</td></tr><tr><td id="d817631e161">
 
 **Quick links**
 

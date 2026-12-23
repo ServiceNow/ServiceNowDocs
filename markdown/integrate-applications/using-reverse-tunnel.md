@@ -1,6 +1,6 @@
 ---
-title: Monitoring relay connectivity
-description: Monitor the connection health and registration status of private relays registered with Reverse Tunnel.
+title: Monitoring and managing private relays
+description: Monitor the connection health and registration status of private relays registered with Reverse Tunnel, and manage their service endpoints and maintenance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/integrate-applications/using-reverse-tunnel.html
 release: zurich
@@ -11,13 +11,13 @@ keywords: [monitor relay connectivity, relay health, tunnel status, Reverse Tunn
 breadcrumb: [Reverse Tunnel, Workflow Data Fabric]
 ---
 
-# Monitoring relay connectivity
+# Monitoring and managing private relays
 
-Monitor the connection health and registration status of private relays registered with Reverse Tunnel.
+Monitor the connection health and registration status of private relays registered with Reverse Tunnel, and manage their service endpoints and maintenance.
 
-## Available monitoring options
+## Available tasks
 
-After a private relay is registered and connected, use the relay record to verify connectivity and diagnose issues.
+After a private relay is registered and connected, use the relay record to verify connectivity, diagnose issues, and manage the data sources that the relay can reach.
 
 -   [Monitor relay connection health](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/monitor-relay-health.md)
 
@@ -26,5 +26,9 @@ After a private relay is registered and connected, use the relay record to verif
 -   [Manage relay service endpoints through Reverse Tunnel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/manage-relay-services.md)
 
     Add or update the service endpoints assigned to a relay.
+
+-   [Private relay maintenance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/maintain-private-relay.md)
+
+    Run, restart, upgrade, and decommission a private relay.
 
 

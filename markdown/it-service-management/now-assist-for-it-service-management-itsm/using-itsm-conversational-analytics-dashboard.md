@@ -17,14 +17,26 @@ breadcrumb: [ServiceNow Otto for IT Service Management \(ITSM\), IT Service Mana
 
 Use the ITSM Virtual Agent analytics dashboard to track chat volume and engagement patterns, identify trending topics by volume, drill into detailed topic performance, and measure customer satisfaction using AI transcripts and user feedback.
 
-You can access the ITSM Virtual Agent analytics dashboard from Service Operations Workspace \(SOW\) or Assistant Designer.
+**Important:** You can access the ITSM Virtual Agent analytics dashboard from Service Operations Workspace \(SOW\) or Assistant Designer.
 
--   To access from SOW, you must have the itil role.
--   To access from Assistant Designer, you must have the itil and virtual\_agent\_admin roles.
+-   To access from SOW you must have the itil and the sn\_na\_analytics.ai\_engmt\_viewer roles.
+-   To access from Assistant Designer, you must have the itil and the virtual\_agent\_admin roles.
 
-<table id="table_jhd_xvw_g3c"><tbody><tr><td>
+<table><thead><tr><th>
 
-**From SOW:**1.  Navigate to **Workspaces** &gt; **Service Operations Workspace**.
+To access the dashboard with
+
+</th><th>
+
+Do this
+
+</th></tr></thead><tbody><tr><td>
+
+ITIL \(itil\) and the Now Assist Analytics Viewer \(sn\_na\_analytics.ai\_engmt\_viewer\) roles
+
+</td><td>
+
+1.  Navigate to **Workspaces** &gt; **Service Operations Workspace**.
 2.  Select the Dashboard icon \[Omitted image "now-assist-itsm-va-dashboard-icon.png"\] Alt text:.
 3.  In the IT Agent Dashboard, search for and select **ITSM Virtual Agent analytics**.
 
@@ -35,7 +47,11 @@ The ITSM Virtual Agent analytics dashboard displays.
 
 </td></tr><tr><td>
 
-**From Assistant Designer:**1.  Navigate to **All** &gt; **Conversational Interfaces** &gt; **Assistant Designer**.
+ITIL \(itil\) and the Virtual Agent Admin \(virtual\_agent\_admin\) role
+
+</td><td>
+
+1.  Navigate to **All** &gt; **Conversational Interfaces** &gt; **Assistant Designer**.
 
 The Assistant Designer screen appears.
 

@@ -28,29 +28,29 @@ The recall option is available only if the **Allow recall** option is selected o
 
 1.  Navigate to the approved or processed time sheet you want to recall using one of the following options.
 
-<table id="choicetable_s4y_wb4_xgb"><thead><tr><th align="left" id="d272913e78">
+<table id="choicetable_s4y_wb4_xgb"><thead><tr><th align="left" id="d276448e78">
 
 Option
 
-</th><th align="left" id="d272913e81">
+</th><th align="left" id="d276448e81">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d272913e87">
+</th></tr></thead><tbody><tr><td id="d276448e87">
 
 **From the Time Sheet Portal**
 
 </td><td>
 
-1.  Navigate to **Time Sheets** &gt; **Time Sheet Portal**.
+1.  Navigate to **All** &gt; **Time Sheets** &gt; **Time Sheet Portal**.
 
-2.  Click the **My Time Sheet** list and select a user under **My Resources**.
+2.  Select the **All** &gt; **My Time Sheet** list and select a user under **My Resources**.
 
 3.  Navigate through the **Calendar** widget to select the time sheet.
 
 The time sheet must be within the recall period specified in the time sheet policy.
 
-</td></tr><tr><td id="d272913e132">
+</td></tr><tr><td id="d276448e141">
 
 **From the Time Sheet form**
 
@@ -63,7 +63,7 @@ The time sheet must be within the recall period specified in the time sheet poli
 The time sheet must be within the recall period.
 
 </td></tr></tbody>
-</table>2.  Click **Recall**.
+</table>2.  Select **Recall**.
 
 
 ## Result

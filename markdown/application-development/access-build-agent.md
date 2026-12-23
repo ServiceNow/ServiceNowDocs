@@ -9,6 +9,7 @@ last_updated: "2026-09-02"
 reading_time_minutes: 5
 keywords: [Build Agent, ServiceNow Studio, ServiceNow IDE, access, development, AI agent, chat panel, Personal Development Instance, PDI, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Use, Build Agent, Agentic development on the ServiceNow AI Platform, Developing your application, Building applications]
+category: task
 ---
 
 # Accessing Build Agent in ServiceNow Studio

@@ -7,9 +7,10 @@ release: zurich
 product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
-last_updated: "2025-07-31"
-reading_time_minutes: 2
+last_updated: "2026-11-25"
+reading_time_minutes: 3
 breadcrumb: [Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Account linking in pre-built messaging integrations
@@ -32,13 +33,18 @@ You can enable account auto-linking in the sys\_cs\_provider.list. This feature 
 
 **Note:** Account linking is possible only for users who belong to the same domain that was used for installing Microsoft Teams on an instance. To auto-link users from other domains, ensure that Microsoft Teams installation is done using the global domain.
 
-In the navigation filter type `sys_cs_provider.list`. Select the connection record you wish to link. Check the **Allow account linking** box, then check the **Auto link users' ServiceNow profiles** box that appears. Fill in the **Automatic link action** field with the corresponding account linking script.
+In the navigation filter type `sys_cs_provider.list`. Select the connection record you want to link.
 
-Example: Account auto-linking script
+-   Select the **Allow account linking** box.
+-   Select the **Auto link users' ServiceNow profiles** box that appears.
+-   In the **Automatic link action** field, add the Workflow Studio action that contains your account linking logic.
+
+Example script for the action step in Workflow Studio
 
 ```
+(function execute(inputs, outputs) {
 var response_body = inputs['response_body'];
-var status_code = inputs ['status_code'];
+var status_code = inputs['status_code'];
 var email_id = '';
 if(status_code>200 && status_code<=210){
     email_id = response_body && JSON.parse(response_body).userPrincipalName;
@@ -54,14 +60,14 @@ if(email_id){
     }
 }
 if(sysUserId){
-    outputs['status'} = 'Success';
+    outputs['status'] = 'Success';
     outputs['userid'] = sysUserId;
 }
 else{
     outputs['status'] = 'Failure';
 }
 
-})(inputs,outputs);
+})(inputs, outputs);
 ```
 
 -   **[Unlink your ServiceNow user account from a messaging application for Virtual Agent conversations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/conversational-interfaces/virtual-agent/unlink-va-messaging.md)**  

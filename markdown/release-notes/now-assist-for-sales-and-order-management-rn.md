@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2026-02-11"
 reading_time_minutes: 2
-breadcrumb: [Now Assist and agentic AI release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Now Assist and agentic AI release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Sales Automation release notes

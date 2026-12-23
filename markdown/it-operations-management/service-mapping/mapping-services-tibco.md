@@ -1,6 +1,6 @@
 ---
 title: Tibco BusinessWorks and EMS discovery
-description: Discovery can find Tibco ActiveMatrix BusinessWorks and Enterprise Message Service \(EMS\). Service Mapping can discover application services containing Tibco BusinessWorks, Enterprise Message Service \(EMS\), and their components.Map an application service containing Tibco BusinessWorks and Enterprise Message Service \(EMS\) and verify that Service Mapping discovered all Tibco components correctly.
+description: Discovery can find Tibco ActiveMatrix BusinessWorks and Enterprise Message Service \(EMS\). Service Mapping can discover service instances containing Tibco BusinessWorks, Enterprise Message Service \(EMS\), and their components.Map a service instance containing Tibco BusinessWorks and Enterprise Message Service \(EMS\) and verify that Service Mapping discovered all Tibco components correctly.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/mapping-services-tibco.html
 release: zurich
@@ -9,12 +9,12 @@ classification: service-mapping
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 4
-breadcrumb: [Map a single application service using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map a single service instance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
 # Tibco BusinessWorks and EMS discovery
 
-Discovery can find Tibco ActiveMatrix BusinessWorks and Enterprise Message Service \(EMS\). Service Mapping can discover application services containing Tibco BusinessWorks, Enterprise Message Service \(EMS\), and their components.
+Discovery can find Tibco ActiveMatrix BusinessWorks and Enterprise Message Service \(EMS\). Service Mapping can discover service instances containing Tibco BusinessWorks, Enterprise Message Service \(EMS\), and their components.
 
 ## Data collected by Discovery for Tibco ActiveMatrix BusinessWorks
 
@@ -58,13 +58,13 @@ For a list of privileged commands that you need for Discovery and Service Mappin
 
 ## Data collected by Service Mapping
 
-Service Mapping can discover application services that contain Tibco ActiveMatrix BusinessWorks \(including BusinessWorks Process\), Tibco Enterprise Message Service \(EMS\), Tibco Enterprise Message Service \(EMS\) Queue.
+Service Mapping can discover service instances that contain Tibco ActiveMatrix BusinessWorks \(including BusinessWorks Process\), Tibco Enterprise Message Service \(EMS\), Tibco Enterprise Message Service \(EMS\) Queue.
 
-**Parent Topic:**[Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
+**Parent Topic:**[Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
 
-## Map application services containing Tibco BusinessWorks and EMS
+## Map service instances containing Tibco BusinessWorks and EMS
 
-Map an application service containing Tibco BusinessWorks and Enterprise Message Service \(EMS\) and verify that Service Mapping discovered all Tibco components correctly.
+Map a service instance containing Tibco BusinessWorks and Enterprise Message Service \(EMS\) and verify that Service Mapping discovered all Tibco components correctly.
 
 ### Before you begin
 
@@ -87,7 +87,7 @@ Role required: service\_mapping\_admin
 
     3.  In the **Name** field, enter a descriptive name for the service instance.
 
-2.  Define the entry point for this application service:
+2.  Define the entry point for this service instance:
 
     1.  Select the **Other application** tile.
 
@@ -113,9 +113,9 @@ Role required: service\_mapping\_admin
 
         It may take a few minutes.
 
-    2.  Review the application service map and make sure that the service layout is as in the following examples.
+    2.  Review the service map and make sure that the service layout is as in the following examples.
 
-        \[Omitted image "TIBCO-components.png"\] Alt text: Check the result of mapping an application service containing Tibco components.
+        \[Omitted image "TIBCO-components.png"\] Alt text: Check the result of mapping a service instance containing Tibco components.
 
     In addition, verify that the BusinessWorks CIs are inclusions each of which contain a BusinesWorks process. Also, verify that the EMS CIs are inclusions containing EMS Queues.
 

@@ -48,7 +48,7 @@ A workspace is a suite of tools that provides agents, case managers, help desk p
 
     Manage and maintain all your solutions \(services, service offerings, business applications, and application services\) from a single location using the ServiceNow Digital Portfolio Management \(DPM\) Workspace. DPM pulls in data from across the ServiceNow platform so you see impacts in the context of solutions that you own or care about.
 
--   **DEX Application &amp; Device Health**
+-   **[Digital End-User Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-operations-management/dex-landing.md)**
 
     DEX Application &amp; Device Health is a centralized workspace, dedicated to monitoring the performance, security, and compliance of the digital workplace.
 

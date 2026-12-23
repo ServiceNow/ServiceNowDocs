@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Oracle NetSuite spoke v1.2.0 is the latest version.
+Oracle NetSuite spoke v1.1.3 is the latest version.
 
 ## Supported versions
 

@@ -30,7 +30,7 @@ The AI steward \[sn\_ai\_governance.ai\_steward\] or AI asset owner \[sn\_ai\_as
 
 ## Accessing evaluated sessions
 
-View evaluated sessions by navigating to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and selecting the **Evaluated sessions** tab.
+View evaluated sessions by navigating to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and selecting the **Evaluated sessions** tab.
 
 ## AI systems with evaluated sessions
 

@@ -22,7 +22,7 @@ Role required: sn\_eam.enterprise\_asset\_manager
 
 ## About this task
 
-**Note:** You can include multiple enterprise assets in a single recall order. However, all enterprise assets must be associated with the same model.
+**Note:** You can include multiple enterprise assets in a single recall order.
 
 ## Procedure
 
@@ -120,8 +120,6 @@ Vehicle identification numbers \(VINs\) that identify each recalled enterprise a
 -   Comma-separated list of individual VINs, such as `1B7HF13ZX1J572139, JH4KA8150MC012098`
 -   Comma-separated list of both VIN ranges and individual VINs, such as `4JGAB54E81A277648-4JGAB54E81A277650, 1GNDX03E03D188446, KM8SC73E94U774838`
  If you do not enter any VINs, all enterprise assets that are associated with the model specified in the **Model** field are included in this recall order.
-
- **Note:** If you specify any VINs on a recall order, you cannot specify any serial numbers on the same order.
 
 </td></tr><tr><td>
 

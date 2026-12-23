@@ -43,5 +43,3 @@ You can create or update the scoring profile with new indicators and associate i
 8.  Select **Save**.
 
 
-**Parent Topic:**[Add or edit a scoring profile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-create-scoring-profile.md)
-

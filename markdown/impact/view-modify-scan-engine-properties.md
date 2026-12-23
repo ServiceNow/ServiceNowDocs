@@ -64,7 +64,7 @@ Role required: Scan Engine admin \(`sn_se.scan_engine_admin`\).
 
     Related lists appear at the bottom of the definition screen.
 
-<table id="choicetable_fkk_pkx_2hc"><tbody><tr><td id="d76877e285">
+<table id="choicetable_fkk_pkx_2hc"><tbody><tr><td id="d77235e285">
 
 **Applicable Tables**
 
@@ -85,7 +85,7 @@ See [Restricted Caller Access](https://www.servicenow.com/docs/access?context=re
     -   **Conditions**: Defines the conditions that table records must meet to be scanned.
 
 
-</td></tr><tr><td id="d76877e350">
+</td></tr><tr><td id="d77235e350">
 
 **Findings For This Definition**
 
@@ -93,7 +93,7 @@ See [Restricted Caller Access](https://www.servicenow.com/docs/access?context=re
 
 Displays any findings, as established by the definition, found during on-demand or scheduled scans.
 
-</td></tr><tr><td id="d76877e359">
+</td></tr><tr><td id="d77235e359">
 
 **Resolved Finding Histories**
 
@@ -101,7 +101,7 @@ Displays any findings, as established by the definition, found during on-demand 
 
 Shows findings that were resolved for this definition.
 
-</td></tr><tr><td id="d76877e368">
+</td></tr><tr><td id="d77235e368">
 
 **Scan Engine Suites**
 

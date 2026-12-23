@@ -9,6 +9,7 @@ classification: software-asset-management
 topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 5
+keywords: [SAP publisher pack, Software Asset Management Professional for SAP, SAP tables, SAP license metric, SAP engine usage, SAP named user type, SAP system user, SAP user activity, SAP USMM rules, SAP Digital Access, SAP ABAP program, SAP staging tables]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management]
 ---
 
@@ -184,8 +185,6 @@ Data from SAP is also stored in some additional tables that aren't part of the S
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

@@ -9,7 +9,7 @@ classification: team-development
 topic_type: concept
 last_updated: "2025-10-02"
 reading_time_minutes: 1
-breadcrumb: [Compare to the current version, Working with version records, Team Development, Planning your application, Building applications]
+breadcrumb: [Compare to the current version, Working with version records, Team Development, Application planning, Building applications]
 ---
 
 # Merge tool

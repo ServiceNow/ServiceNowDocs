@@ -19,7 +19,7 @@ Choose the products that you want your ServiceNow product documentation external
 
 ## Before you begin
 
-A connector administrator must have already created the ServiceNow® product documentation external content connector that you want to configure crawl settings for. To learn about this procedure, see [Create a ServiceNow product documentation external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/create-ext-cont-connector-snowdoc.md).
+A connector administrator must have already created the ServiceNow product documentation external content connector that you want to configure crawl settings for. To learn about this procedure, see [Create a ServiceNow product documentation external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/ai-search/create-ext-cont-connector-snowdoc.md).
 
 Role required: sn\_ext\_conn.xcc\_admin
 
@@ -43,7 +43,7 @@ If one of your connectors reaches the content indexing limit, you can update its
 
 2.  In the Connectors list, select the record for the ServiceNow product documentation external content connector whose settings you want to modify.
 
-3.  In the connector editor's Settings tab, select **Crawl settings**.
+3.  In the connector editor's **Settings** tab, select **Crawl settings**.
 
 4.  Select the documentation product categories you want the connector's content crawls to retrieve and index.
 

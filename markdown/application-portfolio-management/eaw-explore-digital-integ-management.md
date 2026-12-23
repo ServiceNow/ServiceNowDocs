@@ -25,5 +25,3 @@ The digital integration represents the integration between two business applicat
     -   Defined by the providing business application.
     -   Outlines a business application model for interacting with another application \(frequently an API\).
 
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/explore-eaw.md)
-

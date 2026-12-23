@@ -8,7 +8,7 @@ product: Change Management
 classification: change-management
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Risk conditions and calculation, Analyze change request risk and impact, Reference, Change Management, IT Service Management]
 ---
 
@@ -51,6 +51,8 @@ Enables conditions to be evaluated and applied dynamically through a business ru
 
  Users with the admin or the itil role or both can execute this business rule.
 
+ **Note:** This option uses the **Calculate Risk** business rule on the change\_request table. The **Run Risk Calculation** business rule from earlier releases is deprecated and isn't installed on new instances. For the current risk assessment method, see [Risk assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/c_RskAsmtCalc.md).
+
 </td></tr><tr><td>
 
 None
@@ -60,7 +62,16 @@ None
 Disables the processing of risk and impact rules.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Risk conditions and calculation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/change-risk-assess-detect-conflict.md)
+</table>## Verify the risk calculation setup
+
+If risk isn't calculated as expected, check the following items:
+
+-   The risk calculation method selected in **Change** &gt; **Administration** &gt; **Risk Properties**.
+-   The **Calculate Risk** business rule is active when you use the Business Rule method.
+-   At least one risk and impact condition applies to the change request.
+-   No risk assessment is attached to the change request, because an attached risk assessment suppresses the business rule.
+
+**Parent Topic:**[Risk conditions and calculation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/change-risk-assess-detect-conflict.md)
 
 **Related topics**  
 

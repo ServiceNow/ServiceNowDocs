@@ -17,7 +17,7 @@ Configure relay behavior by setting properties in the Relay Property \[sn\_zc\_t
 
 ## Before you begin
 
--   The Reverse Tunnel store app must be installed.
+-   The Reverse Tunnel app must be installed from the [ServiceNow Store](https://store.servicenow.com/store).
 -   The private relay must be deployed and registered. For more information, see [Connect a private relay to the Reverse Tunnel gateway](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/connect-customer-relay.md).
 
 Role required: sn\_zc\_tunnel.relay\_manager

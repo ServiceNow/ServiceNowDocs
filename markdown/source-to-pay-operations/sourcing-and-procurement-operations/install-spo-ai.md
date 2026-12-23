@@ -18,7 +18,7 @@ Install Sourcing and Procurement Operations \(SPO\) on your instance from the Pr
 
 ## Before you begin
 
--   The ServiceNow Otto for Setup application \(sn\_ia\) must be installed on your instance. See [Install plugins for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
+-   The Setup Agent application \(sn\_ia\) must be installed on your instance. See [Install plugins for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
 -   Your instance must be entitled to at least one SPO resource for the SPO tile to display on admin Home.
 
 Role required: admin

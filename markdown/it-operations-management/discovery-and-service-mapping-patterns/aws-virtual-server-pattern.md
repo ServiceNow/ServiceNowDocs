@@ -7,8 +7,8 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 4
+last_updated: "2026-11-30"
+reading_time_minutes: 5
 keywords: [AWS Virtual Server, EC2 instances, AWS discovery, AWS patterns, virtual machines]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -244,9 +244,9 @@ Cloud provider, which is **AWS**.This field is only populated in the Cloud Image
 </td></tr></tbody>
 </table>**Note:** When using the Image \[cmdb\_ci\_os\_template\] table to store Cloud OS images, you may notice an unusually large number of records. To avoid this issue, you can store the discovered OS images in the Cloud Image \[cmdb\_ci\_cloud\_os\_image\] table. For more information, see [Enable Cloud OS Image discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/enable-cloud-os-image-discovery-pattern.md).
 
-## CI relationships
+## CI relationships and references
 
-The Amazon AWS - Virtual Server \(LP\) pattern creates these relationships to support AWS virtual server discovery.
+The Amazon AWS - Virtual Server \(LP\) pattern creates these relationships to support AWS virtual server discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -261,9 +261,15 @@ The Amazon AWS - Virtual Server \(LP\) pattern creates these relationships to su
 |Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]|Implement End Point To::Implement End Point From|Subnet Endpoint \[cmdb\_ci\_endpoint\_subnet\]|
 |Network \[cmdb\_ci\_network\]|Contains::Contained by|Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]|
 |Image \[cmdb\_ci\_os\_template\] or Cloud Image \[cmdb\_ci\_cloud\_os\_image\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
-|Key Value \[cmdb\_key\_value\]|References|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
+|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Hosted on::Hosts|AWS Outpost Infrastructure \[cmdb\_ci\_aws\_outpost\_infrastructure\]\*|
 
-## AWS Tag discovery
+\*Starting with Discovery and Service Mapping Patterns version 1.37.0, virtual machines that are hosted on an AWS Outpost are also listed with the other AWS Outpost resources. To view the list, navigate to **All** &gt; **Configuration** &gt; **AWS** &gt; **AWS Outpost Virtual Machines**.
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
+
+## AWS tag discovery
 
 The Amazon AWS - Virtual Server \(LP\) pattern collects tags and populates them in the Key Value \[cmdb\_key\_value\] table.
 
@@ -318,4 +324,9 @@ References the Virtual Machine Instance \[cmdb\_ci\_vm\_instance\] table.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
+
+**Related topics**  
+
+
+[AWS Outpost pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/aws-outpost-pattern.md)
 

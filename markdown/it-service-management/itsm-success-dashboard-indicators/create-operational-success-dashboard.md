@@ -38,6 +38,8 @@ Role required: sn\_sd.success\_dashboard\_admin
 
 5.  In the navigation list, enter `sn_sd_tab_m2m_dashboard.list`.
 
+    The default dashboard of an Operational success tab is set in the Tab Dashboard Configurations `sn_sd_tab_m2m_dashboard` table, not in the KPI category `sn_sd_kpi_category` table.
+
 6.  Select **New**.
 
 7.  On the form, fill in the fields.

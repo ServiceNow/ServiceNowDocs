@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-11-11"
 reading_time_minutes: 2
-breadcrumb: [Source-to-Pay Operations release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Source-to-Pay Operations release notes, Product release notes]
 ---
 
 # Source-to-Pay Operations Integrations release notes

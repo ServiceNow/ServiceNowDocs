@@ -1,18 +1,18 @@
 ---
 title: Edit a published value template
-description: Change the department, description, or AI system mappings of a published value template, and remove templates that you no longer need while keeping value calculation uninterrupted.
+description: Change the department, description, or AI system mappings of a published value template in Super Intelligence Control Tower, and remove templates that you no longer need while keeping value calculation uninterrupted.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/mv-edit-or-duplicate-published-value-template.html
 release: zurich
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Value, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
 ---
 
 # Edit a published value template
 
-Change the department, description, or AI system mappings of a published value template, and remove templates that you no longer need while keeping value calculation uninterrupted.
+Change the department, description, or AI system mappings of a published value template in Super Intelligence Control Tower, and remove templates that you no longer need while keeping value calculation uninterrupted.
 
 ## Before you begin
 
@@ -57,7 +57,7 @@ Draft
 </td></tr></tbody>
 </table>## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
 2.  Navigate to **Settings** &gt; **Rules and templates** &gt; **Templates** &gt; **All templates**.
 

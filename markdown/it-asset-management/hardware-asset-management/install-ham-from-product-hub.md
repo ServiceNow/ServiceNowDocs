@@ -19,7 +19,7 @@ Install the Hardware Asset Management application on your ServiceNow instance fr
 ## Before you begin
 
 -   The Hardware Asset Management application must be licensed for your ServiceNow instance.
--   To access the Admin Home page, install the application that matches your SKU type: ServiceNow Otto for Setup \(sn\_ia\) version 5.0.10 or later for AI Native SKUs, or Setup Hub \(sn\_ia\_base\) version 3.0.4 or later for non-AI Native SKUs.
+-   To access the Admin Home page, install the application that matches your SKU type: Setup Agent \(sn\_ia\) version 5.0.10 or later for AI Native SKUs, or Setup Hub \(sn\_ia\_base\) version 3.0.4 or later for non-AI Native SKUs.
 
 Role required: sn\_ia\_config.ia\_admin
 

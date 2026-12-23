@@ -17,7 +17,7 @@ breadcrumb: [Reference, Change Management, IT Service Management]
 
 After you create a change request, you can assess and analyze the risk and impact involved in the change request. You can review any conflicts that are detected by reviewing the change request.
 
-Risk, impact, and conflicts are evaluated while a change request is in the Assess state, before it's sent for approval. The results helps approvers and the Change Advisory Board \(CAB\) decide whether the change can proceed as scheduled.
+The results of the risk, impact, and conflicts helps approvers and the Change Advisory Board \(CAB\) decide whether the change can proceed as scheduled.
 
 Analyze the risk of change and review detected conflicts in the following ways.
 

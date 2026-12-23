@@ -60,11 +60,6 @@ For more details, see [Explore the Enterprise Architecture Workspace dashboard](
 
 The Insights section in the Enterprise Architecture Workspace home page displays insights for your business applications.\[Omitted image "TCO-insights.png"\] Alt text: TCO insights
 
--   **[Manage application total cost of ownership \(TCO\) in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-app-tco.md)**  
-You can configure the application TCO source and cost type in the Enterprise Architecture Workspace.
-
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/explore-eaw.md)
-
 **Related topics**  
 
 

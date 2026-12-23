@@ -71,15 +71,15 @@ The skill correlates each error with knowledge base articles, historical solutio
 
 3.  Generate troubleshooting guidance.
 
-<table id="choicetable_azy_b5f_g3c"><thead><tr><th align="left" id="d342462e207">
+<table id="choicetable_azy_b5f_g3c"><thead><tr><th align="left" id="d347550e207">
 
 Integration
 
-</th><th align="left" id="d342462e210">
+</th><th align="left" id="d347550e210">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d342462e216">
+</th></tr></thead><tbody><tr><td id="d347550e216">
 
 **Existing**
 
@@ -93,7 +93,7 @@ An error message is displayed on the Integration Profile form indicating that th
 
 The ServiceNow Otto for SAM application generates the troubleshooting details that contain the error summary and suggested resolutions. Each error that's listed in the Error Summary section has a corresponding troubleshooting guidance in the Suggested Resolutions section.
 
-</td></tr><tr><td id="d342462e244">
+</td></tr><tr><td id="d347550e244">
 
 **New**
 

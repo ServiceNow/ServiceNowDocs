@@ -36,6 +36,22 @@ The following tables can be configured for auditing​:
 
 **Note:** To understand which fields can be configured for the tables, see [Supported and unsupported fields in Identity and Access Audit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/identity/allowed-fields-for-audit.md).
 
+## About this task
+
+By default, Identity and Access Audit audits the following fields for each table. All nine configurations are active, and audit records are stored in the database.
+
+|Table|Field list|Create|Update|Delete|
+|-----|----------|------|------|------|
+|`sys_user_group`|`name, active`|No|Yes|Yes|
+|`sys_group_has_role`|`group, role`|Yes|No|Yes|
+|`sys_user_has_role`|`user, role`|Yes|No|Yes|
+|`sys_user_role`|`name, suffix, grantable, elevated_privilege`|No|Yes|Yes|
+|`sys_security_acl`|`name, active, operation`|No|Yes|Yes|
+|`sys_security_acl_role`|`sys_security_acl, sys_user_role`|Yes|No|Yes|
+|`sys_user_role_contains`|`role, contains`|Yes|No|Yes|
+|`sys_user`|`user_name, active`|No|Yes|Yes|
+|`sys_user_grmember`|`group, user`|Yes|No|Yes|
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **System Security** &gt; **Identity and Access Audit** &gt; **Configure Tables &amp; Fields**.

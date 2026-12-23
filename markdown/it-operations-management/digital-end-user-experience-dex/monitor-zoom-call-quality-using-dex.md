@@ -55,7 +55,7 @@ The detailed Zoom call metrics include call quality, network performance, and ca
 
     **Tip:** Apply **Additional filters** \(Device type, Version, Network type, Location\) to narrow results and quickly find call details.
 
-7.  To view AI-powered Zoom call quality issues investigations and recommendations, see [Investigate Zoom call issues](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/investigate-and-resolve-zoom-call-issues.md)
+7.  To view AI-powered Zoom call quality issues investigations and recommendations, see 
 
 8.  Select the **Summary** tab.
 

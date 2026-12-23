@@ -26,6 +26,8 @@ An administrator configures which optional activities are available, and whether
 
 You can't add an optional activity as the first activity in a stage or between two finished activities.
 
+\[Omitted video\] Description: Add an optional activity to a playbook
+
 ## Procedure
 
 1.  Open a playbook in workspace.

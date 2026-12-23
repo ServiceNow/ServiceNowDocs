@@ -46,5 +46,7 @@ For more information on support levels, see [Application support for domain sepa
 
 [Condition check definitions]()
 
+[Contract model types]()
+
 [Domain separation for service providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/domain-sep-landing-page.md)
 

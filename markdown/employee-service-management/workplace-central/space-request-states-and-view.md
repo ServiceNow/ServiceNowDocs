@@ -8,7 +8,7 @@ product: Workplace Central
 classification: workplace-central
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 8
+reading_time_minutes: 9
 breadcrumb: [Reference, Workplace Central, Workplace Service Delivery, Employee Service Management]
 ---
 
@@ -134,4 +134,8 @@ A space request has the following states:
 [Neighborhood User Assignment Rule form]()
 
 [User Workplace Profile form]()
+
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
 

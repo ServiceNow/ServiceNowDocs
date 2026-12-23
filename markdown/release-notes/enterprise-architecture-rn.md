@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 15
-breadcrumb: [Enterprise Architecture release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Enterprise Architecture release notes, Product release notes]
 ---
 
 # Enterprise Architecture release notes

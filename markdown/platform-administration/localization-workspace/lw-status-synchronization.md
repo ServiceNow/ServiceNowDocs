@@ -1,24 +1,24 @@
 ---
-title: Localization Workspace Home and translation job status
-description: Start a translation request and monitor the current status of your translation requests from the Localization Workspace Home screen.
+title: Language Governance Center Home and translation job status
+description: Start a translation request and monitor the current status of your translation requests from the Language Governance Center Home screen.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/platform-administration/localization-workspace/lw-status-synchronization.html
 release: zurich
 product: Localization Workspace
 classification: localization-workspace
 topic_type: concept
-last_updated: "2025-12-12"
+last_updated: "2026-12-07"
 reading_time_minutes: 2
-breadcrumb: [Exploring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, Administer]
+breadcrumb: [Exploring Language Governance Center, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, Administer]
 ---
 
-# Localization Workspace Home and translation job status
+# Language Governance Center Home and translation job status
 
-Start a translation request and monitor the current status of your translation requests from the Localization Workspace Home screen.
+Start a translation request and monitor the current status of your translation requests from the Language Governance Center Home screen.
 
-## Overview of Localization Workspace Home
+## Overview of Language Governance Center Home
 
-The Home screen of Localization Workspace is where you can launch a new translation request. Also, in the Home screen's **My Requests** list, you can track the progress of translation requests in the system.
+The Home screen of Language Governance Center is where you can launch a new translation request. Also, in the Home screen's **My Requests** list, you can track the progress of translation requests in the system.
 
 -   A translation request that has been saved but not submitted has the State of **Draft**.
 -   A translation request that has been submitted to the translation service provider has a State of **In progress** \(after its project has been packaged\).
@@ -27,15 +27,15 @@ The Home screen of Localization Workspace is where you can launch a new translat
 
 **Note:** When displayed in the Requests list, the Cost is based on a rate rounded up to the decimal place that is set in your Display Value Currency field. However, the calculation of the informational cost estimate uses the actual rate that you have configured in Localization Workspace. The calculation does not use the currency's display value. For more information, see [Identify the FX Currency field and its display parameters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/currency-administration/fx-currency-display-parameters.md).
 
-Localization Workspace extends and builds upon projects in Localization Framework. From the My Requests list you can review details of the translation request's project by selecting the **LF Project** number.
+Language Governance Center extends and builds upon projects in Localization Framework. From the My Requests list you can review details of the translation request's project by selecting the **LF Project** number.
 
 \[Omitted image "lw-status-synchronization-project.png"\] Alt text: A localization project tab which has been opened from the Home screen. The project details can be reviewed and optionally updated.
 
-For information about creating a translation request, see [Requesting translations in Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/requesting-translations-localization-workspace.md).
+For information about creating a translation request, see [Requesting translations in Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/requesting-translations-localization-workspace.md).
 
 ## Translation request states
 
-The state of translation requests in Localization Workspace corresponds to Localization Framework projects as follows.
+The state of translation requests in Language Governance Center corresponds to Localization Framework projects as follows.
 
 <table id="table_yrw_dtn_bgc"><thead><tr><th>
 
@@ -93,5 +93,5 @@ The translation project is incomplete when at least one of the tasks within the 
 
 [States of Localization Framework projects and tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-framework/localization-task-states.md)
 
-[Requesting translations in Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/requesting-translations-localization-workspace.md)
+[Requesting translations in Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-administration/localization-workspace/requesting-translations-localization-workspace.md)
 

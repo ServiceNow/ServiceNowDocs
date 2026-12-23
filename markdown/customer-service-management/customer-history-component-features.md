@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/customer-service-management/customer-history-component-features.html
 release: zurich
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-12-03"
 reading_time_minutes: 3
 breadcrumb: [Customer Central, CSM Configurable Workspace features, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -58,8 +58,8 @@ The Cases facet has been updated to improve case categorization for agents. This
 
 The facet is divided into two subcategories: 
 
--   Open Cases 
--   Resolved Cases 
+-   Open cases
+-   Resolved cases
 
 ## Resizable layout blocks
 

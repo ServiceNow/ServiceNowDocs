@@ -21,8 +21,6 @@ Learn about the fields of the General information form. Use this form to provide
 |Worknotes|Enter notes for your future reference.|
 |Policy type|Type of the policy. By default, this field is set to **Certification**.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

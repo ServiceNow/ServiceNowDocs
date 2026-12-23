@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-08-25"
 reading_time_minutes: 4
 keywords: [ITSM MCP Server, Model Context Protocol, incident management, change management, ITSM MCP Server, ITSM MCP Server, change management, service catalog, change.query, change.relation, change.analyze]
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # ITSM MCP Server release notes

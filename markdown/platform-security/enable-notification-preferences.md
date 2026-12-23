@@ -95,15 +95,15 @@ Send a weekly digest on the selected type of notification. It includes:-   A sum
 
     You can select multiple notification methods for each.
 
-<table id="choicetable_amb_lb4_mnb"><thead><tr><th align="left" id="d33366e212">
+<table id="choicetable_amb_lb4_mnb"><thead><tr><th align="left" id="d34553e212">
 
 Check box
 
-</th><th align="left" id="d33366e215">
+</th><th align="left" id="d34553e215">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d33366e221">
+</th></tr></thead><tbody><tr><td id="d34553e221">
 
 **Email**
 
@@ -111,7 +111,7 @@ Description
 
 Send an email for this type of security event.
 
-</td></tr><tr><td id="d33366e230">
+</td></tr><tr><td id="d34553e230">
 
 **Slack**
 
@@ -119,7 +119,7 @@ Send an email for this type of security event.
 
 Send notifications for this type of security event through Slack. **Note:** This column appears only if you have set up Slack integration to the ServiceNow AI Platform.
 
-</td></tr><tr><td id="d33366e251">
+</td></tr><tr><td id="d34553e251">
 
 **Teams**
 
@@ -127,7 +127,7 @@ Send notifications for this type of security event through Slack. **Note:** This
 
 Send notifications for this security event through Microsoft Teams.**Note:** This column appears only if you have set up Microsoft Teams integration to the ServiceNow AI Platform.
 
-</td></tr><tr><td id="d33366e272">
+</td></tr><tr><td id="d34553e272">
 
 **Push**
 
@@ -135,7 +135,7 @@ Send notifications for this security event through Microsoft Teams.**Note:** Thi
 
 Send push notifications on Now Mobile for this type of security event. **Note:** This column appears only if you first log into Now Mobile.
 
-</td></tr><tr><td id="d33366e291">
+</td></tr><tr><td id="d34553e291">
 
 **Select All**
 

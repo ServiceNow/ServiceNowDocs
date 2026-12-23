@@ -26,19 +26,19 @@ Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_st
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
 
 2.  On the Overview tab, enable evaluation for one or more AI systems.
 
-<table><thead><tr><th align="left" id="d119386e135">
+<table><thead><tr><th align="left" id="d120584e135">
 
 Option
 
-</th><th align="left" id="d119386e138">
+</th><th align="left" id="d120584e138">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d119386e144">
+</th></tr></thead><tbody><tr><td id="d120584e144">
 
 **Enable evaluation for a single AI system**
 
@@ -50,7 +50,7 @@ Steps
 4.  Select **Turn on evaluation** to confirm.
 
 
-</td></tr><tr><td id="d119386e177">
+</td></tr><tr><td id="d120584e177">
 
 **Enable evaluation for multiple AI systems**
 

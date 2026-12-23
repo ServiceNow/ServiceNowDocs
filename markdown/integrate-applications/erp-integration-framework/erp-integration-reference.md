@@ -21,7 +21,7 @@ Domain separation is unsupported for Zero Copy Connector for ERP \(Enterprise Re
 -   **[Sample Glide query for ERP data in Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/erp-integration-framework/erp-canvas-sample-glide-query-code.md)**  
 Access data from the ERP \(Enterprise Resource Planning\) system of record through the Glide API.
 -   **[Zero Copy Connector for ERP system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/erp-integration-framework/erp-canvas-system-properties.md)**  
-Review the system properties for Zero Copy Connector for ERP.
+System properties that control Zero Copy Connector for ERP behavior, including debug logging, OData connections, and ETL extraction settings.
 -   **[Zero Copy Connector for ERP standard tables, fields, and models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/erp-integration-framework/erp-canvas-standard-tables-and-fields-landing.md)**  
 Find details on standard ERP \(Enterprise Resource Planning\) remote tables, extraction tables, fields, and models in Zero Copy Connector for ERP.
 -   **[Zero Copy Connector for ERP field descriptions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/integrate-applications/erp-integration-framework/erp-canvas-field-descriptions.md)**  

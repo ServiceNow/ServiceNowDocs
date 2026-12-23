@@ -16,7 +16,7 @@ Turn on the theme creation workflow to generate themes using the ServiceNow Otto
 
 ## Before you begin
 
-Install the Now Assist for Creator application. See .
+Install the Now Assist for Creator application. See [Install ServiceNow Otto for Creator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/install-now-assist-for-creator.md).
 
 Turn on the ServiceNow Otto® panel. See [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/activate-now-assist-panel.md)
 

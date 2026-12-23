@@ -19,7 +19,7 @@ Use ServiceNow Otto capabilities to elaborate, shorten, and summarize selected c
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 -   [Create a Doc in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/enterprise-agile-planning/create-a-doc-in-eap.md).
 -   Activate the EAP doc summarization ServiceNow Otto skill.
@@ -34,15 +34,15 @@ If you have custom roles that require access to this skill, update the ACLs for 
 
 2.  Navigate to your Doc.
 
-<table id="choicetable_wz1_jq3_bcc"><thead><tr><th align="left" id="d136705e153">
+<table id="choicetable_wz1_jq3_bcc"><thead><tr><th align="left" id="d139357e149">
 
 Type
 
-</th><th align="left" id="d136705e156">
+</th><th align="left" id="d139357e152">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d136705e162">
+</th></tr></thead><tbody><tr><td id="d139357e158">
 
 **Team Doc**
 
@@ -52,7 +52,7 @@ Actions
 2.  Select the Docs tab and open your Doc.
 
 
-</td></tr><tr><td id="d136705e180">
+</td></tr><tr><td id="d139357e176">
 
 **Planning item Doc**
 

@@ -173,5 +173,3 @@ Alex performs all interactions with the AI agent within the playbook, without op
 
 [Add dynamic inputs to an activity]()
 
-[Playbook activity state mapping]()
-

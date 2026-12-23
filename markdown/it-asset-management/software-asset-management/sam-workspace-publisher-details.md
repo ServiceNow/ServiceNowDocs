@@ -1,6 +1,6 @@
 ---
 title: Publisher details
-description: Monitor publisher license compliance, review true-up costs and potential savings, and identify software installations that requires remediation.
+description: Monitor publisher license compliance, review true-up costs and potential savings, and identify software installations that require remediation.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-asset-management/software-asset-management/sam-workspace-publisher-details.html
 release: zurich
@@ -14,7 +14,7 @@ breadcrumb: [License usage view, Software Asset Workspace, Explore, Software Ass
 
 # Publisher details
 
-Monitor publisher license compliance, review true-up costs and potential savings, and identify software installations that requires remediation.
+Monitor publisher license compliance, review true-up costs and potential savings, and identify software installations that require remediation.
 
 ## Overview of the Publisher details
 
@@ -26,7 +26,7 @@ Use the Publisher details page to analyze the implementation path: navigate from
 
 ## Navigation tree
 
-The navigation tree for the publisher appears on the Publisher details page with one of the following compliant statuses:
+The navigation tree for the publisher appears on the Publisher details page with one of the following compliance statuses:
 
 -   Compliant: All products and installations under this publisher are fully compliant with license entitlements.
 -   Not compliant: One or more products or installations under this publisher are not compliant with license entitlements.

@@ -1,6 +1,6 @@
 ---
-title: Fix errors in individual application service maps
-description: You can address discovery issues in each application service map individually.
+title: Fix errors in individual service maps
+description: You can address discovery issues in each service map individually.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.html
 release: zurich
@@ -9,12 +9,12 @@ classification: service-mapping
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 6
-breadcrumb: [Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# Fix errors in individual application service maps
+# Fix errors in individual service maps
 
-You can address discovery issues in each application service map individually.
+You can address discovery issues in each service map individually.
 
 ## Before you begin
 
@@ -22,9 +22,9 @@ Role required: service\_mapping\_admin
 
 ## About this task
 
-You can fix errors in individual application services at any time. When you perform initial mapping of application services in your organization, you typically fix errors in individual application services after resolving errors in multiple services, in bulk. You may also need to fix errors in an approved and completed application service at a later stage.
+You can fix errors in individual service instances at any time. When you perform initial mapping of service instances in your organization, you typically fix errors in individual service instances after resolving errors in multiple services, in bulk. You may also need to fix errors in an approved and completed service instance at a later stage.
 
-\[Omitted image "SMMapFlowReviewFix.png"\] Alt text: Fixing errors in individual application services as part of the Service Mapping workflow
+\[Omitted image "SMMapFlowReviewFix.png"\] Alt text: Fixing errors in individual service instances as part of the Service Mapping workflow
 
 ## Procedure
 
@@ -60,23 +60,23 @@ You can fix errors in individual application services at any time. When you perf
 
     Error resolution options vary, because they depend on the specific discovery error associated with the selected CI.
 
-<table id="choicetable_phf_4qd_41b"><thead><tr><th align="left" id="d536614e242">
+<table id="choicetable_phf_4qd_41b"><thead><tr><th align="left" id="d551297e242">
 
 Use this option
 
-</th><th align="left" id="d536614e245">
+</th><th align="left" id="d551297e245">
 
 To do this
 
-</th></tr></thead><tbody><tr><td id="d536614e251">
+</th></tr></thead><tbody><tr><td id="d551297e251">
 
 **Add Management IP**
 
 </td><td>
 
-Enter the management IP to trigger discovery on the host resources and connections. Typically, you need this solution for application services that have undiscovered devices like load balancers as their entry points. The management IP address of a network device is the address that you use to reach the device using the SNMP or any other management protocol.**Note:** The system does not save the management IP you configure.
+Enter the management IP to trigger discovery on the host resources and connections. Typically, you need this solution for service instances that have undiscovered devices like load balancers as their entry points. The management IP address of a network device is the address that you use to reach the device using the SNMP or any other management protocol.**Note:** The system does not save the management IP you configure.
 
-</td></tr><tr><td id="d536614e263">
+</td></tr><tr><td id="d551297e263">
 
 **Create new WMI credentials**
 
@@ -84,7 +84,7 @@ Enter the management IP to trigger discovery on the host resources and connectio
 
 Open the Windows Credentials form and configure missing Windows credentials for the selected CI. See [Windows credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/r_WindowsCredentialsForm.md).
 
-</td></tr><tr><td id="d536614e276">
+</td></tr><tr><td id="d551297e276">
 
 **Create new SSH credentials**
 
@@ -92,7 +92,7 @@ Open the Windows Credentials form and configure missing Windows credentials for 
 
 Open the SSH Credentials form and configure missing SSH credentials for the selected CI. See [SSH credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/r_SSHCredentialsForm.md).
 
-</td></tr><tr><td id="d536614e289">
+</td></tr><tr><td id="d551297e289">
 
 **Create new SSH private key**
 
@@ -100,7 +100,7 @@ Open the SSH Credentials form and configure missing SSH credentials for the sele
 
 Open the SSH private keys form and configure missing credentials for the selected CI. See [SSH private key credential type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/r_SSHCredentialsForm.md).
 
-</td></tr><tr><td id="d536614e303">
+</td></tr><tr><td id="d551297e303">
 
 **Create new SNMP credentials**
 
@@ -108,7 +108,7 @@ Open the SSH private keys form and configure missing credentials for the selecte
 
 Open the SNMP credentials form and configure missing SNMP credentials for the selected CI. See [SNMP credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-security/c_SNMPCredentials.md).
 
-</td></tr><tr><td id="d536614e316">
+</td></tr><tr><td id="d551297e316">
 
 **Show Discovery Log**
 
@@ -116,15 +116,15 @@ Open the SNMP credentials form and configure missing SNMP credentials for the se
 
 See the log to understand at what stage an error occurred and what caused it.
 
-</td></tr><tr><td id="d536614e325">
+</td></tr><tr><td id="d551297e325">
 
 **Skip and resume**
 
 </td><td>
 
-Manually add the CI whose discovery failed and configure attributes of the entry point from which Service Mapping continues discovery. For more information, see [Skip errors to continue discovering an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/skip-errors-continue-discovery-individual-services.md).
+Manually add the CI whose discovery failed and configure attributes of the entry point from which Service Mapping continues discovery. For more information, see [Skip errors to continue discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/skip-errors-continue-discovery-individual-services.md).
 
-</td></tr><tr><td id="d536614e348">
+</td></tr><tr><td id="d551297e348">
 
 **Retry discovery**
 
@@ -132,7 +132,7 @@ Manually add the CI whose discovery failed and configure attributes of the entry
 
 Run the discovery process for the selected CI after trying to resolve a discovery error associated with it.
 
-</td></tr><tr><td id="d536614e357">
+</td></tr><tr><td id="d551297e357">
 
 **View affected services**
 
@@ -147,7 +147,7 @@ Display a list of all services affected by the selected error. In the list, clic
 
     The ignored error disappears from the map and from the list of discovery error messages.
 
-    **Note:** If necessary, you can still display ignored errors by switching on the **Include Ignored Errors** option under **More Options** menu. For more info, see [Modify view for an application service map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/modify-map-view.md).
+    **Note:** If necessary, you can still display ignored errors by switching on the **Include Ignored Errors** option under **More Options** menu. For more info, see [Modify view for a service map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/modify-map-view.md).
 
 10. Click **Handle Next Error** to review the next error in the largest error group.
 
@@ -160,33 +160,33 @@ If you resolved most errors, [send the service instance for review](https://raw.
 
 -   **[Fix service mapping errors using discovery messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/fix-errors-by-discovery-messages.md)**  
 Service Mapping does not offer semi-automated resolution options for errors that require advanced resolution. Fix such errors using symptoms and discovery messages.
--   **[Skip errors to continue discovering an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/skip-errors-continue-discovery-individual-services.md)**  
+-   **[Skip errors to continue discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/skip-errors-continue-discovery-individual-services.md)**  
 If you know what CIs and connections make up your service instance, you can enable Service Mapping to continue discovery even if there are errors. You can skip errors to troubleshoot later so you can complete mapping most of the service instance, even if some CIs are missing.
 -   **[Resolve pattern-related mapping errors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/t_TBSMapProcess.md)**  
 You can troubleshoot mapping errors caused by patterns.
 
-**Parent Topic:**[Application service mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
+**Parent Topic:**[Service instance mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
 
 **Related topics**  
 
 
-[Map multiple application services suggested by classic Service Mapping]()
+[Map multiple service instances suggested by classic Service Mapping]()
 
-[Map application services using tags with classic Service Mapping]()
+[Map service instances using tags with classic Service Mapping]()
 
-[Map multiple application services from a CSV file using classic Service Mapping]()
+[Map multiple service instances from a CSV file using classic Service Mapping]()
 
-[Map a single application service using classic Service Mapping]()
+[Map a single service instance using classic Service Mapping]()
 
-[Fix application service errors in bulk]()
+[Fix service instance errors in bulk]()
 
-[Review and approval of application service maps]()
+[Review and approval of service maps]()
 
-[Fine-tune application services to implement owner requests]()
+[Fine-tune service instances]()
 
-[Application service completion]()
+[Service instance completion]()
 
-[Application service analysis and maintenance using classic Service Mapping]()
+[Service instance analysis and maintenance using classic Service Mapping]()
 
 [Prerequisites for performing top-down discovery using Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/prerequisites-service-mapping.md)
 

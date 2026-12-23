@@ -8,7 +8,7 @@ product: Portfolio Planning
 classification: portfolio-planning
 topic_type: task
 last_updated: "2025-07-31"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Manage financials for planning items, Portfolio Planning, Strategic Portfolio Management]
 ---
 
@@ -32,15 +32,15 @@ The video is recorded using the Project Workspace view. Navigate to your portfol
 
 3.  Select the **Financials** tab.
 
-<table id="choicetable_w3k_syh_pyb"><thead><tr><th align="left" id="d272029e98">
+<table id="choicetable_w3k_syh_pyb"><thead><tr><th align="left" id="d275562e98">
 
 Choice
 
-</th><th align="left" id="d272029e101">
+</th><th align="left" id="d275562e101">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d272029e107">
+</th></tr></thead><tbody><tr><td id="d275562e107">
 
 **To create a cost plan**
 
@@ -57,7 +57,7 @@ For a description of the field names, see [Create cost plan form](https://raw.gi
 3.  Select **Save** to save the cost plan and close the side panel or **Save and add new** to save the cost plan and create a new cost plan.
  The cost plans created for sub projects can be viewed in the Cost screen of the parent project.
 
-</td></tr><tr><td id="d272029e157">
+</td></tr><tr><td id="d275562e157">
 
 **To edit a cost plan**
 
@@ -68,7 +68,7 @@ You can edit a cost plan by one of the following ways.1.  Select the name of the
 
 **Tip:** Use Tab key to navigate to next fiscal period and continue editing.
 
-</td></tr><tr><td id="d272029e182">
+</td></tr><tr><td id="d275562e182">
 
 **To delete a cost plan**
 
@@ -77,7 +77,11 @@ You can edit a cost plan by one of the following ways.1.  Select the name of the
 1.  Select the Row context menu \(\[Omitted image "row-context-menu-icon.png"\] Alt text: 3 vertical dots denoting the row context menu.\) against the cost plan name.
 2.  Select **Delete Row**.
 3.  On the Delete selected cost plans window, select **Delete** \(\[Omitted image "delete-option-red-colour.png"\] Alt text: Delete option button with red background and white text.\).
- **Note:** Deleted cost plans and the associated expense lines cannot be recovered.
+ **Note:**
+
+-   Deleted cost plans can't be recovered.
+-   Expense lines associated with cost plans aren't deleted, they remain in the system. Actuals are calculated from all expense lines, including the expense lines which aren’t linked to any cost plan.
+
 
 </td></tr></tbody>
 </table>    **Tip:** [Create a financial baseline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/scenario-planning-in-spw/create-compare-baselines.md) immediately after capturing the initial planned costs to have a snapshot of your planned costs. Use this baseline to compare it against the baselines from later dates, as the work progresses, to identify the variance between initial planned costs and actual expenses.

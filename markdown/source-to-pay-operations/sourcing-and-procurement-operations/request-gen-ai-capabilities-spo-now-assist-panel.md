@@ -46,15 +46,15 @@ For more information about the ServiceNow Otto panel, see [ServiceNow Otto panel
     -   Sourcing event summarization for fulfillers
 4.  After you request the generative AI capabilities, you can summarize procurement-related records.
 
-<table id="choicetable_zpy_5dx_dfc"><thead><tr><th align="left" id="d62678e200">
+<table id="choicetable_zpy_5dx_dfc"><thead><tr><th align="left" id="d64071e200">
 
 Option
 
-</th><th align="left" id="d62678e203">
+</th><th align="left" id="d64071e203">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d62678e209">
+</th></tr></thead><tbody><tr><td id="d64071e209">
 
 **Summarize a record**
 

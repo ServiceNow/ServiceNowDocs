@@ -1,6 +1,6 @@
 ---
 title: Multi-instance
-description: The Multi-instance Framework enables a prod \(manager\) instance to manage multiple sub-prod \(managed\) instances and facilitate communication for Control Tower.
+description: The Multi-instance Framework enables a prod \(manager\) instance to manage multiple sub-prod \(managed\) instances and facilitate communication for Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/configure-multi-instance.html
 release: zurich
@@ -12,7 +12,7 @@ breadcrumb: [Configuring integrations, Configure, Super Intelligence Control Tow
 
 # Multi-instance
 
-The Multi-instance Framework enables a prod \(manager\) instance to manage multiple sub-prod \(managed\) instances and facilitate communication for Control Tower.
+The Multi-instance Framework enables a prod \(manager\) instance to manage multiple sub-prod \(managed\) instances and facilitate communication for Super Intelligence Control Tower.
 
 ## Instance Management Hierarchy Overview
 
@@ -68,7 +68,7 @@ The Multi-instance Framework synchronizes assets from sub-prod instances to the 
 
 The framework also synchronizes rules from the prod instance to all sub-prod instances.
 
-**Note:** Starting with the May 2026 release, confirm that both the prod and sub-prod instances are running the same Control Tower core version \(6.2.4\), which is the minimum supported version.
+**Note:** Starting with the May 2026 release, confirm that both the prod and sub-prod instances are running the same Super Intelligence Control Tower Core version \(6.2.4\), which is the minimum supported version.
 
 Upgrade the prod instance to version 6.2.4 when you upgrade a sub-prod instance to confirm the Multi-instance Framework functions correctly.
 

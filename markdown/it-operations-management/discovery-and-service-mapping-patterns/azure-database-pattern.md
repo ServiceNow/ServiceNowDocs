@@ -1,13 +1,13 @@
 ---
 title: Azure Database pattern-based discovery
-description: Discovery and Service Mapping Patterns finds Azure databases, including SQL Server, MySQL, PostgreSQL, Redis, and Azure Cosmos DB, in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+description: Discovery and Service Mapping Patterns finds Azure platform as a service \(PaaS\) databases in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-database-pattern.html
 release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-06-18"
+last_updated: "2026-11-24"
 reading_time_minutes: 5
 keywords: [Azure Database, Azure discovery, Azure SQL, Azure patterns, Database pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -15,7 +15,18 @@ breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Disc
 
 # Azure Database pattern-based discovery
 
-Discovery and Service Mapping Patterns finds Azure databases, including SQL Server, MySQL, PostgreSQL, Redis, and Azure Cosmos DB, in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+Discovery and Service Mapping Patterns finds Azure platform as a service \(PaaS\) databases in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+
+The Azure DataBase \(LP\) pattern discovers the following Azure PaaS databases:
+
+-   Azure SQL Database
+-   Azure SQL Managed Instance
+-   Azure Database for MySQL
+-   Azure Database for PostgreSQL
+-   Azure Cosmos DB
+-   Azure Cache for Redis
+
+The Azure - SQL Server \(LP\) pattern discovers SQL Server on Azure virtual machines. For more information, see [Azure SQL Server pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-sql-server-pattern.md).
 
 ## Pattern-based discovery and mapping requirements
 
@@ -247,7 +258,7 @@ References the Cloud DataBase \[cmdb\_ci\_cloud\_database\] table.
 </td></tr></tbody>
 </table>## Connections found by Service Mapping during top-down discovery
 
-The Azure DataBase TD pattern discovers the following connections during top-down discovery: SQL Server, MySQL, PostgreSQL, Redis, and Cosmos DB \(DocumentDB\).
+The Azure DataBase TD pattern discovers the following connections during top-down discovery: SQL Server, SQL Managed Instance, MySQL, PostgreSQL, Redis, and Cosmos DB.
 
 **Parent Topic:**[Microsoft Azure Cloud discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-cloud-discovery-patterns.md)
 

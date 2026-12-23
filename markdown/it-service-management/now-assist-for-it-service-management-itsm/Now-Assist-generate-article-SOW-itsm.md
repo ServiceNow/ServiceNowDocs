@@ -21,7 +21,7 @@ As an agent or knowledge writer, quickly generate knowledge articles from resolv
 
 You can generate a knowledge article in any incident state that is set by your administrator using the **com.snc.incident.create\_knowledge.multistate.enable** system property. The incident must also not have an existing knowledge article that is associated with it.
 
-The Knowledge generation skill is turned on by default. The skill will be automatically available to appropriate role users for the application. When new customers install a ServiceNow Otto product, designated skills are turned on automatically. For existing users who upgrade, there will be no change to the skill activation. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+The Knowledge generation skill is turned on by default. The skill will be automatically available to appropriate role users for the application. When new customers install a ServiceNow Otto product, designated skills are turned on automatically. For existing users who upgrade, there will be no change to the skill activation. For more information, see .
 
 **Important:**
 
@@ -101,15 +101,15 @@ Role required: itil, sn\_service\_desk\_agent
 
 6.  To add or update the knowledge article, follow the instructions in the table below.
 
-<table><thead><tr><th align="left" id="d186069e527">
+<table><thead><tr><th align="left" id="d188986e526">
 
 To add or update the knowledge article
 
-</th><th align="left" id="d186069e530">
+</th><th align="left" id="d188986e529">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d186069e536">
+</th></tr></thead><tbody><tr><td id="d188986e535">
 
 **In Service Operation Workspace**
 
@@ -122,7 +122,7 @@ Do this
 -   Click **Save**.
 
 
-</td></tr><tr><td id="d186069e571">
+</td></tr><tr><td id="d188986e570">
 
 **In Core UI**
 
@@ -146,15 +146,15 @@ To update it:
 
     \[Omitted image "now-assist-itsm-ai-search.png"\] Alt text: AI Search activated
 
-<table id="choicetable_d3l_scz_23c"><thead><tr><th align="left" id="d186069e669">
+<table id="choicetable_d3l_scz_23c"><thead><tr><th align="left" id="d188986e668">
 
 Type of UI
 
-</th><th align="left" id="d186069e672">
+</th><th align="left" id="d188986e671">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d186069e678">
+</th></tr></thead><tbody><tr><td id="d188986e677">
 
 **In Service Operation Workspace**
 
@@ -173,7 +173,7 @@ The Knowledge article is created and attached to all selected similar incidents.
 
 \[Omitted image "now-assist-itsm-sow-similar-inc-knowledge.png"\] Alt text: Knowledge created for similar incidentsSelect **Save** to save the article.
 
-</td></tr><tr><td id="d186069e747">
+</td></tr><tr><td id="d188986e746">
 
 **In Core UI**
 

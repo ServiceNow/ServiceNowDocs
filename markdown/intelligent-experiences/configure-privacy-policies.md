@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/configure-privacy-policies.html
 release: zurich
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 breadcrumb: [Data sharing and processes, AI Admin Hub Settings, Exploring AI Admin Hub, AI Admin Hub, Enable AI experiences]
 ---
@@ -18,9 +18,9 @@ Configure privacy policies to anonymize data in Now Assist.
 
 You must have the following applications installed on your instance:
 
-If you do not have a data steward, see [Assign the data steward role](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/assign-data-steward-role.md) documentation.
+If you do not have a data steward, see [Assign the data steward role](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/assign-data-steward-role.md).
 
-Role required: sn\_generative\_ai.data\_steward
+Role required: data\_privacy\_admin. To add this role, you must elevate to Security Admin.
 
 ## About this task
 

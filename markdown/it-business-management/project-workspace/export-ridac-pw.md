@@ -9,6 +9,7 @@ classification: project-workspace
 topic_type: task
 last_updated: "2026-06-01"
 reading_time_minutes: 1
+keywords: [export RIDAC, All RIDAC, RIDAC Excel export, RIDAC CSV export]
 breadcrumb: [Manage RIDAC, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
 ---
 

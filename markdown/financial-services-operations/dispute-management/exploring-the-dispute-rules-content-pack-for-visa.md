@@ -36,3 +36,7 @@ Some of the key benefits of using Dispute Rules Content Pack for Visa are:
 -   Disputes are categorized for accurate processing.
 -   Chargeback eligibility is determined based on the Visa Core Rules.
 
+## Disclaimer
+
+**Important:** The Visa content pack provides preconfigured rules, reason codes, timeframes, and workflows based on ServiceNow's interpretation of the Visa rules as of the content pack's release date. It is not guaranteed to be complete, current, or compliant with all Visa requirements. Customer is responsible for implementation of this application, including reviewing, configuring, and validating all rules, reason codes, timeframes, and workflows. Customer remains solely responsible for complying with applicable legal and network obligations, including the Visa Core Rules and Visa Product and Service Rules.
+

@@ -40,15 +40,15 @@ You can edit the overlay option in the floor map by configuring the decision tab
 
 4.  Do one of the following.
 
-<table id="choicetable_tyg_2bt_nfc"><thead><tr><th align="left" id="d43602e116">
+<table id="choicetable_tyg_2bt_nfc"><thead><tr><th align="left" id="d43960e116">
 
 Action
 
-</th><th align="left" id="d43602e119">
+</th><th align="left" id="d43960e119">
 
 Details
 
-</th></tr></thead><tbody><tr><td id="d43602e125">
+</th></tr></thead><tbody><tr><td id="d43960e125">
 
 **Add a new overlay**
 
@@ -62,7 +62,7 @@ Details
 6.  In the Condition section, add the metric values and color code.
 
 
-</td></tr><tr><td id="d43602e174">
+</td></tr><tr><td id="d43960e174">
 
 **Edit an existing overlay**
 
@@ -74,7 +74,7 @@ Details
 4.  In the Condition section, edit the metric values and color code.
 
 
-</td></tr><tr><td id="d43602e207">
+</td></tr><tr><td id="d43960e207">
 
 **Delete an overlay**
 

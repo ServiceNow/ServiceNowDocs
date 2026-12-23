@@ -8,7 +8,7 @@ product: Strategic Planning
 classification: strategic-planning
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Manage demands, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
 ---
 
@@ -18,7 +18,7 @@ Create demands to capture the strategic and operational requirements and central
 
 ## Before you begin
 
-Role required: it\_demand\_manager, it\_demand\_user
+Role required: it\_demand\_manager, it\_demand\_user, or sn\_ppm\_read
 
 ## About this task
 
@@ -50,7 +50,7 @@ Name
 
 </td><td>
 
-Name of the demand.
+Name of the demand. This field is required.
 
 </td></tr><tr><td>
 
@@ -70,7 +70,7 @@ Type
 
 </td><td>
 
-The **Category** field selection determines the selections available in the **Type** field.-   The following demand types are available if the demand category is Strategic:
+The **Category** field selection determines the selections available in the **Type** field. If you change the category, the **Type** field is cleared, and you must select a type again.-   The following demand types are available if the demand category is Strategic:
     -   Enhancement
     -   Project
     -   Epic

@@ -50,7 +50,7 @@ The **AI Portfolio** tab on the Enterprise Architecture Workspace dashboard prov
 -   **[Manage your entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-my-entities.md)**  
 The My entities section within the Portfolio page of the Enterprise Architecture Workspace helps you to manage all your own entities.
 
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/explore-eaw.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

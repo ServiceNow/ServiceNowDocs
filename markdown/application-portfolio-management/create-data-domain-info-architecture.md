@@ -18,7 +18,7 @@ A data domain is a collection of information objects. Relate an information obje
 
 **Important:**
 
-Starting with the Xanadu release, the data domains module is moved to the Enterprise Architecture Workspace. To learn more, see [Exploring data domains](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-data-domains.md) and .
+Starting with the Xanadu release, the data domains module is moved to the Enterprise Architecture Workspace.
 
 Role required: sn\_apm.apm\_user
 

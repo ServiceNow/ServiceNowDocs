@@ -28,6 +28,8 @@ Create a custom list on Workplace Central based on a system table.
 
 [Working with Space Planning]()
 
+[Working with Workplace Entity]()
+
 [Working with Space Optimization]()
 
 [Working with Schedule Planning]()

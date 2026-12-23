@@ -7,7 +7,7 @@ release: zurich
 topic_type: reference
 last_updated: "2026-09-03"
 reading_time_minutes: 291
-breadcrumb: [Available patches and hotfixes, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Zurich Patch 12m
@@ -14519,5 +14519,5 @@ Rebranded to ServiceNow Otto, replacing Now Assist references for a consistent A
 |SuccessFactors Learning Spoke|1.0.0|2025-01-30|
 |Customer Request for Quote|1.0.0|2025-12-11|
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
 

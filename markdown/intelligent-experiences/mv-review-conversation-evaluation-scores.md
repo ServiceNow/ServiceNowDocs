@@ -1,6 +1,6 @@
 ---
 title: Review conversation evaluation scores
-description: Review auto-evaluation scores for Virtual Agent conversations in Control Tower to track conversation quality over time.
+description: Review auto-evaluation scores for Virtual Agent conversations in Super Intelligence Control Tower to track conversation quality over time.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/mv-review-conversation-evaluation-scores.html
 release: zurich
@@ -13,7 +13,7 @@ breadcrumb: [Evaluate conversations, Use, Measure AI systems, Measure AI systems
 
 # Review conversation evaluation scores
 
-Review auto-evaluation scores for Virtual Agent conversations in Control Tower to track conversation quality over time.
+Review auto-evaluation scores for Virtual Agent conversations in Super Intelligence Control Tower to track conversation quality over time.
 
 ## Before you begin
 
@@ -25,7 +25,7 @@ Compare the average auto-evaluation score with the average human feedback score 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Insights** &gt; **ServiceNow AI** &gt; **** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Insights** &gt; **ServiceNow AI** &gt; **** &gt; **Evaluation**.
 
 2.  Select the **Evaluation** tab.
 

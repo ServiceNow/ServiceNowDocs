@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-06-06"
 reading_time_minutes: 15
 breadcrumb: [Analyzing assistants, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Voice page in assistant analytics
@@ -105,7 +106,7 @@ The **Overview** tab shows high-level conversation volume, resolution performanc
 
     This area of the dashboard shows how the average CSAT score has changed over the selected date range. Use this chart to evaluate the impact of assistant updates on user satisfaction over time. Hover over a date to view the average CSAT score for that date.
 
-    \[Omitted image "ai-average-csat-score-over-time.png"\] Alt text: Line chart showing how the average CSAT score changed over the selected date range, with CSAT score on the vertical axis ranging from 0 to 4 and time on the horizontal axis.
+    \[Omitted image "ai-average-csat-score-over-time.png"\] Alt text: Line chart of the average CSAT score over the selected date range, with score from 0 to 4 on the vertical axis and time on the horizontal axis.
 
 -   **AI voice agent performance**
 

@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-12-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Azure - NAT Gateway \(LP\), Azure NAT Gateways, Azure discovery, Azure patterns]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -32,16 +32,19 @@ Discovery populates the data in the CMDB when running the Azure - NAT Gateway \(
 |State \[state\]|The operational state of the NAT Gateway.|
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 
-## CI relationships
+## CI relationships and references
 
-The Azure - NAT Gateway \(LP\) pattern creates these relationships to support Azure NAT Gateway discovery.
+The Azure - NAT Gateway \(LP\) pattern creates these relationships and references to support Azure NAT Gateway discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|NAT Gateway \[cmdb\_ci\_nat\_gateway\]|
 |NAT Gateway \[cmdb\_ci\_nat\_gateway\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
 |Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]|Uses::Used by|NAT Gateway \[cmdb\_ci\_nat\_gateway\]|
-|Key Value \[cmdb\_key\_value\]|References|NAT Gateway \[cmdb\_ci\_nat\_gateway\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|NAT Gateway \[cmdb\_ci\_nat\_gateway\]|
 
 ## Azure Tag discovery
 

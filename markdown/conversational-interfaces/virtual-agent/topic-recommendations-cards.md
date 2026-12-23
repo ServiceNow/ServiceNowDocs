@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 2
 keywords: [Virtual Agent, Topic Recommendations, cards, intent, status, track]
 breadcrumb: [Topic Recommendations interface reference, Using Virtual Agent Topic Recommendations, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Topic Recommendations cards

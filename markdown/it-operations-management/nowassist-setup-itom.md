@@ -1,5 +1,5 @@
 ---
-title: ServiceNow Otto for Setup \(ITOM\)
+title: Setup Agent \(ITOM\)
 description: The Admin Home page provides a centralized workspace for managing, monitoring, and configuring your ServiceNow instance. From a single view, administrators can access product setup, track operational health, and stay informed about instance status and AI readiness.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/nowassist-setup-itom.html
@@ -11,7 +11,7 @@ keywords: [Now Assist, ITOM, setup, AIOps, IT Operations Management, Event Manag
 breadcrumb: [IT Operations Management]
 ---
 
-# ServiceNow Otto for Setup \(ITOM\)
+# Setup Agent \(ITOM\)
 
 The Admin Home page provides a centralized workspace for managing, monitoring, and configuring your ServiceNow instance. From a single view, administrators can access product setup, track operational health, and stay informed about instance status and AI readiness.
 

@@ -7,7 +7,7 @@ release: zurich
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Linux, Operating systems discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
 ---
@@ -26,13 +26,15 @@ Role required: admin
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** field, search for `network_adapter_exclusion_list`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **network\_adapter\_exclusion\_list** property.
+3.  In the **Name** field, search for `network_adapter_exclusion_list`.
 
-4.  In the **Value** field, enter the network adapter associated with the NIC IP address to exclude it from deletion.
+4.  Select the **network\_adapter\_exclusion\_list** property.
+
+5.  In the **Value** field, enter the network adapter associated with the NIC IP address to exclude it from deletion.
 
     The network adapter must be entered in one of the formats listed in the following table.
 
@@ -42,7 +44,7 @@ Role required: admin
     |Regular expression matching multiple adapter names|Regular expression that matches multiple adapter names ending with one or more digits. For example: `bond\d+`.|
     |Multiple adapter names|Multiple adapter names, separated by commas, including regular expression. For example: `nic1,bond\d+`.|
 
-5.  Select **Update**.
+6.  Select **Update**.
 
 
 ## Result

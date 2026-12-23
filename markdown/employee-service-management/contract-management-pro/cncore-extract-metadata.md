@@ -32,15 +32,15 @@ You can also configure the system properties to automatically initiate the metad
 
 1.  Open a contract repository record where you want to extract information from a contract.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d206391e86">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d211658e86">
 
 Method
 
-</th><th align="left" id="d206391e89">
+</th><th align="left" id="d211658e89">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d206391e95">
+</th></tr></thead><tbody><tr><td id="d211658e95">
 
 **Contract Workspace**
 
@@ -53,7 +53,7 @@ Steps
 5.  Select the contract repository record.
 
 
-</td></tr><tr><td id="d206391e143">
+</td></tr><tr><td id="d211658e143">
 
 **Workspace used by your application**
 

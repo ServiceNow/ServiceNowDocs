@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-02-05"
 reading_time_minutes: 4
 breadcrumb: [Explore, Advanced Work Assignment, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # AWA group queue priorities

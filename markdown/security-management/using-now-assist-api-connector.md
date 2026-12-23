@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/security-management/using-now-assist-api-connector.html
 release: zurich
 topic_type: concept
-last_updated: "2026-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
 ---
@@ -14,9 +14,9 @@ breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
 
 Developers can use the SPC Setup Connector generative AI skill to help them quickly and automatically create an API connector that they can publish. Use the connector in the Security Posture Control workspace.
 
-At a minimum, either Now Assist for Vulnerability Response \(starting with Zurich Patch 4 - Patch 11 and Australia Patch 1- Patch 4\) or ServiceNow Otto for Unified Security Exposure Management \(starting with Zurich patch 12 and Australia Patch 5\) is required if you want to use the SPC Setup Connector with the API Connector builder. See [ServiceNow Otto for Unified Security Exposure Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/now-assist-for-vulnerability-response-vr/now-assist-for-usem-landing-ties.md) for more information.
+At a minimum, either Now Assist for Vulnerability Response \(starting with Zurich Patch 4 - Patch 11 and Australia Patch 1- Patch 4\) or ServiceNow Otto for Unified Security Exposure Management \(starting with Zurich patch 12 and Australia Patch 5\) is required if you want to use the SPC Setup Connector with the API Connector builder. See [Supporting information for ServiceNow Otto for Unified Security Exposure Management AI skills and agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/security-management/now-assist-for-vulnerability-response-vr/supporting-information-now-assist-vr.md) for more information.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 You can use Now Assist to help you automatically complete the following steps in the Connector builder in the Security Posture Control workspace.
 

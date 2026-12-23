@@ -278,6 +278,13 @@ Some properties are available on a system properties form, but some lesser-used 
     -   Type: true \| false
     -   Default value: true
     -   Location: System Property \[sys\_properties\] table
+-   **com.snc.documentviewer.attachment\_redaction.enabled**
+
+    Set to **false** to hide the Redact PDF button and menu item for plain attachments in Document Viewer. Document Management documents aren't affected.
+
+    -   Type: Boolean
+    -   Default value: true
+    -   Location: System Property \[sys\_properties\] table
 -   **com.snc.hr.core.impersonateCheck**
 
     Allows a user to have identical permissions/access as the person they are impersonating. If **true**, access and restrictions apply when impersonating another user. If **false**, the user has identical permissions/access as the person they are impersonating.

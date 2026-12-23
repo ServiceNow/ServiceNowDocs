@@ -39,7 +39,7 @@ Create AI asset usage policies in Super Intelligence Control Tower that automati
 
 </td><td>
 
-
+[Manage Arc policies\[Omitted image "bus-security.svg"\] Alt text:Control what Arc can do on your users' devices.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/gov-pol-managing-arc-policies.md)
 
 </td></tr></tbody>
 </table>**Important:**

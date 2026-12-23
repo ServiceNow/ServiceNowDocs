@@ -1,18 +1,18 @@
 ---
-title: ServiceNow Otto for Setup \(AIOps\)
-description: ServiceNow Otto for Setup \(AIOps\) centralizes your instance management with a modular, personalized Admin Home UI dashboard, resolving current administrative ambiguity and slow task completion caused by fragmented starting points.
+title: Setup Agent \(AIOps\)
+description: Setup Agent \(AIOps\) centralizes your instance management with a modular, personalized Admin Home UI dashboard, resolving current administrative ambiguity and slow task completion caused by fragmented starting points.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/nowassist-setup-itom-aiops-landing-page.html
 release: zurich
 topic_type: reference
 last_updated: "2026-03-16"
 reading_time_minutes: 1
-breadcrumb: [ServiceNow Otto for Setup \(ITOM\), IT Operations Management]
+breadcrumb: [Setup Agent \(ITOM\), IT Operations Management]
 ---
 
-# ServiceNow Otto for Setup \(AIOps\)
+# Setup Agent \(AIOps\)
 
-ServiceNow Otto for Setup \(AIOps\) centralizes your instance management with a modular, personalized Admin Home UI dashboard, resolving current administrative ambiguity and slow task completion caused by fragmented starting points.
+Setup Agent \(AIOps\) centralizes your instance management with a modular, personalized Admin Home UI dashboard, resolving current administrative ambiguity and slow task completion caused by fragmented starting points.
 
 ## Get started
 

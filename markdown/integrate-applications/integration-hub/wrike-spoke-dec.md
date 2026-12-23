@@ -27,7 +27,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Wrike spoke v1.3.0 is the latest version.
+Wrike spoke v1.3.1 is the latest version.
 
 ## Supported versions
 

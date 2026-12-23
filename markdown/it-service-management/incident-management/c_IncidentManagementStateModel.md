@@ -59,7 +59,7 @@ The responsibility for the incident shifts temporarily to another entity to prov
 
 If the **On hold reason** is **Awaiting Caller**, the **Additional comments** becomes mandatory.
 
-**Note:** If the caller updates the incident, the **On hold reason** field is cleared and the state of the incident is changed to **In Progress**. An email notification is sent to the user whose name is mentioned in the **Assigned to** field as well as to the users in the **Watch list**. An incident can be placed in the **On hold** state one or more times prior to being closed.
+**Note:** If the caller updates the incident, the **On hold reason** field is hidden and the state of the incident is changed to from **On Hold** to **In Progress**. An email notification is sent to the user whose name is mentioned in the **Assigned to** field and to the users in the **Watch list**. An incident can be placed in the **On Hold** state multiple times before it is closed.
 
 </td></tr><tr><td>
 

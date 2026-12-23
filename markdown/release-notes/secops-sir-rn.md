@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 8
-breadcrumb: [Security Operations release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Security Operations release notes, Product release notes]
 ---
 
 # Security Incident Response release notes
@@ -106,7 +106,7 @@ The ServiceNow® Security Incident Response \(SIR\) application helps your organ
     -   Map Cortex XSIAM **Incident**, **Alert**, and **Event** fields to SIR security incident fields.
     -   Aggregate incidents to existing open security incidents to avoid having to create duplicate security incidents.
     -   Synchronize ServiceNow instance Work notes with Palo Alto Networks XSIAM comments.
--   **[Setup ServiceNow Security Operations Event Ingestion Addon for Splunk ES](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/splunk-es-addon.md)**
+-   **[Setup ServiceNow Security Operations Event Ingestion add-on for Splunk ES](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/security-management/splunk-es-addon.md)**
 
     The ServiceNow Security Operations Event Ingestion Add-on for Splunk ES enables seamless integration between Splunk and ServiceNow Security Operations, allowing you to send security-related events from Splunk ES to a ServiceNow security incident.
 

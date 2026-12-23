@@ -10,6 +10,7 @@ reading_time_minutes: 1
 keywords: [Service Desk Manager role, assign role, Service Operations Workspace, Admin Center, L1 Service Desk AI Specialist, assignment group, incident resolution, ITSM, role assignment, service desk agent, IT Service Management]
 audience: administrator
 breadcrumb: [Configure, L1 IT Service Desk AI Specialist, IT Service Management]
+category: Role Management
 ---
 
 # Assign the Service Desk Manager role from SOW Admin Center

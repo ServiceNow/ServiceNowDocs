@@ -18,7 +18,7 @@ ServiceNow® Digital End-User Experience \(DEX\) offers comprehensive monitoring
 
 ## DEX Overview
 
-ServiceNow DEX empowers you as IT professionals with proactive oversight of end-user applications, devices, and networks. The DEX capabilities enable your organization to improve the technology experience for its employees, make it simple for them to self-solve issues and engage with a knowledgeable IT team when extra support is needed.
+ServiceNow DEX gives IT professionals proactive oversight of end-user applications, devices, and networks. The DEX capabilities help your organization improve the technology experience for employees, support self-service issue resolution, and connect employees with IT when additional support is required.
 
 \[Omitted video\] Description: DEX Overview
 

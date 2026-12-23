@@ -71,15 +71,15 @@ You can run an automation using an attended robot in two ways. Do these tasks af
 
 2.  To run an attended robot, do any one of the following actions.
 
-<table id="choicetable_ag1_lyx_jrb"><thead><tr><th align="left" id="d148954e320">
+<table id="choicetable_ag1_lyx_jrb"><thead><tr><th align="left" id="d151612e320">
 
 Option
 
-</th><th align="left" id="d148954e323">
+</th><th align="left" id="d151612e323">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d148954e329">
+</th></tr></thead><tbody><tr><td id="d151612e329">
 
 **From the Run option**
 
@@ -87,7 +87,7 @@ Action
 
 Select the Run icon \(\[Omitted image "rda-runtime-icon-run.png"\] Alt text: Run icon.\).The Attended Robot runs the automation.
 
-</td></tr><tr><td id="d148954e350">
+</td></tr><tr><td id="d151612e350">
 
 **From the Desktop In Desktop option**
 

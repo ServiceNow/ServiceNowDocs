@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 13
 keywords: [Virtual Agent, designer, design, topic, control, node, Now Assist, NLU, LLM, conversation]
 breadcrumb: [Getting started with Assistant Designer Asset library, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Designing a Virtual Agent topic

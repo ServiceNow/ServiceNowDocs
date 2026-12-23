@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 7
 keywords: [Common Core, GRC Common Core, GRC Common, Common Core, GRC Common Core, GRC Common, Common Core, GRC Common Core, GRC Common, Common Core, GRC Common Core, GRC Common]
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # Common Core release notes

@@ -240,7 +240,6 @@ These roles are used to configure elements of Field Encryption.-   Field Encrypt
 -   Encrypted field configurations for fields and attachments
 -   Module Access Policies \(MAPs\)
 -   Configures, wraps, and uploads customer supplied keys \(for Field Encryption Enterprise\)
--   Configures Access Observer and review Access Observer logs.
 -   Schedule mass encryption, decryption, or re-keying
 
 </td></tr><tr><td>
@@ -266,7 +265,7 @@ When you clone an instance that uses Field Encryption, the encrypted field data 
 
 Until a key exchange is performed, encrypted fields on the cloned instance appear empty or unreadable. This is expected behavior and does not indicate data corruption or loss.
 
-To restore access to encrypted fields on the target instance, complete a key exchange from the source instance. See [Configure Key Exchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/configure-key-exchange.md).
+To restore access to encrypted fields on the target instance, complete a key exchange from the source instance. See .
 
 ## What to explore next
 

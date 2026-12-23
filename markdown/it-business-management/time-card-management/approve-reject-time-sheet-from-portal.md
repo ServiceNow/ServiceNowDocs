@@ -30,23 +30,23 @@ During out-of-office time, the user manager can [delegate another user](https://
 
 1.  Navigate to **All** &gt; **Time Sheets** &gt; **Time Sheet Portal**.
 
-2.  Click the **My Time Sheet** list and select a time card user under **My Resources**.
+2.  Select the **My Time Sheet** list and select a time card user under **My Resources**.
 
     The **My Time Sheet** list is available only for a user manager.
 
 3.  Select the appropriate time sheet period by navigating through the calendar.
 
-4.  Click **Approve** or **Reject**.
+4.  Select **Approve** or **Reject**.
 
-<table id="choicetable_z2p_nk2_zfb"><thead><tr><th align="left" id="d335277e116">
+<table id="choicetable_z2p_nk2_zfb"><thead><tr><th align="left" id="d339129e116">
 
 Action
 
-</th><th align="left" id="d335277e119">
+</th><th align="left" id="d339129e119">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d335277e125">
+</th></tr></thead><tbody><tr><td id="d339129e125">
 
 **Approve**
 
@@ -57,7 +57,7 @@ Result
 -   A Time Card Daily record is created for each time card to record the time logged.
 
 
-</td></tr><tr><td id="d335277e162">
+</td></tr><tr><td id="d339129e162">
 
 **Reject**
 

@@ -1,13 +1,13 @@
 ---
 title: ServiceNow Otto for Software Asset Management \(SAM\) release notes
-description: The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.This release adds five AI-powered skills that automatically resolve unmatched publisher and product values in entitlement imports.This version brings enhancements to the Software removal candidate evaluation AI agent.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
+description: The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.Starting this release, AI agents, AI skills, and agentic workflows are inactive by default and must be activated by an administrator before use.This release adds five AI-powered skills that automatically resolve unmatched publisher and product values in entitlement imports.This version brings enhancements to the Software removal candidate evaluation AI agent.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.The ServiceNow ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/now-assist-sam-rn.html
 release: zurich
 topic_type: topic
 last_updated: "2025-08-05"
-reading_time_minutes: 9
-breadcrumb: [IT Asset Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+reading_time_minutes: 10
+breadcrumb: [IT Asset Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Software Asset Management \(SAM\) release notes
@@ -62,6 +62,19 @@ See [ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubus
 
 **Parent Topic:**[IT Asset Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/it-asset-management-rn-landing.md)
 
+## Version 14.0.0
+
+Starting this release, AI agents, AI skills, and agentic workflows are inactive by default and must be activated by an administrator before use.
+
+### What's changed
+
+-   **Default activation state of AI skills, AI agents, and AI workflows**
+
+    For new installations of ServiceNow Otto for SAM version 14.0.0 \(Australia Patch 10, Brazil Patch 4\), all AI skills, AI agents, and agentic workflows are now deactivated by default. This lets you activate only the capabilities you need. An administrator must activate them before use. To activate them, see Activate an AI skill, Activate an AI agent, and Activate an AI workflow.
+
+    **Note:** Existing users upgrading from an earlier version retain their existing activation settings.
+
+
 ## Version 13.0.0
 
 This release adds five AI-powered skills that automatically resolve unmatched publisher and product values in entitlement imports.
@@ -78,7 +91,7 @@ This release adds five AI-powered skills that automatically resolve unmatched pu
     -   Product Match Review
     -   Product Resolution
 
-## October 2026
+## Version 12.0.0
 
 This version brings enhancements to the Software removal candidate evaluation AI agent.
 
@@ -89,7 +102,7 @@ This version brings enhancements to the Software removal candidate evaluation AI
     Launch the Evaluate Software Reclamation AI Agent directly from the **Reclamation** tab of the License usage view in the Software Asset Workspace. The AI agent enables you to evaluate software subscription removal candidates at both the integration profile and software model levels, using reclamation summary data, without leaving your workflow.
 
 
-## August 2026
+## Version 10.4.0
 
 The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
 
@@ -100,7 +113,7 @@ The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) applicati
     ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
 
 
-## July 2026
+## Version 9.0.0
 
 The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
 
@@ -111,7 +124,7 @@ The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) applicati
     The Now LLM Service is no longer the default model provider for new or inactive AI assets. A third-party LLM is now selected by default, while existing configurations using the Now LLM Service continue unchanged. The Now LLM Service is still available for manual selection.
 
 
-## June 2026
+## Version 8.0.1
 
 The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
 
@@ -122,7 +135,7 @@ The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) applicati
     Reduce manual effort and improve data accuracy when reviewing entitlement import errors in the Software Asset Workspace by using AI skills. When publisher or product names in the standard entitlement import template don't match standard content, the Software normalization and Product match reviewer skills provide AI-suggested corrections for review. The feature also identifies potential duplicate entitlements, enabling you to review and dismiss them where appropriate.
 
 
-## April 2026
+## Version 7.0.0
 
 The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
 
@@ -144,7 +157,7 @@ The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) applicati
     The **Troubleshoot** button is available for alls SaaS integrations on the error message that is displayed when connection validation fails due to an error. When selected, the button triggers the generation of error summary and resolution guidance.
 
 
-## March 2026
+## Version 5.3.3
 
 The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
 
@@ -155,7 +168,7 @@ The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) applicati
     Use AI agents to assign Microsoft 365 licenses automatically to users on the Microsoft 365 Admin Center without manual intervention. The AI agent analyzes whether there are available licenses and automatically assigns those licenses to the Microsoft 365 Admin Center, ensuring accuracy and compliance.
 
 
-## January 2026
+## Version 5.2.5
 
 The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
 
@@ -166,7 +179,7 @@ The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) applicati
     Starting with Australia Early Access, AI usage measurement is transitioning from a 365-day look-back model to a 365-day burn-down model, with usage resetting at the contract anniversary date. For more information, refer to [KB KB2704710: AI Usage - Overview &amp; New Measurement Logic](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710).
 
 
-## December 2025
+## Version 5.2.4
 
 The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
 
@@ -179,7 +192,7 @@ The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) applicati
 
 ### What's changed
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
     The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 
@@ -190,7 +203,7 @@ The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) applicati
     Agentic workflows and AI agents included with your applications require additional security configuration. If you select **Users with selected roles** for your user access security controls for an agentic workflow or AI agent, you must add the installed roles, or they will not execute. See the documentation for the agentic workflow or AI agent for the specific roles you must add.
 
 
-## Zurich Early Availability
+## Version 3.3.0
 
 The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
 
@@ -201,7 +214,7 @@ The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) applicati
     Coral is now the default theme for new portal, web, and mobile experiences with Next Experience or Core UI enabled. This theme provides a fresh look and feel, featuring brand-neutral illustrations to enhance your user experience. A dark theme option is available for web and mobile experiences.
 
 
-## Zurich
+## Version 3.3.0
 
 The ServiceNow® ServiceNow Otto for Software Asset Management \(SAM\) application brings generative AI to IT Asset Management. ServiceNow Otto for SAM was enhanced and updated in the Zurich release.
 

@@ -50,12 +50,32 @@ The Incident assist agentic workflow consists of the following specialist agents
 
 **Note:** All agents return 10 records at a time. You can continue through results or ask a new question at any point.
 
-|AI agent name|AI agent role|
-|-------------|-------------|
-|Incident context AI agent|Answers questions about the incident record and related data including SLAs, CIs, changes, outages, problems, and child incidents.|
-|Additional incident context AI agent|Retrieves information based on on-call experts, callers recent incidents, caller's hardware assets, similar resolved incidents.|
+<table><thead><tr><th>
 
-## How the Incident assist agentic workflow works
+AI agent name
+
+</th><th>
+
+AI agent role
+
+</th></tr></thead><tbody><tr><td>
+
+Incident context AI agent
+
+</td><td>
+
+Answers questions about the incident record and related data including SLAs, CIs, changes, outages, problems, and child incidents.
+
+</td></tr><tr><td>
+
+Additional incident context AI agent
+
+</td><td>
+
+Retrieves information based on on-call experts, callers recent incidents, caller's hardware assets, similar resolved incidents.**Note:** For more relevant similar resolved incidents, optionally set the **documentMatchThreshold** parameter above 0.75 in the script include.
+
+</td></tr></tbody>
+</table>## How the Incident assist agentic workflow works
 
 Here's the workflow sequence when you ask a question in the Otto panel on an incident record.
 

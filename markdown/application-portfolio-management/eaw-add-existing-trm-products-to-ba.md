@@ -30,7 +30,7 @@ Role required: sn\_apm.apm\_analyst
 
 5.  Select the business application that you want to add the existing TRM product to.
 
-6.  Select **TRM Products**.
+6.  Select .
 
 7.  Select **Add**.
 

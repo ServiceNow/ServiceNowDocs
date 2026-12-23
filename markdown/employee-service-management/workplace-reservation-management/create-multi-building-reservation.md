@@ -56,7 +56,7 @@ The **Allow multiple building reservations** option should be configured by your
 
     The bottom pane will show the number of items that you've selected from the search results.
 
-6.  If your organization has uploaded floor maps, view the **Floor maps** using Mappedin or Indoor Mapping map providers.
+6.  If your organization has uploaded floor maps, view the **Floor maps** using the Indoor Mapping map provider.
 
 7.  To revisit and update the search criteria, click **Edit search**.
 

@@ -1,6 +1,6 @@
 ---
 title: Configure approver groups for benefit eligibility determination in Social Benefits Playbook
-description: Configure an approval user group for the Propose Decision Activity, so that the constituent’s eligibility determination can be routed to the appropriate people for final approval.Create a scripted extension point to create an approver group for the Propose Decision Activity in the Social Benefits Playbook.Add users to approver group for the Propose Decision Activity in the Social Benefits Playbook.
+description: Configure an approval group for the Propose Decision activity to route the constituent’s eligibility determination to the designated approvers for final approval.Create a scripted extension point implementation so that benefit decisions made in the Propose Decision activity can be routed to an approver group.Add users to approval group for the Propose Decision Activity in the Social Benefits Playbook.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/government-industry/psds-config-sbp-approver-group.html
 release: zurich
@@ -12,13 +12,13 @@ breadcrumb: [Assign personas, roles, responsibilities, and groups, Social Benefi
 
 # Configure approver groups for benefit eligibility determination in Social Benefits Playbook
 
-Configure an approval user group for the Propose Decision Activity, so that the constituent’s eligibility determination can be routed to the appropriate people for final approval.
+Configure an approval group for the Propose Decision activity to route the constituent’s eligibility determination to the designated approvers for final approval.
 
-At the Propose Decision Activity, case agents need to decide whether to grant or deny benefits. An approver group needs to be configured, so that this decision can be routed to supervisors for review and approval. Create a scripted extension point to create an approver group for the Propose Decision Activity in the Social Benefits Playbook. Once the case agent makes a benefit decision during this activity, the case will be routed to the individuals in the approver group for review and approval.
+At the Propose Decision Activity of the Social Benefits Playbook, a case agent must decide whether to grant or deny benefits. After the case agent makes a benefit decision in the Propose Decision activity of the Social Benefits Playbook, the case must be routed to the individuals in the approver group for review and approval. To route the decision to the designated group for final review and approval, create a scripted extension point that defines the approver group for this activity, then configure the approver group. After the case agent submits the decision, the case is routed to the approver group members for approval.
 
 ## Create a scripted extension point for an approver group
 
-Create a scripted extension point to create an approver group for the Propose Decision Activity in the Social Benefits Playbook.
+Create a scripted extension point implementation so that benefit decisions made in the Propose Decision activity can be routed to an approver group.
 
 ### Before you begin
 
@@ -39,7 +39,7 @@ Role required: admin
 
 ## Add users to an approver group
 
-Add users to approver group for the Propose Decision Activity in the Social Benefits Playbook.
+Add users to approval group for the Propose Decision Activity in the Social Benefits Playbook.
 
 ### Before you begin
 
@@ -47,7 +47,7 @@ Role required: admin
 
 ### About this task
 
-A user record must have already been created.
+**Note:** A user record must have already been created for the user\(s\) you want to add to the approval group.
 
 ### Procedure
 
@@ -57,7 +57,7 @@ A user record must have already been created.
 
 3.  Select the **Group Members** tab, then select **Edit**.
 
-4.  Add the desired users to the Group Members List and select **Save**.
+4.  Add the desired users to the Group Members list and select **Save**.
 
     Make sure a user record has been created within the organization; navigate to **All** &gt; **User Administration** &gt; **Users** to create a user record.
 
@@ -66,5 +66,9 @@ A user record must have already been created.
 
 ### Result
 
-An approver group has been created and can be used in the Propose Decision activity of the Social Benefits Playbook. You can edit this group at any time by removing or adding new users to the group Users list.
+An approval group has been created and can be used in the Propose Decision activity of the Social Benefits Playbook. You can edit this group at any time by removing or adding new users to the **Group Users** list.
+
+### What to do next
+
+Create a scripted extension point implementation so that benefit decisions made in the **Propose Decision** activity can be routed to the newly-created approval group.
 

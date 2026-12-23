@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 3
 keywords: [Virtual Agent, Service Portal, Agent Chat, bot, portal, com.glide.cs.chatbot, com.glide.interaction.awa]
 breadcrumb: [General chat settings, Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Add your bot to a portal

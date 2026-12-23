@@ -104,5 +104,3 @@ When a user requests catalog items, you can dynamically present a list of catalo
 
 [Parallel branches]()
 
-[Playbook activity state mapping]()
-

@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/zp11m-rele
 release: zurich
 topic_type: reference
 last_updated: "2026-07-27"
-reading_time_minutes: 242
-breadcrumb: [Available patches and hotfixes, Learn about the Zurich release, Zurich release notes]
+reading_time_minutes: 241
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Zurich Patch 11m
@@ -55,9 +55,6 @@ See the following Now Support Knowledge Base articles for more information about
     Deactivate a pre-release feature if it is not working as expected or if you no longer need the feature.
 
 -   **[Feature Preview Program](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/platform-administration/feature-preview-program.md)**
-
-    The Feature Preview Program provides access to pre-release capabilities on your instance. You can activate, test, and provide feedback on individual features before they are generally available.
-
 -   **[Now Assist and agentic AI release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-rn-landing.md)**
 
     For Now Assist new features and changes, see [Now Assist and agentic AI release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/now-assist-rn-landing.md).
@@ -12194,5 +12191,5 @@ This release focused on improving the quality and accuracy of AI Specialists res
 |Zoom extension for Omnichannel Callback|1.3.5|2025-05-01|
 |Zoom Spoke|4.2.0|2025-03-12|
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/available-versions.md)
 

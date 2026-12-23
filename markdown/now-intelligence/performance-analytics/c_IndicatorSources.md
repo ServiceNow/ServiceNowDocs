@@ -63,15 +63,15 @@ Role required: pa\_data\_collector or admin
 
 6.  Select a facts table, either directly or by reusing a report source.
 
-<table id="choicetable_bwt_24j_dbb"><thead><tr><th align="left" id="d144263e268">
+<table id="choicetable_bwt_24j_dbb"><thead><tr><th align="left" id="d145558e268">
 
 Field
 
-</th><th align="left" id="d144263e271">
+</th><th align="left" id="d145558e271">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d144263e277">
+</th></tr></thead><tbody><tr><td id="d145558e277">
 
 **Facts table**
 
@@ -79,7 +79,7 @@ Description
 
 Specify the facts table and any conditions for filtering the records of that table. You can specify a [database view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/now-intelligence/performance-analytics/performance-analytics-glossary.md) as the facts table. Remote tables and Workflow Data Fabric tables are not supported.
 
-</td></tr><tr><td id="d144263e293">
+</td></tr><tr><td id="d145558e293">
 
 **Report source**
 

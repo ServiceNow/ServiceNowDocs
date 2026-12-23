@@ -25,5 +25,3 @@ The modeling configuration form helps you to configure UI options for Enterprise
 |Users|Select individual users to provide access to the configuration.|
 |Groups|Select groups to provide access to the configuration.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-

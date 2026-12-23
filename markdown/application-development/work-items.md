@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/application-development/
 release: zurich
 topic_type: concept
 last_updated: "2026-09-30"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [Work items, Work items and plan mode, Work item access, Work item creation, Work item storage]
 breadcrumb: [Exploring Lux Lab, Lux Lab, Building pro-code applications, Developing your application, Building applications]
 ---
@@ -52,4 +52,9 @@ Work items are stored as files within your project directory. Because they're pr
 -   They're tied to the project they were created for.
 -   They're portable, so you can commit them to source control and teammates can see the planned work.
 -   They're readable by agents. When an agent starts working on a project, it can reference existing work item files as context.
+
+-   **[Create a work item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/create-a-work-item.md)**  
+Have an agent plan a task in plan mode, and then save that plan as a work item in your project. You agree on an explicit plan before the agent makes any code changes.
+
+**Parent Topic:**[Exploring Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/exploring-lux-lab.md)
 

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/application-portfolio-ma
 release: zurich
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 7
+reading_time_minutes: 5
 breadcrumb: [Enterprise Architecture \(formerly Application Portfolio Management\), Enterprise Architecture \(formerly Application Portfolio Management\)]
 ---
 
@@ -24,8 +24,8 @@ A Business process is a method of related structured tasks performed to complete
 Demand actions are strategic decisions that you want to execute for an application. Enterprise Architecture \(formerly Application Portfolio Management\) provides preconfigured actions that help you enhance the capability of the applications.
 -   **[Certification Schedule form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/certification-schedule-form.md)**  
 A system administrator with Enterprise Architecture \(formerly APM\) admin role can create and assign data certification tasks to the system owners for certifying business application data.
--   **[Business Application Form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-application-form.md)**  
-Enterprise Architecture \(formerly APM\) helps system admins add any business application to assess and track its costs, usage, business value, functional fitment, and risks.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-application-form.md)**  
+
 -   **[Create digital integration form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/create-digital-integration-form.md)**  
 Use the Create Digital Integration form to create a digital integration between two business applications.
 -   **[Update digital integration form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/update-digital-integration-form.md)**  
@@ -40,8 +40,8 @@ The data classification tags help admin users to better control the data used by
 The data classification groups help admin users to categorize the classification tags of an information object.
 -   **[Entity Form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/entity-form-fields.md)**  
 Entity is used to scope risk exposure and perform risk assessments on business applications.
--   **[Create architectural artifact form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/architectural-artifact-form.md)**  
-Architectural artifacts describe a system, solution, or state of an enterprise. The Architectural artifacts in Enterprise Architecture \(formerly APM\) enable Enterprise Architects to create and manage the artifacts used in their organization.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/architectural-artifact-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/architectural-artifact-form.md)**  
+
 -   **[Create related entities form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/related-entities-form.md)**  
 Enterprise Architecture \(formerly APM\) enables the Enterprise Architects to associate an architectural artifact to existing elements in the ServiceNow AI Platform, such as business capabilities or business applications. These associations creates a relationship between the artifact and related entities.
 -   **[Architectural category form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/architectural-category-form.md)**  
@@ -56,10 +56,10 @@ An Enterprise architect can create a diagram using Lucidchart for a business cap
 An Enterprise Architecture \(formerly APM\) user can raise a request to retire an application if the application is no longer in use.
 -   **[Request Architecture Review form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/request-architecture-review-form.md)**  
 Enterprise Architecture \(formerly APM\) users can request the architecture review board to review a new architecture design proposal based on the technology of a business application.
--   **[Indicator form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/indicator-form.md)**  
-Application indicators are business metrics that assess the applications across dimensions such as cost, quality, technical risk, investments, user satisfaction, and business value.
--   **[Scoring Profile form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/scoring-profile-form.md)**  
-Create an application scoring profile and update the default application profile with new profile indicators as per business requirements.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/indicator-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/indicator-form.md)**  
+
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/scoring-profile-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/scoring-profile-form.md)**  
+
 -   **[Scheduled Script Execution form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/scheduled-script-execution-form-2.md)**  
 Script to recalculate scores for all indicators, their attached scoring profiles, and associated business applications.
 -   **[Select Chart Dimensions form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/select-chart-dimensions-form.md)**  
@@ -76,8 +76,8 @@ Use a demand as a step to identify cost saving opportunities on the applications
 Create a program, link it to the goal that you created, and associate a program manager to the program. After you create a goal, you should have a program to achieve the goal that you created.
 -   **[Goal Contribution Target form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/goal-contribution-target-form.md)**  
 The Program Navigation page guides you in setting a goal target for the fiscal years to achieve the goal.
--   **[Business capability form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-capability-form.md)**  
-Business Capability is a common table used within the Enterprise Architecture \(formerly Application Portfolio Management\) application.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-capability-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-capability-form.md)**  
+
 -   **[Business capability record form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/business-capability-new-record-form.md)**  
 Create, edit, and delete business capabilities and manage their relationships in the capability map.
 -   **[Application Service Hardware Models form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/application-service-hardware-models-form.md)**  
@@ -86,22 +86,22 @@ Track your equipment assets such as computers and servers using hardware models.
 Business applications have multiple instances such as development, QA, and production. Instances are nothing but application services. Hence application services must be associated with software models \(to the respective full versions\) to know the risk of the application service.
 -   **[Risk Parameter form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/risk-parameter-form.md)**  
 Risk Parameter is a common table used within Enterprise Architecture \(formerly Application Portfolio Management\) application.
--   **[TRM product form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-form.md)**  
-As a member of the Enterprise Architect group, you can add a Technology Reference Model \(TRM\) product to the TRM library.
--   **[Request TRM product form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-request-form.md)**  
-The Request TRM product form is used for adding or editing a request to include a new software or hardware product to the Technology Reference Model \(TRM\) library.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-form.md)**  
+
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-request-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-request-form.md)**  
+
 -   **[TRM Product Request using catalog form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-prod-req-catalog-form.md)**  
 The TRM Product Request using catalog form is used to add or edit a request for including a new software or hardware product to the Technology Reference Model \(TRM\) library.
--   **[TRM Product Lifecycle Request form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-lifecycle-request-form.md)**  
-The TRM Product Lifecycle Request form is used for adding or editing a request to create a lifecycle for a Technology Reference Model \(TRM\) product.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-lifecycle-request-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-lifecycle-request-form.md)**  
+
 -   **[TRM Category form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-category-form.md)**  
 Add a new request or edit an existing request to create a TRM category.
 -   **[TRM Phase form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-phase-form.md)**  
 Define your own TRM phase or edit an existing TRM phase.
 -   **[Data Domain form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/data-domain-form.md)**  
 Define and manage a data domain to organize related information objects within a hierarchical structure. Data domains help categorize data discovered in database catalogs by ServiceNow Discovery. A data catalog lists all the catalog objects, or databases, discovered for an instance of a database.
--   **[Information Objects form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/information-objects-form.md)**  
-An information object captures the logical data for the business application.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/information-objects-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/information-objects-form.md)**  
+
 -   **[Add relationship form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/add-relationship-form.md)**  
 Relate a business application to an information object using the CI relationship \[cmdb\_rel\_ci\] table of type Uses::Used by. Use this suggested relationship to get the logical data of the information object to leverage a business application.
 -   **[Status of the Software models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/status-software-models.md)**  

@@ -26,21 +26,21 @@ Role required: admin
 
 2.  Find the application using the filter criteria and search bar.
 
-    You can search for the application by its name or ID. If you cannot find an application, you may have to request it from the ServiceNow store.
+    You can search for the application by its name or ID. If you can't find an application, you may have to request it from the ServiceNow store.
 
-3.  Click **Install**.
+3.  Select **Install**.
 
 4.  In the Application installation dialog box, review the application dependencies.
 
-    If your application requires other applications, you need to install them first if they are not already installed.
+    If your application requires other applications, install them first if they aren't already installed.
 
-    Installing your application also automatically installs dependent applications or plugins if they are not installed already.
+    Installing your application also automatically installs dependent applications or plugins if they aren't installed already.
 
-5.  If demo data is available and you want to install it, click **Load demo data**.
+5.  If demo data is available and you want to install it, select **Load demo data**.
 
     Some applications include demo data, which are sample records that describe application features for common use cases. Load demo data when you first install the application on a development or test instance.
 
-6.  Click **Install**.
+6.  Select **Install**.
 
 
 -   **[Enabling the mobile experience for Mobile Time Sheets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-business-management/time-card-management/enable-timesheet-mobile.md)**  

@@ -26,7 +26,7 @@ Reconciliation is run for products that have software entitlements or software i
 
 When running reconciliation manually, allow enough time for the process to complete. For faster results, narrow the scope by selecting specific publishers.
 
-**Note:** The classic path requires the legacy SAM module. If the classic menu is not visible, use the reconciliation task in SAM Workspace reconciliation task instead.
+**Note:** The Core UI path for running software reconciliation is available only when the Software Asset Workspace store application is not activated. After the application is activated, run reconciliation from Software Asset Workspace. For steps, see [Run software reconciliation in the workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/run-recon-workspace.md).
 
 ## Procedure
 

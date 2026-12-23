@@ -45,6 +45,8 @@ Submit your contract for approval by selecting an approver in the contract recor
 
 [Condition check definitions]()
 
+[Contract model types]()
+
 [Domain separation and Contract Management]()
 
 [Send the contract for approval](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/contract-management/t_SendTheContractForApproval.md)

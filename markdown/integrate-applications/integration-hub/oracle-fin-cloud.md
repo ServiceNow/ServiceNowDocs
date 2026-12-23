@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Oracle Financial Cloud spoke v1.7.1 is the latest version.
+Oracle Financial Cloud spoke v1.7.4 is the latest version.
 
 ## Supported versions
 

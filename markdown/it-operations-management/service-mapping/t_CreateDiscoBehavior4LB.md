@@ -26,7 +26,7 @@ Role required: service\_mapping\_admin or admin
 
 The discovery and mapping process begins with Discovery identifying the host. After the host discovery is complete, Service Mapping starts discovering and mapping applications running on this host.
 
-The default discovery process identifies a configuration item \(CI\) as a Linux server if it finds an SSH port in use. It may lead to incorrect discovery of load balancers running on Linux as Linux servers. Create a discovery behavior to first discover network devices using SNMP protocol. After Discovery has discovered Unix-based load balancers correctly and created the appropriate CIs for them, you can continue with discovering and mapping application services in Service Mapping.
+The default discovery process identifies a configuration item \(CI\) as a Linux server if it finds an SSH port in use. It may lead to incorrect discovery of load balancers running on Linux as Linux servers. Create a discovery behavior to first discover network devices using SNMP protocol. After Discovery has discovered Unix-based load balancers correctly and created the appropriate CIs for them, you can continue with discovering and mapping service instances in Service Mapping.
 
 Discovery performs discovery through a MID Server located in the enterprise private network. A behavior determines:
 

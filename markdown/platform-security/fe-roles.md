@@ -21,11 +21,11 @@ Managing requires the following roles. Since is based on the Key Management Fram
 -   sn\_kmf.admin
 -   sn\_kmf.cryptographic\_manager
 
-For complete details on details on roles, see [Roles installed with Key Management Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/kmf-roles.md).
+For complete details on details on roles, see .
 
 ## Admin and Security Admin
 
-Users must have the admin role to elevate to the Security Admin role. You need the Security Admin role to perform high Security Tasks, such as configuring encrypted field configurations and configuring Access Observer.
+Users must have the admin role to elevate to the Security Admin role. You need the Security Admin role to perform high Security Tasks, such as configuring encrypted field configurations.
 
 Admins can elevate to Security admin using this procedure.
 

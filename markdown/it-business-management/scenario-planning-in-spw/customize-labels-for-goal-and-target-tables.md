@@ -30,15 +30,15 @@ When you rename the label for the Goal \[sn\_gf\_goal\] and Target \[sn\_gf\_goa
 
 2.  Customize the label name for the tables according to your requirement.
 
-<table id="choicetable_qzs_rly_zbc"><thead><tr><th align="left" id="d121643e89">
+<table id="choicetable_qzs_rly_zbc"><thead><tr><th align="left" id="d124216e89">
 
 For this table
 
-</th><th align="left" id="d121643e92">
+</th><th align="left" id="d124216e92">
 
 Perform these steps
 
-</th></tr></thead><tbody><tr><td id="d121643e98">
+</th></tr></thead><tbody><tr><td id="d124216e98">
 
 **Goal**
 
@@ -49,7 +49,7 @@ Perform these steps
 3.  Select **Update**.
 
 
-</td></tr><tr><td id="d121643e128">
+</td></tr><tr><td id="d124216e128">
 
 **Target**
 

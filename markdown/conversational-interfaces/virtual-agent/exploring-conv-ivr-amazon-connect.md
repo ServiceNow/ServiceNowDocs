@@ -8,8 +8,9 @@ product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
 last_updated: "2026-07-24"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Conversational IVR with Amazon Connect, Integrating Virtual Agent with Voice channels, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring Conversational IVR with Amazon Connect
@@ -51,6 +52,9 @@ The system is designed to provide warnings when you pick an unsupported control 
 \[Omitted image "ivr-unsupported-topic-control-wrng.png"\] Alt text: Warning messages for unsupported controls used in creating topic flows for IVR enabled topics.
 
 For information about supported controls, see [Input Collector user input control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/conversational-interfaces/virtual-agent/va-ai-data-collector.md).
+
+-   **[Conversational IVR with Amazon Connect roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/conversational-interfaces/virtual-agent/call-center-roles-parent.md)**  
+Certain roles are required to use Conversational IVR with Amazon Connect functionality. The base admin \(sys\_admin\) role does not automatically grant or include the following roles, so assign these directly to users who require them.
 
 **Parent Topic:**[Conversational IVR with Amazon Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/conversational-interfaces/virtual-agent/va-ivr-voice.md)
 

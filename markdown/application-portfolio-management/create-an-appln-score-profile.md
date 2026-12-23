@@ -34,7 +34,7 @@ You can create or update the scoring profile with new indicators and associate i
 
 3.  On the form, fill in the fields.
 
-    For field information, see [Scoring Profile form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/scoring-profile-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/scoring-profile-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/scoring-profile-form.md).
 
 4.  Right-click the form header and click **Save**.
 

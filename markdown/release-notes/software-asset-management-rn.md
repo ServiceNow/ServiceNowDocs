@@ -1,13 +1,13 @@
 ---
 title: Software Asset Management release notes
-description: The ServiceNow Software Asset Management application systematically tracks, evaluates, and manages the cost, utilization, compliance, and optimization for software and SaaS applications. Software Asset Management was enhanced and updated in the Zurich release.The October 2026 release introduces a consolidated view of reclamation candidates in the Software Asset Workspace and support for enhanced Zoom Workplace offerings.The September 2026 introduces AI-powered spend detection, enhanced publisher integrations for Smartsheet, and Microsoft Entra ID, and additional predefined license metrics.The ServiceNow Software Asset Management application systematically tracks, evaluates, and manages the cost, utilization, compliance, and optimization for software and SaaS applications. Software Asset Management was enhanced and updated in the Zurich release.The ServiceNow Software Asset Management application systematically tracks, evaluates, and manages the cost, utilization, compliance, and optimization for software and SaaS applications. Software Asset Management was enhanced and updated in the Zurich release.The ServiceNow Software Asset Management application systematically tracks, evaluates, and manages the cost, utilization, compliance, and optimization for software and SaaS applications. Software Asset Management was enhanced and updated in the Zurich release.
+description: The ServiceNow Software Asset Management application systematically tracks, evaluates, and manages the cost, utilization, compliance, and optimization for software and SaaS applications. Software Asset Management was enhanced and updated in the Zurich release.The November 2026 release introduces a new predefined report to identify SaaS software installs without subscription.The October 2026 release introduces a consolidated view of reclamation candidates in the Software Asset Workspace and support for enhanced Zoom Workplace offerings.The September 2026 introduces AI-powered spend detection, enhanced publisher integrations for Smartsheet, and Microsoft Entra ID, and additional predefined license metrics.The ServiceNow Software Asset Management application systematically tracks, evaluates, and manages the cost, utilization, compliance, and optimization for software and SaaS applications. Software Asset Management was enhanced and updated in the Zurich release.The ServiceNow Software Asset Management application systematically tracks, evaluates, and manages the cost, utilization, compliance, and optimization for software and SaaS applications. Software Asset Management was enhanced and updated in the Zurich release.The ServiceNow Software Asset Management application systematically tracks, evaluates, and manages the cost, utilization, compliance, and optimization for software and SaaS applications. Software Asset Management was enhanced and updated in the Zurich release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/software-asset-management-rn.html
 release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 13
-breadcrumb: [IT Asset Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [IT Asset Management release notes, Product release notes]
 ---
 
 # Software Asset Management release notes
@@ -76,6 +76,17 @@ See [Software Asset Management](https://raw.githubusercontent.com/ServiceNow/Ser
 
 
 **Parent Topic:**[IT Asset Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/it-asset-management-rn-landing.md)
+
+## November 2026
+
+The November 2026 release introduces a new predefined report to identify SaaS software installs without subscription.
+
+### What's new
+
+-   **[Identify SaaS software installs without subscriptions using a new predefined report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-asset-management/installs-without-matching-subs-report.md)**
+
+    Address SaaS governance gaps using the new predefined report in the Software Asset Management application to identify SaaS software installs not linked to a user subscription and users with installs but no active subscription. Filter and export the report data to support SaaS governance and inventory cleanup. Refresh report data on demand or on a schedule to keep the results current.
+
 
 ## October 2026
 

@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Customize the Playbook Experience, Designing playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Customize the Playbook Experience, Customize Playbook Experience, Use, Workflow Studio, Build workflows]
 ---
 
 # Add a custom layout bundle to a UI Builder standard record page
@@ -28,7 +28,7 @@ Role required: admin, ui\_builder\_admin
 
 3.  Fill in the fields for your experience.
 
-<table id="choicetable_jwq_jdh_x1c"><tbody><tr><td id="d76247e87">
+<table id="choicetable_jwq_jdh_x1c"><tbody><tr><td id="d77578e87">
 
 **Name**
 
@@ -36,7 +36,7 @@ Role required: admin, ui\_builder\_admin
 
 The name is used for tracking the experience internally. The experience name is also visible to users from the browser tab.
 
-</td></tr><tr><td id="d76247e96">
+</td></tr><tr><td id="d77578e96">
 
 **URL path**
 
@@ -46,7 +46,7 @@ The URL path is the prefix that people will use to reach your experience. It mat
 
 Supported characters include digits \(0-9\), letters \(A-Z, a-z\), and the following symbols: $-\_!\*\(\),The path can't end with a forward slash \(/\).
 
-</td></tr><tr><td id="d76247e112">
+</td></tr><tr><td id="d77578e112">
 
 **App shell UI**
 
@@ -56,7 +56,7 @@ Choose the **UXR Base Experience Shell**.
 
  The app shell is the wrapper of the page contents, which is similar to the functionality of a web page. The app shell can show things like the logo of your company, user preferences, and the search icon. To learn more about the app shell options, see [Define UI experiences using app shells](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/application-development/app-shells-uibuilder.md).
 
-</td></tr><tr><td id="d76247e137">
+</td></tr><tr><td id="d77578e137">
 
 **Landing path**
 
@@ -64,7 +64,7 @@ Choose the **UXR Base Experience Shell**.
 
 The landing path is the prefix that people will use to reach your experience homepage. It matches your experience name by default. To designate a page as the homepage, you will need to create a page that has a matching path.
 
-</td></tr><tr><td id="d76247e146">
+</td></tr><tr><td id="d77578e146">
 
 **Roles**
 

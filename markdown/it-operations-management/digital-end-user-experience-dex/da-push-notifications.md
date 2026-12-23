@@ -39,11 +39,11 @@ Desktop Assistant supports notifications from Major Incident Management and Proa
         -   Monthly: 1–12 months
         By default, the aggregation frequency is set to **Daily**, and the aggregation period is **7** days.
 
-        For example, if the aggregation frequency is set to daily and the aggregation period is seven days, notifications are sent to users in affected locations who have application usage above 0 over the last seven days. Similarly, if the frequency is set to weekly and the aggregation period is four weeks, notifications are sent to users in affected locations who have application usage above 0 over the last four weeks.
+        If the aggregation frequency is set to daily and the aggregation period is seven days, notifications are sent to users in affected locations with application usage above 0 over the last seven days. If the frequency is set to weekly and the aggregation period is four weeks, notifications are sent to users in affected locations with application usage above 0 over the last four weeks.
 
         Each notification is delivered once to every logged-in device.
 
-        You can customize the **Impacted application users in affected location\(s\)** recipient list or create a notification for an incident using this list. For more information, see [Customize recipient list for Major Incident Management updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/digital-end-user-experience-dex/recipient-lists-for-mim.md) and [Compose communications for incidents and major incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/it-service-management/compose-communication-mim-sow.md).
+        You can customize the **Impacted application users in affected location\(s\)** recipient list or create a notification for an incident using this list. For more information, see [Customize recipient list for Major Incident Management updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/digital-end-user-experience-dex/recipient-lists-for-mim.md) and .
 
 -   Proactive Engagement: Proactive Engagement uses Desktop Assistant to notify users about the following device-related events:
 

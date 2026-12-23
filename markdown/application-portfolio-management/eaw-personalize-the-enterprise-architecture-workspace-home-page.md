@@ -31,5 +31,3 @@ Role required: sn\_apm.apm\_analyst
 4.  Select **Apply**.
 
 
-**Parent Topic:**[Configuring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/configure-eaw.md)
-

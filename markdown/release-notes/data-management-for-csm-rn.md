@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 10
-breadcrumb: [Customer Service Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Customer Service Management release notes, Product release notes]
 ---
 
 # Data Management for CSM release notes
@@ -48,7 +48,7 @@ See [Data management for Customer Service Management](https://raw.githubusercont
 
 -   **Browser requirements**
 
-    Starting with the Zurich release, data management for Customer Service Management doesn't support mobile devices and Internet Explorer. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/browser-support.md).
+    Starting with the Zurich release, data management for Customer Service Management doesn't support mobile devices and Internet Explorer. For more information, see .
 
 
 ## Accessibility and localization

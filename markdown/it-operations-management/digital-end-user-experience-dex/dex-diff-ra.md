@@ -453,7 +453,8 @@ Windows
 
 Performing this action maps a network drive using a specified drive letter and network path. This action allows users to connect to shared resources on the network.**Note:**
 
--   The drive\_letter parameter specifies the drive letter to which the network location will be mapped, and the network\_path parameter specifies the path of the shared network location that is to be mapped.
+-   The **drive\_letter** parameter specifies the drive letter to which the network location is mapped.
+-   The **network\_path** parameter specifies the path of the shared network location to map.
 -   The network\_path should not require authentication, or it should be pre-authenticated, for this check to run successfully.
 
 </td><td>
@@ -516,7 +517,7 @@ Windows
 
 Performing this action adjusts the Execute permission, which controls whether programs or scripts can run directly from a removable USB storage device. Use this action to prevent unauthorized execution of files from USB devices.**Note:**
 
--   This action is effective only if removable USB storage access is not already controlled by other mechanisms, such as Group Policies, third-party endpoint protection tools, or device control software.
+-   This action is effective only if removable USB storage access is not already controlled by other mechanisms. Examples include Group Policies, third-party endpoint protection tools, or device control software.
 -   In order to perform this action, you need to have the admin access to the device.
 -   After you perform this action, restart the device for the access changes to take effect.
 

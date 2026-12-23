@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2025-09-02"
 reading_time_minutes: 4
-breadcrumb: [Evaluation tab, Control Tower Home, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Evaluation dashboard, Home, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Enabling evaluations
@@ -117,5 +117,5 @@ Conversation Insights focuses on measuring customer satisfaction and effort. It 
 
 -   Conversation Insights offers a lightweight, cost-free view of the customer experience across all conversations.
 -   The Evaluation dashboard delivers granular, task-focused diagnostics that enable targeted improvements to virtual agent design and performance.
--   Consolidated in AI Agent Analytics and Control Tower dashboards, these metrics give users complementary views into virtual agent system health and end-user satisfaction.
+-   Consolidated in AI Agent Analytics and Super Intelligence Control Tower dashboards, these metrics give users complementary views into virtual agent system health and end-user satisfaction.
 

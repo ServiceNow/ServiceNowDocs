@@ -1,6 +1,6 @@
 ---
 title: Configuring Workplace Space Mapping
-description: Install and Configure Workplace Space Mapping with Indoor Mapping and Mappedin \(third-party map provider\).
+description: Install and Configure Workplace Space Mapping with Indoor Mapping.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/employee-service-management/wsm-config\_space\_mapping.html
 release: zurich
@@ -12,14 +12,12 @@ breadcrumb: [Workplace Space Mapping, Workplace Service Delivery, Employee Servi
 
 # Configuring Workplace Space Mapping
 
-Install and Configure Workplace Space Mapping with Indoor Mapping and Mappedin \(third-party map provider\).
+Install and Configure Workplace Space Mapping with Indoor Mapping.
 
 -   **[Setting up Workplace Space Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/set-up-workplace-service-mapping.md)**  
 Configure and synchronize Indoor Mapping map data and objects with Workplace Service Delivery.
 -   **[Configure Workplace Indoor Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/wsd-integration-indoor-mapping.md)**  
 Configure Indoor Mapping map data and objects to work with Workplace Service Delivery with Indoor Mapping.
--   **[Configure Mappedin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/mappedin-integration-topics.md)**  
-Mappedin is a third-party Indoor map provider. Integrate Mappedin with Workplace Service Delivery to provide indoor navigation.
 
 **Parent Topic:**[Workplace Space Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/employee-service-management/wsm-mappedin-admin.md)
 

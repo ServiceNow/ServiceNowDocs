@@ -25,7 +25,7 @@ The setting is off by default, and service desk managers can edit it. The cross-
 
 ## Settings
 
-Configure these settings in the Reassign section of the task settings. For details, see [Reassign fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/config-tasks-l1-sd-ai-spec-sow.md).
+Configure these settings in the Skills section of the settings. For details, see [Skills fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/config-tasks-l1-sd-ai-spec-sow.md).
 
 |Setting|Description|
 |-------|-----------|

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-10-08"
 reading_time_minutes: 2
 breadcrumb: [Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Installing Conversational Interfaces components

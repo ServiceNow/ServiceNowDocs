@@ -7,7 +7,7 @@ release: zurich
 product: Configuration Compliance
 classification: configuration-compliance
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-11-20"
 reading_time_minutes: 1
 breadcrumb: [Remediation, Configuration Compliance, Unified Security Exposure Management, Security Operations]
 ---
@@ -18,17 +18,11 @@ If you determine that the issue associated with a remediation task can be immedi
 
 ## Before you begin
 
-Role required:
-
--   sn\_vulc.admin
--   sn\_vulc.remediation\_owner
-
-    **Note:** With the sn\_vulc.remediation\_owner role, you can reassign or close remediation tasks that are assigned to you or to your assignment groups.
-
+Roles required: `sn_vulc.write` or `sn_vulc.write_assigned` to close the remediation task
 
 ## About this task
 
-Starting with v15.0 of Configuration Compliance, the **Close** button has been removed for a remediation task.
+The **Close** button is available only for remediation tasks that you create manually and that have no findings.
 
 When you resolve a remediation task, the resolution notes reflects in the work notes of all its test results.
 

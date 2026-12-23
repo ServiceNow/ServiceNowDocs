@@ -34,7 +34,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Teams Graph spoke v4.5.2 is the latest version.
+Microsoft Teams Graph spoke v4.5.4 is the latest version.
 
 ## Supported version
 

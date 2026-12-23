@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-01-27"
 reading_time_minutes: 1
 breadcrumb: [Manage store plans to generate cases and tasks, Manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Add store task details

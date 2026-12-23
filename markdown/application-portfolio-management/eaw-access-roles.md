@@ -4011,7 +4011,7 @@ Requires sn\_apm.apm\_admin and knowledge\_admin
 
 </td></tr><tr><td>
 
-Publish and republish TRM catalogs to the knowledge base
+Publish and republish TRM catalogs to the knowledge portal
 
 </td><td align="center">
 

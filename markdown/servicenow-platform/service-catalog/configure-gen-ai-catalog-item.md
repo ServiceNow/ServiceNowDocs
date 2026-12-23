@@ -76,15 +76,15 @@ When the generative AI experience is configured for catalog item request submiss
 
     Additionally, you can customize the fallback process by configuring your own record producer or by building additional logic in a new subflow.
 
-<table id="choicetable_omj_3fl_lzb"><thead><tr><th align="left" id="d568238e321">
+<table id="choicetable_omj_3fl_lzb"><thead><tr><th align="left" id="d573576e321">
 
 Option
 
-</th><th align="left" id="d568238e324">
+</th><th align="left" id="d573576e324">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d568238e330">
+</th></tr></thead><tbody><tr><td id="d573576e330">
 
 **Configure your own record producer. For example, to change the inputs in a Virtual Agent conversation.**
 
@@ -96,7 +96,7 @@ Description
 4.  Select **Update**.
 
 
-</td></tr><tr><td id="d568238e369">
+</td></tr><tr><td id="d573576e369">
 
 **Build additional logic in a new subflow. For example, to refer to a new record producer for each business.**
 

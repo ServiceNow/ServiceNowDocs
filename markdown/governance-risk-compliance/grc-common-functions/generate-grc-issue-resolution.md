@@ -19,7 +19,7 @@ Optimize a GRC issue resolution plan by using the Optimize GRC issue resolution 
 
 ## Before you begin
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 Role required: sn\_grc\_genai.issue\_user or sn\_irm\_gen\_ai.user
 

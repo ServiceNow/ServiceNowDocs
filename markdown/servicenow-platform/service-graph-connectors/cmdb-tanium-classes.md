@@ -16,20 +16,6 @@ breadcrumb: [Tanium, Service Graph Connectors, Integrating third-party data into
 
 When you complete setting up the connection, you can configure the integration to periodically pull data from Tanium. The data is saved in tables that extend from the Configuration item \[cmdb\_ci\] table.
 
-## Application \[cmdb\_ci\_appl\]
-
-The following attributes in the Application \[cmdb\_ci\_appl\] table are populated by collected data:
-
-|Attribute label|Attribute name|
-|---------------|--------------|
-|Class|sys\_class\_name|
-|Name|name|
-|Running process command|running\_process\_command|
-
-|Parent class|Relationship type|Child class|
-|------------|-----------------|-----------|
-|Application \[cmdb\_ci\_appl\]|Runs on::Runs|Computer\[cmdb\_ci\_computer\]|
-
 ## Computer \[cmdb\_ci\_computer\]
 
 The following attributes in the Computer \[cmdb\_ci\_computer\] table are populated by collected data:

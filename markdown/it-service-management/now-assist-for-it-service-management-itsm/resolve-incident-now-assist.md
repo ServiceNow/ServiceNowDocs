@@ -23,7 +23,7 @@ Role required: itil, sn\_service\_desk\_agent
 
 ## About this task
 
-The Generating resolution notes skill is turned on by default. The skill will be automatically available to appropriate role users for the application.When new customers install a ServiceNow Otto product, designated skills are turned on automatically. For existing users who upgrade, there will be no change to the skill activation. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+The Generating resolution notes skill is turned on by default. The skill will be automatically available to appropriate role users for the application.When new customers install a ServiceNow Otto product, designated skills are turned on automatically. For existing users who upgrade, there will be no change to the skill activation. For more information, see .
 
 You can do these actions by using ServiceNow Otto icon:
 
@@ -111,15 +111,15 @@ If you want to check some details about the resolution notes, select the more in
 
 5.  In Core UI or Service Operations Workspace for ITSM, resolve the incident by changing its state.
 
-<table id="choicetable_uh4_l1f_xyb"><thead><tr><th align="left" id="d326212e393">
+<table id="choicetable_uh4_l1f_xyb"><thead><tr><th align="left" id="d329539e392">
 
 Interface
 
-</th><th align="left" id="d326212e396">
+</th><th align="left" id="d329539e395">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d326212e402">
+</th></tr></thead><tbody><tr><td id="d329539e401">
 
 **Core UI**
 
@@ -129,7 +129,7 @@ Procedure
 2.  Update the resolution code and select **Resolve**. The resolution summary is displayed in the **Resolution Information** tab on the Incident form.
 
 
-</td></tr><tr><td id="d326212e427">
+</td></tr><tr><td id="d329539e426">
 
 **Service Operations Workspace for ITSM**
 

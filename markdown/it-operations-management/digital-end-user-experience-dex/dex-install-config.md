@@ -16,7 +16,7 @@ breadcrumb: [Configure, Digital End-User Experience, IT Operations Management]
 
 Install and configure required plugins to start monitoring and administering your organization's devices using Digital End-User Experience.
 
-Install and configure the Digital End-User Experience \(DEX\) plugin and Agent Client Collector \(ACC\) to enable comprehensive monitoring of devices and web applications. Follow these procedures to generate the ACC registration key, install ACC on Windows and macOS, verify connectivity, configure proxy, optionally switch from MID-based to MID-less architecture, and enable the DEX browser extension. Complete these steps to make sure that devices are properly onboarded for Application and Device Health, laying the foundation for reliable experience data collection across your environment.
+Install and configure the Digital End-User Experience \(DEX\) plugin and Agent Client Collector \(ACC\) to enable comprehensive monitoring of devices and web applications. Use these procedures to generate the ACC registration key, install ACC on Windows and macOS, and verify connectivity. You can also configure proxy, switch from MID-based to MID-less architecture, and enable the DEX browser extension. Complete these steps to onboard devices for Application and Device Health and enable reliable experience data collection.
 
 ## DEX guided setup
 

@@ -1,6 +1,6 @@
 ---
 title: Configure users and roles
-description: Add and manage role to a user group to grant its members the corresponding permissions in Control Tower.
+description: Add and manage role to a user group to grant its members the corresponding permissions in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/configure-users-and-roles.html
 release: zurich
@@ -13,7 +13,7 @@ breadcrumb: [Configure, Super Intelligence Control Tower, Enable AI experiences]
 
 # Configure users and roles
 
-Add and manage role to a user group to grant its members the corresponding permissions in Control Tower.
+Add and manage role to a user group to grant its members the corresponding permissions in Super Intelligence Control Tower.
 
 ## Before you begin
 

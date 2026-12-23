@@ -42,6 +42,8 @@ As a case manager, cancel a workplace case at any time if it’s no longer requi
 
 [Working with Space Planning]()
 
+[Working with Workplace Entity]()
+
 [Working with Space Optimization]()
 
 [Working with Schedule Planning]()

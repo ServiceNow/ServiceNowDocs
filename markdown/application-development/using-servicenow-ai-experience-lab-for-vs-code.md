@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/application-development/using-servicenow-ai-experience-lab-for-vs-code.html
 release: zurich
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 keywords: [use]
 breadcrumb: [ServiceNow AI Experience Lab for VS Code extension, Building pro-code applications, Developing your application, Building applications]
@@ -28,6 +28,10 @@ With the ServiceNow® AI Experience Lab for VS Code extension, you can harness f
     Add tailor-made pages and widgets to existing ServiceNow applications.
 
 -   [Create pages for new experiences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/create-page-servicenow-ai-experience-lab-for-vs-code.md) or [existing ones](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/create-page-existing-servicenow-ai-experience-lab-for-vs-code.md), or [extend existing pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/extend-existing-page-servicenow-ai-experience-lab-for-vs-code.md)
+-   [Clone a page or widget from an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/clone-from-instance-servicenow-ai-experience-lab-for-vs-code.md)
+
+    Copy an existing page or widget from your connected instance into your project.
+
 -   Depending on your project type, create or extend pages manually or using your preferred AI tools.
 -   [Preview a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/preview-page-servicenow-ai-experience-lab-for-vs-code.md)
 

@@ -30,8 +30,10 @@ To configure the SCIM Provider, perform the following tasks:
     -   REST API Provider
     -   [REST API Access Policy​](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/authentication/activate-rest-api-access-policy.md)
 -   Add the scim\_admin role as part of the SCIM service.​
+-   Add the scim\_config\_admin role to configure the SCIM custom schema and system properties.
+-   Add the scim\_client\_config\_admin role to configure the SCIM Client.
 
-**Warning:** Grant this role carefully. The scim\_admin role is equivalent to giving the user the admin role, where the scmin\_admin can add or update Personally Identifiable Information \(PII\).
+**Warning:** Grant this role carefully. The scim\_admin role is equivalent to giving the user the admin role, where the scim\_admin can add or update Personally Identifiable Information \(PII\).
 
 ## Tables
 

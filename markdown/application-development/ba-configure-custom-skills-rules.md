@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/application-development/ba-configure-custom-skills-rules.html
 release: zurich
 topic_type: task
-last_updated: "2026-08-03"
+last_updated: "2026-12-01"
 reading_time_minutes: 4
 keywords: [custom skills, custom rules, build agent, configure, instructions, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Build Agent, Agentic development on the ServiceNow AI Platform, Developing your application, Building applications]
@@ -120,7 +120,7 @@ Instructions for Build Agent
 
 </td><td>
 
-Instruction text that Build Agent follows. Plain text only, maximum 65,000 characters. Writing instructions in clear, structured prose helps Build Agent interpret the guidance accurately.
+Instruction text that Build Agent follows. Plain text only, maximum 2,000 characters. Writing instructions in clear, structured prose helps Build Agent interpret the guidance accurately.
 
 </td></tr></tbody>
 </table>    Some example instructions are:

@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Advanced Work Assignment roles, Reference, Advanced Work Assignment, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # AWA integration user \[awa\_integration\_user\]

@@ -19,8 +19,6 @@ Create an application category group or edit an existing one to align it with yo
 |Name|Unique name of the application category group.|
 |Description|Description of the application category group.|
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
-
 **Related topics**  
 
 

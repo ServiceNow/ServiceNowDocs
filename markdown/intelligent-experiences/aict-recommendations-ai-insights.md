@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/aict-recommendations-ai-insights.html
 release: zurich
 topic_type: concept
-last_updated: "2026-04-23"
+last_updated: "2026-11-23"
 reading_time_minutes: 8
 keywords: [recommendation, AI insight, Top action items, Activity Center]
 breadcrumb: [Explore, Super Intelligence Control Tower, Enable AI experiences]
@@ -71,7 +71,7 @@ The following options are available in the **Actions** menu:
 
 |Action|Description|
 |------|-----------|
-|**View details**|Provides the reasoning behind the recommendation, the asset or scope it applies to, and the history of earlier runs.|
+|**View details**|Provides the reasoning behind the recommendation, the asset or scope it applies to, and the history of earlier runs. Unavailable for AI agents.|
 |**Complete**|Marks the recommendation as resolved without running the primary resolution action. Use this option when you have addressed the underlying issue in another way.|
 |**Delete**|Removes the recommendation. A deleted recommendation might reappear if Control Tower detects the same condition again.|
 

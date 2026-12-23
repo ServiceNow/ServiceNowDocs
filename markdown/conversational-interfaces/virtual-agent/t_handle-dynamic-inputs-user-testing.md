@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-11-10"
 reading_time_minutes: 1
 breadcrumb: [Automated testing for Virtual Agent topics that use NLU topic discovery, Testing NLU/Keyword topics, Getting started with Assistant Designer Asset library, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Handle failures caused by dynamic inputs in user testing of Virtual Agent topics

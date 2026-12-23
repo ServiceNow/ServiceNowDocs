@@ -34,7 +34,7 @@ You can assign only one time sheet policy to a user.
 
 4.  On the Edit Members form, move the users to the **User List**.
 
-5.  Click **Save**.
+5.  Select **Save**.
 
 
 ## Result

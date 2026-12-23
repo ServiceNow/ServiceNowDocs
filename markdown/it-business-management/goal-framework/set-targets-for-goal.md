@@ -31,15 +31,15 @@ A SMART target can be defined as S = Specific, M = Measurable, A = Attainable, R
 
 1.  Create a target for a goal using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d103861e85">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d106424e85">
 
 Option
 
-</th><th align="left" id="d103861e88">
+</th><th align="left" id="d106424e88">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d103861e94">
+</th></tr></thead><tbody><tr><td id="d106424e94">
 
 **From the Targets related list**
 
@@ -50,7 +50,7 @@ Steps
 3.  In the Quantitative Targets or Qualitative Targets related list, click **New**.
 
 
-</td></tr><tr><td id="d103861e127">
+</td></tr><tr><td id="d106424e127">
 
 **From the Targets module**
 

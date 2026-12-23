@@ -1,18 +1,21 @@
 ---
 title: Create indicator form
-description: Create an application or capability indicator to assess applications or capabilities within the indicator framework.
+description: Use the Create indicator form to define an application or capability indicator that assesses applications or capabilities within the indicator framework.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/application-portfolio-management/eaw-create-new-indicator-form.html
 release: zurich
 topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 3
+keywords: [Create indicator form, application indicator, capability indicator, indicator framework, data source configuration, Performance Analytics, custom script, query condition, normalized script, click-through URL, indicator scores, automatic refresh interval, enterprise architecture]
+audience: administrator
 breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture \(formerly Application Portfolio Management\)]
+category: Enterprise Architecture
 ---
 
 # Create indicator form
 
-Create an application or capability indicator to assess applications or capabilities within the indicator framework.
+Use the Create indicator form to define an application or capability indicator that assesses applications or capabilities within the indicator framework.
 
 <table id="table_i2t_dx5_zbc"><thead><tr><th>
 
@@ -105,7 +108,7 @@ Data source
 Defines the location from which the indicator receives data.
 
  -   **Performance Analytics**: Collects scores from indicators created in Performance Analytics. See [Performance Analytics indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/now-intelligence/c_Indicators.md).
--   **Custom Script**: Allows you to write a script that collects data from another application. Beneath the **Data Source** field, a sample script appears. Customize the script as needed. An example custom script is:
+-   **Custom Script**: Enables you to write a script that collects data from another application. Beneath the **Data Source** field, a sample script appears. Customize the script as needed. An example custom script is:
 
     ```
 var results = {};
@@ -135,9 +138,9 @@ var results = {};
 
     ```
 
--   **Query Condition**: Allows you to select a table to run filters on to obtain data.
--   **Assessments**: Allows you to evaluate, score, and rank records by assessing records in a table. See [Create metric types and generate assessable records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/t_CreatMetricTypesAndGenAssessRecs.md). To view results of survey assessments within APM, see [Generate survey assessments and view results within APM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/generate-survey-assessments-results-apm.md).
--   **Indicators**: Allows you to add dependent child indicators. Through the child indicators, data is gathered to the parent indicator.
+-   **Query Condition**: Enables you to select a table to run filters on to obtain data.
+-   **Assessments**: Enables you to evaluate, score, and rank records by assessing records in a table. See [Create metric types and generate assessable records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/t_CreatMetricTypesAndGenAssessRecs.md). To view results of survey assessments within APM, see [Generate survey assessments and view results within APM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/generate-survey-assessments-results-apm.md).
+-   **Indicators**: Enables you to add dependent child indicators. Through the child indicators, data is gathered to the parent indicator.
 
 For example, if the parent indicator is number of issues, the dependent indicators can be number of incident counts, number of problems, and changes. These dependent indicators are child indicators and the number of incidents, problems, and changes recorded are consolidated up to the parent indicator as the number of issues.
 
@@ -171,10 +174,8 @@ A script to evaluate and score business applications and capabilities using stan
 </td></tr></tbody>
 </table>|Field|Description|
 |-----|-----------|
-|Click through URL navigation type|Select whether to view the application or capability indicator details in a new window, in the same window, or in a dialog box.|
-|Click through URL script|The script associated with an indicator that allows users to select a URL and view the indicator data in a related application or dashboard. This enables quick access to relevant information, or actions related to the indicator data.|
-
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-reference.md)
+|Click through URL navigation type|Option to view the application or capability indicator details in a new window, in the same window, or in a dialog box.|
+|Click through URL script|The script associated with an indicator that enables users to select a URL and view the indicator data in a related application or dashboard. This enables quick access to relevant information, or actions related to the indicator data.|
 
 **Related topics**  
 

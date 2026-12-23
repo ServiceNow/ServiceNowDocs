@@ -16,7 +16,7 @@ breadcrumb: [Wiz, Service Graph Connectors, Integrating third-party data into CM
 
 The Wiz types and corresponding native types are imported as CMDB data and saved in tables that extend from the Configuration item \[cmdb\_ci\] table.
 
-For information on Wiz types and Wiz native types, see [Security Graph Object Normalization](https://integrate.wiz.io/docs/security-graph-object-normalization) on the Wiz documentation site \(requires Wiz login\).
+For information on Wiz types and Wiz native types, see [Security Graph Object Normalization](https://docs.wiz.io/dev/sec-graph-obj-normalization) on the Wiz documentation site \(requires Wiz login\).
 
 <table id="table_tvd_3tq_k1c"><thead><tr><th>
 

@@ -24,10 +24,10 @@ To access the dashboard, navigate to **Workspaces** &gt; **Discovery Admin Works
 ## Prerequisites
 
 -   **Verify that you have the required setup**
-    -   ServiceNow AI Platform: Brazil, Australia, Zurich, or the Yokohama release starting with Patch 6.
+    -   ServiceNow AI Platform: Zurich, Australia, or the Zurich release starting with Patch 6.
     -   Software Asset Management Professional plugin \(com.snc.samp\).
     -   Agent Client Collector for Visibility - Content \(ACC-VC\), starting with v1.8.0.
-    -   DEX Browser Extension 4.1.0 enabled on the host.
+    -   DEX Browser Extension version 4.1.0 or later enabled on the host. For more information see, [Browser extension discovery and categorization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/agent-client-collector/acc-browser-extension-discovery.md).
     -   Google Chrome 114 or later, or Microsoft Edge 96 or later.
     -   ITOM URL Discovery, starting with v1.1.0.
     -   Discovery Admin Workspace, starting with v1.14.0.
@@ -35,7 +35,7 @@ To access the dashboard, navigate to **Workspaces** &gt; **Discovery Admin Works
 
     Starting with ITOM URL Discovery v1.6.0, set the **sn\_itom\_url\_disc.enable\_full\_monitoring** property to `True`.
 
-    **Note:** In versions of ITOM URL Discovery before v1.6.0, set the **sn\_acc\_vis\_content.enable\_full\_monitoring** property instead.
+    **Note:** In versions of ITOM URL Discovery before v1.6.0, set the **sn\_acc\_vis\_content.enable\_full\_monitoring** property to `True` instead.
 
     For more information, see [Collect web usage data using Agent Client Collector for Visibility Content](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/agent-client-collector/collect-web-data-usage-accvc.md).
 
@@ -47,7 +47,7 @@ To access the dashboard, navigate to **Workspaces** &gt; **Discovery Admin Works
 
 ## Key features
 
-The URL Discovery insights dashboard enables you to make data-driven decisions through visualizations. The data is extracted from the Application Domain \[sn\_acc\_vis\_content\_application\_domain\] table.
+The URL Discovery insights dashboard enables you to make data-driven decisions through visualizations. The data is extracted from the Application Domain table.
 
 Select the **More options** icon \(\[Omitted image "icon-menu-sow.png"\] Alt text: More options icon\), then select **Refresh** to refresh the data for each visualization in this section.
 
@@ -106,7 +106,7 @@ Displays the distribution of targeted URL visits grouped by URL category since a
 
 This section lists the targeted URLs visited across managed devices since a given date. Targeted URLs are those configured for monitoring in **Workspaces** &gt; **Discovery Admin Workspace** &gt; **Settings** &gt; **URL Discovery**. For more information, see [Discovery Admin Workspace Settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery/discovery-admin-workspace-setup.md).
 
-Select a URL from the list to open its domain details page, which displays domain-level usage metrics including total page views, total accessed time, last accessed time, and the number of distinct users.
+Select a URL from the list to open its domain details page, which displays domain-level usage metrics including total page views, total usage time, last accessed time, and the number of distinct users.
 
 **Note:** These metrics are aggregated per domain by the daily aggregation job and may not reflect current-day activity until the job runs.
 
@@ -138,7 +138,7 @@ Category
 
 </td><td>
 
-The URL category to assign to the domain. The Entity Categories \[sn\_acc\_vis\_content\_entity\_category\] table populates the available categories.
+The category assigned to the domain. The Entity Categories \[sn\_acc\_vis\_content\_entity\_category\] table populates the available categories.
 
 </td></tr><tr><td>
 

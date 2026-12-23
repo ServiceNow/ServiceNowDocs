@@ -1,24 +1,24 @@
 ---
-title: Planning your application
+title: Application planning
 description: The application development process starts with planning. Consider how the application will work, who will use it, and how it improves user experience.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/application-development/planning-applications.html
 release: zurich
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-11-24"
 reading_time_minutes: 3
 breadcrumb: [Building applications]
 ---
 
-# Planning your application
+# Application planning
 
 The application development process starts with planning. Consider how the application will work, who will use it, and how it improves user experience.
 
-## Planning on the Next Experience
+## Application planning on the Next Experience
 
 -   **[App intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/application-intake/submit-intake-request.md)**
 
-    With your carefully planned idea in hand, you're ready to submit it through Application Intake for approval and development in App Engine Studio \(AES\).
+    With your application plan ready, you're ready to submit it through Application Intake for approval and development in App Engine Studio \(AES\).
 
 -   **[Define tables and fields for application records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/define-tables-fields-application-records.md)**
 
@@ -29,7 +29,7 @@ The application development process starts with planning. Consider how the appli
     Administrators assign roles to give team members permission to configure or use AES.
 
 
-## Planning on UI16
+## Application planning on UI16
 
 -   **[Delegated development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-development/delegated-development-and-deployment/c_DelegatedDevelopment.md)**
 

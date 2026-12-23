@@ -11,6 +11,7 @@ last_updated: "2026-07-27"
 reading_time_minutes: 4
 keywords: [LLM, Large Language Model, assistants, topic discovery, Conversational Interfaces, Virtual Agent Designer]
 breadcrumb: [Exploring ServiceNow Otto for Virtual Agent, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # LLM assistants

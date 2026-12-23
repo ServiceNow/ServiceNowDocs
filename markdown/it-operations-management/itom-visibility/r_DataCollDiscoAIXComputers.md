@@ -32,11 +32,11 @@ Discovery identifies and classifies information about AIX servers.
 
 -   **Reference the main CI on discovered IP addresses**
 
-    Starting with Discovery and Service Mapping Patterns version 1.35.1, you can populate the **Owned By Configuration Item** field on discovered IP address records with a reference to the main CI by setting the **add.owned.by.attribute** property to true. For more information, see [Reference the main CI on discovered IP addresses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/populate-owned-by-field-ip-address.md).
+    Starting with Discovery and Service Mapping Patterns version 1.35.2, you can populate the **Owned By Configuration Item** field on discovered IP address records with a reference to the main CI by setting the **add.owned.by.attribute** property to true. For more information, see [Reference the main CI on discovered IP addresses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/populate-owned-by-field-ip-address.md).
 
 -   **Discover only the latest OS patch versions**
 
-    Starting with Visibility Content version 6.35.0, you can collect only the current operating system patch level by setting the **sn\_itom\_pattern.discover\_latest\_os\_patches** MID Server property to true. For more information, see [Discover only the latest operating system patch versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/itom-visibility/enable-latest-patch-discovery.md).
+    Starting with Visibility Content version 6.35.1, you can collect only the current operating system patch level by setting the **sn\_itom\_pattern.discover\_latest\_os\_patches** MID Server property to true. For more information, see [Discover only the latest operating system patch versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/itom-visibility/enable-latest-patch-discovery.md).
 
 
 **Note:** For information on Probe to Pattern migration see the knowledge article [KB0694477](https://support.servicenow.com/kb_view.do?sysparm_article=KB0694477).

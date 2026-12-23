@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2025-07-31"
 reading_time_minutes: 5
 keywords: [HLA release notes, HLA release notes, HLA release notes]
-breadcrumb: [ITOM AIOps release notes, IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [ITOM AIOps release notes, IT Operations Management release notes, Product release notes]
 ---
 
 # Health Log Analytics release notes

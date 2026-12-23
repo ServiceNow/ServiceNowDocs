@@ -36,15 +36,15 @@ You can also create planned work records through the Planned Work Management Wor
 
 2.  Create planned work records.
 
-<table id="choicetable_nqq_y3j_35b"><thead><tr><th align="left" id="d73304e129">
+<table id="choicetable_nqq_y3j_35b"><thead><tr><th align="left" id="d74339e129">
 
 To
 
-</th><th align="left" id="d73304e132">
+</th><th align="left" id="d74339e132">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d73304e138">
+</th></tr></thead><tbody><tr><td id="d74339e138">
 
 **Create planned work records for all the schedules defined for matching records**
 
@@ -54,7 +54,7 @@ Do this
 2.  In the related links section, select **Associate plan with filtered records**.
 
 
-</td></tr><tr><td id="d73304e159">
+</td></tr><tr><td id="d74339e159">
 
 **Create planned work records for an individual schedule defined for matching records**
 

@@ -16,6 +16,8 @@ Customer Central provides customer service agents with all the information about
 
 Customer service agents or location agents can view customer central on the interaction, case, account, contact, or consumer records in CSM Configurable Workspace as two tabs: Customer Information and Customer History. Customer Central isn't available on incident or request records.
 
+To view a customer's contact information from an incident or request, select the information icon next to the **Caller** field \(incident\) or **Requested for** field \(request\), and then select **Open record**. The contact record opens in a new tab, showing the customer's contact details and the Customer Information and Customer History tabs.
+
 Starting with the Yokohama release, the [Customer History component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/customer-service-management/customer-central.md) displays customer activity information on some record pages in CSM Configurable Workspace.
 
 ## Customer Information tab

@@ -25,7 +25,7 @@ After activating evaluation for ServiceNow AI systems, configure the global metr
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
 
 2.  On the **AI evaluations** sub-tab, select **ServiceNow AI systems**.
 
@@ -47,15 +47,15 @@ After activating evaluation for ServiceNow AI systems, configure the global metr
 
     **Important:** Adding more metrics increases the visibility you gain into each session, but also increases assist usage to evaluate it. Select the metrics that give you the insight you need.
 
-<table id="choicetable_add_remove_metrics_sn"><thead><tr><th align="left" id="d207301e183">
+<table id="choicetable_add_remove_metrics_sn"><thead><tr><th align="left" id="d215139e183">
 
 Option
 
-</th><th align="left" id="d207301e186">
+</th><th align="left" id="d215139e186">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d207301e192">
+</th></tr></thead><tbody><tr><td id="d215139e192">
 
 **Add metrics**
 
@@ -67,7 +67,7 @@ Description
 4.  Select **Done**.
 
 
-</td></tr><tr><td id="d207301e222">
+</td></tr><tr><td id="d215139e222">
 
 **Remove metrics**
 

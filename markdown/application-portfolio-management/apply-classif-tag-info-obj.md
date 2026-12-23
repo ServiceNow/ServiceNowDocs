@@ -26,7 +26,7 @@ Role required: sn\_apm.apm\_user
 
 3.  From the Select classification tag list, select the appropriate tags to classify the information object data.
 
-    For field information, see [Information Objects form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/information-objects-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/information-objects-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/information-objects-form.md).
 
     The applied tags are displayed in various colors on the top of the form.
 

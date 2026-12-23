@@ -28,6 +28,8 @@ After you define an indexed source, AI Search begins automatically indexing to r
 
 Use this procedure to index searchable content from existing records in indexed sources, or to manually reindex content for indexed sources that have already been indexed.
 
+**Note:** Each full table index adds events to the ais\_index event queue, one event for each batch of 10,000 records found on the table. After an indexing task starts, you can't cancel or pause it. Don't start more than one indexing task for the same indexed source, because simultaneous tasks slow event processing. If the ais\_index event queue already has a backlog, the indexing task starts after earlier events are processed.
+
 If an indexed source contains unindexed records, the Indexed Sources list displays an informational message and marks the new source with an alert triangle icon \[Omitted image "icon-alert-triangle.png"\] Alt text:. A similar informational message appears on the Indexed Source form. Make sure to perform a full table index for each indexed source that displays the alert triangle icon.
 
 ## Procedure

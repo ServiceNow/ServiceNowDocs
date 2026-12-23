@@ -9,6 +9,7 @@ last_updated: "2026-11-12"
 reading_time_minutes: 5
 keywords: [troubleshooting, build failures, empty UI pages, context limits, rate limit errors, deployment issues, debugging, error messages, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Use, Build Agent, Agentic development on the ServiceNow AI Platform, Developing your application, Building applications]
+category: troubleshooting
 ---
 
 # Issues and solutions in Build Agent

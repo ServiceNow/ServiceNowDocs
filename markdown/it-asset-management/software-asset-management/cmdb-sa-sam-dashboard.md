@@ -7,8 +7,8 @@ release: zurich
 product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
-last_updated: "2026-09-30"
-reading_time_minutes: 11
+last_updated: "2026-11-10"
+reading_time_minutes: 12
 keywords: [SAM advisor dashboard, monitor SAM data quality, software install data quality metrics, software installs missing edition version, duplicate software installs, virtual server host CI relationships]
 breadcrumb: [Use SAM advisor, Software Asset Management, IT Asset Management]
 ---
@@ -71,6 +71,8 @@ Targeted CMDB metrics focus remediation efforts. Regularly monitor these metrics
 
 The dashboard header displays a **Last updated** timestamp reflecting the most recent completed run of the SAM data collector job.
 
+For how the data refreshes and why a chart total can differ from a list count, see [CMDB success advisor dashboard data refresh and chart totals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/cmdb-sa-dashboard-data-refresh.md).
+
 **Important:** The dashboard data is filtered based on the Software publishers, Software products, CI class categories, and CI classes filters. See [Filters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/cmdb-sa-sam-dashboard.md).
 
 |Sub-tab|Description|
@@ -101,13 +103,21 @@ Select **View reasoning** to open the Reasoning popover, which explains the rank
 
 **Note:** Available only when the summarize CMDB readiness skill is configured. See [Configure the summarize CMDB readiness skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/servicenow-platform/na-cmdb-config-summ-rdy.md).
 
-The **Software installs missing version** card and the **CIs missing CPU attributes** card each display their own **Ask Otto** action, separate from the Remediation actions panel. For more information about the Remediation actions panel, see [Improving CMDB data quality for SAM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/cmdb-sa-sam-remediation.md).
+A banner on the dashboard lists each AI asset that is available but inactive and that your roles can use. The assets include the summarize CMDB readiness skill and the CMDB ingestion optimizer agent. The banner prompts you to contact your administrator. Close the banner to hide it on this dashboard until you log in again.
 
-Selecting **Ask Otto** opens the ServiceNow Otto panel in a dialog box. The panel starts the CMDB ingestion optimizer agent conversation. The agent recommends Discovery patterns, Service Graph Connectors, and specialized ingestion tools for the affected software products or CI classes.
+The **Software installs missing version** card and the **CIs missing CPU attributes** card each display their own **Remediate with Otto** action, separate from the Remediation actions panel. For more information about the Remediation actions panel, see [Improving CMDB data quality for SAM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/cmdb-sa-sam-remediation.md).
 
-The **Ask Otto** action requires the now\_assist\_panel\_user role. Both cards also require the sam\_admin role or the sn\_cmdb\_admin role.
+Selecting **Remediate with Otto** opens the ServiceNow Otto panel in a dialog box. The panel starts the CMDB ingestion optimizer agent conversation. The agent recommends Discovery patterns, Service Graph Connectors, and specialized ingestion tools for the affected software products or CI classes.
 
-**Note:** If the agent conversation fails to start, an error notification appears and the **Ask Otto** action remains available to try again.
+The **Remediate with Otto** action requires the now\_assist\_panel\_user role. Both cards also require the sam\_admin role or the sn\_cmdb\_admin role.
+
+**Note:** If the agent conversation fails to start, an error notification appears and the **Remediate with Otto** action remains available to try again.
+
+The **Remediate with Otto** action is unavailable if the ServiceNow Otto panel isn't activated or isn't using premium chat.
+
+The action is also unavailable if you don't have the now\_assist\_panel\_user role.
+
+An information icon next to the unavailable action displays a tooltip that explains what's missing. Ask your administrator to complete the setup.
 
 </td></tr></tbody>
 </table>## Filters
@@ -135,7 +145,7 @@ Displays key metrics related to issues in software installation data that affect
 
 |Card|Description|Indicators|
 |----|-----------|----------|
-|Software installs|Total number of software installs in scope, broken down by discovery source.|[Software installs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/cmdb-sa-sam-dashboard-indicators.md)|
+|Software installs|Total number of software installs in scope, broken down by latest integration source.|[Software installs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/cmdb-sa-sam-dashboard-indicators.md)|
 |Installs by|Breakdown of software installs by software publisher \(default\), software product, CI class, or latest integration source. Select an option from the drop-down list to change the breakdown.|[Installs by](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/cmdb-sa-sam-dashboard-indicators.md)|
 |Software installs by normalization status|Breakdown of software installs by normalization status.|[Software installs by normalization status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/cmdb-sa-sam-dashboard-indicators.md)|
 |Software installs missing edition|Software installs missing an edition value, affecting normalization and license reconciliation accuracy.|[Software installs missing edition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/cmdb-sa-sam-dashboard-indicators.md)|
@@ -148,7 +158,11 @@ Displays key metrics related to CIs on which the selected software products are 
 
 The **Installed on** sub-tab name reflects the **Installed on** field on the software installation record, which identifies the CI on which the software is installed. For more information, see [Software installation fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/software-installation-fields.md).
 
-**Note:** The KPI Details trend chart for the CIs not updated and Duplicate CIs cards covers the most recent 6 months of data. The percentage change comparison on the CIs missing environment, CIs missing assigned to, and Server CIs missing CPU attributes cards also covers 6 months.
+**Note:**
+
+The KPI Details trend chart for the CIs not updated and Duplicate CIs cards covers the most recent 6 months of data. The percentage change comparison on the CIs missing environment, CIs missing assigned to, and Server CIs missing CPU attributes cards also covers 6 months.
+
+The cards on this sub-tab count software installs on CIs, not distinct CIs. A CI with several installs of the selected software products is counted once for each install. For more information, see [Counting units and scope](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/cmdb-sa-sam-dashboard-indicators.md).
 
 <table id="table_uvg_rz5_zjc"><thead><tr><th>
 
@@ -180,7 +194,7 @@ CIs missing environment
 
 </td><td>
 
-CIs with a software install that are missing an environment value, leading to incomplete asset context.
+Software installs on CIs that are missing an environment value, leading to incomplete asset context.
 
 </td><td>
 
@@ -192,7 +206,7 @@ CIs missing assigned to
 
 </td><td>
 
-CIs with a software install that aren't assigned to a specific user, leading to unclear ownership.
+Software installs on CIs that aren't assigned to a specific user, leading to unclear ownership.
 
 </td><td>
 
@@ -204,7 +218,7 @@ Server CIs missing CPU attributes
 
 </td><td>
 
-CIs with a software install that are missing key CPU attributes needed for accurate license calculations.
+Software installs on CIs that are missing key CPU attributes needed for accurate license calculations.
 
 </td><td>
 
@@ -216,7 +230,7 @@ CIs not updated
 
 </td><td>
 
-CIs with a software install that have not been updated within a selectable time period, causing data gaps and inaccuracies. Select 30, 60, or 90 days from the drop-down list to change the threshold.
+Software installs on CIs that haven't been updated within a selectable time period, causing data gaps and inaccuracies. Select 30, 60, or 90 days from the drop-down list to change the threshold.
 
 </td><td>
 

@@ -33,5 +33,7 @@ Role required: sn\_dex.admin
     An alert rule is created and displayed in the Alert rules page.
 
 
+**Parent Topic:**[Creating a metric rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/digital-end-user-experience-dex/create-metric-rules-dex.md)
+
 **Parent Topic:**[Creating an event rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/digital-end-user-experience-dex/creating-an-event-rule.md)
 

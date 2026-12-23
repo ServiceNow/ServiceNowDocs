@@ -7,7 +7,7 @@ release: zurich
 topic_type: topic
 last_updated: "2025-08-21"
 reading_time_minutes: 12
-breadcrumb: [IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [IT Operations Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for IT Operations Management \(ITOM\) release notes
@@ -209,7 +209,7 @@ The ServiceNow® ServiceNow Otto for ITOM application brings generative AI to IT
 
     Four AIOps AI agents have been removed from the analyze alert impact agentic workflow because they're now available in the manage alerts autonomously agentic workflow. AI agents for Dynatrace, Kentik, and New Relic remain in the analyze alert impact agentic workflow to help you learn about and respond to alerts.
 
--   **[Some generative AI skills, AI agents, and agentic workflows are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills, AI agents, and agentic workflows are turned on by default**
 
     The skills are automatically available to appropriate role users for the application, such as ITIL roles on incident forms or change forms. This change simply activates the skill and does not touch the roles that may be needed to use the skill. The new default behavior works as follows:
 

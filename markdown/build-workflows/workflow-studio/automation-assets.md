@@ -63,5 +63,3 @@ When adding a flow, subflow, or action, a non-usable activity definition is crea
 
 [Add dynamic inputs to an activity]()
 
-[Playbook activity state mapping]()
-

@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-06-06"
 reading_time_minutes: 3
 breadcrumb: [View assistants, Configuring assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Test a voice assistant

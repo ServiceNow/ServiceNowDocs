@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Jira spoke v6.1.3 is the latest version.
+Jira spoke v6.1.4 is the latest version.
 
 ## Spoke dependencies
 

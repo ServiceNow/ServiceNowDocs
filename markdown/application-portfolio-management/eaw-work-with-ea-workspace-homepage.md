@@ -21,5 +21,5 @@ As an Enterprise Architect, approve or reject a TRM product or product lifecycle
 -   **[Apply filters to the Portfolio Overview and Health section](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-apply-filters-portfolio-overview-and-health.md)**  
 You can apply filters to the Portfolio Overview and Health section in the Enterprise Architecture Workspace. Based on the applied filters, the interactive cards and graphs displayed in this section are updated, and you can view specific business applications and business capability data. Your filter preferences are saved and applied the next time you visit the page.
 
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-managing-ea-workspace.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/ea-workspace.md)
 

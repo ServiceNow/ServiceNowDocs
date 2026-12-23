@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/it-asset-management/revi
 release: zurich
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Monitoring your AI spend and usage, AI Cost Management, IT Asset Management]
 ---
 
@@ -18,7 +18,11 @@ Review the AI spend alerts that trigger when you exceed the specified spend limi
 
 -   Set up spend limits that align with your organization's AI budget thresholds. The AI Cost Management application triggers AI spend alerts based on these spend limits. For detailed instructions, see [Set up an AI spend limit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/set-up-spend-limits.md).
 
-Role required: ai\_cost\_admin
+Role required: ai\_cost\_admin or sn\_itam\_aicm.user
+
+## About this task
+
+If you have the AICM user role, you see only user spend-limit alerts for you and everyone who reports to you, directly or indirectly. Actions that only AI cost administrators can take aren't available to you.
 
 ## Procedure
 

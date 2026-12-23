@@ -1,6 +1,6 @@
 ---
 title: Submit a time sheet
-description: Once the time sheet is updated with time worked, you can submit the time sheet for the week to submit all the time cards for the week together.
+description: When the time sheet is updated with time worked, you can submit the time sheet for the week to submit all the time cards for the week together.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-business-management/time-card-management/submit-time-sheet.html
 release: zurich
@@ -14,7 +14,7 @@ breadcrumb: [Time Sheets, Time Card management, Project Portfolio Management, St
 
 # Submit a time sheet
 
-Once the time sheet is updated with time worked, you can submit the time sheet for the week to submit all the time cards for the week together.
+When the time sheet is updated with time worked, you can submit the time sheet for the week to submit all the time cards for the week together.
 
 ## Before you begin
 
@@ -30,14 +30,14 @@ When a user submits a time sheet, the [time sheet policy](https://raw.githubuser
 
 1.  Navigate to the time sheet using one of the following options:
 
-    -   To submit a time sheet in the Pending state, navigate to**Time Sheets** &gt; **My Time Sheets** &gt; **Pending**.
-    -   To submit the time sheet for the current week, navigate to **Time Sheets** &gt; **My Time Sheets** &gt; **Current Time Sheet**.
-    -   To submit a time sheet in the Rejected state, **Time Sheets** &gt; **My Time Sheets** &gt; **Rejected**. You can make required changes as suggested in the rejection comments to resubmit a rejected time sheet.
+    -   To submit a time sheet in the Pending state, navigate to**All** &gt; **Time Sheets** &gt; **My Time Sheets** &gt; **Pending**.
+    -   To submit the time sheet for the current week, navigate to **All** &gt; **Time Sheets** &gt; **My Time Sheets** &gt; **Current Time Sheet**.
+    -   To submit a time sheet in the Rejected state, **All** &gt; **Time Sheets** &gt; **My Time Sheets** &gt; **Rejected**. You can make required changes as suggested in the rejection comments to resubmit a rejected time sheet.
 2.  To submit in the Time Sheets list, open the time sheet.
 
 3.  Add comments, if required.
 
-4.  Click **Submit Time Sheet**.
+4.  Select **Submit Time Sheet**.
 
 
 ## Result

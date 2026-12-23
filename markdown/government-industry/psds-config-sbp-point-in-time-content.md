@@ -1,6 +1,6 @@
 ---
 title: Configure disclaimers, terms and conditions, or other point-in-time content for a social benefit program in Social Benefits Playbook
-description: Establish point-in-time content, such as disclaimers, which are crucial for the Social Benefits Playbook Sign and Submit Playbook Activity.
+description: Establish point-in-time content, such as disclaimers, for the Sign and Submit playbook activity so constituents can attest before signing the application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/government-industry/psds-config-sbp-point-in-time-content.html
 release: zurich
@@ -12,7 +12,7 @@ breadcrumb: [Social Benefits Playbook, Playbooks and Solutions, Configure agent 
 
 # Configure disclaimers, terms and conditions, or other point-in-time content for a social benefit program in Social Benefits Playbook
 
-Establish point-in-time content, such as disclaimers, which are crucial for the Social Benefits Playbook Sign and Submit Playbook Activity.
+Establish point-in-time content, such as disclaimers, for the Sign and Submit playbook activity so constituents can attest before signing the application.
 
 ## About this task
 
@@ -93,12 +93,16 @@ I understand that by signing this application under penalty of perjury \(making 
 
 
 </td></tr></tbody>
-</table>4.  Right select the header to open the context menu, then select **Save**.
+</table>4.  Right-select the header to open the context menu, then select **Save**.
 
 5.  Select **Publish**, then select **Update**.
 
 
 ## Result
 
-To test a playbook, see [Using Social Benefits Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/government-industry/psds-using-sb-playbooks.md)
+The disclaimer is published for the benefit program.
+
+## What to do next
+
+To test a playbook, see [Using Social Benefits Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/government-industry/psds-using-sb-playbooks.md).
 

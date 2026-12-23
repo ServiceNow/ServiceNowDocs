@@ -33,15 +33,15 @@ Role required: asset
 
 1.  Create an asset.
 
-<table id="choicetable_tcm_zwf_cxb"><thead><tr><th align="left" id="d233009e99">
+<table id="choicetable_tcm_zwf_cxb"><thead><tr><th align="left" id="d236952e99">
 
 Interface
 
-</th><th align="left" id="d233009e102">
+</th><th align="left" id="d236952e102">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d233009e108">
+</th></tr></thead><tbody><tr><td id="d236952e108">
 
 **Core UI**
 
@@ -52,7 +52,7 @@ Action
 3.  Select **New**.
 
 
-</td></tr><tr><td id="d233009e147">
+</td></tr><tr><td id="d236952e147">
 
 **Hardware Asset Workspace**
 

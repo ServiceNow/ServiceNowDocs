@@ -178,15 +178,15 @@ When merging duplicate CIs into the main CI:-   Prevents updates to main CI attr
 
 10. **Merge related items**: Select the method to use for merging related items associated with the duplicate CIs into the main CI, and then select **Next**.
 
-<table id="choicetable_azk_5gj_yyb"><thead><tr><th align="left" id="d154179e542">
+<table id="choicetable_azk_5gj_yyb"><thead><tr><th align="left" id="d158431e542">
 
 Choice
 
-</th><th align="left" id="d154179e545">
+</th><th align="left" id="d158431e545">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d154179e551">
+</th></tr></thead><tbody><tr><td id="d158431e551">
 
 **Merge default related items**
 
@@ -194,7 +194,7 @@ Description
 
 Merge only related items in the default related items list, from duplicate CIs into the main CI.
 
-</td></tr><tr><td id="d154179e560">
+</td></tr><tr><td id="d158431e560">
 
 **Do not merge any related items**
 
@@ -202,7 +202,7 @@ Merge only related items in the default related items list, from duplicate CIs i
 
 Don't merge related items from any duplicate CI into the main CI.
 
-</td></tr><tr><td id="d154179e569">
+</td></tr><tr><td id="d158431e569">
 
 **Merge all available related items**
 
@@ -210,7 +210,7 @@ Don't merge related items from any duplicate CI into the main CI.
 
 Merge all related items from all duplicate CIs into the main CI.
 
-</td></tr><tr><td id="d154179e578">
+</td></tr><tr><td id="d158431e578">
 
 **Merge related items based on condition**
 

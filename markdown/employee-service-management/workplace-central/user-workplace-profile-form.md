@@ -110,3 +110,7 @@ Location privacy setting for the workplace profile. This field is automatically 
 
 [Neighborhood User Assignment Rule form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+

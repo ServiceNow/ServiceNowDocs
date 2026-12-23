@@ -35,15 +35,15 @@ Role required: sn\_cm\_gen\_ai.ai\_contract\_fulfiller
 
 1.  Open the contract request from the workspace that you’re using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d534072e119">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d539834e119">
 
 Method
 
-</th><th align="left" id="d534072e122">
+</th><th align="left" id="d539834e122">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d534072e128">
+</th></tr></thead><tbody><tr><td id="d539834e128">
 
 **Contract Workspace listing**
 
@@ -55,7 +55,7 @@ Steps
 4.  Select a contract request.
 
 
-</td></tr><tr><td id="d534072e175">
+</td></tr><tr><td id="d539834e175">
 
 **Workspace used by your application**
 
@@ -75,15 +75,15 @@ Steps
 
     The latest versions of the documents are automatically selected for analysis.
 
-<table id="choicetable_p3s_2gn_zcc"><thead><tr><th align="left" id="d534072e235">
+<table id="choicetable_p3s_2gn_zcc"><thead><tr><th align="left" id="d539834e235">
 
 Method
 
-</th><th align="left" id="d534072e238">
+</th><th align="left" id="d539834e238">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d534072e244">
+</th></tr></thead><tbody><tr><td id="d539834e244">
 
 **Run Now Assist analysis on a single contract document**
 
@@ -93,7 +93,7 @@ Steps
 2.  From the contextual side panel, select **Analyze with Now Assist**.
 
 
-</td></tr><tr><td id="d534072e271">
+</td></tr><tr><td id="d539834e271">
 
 **Run Now Assist analysis on multiple contract documents**
 

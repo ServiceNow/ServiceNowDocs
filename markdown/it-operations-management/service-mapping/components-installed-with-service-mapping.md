@@ -422,7 +422,7 @@ Error EP AS Manual EP \[sa\_errors\_as\_manual\_ep\]
 
 </td><td>
 
-Contains data on errors that customers skip during the following procedure: [Skip errors to continue discovering an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/skip-errors-continue-discovery-individual-services.md).
+Contains data on errors that customers skip during the following procedure: [Skip errors to continue discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/skip-errors-continue-discovery-individual-services.md).
 
 </td></tr><tr><td>
 

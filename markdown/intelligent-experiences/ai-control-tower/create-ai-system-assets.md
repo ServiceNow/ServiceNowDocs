@@ -1,6 +1,6 @@
 ---
 title: Create AI system assets
-description: Create AI assets to track and manage the life cycles of your AI systems.
+description: Create AI assets in Super Intelligence Control Tower to track and manage the life cycles of your AI systems.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/create-ai-system-assets.html
 release: zurich
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 7
 keywords: [Now Assist, generative AI]
-breadcrumb: [Creating AI assets, Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Creating AI assets, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create AI system assets
 
-Create AI assets to track and manage the life cycles of your AI systems.
+Create AI assets in Super Intelligence Control Tower to track and manage the life cycles of your AI systems.
 
 ## Before you begin
 
@@ -27,7 +27,7 @@ An AI system is a software artifact that provides AI and machine learning \(ML\)
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From Control Tower, open the AI assets view.
 

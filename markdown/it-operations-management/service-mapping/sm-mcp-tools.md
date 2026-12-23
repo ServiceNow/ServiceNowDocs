@@ -8,7 +8,7 @@ product: Service Mapping
 classification: service-mapping
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 8
 keywords: [MCP tools, Service Mapping, get\_all\_application\_service\_names, get\_all\_application\_service\_for\_server, get\_application\_service\_topology, get\_server\_impact\_graph, get\_unmapped\_topology, create\_top\_down\_service, reference, Now Assist, CMDB]
 breadcrumb: [Service Mapping MCP tools, AI in Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
@@ -19,7 +19,9 @@ Details on the six Service Mapping MCP tools, including their inputs, outputs, a
 
 The CMDB MCP Server exposes six tools that an MCP-compatible AI client can invoke to retrieve application service data from a ServiceNow instance and create application services. Five tools are read-only and do not create, update, or delete records. One tool, create\_top\_down\_service, creates application service records and initiates Service Mapping discovery.
 
-All six tools require the sm\_mcp\_user role.
+In ITOM AI Agents for Service Mapping \[sn\_sm\_gen\_ai\] version 1.4.2 or later, the create\_top\_down\_application\_service tool requires the sn\_sm\_gen\_ai.sm\_mcp\_admin role. The five read-only tools require the sn\_sm\_gen\_ai.sm\_mcp\_user role.
+
+The tools don't update or delete application services, including services that create\_top\_down\_application\_service creates.
 
 The following five tools retrieve application service data without modifying records:
 
@@ -29,7 +31,7 @@ Returns a list of all application service names in the instance.
 
 -   **Input**
 
-    An optional filter parameter to limit results by mapping type: pattern-based, tag-based, or calculated. If no filter is provided, all service types are returned. Optional **limit** and **offset** parameters control pagination. **limit** is capped at 800 entries per page.
+    **include\_inactive**: Optional. Set to true to include retired services. Defaults to false, which excludes retired services. Optional **limit** and **offset** parameters control pagination. **limit** is capped at 800 entries per page.
 
 -   **Output**
 
@@ -98,7 +100,7 @@ Given a server CI, returns all CIs related to it via CMDB relationships and all 
 
 -   **Input**
 
-    **server\_names**: Required. One or more server CI names or system IDs, comma-separated. **max\_depth**: Optional. Maximum relationship depth to traverse, from 1 to 4. Defaults to 2. **servers\_limit\_per\_start**: Optional. Maximum number of servers to traverse per starting point, from 1 to 25. **sources**: Optional. A comma-separated subset of traffic, cmdb\_rel to limit which connection types are returned. Defaults to both.
+    **server\_names**: Required. One or more server CI names or system IDs, comma-separated. **max\_depth**: Optional. Maximum relationship depth to traverse, from 1 to 4. Defaults to 2. **servers\_limit\_per\_start**: Optional. Maximum number of servers to traverse per starting point, from 1 to 25.Defaults to 25. **sources**: Optional. A comma-separated subset of traffic, cmdb\_rel to limit which connection types are returned. Defaults to both.
 
 -   **Output**
 
@@ -118,7 +120,7 @@ Starting from a single server or application CI, returns the CIs reachable from 
 
 -   **Input**
 
-    **ci**: Required. The name or system ID of the starting server or application CI. **max\_depth**: Optional. Maximum traversal depth, from 1 to 4. Defaults to 2. **servers\_limit\_per\_start**: Optional. Maximum number of servers to traverse per starting point, from 1 to 25.
+    **ci**: Required. The name or system ID of the starting server or application CI. **max\_depth**: Optional. Maximum traversal depth, from 1 to 4. Defaults to 2. **servers\_limit\_per\_start**: Optional. Maximum number of servers to traverse per starting point, from 1 to 25.Defaults to 25.
 
 -   **Output**
 
@@ -142,14 +144,14 @@ Creates an application service record from one or more entry points \(HTTP URLs 
 
 -   **Role requirement**
 
-    Requires the sm\_mcp\_user role, the same endpoint-level ACL that applies to all six tools.
+    In ITOM AI Agents for Service Mapping \[sn\_sm\_gen\_ai\] version 1.4.2 or later, requires the sn\_sm\_gen\_ai.sm\_mcp\_admin role.
 
 -   **Input**
 
     Required:
 
     -   name \(string\) — A unique name for the application service.
-    -   entry\_points \(array\) — One or more entry points. Each entry point is either a URL string \(e.g., "https://payments.acme.com"\) or an object with host and port for a TCP endpoint \(e.g., \{host: "10.10.5.20", port: 6379\}\). At least one entry point is required.
+    -   entry\_points \(array or JSON-encoded string\): One or more entry points. Each entry point is an object. For an HTTP endpoint, use a url property, for example \{"url": "https://payments.acme.com"\}. For a TCP endpoint, use host and port properties, for example \{"host": "10.10.5.20", "port": 6379\}. A plain URL string is rejected with the invalid\_entry\_points error. At least one entry point is required.
     Optional:
 
     -   short\_description \(string\) — A brief description of the service purpose.

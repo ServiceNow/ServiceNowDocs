@@ -18,6 +18,8 @@ Enable or disable the Business hours feature and set a non-business-hour spend t
 
 ## Before you begin
 
+**Important:** Starting with Cloud Cost Management v11.0.0, the `sn_change_write` role is no longer inherited by the insights\_admin and insights\_owner roles. Both roles now inherit the `sn_change_read` role instead. As a result, users with these roles can view change requests that are created when a recommendation is scheduled, but they can't create change requests directly. To schedule recommendations, configure a change creator user before using the Recommendations module. For more information, see [Create or migrate a change creator role for Cloud Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/cloud-cost-management/configure-change-creator-ccm.md).
+
 A cloud account \(parent account\) that has at least one service account and associated datacenters is required.
 
 Role required: insights\_admin \[sn\_clin\_core.insights\_admin\] or insights\_owner \[sn\_clin\_core.insights\_owner\] for owned service accounts.
@@ -46,9 +48,9 @@ Enable business hours
 
 Option for enabling the Business hours feature. All active policies are applied when data becomes available.
 
- Deselect the check box to disable the Business hours feature. No policies are applied regardless of the **Active** setting for a policy.
+ Clear the check box to disable the Business hours feature. No policies are applied regardless of the **Active** setting for a policy.
 
-**Note:** When you disable the Business hours feature, all schedules that were applied by policies are deactivated and resources return to their original schedules.
+**Note:** When you turn off the Business hours feature, all schedules that were applied by policies are deactivated and resources return to their original schedules.
 
 </td></tr><tr><td>
 
@@ -151,6 +153,14 @@ Notify users / Notify groups
 </td><td>
 
 The users or groups to notify by email when the non-business hour spend exceeds the specified percentage of overall cloud spend. If you don't specify users or groups, then no notification is sent.
+
+</td></tr><tr><td>
+
+Notify when unassigned resources exceed \(%\) of total CIs
+
+</td><td>
+
+The percentage of overall cloud spend for non-business hour usage that triggers email notification of the users or groups that you specify.The default value of **15** means that notifications are sent only when the cost of operation during non-business hours is greater than 15% of total costs.
 
 </td></tr><tr><td>
 

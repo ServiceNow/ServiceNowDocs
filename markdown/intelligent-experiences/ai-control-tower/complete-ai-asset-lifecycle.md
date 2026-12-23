@@ -1,6 +1,6 @@
 ---
 title: Complete AI asset lifecycle
-description: Complete the AI asset lifecycle process starting from assessment through deployment.
+description: Complete the AI asset lifecycle process in Super Intelligence Control Tower, from assessment through deployment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/ai-control-tower/complete-ai-asset-lifecycle.html
 release: zurich
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Complete AI asset lifecycle
 
-Complete the AI asset lifecycle process starting from assessment through deployment.
+Complete the AI asset lifecycle process in Super Intelligence Control Tower, from assessment through deployment.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: AI steward \[sn\_ai\_governance.ai\_steward\] or Asset owner \[sn
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From the Control Tower, open the AI assets view.
 
@@ -53,5 +53,5 @@ The lifecycle status of an AI asset is deployed and completed.
 
 \[Omitted image "aict-lifecycle-deploy.png"\] Alt text: Screenshot showing the completion of the deploy stage and its tasks.
 
-**Parent Topic:**[Using Control Tower \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/using-ai-control-tower.md)
+**Parent Topic:**[Using Super Intelligence Control Tower \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/intelligent-experiences/ai-control-tower/using-ai-control-tower.md)
 

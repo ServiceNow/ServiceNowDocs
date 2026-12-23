@@ -27,25 +27,25 @@ The **Get started with Super Intelligence Control Tower** widget on the **Home**
 
 1.  Launch the guided setup experience from the **Home** page in Control Tower or the **Admin Home** page.
 
-<table><thead><tr><th align="left" id="d135113e89">
+<table><thead><tr><th align="left" id="d137511e89">
 
 Option
 
-</th><th align="left" id="d135113e92">
+</th><th align="left" id="d137511e92">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d135113e98">
+</th></tr></thead><tbody><tr><td id="d137511e98">
 
 **Home page in Control Tower**
 
 </td><td>
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 2.  In the **Get started with Super Intelligence Control Tower** widget, select **Set up now** to open guided setup, or select **Continue** to pick up where you left off.
 
 
-</td></tr><tr><td id="d135113e139">
+</td></tr><tr><td id="d137511e139">
 
 **Admin Home**
 

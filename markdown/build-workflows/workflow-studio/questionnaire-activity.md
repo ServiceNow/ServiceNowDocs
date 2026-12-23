@@ -7,7 +7,7 @@ release: zurich
 product: Workflow Studio
 classification: workflow-studio
 topic_type: reference
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Stages and activities, Building playbooks, Use, Workflow Studio, Build workflows]
 ---
@@ -122,6 +122,18 @@ In the **Questionnaire** tab, you can:
 
 To learn more about adding or configuring questions, see [Create a new questionnaire](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/create-questionnaire.md).
 
+## Required questions and skipping
+
+Runtime users can skip a questionnaire activity. Skip is an activity-level operation, while required is a question-level setting, so marking a question as required doesn't hide or disable Skip.
+
+Required questions are validated when a user submits the questionnaire, not when they skip it. If a user skips the activity, nothing is submitted and no validation runs. A questionnaire displays as read-only if it has no submit action. An action counts as a submit action when **Form fields required** is selected on it.
+
+To require that users complete a questionnaire, override the activity's buttons and delete the Skip action:
+
+1.  Open the activity in the Playbooks and select the **UI Layout** tab.
+2.  In the **Buttons** section, select **Override buttons from the activity definition**.
+3.  Read the confirmation dialog and select **Override buttons**.
+
 ## Inputs
 
 Many of these inputs are common to activities in Playbooks.
@@ -204,6 +216,4 @@ Create and insert a new questionnaire for agents to respond to.
 [Parallel branches]()
 
 [Add dynamic inputs to an activity]()
-
-[Playbook activity state mapping]()
 

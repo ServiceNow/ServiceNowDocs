@@ -7,7 +7,7 @@ release: zurich
 product: Change Management
 classification: change-management
 topic_type: concept
-last_updated: "2025-01-30"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Explore, Change Management, IT Service Management]
 ---
@@ -16,11 +16,13 @@ breadcrumb: [Explore, Change Management, IT Service Management]
 
 Each change request model progresses through a number of state values in a specific order.
 
+To configure the states that your change moves through, see, .
+
 To enable state transitions, you can attach a process with defined conditions to the change model states. For more information, see [Attach a process for Change model states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/change-management/attach-process-change-model.md).'
 
-## Change type progression
+## Change model state progression
 
-Each change type progresses through the same states in a different sequence:
+Each change model progresses through the same states in a different sequence:
 
 -   Normal changes progress through all states: **New**, **Assess**, **Authorize**,**Scheduled**, **Implement**, **Review**, and **Closed**.
 -   Standard changes are pre-authorized, so they bypass the **Assess** and **Authorize** states and move from New to Scheduled.

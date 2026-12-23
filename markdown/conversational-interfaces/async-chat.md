@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 7
 keywords: [Asynchronous Chat, messaging, channels, agents, Twilio, SMS]
 breadcrumb: [Channels in Conversational Interfaces, Exploring Conversational Interfaces Console, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Using Asynchronous Chat in messaging channels
@@ -197,7 +198,7 @@ For more information on agent-intiated messages, see [Install agent-initiated me
 When a user starts the chat widget after having received offline messages from a specific agent, for example Agent A, the conversation is in Live Agent mode:
 
 -   If Agent A is available, the user can resume the conversation with Agent A.
--   If Agent A is not available, but Agent B is, depending on the agent reassignment settings, the chat window displays Agent B's name and avatar and the conversation resumes.
+-   If Agent A isn't available but Agent B is, the conversation may be reassigned based on the agent reassignment settings. The chat window then displays Agent B's name and avatar, and the conversation resumes.
 -   If no agents are available, the conversation is routed to an agent based on the Queue Max Wait Time. If there isn't a wait time, the conversation waits until an agent becomes available.
 
 -   **[Configure asynchronous chat for the web channel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/conversational-interfaces/configure-async-web.md)**  

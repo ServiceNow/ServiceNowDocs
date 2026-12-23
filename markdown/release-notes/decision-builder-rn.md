@@ -1,13 +1,13 @@
 ---
 title: Decision tables release notes
-description: The ServiceNow decision tables application enable you to separate decision logic from your code by creating and managing decision rules in a structured, readable format in Workflow Studio. See the following sections for release notes by version.Decision tables in Workflow Studio were updated in Zurich patch X to address issues and defects.
+description: The ServiceNow decision tables application enable you to separate decision logic from your code by creating and managing decision rules in a structured, readable format in Workflow Studio. See the following sections for release notes by version.Decision tables in Workflow Studio were updated in November 2026 to address issues and defects.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/release-notes/decision-builder-rn.html
 release: zurich
 topic_type: topic
 last_updated: "2026-10-21"
 reading_time_minutes: 1
-breadcrumb: [Workflow Studio release notes, App development and low-code release notes, Features and changes by product, Release notes for upgrading from Yokohama, Learn about the Zurich release, Zurich release notes]
+breadcrumb: [Workflow Studio release notes, App development and low-code release notes, Product release notes]
 ---
 
 # Decision tables release notes
@@ -38,17 +38,17 @@ See [Exploring Decision Tables](https://raw.githubusercontent.com/ServiceNow/Ser
 
 **Parent Topic:**[Workflow Studio release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/release-notes/workflow-studio-rn-landing.md)
 
-## Zurich patch X
+## November 2026
 
-Decision tables in Workflow Studio were updated in Zurich patch X to address issues and defects.
+Decision tables in Workflow Studio were updated in November 2026 to address issues and defects.
 
 ### What's changed
 
--   **[Manage decision tables in Excel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/manage-decision-tables-ms-excel.md)**
+-   ****
 
     Decision table exports now apply the access control lists \(ACLs\) to the data that's exported. Access is determined by the ACLs on the referenced table. This issue is related to PRB2067404.
 
--   **[Decision tables roles and permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/build-workflows/configuring-decision-builder.md)**
+-   ****
 
     Delegated developers can now create, read, edit, and delete decision tables that belong to an application they have delegated developer access to. This issue is related to PRB2065210.
 

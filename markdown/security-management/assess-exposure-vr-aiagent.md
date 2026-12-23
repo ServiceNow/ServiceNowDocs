@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/security-management/assess-exposure-vr-aiagent.html
 release: zurich
 topic_type: task
-last_updated: "2026-07-24"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
 ---
@@ -15,6 +15,8 @@ breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
 Chat with an AI agent to help you assess the potential exposure of your configuration items and your business services to vulnerabilities.
 
 ## Before you begin
+
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 Roles required: sn\_vul.vulnerability\_admin or sn\_vul.vulnerability\_analyst
 

@@ -27,7 +27,7 @@ An Explicit Block policy stops a user, a department, or everyone in your organiz
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies**.
 
 2.  Select **Create policy**.
 
@@ -41,15 +41,15 @@ An Explicit Block policy stops a user, a department, or everyone in your organiz
 
 6.  In the Block section, define what they're blocked from using.
 
-<table><thead><tr><th align="left" id="d271765e169">
+<table><thead><tr><th align="left" id="d281325e169">
 
 Option
 
-</th><th align="left" id="d271765e172">
+</th><th align="left" id="d281325e172">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d271765e178">
+</th></tr></thead><tbody><tr><td id="d281325e178">
 
 **AI agent**
 
@@ -60,7 +60,7 @@ Description
 3.  Combine multiple conditions with **and** or **or**, or select **Add group** for another set of conditions.
 
 
-</td></tr><tr><td id="d271765e220">
+</td></tr><tr><td id="d281325e220">
 
 **Model**
 
@@ -70,7 +70,7 @@ Description
 2.  Enter one or more models in a comma-separated list.
 
 
-</td></tr><tr><td id="d271765e241">
+</td></tr><tr><td id="d281325e241">
 
 **Domain**
 

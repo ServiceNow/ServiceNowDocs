@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-SuccessFactors spoke v4.12.0 is the latest version.
+SuccessFactors spoke v4.13.1 is the latest version.
 
 ## Supported versions
 

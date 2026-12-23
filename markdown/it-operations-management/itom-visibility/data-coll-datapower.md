@@ -8,7 +8,7 @@ product: ITOM Visibility
 classification: itom-visibility
 topic_type: reference
 last_updated: "2025-07-31"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Network device discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
 ---
 
@@ -66,12 +66,19 @@ By default, Discovery uses the DataPower Server pattern to perform the discovery
 |MAC address \[mac\_address\]|The MAC address of the network adapter.|
 |Name \[name\]|The name of the network adapter.|
 
-## CI Relationships
+## CI relationships and references
 
-|CI|Relationship/Reference|CI|
-|---|----------------------|---|
+The pattern creates the following relationships and references to support IBM WebSphere DataPower discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
+
+|CI|Relationship|CI|
+|---|------------|---|
 |Data Power Hosting Server \[cmdb\_ci\_datapower\_server\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
 |Network Adapters \[cmdb\_ci\_network\_adapter\]|Owns::Owned by|Data Power Hosting Server \[cmdb\_ci\_datapower\_server\]|
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Network Adapters \[cmdb\_ci\_network\_adapter\]|Configuration Item \[cmdb\_ci\]|Data Power Hosting Server \[cmdb\_ci\_datapower\_server\]|
+|IP Address \[cmdb\_ci\_ip\_address\]|Nic \[nic\]|Network Adapters \[cmdb\_ci\_network\_adapter\]|
 
 ## Data collected by Service Mapping during top-down discovery
 

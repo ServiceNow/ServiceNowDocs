@@ -9,7 +9,7 @@ classification: delegated-development-and-deployment
 topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
-breadcrumb: [Delegated Development reference, Delegated Development, Planning your application, Building applications]
+breadcrumb: [Delegated Development reference, Delegated Development, Application planning, Building applications]
 ---
 
 # Domain separation and Delegated Development

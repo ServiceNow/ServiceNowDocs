@@ -66,11 +66,11 @@ Ensure that you have installed the Workplace Connectors application. For more in
 **Related topics**  
 
 
+[Workplace Space Management]()
+
 [Scenario Planning]()
 
 [Schedule Planning]()
-
-[Allocation - types, setting, and impact]()
 
 [Lists module]()
 
@@ -87,4 +87,6 @@ Ensure that you have installed the Workplace Connectors application. For more in
 [Case management]()
 
 [Kiosk Indoor Mapping]()
+
+[Workplace entities in Workplace Central]()
 

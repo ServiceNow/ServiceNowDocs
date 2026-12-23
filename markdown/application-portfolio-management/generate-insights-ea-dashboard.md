@@ -76,15 +76,15 @@ You can use the AI Data Explorer on widgets that are based on the following tabl
 
 3.  On the pop-up window, perform any of the following options.
 
-<table id="choicetable_nn3_qpl_f3c"><thead><tr><th align="left" id="d66268e273">
+<table id="choicetable_nn3_qpl_f3c"><thead><tr><th align="left" id="d64589e273">
 
 UI element
 
-</th><th align="left" id="d66268e276">
+</th><th align="left" id="d64589e276">
 
 Function
 
-</th></tr></thead><tbody><tr><td id="d66268e282">
+</th></tr></thead><tbody><tr><td id="d64589e282">
 
 **Text box**
 
@@ -92,7 +92,7 @@ Function
 
 Use this option to ask any question related to the data associated with the selected widget. This option helps you get specific information on the widget data.
 
-</td></tr><tr><td id="d66268e294">
+</td></tr><tr><td id="d64589e294">
 
 **Analyze trend**
 
@@ -100,7 +100,7 @@ Use this option to ask any question related to the data associated with the sele
 
 Use this option to analyze overall trends in the data. This option helps you to understand how the metrics have changed over time or identify growth or decline patterns.
 
-</td></tr><tr><td id="d66268e306">
+</td></tr><tr><td id="d64589e306">
 
 **Show different distribution**
 
@@ -108,7 +108,7 @@ Use this option to analyze overall trends in the data. This option helps you to 
 
 Use this option to view the same data broken down by different dimensions. This option helps you to compare data distributions across alternative categorizations and view the data from different analytical perspectives.
 
-</td></tr><tr><td id="d66268e318">
+</td></tr><tr><td id="d64589e318">
 
 **+ Add to exploration**
 

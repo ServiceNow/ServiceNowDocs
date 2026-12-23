@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-01-22"
 reading_time_minutes: 1
 breadcrumb: [Use, Virtual Agent API, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Enable synchronous support in Virtual Agent API

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/
 release: zurich
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 8
+reading_time_minutes: 9
 keywords: [installing Now Assist, AI features, AI products, updating Now Assist, solutions, Now Assist, GenAI, generative AI, configure Now Assist]
 breadcrumb: [ServiceNow AI implementation, Enable AI experiences]
 ---
@@ -270,6 +270,22 @@ ServiceNow Otto panel
 
 </td><td>
 
+The panel icon appears but the panel is blank or displays "Unable to load."
+
+</td><td>
+
+1.  Navigate to **All** &gt; **Conversational Interfaces** &gt; **Assistants**.
+2.  Verify that the ServiceNow Otto panel - Platform \(default\) assistant exists and is active.
+3.  If the assistant does not exist, repair the Now Assist Core plugin.
+4.  Verify that all AI and ServiceNow Otto plugins are up to date.
+5.  Clear the browser cache.
+
+</td></tr><tr><td>
+
+ServiceNow Otto panel
+
+</td><td>
+
 Panel is activated but stays in a loading or frozen state
 
 </td><td>
@@ -330,6 +346,36 @@ Options for ServiceNow Otto panel are grayed out in AI Admin Hub
 </td><td>
 
 The sn\_nowassist\_admin.user role provides read-only access only. To make configuration changes, the user must have the sn\_nowassist\_admin.nsa\_admin role.
+
+</td></tr><tr><td>
+
+ServiceNow Otto panel
+
+</td><td>
+
+ServiceNow Otto panel does not load after the instance is cloned.
+
+</td><td>
+
+Repair the now-chat-window plugin by following these steps:1.  Navigate to **System Definition** &gt; **Plugins**.
+2.  In the Search window, enter `now-chat-window`.
+3.  Select the Installed tab.
+4.  Select the now-chat-window tile.
+5.  Under Quick Actions, select **Repair**.
+6.  Select **CTRL** + **SHIFT** + **R** to perform a hard refresh.
+7.  Reopen the ServiceNow Otto panel.
+
+</td></tr><tr><td>
+
+ServiceNow Otto panel
+
+</td><td>
+
+ServiceNow Otto panel standard chat displays even though the system is configured to display enhanced chat.
+
+</td><td>
+
+In the sys\_now\_assist\_deployment\_channel record, set the Experience field to `Self Service Dialogue`.
 
 </td></tr><tr><td>
 

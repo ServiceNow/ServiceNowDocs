@@ -53,15 +53,15 @@ Activate the Continual Improvement Management plugin \(com.sn\_cim\) and the Pro
 
 1.  Navigate to the **Process Mining** workbench in any one of the following ways.
 
-<table id="choicetable_ywf_lnh_nlb"><thead><tr><th align="left" id="d104525e216">
+<table id="choicetable_ywf_lnh_nlb"><thead><tr><th align="left" id="d105824e216">
 
 From where
 
-</th><th align="left" id="d104525e219">
+</th><th align="left" id="d105824e219">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d104525e225">
+</th></tr></thead><tbody><tr><td id="d105824e225">
 
 **Continual Improvement Workbench**
 
@@ -73,7 +73,7 @@ Steps
 
 **Note:** For more information, refer to [Create a project or template using Project Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/now-intelligence/process-mining/define-workflow-model.md).
 
-</td></tr><tr><td id="d104525e276">
+</td></tr><tr><td id="d105824e276">
 
 **Improvement Initiative**
 

@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Oracle HCM Cloud spoke v4.5.0 is the latest version.
+Oracle HCM Cloud spoke v4.5.3 is the latest version.
 
 ## Supported versions
 

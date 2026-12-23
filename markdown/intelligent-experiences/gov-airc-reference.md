@@ -1,6 +1,6 @@
 ---
 title: Risk and Compliance reference
-description: Reference information about the scope of Risk and Compliance visibility in Control Tower, including key terminology used across these views.
+description: Reference information about the scope of Risk and Compliance visibility in Super Intelligence Control Tower, including key terminology used across these views.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/gov-airc-reference.html
 release: zurich
@@ -13,7 +13,7 @@ breadcrumb: [Managing risk and compliance, Govern AI assets, Super Intelligence 
 
 # Risk and Compliance reference
 
-Reference information about the scope of Risk and Compliance visibility in Control Tower, including key terminology used across these views.
+Reference information about the scope of Risk and Compliance visibility in Super Intelligence Control Tower, including key terminology used across these views.
 
 Risk and Compliance in Control Tower provides governance visibility for AI assets. It summarizes and presents governance outcomes at both the portfolio level and the individual AI system level.
 

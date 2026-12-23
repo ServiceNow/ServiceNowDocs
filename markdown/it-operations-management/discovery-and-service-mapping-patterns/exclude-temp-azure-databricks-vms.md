@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Azure virtual machine, Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -28,15 +28,17 @@ By default, Discovery includes temporary Azure Databricks VMs in discovery resul
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** column, search for `glide.discovery.cloud.filterout_databrick_vms`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **glide.discovery.cloud.filterout\_databrick\_vms** system property.
+3.  In the **Name** column, search for `glide.discovery.cloud.filterout_databrick_vms`.
 
-4.  In the **Value** field, enter **true**.
+4.  Select the **glide.discovery.cloud.filterout\_databrick\_vms** system property.
 
-5.  Select **Update**.
+5.  In the **Value** field, enter **true**.
+
+6.  Select **Update**.
 
 
 **Parent Topic:**[Azure virtual machine pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/discovery-and-service-mapping-patterns/azure-vm-pattern.md)

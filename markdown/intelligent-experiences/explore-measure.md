@@ -1,18 +1,18 @@
 ---
 title: Exploring measure
-description: Measure helps you determine whether your AI systems deliver more value than they cost. It brings value and cost data together in dashboards so that you can compare productivity gains with AI spend.
+description: Measure helps you determine whether your AI systems deliver more value than they cost in Super Intelligence Control Tower. It brings value and cost data together in dashboards so that you can compare productivity gains with AI spend.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/intelligent-experiences/explore-measure.html
 release: zurich
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
 ---
 
 # Exploring measure
 
-Measure helps you determine whether your AI systems deliver more value than they cost. It brings value and cost data together in dashboards so that you can compare productivity gains with AI spend.
+Measure helps you determine whether your AI systems deliver more value than they cost in Super Intelligence Control Tower. It brings value and cost data together in dashboards so that you can compare productivity gains with AI spend.
 
 Measure is one of the Control Tower pillars. It helps you quantify the value your AI systems deliver, track what they cost, and monitor the results over time. Measure includes the following components.
 

@@ -7,7 +7,7 @@ release: zurich
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2025-01-11"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Google Cloud Platform \(GCP\) - Spanner DB, Spanner, Cloud Spanner, GCP discovery, GCP patterns]
 breadcrumb: [GCP discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -62,9 +62,9 @@ Discovery populates the data in the CMDB when running the Google Cloud Platform 
 |Type \[type\]|The type of database.|
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 
-## CI relationships
+## CI relationships and references
 
-The Google Cloud Platform \(GCP\) - Spanner DB pattern creates these relationships to support GCP Spanner discovery.
+The Google Cloud Platform \(GCP\) - Spanner DB pattern creates these relationships and references to support GCP Spanner discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -73,7 +73,10 @@ The Google Cloud Platform \(GCP\) - Spanner DB pattern creates these relationshi
 |Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Contains::Contained by|Database \[cmdb\_ci\_database\]|
 |Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Hosted on::Hosts|Google Datacenter \[cmdb\_ci\_google\_datacenter\]|
 |Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Replicates to::Replicated by|Google Datacenter \[cmdb\_ci\_google\_datacenter\]|
-|Key Value \[cmdb\_key\_value\]|References|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
 
 ## GCP Tag discovery
 

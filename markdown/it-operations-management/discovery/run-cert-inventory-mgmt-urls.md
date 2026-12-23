@@ -1,5 +1,5 @@
 ---
-title: Run certificate discovery via individual URL scans
+title: Run Certificate Discovery via individual URL scans
 description: To initiate certificate discovery through URL scans, you must manually include individual URLs and configure a new certificate Discovery schedule.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/discovery/run-cert-inventory-mgmt-urls.html
@@ -7,12 +7,12 @@ release: zurich
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2025-07-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Visibility to TLS certificates, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
 ---
 
-# Run certificate discovery via individual URL scans
+# Run Certificate Discovery via individual URL scans
 
 To initiate certificate discovery through URL scans, you must manually include individual URLs and configure a new certificate Discovery schedule.
 
@@ -42,7 +42,7 @@ Only the certificates that are available on the server during URL scans can be d
 
     2.  Select **Certificate Discovery Type**: **URL Certificate Discovery**.
 
-        Keep the batch size as is, unless there is a specific recommendation to change it.
+        The **cert\_discovery\_url\_batch\_size** property controls the number of URLs processed per batch. The default value is `1000`. Change this value only if specifically recommended.
 
 4.  To add or delete other URLs, from the **Certificate URLs** tab, select **Edit**.
 

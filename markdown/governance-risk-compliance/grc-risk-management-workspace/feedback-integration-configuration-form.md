@@ -56,7 +56,7 @@ Workspace URL path
 
 </td><td>
 
-Workspace URL path to send feedback-related notifications to a particular workspace. For example, to use it on the Risk Workspace, select `risk/risk`.
+Workspace URL path to send feedback-related notifications to a particular workspace. For example, to use it on the Risk Workspace, select `risk/risk`. It doesn't control where the Feedback option appears. An active configuration makes the option appear on every workspace that can open the record. To find the path for another workspace, use the part of its URL after the instance name. For example, the Risk Workspace URL is /now/risk/risk/risk-home, which gives risk/risk.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 

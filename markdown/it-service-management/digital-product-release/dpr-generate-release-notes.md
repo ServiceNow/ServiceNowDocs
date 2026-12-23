@@ -8,7 +8,7 @@ product: Digital Product Release
 classification: digital-product-release
 topic_type: task
 last_updated: "2026-04-06"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [Generate AI-powered release notes, Digital Product Release AI release notes generator, AI-driven release notes generator, Now Assist skill, Now Assist for ITSM, Now Assist]
 breadcrumb: [Manage releases for digital products and services, Use, Digital Product Release, IT Service Management]
 ---
@@ -27,6 +27,10 @@ Generate structured release notes for a release using AI-driven summarization, r
     -   ServiceNow Otto for ITSM plugin \(sn\_itsm\_gen\_ai\) version 12.0.0 or later.
 
         For more information, see [ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-service-management/now-assist-for-it-service-management-itsm/now-assist-itsm.md).
+
+    -   ITSM - Prime plugin \(sn\_ai\_itsm\_prm\), if any ServiceNow Otto for Platform plugin \(sn\_ai\_plat\_fdn, sn\_ai\_plat\_adv, or sn\_ai\_plat\_prm\) is installed.
+
+        The ITSM - Prime plugin must be installed.
 
 -   **Configuration:**
     -   The Generate Release Notes skill must be active.

@@ -34,15 +34,15 @@ Role required:sn\_align\_core.apw\_user
 
 4.  Do any of the following actions.
 
-<table id="choicetable_qhd_5v3_ccc"><thead><tr><th align="left" id="d299008e111">
+<table id="choicetable_qhd_5v3_ccc"><thead><tr><th align="left" id="d302801e111">
 
 Action
 
-</th><th align="left" id="d299008e114">
+</th><th align="left" id="d302801e114">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d299008e120">
+</th></tr></thead><tbody><tr><td id="d302801e120">
 
 **Delete a scenario**
 
@@ -52,7 +52,7 @@ Description
 2.  Select **Delete**.
 
 
-</td></tr><tr><td id="d299008e141">
+</td></tr><tr><td id="d302801e141">
 
 **Rename a scenario**
 

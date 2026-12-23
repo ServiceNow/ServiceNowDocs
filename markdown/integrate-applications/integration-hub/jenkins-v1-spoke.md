@@ -30,7 +30,7 @@ All versions between 1.651.1 and 2.150.3.
 
 ## Spoke version
 
-Jenkins spoke v2.3.1 is the latest version.
+Jenkins spoke v2.3.2 is the latest version.
 
 ## Spoke actions
 

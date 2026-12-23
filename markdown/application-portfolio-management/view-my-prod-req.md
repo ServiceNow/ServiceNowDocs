@@ -32,7 +32,7 @@ Role required: sn\_apm.apm\_user
 
 3.  On the Request TRM Product form, fill in the details.
 
-    For field information, see [Request TRM product form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-request-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-request-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/trm-product-request-form.md).
 
 4.  In the Approvers section, add or edit approvers for your request.
 

@@ -26,15 +26,15 @@ Role required: sn\_eam\_provider.provider\_asset\_manager
 
 2.  Open the Asset tasks list.
 
-<table id="choicetable_wwt_xxs_1hc"><thead><tr><th align="left" id="d246028e78">
+<table id="choicetable_wwt_xxs_1hc"><thead><tr><th align="left" id="d250159e78">
 
 Navigation option
 
-</th><th align="left" id="d246028e81">
+</th><th align="left" id="d250159e81">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d246028e87">
+</th></tr></thead><tbody><tr><td id="d250159e87">
 
 **Provider inbound asset order**
 
@@ -47,7 +47,7 @@ Procedure
 5.  On the inbound asset order line record, select the **Asset tasks** tab.
 
 
-</td></tr><tr><td id="d246028e129">
+</td></tr><tr><td id="d250159e129">
 
 **Provider inbound asset order line**
 
@@ -58,7 +58,7 @@ Procedure
 3.  On the inbound asset order line record, select the **Asset tasks** tab.
 
 
-</td></tr><tr><td id="d246028e162">
+</td></tr><tr><td id="d250159e162">
 
 **Provider asset tasks**
 

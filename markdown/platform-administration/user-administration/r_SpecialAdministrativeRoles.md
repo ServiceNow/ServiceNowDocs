@@ -1,6 +1,6 @@
 ---
 title: Special administrative roles
-description: Certain roles grant specific administrative rights without the full privileges of the admin role. For example, an administrator can grant a user the right to change UI policy but not client scripts.Create, modify, and delete assignment rules.Create, modify, and delete Business rules./&gt;.Create, modify, and delete client scripts.Create, modify, and delete forms, and form sections and section elements.Manage, share, publish, and schedule all reports. Users assigned this role can access the Reports Administration module and manage all report-related objects. The report\_admin role inherits all other report roles.Create, modify, and delete Script Includes.Create, modify, and delete UI actions.Create, modify, and delete UI macros.Create, modify, and delete UI pages.Create, modify, and delete using UI policies.Create, modify, and delete UI scripts.
+description: Certain roles grant specific administrative rights without the full privileges of the admin role. For example, an administrator can grant a user the right to change UI policy but not client scripts.Create, modify, and delete assignment rules.Create, modify, and delete Business rules.Create, modify, and delete client scripts.Create, modify, and delete forms, and form sections and section elements.Manage, share, publish, and schedule all reports. Users assigned this role can access the Reports Administration module and manage all report-related objects. The report\_admin role inherits all other report roles.Create, modify, and delete Script Includes.Create, modify, and delete UI actions.Create, modify, and delete UI macros.Create, modify, and delete UI pages.Create, modify, and delete using UI policies.Create, modify, and delete UI scripts.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/platform-administration/user-administration/r\_SpecialAdministrativeRoles.html
 release: zurich
@@ -46,7 +46,7 @@ None.
 
 ## Business rule administrator \[business\_rule\_admin\]
 
-Create, modify, and delete Business rules./&gt;.
+Create, modify, and delete Business rules.
 
 ### Contains Roles
 

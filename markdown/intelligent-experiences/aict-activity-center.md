@@ -29,7 +29,7 @@ The AI steward \[sn\_ai\_governance.ai\_steward\] or AI asset owner \[sn\_ai\_as
 
 ## Accessing Activity Center
 
-Access the **Activity Center** in Control Tower by navigating to **All** &gt; **Control Tower** &gt; **Home** &gt; **Activity Center**. Select **Work** to track governance work items or **Recommendations** to review AI-generated recommendations.
+Access the **Activity Center** in Control Tower by navigating to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Activity Center**. Select **Work** to track governance work items or **Recommendations** to review AI-generated recommendations.
 
 ## Use cases
 

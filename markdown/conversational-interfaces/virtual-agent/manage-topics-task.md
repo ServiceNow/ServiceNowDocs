@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-26"
 reading_time_minutes: 2
 breadcrumb: [Create a Virtual Agent asset, Getting started with Assistant Designer Asset library, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Control topic discovery and visibility
@@ -55,7 +56,7 @@ The options you select automatically update the corresponding property in the To
 
 1.  [Create a Virtual Agent asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/conversational-interfaces/virtual-agent/create-virtual-agent-topic.md).
 
-2.  Set the topic to **Active** either in the topic properties header bar, or in the Show actions for this row icon \(\[Omitted image "kebab-menu.png"\] Alt text:\) next to your topic in the Asset library.
+2.  Set the topic to **Active** either in the topic properties header bar, or in the Show actions for this row icon \[Omitted image "kebab-menu.png"\] Alt text: next to your topic in the Asset library.
 
     **Note:** Selecting this option also publishes the topic.
 

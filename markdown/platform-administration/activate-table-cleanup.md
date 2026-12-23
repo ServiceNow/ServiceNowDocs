@@ -22,15 +22,15 @@ Role required: admin
 
 1.  Access the new Auto Flush form in one of the following ways.
 
-<table id="choicetable_bxv_hjk_1bc"><thead><tr><th align="left" id="d70635e50">
+<table id="choicetable_bxv_hjk_1bc"><thead><tr><th align="left" id="d72867e50">
 
 Option
 
-</th><th align="left" id="d70635e53">
+</th><th align="left" id="d72867e53">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d70635e59">
+</th></tr></thead><tbody><tr><td id="d72867e59">
 
 **Using the Data Management Console**
 
@@ -40,7 +40,7 @@ Steps
 2.  On the Overview tab, select **New cleanup rule**.
 
 
-</td></tr><tr><td id="d70635e94">
+</td></tr><tr><td id="d72867e94">
 
 **Using a data management policy**
 

@@ -1,6 +1,6 @@
 ---
-title: Send application service maps for review
-description: After you map an application service, send it to the application service owner for review to make sure that the map is accurate.
+title: Send service maps for review
+description: After you map a service instance, send it to the service instance owner for review to make sure that the map is accurate.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/zurich/it-operations-management/service-mapping/send-business-service-for-review.html
 release: zurich
@@ -9,30 +9,30 @@ classification: service-mapping
 topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 3
-breadcrumb: [Review and approval of application service maps, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Review and approval of service maps, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# Send application service maps for review
+# Send service maps for review
 
-After you map an application service, send it to the application service owner for review to make sure that the map is accurate.
+After you map a service instance, send it to the service instance owner for review to make sure that the map is accurate.
 
 ## Before you begin
 
-Perform initial error fixing as described in [Fix application service errors in bulk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/fix-bus-serv-errors-by-category.md) and [Fix errors in individual application service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.md).
+Perform initial error fixing as described in [Fix service instance errors in bulk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/fix-bus-serv-errors-by-category.md) and [Fix errors in individual service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.md).
 
 Role required: service\_mapping\_admin
 
 ## About this task
 
-While you can fix errors in bulk, you send application services for review individually, one by one.
+While you can fix errors in bulk, you send service instances for review individually, one by one.
 
-Sending application service maps for review is part of the [review and approval process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/business-service-approval.md). Typically, you send each application service map for review twice: The first time for the initial owner review and the second time after you implemented owner feedback.
+Sending service maps for review is part of the [review and approval process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/business-service-approval.md). Typically, you send each service map for review twice: The first time for the initial owner review and the second time after you implemented owner feedback.
 
-After the initial mapping of application services, you fix errors and send individual application services for review. The system creates a service process task assigned to the service instance owner and sends an email notification about it.
+After the initial mapping of service instances, you fix errors and send individual service instances for review. The system creates a service process task assigned to the service instance owner and sends an email notification about it.If the owner has no email address, no notification is sent, but the owner can still open the task from the list of tasks assigned to them.
 
 To see documentation for another review phase, select the relevant box in the diagram.
 
-![Approval flow for individual application services.](../image/ApproveBSFlow.png)
+![Approval flow for individual service instances.](../image/ApproveBSFlow.png)
 
 ## Procedure
 
@@ -40,7 +40,7 @@ To see documentation for another review phase, select the relevant box in the di
 
     1.  Open the service instance map.
 
-    2.  Sort the list of planned application services by status and scroll to see services in **In progress** status, or use the filter to narrow the list.
+    2.  Sort the list of planned service instances by status and scroll to see services in **In progress** status, or use the filter to narrow the list.
 
     3.  Select the required service instance.
 
@@ -63,9 +63,13 @@ To see documentation for another review phase, select the relevant box in the di
     5.  Select **Send For Review** in the upper corner of the window.
 
 
+## Result
+
+The service instance is sent to its owner for review. If the owner has no email address, a message indicates that no notification was sent. You can contact the owner directly to share the review.
+
 ## What to do next
 
 When you receive an email notification that the owner sent comments for this service instance, [review and implement the owner's requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/review-implement-business-service-maps.md).
 
-**Parent Topic:**[Review and approval of application service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/business-service-approval.md)
+**Parent Topic:**[Review and approval of service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-operations-management/service-mapping/business-service-approval.md)
 

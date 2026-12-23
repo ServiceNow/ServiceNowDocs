@@ -75,7 +75,7 @@ Role required: sn\_aia.admin
 
     8.  Select the MCP server from the list.
 
-        **Note:** In AWH for AI Control Tower \(2.0.0\), unapproved MCP Servers appear in the list but tools can't be fetched until the server is approved in Control Tower.
+        **Note:** In AWH for Super Intelligence Control Tower \(2.0.0\), unapproved MCP Servers appear in the list but tools can't be fetched until the server is approved in Control Tower.
 
 10. Select the specific tools from the MCP server that the agent should use.
 

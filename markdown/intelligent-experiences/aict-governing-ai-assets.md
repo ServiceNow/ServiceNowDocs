@@ -19,7 +19,7 @@ Manage AI assets across the life cycle using AI Risk and Compliance, with integr
 
 Deploying AI at enterprise scale introduces regulatory, operational, and reputational risk. Regulations and frameworks in this space require organizations to demonstrate that AI systems are assessed, monitored, and controlled. Governance also addresses operational risks such as biased outputs, unauthorized data access, privileged agents operating without oversight, and inactive systems that retain active permissions.
 
-Control Tower provides two complementary governance areas, risk and compliance, and security and privacy, that work alongside lifecycle management and approval workflows to support end-to-end AI governance. Each governance area is owned and managed by different teams using different tools, while contributing to a unified governance view in the Control Tower workspace.
+Super Intelligence Control Tower provides two complementary governance areas, risk and compliance, and security and privacy, that work alongside lifecycle management and approval workflows to support end-to-end AI governance. Each governance area is owned and managed by different teams using different tools, while contributing to a unified governance view in the Control Tower workspace.
 
 For more information about how Control Tower and AI Risk and Compliance work together across the AI life cycle, see [AI governance life cycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/governance-risk-compliance/ai-gov-lifecycle.md).
 

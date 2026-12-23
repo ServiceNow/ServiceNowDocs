@@ -44,7 +44,7 @@ For more information on cost-based licensing optimizations, see [Cost-based lice
 
 3.  View your realized and potential cost-based licensing optimizations for Microsoft.
 
-    The Microsoft Core License Optimization Reports \[samp\_ms\_optimization\_report\] table provides detailed information about each realized and potential licensing optimization, including the recommended license type, the recommend license consumption layer, and the potential and realized cost savings. For a detailed description of each field in this table, see [Microsoft Core License Optimization Reports fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/microsoft-core-license-optimization-report-fields.md).
+    The Microsoft Core License Optimization Reports \[samp\_ms\_optimization\_report\] table provides detailed information about each realized and potential licensing optimization, including the recommended license type, the recommend license consumption layer, and the potential and realized cost savings. For a detailed description of each field in this table, see [Microsoft core license optimization reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/microsoft-core-license-optimization-report-fields.md).
 
 
 **Parent Topic:**[Cost-based licensing optimization for Microsoft](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/it-asset-management/software-asset-management/cost-based-microsoft-cluster-licensing.md)

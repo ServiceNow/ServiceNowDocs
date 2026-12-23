@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-11-12"
 reading_time_minutes: 1
-breadcrumb: [Running playbooks, Use, Workflow Studio, Build workflows]
+breadcrumb: [Run playbooks, Use, Workflow Studio, Build workflows]
 ---
 
 # Open a full list in a playbook
@@ -37,5 +37,5 @@ A playbook card shows a limited set of list items. Opening the full list gives y
 
 The full list opens in a new tab.
 
-**Parent Topic:**[Running playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
+**Parent Topic:**[Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
 

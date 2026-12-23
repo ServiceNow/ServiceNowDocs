@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Components installed with the Proactive Triggers feature, Proactive Triggers reference, Proactive Triggers, Manage people and work, Conversational Interfaces]
+category: translation-type:source
+category: translation-type:source
 ---
 
 # Proactive Triggers roles

@@ -27,21 +27,21 @@ If multi-instance management is configured, change this setting on the productio
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **ServiceNow AI**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **ServiceNow AI**.
 
 2.  Select the **Data controls** tab.
 
 3.  Change the data overflow processing setting for your situation.
 
-<table><thead><tr><th align="left" id="d249854e113">
+<table><thead><tr><th align="left" id="d258897e113">
 
 Scenario
 
-</th><th align="left" id="d249854e116">
+</th><th align="left" id="d258897e116">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d249854e122">
+</th></tr></thead><tbody><tr><td id="d258897e122">
 
 **Keep all traffic in ServiceNow datacenters**
 
@@ -51,7 +51,7 @@ Steps
 2.  In the confirmation dialog box, select **Opt out**.
 
 
-</td></tr><tr><td id="d249854e152">
+</td></tr><tr><td id="d258897e152">
 
 **Restore bursting to Microsoft Azure**
 

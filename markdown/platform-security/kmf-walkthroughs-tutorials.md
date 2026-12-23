@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/zurich/platform-security/kmf-wa
 release: zurich
 topic_type: concept
 last_updated: "2025-07-31"
-reading_time_minutes: 8
+reading_time_minutes: 7
 breadcrumb: [Using Field Encryption, Field Encryption, Encryption]
 ---
 
@@ -65,7 +65,7 @@ The following walkthrough demonstrates the **Short Description** field as an exa
 
 2.  Create a cryptographic module for column\_level\_encryption.
 
-    See [Create cryptographic module for Field Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/create-PE-cryptographic-module.md) [Create a cryptographic module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/create-cryptographic-module.md) for more information.
+    See [Create cryptographic module for Field Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/create-PE-cryptographic-module.md)  for more information.
 
 3.  Navigate to **System Security** &gt; **Encrypted Field Configurations**.
 
@@ -87,7 +87,7 @@ The following walkthrough demonstrates the **Short Description** field as an exa
 
 6.  Select **Submit**.
 
-    Establish a Module Access Policy to assign access to the cryptographic module. See [Create a module access policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/create-module-access-policy.md) for additional information.
+    Establish a Module Access Policy to assign access to the cryptographic module. See  for additional information.
 
 7.  Navigate to **Key Management** &gt; **Module Access Policies** &gt; **** &gt; **Create New** &gt; **.**
 
@@ -174,7 +174,7 @@ We show you how to encrypt attachments to only be visible to users who are grant
 
 6.  Click **Submit**.
 
-    Establish a Module Access Policy to assign access to the cryptographic module. Refer to [Create a module access policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/platform-security/platform-encryption/create-module-access-policy.md) for additional information.
+    Establish a Module Access Policy to assign access to the cryptographic module. Refer to  for additional information.
 
 7.  Navigate to **Key Management** &gt; **Module Access Policies** &gt; **All**.
 

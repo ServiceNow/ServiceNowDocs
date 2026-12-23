@@ -8,7 +8,7 @@ product: Project Workspace
 classification: project-workspace
 topic_type: task
 last_updated: "2025-07-31"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Resource assignments in Project Workspace, Plan resources, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
 ---
 
@@ -26,21 +26,26 @@ Assume that work on a project has started, but there’s a need to extend the da
 
 For example, assume that you allocated 100 hours for 2 months, 50 hours for each month. Now, you want to extend the resource assignment by one month. For the extended month, allocation records are created based on the request type selected.
 
+When you extend a resource assignment, the system checks the new end date against the employment dates of the resource.
+
+-   User-based resource assignment: If the new end date is after the employment end date, the system extends the assignment. It informs you that the resource is not allocated for the complete duration.
+-   Group resource assignment: The system checks each member of the group. It informs you separately about each member whose employment start or end date falls within the assignment dates.
+
 ## Procedure
 
 1.  Navigate to **Workspaces** &gt; **Project Workspace** and open a project.
 
 2.  Extend the resource assignment using one of the following options.
 
-<table id="choicetable_t2q_fkv_1fc"><thead><tr><th align="left" id="d304856e77">
+<table id="choicetable_t2q_fkv_1fc"><thead><tr><th align="left" id="d308647e93">
 
 Option
 
-</th><th align="left" id="d304856e80">
+</th><th align="left" id="d308647e96">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d304856e86">
+</th></tr></thead><tbody><tr><td id="d308647e102">
 
 **From resource assignment pane**
 
@@ -51,7 +56,7 @@ Procedure
 3.  Select **Extend** to extend the resource assignment.
 
 
-</td></tr><tr><td id="d304856e127">
+</td></tr><tr><td id="d308647e143">
 
 **From resource assignment form**
 

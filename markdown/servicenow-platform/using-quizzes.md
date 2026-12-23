@@ -20,8 +20,6 @@ Set up and administer quizzes.
 You need to choose a data type for each quiz question. Various data types helps you collect and analyze different kinds of data.
 -   **[Activate the quiz designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/t_ActivateQuizDesigner.md)**  
 Administrators can activate the Quiz Designer plugin.
--   **[View quiz reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/t_QuizOverviewModule.md)**  
-Use the Quiz Overview dashboard to view various reports on data such as Quizzes by State, Questions by Data Type, and Number of Correct Answers.
 -   **[Quiz designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/c_QuizDesigner.md)**  
 The quiz designer provides a single interface that users with the assessment\_admin role can use to create, edit, and distribute quizzes.
 -   **[Take a quiz](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/servicenow-platform/t_CompleteaQuiz.md)**  

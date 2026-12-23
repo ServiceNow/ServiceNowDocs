@@ -94,7 +94,11 @@ Field
 
 Description
 
-</th></tr></thead><tbody><tr><td>
+</th></tr></thead><tbody><tr><td class="sub-head" colspan="2" align="center">
+
+Animate the launcher icon
+
+</td></tr><tr><td>
 
 Type
 
@@ -129,7 +133,7 @@ Tooltip text
 
 The message displayed on the tooltip.
 
-</td></tr><tr class="sub-head"><td class="sub-head" colspan="2">
+</td></tr><tr class="sub-head"><td class="sub-head" colspan="2" align="center">
 
 Offer search
 
@@ -157,7 +161,7 @@ Placeholder text
 
 Placeholder text that appears in the search box.
 
-</td></tr><tr><td class="sub-head" colspan="2">
+</td></tr><tr><td class="sub-head" colspan="2" align="center">
 
 Offer chat
 
@@ -185,7 +189,7 @@ Chat button label
 
 Label of the button that is displayed for the user to start the conversation.
 
-</td></tr><tr><td class="sub-head" colspan="2">
+</td></tr><tr><td class="sub-head" colspan="2" align="center">
 
 Offer the recommendation you configured
 

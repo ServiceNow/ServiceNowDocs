@@ -12,6 +12,7 @@ reading_time_minutes: 1
 keywords: [Task Intelligence for ITSM, field level predictions, similar records, actionable recommendations, Service Operations Workspace, prediction model, install application, ServiceNow Store, train prediction model, deploy prediction model, incidents, ITSM]
 audience: administrator
 breadcrumb: [Task Intelligence for ITSM, IT Service Management]
+category: Configuration
 ---
 
 # Configuring Task Intelligence for ITSM

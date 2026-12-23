@@ -52,8 +52,6 @@ The color and shape of a phase are used to represent the phase of the TRM produc
 7.  Select **Save**.
 
 
-**Parent Topic:**[Configure TRM phases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/zurich/markdown/zurich/application-portfolio-management/eaw-setup-trm-phases.md)
-
 **Related topics**  
 
 
