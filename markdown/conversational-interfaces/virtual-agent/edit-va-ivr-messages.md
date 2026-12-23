@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-01-30"
 reading_time_minutes: 1
 breadcrumb: [Configure Conversational IVR with Amazon Connect, Integrating Virtual Agent with Conversational IVR, Integrating Virtual Agent with Voice channels, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Manage bot messages for Conversational IVR

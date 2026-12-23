@@ -11,6 +11,7 @@ last_updated: "2025-08-15"
 reading_time_minutes: 3
 keywords: [Microsoft Teams, MSTeams, tenant, Virtual Agent, Conversational Integration, bot]
 breadcrumb: [Integrating multiple ServiceNow instances with a single Microsoft Teams tenant, Specialized Virtual Agent integrations for Microsoft Teams, Integrating Virtual Agent with Microsoft Teams, Integrating Virtual Agent with messaging apps, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrate your Self-configured bot with single Microsoft Teams tenant

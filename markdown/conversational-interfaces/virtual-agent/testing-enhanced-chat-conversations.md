@@ -11,6 +11,7 @@ last_updated: "2025-11-06"
 reading_time_minutes: 1
 keywords: [Now Assist, Virtual Agent, enhanced chat, topics, subflows, actions]
 breadcrumb: [Testing LLM topics, Getting started with Virtual Agent Designer, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Testing Now Assist enhanced chat conversations

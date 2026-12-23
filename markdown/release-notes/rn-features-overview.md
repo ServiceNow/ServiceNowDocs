@@ -52,7 +52,7 @@ With personalized PRB release notes, collect a list of fixes to fit your specifi
 
 If your upgrade involves skipping one or more family releases, combined product release notes ensure you have all the information you need to prepare for your upgrade. From a list of available products, you can filter changes and features for your specific applications across the relevant releases, and view the information all on one page.
 
-    -   [Combined product release notes for upgrades from Xanadu to Yokohama](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/yokohama-xanadu-combined-release-notes.md)
+    -   [Upgrade from Xanadu](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/yokohama-xanadu-combined-release-notes.md)
     -   [Combined product release notes for upgrades from Washington DC to Yokohama](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/yokohama-washingtondc-combined-release-notes.md)
     -   [Combined product release notes for upgrades from Vancouver to Yokohama](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/yokohama-vancouver-combined-release-notes.md)
 \[Omitted image "combined-rn.png"\] Alt text: Personalized PRBs

@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 3
 keywords: [Microsoft Teams, MSTeams, Conversational Interfaces, Diagnostic tool, health report]
 breadcrumb: [Integrating Virtual Agent with Microsoft Teams, Integrating Virtual Agent with messaging apps, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Capture common errors and provide resolution steps for Microsoft Teams using the Conversational Interfaces Diagnostic Tool

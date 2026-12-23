@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-01-30"
 reading_time_minutes: 3
 breadcrumb: [Setting up the Conversational Analytics dashboard, Conversational Analytics dashboard in Platform Analytics experience, Analyzing Virtual Agent performance, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create custom events to monitor

@@ -33,15 +33,15 @@ The dependency for a planning item on your roadmap can be on an item from the sa
 
 1.  Navigate to **Workspaces** &gt; **Portfolio Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d128581e104">
+<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d130299e104">
 
 Roadmap type
 
-</th><th align="left" id="d128581e107">
+</th><th align="left" id="d130299e107">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d128581e113">
+</th></tr></thead><tbody><tr><td id="d130299e113">
 
 **Portfolio plan roadmap**
 
@@ -51,7 +51,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d128581e134">
+</td></tr><tr><td id="d130299e134">
 
 **Free-form roadmap**
 

@@ -46,15 +46,15 @@ Now Assist for SAM generates the publisher summaries by using reconciliation res
 
 5.  You can perform the following actions on the generated summary.
 
-<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d214087e170">
+<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d215482e170">
 
 Action
 
-</th><th align="left" id="d214087e173">
+</th><th align="left" id="d215482e173">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d214087e179">
+</th></tr></thead><tbody><tr><td id="d215482e179">
 
 **Copy to clipboard icon**
 
@@ -62,7 +62,7 @@ Description
 
 Copies the summary to a clipboard.
 
-</td></tr><tr><td id="d214087e188">
+</td></tr><tr><td id="d215482e188">
 
 **Refresh icon**
 
@@ -70,7 +70,7 @@ Copies the summary to a clipboard.
 
 Regenerates the publisher summary.
 
-</td></tr><tr><td id="d214087e197">
+</td></tr><tr><td id="d215482e197">
 
 **Feedback**
 

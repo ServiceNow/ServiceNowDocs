@@ -64,5 +64,5 @@ The Financial Services Operations Process Mining Content Pack has preconfigured 
 **Related topics**  
 
 
-[Analytics and Reporting Solutions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/now-intelligence/content-packs-in-form-analytics.md)
+[bundle-par.content-packs-in-form-analytics]
 

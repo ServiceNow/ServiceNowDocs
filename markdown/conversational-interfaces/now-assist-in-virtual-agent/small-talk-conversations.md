@@ -11,6 +11,7 @@ last_updated: "2025-04-03"
 reading_time_minutes: 1
 keywords: [Now Assist, Virtual Agent, Small talk, genius results, generative AI]
 breadcrumb: [Using Now Assist in Virtual Agent, Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Small talk in conversations

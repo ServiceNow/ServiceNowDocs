@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 1
 keywords: [Virtual Agent, notifications, portals, multiple active conversations, notifications]
 breadcrumb: [Multiple active conversations for Virtual Agent, Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Route Virtual Agent NLU notifications through multiple portals

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-01-30"
 reading_time_minutes: 2
 breadcrumb: [Exploring other Virtual Agent features, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrating Virtual Agent with Workflow Studio workflows

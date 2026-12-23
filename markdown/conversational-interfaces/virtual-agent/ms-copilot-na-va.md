@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 3
 keywords: [Integrating, Now Assist, Virtual Agent, Microsoft, Copilot, Conversational Integration, Teams, MSTeams, sn\_va\_teams]
 breadcrumb: [Using Now Assist in Virtual Agent conversations with Microsoft Teams, Integrating Virtual Agent with Microsoft Teams, Integrating Virtual Agent with messaging apps, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrating Now Assist in Virtual Agent with Microsoft Copilot

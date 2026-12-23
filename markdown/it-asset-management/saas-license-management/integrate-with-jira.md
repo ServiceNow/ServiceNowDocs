@@ -162,15 +162,15 @@ If you’re using Software Asset Workspace, the option to create the Jira integr
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d183869e656">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d185282e656">
 
 Interface
 
-</th><th align="left" id="d183869e659">
+</th><th align="left" id="d185282e659">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d183869e665">
+</th></tr></thead><tbody><tr><td id="d185282e665">
 
 **Core UI**
 
@@ -181,7 +181,7 @@ Action
 3.  Select **Jira Integration Profile**.
 
 
-</td></tr><tr><td id="d183869e707">
+</td></tr><tr><td id="d185282e707">
 
 **Software Asset Workspace**
 
@@ -540,15 +540,15 @@ If you’re using Software Asset Workspace, the option to create the Jira integr
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d183869e2305">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d185282e2305">
 
 Interface
 
-</th><th align="left" id="d183869e2308">
+</th><th align="left" id="d185282e2308">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d183869e2314">
+</th></tr></thead><tbody><tr><td id="d185282e2314">
 
 **Core UI**
 
@@ -559,7 +559,7 @@ Action
 3.  Select **Jira Integration Profile**.
 
 
-</td></tr><tr><td id="d183869e2356">
+</td></tr><tr><td id="d185282e2356">
 
 **Software Asset Workspace**
 

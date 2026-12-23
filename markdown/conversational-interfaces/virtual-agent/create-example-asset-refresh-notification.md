@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 2
 keywords: [Create, notification, Asset Refresh, topic, Virtual Agent]
 breadcrumb: [Example Asset Refresh Virtual Agent conversation with notifications, Exploring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create the notification for the Asset Refresh topic

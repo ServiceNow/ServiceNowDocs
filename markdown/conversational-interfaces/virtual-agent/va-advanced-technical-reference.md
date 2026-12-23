@@ -11,6 +11,7 @@ last_updated: "2025-04-01"
 reading_time_minutes: 2
 keywords: [Virtual Agent, technical, reference]
 breadcrumb: [Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent technical reference

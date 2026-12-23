@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-03-06"
 reading_time_minutes: 1
 breadcrumb: [Setting up Sidebar, Configuring Sidebar, Sidebar, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Sidebar requester mapping

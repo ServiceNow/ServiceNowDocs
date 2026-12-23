@@ -99,15 +99,15 @@ If you’re using Software Asset Workspace, the option to create the Adobe Cloud
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d342794e394">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d344092e394">
 
 Interface
 
-</th><th align="left" id="d342794e397">
+</th><th align="left" id="d344092e397">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d342794e403">
+</th></tr></thead><tbody><tr><td id="d344092e403">
 
 **Core UI**
 
@@ -118,7 +118,7 @@ Action
 3.  Select **Adobe Cloud Integration Profile**.
 
 
-</td></tr><tr><td id="d342794e446">
+</td></tr><tr><td id="d344092e446">
 
 **Software Asset Workspace**
 

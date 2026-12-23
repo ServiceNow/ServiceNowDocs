@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-01-12"
 reading_time_minutes: 1
 breadcrumb: [Getting started with Virtual Agent Designer, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Conversational settings for Assets in the Asset library

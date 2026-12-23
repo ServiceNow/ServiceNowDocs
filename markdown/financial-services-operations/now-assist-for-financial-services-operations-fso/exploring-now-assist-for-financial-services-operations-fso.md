@@ -112,7 +112,7 @@ Provides a customized skill that is configured with a series of related tables f
 
 The Now Assist panel in the Financial Services Workspace provides a conversational interface for agents to request case summariesand review AI-driven recommendations for agentic workflows, such as friendly fraud.
 
-By using the Now Assist panel, agents can aid in decision-making and case handling. For more information about the Now Assist panel, see [Now Assist panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/intelligent-experiences/now-assist-panel-overview.md).
+By using the Now Assist panel, agents can aid in decision-making and case handling. For more information about the Now Assist panel, see .
 
 ## Sensitive data handling
 

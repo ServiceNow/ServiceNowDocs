@@ -39,15 +39,15 @@ Role required: sn\_align\_core.apw\_user or business\_stakeholder
 
 4.  Update the details of the portfolio plan or delete it.
 
-<table id="choicetable_hjj_wbj_gvb"><thead><tr><th align="left" id="d154981e140">
+<table id="choicetable_hjj_wbj_gvb"><thead><tr><th align="left" id="d156662e140">
 
 Choice
 
-</th><th align="left" id="d154981e143">
+</th><th align="left" id="d156662e143">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d154981e149">
+</th></tr></thead><tbody><tr><td id="d156662e149">
 
 **Update portfolio plan**
 
@@ -58,7 +58,7 @@ Action
 3.  Select **Update**.
 
 
-</td></tr><tr><td id="d154981e177">
+</td></tr><tr><td id="d156662e177">
 
 **Delete portfolio plan**
 

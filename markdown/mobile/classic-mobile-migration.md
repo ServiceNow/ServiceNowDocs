@@ -54,7 +54,7 @@ Use these applications right away, or customize them to suit your business needs
 
 -   **Mobile experience for Customer Service Management**
 
-    Manage customer service cases from a mobile device with the Customer Service Management mobile application. Stay connected and access information in real time to complete tasks quickly. For more detail, see [Mobile experience for Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/customer-service-management/customer-service-mobile-interface.md).
+    Manage customer service cases from a mobile device with the Customer Service Management mobile application. Stay connected and access information in real time to complete tasks quickly. For more detail, see Mobile experience for Customer Service Management.
 
 -   **Mobile experience for Employee Experience Suite**
 

@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 13
 keywords: [Using, Now Assist, Virtual Agent, AI Search, enhanced chat, dynamic window, full-page experience, full page experience, standard chat, genius results, generative AI]
 breadcrumb: [Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Using Now Assist in Virtual Agent

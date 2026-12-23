@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-01-30"
 reading_time_minutes: 1
 breadcrumb: [Virtual Agent feature support in Microsoft Teams conversations, Integrating Virtual Agent with Microsoft Teams, Integrating Virtual Agent with messaging apps, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Unsupported Virtual Agent features in Microsoft Teams

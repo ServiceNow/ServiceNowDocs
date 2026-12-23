@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 4
 keywords: [Virtual Agent, Designer, Topic block, reusable, pre-built, utility, code reuse]
 breadcrumb: [Exploring other Virtual Agent features, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Maximizing code reuse with topic blocks

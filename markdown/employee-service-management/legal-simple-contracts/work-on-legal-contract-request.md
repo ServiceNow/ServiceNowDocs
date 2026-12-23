@@ -36,15 +36,15 @@ As a collaborator added to a request, you can access and work on the request jus
 
 3.  In the **Lists** tab, open a legal request by selecting an option under **Legal Requests**.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d349029e120">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d353427e120">
 
 Option
 
-</th><th align="left" id="d349029e123">
+</th><th align="left" id="d353427e123">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d349029e129">
+</th></tr></thead><tbody><tr><td id="d353427e129">
 
 **As an assignee**
 
@@ -56,7 +56,7 @@ Steps
 
 The state of the legal request is Work in progress and the document is Legal review.
 
-</td></tr><tr><td id="d349029e158">
+</td></tr><tr><td id="d353427e158">
 
 **As a collaborator**
 

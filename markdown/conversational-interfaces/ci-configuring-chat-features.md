@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 4
 keywords: [General, chat, settings, Conversational Interfaces, console, Virtual Agent, Agent Chat]
 breadcrumb: [Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # General chat settings

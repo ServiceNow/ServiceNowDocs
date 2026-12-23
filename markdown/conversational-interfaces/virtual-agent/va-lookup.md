@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-02-06"
 reading_time_minutes: 1
 breadcrumb: [Virtual Agent Designer utilities, Virtual Agent Designer interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Lookup utility

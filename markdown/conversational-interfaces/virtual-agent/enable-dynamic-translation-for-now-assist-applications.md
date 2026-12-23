@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 2
 keywords: [Now Assist, application, translation, dynamic, language]
 breadcrumb: [Localization options for Virtual Agent, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure multilingual service for Now Assist applications

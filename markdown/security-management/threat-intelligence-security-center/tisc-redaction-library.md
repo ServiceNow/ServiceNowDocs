@@ -59,15 +59,15 @@ By leveraging the Redaction Library feature, TISC administrators and analysts ca
 
 9.  Select **New** to create Redaction Category Value record.
 
-<table id="choicetable_qsf_s3c_qfc"><thead><tr><th align="left" id="d396897e200">
+<table id="choicetable_qsf_s3c_qfc"><thead><tr><th align="left" id="d399385e200">
 
 Field
 
-</th><th align="left" id="d396897e203">
+</th><th align="left" id="d399385e203">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d396897e209">
+</th></tr></thead><tbody><tr><td id="d399385e209">
 
 **Redaction Category**
 
@@ -82,7 +82,7 @@ Indicates the redaction category. Few examples of Redaction Category are as foll
 -   Identification\_Number
 
 
-</td></tr><tr><td id="d396897e237">
+</td></tr><tr><td id="d399385e237">
 
 **Value**
 

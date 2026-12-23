@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 2
 keywords: [Self-configured bot, Slack, Virtual Agent, Channel, Integration]
 breadcrumb: [Integrating a Self-configured bot with Slack workspace, Integrating Virtual Agent with Slack, Integrating Virtual Agent with messaging apps, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrate ServiceNow instance with Self-configured bot

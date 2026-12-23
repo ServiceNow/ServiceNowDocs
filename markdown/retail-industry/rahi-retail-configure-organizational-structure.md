@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Configuring Retail, Retail]
+category: translation-type:source
 ---
 
 # Configure your organizational structure

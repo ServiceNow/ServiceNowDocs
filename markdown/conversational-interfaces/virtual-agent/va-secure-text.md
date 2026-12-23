@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-01-30"
 reading_time_minutes: 4
 breadcrumb: [Virtual Agent Designer user input controls, Virtual Agent Designer interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Secure Text user input control

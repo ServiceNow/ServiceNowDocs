@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-04-21"
 reading_time_minutes: 5
 breadcrumb: [View assistants, Configuring assistants overview, Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create a voice assistant

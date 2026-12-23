@@ -25,15 +25,15 @@ Role required: itil
 
 1.  Navigate to the incident list or incident form in the Core UI or in Service Operations Workspace for ITSM.
 
-<table id="choicetable_svt_mlg_w2c"><thead><tr><th align="left" id="d378996e88">
+<table id="choicetable_svt_mlg_w2c"><thead><tr><th align="left" id="d381382e88">
 
 To
 
-</th><th align="left" id="d378996e91">
+</th><th align="left" id="d381382e91">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d378996e97">
+</th></tr></thead><tbody><tr><td id="d381382e97">
 
 **Navigate in Core UI**
 
@@ -55,7 +55,7 @@ The incident form view appears.
 
 **Note:** If the **Sentiment** field does not appear, you must configure the form layout. For more information, see [Configuring the form layout](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/configure-form-layout.md) and add the **Sentiment** field.
 
-</td></tr><tr><td id="d378996e170">
+</td></tr><tr><td id="d381382e170">
 
 **Navigate in Service Operations Workspace for ITSM**
 

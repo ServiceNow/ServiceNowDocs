@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 1
 keywords: [Unlink, Virtual Agent, topic, recommendation]
 breadcrumb: [Using Virtual Agent Topic Recommendations, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Unlink a topic recommendation from a Virtual Agent topic

@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-01-30"
 reading_time_minutes: 3
 breadcrumb: [Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Now Assist in Virtual Agent

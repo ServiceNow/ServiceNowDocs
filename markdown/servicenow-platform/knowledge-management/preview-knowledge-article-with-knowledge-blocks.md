@@ -30,15 +30,15 @@ Role required: user must have contributor access to the knowledge base.
 
 4.  Preview the article as one of the following.
 
-<table id="choicetable_of1_rfr_4fb"><thead><tr><th align="left" id="d141598e92">
+<table id="choicetable_of1_rfr_4fb"><thead><tr><th align="left" id="d144541e92">
 
 Option
 
-</th><th align="left" id="d141598e95">
+</th><th align="left" id="d144541e95">
 
 Details
 
-</th></tr></thead><tbody><tr><td id="d141598e101">
+</th></tr></thead><tbody><tr><td id="d144541e101">
 
 **Unpublished article**
 
@@ -46,7 +46,7 @@ Details
 
 Preview the article by user. In the **View As** field, you can search for and impersonate different users to see how the article appears based on the can and cannot read access of the user.
 
-</td></tr><tr><td id="d141598e113">
+</td></tr><tr><td id="d144541e113">
 
 **Published article**
 

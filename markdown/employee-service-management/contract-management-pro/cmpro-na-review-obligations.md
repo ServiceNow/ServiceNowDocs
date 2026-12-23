@@ -28,15 +28,15 @@ The manage contract repository agentic workflow uses AI agents to extract key co
 
 1.  Open a contract repository record where you want to review the extract information.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d79945e70">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d84588e70">
 
 Method
 
-</th><th align="left" id="d79945e73">
+</th><th align="left" id="d84588e73">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d79945e79">
+</th></tr></thead><tbody><tr><td id="d84588e79">
 
 **Contract Workspace**
 
@@ -49,7 +49,7 @@ Steps
 5.  Select the contract repository record.
 
 
-</td></tr><tr><td id="d79945e135">
+</td></tr><tr><td id="d84588e135">
 
 **Workspace used by your application**
 
@@ -61,7 +61,7 @@ Steps
 4.  Select the contract repository record.
 
 
-</td></tr><tr><td id="d79945e162">
+</td></tr><tr><td id="d84588e162">
 
 **Email notification**
 

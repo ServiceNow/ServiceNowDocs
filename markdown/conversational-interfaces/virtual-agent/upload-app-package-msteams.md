@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-01-30"
 reading_time_minutes: 3
 breadcrumb: [Integrating Virtual Agent with Microsoft Teams for GCC-H or DoD, Specialized Virtual Agent integrations for Microsoft Teams, Integrating Virtual Agent with Microsoft Teams, Integrating Virtual Agent with messaging apps, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Auto-generate the manifest file and upload it into Microsoft Teams for GCC-Hor DoD

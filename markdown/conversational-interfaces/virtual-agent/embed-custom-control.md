@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 2
 keywords: [Add, custom control, Virtual Agent, topic, block]
 breadcrumb: [Customizing Virtual Agent with custom controls, Exploring other Virtual Agent features, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Add a custom control to a Virtual Agent topic or topic block

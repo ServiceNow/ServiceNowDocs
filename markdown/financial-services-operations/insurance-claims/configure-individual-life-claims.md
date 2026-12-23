@@ -34,21 +34,21 @@ Individual Life Claims includes a death benefit claim workflow that demonstrates
 
 2.  Review the installed components and modify them, or add new ones as applicable.
 
-<table id="choicetable_oxg_nxp_4bc"><thead><tr><th align="left" id="d47793e124">
+<table id="choicetable_oxg_nxp_4bc"><thead><tr><th align="left" id="d48315e124">
 
 Task
 
-</th><th align="left" id="d47793e127">
+</th><th align="left" id="d48315e127">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d47793e133">
+</th></tr></thead><tbody><tr><td id="d48315e133">
 
 **Configure roles and user groups**
 
 </td><td>
 
-Determine the roles of the individuals that you need to work on the claim cases for your line of business. Set up the roles to support the permissions that are required to adjudicate a claim. The roles should inherit the included roles from FSO core. For more information, see [Managing roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/ua-creating-roles.md).
+Determine the roles of the individuals that you need to work on the claim cases for your line of business. Set up the roles to support the permissions that are required to adjudicate a claim. The roles should inherit the included roles from FSO core. For more information, see .
 
  Required roles include:
 
@@ -59,7 +59,7 @@ Determine the roles of the individuals that you need to work on the claim cases 
 -   Admin: Included in Individual Life Claims and inherits the service definition admin core role. This role performs the configurations that are required for the application. This role is shared across all your lines of business. You may not need to make any changes to this role.
  Next, configure the user groups for the assignment of cases and tasks. You can also assign roles to groups. For more information, see [Configure user groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/configure-groups-fso.md).
 
-</td></tr><tr><td id="d47793e213">
+</td></tr><tr><td id="d48315e212">
 
 **Set up script includes**
 
@@ -75,7 +75,7 @@ Modify the ClaimConstants script include to reuse the object names across functi
 
 For more information, see [Script includes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/api-reference/scripts/c_ScriptIncludes.md).
 
-</td></tr><tr><td id="d47793e246">
+</td></tr><tr><td id="d48315e245">
 
 **Configure tables and ACLs**
 
@@ -87,7 +87,7 @@ Configure the tables by reviewing the existing tables that were provided in Insu
 
 For more information, see [Data Model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/data-models.md) and [Components installed with Individual Life Claims](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/insurance-claims/components-installed-individual-life-claims.md).
 
-</td></tr><tr><td id="d47793e278">
+</td></tr><tr><td id="d48315e277">
 
 **Configure form views**
 
@@ -95,7 +95,7 @@ For more information, see [Data Model](https://raw.githubusercontent.com/Service
 
 Set up any required views for any new tables according to your business requirements.You can use the included case views and task views in this application for reference.
 
-</td></tr><tr><td id="d47793e290">
+</td></tr><tr><td id="d48315e289">
 
 **Configure service definitions**
 
@@ -107,7 +107,7 @@ You can also define the services for task tables to create different flows for y
 
 For more information, see [Configure service definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/configure-service-definitions.md).
 
-</td></tr><tr><td id="d47793e314">
+</td></tr><tr><td id="d48315e313">
 
 **Set up UI actions**
 
@@ -117,9 +117,9 @@ Define the actions that the user can take on the table record in a form. Example
 -   The task tables inherit the UI actions from Financial Task.
 Override or hide the actions according to your business requirements.
 
-For more information, see [Defining UI actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/c_UIActions.md) and [FSO Core Banking tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/fso-core-banking-tables.md).
+For more information, see  and [FSO Core Banking tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/fso-core-banking-tables.md).
 
-</td></tr><tr><td id="d47793e349">
+</td></tr><tr><td id="d48315e347">
 
 **Configure workspaces**
 
@@ -129,9 +129,9 @@ Configure the workspaces for your defined personas to interact with the customer
 
 For more information, see [Enable the claim workspace for Individual Life Claims](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/insurance-claims/enable-claim-workspace-for-individual-life-claims.md).**Note:** The claim workspace is accessible from an adjuster task.
 
-For more information, see [Configure CSM Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/configure-csm-workspace-fso-apps.md) and [UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/application-development/ui-builder-overview.md).
+For more information, see [Configure CSM Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/configure-csm-workspace-fso-apps.md) and .
 
-</td></tr><tr><td id="d47793e398">
+</td></tr><tr><td id="d48315e395">
 
 **Configure decision tables**
 
@@ -143,7 +143,7 @@ Set up the decision tables that are specific to your business requirements.Refer
 
 For more information, see .
 
-</td></tr><tr><td id="d47793e417">
+</td></tr><tr><td id="d48315e414">
 
 **Configure the approval engine**
 
@@ -153,7 +153,7 @@ Update the approval engine properties as required at **Insurance claim operation
 
 For more information, see [Insurance claims core properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/insurance-claims-core-roles-and-properties.md).
 
-</td></tr><tr><td id="d47793e445">
+</td></tr><tr><td id="d48315e442">
 
 **Configure assignment rules**
 
@@ -161,7 +161,7 @@ For more information, see [Insurance claims core properties](https://raw.githubu
 
 Configure the assignment rules to identify the cases that meet certain conditions and then route those cases to agents. For more information, see [Configure assignment rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/configure-assignment-rules-fso-applications.md).
 
-</td></tr><tr><td id="d47793e462">
+</td></tr><tr><td id="d48315e459">
 
 **Edit or create flows**
 

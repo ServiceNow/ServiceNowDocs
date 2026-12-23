@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 3
 keywords: [Microsoft, Virtual Agent, Language Understanding Intelligent Service, LUIS, NLU, Provider]
 breadcrumb: [Configure Natural Language Understanding in Virtual Agent, Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure Microsoft LUIS as the NLU provider for Virtual Agent

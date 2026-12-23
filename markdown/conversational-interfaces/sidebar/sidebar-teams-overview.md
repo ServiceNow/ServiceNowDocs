@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 5
 keywords: [Virtual Agent, Microsoft Teams, MS Teams, Sidebar, integration, monetization]
 breadcrumb: [Configuring Sidebar, Sidebar, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Sidebar and Microsoft Teams

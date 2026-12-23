@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 1
 keywords: [Change, Virtual Agent, Agent Chat, system, messages, customize, default]
 breadcrumb: [General chat settings, Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Change Virtual Agent and Agent Chat system messages

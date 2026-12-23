@@ -28,7 +28,7 @@ Role required: none
 
 -   Perform one of the following actions.
 
-<table id="choicetable_pxj_ytk_kv"><tbody><tr><td id="d123751e67">
+<table id="choicetable_pxj_ytk_kv"><tbody><tr><td id="d124524e67">
 
 **Archive one card from the lane view**
 
@@ -38,7 +38,7 @@ Role required: none
 2.  In the confirmation dialog, click **Archive**.
 
 
-</td></tr><tr><td id="d123751e91">
+</td></tr><tr><td id="d124524e91">
 
 **Archive one card from the card details**
 
@@ -49,7 +49,7 @@ Role required: none
 3.  In the confirmation dialog, click **Confirm**.
 
 
-</td></tr><tr><td id="d123751e124">
+</td></tr><tr><td id="d124524e124">
 
 **Archive all the cards in a lane**
 

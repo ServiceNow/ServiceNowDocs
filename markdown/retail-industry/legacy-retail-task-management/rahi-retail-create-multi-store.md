@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Retail Task Management, Retail]
+category: translation-type:source
 ---
 
 # Create multi-store cases in Retail Task Management Core

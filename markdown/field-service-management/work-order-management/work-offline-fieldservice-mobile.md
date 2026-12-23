@@ -49,15 +49,15 @@ You can view a list of all actions taken when your device was offline and the ti
 
 5.  Do one of the following to download data and go offline.
 
-<table id="choicetable_yld_hym_wfb"><thead><tr><th align="left" id="d47240e210">
+<table id="choicetable_yld_hym_wfb"><thead><tr><th align="left" id="d48080e210">
 
 To
 
-</th><th align="left" id="d47240e213">
+</th><th align="left" id="d48080e213">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d47240e219">
+</th></tr></thead><tbody><tr><td id="d48080e219">
 
 **Take the app offline when the data is downloaded.**
 
@@ -67,7 +67,7 @@ Do this
 2.  Tap **Download cache &amp; go offline**.
  The app takes a few minutes to download the data and then takes the app offline. You can click **cancel** if you do not want to download data and go offline.
 
-</td></tr><tr><td id="d47240e250">
+</td></tr><tr><td id="d48080e250">
 
 **Manually download the data and then choose to take the app offline.**
 
@@ -88,15 +88,15 @@ Do this
     -   To clear the cache, tap **Clear cache**.
 7.  Synchronize updated records.
 
-<table id="choicetable_ufz_wr3_zfb"><thead><tr><th align="left" id="d47240e320">
+<table id="choicetable_ufz_wr3_zfb"><thead><tr><th align="left" id="d48080e320">
 
 To
 
-</th><th align="left" id="d47240e323">
+</th><th align="left" id="d48080e323">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d47240e329">
+</th></tr></thead><tbody><tr><td id="d48080e329">
 
 **Synchronize the data when your mobile device is offline**
 
@@ -107,7 +107,7 @@ Do this
 3.  Tap **Go Online &amp; Sync**.
 
 
-</td></tr><tr><td id="d47240e360">
+</td></tr><tr><td id="d48080e360">
 
 **Synchronize the data after your mobile device is connected online**
 

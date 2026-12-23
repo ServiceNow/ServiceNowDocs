@@ -28,15 +28,15 @@ Role required: sn\_cm\_obligation.obligation\_fulfiller
 
 1.  Open an obligation from the workspace that you are using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d281700e64">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d286148e64">
 
 Method
 
-</th><th align="left" id="d281700e67">
+</th><th align="left" id="d286148e67">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d281700e73">
+</th></tr></thead><tbody><tr><td id="d286148e73">
 
 **Contract Workspace**
 
@@ -49,7 +49,7 @@ Steps
 5.  Select an active obligation record.
 
 
-</td></tr><tr><td id="d281700e121">
+</td></tr><tr><td id="d286148e121">
 
 **Workspace used by your application**
 

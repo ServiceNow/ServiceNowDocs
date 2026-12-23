@@ -34,15 +34,15 @@ Contributors and processors can submit group policy service requests for custome
 
 3.  Create a case from the group life service case list or an interaction record.
 
-<table><thead><tr><th align="left" id="d40981e121">
+<table><thead><tr><th align="left" id="d41518e121">
 
 Option
 
-</th><th align="left" id="d40981e124">
+</th><th align="left" id="d41518e124">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d40981e130">
+</th></tr></thead><tbody><tr><td id="d41518e130">
 
 **Group life case from the group life case list**
 
@@ -52,7 +52,7 @@ Steps
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d40981e160">
+</td></tr><tr><td id="d41518e160">
 
 **Group life case from an interaction record**
 

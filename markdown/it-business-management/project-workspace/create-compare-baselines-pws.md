@@ -28,15 +28,15 @@ Role required: it\_project\_manager
 
 3.  Create or compare baselines.
 
-<table id="choicetable_xd3_bdk_2zb"><thead><tr><th align="left" id="d194830e77">
+<table id="choicetable_xd3_bdk_2zb"><thead><tr><th align="left" id="d196427e77">
 
 Option
 
-</th><th align="left" id="d194830e80">
+</th><th align="left" id="d196427e80">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d194830e86">
+</th></tr></thead><tbody><tr><td id="d196427e86">
 
 **Create a baseline**
 
@@ -53,7 +53,7 @@ Create financial baseline window appears with the Name field is auto-populated w
 
  **Note:** You can [activate a scheduled job](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/it-business-management/scenario-planning-in-spw/baseline-scheduler-job.md) to automatically create financial baselines.
 
-</td></tr><tr><td id="d194830e137">
+</td></tr><tr><td id="d196427e137">
 
 **Compare baselines**
 

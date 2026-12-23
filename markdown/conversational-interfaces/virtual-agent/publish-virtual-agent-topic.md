@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-11-10"
 reading_time_minutes: 4
 breadcrumb: [Getting started with Virtual Agent Designer, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Publish a Virtual Agent topic
@@ -52,7 +53,7 @@ You can also publish topic blocks and custom controls to make them available for
 
 4.  Verify that your topics work as expected by opening them in a test conversation window in one of the following ways.
 
-<table id="choicetable_uyk_3w1_scc"><tbody><tr><td id="d85120e218">
+<table id="choicetable_uyk_3w1_scc"><tbody><tr><td id="d86000e218">
 
 **Topic properties tab**
 
@@ -62,7 +63,7 @@ You can also publish topic blocks and custom controls to make them available for
 -   For LLM topics, select **Test** or open the drop-down menu and select **Preview in Now Assist panel**.
 
 
-</td></tr><tr><td id="d85120e248">
+</td></tr><tr><td id="d86000e248">
 
 **LLM home page**
 
@@ -70,7 +71,7 @@ You can also publish topic blocks and custom controls to make them available for
 
 Under the **Select assistant** drop-down menu, choose the assistant associated with your topic, then select **Test assistant**.
 
-</td></tr><tr><td id="d85120e263">
+</td></tr><tr><td id="d86000e263">
 
 **NLU/keyword home page**
 

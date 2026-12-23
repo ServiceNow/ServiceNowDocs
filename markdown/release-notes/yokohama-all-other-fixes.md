@@ -7,7 +7,7 @@ release: yokohama
 topic_type: reference
 last_updated: "2025-01-30"
 reading_time_minutes: 109
-breadcrumb: [Available patches and hotfixes, Learn about the Yokohama release, Yokohama release notes]
+breadcrumb: [Patches and hotfixes, Learn about the Yokohama release, Yokohama release notes]
 ---
 
 # All other Yokohama fixes
@@ -14489,5 +14489,5 @@ PRB1655206
 After selecting 'View all knowledge matches' from the global search results, the search group conditions aren't honored in the knowledge.do results
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/available-versions.md)
+</table>**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/available-versions.md)
 

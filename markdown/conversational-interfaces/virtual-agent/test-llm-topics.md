@@ -11,6 +11,7 @@ last_updated: "2025-03-04"
 reading_time_minutes: 11
 keywords: [LLM, Topic, Testing, Virtual Agent, Large Language Model]
 breadcrumb: [Getting started with Virtual Agent Designer, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Testing LLM topics

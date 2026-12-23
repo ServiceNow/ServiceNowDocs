@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 1
 keywords: [Duplicate, copy, publish, Virtual Agent, Lite, topic, ITSM, IT Service Management]
 breadcrumb: [Virtual Agent Lite, Exploring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Duplicate and publish Virtual Agent Lite topics

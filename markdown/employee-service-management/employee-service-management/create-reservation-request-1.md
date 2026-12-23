@@ -48,15 +48,15 @@ Role: sn\_wsd\_core.workplace\_user.
 
 1.  Select any of the following context menu navigation options to make a workplace reservation.
 
-<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d527932e135">
+<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d532187e135">
 
 Location
 
-</th><th align="left" id="d527932e138">
+</th><th align="left" id="d532187e138">
 
 Navigation path
 
-</th></tr></thead><tbody><tr><td id="d527932e144">
+</th></tr></thead><tbody><tr><td id="d532187e144">
 
 **From Employee Center Portal**
 

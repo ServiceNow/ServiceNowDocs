@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 4
 breadcrumb: [Now Assist in Virtual Agent reference, Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Now Assist in Virtual Agent system properties

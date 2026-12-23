@@ -25,15 +25,15 @@ Role required: sn\_cm\_core.contract\_config
 
 1.  Add the roles to the property.
 
-<table id="choicetable_iwz_dg4_d1c"><thead><tr><th align="left" id="d219171e58">
+<table id="choicetable_iwz_dg4_d1c"><thead><tr><th align="left" id="d223669e58">
 
 Method
 
-</th><th align="left" id="d219171e61">
+</th><th align="left" id="d223669e61">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d219171e67">
+</th></tr></thead><tbody><tr><td id="d223669e67">
 
 **Add role using user interface \(UI\)**
 
@@ -47,7 +47,7 @@ For example, to enable contract fulfillers to view email details in the activity
 -   Select **Save**.
 
 
-</td></tr><tr><td id="d219171e112">
+</td></tr><tr><td id="d223669e112">
 
 **Add role to the system property**
 

@@ -109,15 +109,15 @@ If you want to check some details about the resolution notes, select the more in
 
 5.  In Core UI or Service Operations Workspace for ITSM, resolve the incident by changing its state.
 
-<table id="choicetable_uh4_l1f_xyb"><thead><tr><th align="left" id="d192459e374">
+<table id="choicetable_uh4_l1f_xyb"><thead><tr><th align="left" id="d194983e374">
 
 Interface
 
-</th><th align="left" id="d192459e377">
+</th><th align="left" id="d194983e377">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d192459e383">
+</th></tr></thead><tbody><tr><td id="d194983e383">
 
 **Core UI**
 
@@ -127,7 +127,7 @@ Procedure
 2.  Update the resolution code and select **Resolve**. The resolution summary is displayed in the **Resolution Information** tab on the Incident form.
 
 
-</td></tr><tr><td id="d192459e408">
+</td></tr><tr><td id="d194983e408">
 
 **Service Operations Workspace for ITSM**
 

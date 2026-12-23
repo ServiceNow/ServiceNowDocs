@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-10-27"
 reading_time_minutes: 4
 breadcrumb: [Analyzing assistants, Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Sentiment page in Assistant analytics

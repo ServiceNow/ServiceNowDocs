@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 3
 keywords: [Virtual Agent, Lite, ITSM, IT Service Management, pre-built, conversations, slack, Microsoft, teams, msteams, workplace, messenger]
 breadcrumb: [Exploring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent Lite

@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Configuring Retail Task Management, Retail Task Management, Retail]
+category: translation-type:source
 ---
 
 # Create a service definition for multi-store cases in Retail Task Management Core

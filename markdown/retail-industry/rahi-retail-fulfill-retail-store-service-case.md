@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Manage store inquiries, Retail]
+category: translation-type:source
 ---
 
 # Manage a store inquiry case from the Retail Portal

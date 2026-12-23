@@ -113,7 +113,7 @@ The Mobile Agent app demo displays a launcher screen divided into sections. Tap 
 
 -   **Improve IT asset management accuracy**
 
-    Accurately scan and receive assets for a streamlined operation with automatic updates to your asset data. Scan multiple assets in a single batch upload. Quickly resolve discrepancies between ServiceNow information and audits. Instantly lookup info about any hardware asset. For more information on Hardware Asset Management using mobile applications, see [Mobile app for Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/it-asset-management/mobile-my-asset.md).
+    Accurately scan and receive assets for a streamlined operation with automatic updates to your asset data. Scan multiple assets in a single batch upload. Quickly resolve discrepancies between ServiceNow information and audits. Instantly lookup info about any hardware asset. For more information on Hardware Asset Management using mobile applications, see .
 
 
 ## IT Operator

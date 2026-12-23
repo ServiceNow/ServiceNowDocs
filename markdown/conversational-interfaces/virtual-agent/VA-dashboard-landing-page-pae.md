@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-01-30"
 reading_time_minutes: 1
 breadcrumb: [Analyzing Virtual Agent performance, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Conversational Analytics dashboard in Platform Analytics experience

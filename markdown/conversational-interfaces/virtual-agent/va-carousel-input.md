@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 9
 keywords: [Carousel, user input, control, node, Virtual Agent, designer, images, photos]
 breadcrumb: [Virtual Agent Designer user input controls, Virtual Agent Designer interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Carousel user input control

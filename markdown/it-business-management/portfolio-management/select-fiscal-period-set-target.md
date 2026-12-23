@@ -36,15 +36,15 @@ For information on creating a top level investment and allocating funds, see the
 
 1.  Navigate to Portfolio Planning Workbench from either of two starting points.
 
-<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d280514e106">
+<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d281966e106">
 
 Location
 
-</th><th align="left" id="d280514e109">
+</th><th align="left" id="d281966e109">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d280514e115">
+</th></tr></thead><tbody><tr><td id="d281966e115">
 
 **From application navigator**
 
@@ -54,7 +54,7 @@ Steps
 2.  From the **Portfolio** choice list, select the portfolio that you want to perform the planning for.
 
 
-</td></tr><tr><td id="d280514e148">
+</td></tr><tr><td id="d281966e148">
 
 **From the portfolio list**
 

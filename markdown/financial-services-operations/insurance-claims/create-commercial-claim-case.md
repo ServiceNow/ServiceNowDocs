@@ -28,15 +28,15 @@ Role required: sn\_ins\_claim\_cml.fnol\_representative or sn\_ins\_claim\_cml.a
 
 3.  Create a case from the commercial auto claim cases list or an interaction record.
 
-<table><thead><tr><th align="left" id="d91403e75">
+<table><thead><tr><th align="left" id="d91821e75">
 
 Option
 
-</th><th align="left" id="d91403e78">
+</th><th align="left" id="d91821e78">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d91403e84">
+</th></tr></thead><tbody><tr><td id="d91821e84">
 
 **Commercial auto claim case from the commercial auto claim case list**
 
@@ -46,7 +46,7 @@ Steps
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d91403e114">
+</td></tr><tr><td id="d91821e114">
 
 **Commercial auto claim case from an interaction record**
 

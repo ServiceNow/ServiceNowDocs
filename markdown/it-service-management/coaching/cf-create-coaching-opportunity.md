@@ -28,15 +28,15 @@ When the triggered conditions defined in a coaching opportunity are met, an asse
 
 1.  Create a coaching opportunity using the guided setup or by using the application navigator.
 
-<table id="choicetable_wfs_345_4lb"><thead><tr><th align="left" id="d405626e68">
+<table id="choicetable_wfs_345_4lb"><thead><tr><th align="left" id="d407995e68">
 
 To create using
 
-</th><th align="left" id="d405626e71">
+</th><th align="left" id="d407995e71">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d405626e77">
+</th></tr></thead><tbody><tr><td id="d407995e77">
 
 **Guided setup**
 
@@ -46,7 +46,7 @@ Do this
 2.  Go to the **Add a Coaching Opportunity** section and click **Configure**.
 
 
-</td></tr><tr><td id="d405626e113">
+</td></tr><tr><td id="d407995e113">
 
 **The Application navigator**
 

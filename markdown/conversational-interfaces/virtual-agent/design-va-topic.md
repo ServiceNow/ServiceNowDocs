@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 13
 keywords: [Virtual Agent, designer, design, topic, control, node, Now Assist, NLU, LLM, conversation]
 breadcrumb: [Getting started with Virtual Agent Designer, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Designing a Virtual Agent topic

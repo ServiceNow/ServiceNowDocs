@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 2
 keywords: [Legacy, topic, categories, Category, Conversational Analytics, dashboard, Virtual Agent]
 breadcrumb: [Topics tab, Legacy - Using the Conversational Analytics Dashboard, Legacy - Conversational Analytics Dashboard, Analyzing Virtual Agent performance, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Legacy - Topic categories

@@ -18,7 +18,7 @@ Submit incidents and requests, manage tasks, and access company resources from a
 
 This video highlights some of the capabilities of ServiceNow® mobile apps.
 
-For the full range of Now Mobile app documentation, see [Now Mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/employee-service-management/mobile-employee-experience.md) in the Employee Service Management business unit.
+For the full range of Now Mobile app documentation, see Now Mobile app in the Employee Service Management business unit.
 
 -   **Features of the Now Mobile app**
 
@@ -39,7 +39,7 @@ For the full range of Now Mobile app documentation, see [Now Mobile app](https:/
 
 -   **Access the demo**
 
-    Try the Now Mobile app demo. The demo is a curated experience designed to show how your employees can work from anywhere. For more information on the app, see [Now Mobile app demo](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/employee-service-management/sg-mobile-demo.md).
+    Try the Now Mobile app demo. The demo is a curated experience designed to show how your employees can work from anywhere. For more information on the app, see Now Mobile app demo.
 
 
 ## Base system experience with the Now Mobile app

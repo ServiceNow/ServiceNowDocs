@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-01-30"
 reading_time_minutes: 5
 breadcrumb: [Activate Virtual Agent, Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Prebuilt Virtual Agent topics, topic blocks, and ServiceNow NLU models

@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 7
 keywords: [Virtual Agent, Conversational Interfaces, Now Assist, quick start]
 breadcrumb: [Exploring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Quick start for Virtual Agent

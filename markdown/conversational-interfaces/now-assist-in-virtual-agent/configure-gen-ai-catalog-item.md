@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-01-30"
 reading_time_minutes: 5
 breadcrumb: [Configuring assistants overview, Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure Now Assist in Conversational Catalog Request
@@ -76,15 +77,15 @@ When the generative AI experience is configured for catalog item request submiss
 
     Additionally, you can customize the fallback process by configuring your own record producer or by building additional logic in a new subflow.
 
-<table id="choicetable_omj_3fl_lzb"><thead><tr><th align="left" id="d150478e313">
+<table id="choicetable_omj_3fl_lzb"><thead><tr><th align="left" id="d151709e313">
 
 Option
 
-</th><th align="left" id="d150478e316">
+</th><th align="left" id="d151709e316">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d150478e322">
+</th></tr></thead><tbody><tr><td id="d151709e322">
 
 **Configure your own record producer. For example, to change the inputs in a Virtual Agent conversation.**
 
@@ -96,7 +97,7 @@ Description
 4.  Select **Update**.
 
 
-</td></tr><tr><td id="d150478e361">
+</td></tr><tr><td id="d151709e361">
 
 **Build additional logic in a new subflow. For example, to refer to a new record producer for each business.**
 

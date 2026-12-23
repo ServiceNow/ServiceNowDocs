@@ -32,15 +32,15 @@ In the Resource Finder, search for the resources that you need, and create a pla
 
 1.  Open the Resource Plans page for a project or demand.
 
-<table id="choicetable_b5v_xq4_tcb"><thead><tr><th align="left" id="d104697e118">
+<table id="choicetable_b5v_xq4_tcb"><thead><tr><th align="left" id="d106440e118">
 
 Option
 
-</th><th align="left" id="d104697e121">
+</th><th align="left" id="d106440e121">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d104697e127">
+</th></tr></thead><tbody><tr><td id="d106440e127">
 
 **From a project**
 
@@ -51,7 +51,7 @@ Steps
 3.  In the **Resource Plan** related list, click **Manage** to open the Resources tab.
 
 
-</td></tr><tr><td id="d104697e166">
+</td></tr><tr><td id="d106440e166">
 
 **From a demand**
 
@@ -62,7 +62,7 @@ Steps
 3.  In the **Resource Plans** related list, click **Manage** to open the Resource Plans page.
 
 
-</td></tr><tr><td id="d104697e205">
+</td></tr><tr><td id="d106440e205">
 
 **From Allocation Workbench**
 

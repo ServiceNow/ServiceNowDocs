@@ -10,6 +10,11 @@ topic_type: reference
 last_updated: "2025-01-30"
 reading_time_minutes: 2
 breadcrumb: [Legacy - Conversational Analytics dashboard reference, Legacy - Conversational Analytics Dashboard, Analyzing Virtual Agent performance, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
 ---
 
 # Legacy - Conversational Analytics dashboard roles

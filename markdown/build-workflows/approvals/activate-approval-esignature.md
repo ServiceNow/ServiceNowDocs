@@ -7,7 +7,7 @@ release: yokohama
 product: Approvals
 classification: approvals
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Approval with e-signature, Classic approvals, Build workflows]
 ---

@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 3
 keywords: [Now Mobile, Virtual Agent, notifications, Android, iOS]
 breadcrumb: [Configure Virtual Agent for a ServiceNow mobile application, Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Now Mobile notification of unread chat and Virtual Agent messages

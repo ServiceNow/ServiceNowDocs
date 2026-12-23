@@ -11,6 +11,7 @@ last_updated: "2025-03-05"
 reading_time_minutes: 4
 keywords: [Virtual Agent, chat widget, interface, Service Portal, Live Agent]
 breadcrumb: [Exploring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent chat widget interface

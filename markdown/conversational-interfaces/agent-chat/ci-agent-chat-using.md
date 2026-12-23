@@ -11,6 +11,12 @@ last_updated: "2025-01-30"
 reading_time_minutes: 10
 keywords: [Using, Agent Chat, Virtual Agent, live, conversation]
 breadcrumb: [Agent Chat, Conversational Interfaces]
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
 ---
 
 # Using Agent Chat

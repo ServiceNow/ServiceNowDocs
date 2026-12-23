@@ -74,15 +74,15 @@ If you’re using Software Asset Workspace, the option to create the Smartsheet 
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d231374e387">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d232752e387">
 
 Interface
 
-</th><th align="left" id="d231374e390">
+</th><th align="left" id="d232752e390">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d231374e396">
+</th></tr></thead><tbody><tr><td id="d232752e396">
 
 **Core UI**
 
@@ -93,7 +93,7 @@ Action
 3.  Select **Smartsheet Integration Profile**.
 
 
-</td></tr><tr><td id="d231374e438">
+</td></tr><tr><td id="d232752e438">
 
 **Software Asset Workspace**
 

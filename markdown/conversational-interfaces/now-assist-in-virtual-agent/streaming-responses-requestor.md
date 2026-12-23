@@ -11,6 +11,7 @@ last_updated: "2025-05-14"
 reading_time_minutes: 2
 keywords: [Using, Now Assist, Virtual Agent, AI Search, Streaming, genius results, generative AI]
 breadcrumb: [Using Now Assist in Virtual Agent, Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Chat streaming responses

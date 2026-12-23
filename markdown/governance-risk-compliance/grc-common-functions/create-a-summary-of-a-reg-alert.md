@@ -51,15 +51,15 @@ By default, all skills exist in the global domain. When you use Now Assist in a 
 
 4.  Review the summary and complete any of the following options.
 
-<table id="choicetable_szp_rjg_d2c"><thead><tr><th align="left" id="d269273e214">
+<table id="choicetable_szp_rjg_d2c"><thead><tr><th align="left" id="d271266e214">
 
 Option
 
-</th><th align="left" id="d269273e217">
+</th><th align="left" id="d271266e217">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d269273e223">
+</th></tr></thead><tbody><tr><td id="d271266e223">
 
 **Share to additional comments**
 
@@ -67,7 +67,7 @@ Description
 
 Select the **Share to additional comments** button to launch the Summarized result in an editor window. You can modify or review the summary and make any necessary corrections to improve its accuracy and completeness.
 
-</td></tr><tr><td id="d269273e238">
+</td></tr><tr><td id="d271266e238">
 
 **View more**
 
@@ -75,7 +75,7 @@ Select the **Share to additional comments** button to launch the Summarized resu
 
 Select this link to expand the summary.
 
-</td></tr><tr><td id="d269273e247">
+</td></tr><tr><td id="d271266e247">
 
 **View less**
 
@@ -83,7 +83,7 @@ Select this link to expand the summary.
 
 Select this link to collapse the summary.
 
-</td></tr><tr><td id="d269273e256">
+</td></tr><tr><td id="d271266e256">
 
 **Provide feedback**
 
@@ -93,7 +93,7 @@ Select the helpful icon \[Omitted image "72a5ea526cfdc6f1d39fdf5dccc2210239861f9
 
  **Note:** Feedback improves the generative AI model and can help to improve future versions of this skill.
 
-</td></tr><tr><td id="d269273e282">
+</td></tr><tr><td id="d271266e282">
 
 **Copy the summary**
 
@@ -101,7 +101,7 @@ Select the helpful icon \[Omitted image "72a5ea526cfdc6f1d39fdf5dccc2210239861f9
 
 Select the copy icon \[Omitted image "69608f7f763813895c1d1b5adb3149aa76b34371.png"\] Alt text: to copy the summary to the clipboard.
 
-</td></tr><tr><td id="d269273e299">
+</td></tr><tr><td id="d271266e299">
 
 **Regenerate the summary**
 

@@ -52,15 +52,15 @@ Exclusion rules must be unique within a domain. An attempted duplicate submissio
 
 3.  On the **Add Row** form, configure the fields according to the following guidance.
 
-<table id="choicetable_kb3_lpm_ddc"><thead><tr><th align="left" id="d323862e188">
+<table id="choicetable_kb3_lpm_ddc"><thead><tr><th align="left" id="d325823e188">
 
 Rule type
 
-</th><th align="left" id="d323862e191">
+</th><th align="left" id="d325823e191">
 
 Fields
 
-</th></tr></thead><tbody><tr><td id="d323862e197">
+</th></tr></thead><tbody><tr><td id="d325823e197">
 
 **Exact Match**
 
@@ -71,7 +71,7 @@ Fields
 -   **Order**: Optional. See the previous explanation.
 
 
-</td></tr><tr><td id="d323862e223">
+</td></tr><tr><td id="d325823e223">
 
 **Pattern Match**
 

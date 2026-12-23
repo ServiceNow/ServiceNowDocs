@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-03-06"
 reading_time_minutes: 9
 breadcrumb: [Localization options for Virtual Agent, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Using language detection and dynamic machine translation in Virtual Agent enhanced chat conversations

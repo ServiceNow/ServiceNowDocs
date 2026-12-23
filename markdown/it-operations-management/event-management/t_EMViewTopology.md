@@ -35,15 +35,15 @@ You can open a service map from these places:
     2.  Next to the service, click **View Map**.
 2.  Do one or more of the following.
 
-<table><thead><tr><th align="left" id="d600738e128">
+<table><thead><tr><th align="left" id="d603408e128">
 
 Option
 
-</th><th align="left" id="d600738e131">
+</th><th align="left" id="d603408e131">
 
 action
 
-</th></tr></thead><tbody><tr><td id="d600738e137">
+</th></tr></thead><tbody><tr><td id="d603408e137">
 
 **View alerts for a CI by type and severity**
 
@@ -53,7 +53,7 @@ In the service map:1.  Click a CI tile.
 2.  Below the map, click the **Alerts** tab and review the listed alerts.
 
 
-</td></tr><tr><td id="d600738e158">
+</td></tr><tr><td id="d603408e158">
 
 **View changes to a CI in a discovered service**
 
@@ -63,7 +63,7 @@ In the service map:1.  Click a CI tile.
 2.  Below the map, click the **Changes** tab.
 
 
-</td></tr><tr><td id="d600738e179">
+</td></tr><tr><td id="d603408e179">
 
 **Show alert bindings to CIs**
 
@@ -74,7 +74,7 @@ In the service map:1.  Click a CI tile.
 3.  Below the map, click the **Affected CIs** tab.
 
 
-</td></tr><tr><td id="d600738e212">
+</td></tr><tr><td id="d603408e212">
 
 **View CI properties**
 
@@ -85,7 +85,7 @@ In the service map:1.  Click a CI tile.
 3.  If you want to view more detailed information, scroll to the end of the pane and click **Detailed Properties**.
 
 
-</td></tr><tr><td id="d600738e240">
+</td></tr><tr><td id="d603408e240">
 
 **Show the impact rules for a CI**
 
@@ -95,7 +95,7 @@ In the service map:1.  Click a CI that has a severity.
 2.  Below the service map, click the **Impact** tab and review the listed impact rules.
 
 
-</td></tr><tr><td id="d600738e261">
+</td></tr><tr><td id="d603408e261">
 
 **Show alert details for networks or storage for a service**
 
@@ -105,7 +105,7 @@ In the service map: 1.  Right-click a path between CIs.
 2.  Select **Show network path**or **Show storage path**.
 
 
-</td></tr><tr><td id="d600738e285">
+</td></tr><tr><td id="d603408e285">
 
 **Display additional information for CIs**
 
@@ -115,7 +115,7 @@ In the service map header: 1.  Click the additional actions menu icon \[Omitted 
 2.  You can select the **Map Indicators** for additional information that you want to view.
 
 
-</td></tr><tr><td id="d600738e311">
+</td></tr><tr><td id="d603408e311">
 
 **Remediate a CI**
 

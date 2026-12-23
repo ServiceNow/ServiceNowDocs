@@ -7,7 +7,7 @@ release: yokohama
 topic_type: reference
 last_updated: "2025-11-21"
 reading_time_minutes: 2
-breadcrumb: [Available patches and hotfixes, Learn about the Yokohama release, Yokohama release notes]
+breadcrumb: [Patches and hotfixes, Learn about the Yokohama release, Yokohama release notes]
 ---
 
 # Yokohama Patch 9 Hotfix 1
@@ -90,5 +90,5 @@ Unless any exceptions are noted, you can safely upgrade to this release version 
 -   [Yokohama security and notable fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/yokohama-security-notables.md)
 -   [All other Yokohama fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/yokohama-all-other-fixes.md)
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/available-versions.md)
 

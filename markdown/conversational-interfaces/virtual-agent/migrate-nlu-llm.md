@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-01-30"
 reading_time_minutes: 8
 breadcrumb: [Migrating NLU/keyword Virtual Agent topics to LLM topics, Getting started with Virtual Agent Designer, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Migrate NLU topics to LLM topics
@@ -107,15 +108,15 @@ Current topic descriptions are used as the LLM topic descriptions rather than us
 
     **Note:** The display name, not the internal name, of the new LLM topics appears. The display name of the new LLM topics matches the existing NLU topic's display name. If you select the LLM topic link, you are redirected to that topic in Virtual Agent Designer through a new browser tab or window. For additional information about strong LLM topic descriptions, see [LLM description and instruction guidelines for Virtual Agent topics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/conversational-interfaces/virtual-agent/va-llm-instruction-guidelines.md).
 
-<table id="choicetable_vjq_sfm_wbc"><thead><tr><th align="left" id="d109075e502">
+<table id="choicetable_vjq_sfm_wbc"><thead><tr><th align="left" id="d110094e502">
 
 Option
 
-</th><th align="left" id="d109075e505">
+</th><th align="left" id="d110094e505">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d109075e511">
+</th></tr></thead><tbody><tr><td id="d110094e511">
 
 **Edit topic description**
 
@@ -130,7 +131,7 @@ All topic descriptions, either migrated from the existing NLU topic description 
 4.  Repeat this process until all topic descriptions are reviewed and edited.
 
 
-</td></tr><tr><td id="d109075e543">
+</td></tr><tr><td id="d110094e543">
 
 **Edit topic description and test utterances**
 

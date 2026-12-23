@@ -32,15 +32,15 @@ Role required: wm\_technician\_sales\_write
 
 2.  Create a sales opportunity.
 
-<table id="choicetable_z2w_ytf_ytb"><thead><tr><th align="left" id="d81956e88">
+<table id="choicetable_z2w_ytf_ytb"><thead><tr><th align="left" id="d82759e88">
 
 From
 
-</th><th align="left" id="d81956e91">
+</th><th align="left" id="d82759e91">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d81956e97">
+</th></tr></thead><tbody><tr><td id="d82759e97">
 
 **My Work**
 
@@ -52,7 +52,7 @@ Do this
 4.  Tap **Create opportunity**.
 
 
-</td></tr><tr><td id="d81956e136">
+</td></tr><tr><td id="d82759e136">
 
 **My Work**
 
@@ -63,7 +63,7 @@ Do this
 3.  In the **Related** tab, tap **Create opportunity**.
 
 
-</td></tr><tr><td id="d81956e169">
+</td></tr><tr><td id="d82759e169">
 
 **Sales**
 

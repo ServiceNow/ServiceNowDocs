@@ -109,15 +109,13 @@ Sales process manager
 </td></tr></tbody>
 </table>You can assign roles to users and groups using either guided setup or through the following user administration features:
 
--   [Assign a role to a user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/t_AssignARoleToAUser.md)
--   [Assign a role to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/t_AssignRoleToGroup.md)
+-   
+-   
 
 **Related topics**  
 
 
-[Creating users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/ua-creating-users.md)
-
-[Creating groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/ua-creating-groups.md)
+[bundle-platadm.ua-creating-users]
 
 [Components installed with Lead-to-Cash Process Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/order-management/components-installed-lead-cash-process-management.md)
 

@@ -50,15 +50,15 @@ You can export the usage reports for Microsoft Copilot, Visio Online, and Projec
 
 6.  From a web browser, open your ServiceNow instance.
 
-<table id="choicetable_yzk_rml_bcc"><thead><tr><th align="left" id="d279565e202">
+<table id="choicetable_yzk_rml_bcc"><thead><tr><th align="left" id="d280918e202">
 
 Interface
 
-</th><th align="left" id="d279565e205">
+</th><th align="left" id="d280918e205">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d279565e211">
+</th></tr></thead><tbody><tr><td id="d280918e211">
 
 **Core UI**
 
@@ -66,7 +66,7 @@ Action
 
 Open the Integration Profiles \[samp\_sw\_subscription\_profile\] table.Integration profiles open in the list view.
 
-</td></tr><tr><td id="d279565e223">
+</td></tr><tr><td id="d280918e223">
 
 **Software Asset Workspace**
 
@@ -79,15 +79,15 @@ Open the Integration Profiles \[samp\_sw\_subscription\_profile\] table.Integrat
 </td></tr></tbody>
 </table>7.  Apply filters to open integration profiles for a specific Tenant id for which you want to upload the usage reports.
 
-<table id="choicetable_np5_wnl_bcc"><thead><tr><th align="left" id="d279565e269">
+<table id="choicetable_np5_wnl_bcc"><thead><tr><th align="left" id="d280918e269">
 
 Interface
 
-</th><th align="left" id="d279565e272">
+</th><th align="left" id="d280918e272">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d279565e278">
+</th></tr></thead><tbody><tr><td id="d280918e278">
 
 **Core UI**
 
@@ -98,7 +98,7 @@ Action
 3.  Select **Run**.
 
 
-</td></tr><tr><td id="d279565e306">
+</td></tr><tr><td id="d280918e306">
 
 **Software Asset Workspace**
 
@@ -114,15 +114,15 @@ Action
 </td></tr></tbody>
 </table>8.  Add the usage reports to an integration profile.
 
-<table id="choicetable_my4_mcm_bcc"><thead><tr><th align="left" id="d279565e358">
+<table id="choicetable_my4_mcm_bcc"><thead><tr><th align="left" id="d280918e358">
 
 Interface
 
-</th><th align="left" id="d279565e361">
+</th><th align="left" id="d280918e361">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d279565e367">
+</th></tr></thead><tbody><tr><td id="d280918e367">
 
 **Core UI**
 
@@ -136,7 +136,7 @@ Action
 6.  The uploaded CSV files appear next to the Manage Attachments icon.
 
 
-</td></tr><tr><td id="d279565e407">
+</td></tr><tr><td id="d280918e407">
 
 **Software Asset Workspace**
 

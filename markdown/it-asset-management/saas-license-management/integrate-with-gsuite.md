@@ -208,15 +208,15 @@ If you’re using Software Asset Workspace, the option to create the Google Work
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d49346e698">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d50865e698">
 
 Interface
 
-</th><th align="left" id="d49346e701">
+</th><th align="left" id="d50865e701">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d49346e707">
+</th></tr></thead><tbody><tr><td id="d50865e707">
 
 **Core UI**
 
@@ -227,7 +227,7 @@ Action
 3.  Select **Google Workspace Integration Profile**.
 
 
-</td></tr><tr><td id="d49346e749">
+</td></tr><tr><td id="d50865e749">
 
 **Software Asset Workspace**
 

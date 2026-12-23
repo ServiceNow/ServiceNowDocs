@@ -36,15 +36,15 @@ Review and prioritize the items in the Prioritization, Kanban, or Hierarchy tab 
 
 3.  From the Prioritization tab or any other tab, mark a planning item as In Review or Prioritized.
 
-<table id="choicetable_knp_gs5_dwb"><thead><tr><th align="left" id="d70736e132">
+<table id="choicetable_knp_gs5_dwb"><thead><tr><th align="left" id="d72528e132">
 
 Tab
 
-</th><th align="left" id="d70736e135">
+</th><th align="left" id="d72528e135">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d70736e141">
+</th></tr></thead><tbody><tr><td id="d72528e141">
 
 **Prioritization**
 
@@ -54,7 +54,7 @@ Update the **Planning state** field of the item.
 
  \[Omitted image "backlog-planning-state.png"\] Alt text: Planning state update in Prioritization page.
 
-</td></tr><tr><td id="d70736e163">
+</td></tr><tr><td id="d72528e163">
 
 **Kanban**
 
@@ -64,7 +64,7 @@ Move the item card into the **Prioritized** lane.
 
  \[Omitted image "kanban-prioritize-item.png"\] Alt text: Prioritize item in kanban view
 
-</td></tr><tr><td id="d70736e185">
+</td></tr><tr><td id="d72528e185">
 
 **Hierarchy**
 

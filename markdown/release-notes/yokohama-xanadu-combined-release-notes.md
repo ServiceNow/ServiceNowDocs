@@ -1,5 +1,5 @@
 ---
-title: Combined product release notes for upgrades from Xanadu to Yokohama
+title: Upgrade from Xanadu
 description: To help you upgrade from Xanadu to Yokohama, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/yokohama/release-notes/yokohama-xanadu-combined-release-notes.html
@@ -10,7 +10,7 @@ reading_time_minutes: 6
 breadcrumb: [Release notes for upgrading from Xanadu, Learn about the Yokohama release, Yokohama release notes]
 ---
 
-# Combined product release notes for upgrades from Xanadu to Yokohama
+# Upgrade from Xanadu
 
 To help you upgrade from Xanadu to Yokohama, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 
@@ -113,14 +113,6 @@ AI Analytics
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-aianalytics-release-notes.html)
-
-</td></tr><tr><td>
-
-AI Control Tower
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-aicontroltower-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -393,6 +385,14 @@ Contract Management Pro for Legal Service Delivery
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-contractmanagementproforlegalservicedelivery-release-notes.html)
+
+</td></tr><tr><td>
+
+Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-controltower-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1100,67 +1100,11 @@ Now Assist AI agents
 
 </td></tr><tr><td>
 
-Now Assist for Creator
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistforcreator-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Customer Service Management \(CSM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistforcustomerservicemanagementcsm-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Enterprise Architecture \(EA\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistforenterprisearchitectureea-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Field Service Management \(FSM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistforfieldservicemanagementfsm-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Financial Services Operations \(FSO\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistforfinancialservicesoperationsfso-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Hardware Asset Management \(HAM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistforhardwareassetmanagementham-release-notes.html)
-
-</td></tr><tr><td>
-
 Now Assist for IT Operations Management \(ITOM\)
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistforitoperationsmanagementitom-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for IT Service Management \(ITSM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistforitservicemanagementitsm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1177,22 +1121,6 @@ Now Assist for Source-to-Pay Operations
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistforsourcetopayoperations-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Strategic Portfolio Management \(SPM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistforstrategicportfoliomanagementspm-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Telecommunications, Media and Technology \(TMT\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-nowassistfortelecommunicationsmediaandtechnologytmt-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1793,6 +1721,14 @@ ServiceNow Otto for HR Service Delivery \(HRSD\)
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-servicenowottoforhrservicedeliveryhrsd-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow Otto for IT Operations Management \(ITOM\)
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/yokohama/delta-xanadu-yokohama/yokohama-xanadu-servicenowottoforitoperationsmanagementitom-release-notes.html)
 
 </td></tr><tr><td>
 

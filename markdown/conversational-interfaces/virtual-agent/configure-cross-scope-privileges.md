@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 1
 keywords: [Virtual Agent, Cross-scope, privileges, topic block, custom control]
 breadcrumb: [Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create cross-scope access privileges for topic blocks and custom controls

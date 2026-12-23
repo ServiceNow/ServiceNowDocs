@@ -42,15 +42,15 @@ For more information on how an admin configures which survey field type should d
 
 3.  To open surveys,
 
-<table id="choicetable_adf_tqn_lfc"><thead><tr><th align="left" id="d747973e147">
+<table id="choicetable_adf_tqn_lfc"><thead><tr><th align="left" id="d752015e147">
 
 Section
 
-</th><th align="left" id="d747973e150">
+</th><th align="left" id="d752015e150">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d747973e156">
+</th></tr></thead><tbody><tr><td id="d752015e156">
 
 **My Surveys**
 
@@ -58,7 +58,7 @@ Steps
 
 Tap **My Assessments and Surveys**.All surveys that were downloaded before you went offline are listed.
 
-</td></tr><tr><td id="d747973e170">
+</td></tr><tr><td id="d752015e170">
 
 **Inspections**
 

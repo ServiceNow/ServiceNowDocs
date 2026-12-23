@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 2
 keywords: [getgreetingmessage, define greeting, live chat automated greetings, greeting message for customers, live chat greetings, greeting words, servicenow virtual agent greeting message, facebook messenger greeting examples, custom greetings and setup servicenow]
 breadcrumb: [Working with setup topics, Setting up chat experiences for Virtual Agent users, Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Change the Virtual Agent greeting messages in the Greeting setup topic

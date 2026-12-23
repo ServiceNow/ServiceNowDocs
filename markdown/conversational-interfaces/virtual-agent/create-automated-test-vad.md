@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 2
 keywords: [Automated, Test, Virtual Agent, designer, om.glide.cs.atf]
 breadcrumb: [Automated testing for Virtual Agent topics that use NLU topic discovery, Testing NLU/Keyword topics, Getting started with Virtual Agent Designer, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create an automated test in Virtual Agent Designer
@@ -53,15 +54,15 @@ As you work on a published topic, setup topic, or small talk topic, use the **Te
 
 7.  Perform one of the following actions.
 
-<table id="choicetable_ezr_zt3_w5b"><thead><tr><th align="left" id="d134793e239">
+<table id="choicetable_ezr_zt3_w5b"><thead><tr><th align="left" id="d135938e239">
 
 Option
 
-</th><th align="left" id="d134793e242">
+</th><th align="left" id="d135938e242">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d134793e248">
+</th></tr></thead><tbody><tr><td id="d135938e248">
 
 **Discard the test case**
 
@@ -72,7 +73,7 @@ Description
 
 The test case is discarded and the testing conversation restarts.
 
-</td></tr><tr><td id="d134793e271">
+</td></tr><tr><td id="d135938e271">
 
 **Save the test case**
 

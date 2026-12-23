@@ -16,7 +16,7 @@ Review the playbooks that are available with Financial Services Operations appli
 
 ## Before you begin
 
-Ensure that the scope is selected for the application for which you are configuring a playbook. For more information, see [Application picker](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/application-development/c_ApplicationPicker.md).
+Ensure that the scope is selected for the application for which you are configuring a playbook. For more information, see Application picker.
 
 Role required: Based on the application that you are configuring, you need the following roles:
 

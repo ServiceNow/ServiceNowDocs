@@ -50,7 +50,7 @@ Participants \(shared with editing rights\) in an exploration can work together 
 
 6.  Select one of the following options.
 
-<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d192777e185">
+<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d193790e185">
 
 **Add as viewer**
 
@@ -58,7 +58,7 @@ Participants \(shared with editing rights\) in an exploration can work together 
 
 Grant only viewing rights to the users you are sharing the exploration with. They cannot edit it.
 
-</td></tr><tr><td id="d192777e194">
+</td></tr><tr><td id="d193790e194">
 
 **Add as editor**
 

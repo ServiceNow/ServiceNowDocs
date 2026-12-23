@@ -32,15 +32,15 @@ By default, the override capacity is valid for 12 hours. Administrator can chang
 
 2.  Navigate to an agent's profile.
 
-<table id="choicetable_yv3_zcw_knb"><thead><tr><th align="left" id="d228685e87">
+<table id="choicetable_yv3_zcw_knb"><thead><tr><th align="left" id="d231184e87">
 
 To set the override capacity
 
-</th><th align="left" id="d228685e90">
+</th><th align="left" id="d231184e90">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d228685e96">
+</th></tr></thead><tbody><tr><td id="d231184e96">
 
 **From Channels**
 
@@ -51,7 +51,7 @@ Do this
 3.  Click an agent's record.
 
 
-</td></tr><tr><td id="d228685e120">
+</td></tr><tr><td id="d231184e120">
 
 **From Teams**
 

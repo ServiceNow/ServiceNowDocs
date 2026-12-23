@@ -29,7 +29,7 @@ Role required: sn\_bom\_credit\_card.dispute\_agent, sn\_bom\_credit\_card.dispu
 
 You can use the Now Assist panel in Financial Services Workspace to request a case summary.
 
-For more information about the Now Assist panel, see [Now Assist panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/intelligent-experiences/now-assist-panel-overview.md). For information about activating the Now Assist panel, see [Activate Now Assist panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/intelligent-experiences/activate-now-assist-panel.md).
+For more information about the Now Assist panel, see . For information about activating the Now Assist panel, see .
 
 ## Procedure
 
@@ -43,15 +43,15 @@ For more information about the Now Assist panel, see [Now Assist panel](https://
 
 4.  After you request the generative AI capabilities, summarize a case or use the Help resolve friendly fraud agentic workflow.
 
-<table id="choicetable_zrx_zlr_mbc"><thead><tr><th align="left" id="d27645e225">
+<table id="choicetable_zrx_zlr_mbc"><thead><tr><th align="left" id="d28226e223">
 
 Option
 
-</th><th align="left" id="d27645e228">
+</th><th align="left" id="d28226e226">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d27645e234">
+</th></tr></thead><tbody><tr><td id="d28226e232">
 
 **Summarize a case**
 
@@ -62,7 +62,7 @@ Description
 3.  In the Now Assist panel, select **Summarize a record**.
 
 
-</td></tr><tr><td id="d27645e270">
+</td></tr><tr><td id="d28226e268">
 
 **Use the Help resolve friendly fraud agentic workflow**
 

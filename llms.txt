@@ -47,7 +47,6 @@ Each folder within the `markdown` directory is a separate publication. The index
 - [Governance, Risk, and Compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/governance-risk-compliance/index.md)
 - [Public Sector Digital Services (PSDS)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/government-industry/index.md)
 - [Healthcare and Life Sciences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/healthcare-life-sciences/index.md)
-- [Industrial Connected Workforce](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/industrial-connected-workforce/index.md)
 - [CRM and Industry Products](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/industry-products/index.md)
 - [Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/impact/index.md)
 - [IT Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/it-asset-management/index.md)

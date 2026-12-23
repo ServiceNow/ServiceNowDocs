@@ -1,16 +1,16 @@
 ---
-title: Available patches and hotfixes
+title: Patches and hotfixes
 description: The Yokohama family includes patches and hotfixes.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/yokohama/release-notes/available-versions.html
 release: yokohama
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 11
 breadcrumb: [Learn about the Yokohama release, Yokohama release notes]
 ---
 
-# Available patches and hotfixes
+# Patches and hotfixes
 
 The Yokohama family includes patches and hotfixes.
 
@@ -26,9 +26,8 @@ Targets are subject to change prior to patching. Target versions change only if 
 
 |Releases|Patch target option|Release notes|
 |--------|-------------------|-------------|
-|Australia|[Australia Patch 5b W44](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3228436)|[Australia](https://www.servicenow.com/docs/r/australia/release-notes/available-versions.html)|
-|Zurich|[Zurich Patch 5a W44](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3228388)|[Zurich](https://www.servicenow.com/docs/r/zurich/release-notes/available-versions.html)|
-|Yokohama|[Yokohama Patch 13 Hotfix 5a W45](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3230085)|[Yokohama](https://www.servicenow.com/docs/r/yokohama/release-notes/available-versions.html)|
+|Australia|[Australia Patch 5c W51](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241736)|[Australia](https://www.servicenow.com/docs/r/australia/release-notes/available-versions.html)|
+|Zurich|[Zurich Patch 12b W51](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241324)|[Zurich](https://www.servicenow.com/docs/r/zurich/release-notes/available-versions.html)|
 
 ## Available versions
 
@@ -51,6 +50,54 @@ Released on
 Availability
 
 </th></tr></thead><tbody><tr><td>
+
+[Yokohama Patch 13 Hotfix 5a W51](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3242611)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/17
+
+</td><td>
+
+Available
+
+</td></tr><tr><td>
+
+[Yokohama Patch 13 Hotfix 5a W50](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3240038)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/10
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
+
+[Yokohama Patch 13 Hotfix 5a W47](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3238308)
+
+</td><td>
+
+Hotfix
+
+</td><td>
+
+2026/12/01
+
+</td><td>
+
+Unavailable
+
+</td></tr><tr><td>
 
 [Yokohama Patch 13 Hotfix 5a W45](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3230085)
 

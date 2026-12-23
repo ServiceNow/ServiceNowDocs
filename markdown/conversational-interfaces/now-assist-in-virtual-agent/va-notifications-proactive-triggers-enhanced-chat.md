@@ -11,6 +11,7 @@ last_updated: "2025-04-01"
 reading_time_minutes: 2
 keywords: [Using, Now Assist, Virtual Agent, AI Search, Proactive triggers, Notifications, genius results, generative AI]
 breadcrumb: [Enhanced chat, Using Now Assist in Virtual Agent, Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Proactive triggers and Virtual Agent notifications in enhanced chat

@@ -120,15 +120,15 @@ Template used for this skill.
 </td></tr></tbody>
 </table>5.  Define the user roles that can access the skill by selecting **Define access** and specifying a User access option.
 
-<table id="choicetable_mvq_4wl_tgc"><thead><tr><th align="left" id="d34260e344">
+<table id="choicetable_mvq_4wl_tgc"><thead><tr><th align="left" id="d36467e344">
 
 Option
 
-</th><th align="left" id="d34260e347">
+</th><th align="left" id="d36467e347">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d34260e353">
+</th></tr></thead><tbody><tr><td id="d36467e353">
 
 **Any authenticated user**
 
@@ -136,7 +136,7 @@ Description
 
 Any user that has successfully logged in can access this skill.
 
-</td></tr><tr><td id="d34260e362">
+</td></tr><tr><td id="d36467e362">
 
 **Select Roles**
 

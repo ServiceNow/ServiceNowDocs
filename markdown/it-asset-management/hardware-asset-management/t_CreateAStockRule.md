@@ -24,15 +24,15 @@ Role required: inventory\_admin
 
 1.  Create a stock rule.
 
-<table id="choicetable_ggf_c2c_tfc"><thead><tr><th align="left" id="d192579e57">
+<table id="choicetable_ggf_c2c_tfc"><thead><tr><th align="left" id="d193986e57">
 
 Interface
 
-</th><th align="left" id="d192579e60">
+</th><th align="left" id="d193986e60">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d192579e66">
+</th></tr></thead><tbody><tr><td id="d193986e66">
 
 **Core UI**
 
@@ -42,7 +42,7 @@ Action
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d192579e102">
+</td></tr><tr><td id="d193986e102">
 
 **Hardware Asset Workspace**
 

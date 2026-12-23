@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 5
 keywords: [Auto-generate, manifest, file, uploading, Microsoft, Teams, MSTeams, Virtual Agent, self-configured bot]
 breadcrumb: [Integrating Virtual Agent with Microsoft Teams using the self-configured bot, Specialized Virtual Agent integrations for Microsoft Teams, Integrating Virtual Agent with Microsoft Teams, Integrating Virtual Agent with messaging apps, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Auto-generate the manifest file for uploading on Microsoft Teams

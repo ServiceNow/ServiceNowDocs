@@ -32,15 +32,15 @@ When you receive assets:
 
 1.  View purchase orders.
 
-<table id="choicetable_jg3_j33_4xb"><thead><tr><th align="left" id="d335120e71">
+<table id="choicetable_jg3_j33_4xb"><thead><tr><th align="left" id="d337547e71">
 
 UI
 
-</th><th align="left" id="d335120e74">
+</th><th align="left" id="d337547e74">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d335120e80">
+</th></tr></thead><tbody><tr><td id="d337547e80">
 
 **Core UI**
 
@@ -48,7 +48,7 @@ Action
 
 Navigate to **All** &gt; **Procurement** &gt; **Orders** &gt; **Purchase Orders**.
 
-</td></tr><tr><td id="d335120e104">
+</td></tr><tr><td id="d337547e104">
 
 **Hardware Asset Workspace**
 
@@ -58,7 +58,7 @@ Navigate to **All** &gt; **Procurement** &gt; **Orders** &gt; **Purchase Orders*
 2.  Select the **Purchase orders** tab.
 
 
-</td></tr><tr><td id="d335120e137">
+</td></tr><tr><td id="d337547e137">
 
 **Enterprise Asset WorkWorkspace**
 
@@ -68,7 +68,7 @@ Navigate to **All** &gt; **Procurement** &gt; **Orders** &gt; **Purchase Orders*
 2.  Select the **Purchase orders** tab.
 
 
-</td></tr><tr><td id="d335120e170">
+</td></tr><tr><td id="d337547e170">
 
 **OT Asset Workspace**
 

@@ -32,15 +32,15 @@ Role required: wm\_agent or wm\_dispatcher
 
 5.  Do one of the following.
 
-<table id="choicetable_xjd_bdv_khb"><thead><tr><th align="left" id="d108509e93">
+<table id="choicetable_xjd_bdv_khb"><thead><tr><th align="left" id="d109279e93">
 
 To
 
-</th><th align="left" id="d108509e96">
+</th><th align="left" id="d109279e96">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d108509e102">
+</th></tr></thead><tbody><tr><td id="d109279e102">
 
 **View all work orders related to this asset**
 
@@ -52,7 +52,7 @@ Do this
     -   To view all upcoming work orders, click **Upcoming Work Orders**.
 
 
-</td></tr><tr><td id="d108509e137">
+</td></tr><tr><td id="d109279e137">
 
 **Create a work order for this asset**
 

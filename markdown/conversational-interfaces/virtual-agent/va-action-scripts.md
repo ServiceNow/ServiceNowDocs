@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-03-03"
 reading_time_minutes: 9
 breadcrumb: [Supported Virtual Agent and Agent Chat features for custom chat integrations, Creating conversational custom chat integrations in Virtual Agent, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent action scripts
