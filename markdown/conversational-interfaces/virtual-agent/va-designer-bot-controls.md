@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-01-30"
 reading_time_minutes: 2
 breadcrumb: [Virtual Agent feature support in Microsoft Teams conversations, Integrating Virtual Agent with Microsoft Teams, Integrating Virtual Agent with messaging apps, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent Designer user input and bot response controls in Microsoft Teams

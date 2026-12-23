@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 2
 keywords: [sidebar, Virtual Agent, activity stream, Polaris, Core UI, discussion, tile]
 breadcrumb: [Exploring Sidebar, Sidebar, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Activity stream in Sidebar

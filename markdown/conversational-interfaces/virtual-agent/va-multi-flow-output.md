@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-01-30"
 reading_time_minutes: 2
 breadcrumb: [Virtual Agent Designer bot responses, Virtual Agent Designer interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Multi-response bot response control

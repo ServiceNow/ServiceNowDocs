@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-04-03"
 reading_time_minutes: 2
 breadcrumb: [Create a chat assistant, View assistants, Configuring assistants overview, Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Mobile app prerequisites for enhanced chat

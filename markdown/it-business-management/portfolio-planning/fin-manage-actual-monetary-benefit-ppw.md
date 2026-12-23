@@ -33,15 +33,15 @@ Capture the actual benefit from the planned benefits to measure revenue and calc
 
 4.  Capture actual monetary benefits using one of the following options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d53879e101">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d55687e101">
 
 Option
 
-</th><th align="left" id="d53879e104">
+</th><th align="left" id="d55687e104">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d53879e110">
+</th></tr></thead><tbody><tr><td id="d55687e110">
 
 **Using Monetary benefit plan related list**
 
@@ -52,7 +52,7 @@ Procedure
 3.  Select the value from the **Entered benefit** field.
 
 
-</td></tr><tr><td id="d53879e140">
+</td></tr><tr><td id="d55687e140">
 
 **Using finanicals record page**
 

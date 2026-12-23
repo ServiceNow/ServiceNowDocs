@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-01-30"
 reading_time_minutes: 1
 breadcrumb: [Sidebar and Slack, Configuring Sidebar, Sidebar, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrate Sidebar and Slack

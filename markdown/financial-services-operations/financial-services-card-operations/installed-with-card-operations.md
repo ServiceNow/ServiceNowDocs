@@ -45,7 +45,7 @@ Enables the extension of tables from the Customer Service Management application
 |-----------------|-----------|
 |Financial Services Operations Core|Stores the customer data that is needed to make credit card requests. For more information, see [Financial Services Operations Core](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/financial-services-operations-core-data-model.md).|
 |Financial Services Credit Operations|Enables management of Credit Risk Assessment tasks that are used in the card operations workflows. For more information, see [Components installed with Financial Services Credit Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/financial-services-credit-operations/installed-with-credit-assessment.md).|
-|Guided Decisions Experience|Allows customers to use Guided Decisions with Playbooks, Recommended Actions, and other features. For more information, see [Configuring Guided Decisions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/customer-service-management/setting-up-guided-decisions.md)|
+|Guided Decisions Experience|Allows customers to use Guided Decisions with Playbooks, Recommended Actions, and other features. For more information, see |
 |Document Processor|Enables management of document services tasks that are used in card operations workflows. For more information, see [Integrating with Document Processor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/financial-services-operations/integrating-with-document-processor.md).|
 
 ## Roles installed

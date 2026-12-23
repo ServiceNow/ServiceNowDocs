@@ -35,15 +35,15 @@ Role required: discovery\_admin
 
     **Note:** Only Informers with the value Upgrade Pending in the **Upgrade Status** field can be upgraded. The running status of the Informers must be either Up or Paused.
 
-<table id="choicetable_l24_ctl_sbc"><thead><tr><th align="left" id="d102889e159">
+<table id="choicetable_l24_ctl_sbc"><thead><tr><th align="left" id="d105648e159">
 
 Upgrade
 
-</th><th align="left" id="d102889e162">
+</th><th align="left" id="d105648e162">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d102889e168">
+</th></tr></thead><tbody><tr><td id="d105648e168">
 
 **One Informer**
 
@@ -53,7 +53,7 @@ Steps
 2.  In the Related Links section of the form, select **Upgrade Informer**.
 
 
-</td></tr><tr><td id="d102889e189">
+</td></tr><tr><td id="d105648e189">
 
 **Multiple Informers**
 

@@ -11,6 +11,7 @@ last_updated: "2025-09-25"
 reading_time_minutes: 1
 keywords: [virtual agent, promoted, asset, condition, builder]
 breadcrumb: [Getting started with Virtual Agent Designer, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Add a condition builder to promoted assets

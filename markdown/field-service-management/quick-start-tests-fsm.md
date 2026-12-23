@@ -415,5 +415,5 @@ Yokohama
 </table>**Related topics**  
 
 
-[bundle-cadev.quick-start-tests]
+[Quick start tests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/application-development/quick-start-tests.md)
 

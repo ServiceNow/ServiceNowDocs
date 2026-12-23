@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 4
 keywords: [Legacy, Virtual Agent, Designer, conversations, tab, sys\_cs\_conversation, chat\_analytics\_viewer, chat analytics viewer, filtering, transcript, details]
 breadcrumb: [Legacy - Using the Conversational Analytics Dashboard, Legacy - Conversational Analytics Dashboard, Analyzing Virtual Agent performance, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Legacy - Conversations tab

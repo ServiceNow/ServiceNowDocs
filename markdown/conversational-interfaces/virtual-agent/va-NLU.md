@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-06-06"
 reading_time_minutes: 8
 breadcrumb: [Exploring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Natural Language Understanding \(NLU\) topic discovery in Virtual Agent

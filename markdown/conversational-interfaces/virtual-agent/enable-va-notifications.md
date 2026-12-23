@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 1
 keywords: [Virtual Agent, notifications, channels]
 breadcrumb: [Configuring Virtual Agent notifications, Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Enable Virtual Agent notifications

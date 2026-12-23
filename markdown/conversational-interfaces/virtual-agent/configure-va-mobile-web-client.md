@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-01-30"
 reading_time_minutes: 3
 breadcrumb: [Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure Virtual Agent for a ServiceNow mobile application

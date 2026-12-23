@@ -11,6 +11,7 @@ last_updated: "2025-06-20"
 reading_time_minutes: 4
 keywords: [AI agent]
 breadcrumb: [Exploring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Agentic conversations in Virtual Agent

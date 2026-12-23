@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 1
 keywords: [MS, Microsoft, Teams, Virtual Agent, self-configured, conversational integration, remove integration]
 breadcrumb: [Integrating Virtual Agent with Microsoft Teams, Integrating Virtual Agent with messaging apps, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Remove Conversational Integration with Microsoft Teams

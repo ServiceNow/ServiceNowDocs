@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-03-19"
 reading_time_minutes: 1
 breadcrumb: [Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Creating conversational custom chat integrations in Virtual Agent

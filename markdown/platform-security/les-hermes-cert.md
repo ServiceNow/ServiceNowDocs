@@ -42,15 +42,15 @@ For details on assigning KMF roles, see [Roles installed with Key Management Fra
 
 3.  Control access to topics by configuring Access Control Lists \(ACLs\) at the namespace or topic-level.
 
-<table id="choicetable_ebz_1jn_zyb"><thead><tr><th align="left" id="d110793e162">
+<table id="choicetable_ebz_1jn_zyb"><thead><tr><th align="left" id="d112235e162">
 
 Option
 
-</th><th align="left" id="d110793e165">
+</th><th align="left" id="d112235e165">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d110793e171">
+</th></tr></thead><tbody><tr><td id="d112235e171">
 
 **Apply ACLs to namespaces**
 
@@ -63,7 +63,7 @@ Description
 5.  Select **Add**.
 
 
-</td></tr><tr><td id="d110793e213">
+</td></tr><tr><td id="d112235e213">
 
 **Apply ACLs to defined topics**
 

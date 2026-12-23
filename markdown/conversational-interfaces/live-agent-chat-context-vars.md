@@ -11,6 +11,7 @@ last_updated: "2025-02-25"
 reading_time_minutes: 4
 keywords: [Live Agent, chat, context, variables, Virtual Agent, Interaction, Connect Support]
 breadcrumb: [Configure context variables for storing chat-related information, General chat settings, Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Live agent chat context variables

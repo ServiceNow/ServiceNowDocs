@@ -45,15 +45,15 @@ Access to a contract document is based on the following user roles and condition
 
 6.  Download the contract document.
 
-<table id="choicetable_chr_vty_2zb"><thead><tr><th align="left" id="d425524e163">
+<table id="choicetable_chr_vty_2zb"><thead><tr><th align="left" id="d429858e163">
 
 External integration status
 
-</th><th align="left" id="d425524e166">
+</th><th align="left" id="d429858e166">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d425524e172">
+</th></tr></thead><tbody><tr><td id="d429858e172">
 
 **Active and published**
 
@@ -61,7 +61,7 @@ Action
 
 Select the link in the Signed Contract list in the **Details** tab
 
-</td></tr><tr><td id="d425524e184">
+</td></tr><tr><td id="d429858e184">
 
 **Not available**
 

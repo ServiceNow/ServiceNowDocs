@@ -26,7 +26,7 @@ Role required: admin
 
 2.  Install the ServiceNow Otto for Sales Automation plugin \(sn\_som\_gen\_ai\).
 
-    For information about the installation process, see [Install Now Assist plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
+    For information about the installation process, see .
 
 
 **Parent Topic:**[ServiceNow Otto for Sales Automation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/order-management/now-assist-for-sales-and-order-management-som.md)

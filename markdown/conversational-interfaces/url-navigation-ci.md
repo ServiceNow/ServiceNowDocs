@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 4
 keywords: [URL, navigation, settings, Conversational Interfaces]
 breadcrumb: [General chat settings, Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # URL navigation in Conversational Interfaces

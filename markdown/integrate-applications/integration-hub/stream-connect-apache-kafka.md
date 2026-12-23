@@ -108,7 +108,7 @@ When you [Configure an Extract Transform Load \(ETL\) consumer](https://raw.gith
 
 ## ProducerV2 API
 
-Publish events to a Kafka topic with the [ProducerV2 API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/api-reference/server-api-reference/ProducerV2ScopedAPI.md).
+Publish events to a Kafka topic with the ProducerV2 API.
 
 ## Stream Connect Message Replication
 

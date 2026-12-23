@@ -128,15 +128,15 @@ Optional description for this event profile.
 
 11. Select one of the import type and how often you want to import event data.
 
-<table id="choicetable_ehs_bq4_b2c"><thead><tr><th align="left" id="d134781e415">
+<table id="choicetable_ehs_bq4_b2c"><thead><tr><th align="left" id="d137516e415">
 
 Option
 
-</th><th align="left" id="d134781e418">
+</th><th align="left" id="d137516e418">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d134781e424">
+</th></tr></thead><tbody><tr><td id="d137516e424">
 
 **Ongoing Events Ingestion**
 
@@ -147,7 +147,7 @@ Option to import events at a regular interval that is defined with a start date,
 -   **Input initial Ingestion Time**
 
 
-</td></tr><tr><td id="d134781e448">
+</td></tr><tr><td id="d137516e448">
 
 **One Time Retrieval**
 

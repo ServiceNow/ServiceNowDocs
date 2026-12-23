@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-02-25"
 reading_time_minutes: 1
 breadcrumb: [Configure Conversational IVR with Amazon Connect, Integrating Virtual Agent with Conversational IVR, Integrating Virtual Agent with Voice channels, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Provider properties for Amazon Connect

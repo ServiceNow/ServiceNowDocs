@@ -30,15 +30,15 @@ Flapping occurs when the event source continues to generate events even after it
 
 2.  Edit the following properties, as appropriate.
 
-<table id="choicetable_ofd_yxs_xtb"><thead><tr><th align="left" id="d440103e96">
+<table id="choicetable_ofd_yxs_xtb"><thead><tr><th align="left" id="d442833e96">
 
 Property
 
-</th><th align="left" id="d440103e99">
+</th><th align="left" id="d442833e99">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d440103e105">
+</th></tr></thead><tbody><tr><td id="d442833e105">
 
 **evt\_mgmt.update\_alert\_restricted\_fields\_elapsed\_time**
 
@@ -50,7 +50,7 @@ When the system receives events that do not update alerts—because the event da
 
  If an identical event is received within this interval, the update is suppressed to avoid generating frequent, redundant notifications. By default, the interval is set to 86,400 seconds \(24 hours\).
 
-</td></tr><tr><td id="d440103e123">
+</td></tr><tr><td id="d442833e123">
 
 **evt\_mgmt.flap\_interval**
 
@@ -60,7 +60,7 @@ Flap interval, in seconds, which is the time period within which an alert enters
 
  An alert enters the flapping state when its current **Flap Count** value reaches or exceeds the given **evt\_mgmt.flap\_frequency** property value within the time period specified by the **__evt\_mgmt.flap\_interval__** property.
 
-</td></tr><tr><td id="d440103e148">
+</td></tr><tr><td id="d442833e148">
 
 **evt\_mgmt.flap\_frequency**
 
@@ -68,7 +68,7 @@ Flap interval, in seconds, which is the time period within which an alert enters
 
 Flap frequency, frequency an alert must reoccur to enter the flapping state.
 
-</td></tr><tr><td id="d440103e157">
+</td></tr><tr><td id="d442833e157">
 
 **evt\_mgmt.flap\_quiet\_interval**
 

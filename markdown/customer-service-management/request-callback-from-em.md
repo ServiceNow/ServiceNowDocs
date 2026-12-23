@@ -36,15 +36,15 @@ You can request an immediate callback only over a voice channel. Use the **Call 
 
 4.  Select whether to receive an immediate voice callback from an agent or schedule a voice or video callback for later.
 
-<table id="choicetable_dlg_q4r_2wb"><thead><tr><th align="left" id="d63928e133">
+<table id="choicetable_dlg_q4r_2wb"><thead><tr><th align="left" id="d65631e133">
 
 Type of callback
 
-</th><th align="left" id="d63928e136">
+</th><th align="left" id="d65631e136">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d63928e142">
+</th></tr></thead><tbody><tr><td id="d65631e142">
 
 **Immediate voice callback**
 
@@ -52,7 +52,7 @@ Action
 
 Select **Call me now**.
 
-</td></tr><tr><td id="d63928e154">
+</td></tr><tr><td id="d65631e154">
 
 **Scheduled voice or video callback**
 

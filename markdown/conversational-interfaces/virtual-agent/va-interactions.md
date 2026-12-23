@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 11
 keywords: [Virtual Agent, interaction, records, interactions, table]
 breadcrumb: [Virtual Agent technical reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent interaction records

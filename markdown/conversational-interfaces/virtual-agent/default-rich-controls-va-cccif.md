@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2025-01-30"
 reading_time_minutes: 5
 breadcrumb: [Creating conversational custom chat integrations in Virtual Agent, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Default input and output rich controls for a custom chat integration

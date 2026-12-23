@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-04-21"
 reading_time_minutes: 3
 breadcrumb: [Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configuring assistants overview

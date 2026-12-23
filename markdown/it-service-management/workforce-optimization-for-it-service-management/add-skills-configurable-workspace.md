@@ -30,15 +30,15 @@ Role required: skill\_manager
 
 4.  Add a skill or update a skill level.
 
-<table id="choicetable_ufk_1hx_nlb"><thead><tr><th align="left" id="d380446e92">
+<table id="choicetable_ufk_1hx_nlb"><thead><tr><th align="left" id="d382830e92">
 
 To
 
-</th><th align="left" id="d380446e95">
+</th><th align="left" id="d382830e95">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d380446e101">
+</th></tr></thead><tbody><tr><td id="d382830e101">
 
 **Add a skill**
 
@@ -50,7 +50,7 @@ Do this
 
 The skill gets automatically added to the agent.
 
-</td></tr><tr><td id="d380446e133">
+</td></tr><tr><td id="d382830e133">
 
 **Update a skill level**
 

@@ -7,7 +7,7 @@ release: yokohama
 product: Scripts
 classification: scripts
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 11
 breadcrumb: [Client-side scripting, Scripting, Building pro-code applications, Developing your application, Building applications]
 ---

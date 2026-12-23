@@ -285,7 +285,7 @@ A customer is an account or a contact. In business-to-business \(B2B\) scenarios
 
 ### customer access management
 
-Customer access management supports multiple related parties in handling cases, sold products, and install bases by providing them with varying levels of access. For more information about Customer Access Management, see .
+Customer access management supports multiple related parties in handling cases, sold products, and install bases by providing them with varying levels of access. For more information about Customer Access Management, see [Configuring customer access management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/customer-service-management/configuring-cam.md).
 
 ## D
 

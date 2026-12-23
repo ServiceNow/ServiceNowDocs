@@ -11,6 +11,7 @@ last_updated: "2025-03-19"
 reading_time_minutes: 25
 keywords: [Using, Now Assist, Virtual Agent, AI Search, Multi-turn catalog ordering, genius results, generative AI]
 breadcrumb: [Using Now Assist in Virtual Agent, Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Enhanced chat

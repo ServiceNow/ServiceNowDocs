@@ -34,7 +34,7 @@ Business-to-business \(B2B\) customers can submit order cases using Now Assist f
 -   [Enable the manage order operations agent on the Business Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/order-management/enable-manage-order-operations-ai-agent.md)
 -   [Configure ATP API for the manage order operations agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/order-management/create-atp-api-call.md)
 
-Enable Voice AI agent support on your phone channels by installing the Now Assist Voice \[sn\_voice\_aia\]. For more information, see [Deploy AI voice agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/intelligent-experiences/deploy-ai-agents-for-voice.md).
+Enable Voice AI agent support on your phone channels by installing the Now Assist Voice \[sn\_voice\_aia\]. For more information, see .
 
 -   **[Customize an order summarization skill in ServiceNow Otto for Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/order-management/customize-order-summarization-skill-now-assist-order-management.md)**  
 If you have the admin role, you can configure the ServiceNow Otto for Order Management application so that your order agent and fulfilment agent can use the generative AI skills in CSM Configurable Workspace and in Platform.
@@ -50,7 +50,7 @@ Create an Available-to-Promise \(ATP\) API call that enables the manage order op
 
 [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/intelligent-experiences/configuring-now-assist.md)
 
-[Configuring Now Assist settings and features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/intelligent-experiences/configuring-na-landing.md)
+[bundle-platai.configuring-na-landing]
 
 [Standalone agents in Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/order-management/now-assist-om-ai-agents.md)
 

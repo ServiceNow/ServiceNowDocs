@@ -71,15 +71,15 @@ Further details about the user segment.
 
 8.  Indicate how you will indicate which users the bulk case request will create cases for in the **Filter by** field.
 
-<table id="choicetable_nwr_13z_bbc"><thead><tr><th align="left" id="d414953e192">
+<table id="choicetable_nwr_13z_bbc"><thead><tr><th align="left" id="d419293e192">
 
 Data source
 
-</th><th align="left" id="d414953e195">
+</th><th align="left" id="d419293e195">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d414953e201">
+</th></tr></thead><tbody><tr><td id="d419293e201">
 
 **File**
 
@@ -93,7 +93,7 @@ Upload a file with user names or email addresses.1.  Select the file type in the
 4.  Select **Process file**.
 
 
-</td></tr><tr><td id="d414953e252">
+</td></tr><tr><td id="d419293e252">
 
 **HR criteria**
 
@@ -101,7 +101,7 @@ Upload a file with user names or email addresses.1.  Select the file type in the
 
 Criteria based on conditions defined by the HR Profile \[sn\_hr\_core\_profile\] or User \[sys\_user\] tables.
 
-</td></tr><tr><td id="d414953e261">
+</td></tr><tr><td id="d419293e261">
 
 **User criteria**
 
@@ -109,7 +109,7 @@ Criteria based on conditions defined by the HR Profile \[sn\_hr\_core\_profile\]
 
 Criteria based on role, department, group, location, or company.
 
-</td></tr><tr><td id="d414953e270">
+</td></tr><tr><td id="d419293e270">
 
 **HR profile**
 
@@ -117,7 +117,7 @@ Criteria based on role, department, group, location, or company.
 
 Condition based on the HR profile \[sn\_hr\_core\_profile\] table.
 
-</td></tr><tr><td id="d414953e280">
+</td></tr><tr><td id="d419293e280">
 
 **Users**
 

@@ -37,15 +37,15 @@ A SMART target can be defined as S = Specific, M = Measurable, A = Attainable, R
 
 1.  Create a target for a goal using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d237469e121">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d238999e121">
 
 Option
 
-</th><th align="left" id="d237469e124">
+</th><th align="left" id="d238999e124">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d237469e130">
+</th></tr></thead><tbody><tr><td id="d238999e130">
 
 **From the Goals view**
 
@@ -57,7 +57,7 @@ Steps
 4.  Next to the goal that you want to create a target for, select the row context menu icon \(\[Omitted image "action-menu-icon.png"\] Alt text: Row context menu icon.\) and select **Add target**.
 
 
-</td></tr><tr><td id="d237469e178">
+</td></tr><tr><td id="d238999e178">
 
 **From the Targets tab**
 

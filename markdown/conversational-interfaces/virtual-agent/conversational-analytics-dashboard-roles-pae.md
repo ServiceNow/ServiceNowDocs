@@ -10,6 +10,11 @@ topic_type: reference
 last_updated: "2025-01-30"
 reading_time_minutes: 1
 breadcrumb: [Conversational Analytics dashboard reference, Conversational Analytics dashboard in Platform Analytics experience, Analyzing Virtual Agent performance, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
 ---
 
 # Conversational Analytics dashboard roles

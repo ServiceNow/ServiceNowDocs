@@ -12,6 +12,7 @@ reading_time_minutes: 2
 keywords: [Oracle Wallet, Oracle discovery, system property, wallet authentication]
 audience: administrator
 breadcrumb: [Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+category: IT Operations Management
 ---
 
 # Enable Oracle Wallet authentication for discovery

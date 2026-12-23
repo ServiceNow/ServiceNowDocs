@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 1
 keywords: [Multiplke active conversations, Virtual Agent, context values, default portal]
 breadcrumb: [Multiple active conversations for Virtual Agent, Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Activate multiple active conversations in Virtual Agent

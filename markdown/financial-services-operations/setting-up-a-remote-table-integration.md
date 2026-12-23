@@ -116,7 +116,7 @@ Add reference qualifiers on fields
 
 </td><td>
 
-This step enables filtering of the list so it only shows, for example, accounts or policies within the external system that are related to the selected consumer.For more information, see [Reference qualifiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/c_ReferenceQualifiers.md).
+This step enables filtering of the list so it only shows, for example, accounts or policies within the external system that are related to the selected consumer.For more information, see .
 
 </td></tr><tr><td>
 
@@ -124,7 +124,7 @@ Create a UI action to populate remote data
 
 </td><td>
 
-Create a UI action to populate remote data from the interaction into the case, or the respective objects in your workflow.For more information, see [Create a UI action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/t_EditingAUIAction.md).
+Create a UI action to populate remote data from the interaction into the case, or the respective objects in your workflow.For more information, see .
 
 </td></tr><tr><td>
 

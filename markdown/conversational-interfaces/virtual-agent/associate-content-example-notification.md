@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 2
 keywords: [Associate, Asset Refresh, content, virtual agent, notification, provider]
 breadcrumb: [Example Asset Refresh Virtual Agent conversation with notifications, Exploring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Associate content with the Asset Refresh notification

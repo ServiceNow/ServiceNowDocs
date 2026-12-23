@@ -11,6 +11,7 @@ last_updated: "2025-05-19"
 reading_time_minutes: 3
 keywords: [Virtual Agent, Designer, AI Agents]
 breadcrumb: [Getting started with Virtual Agent Designer, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Managing AI agents in Assistant Designer

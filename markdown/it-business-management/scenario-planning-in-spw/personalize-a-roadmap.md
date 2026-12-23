@@ -30,15 +30,15 @@ Any settings that you apply here are saved as preferences per roadmap. All users
 
 1.  Navigate to **Workspaces** &gt; **Strategic Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d260911e76">
+<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d262398e76">
 
 Roadmap type
 
-</th><th align="left" id="d260911e79">
+</th><th align="left" id="d262398e79">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d260911e85">
+</th></tr></thead><tbody><tr><td id="d262398e85">
 
 **Portfolio plan roadmap**
 
@@ -48,7 +48,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d260911e106">
+</td></tr><tr><td id="d262398e106">
 
 **Free-form roadmap**
 

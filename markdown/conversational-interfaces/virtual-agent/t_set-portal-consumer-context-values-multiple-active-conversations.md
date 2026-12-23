@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-06-24"
 reading_time_minutes: 1
 breadcrumb: [Multiple active conversations for Virtual Agent, Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Set NLU portal consumer context values for multiple active conversations

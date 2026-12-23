@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 5
 keywords: [Chat, experiences, Virtual Agent, context, AI Search, Lite, custom, Conversational Interfaces, custom greetings and setup]
 breadcrumb: [Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Setting up chat experiences for Virtual Agent users

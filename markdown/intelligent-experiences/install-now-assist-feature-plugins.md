@@ -86,15 +86,15 @@ For details about available Now Assist Suites and their compatibility with Servi
 
 11. Install the application now or schedule installation for a later time.
 
-<table><thead><tr><th align="left" id="d110224e446">
+<table><thead><tr><th align="left" id="d110896e446">
 
 Installation option
 
-</th><th align="left" id="d110224e449">
+</th><th align="left" id="d110896e449">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d110224e455">
+</th></tr></thead><tbody><tr><td id="d110896e455">
 
 **Install now**
 
@@ -104,7 +104,7 @@ Procedure
 2.  Select **Install**.
 
 
-</td></tr><tr><td id="d110224e479">
+</td></tr><tr><td id="d110896e479">
 
 **Install later**
 

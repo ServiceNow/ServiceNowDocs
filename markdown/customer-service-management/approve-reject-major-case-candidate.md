@@ -30,15 +30,15 @@ You can also approve or reject a major case candidate from Agent Workspace.
 
 3.  Select one of the following from the Case form context menu.
 
-<table id="choicetable_oz5_snv_ndb"><thead><tr><th align="left" id="d107157e96">
+<table id="choicetable_oz5_snv_ndb"><thead><tr><th align="left" id="d108813e96">
 
 Option
 
-</th><th align="left" id="d107157e99">
+</th><th align="left" id="d108813e99">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d107157e105">
+</th></tr></thead><tbody><tr><td id="d108813e105">
 
 **Approve Major Case Candidate**
 
@@ -50,7 +50,7 @@ Approves the current major case candidate as a major case. Upon approval:
 -   If the candidate case was created directly, the candidate case becomes the major case.
 
 
-</td></tr><tr><td id="d107157e125">
+</td></tr><tr><td id="d108813e125">
 
 **Reject Major Case Candidate**
 

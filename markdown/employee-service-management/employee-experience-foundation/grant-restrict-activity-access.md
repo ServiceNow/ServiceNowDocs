@@ -34,15 +34,15 @@ In the My active items widget, the activity that a user does not have access to 
 
 3.  Click the **Activity Access** tab.
 
-<table id="choicetable_bpj_pmm_1rb"><thead><tr><th align="left" id="d686005e84">
+<table id="choicetable_bpj_pmm_1rb"><thead><tr><th align="left" id="d690121e84">
 
 To
 
-</th><th align="left" id="d686005e87">
+</th><th align="left" id="d690121e87">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d686005e93">
+</th></tr></thead><tbody><tr><td id="d690121e93">
 
 **Add a new user criteria**
 
@@ -53,7 +53,7 @@ Do this
 3.  Click **Submit**.
 
 
-</td></tr><tr><td id="d686005e128">
+</td></tr><tr><td id="d690121e128">
 
 **Edit an existing user criteria**
 

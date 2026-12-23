@@ -36,15 +36,15 @@ Access your profile to analyze information such as:
 
 2.  Click the Lists icon.
 
-<table id="choicetable_sy3_vzm_vnb"><thead><tr><th align="left" id="d236285e128">
+<table id="choicetable_sy3_vzm_vnb"><thead><tr><th align="left" id="d237813e128">
 
 To
 
-</th><th align="left" id="d236285e131">
+</th><th align="left" id="d237813e131">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d236285e137">
+</th></tr></thead><tbody><tr><td id="d237813e137">
 
 **Access your profile from a case record**
 
@@ -54,7 +54,7 @@ Do this
 2.  In the **Assigned** column, select your name.
 The profile page appears. In that page, you can access all the information related to your profile.
 
-</td></tr><tr><td id="d236285e164">
+</td></tr><tr><td id="d237813e164">
 
 **Create your profile for centralized access**
 

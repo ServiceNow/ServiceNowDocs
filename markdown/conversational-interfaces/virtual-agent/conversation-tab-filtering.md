@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 5
 keywords: [Legacy, filters, Conversation, tab, Virtual Agent, VA Success, fallback, Live Agent, transfer, filter editor]
 breadcrumb: [Legacy - Conversations tab, Legacy - Using the Conversational Analytics Dashboard, Legacy - Conversational Analytics Dashboard, Analyzing Virtual Agent performance, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Legacy - Use filters in the Conversation tab

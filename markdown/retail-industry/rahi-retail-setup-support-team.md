@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Configuring Retail, Retail]
+category: translation-type:source
 ---
 
 # Set up your retail support team
@@ -20,7 +21,7 @@ Role required: admin
 
 You can assign a role to a group to grant access to applications and modules to group members.
 
-Before assigning the sn\_retail.support\_agent role to a group of users, you must Create a user group and then Add a user to a group.
+Before assigning the sn\_retail.support\_agent role to a group of users, you must [Create a user group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/t_CreateAGroup.md) and then [Add a user to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/t_AddAUserToAGroup.md).
 
 When you assign roles to groups rather than to individual users, members of the group inherit the role.
 

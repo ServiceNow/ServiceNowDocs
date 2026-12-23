@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 7
 keywords: [Virtual Agent, NLU/Keyword, Natural Language Understanding, topic, testing, chat widget, Service Portal]
 breadcrumb: [Getting started with Virtual Agent Designer, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Testing NLU/Keyword topics

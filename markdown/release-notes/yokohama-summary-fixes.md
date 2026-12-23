@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/yokohama/release-notes/yokohama-summary-fixes.html
 release: yokohama
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-11-23"
 reading_time_minutes: 67
 breadcrumb: [Learn about the Yokohama release, Yokohama release notes]
 ---

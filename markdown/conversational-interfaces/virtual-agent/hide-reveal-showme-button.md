@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-01-30"
 reading_time_minutes: 1
 breadcrumb: [Working with setup topics, Setting up chat experiences for Virtual Agent users, Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Hide or reveal the Show me everything button
@@ -28,15 +29,15 @@ By default, the greeting portion of a Virtual Agent conversation includes a **Sh
 
 1.  Use either of the following methods, depending on whether you are working with LLM or NLU topics.
 
-<table id="choicetable_dwk_ccn_b1c"><thead><tr><th align="left" id="d127987e87">
+<table id="choicetable_dwk_ccn_b1c"><thead><tr><th align="left" id="d129092e87">
 
 Topic discovery type
 
-</th><th align="left" id="d127987e90">
+</th><th align="left" id="d129092e90">
 
 Method
 
-</th></tr></thead><tbody><tr><td id="d127987e96">
+</th></tr></thead><tbody><tr><td id="d129092e96">
 
 **LLM**
 
@@ -56,7 +57,7 @@ var hideShowMeEverything = String(vaInputs.now_assist_topics_skill_active_value.
 7.  On the Flow tab, select **Save**.
 
 
-</td></tr><tr><td id="d127987e168">
+</td></tr><tr><td id="d129092e168">
 
 **NLU**
 

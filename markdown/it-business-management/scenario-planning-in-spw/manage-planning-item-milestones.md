@@ -37,15 +37,15 @@ However, any existing milestones of the project are visible on the roadmap if yo
 
 1.  Navigate to **Workspaces** &gt; **Strategic Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d231603e129">
+<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d233141e129">
 
 Roadmap type
 
-</th><th align="left" id="d231603e132">
+</th><th align="left" id="d233141e132">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d231603e138">
+</th></tr></thead><tbody><tr><td id="d233141e138">
 
 **Portfolio plan roadmap**
 
@@ -55,7 +55,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d231603e159">
+</td></tr><tr><td id="d233141e159">
 
 **Free-form roadmap**
 

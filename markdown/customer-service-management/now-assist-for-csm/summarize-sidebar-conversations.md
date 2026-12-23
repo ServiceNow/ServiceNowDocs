@@ -51,15 +51,15 @@ You can do these actions by using Sidebar discussion summarization:
 
 4.  After summarizing the Sidebar discussion, you can add it to the case work notes, and provide feedback about it.
 
-<table id="choicetable_vzl_myv_bcc"><thead><tr><th align="left" id="d37179e216">
+<table id="choicetable_vzl_myv_bcc"><thead><tr><th align="left" id="d38912e216">
 
 Option
 
-</th><th align="left" id="d37179e219">
+</th><th align="left" id="d38912e219">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d37179e225">
+</th></tr></thead><tbody><tr><td id="d38912e225">
 
 **Save the summary information by adding it to the case work notes**
 
@@ -70,7 +70,7 @@ Procedure
 3.  Select **Save to Work notes**.
 
 
-</td></tr><tr><td id="d37179e252">
+</td></tr><tr><td id="d38912e252">
 
 **Provide feedback for the summary**
 

@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 8
 keywords: [Asset, Refresh, Topic, Virtual Agent, Designer, ITSM, Conversations, plugin, com.glide.cs.chatbot, NLU, Natural Language Undersatnding]
 breadcrumb: [Example Asset Refresh Virtual Agent conversation with notifications, Exploring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create the Asset Refresh topic in Virtual Agent Designer

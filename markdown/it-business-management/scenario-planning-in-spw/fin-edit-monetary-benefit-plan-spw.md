@@ -33,15 +33,15 @@ Edit a planned monetary benefit plan to revise the benefits, dates, offset, and 
 
 4.  Update a monetary benefit plan using one of the following options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d161530e103">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d163200e103">
 
 Option
 
-</th><th align="left" id="d161530e106">
+</th><th align="left" id="d163200e106">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d161530e112">
+</th></tr></thead><tbody><tr><td id="d163200e112">
 
 **Using Monetary benefit plan related list**
 
@@ -52,7 +52,7 @@ Procedure
 3.  In the Details tab, edit the required fields and select **Save**.
 
 
-</td></tr><tr><td id="d161530e139">
+</td></tr><tr><td id="d163200e139">
 
 **Using finanicals record page**
 

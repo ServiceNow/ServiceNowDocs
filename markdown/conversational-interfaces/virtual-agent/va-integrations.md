@@ -11,6 +11,7 @@ last_updated: "2025-07-31"
 reading_time_minutes: 4
 keywords: [Virtual Agent, Designer, topic, block, channel, Slack, Workplace, Microsoft, Teams, MSTeams, channel, chat, custom]
 breadcrumb: [Exploring other Virtual Agent features, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Deploying Virtual Agent topics in other channels

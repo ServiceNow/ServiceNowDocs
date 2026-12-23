@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 13
 keywords: [Virtual, Agent, branding]
 breadcrumb: [Branding your chat client, General chat settings, Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Set up your Virtual Agent bot's branding

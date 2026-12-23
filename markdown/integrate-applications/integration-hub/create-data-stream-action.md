@@ -18,13 +18,13 @@ Create a reusable action to process a stream of response data within a flow.
 
 ## Before you begin
 
--   [Set up an application in Guided Application Creator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/application-development/set-up-app.md) to store Workflow Studio content.
+-   Set up an application in Guided Application Creator to store Workflow Studio content.
 -   Disable any conflicting business rules or workflows before creating an action.
 -   Role required: action\_designer or admin
 
 ## About this task
 
-Creating a custom application to contain your Workflow Studio content enables you to [deploy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/application-development/c_SharingApplications.md) it using the application repository or the ServiceNow Store.
+Creating a custom application to contain your Workflow Studio content enables you to deploy it using the application repository or the ServiceNow Store.
 
 **Note:** Clearing an option in a configuration page removes the step from the Data Stream outline and deletes all data associated with the step.
 

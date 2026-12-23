@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-03-27"
 reading_time_minutes: 3
 breadcrumb: [Exploring Agent Chat, Agent Chat, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Chat surveys

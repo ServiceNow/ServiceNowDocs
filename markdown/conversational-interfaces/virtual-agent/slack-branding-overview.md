@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 3
 keywords: [Configure, branding, virtual agent, bot, slack, com.glide.cs.enable\_slack\_branding]
 breadcrumb: [Configure Virtual Agent settings for Slack, Integrating Virtual Agent with Slack, Integrating Virtual Agent with messaging apps, Integrating Virtual Agent with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure branding for your Virtual Agent bot in Slack

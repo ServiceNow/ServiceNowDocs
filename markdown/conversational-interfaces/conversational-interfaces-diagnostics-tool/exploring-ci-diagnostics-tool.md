@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 2
 keywords: [exploring, Diagnostic Tool, Conversational Interfaces]
 breadcrumb: [Conversational Interfaces Diagnostic Tool, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring Conversational Interfaces Diagnostic Tool

@@ -35,15 +35,15 @@ In addition to being provided with automatically generated suggestions, you can 
 
 3.  Select an application service either based on candidate suggestions or identify services with desired component.
 
-<table id="choicetable_isx_z1r_ycc"><thead><tr><th align="left" id="d199925e144">
+<table id="choicetable_isx_z1r_ycc"><thead><tr><th align="left" id="d202653e144">
 
 Search method
 
-</th><th align="left" id="d199925e147">
+</th><th align="left" id="d202653e147">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d199925e153">
+</th></tr></thead><tbody><tr><td id="d202653e153">
 
 **Select from candidates based on a desired component**
 
@@ -54,7 +54,7 @@ Actions
 3.  Select your preferred application service candidate.
 
 
-</td></tr><tr><td id="d199925e180">
+</td></tr><tr><td id="d202653e180">
 
 **Select the candidate using basic details**
 
@@ -80,15 +80,15 @@ Actions
 
 6.  Either create a new application service with the suggested candidate or add the suggested candidate to an existing application service.
 
-<table id="choicetable_mwr_xjr_ycc"><thead><tr><th align="left" id="d199925e273">
+<table id="choicetable_mwr_xjr_ycc"><thead><tr><th align="left" id="d202653e273">
 
 Action
 
-</th><th align="left" id="d199925e276">
+</th><th align="left" id="d202653e276">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d199925e282">
+</th></tr></thead><tbody><tr><td id="d202653e282">
 
 **Create a new application service**
 
@@ -150,7 +150,7 @@ A specific application services group to which you want to add this service. The
 </td></tr></tbody>
 </table>
 
-</td></tr><tr><td id="d199925e399">
+</td></tr><tr><td id="d202653e399">
 
 **Add a candidate to an existing service**
 

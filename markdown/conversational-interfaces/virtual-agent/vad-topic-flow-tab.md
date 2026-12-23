@@ -11,6 +11,7 @@ last_updated: "2025-03-04"
 reading_time_minutes: 11
 keywords: [Virtual Agent, Designer, Flow tab, Components, Variables, table view, canvas view]
 breadcrumb: [Virtual Agent Designer interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Topic Flow tab

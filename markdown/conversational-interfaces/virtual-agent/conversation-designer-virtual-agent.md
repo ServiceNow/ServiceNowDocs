@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 15
 keywords: [virtual agent, designer, topic, controls]
 breadcrumb: [Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Getting started with Virtual Agent Designer

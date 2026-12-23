@@ -40,15 +40,15 @@ Role required: cdm\_admin or cdm\_editor
 
 5.  As required, click accept or reject the request.
 
-<table id="choicetable_mcn_flw_dxb"><thead><tr><th align="left" id="d394099e141">
+<table id="choicetable_mcn_flw_dxb"><thead><tr><th align="left" id="d396470e141">
 
 Approval action
 
-</th><th align="left" id="d394099e144">
+</th><th align="left" id="d396470e144">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d394099e150">
+</th></tr></thead><tbody><tr><td id="d396470e150">
 
 **Accept a request**
 
@@ -69,7 +69,7 @@ Description
 5.  Click **Accept**.
 
 
-</td></tr><tr><td id="d394099e220">
+</td></tr><tr><td id="d396470e220">
 
 **Reject a request**
 

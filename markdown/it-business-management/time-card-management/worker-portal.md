@@ -7,7 +7,7 @@ release: yokohama
 product: Time Card Management
 classification: time-card-management
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 8
 breadcrumb: [Time Card management, Project Portfolio Management, Strategic Portfolio Management]
 ---

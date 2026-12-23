@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Configuring Retail, Retail]
+category: translation-type:source
 ---
 
 # Assign roles to Retail users
@@ -30,7 +31,7 @@ User roles can be configured during the initial setup process for retail organiz
 
 For the list of roles included with each plugin, see the roles section in each of the plugin links in [Components installed with plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/retail-industry/rahi-retail-components-installed-with-plugins.md).
 
-For instructions on assigning roles to individual users, see .
+For instructions on assigning roles to individual users, see [Assign a role to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/platform-administration/t_AssignRoleToGroup.md).
 
 ## Procedure
 

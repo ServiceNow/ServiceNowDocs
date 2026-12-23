@@ -61,15 +61,15 @@ The following table lists the Now Assist for Common Finance and Supply Chain fea
 
 10. Select **Define Availability** and choose one of the following options.
 
-<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d107774e337">
+<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d108868e337">
 
 Option
 
-</th><th align="left" id="d107774e340">
+</th><th align="left" id="d108868e340">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d107774e346">
+</th></tr></thead><tbody><tr><td id="d108868e346">
 
 **Skill is always available**
 
@@ -77,7 +77,7 @@ Description
 
 Skill is always available to users.
 
-</td></tr><tr><td id="d107774e355">
+</td></tr><tr><td id="d108868e355">
 
 **Customize skill availability**
 
@@ -90,15 +90,15 @@ The skill is available only when the certain conditions are met \(Default\).Use 
 
 12. Choose **Select display** to determine where you'd like to display the skill.
 
-<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d107774e391">
+<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d108868e391">
 
 Option
 
-</th><th align="left" id="d107774e394">
+</th><th align="left" id="d108868e394">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d107774e400">
+</th></tr></thead><tbody><tr><td id="d108868e400">
 
 **In-product desktop**
 
@@ -106,7 +106,7 @@ Description
 
 The Purchase order summarization for fulfiller skillis displayed in the Source-to-Pay Workspace for Sourcing and Procurement Operations, Supplier Lifecycle Operations, and Accounts Payable Operations.
 
-</td></tr><tr><td id="d107774e421">
+</td></tr><tr><td id="d108868e421">
 
 **Now Assist panel**
 

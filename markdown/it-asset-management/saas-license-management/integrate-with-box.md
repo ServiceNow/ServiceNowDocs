@@ -134,15 +134,15 @@ If you’re using Software Asset Workspace, the option to create the Box integra
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d121813e495">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d123281e495">
 
 Interface
 
-</th><th align="left" id="d121813e498">
+</th><th align="left" id="d123281e498">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d121813e504">
+</th></tr></thead><tbody><tr><td id="d123281e504">
 
 **Core UI**
 
@@ -153,7 +153,7 @@ Action
 3.  Select **Box Integration Profile**.
 
 
-</td></tr><tr><td id="d121813e546">
+</td></tr><tr><td id="d123281e546">
 
 **Software Asset Workspace**
 

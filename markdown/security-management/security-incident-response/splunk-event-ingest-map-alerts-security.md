@@ -154,15 +154,15 @@ Create custom mappings by adding or removing the fields on the mapping grid on t
 
 10. Choose one to continue with the profile configuration.
 
-<table id="choicetable_svs_ttl_kdb"><thead><tr><th align="left" id="d510632e523">
+<table id="choicetable_svs_ttl_kdb"><thead><tr><th align="left" id="d513031e523">
 
 Option
 
-</th><th align="left" id="d510632e526">
+</th><th align="left" id="d513031e526">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d510632e532">
+</th></tr></thead><tbody><tr><td id="d513031e532">
 
 ** **
 
@@ -170,7 +170,7 @@ Description
 
  
 
-</td></tr><tr><td id="d510632e539">
+</td></tr><tr><td id="d513031e539">
 
 **Continue**
 
@@ -178,7 +178,7 @@ Description
 
 The Mapping form is displayed. **Preview** is selected on the progress bar. The next step is to preview the fields you mapped on a SIR security incident.
 
-</td></tr><tr><td id="d510632e556">
+</td></tr><tr><td id="d513031e556">
 
 **Update**
 
@@ -186,7 +186,7 @@ The Mapping form is displayed. **Preview** is selected on the progress bar. The 
 
 Your data is saved and the Splunk Event Profiles list is displayed.
 
-</td></tr><tr><td id="d510632e565">
+</td></tr><tr><td id="d513031e565">
 
 **Previous**
 
@@ -194,7 +194,7 @@ Your data is saved and the Splunk Event Profiles list is displayed.
 
 The Notable Event Selection form is displayed.
 
-</td></tr><tr><td id="d510632e575">
+</td></tr><tr><td id="d513031e575">
 
 **Delete**
 

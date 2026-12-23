@@ -7,7 +7,7 @@ release: yokohama
 product: Event Management
 classification: event-management
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Event Management reference, Event Management, ITOM Health, IT Operations Management]
 ---

@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-01-30"
 reading_time_minutes: 4
 breadcrumb: [Improving the user experience with AI Search, Exploring other Virtual Agent features, Building and deploying Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create a custom AI Search experience for Virtual Agent conversations
@@ -95,15 +96,15 @@ Option to auto-correct search query terms to match terms found in the search pro
 
 4.  Apply the custom Search Application Configuration to the AI Search topic block used in a conversation or to a custom chat experience.
 
-<table id="choicetable_csd_xws_wqb"><thead><tr><th align="left" id="d71119e297">
+<table id="choicetable_csd_xws_wqb"><thead><tr><th align="left" id="d71940e297">
 
 Option
 
-</th><th align="left" id="d71119e300">
+</th><th align="left" id="d71940e300">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d71119e306">
+</th></tr></thead><tbody><tr><td id="d71940e306">
 
 **Specify the custom Search Application Configuration in the AI Search topic block used in a conversation**
 
@@ -123,7 +124,7 @@ If you leave this field empty, AI Search uses the default search application con
 
 The AI Search topic block runs the selected search application configuration to generate the customized AI Search experience.
 
-</td></tr><tr><td id="d71119e416">
+</td></tr><tr><td id="d71940e416">
 
 **Use the custom Search Application Configuration in a custom chat experience**
 

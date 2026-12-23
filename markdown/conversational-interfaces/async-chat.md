@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 7
 keywords: [Asynchronous Chat, messaging, channels, agents, Twilio, SMS]
 breadcrumb: [Channels in Conversational Interfaces, Exploring Conversational Interfaces Console, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Using Asynchronous Chat in messaging channels

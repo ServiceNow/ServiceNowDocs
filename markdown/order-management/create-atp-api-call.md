@@ -95,7 +95,5 @@ Input: The getAvailability function takes order number of the Customer order rec
 **Related topics**  
 
 
-[Using extension points to extend application functionality](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/api-reference/web-services/extension-points.md)
-
-[Creating and adding a scripted extension point](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/api-reference/web-services/impl-scripted-ext-pts-base-code.md)
+[bundle-crapiref.extension-points]
 

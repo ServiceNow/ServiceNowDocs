@@ -76,15 +76,15 @@ If you’re using Software Asset Workspace, the option to create the Rally integ
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d217891e431">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d219282e431">
 
 Interface
 
-</th><th align="left" id="d217891e434">
+</th><th align="left" id="d219282e434">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d217891e440">
+</th></tr></thead><tbody><tr><td id="d219282e440">
 
 **Core UI**
 
@@ -95,7 +95,7 @@ Action
 3.  Select **Rally Integration Profile**.
 
 
-</td></tr><tr><td id="d217891e482">
+</td></tr><tr><td id="d219282e482">
 
 **Software Asset Workspace**
 

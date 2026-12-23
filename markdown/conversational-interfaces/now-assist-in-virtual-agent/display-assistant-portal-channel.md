@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-05-14"
 reading_time_minutes: 7
 breadcrumb: [Create a chat assistant, View assistants, Configuring assistants overview, Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Display your chat assistant on a portal, channel, or mobile app

@@ -11,6 +11,7 @@ last_updated: "2025-08-19"
 reading_time_minutes: 1
 keywords: [Integrating, Now Assist, Virtual Agent, LLM, Large Language Model, NLU, Natural Language Understanding]
 breadcrumb: [Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrating Now Assist in Virtual Agent with Microsoft Teams

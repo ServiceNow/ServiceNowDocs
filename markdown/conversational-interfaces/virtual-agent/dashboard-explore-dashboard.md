@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 6
 keywords: [Legacy, Conversational, Dashboard, Virtual Agent, Analytics, topics, insights, visualization]
 breadcrumb: [Legacy - Conversational Analytics Dashboard, Analyzing Virtual Agent performance, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Legacy - Exploring the Conversational Analytics Dashboard

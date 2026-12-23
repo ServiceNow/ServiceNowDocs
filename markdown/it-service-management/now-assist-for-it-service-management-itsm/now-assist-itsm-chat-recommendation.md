@@ -48,15 +48,15 @@ You can do these actions by using Now Assist icon:
 
     \[Omitted image "now-assist-itsm-write-reply.png"\] Alt text: Chat message window with Now Assist option.
 
-<table id="choicetable_mlz_kxk_1cc"><thead><tr><th align="left" id="d281217e193">
+<table id="choicetable_mlz_kxk_1cc"><thead><tr><th align="left" id="d283685e193">
 
 Chat message window
 
-</th><th align="left" id="d281217e196">
+</th><th align="left" id="d283685e196">
 
 Now Assist icon
 
-</th></tr></thead><tbody><tr><td id="d281217e204">
+</th></tr></thead><tbody><tr><td id="d283685e204">
 
 **Typed response**
 
@@ -68,7 +68,7 @@ Provides the option to refine your response.
 -   Shorten
 
 
-</td></tr><tr><td id="d281217e224">
+</td></tr><tr><td id="d283685e224">
 
 **Left blank**
 

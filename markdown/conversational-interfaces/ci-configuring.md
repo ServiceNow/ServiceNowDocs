@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 9
 keywords: [Configuring, Conversational Interfaces, Chat Settings, Virtual Agent, Agent Chat, Now Assist]
 breadcrumb: [Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configuring Conversational Interfaces

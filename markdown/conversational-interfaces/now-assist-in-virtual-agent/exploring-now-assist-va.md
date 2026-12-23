@@ -11,6 +11,7 @@ last_updated: "2025-01-30"
 reading_time_minutes: 6
 keywords: [Exploring, Now Assist, Virtual Agent, LLM, NLU, Natural Language Understanding, Large language model, skills]
 breadcrumb: [Now Assist in Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring Now Assist in Virtual Agent

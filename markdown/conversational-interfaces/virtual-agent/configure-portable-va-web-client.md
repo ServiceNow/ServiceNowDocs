@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-01-30"
 reading_time_minutes: 4
 breadcrumb: [Configuring the portable Virtual Agent chat widget, Configuring Virtual Agent, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure the Portable Virtual Agent chat widget

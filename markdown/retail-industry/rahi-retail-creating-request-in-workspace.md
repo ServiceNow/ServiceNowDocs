@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Manage customer complaints, Retail]
+category: translation-type:source
 ---
 
 # Create and assign a retail customer complaint case in workspace
@@ -28,15 +29,15 @@ The retail customer complaint case type enables customers to submit complaints a
 
 2.  Select **New** and fill in the information about the customer complaint.
 
-<table id="choicetable_wkg_1lc_ccc"><thead><tr><th align="left" id="d22379e91">
+<table id="choicetable_wkg_1lc_ccc"><thead><tr><th align="left" id="d22452e91">
 
 Fields
 
-</th><th align="left" id="d22379e94">
+</th><th align="left" id="d22452e94">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d22379e102">
+</th></tr></thead><tbody><tr><td id="d22452e102">
 
 **Service**
 
@@ -44,7 +45,7 @@ Description
 
 Type of service request.
 
-</td></tr><tr><td id="d22379e112">
+</td></tr><tr><td id="d22452e112">
 
 **Customer name**
 
@@ -52,7 +53,7 @@ Type of service request.
 
 Name of the customer. **Note:** The name of the customer may not get registered in the system.
 
-</td></tr><tr><td id="d22379e123">
+</td></tr><tr><td id="d22452e123">
 
 **Customer email**
 
@@ -60,7 +61,7 @@ Name of the customer. **Note:** The name of the customer may not get registered 
 
 Email address of the customer.
 
-</td></tr><tr><td id="d22379e134">
+</td></tr><tr><td id="d22452e134">
 
 **Priority**
 
@@ -68,7 +69,7 @@ Email address of the customer.
 
 Sequence in which this case must be resolved, based on the impact and urgency.
 
-</td></tr><tr><td id="d22379e145">
+</td></tr><tr><td id="d22452e145">
 
 **Assignment group**
 
@@ -76,7 +77,7 @@ Sequence in which this case must be resolved, based on the impact and urgency.
 
 Associated assignment group that is responsible for working on this request.
 
-</td></tr><tr><td id="d22379e157">
+</td></tr><tr><td id="d22452e157">
 
 **Reported Retail Organization**
 
@@ -84,7 +85,7 @@ Associated assignment group that is responsible for working on this request.
 
 Retail organization from which this request has been created.
 
-</td></tr><tr><td id="d22379e166">
+</td></tr><tr><td id="d22452e166">
 
 **Assigned to**
 
@@ -92,7 +93,7 @@ Retail organization from which this request has been created.
 
 Person who is responsible for working on this request.
 
-</td></tr><tr><td id="d22379e175">
+</td></tr><tr><td id="d22452e175">
 
 **Short description**
 
@@ -100,7 +101,7 @@ Person who is responsible for working on this request.
 
 Short description about this request.
 
-</td></tr><tr><td id="d22379e184">
+</td></tr><tr><td id="d22452e184">
 
 **Description**
 

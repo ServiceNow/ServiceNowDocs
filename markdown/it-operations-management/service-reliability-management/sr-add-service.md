@@ -45,15 +45,15 @@ When you add a technical service to SRM, you also add its Technical Service Offe
 
 3.  In the Add services for your teams modal, you can either create a service or add existing services.
 
-<table id="choicetable_m3m_brg_n1c"><thead><tr><th align="left" id="d113078e148">
+<table id="choicetable_m3m_brg_n1c"><thead><tr><th align="left" id="d115833e148">
 
 Option
 
-</th><th align="left" id="d113078e151">
+</th><th align="left" id="d115833e151">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d113078e157">
+</th></tr></thead><tbody><tr><td id="d115833e157">
 
 **Create a new service**
 
@@ -64,7 +64,7 @@ Steps
 3.  Select **Next**.
 
 
-</td></tr><tr><td id="d113078e195">
+</td></tr><tr><td id="d115833e195">
 
 **Select existing services**
 

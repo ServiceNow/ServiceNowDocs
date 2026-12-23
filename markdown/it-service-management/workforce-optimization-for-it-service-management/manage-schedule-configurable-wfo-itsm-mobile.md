@@ -26,15 +26,15 @@ Role required: sn\_shift\_planning.agent
 
 2.  Request time off.
 
-<table id="choicetable_l1r_jp3_p4b"><thead><tr><th align="left" id="d459037e62">
+<table id="choicetable_l1r_jp3_p4b"><thead><tr><th align="left" id="d461351e62">
 
 To
 
-</th><th align="left" id="d459037e65">
+</th><th align="left" id="d461351e65">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d459037e71">
+</th></tr></thead><tbody><tr><td id="d461351e71">
 
 **Request time off after reviewing your schedule**
 
@@ -51,7 +51,7 @@ Do this
 6.  In the **Description** field, enter a reason requesting time off.
 
 
-</td></tr><tr><td id="d459037e119">
+</td></tr><tr><td id="d461351e119">
 
 **Request time off after reviewing your time-off requests**
 

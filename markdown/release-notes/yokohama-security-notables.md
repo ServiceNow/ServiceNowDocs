@@ -7,7 +7,7 @@ release: yokohama
 topic_type: reference
 last_updated: "2025-01-30"
 reading_time_minutes: 69
-breadcrumb: [Available patches and hotfixes, Learn about the Yokohama release, Yokohama release notes]
+breadcrumb: [Patches and hotfixes, Learn about the Yokohama release, Yokohama release notes]
 ---
 
 # Yokohama security and notable fixes
@@ -4517,5 +4517,5 @@ Refer to the listed KB article for details.
 
 To view a list of all other PRBs fixed in Yokohama, refer to [All other Yokohama fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/yokohama-all-other-fixes.md).
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/yokohama/markdown/yokohama/release-notes/available-versions.md)
 
